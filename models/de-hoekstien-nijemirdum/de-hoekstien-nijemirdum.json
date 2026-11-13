@@ -1,0 +1,94 @@
+{
+  "name": "De Hoekstien Nijemirdum",
+  "file": "de-hoekstien-nijemirdum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    167019.99,
+    540839.155
+  ],
+  "xAxis": [
+    0.878703,
+    -0.477369
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      1,
+      -3
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      -5,
+      5.6
+    ],
+    [
+      -15,
+      5.6
+    ],
+    [
+      -5,
+      -5.6
+    ],
+    [
+      -15,
+      -5.6
+    ],
+    [
+      -29,
+      6.1
+    ],
+    [
+      -23,
+      -9.8
+    ],
+    [
+      -30,
+      -8
+    ],
+    [
+      -33.2,
+      -3
+    ],
+    [
+      -33.2,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0653100000147621"
+  ],
+  "description": "Zaalkerk uit 1898 onder een zadeldak met achterschild, voorgevel met hoek- en binnenlisenen onder een rondboog, rondboogvensters en oculus, dakruiter met vierzijdige uitgezwenkte spits vlak achter de topgevel, en daarachter een plat tussenlid met lichtkoepels en een zaalgebouw onder een schilddak; oorsprong midden voor de voorgevel, X-as oostzuidoost langs de nok.",
+  "realWorld": {
+    "groundNapM": 1.7,
+    "eaveNapM": 7.63,
+    "ridgeNapM": 12,
+    "turretCorniceNapM": 13.7,
+    "spireTopNapM": 19,
+    "linkRoofNapM": 4.9,
+    "hallRidgeNapM": 8.29,
+    "naveM": [
+      19.53,
+      9.58
+    ],
+    "lengthM": 32.32,
+    "built": 1898,
+    "bagBuilt": 1910
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Nijemirdum,_Lyklamawei_11_-_De_Hoekstien",
+    "https://commons.wikimedia.org/wiki/File:Nijemardum,_PKN-tsjerke.jpg",
+    "https://www.openstreetmap.org/way/286983070",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0653100000147621",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-hoekstien-nijemirdum-1-1000.stl",
+    "de-hoekstien-nijemirdum-1-100.stl"
+  ]
+}
