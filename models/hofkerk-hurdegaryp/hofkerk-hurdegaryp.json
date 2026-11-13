@@ -1,0 +1,50 @@
+{
+  "name": "Hofkerk Hurdegaryp",
+  "file": "hofkerk-hurdegaryp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    192234.98,
+    581392.13
+  ],
+  "xAxis": [
+    0.99587,
+    -0.09081
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0737100000021800"
+  ],
+  "description": "Zaalkerk uit 1711 met driezijdig gesloten koor onder een steil schilddak en een daktoren met bakstenen front, leien lijf en vierzijdige naaldspits; X langs de nok van de westgevel naar het koor.",
+  "realWorld": {
+    "groundNapM": 1.65,
+    "eavesNapM": 7.4,
+    "ridgeNapM": 13.86,
+    "roofPitchDeg": 54.6,
+    "towerFrontNapM": 13,
+    "towerCorniceNapM": 16.1,
+    "spireTipNapM": 24.3,
+    "planM": [
+      21,
+      9.2
+    ],
+    "towerM": 3.8
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Hurdegaryp,_Rijksstraatweg_54_-_Hofkerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35655",
+    "https://commons.wikimedia.org/wiki/File:Westgevel_-_Hardegarijp_-_20100526_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zuid-oost_gevel_-_Hardegarijp_-_20100527_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Noord-oost_gevel_-_Hardegarijp_-_20100528_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Ingang_noordgevel_-_Hardegarijp_-_20100529_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/277211313",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0737100000021800",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "hofkerk-hurdegaryp-1-1000.stl",
+    "hofkerk-hurdegaryp-1-100.stl"
+  ]
+}
