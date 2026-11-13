@@ -1,0 +1,46 @@
+{
+  "name": "Herenwegkerk Hollum",
+  "file": "herenwegkerk-hollum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171856.3,
+    605839.6
+  ],
+  "xAxis": [
+    -0.03228,
+    0.99948
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0060100000128402"
+  ],
+  "description": "Doopsgezinde vermaning (1867) met zadeldak en achterschild, voorgevel met hoekpijlers en klokvormig bekroond middenrisaliet, en de dienstruimte met platte uitbouw erachter; X langs de nok van de voorgevel (zuid) naar achteren (noord).",
+  "realWorld": {
+    "groundNapM": 3.4,
+    "eavesNapM": 11.35,
+    "ridgeNapM": 15.55,
+    "crownTopNapM": 16.65,
+    "cornerPierNapM": 12.5,
+    "annexTopNapM": 9,
+    "annexEavesNapM": 6.8,
+    "navePlanM": [
+      21,
+      11
+    ]
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Hollum,_Herenweg_6_-_Doopsgezinde_Kerk",
+    "https://commons.wikimedia.org/wiki/File:Herenwegkerk_in_Hollum_Doopsgezinde_erfgoed_dia,_07-05-1990,_signatuur_61443.jpg",
+    "https://commons.wikimedia.org/wiki/File:Doopsgezinde_kerk_in_Hollum_een_religieus_erfgoed,_07-05-1990,_signatuur_61444.jpg",
+    "https://www.openstreetmap.org/way/267925953",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0060100000128402",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "herenwegkerk-hollum-1-1000.stl",
+    "herenwegkerk-hollum-1-100.stl"
+  ]
+}
