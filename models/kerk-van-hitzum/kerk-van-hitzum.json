@@ -1,0 +1,43 @@
+{
+  "name": "Kerk van Hitzum",
+  "file": "kerk-van-hitzum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    163831,
+    575488.5
+  ],
+  "xAxis": [
+    0.98111,
+    -0.19343
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0070100000325008"
+  ],
+  "description": "Zaalkerk (1883) met driezijdige sluiting onder schilddak, vlakopgaande toren met ingesnoerde achtkante spits en consistorie met lessenaarsdak; oorsprong midden in het schip op maaiveld, X langs de nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 2.75,
+    "eaveNapM": 8.89,
+    "naveRidgeNapM": 13.38,
+    "annexEaveNapM": 6.33,
+    "towerTopNapM": 15.7,
+    "spireApexNapM": 25,
+    "naveWidthM": 9.4,
+    "lengthM": 21.3,
+    "towerWidthM": 4.55
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Hitzum",
+    "https://commons.wikimedia.org/wiki/Category:Kerk_van_Hitzum",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0070100000325008",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-van-hitzum-1-1000.stl",
+    "kerk-van-hitzum-1-100.stl"
+  ]
+}
