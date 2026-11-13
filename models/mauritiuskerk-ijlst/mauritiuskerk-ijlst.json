@@ -1,0 +1,78 @@
+{
+  "name": "Mauritiuskerk IJlst",
+  "file": "mauritiuskerk-ijlst.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170875.728,
+    557946.641
+  ],
+  "xAxis": [
+    0.878826,
+    0.477143
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -14.7,
+      0
+    ],
+    [
+      -10,
+      6.8
+    ],
+    [
+      -2,
+      6.8
+    ],
+    [
+      6,
+      6.8
+    ],
+    [
+      14.2,
+      -4.5
+    ],
+    [
+      14.2,
+      4.5
+    ],
+    [
+      -1.7,
+      -15.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0683100000288425"
+  ],
+  "description": "Zaalkerk uit 1830 met driezijdige westsluiting, dwarsarm met driezijdige sluiting (1868) aan de zuidzijde en toren met ingesnoerde achtkante naaldspits in de oostgevel; oorsprong midden in het schip, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 0.9,
+    "eaveNapM": 9.75,
+    "naveRidgeNapM": 16.7,
+    "transeptRidgeNapM": 16.65,
+    "towerCorniceNapM": 19.65,
+    "spireTipNapM": 39.5,
+    "lengthM": 27.25,
+    "naveWidthM": 11.85,
+    "towerM": [
+      6.1,
+      6.1
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Mauritiuskerk_(IJlst)",
+    "https://www.reliwiki.nl/index.php/IJlst,_Eegracht_48_-_Mauritiuskerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39860",
+    "https://commons.wikimedia.org/w/index.php?search=Mauritiuskerk+IJlst&title=Special:MediaSearch&type=image",
+    "https://www.openstreetmap.org/way/293049629",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0683100000288425",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "mauritiuskerk-ijlst-1-1000.stl",
+    "mauritiuskerk-ijlst-1-100.stl"
+  ]
+}
