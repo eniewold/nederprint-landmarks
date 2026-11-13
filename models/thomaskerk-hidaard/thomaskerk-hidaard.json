@@ -1,0 +1,43 @@
+{
+  "name": "Thomaskerk Hidaard",
+  "file": "thomaskerk-hidaard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    169468.203,
+    565903.958
+  ],
+  "xAxis": [
+    0.84965,
+    0.52731
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0140100000168577"
+  ],
+  "description": "Zaalkerk uit 1873 met driezijdig gesloten koor en half ingebouwde toren met houten klokkenverdieping en ingesnoerde spits; oorsprong op de nokas, x naar het koor (oost-noordoost).",
+  "realWorld": {
+    "groundNapM": 3,
+    "eaveNapM": 7.7,
+    "naveRidgeNapM": 12.05,
+    "towerCorniceNapM": 14.8,
+    "spireApexNapM": 21.5,
+    "lengthM": 20,
+    "widthM": 8.14,
+    "built": 1873,
+    "architect": "J.A. Tuinenga"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Hidaard",
+    "https://commons.wikimedia.org/wiki/File:Hidaard,_Tomastsjerke.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kerk_-_Hidaard_-_20214937_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_-_Hidaard_-_20112562_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0140100000168577",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "thomaskerk-hidaard-1-1000.stl",
+    "thomaskerk-hidaard-1-100.stl"
+  ]
+}
