@@ -1,0 +1,97 @@
+{
+  "name": "Kapel Pniël Leeuwarden",
+  "file": "kapel-pniel-leeuwarden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    182299.94,
+    578518
+  ],
+  "xAxis": [
+    0.149535,
+    0.988756
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -10,
+      7.1499999999999995
+    ],
+    [
+      10,
+      7.1499999999999995
+    ],
+    [
+      0,
+      8.9
+    ],
+    [
+      -23,
+      7.6
+    ],
+    [
+      -10,
+      -7.25
+    ],
+    [
+      10,
+      -7.25
+    ],
+    [
+      -23,
+      -7.6
+    ],
+    [
+      18,
+      0
+    ],
+    [
+      16.6,
+      -4
+    ],
+    [
+      16.6,
+      4
+    ],
+    [
+      -30.6,
+      2.7
+    ],
+    [
+      -30.6,
+      -0.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0080100000371571"
+  ],
+  "description": "Zaalkapel onder een steil zadeldak met getrapte vensterreeks in de noordgevel, ingangsportaal, dwarskappen aan beide zijden, zijportaal en een zuidelijke aanbouw met schilddak; oorsprong op de nok tussen de dwarskappen, X-as noord langs de nok.",
+  "realWorld": {
+    "groundNapM": 0.8,
+    "eaveNapM": 6.15,
+    "ridgeNapM": 13.09,
+    "crossRidgeNapM": [
+      11.27,
+      11.29
+    ],
+    "annexRidgeNapM": 11.44,
+    "chimneyNapM": 13.81,
+    "lengthM": 47.08,
+    "naveWidthM": 12.8,
+    "built": 1925
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kapel_Pni%C3%ABl_(Leeuwarden)",
+    "https://commons.wikimedia.org/wiki/File:Kapel_Pni%C3%ABl_Leeuwarden_kerk_Carel_Fabritiusstraat.jpg",
+    "https://commons.wikimedia.org/wiki/File:Herinnering_aan_Pni%C3%ABl_Nederlands_Hervormde_Kapel,_1925,_archiefnr_2086.jpg",
+    "https://www.openstreetmap.org/way/302214753",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0080100000371571",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kapel-pniel-leeuwarden-1-1000.stl",
+    "kapel-pniel-leeuwarden-1-100.stl"
+  ]
+}
