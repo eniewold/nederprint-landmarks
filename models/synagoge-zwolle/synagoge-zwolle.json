@@ -1,0 +1,42 @@
+{
+  "name": "Synagoge Zwolle",
+  "file": "synagoge-zwolle.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    203139.6,
+    502823.4
+  ],
+  "xAxis": [
+    0.78261,
+    -0.62251
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0193100000006051"
+  ],
+  "description": "Eclectische synagoge (F.C. Koch, 1899) met afgewolfd zadeldak, topgevel met balustrade en groot venster, ronde absis achter, traptoren met zeshoekige spits en gemeenschapsgebouw met afgeknot schilddak; X van de voorgevel (NW) naar de absis.",
+  "realWorld": {
+    "groundNapM": 2.18,
+    "ridgeNapM": 23.12,
+    "frontGableTopNapM": 19.03,
+    "eaveNapM": 12.84,
+    "stairTowerPeakNapM": 15.08,
+    "communityRoofNapM": 14.08,
+    "apseRoofNapM": 13.88
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/41814",
+    "https://nl.wikipedia.org/wiki/Synagoge_(Zwolle)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0193100000006051",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://commons.wikimedia.org/wiki/File:Voorgevel_met_portaal_en_traptoren_van_de_synagoge_te_Zwolle_-_Zwolle_-_20350431_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Achtergevel_-_Zwolle_-_20229988_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zijgevel_-_Zwolle_-_20229990_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "synagoge-zwolle-1-1000.stl",
+    "synagoge-zwolle-1-100.stl"
+  ]
+}
