@@ -1,0 +1,48 @@
+{
+  "name": "Sint Catharinakerk Jislum",
+  "file": "sint-catharinakerk-jislum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187690.1,
+    591930.991
+  ],
+  "xAxis": [
+    0.999999,
+    -0.001222
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1722100000002755"
+  ],
+  "description": "Zaalkerk uit 1886 met driezijdige oostsluiting en westtoren van drie geledingen met ingesnoerde achtkante naaldspits; oorsprong midden in het schip, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 3.65,
+    "eaveNapM": 8.3,
+    "naveRidgeNapM": 11.8,
+    "towerCorniceNapM": 16.45,
+    "spireTipNapM": 23.7,
+    "lengthM": 20.28,
+    "naveWidthM": 6.99,
+    "towerM": [
+      3.92,
+      3.92
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Catharinakerk_(Jislum)",
+    "https://www.reliwiki.nl/index.php/Jislum,_Hikkaarderdijk_16_-_Catharinakerk_(1886_-_1983)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15631",
+    "https://commons.wikimedia.org/wiki/File:Katarinatsjerke,_Jislum.jpg",
+    "https://commons.wikimedia.org/w/index.php?search=Catharinakerk+Jislum&title=Special:MediaSearch&type=image",
+    "https://www.openstreetmap.org/way/302062153",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1722100000002755",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-catharinakerk-jislum-1-1000.stl",
+    "sint-catharinakerk-jislum-1-100.stl"
+  ]
+}
