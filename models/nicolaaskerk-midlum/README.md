@@ -1,0 +1,16 @@
+# Nicolaaskerk (Midlum)
+
+Witgepleisterde eenbeukige kerk op de terp van Midlum, met een vijfzijdig gesloten koor onder een schilddak, een westtoren die in 1810 is ommetseld en een omloop met ingesnoerde spits kreeg, en een consistoriekamer uit 1912 aan de noordzijde. De BAG noemt bouwjaar 1900; de kern is romaans. BAG en AHN bepalen ligging en hoofdvorm: maaiveld NAP +4,25 m (noordwest) tot +4,9 m (zuidoost), goot NAP +9,6 m, schipnok NAP +16,84 m, omloop van de toren NAP +20,4 m, spits tot circa NAP +27,7 m, plat dak van de consistoriekamer NAP +9,1 m.
+
+- Oorsprong RD 159079,81 / 577311,50 op de nokas in het midden van het schip, X-as oost langs de nok, 7,07 graden ten zuiden van RD-oost (`xAxis` [0,99239, -0,12309]); z = NAP − 3,95 m (laagste maaiveldpunt plus `groundOffsetMetres` −0,3), voet 0,3 m daaronder.
+- `groundSamplePoints`: twaalf punten 0,5–1 m buiten de muren langs beide langsgevels, het koor en de toren; de terp loopt af naar het noordwesten.
+- Onderdelen (één gesloten solid, `building:kerk`): schip met zadeldak (helling 1,48, 56 graden) en gootlijst 0,6 m buiten de muur op een kraag van 45 graden; koor met vijf schilden in dezelfde helling die op de schipnok uitkomen; toren van 4,35 × 4,85 m met een lijst op een kraag onder de omloop en een vierzijdige spits met uitlopende voet (3,2 m breed); lessenaarsaanbouw tegen de noordkant van de toren; consistoriekamer van 8,1 × 6,0 m met plat dak en lijst.
+- Gevelreliëf als blinde nissen: rondboogdeur met oculus bij de westhoek en drie hoge rondboogvensters in de zuidgevel, twee vensters en het oculus in de noordgevel, brede rondboogvensters in de zuidoost- en noordoostzijde van het koor, twee galmgaten per torenzijde, een rondboogvenster laag in de westzijde van de toren, hoge vensters in de oost- en noordgevel van de consistoriekamer.
+
+Geschat met foto's: de plaats en maat van deur, vensters en galmgaten, de spitshoogte (AHN-DSM ziet de top niet, foto's geven 7,3 m boven de omloop), de vensters in de noordgevel en het noordoostelijke koorvenster (gespiegeld, geen foto van de noordzijde) en de vensters van de consistoriekamer. Het koor is om de as gespiegeld uit de BAG-contour. Weggelaten: de balustrade van de omloop (leuning), het kruis op de spits en de windvaan op het koor, de ventilatiepijpen op het dak, de consoles onder de gootlijst en de wijzerplaat (alle kleiner dan 0,9 m of niet printbaar).
+
+- Printbestanden: `nicolaaskerk-midlum-1-100.stl` en `nicolaaskerk-midlum-1-1000.stl`.
+- BAG-pand: 0072100000291232; rijksmonument 20808.
+- Controle: een 1:1000-export zonder ondersteuning vult minder dan 3 % bij; het PDOK-pand verdwijnt met de landmarkmodellen aan; de voet ligt 0,36–1,05 m (mediaan 0,78 m) onder het PDOK-maaiveld.
+- [Controle op de kaart](http://localhost:3000/kaart/53.18248/5.44825/200/1x1/0).
+- Bronnen: [Wikipedia](https://nl.wikipedia.org/wiki/Nicolaaskerk_(Midlum)), [Rijksmonumentenregister](https://monumentenregister.cultureelerfgoed.nl/monumenten/20808), foto's in [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Nicolaaskerk,_Midlum), [OpenStreetMap](https://www.openstreetmap.org/way/302303452), [3D BAG](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0072100000291232), AHN en luchtfoto (PDOK).
