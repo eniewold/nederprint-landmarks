@@ -1,0 +1,103 @@
+{
+  "name": "Gereformeerde kerk Oudebildtzijl",
+  "file": "gereformeerde-kerk-oudebildtzijl.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177081.87,
+    590837.74
+  ],
+  "xAxis": [
+    0.996917,
+    0.078459
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      11.8,
+      -3.6
+    ],
+    [
+      11.8,
+      3.6
+    ],
+    [
+      8,
+      5.7
+    ],
+    [
+      8,
+      -5.8
+    ],
+    [
+      2.5,
+      8.1
+    ],
+    [
+      -2.5,
+      8.1
+    ],
+    [
+      2.5,
+      -8
+    ],
+    [
+      -2.5,
+      -8
+    ],
+    [
+      -6.3,
+      -8
+    ],
+    [
+      -12.5,
+      -5.7
+    ],
+    [
+      -16.7,
+      1
+    ],
+    [
+      -11,
+      13.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0063100000007199"
+  ],
+  "description": "Kruisvormige interbellumkerk uit 1932 (J. Bosma) met vier armen onder zadeldaken van 55° en één nokhoogte, topgevels met opstaande rand, een ingang met getrapte rondboog en plantenbakken in de oostgevel, hoge vensters van zeven lichten, schoorsteen op de westgevel en platte aanbouwen aan de westkant; oorsprong op de kruising van de nokken, X-as oost langs de lange arm.",
+  "realWorld": {
+    "groundNapM": 0.95,
+    "ridgeNapM": 12.65,
+    "eaveNapM": 5.76,
+    "roofPitchDeg": 55,
+    "chimneyNapM": 13.1,
+    "flatWingNapM": [
+      5,
+      3.9
+    ],
+    "armM": [
+      21.189999999999998,
+      9.8
+    ],
+    "transeptM": [
+      14.7,
+      9.8
+    ],
+    "built": 1932
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Oudebildtzijl,_Van_Albadaweg_61_-_Gereformeerde_Kerk_(1932_-_2016)",
+    "https://commons.wikimedia.org/wiki/File:Gereformeerde_Kerk_in_Oude_Bildtzijl,_14-10-1989,_signatuur_69216.jpg",
+    "https://commons.wikimedia.org/wiki/File:Gereformeerde_Kerk_in_Oude_Bildtzijl,_14-10-1989,_signatuur_69217.jpg",
+    "https://www.openstreetmap.org/way/49030672",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0063100000007199",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-oudebildtzijl-1-1000.stl",
+    "gereformeerde-kerk-oudebildtzijl-1-100.stl"
+  ]
+}
