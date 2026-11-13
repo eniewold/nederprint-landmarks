@@ -1,0 +1,97 @@
+{
+  "name": "Sint-Lebuïnuskerk Molkwerum",
+  "file": "sint-lebuinuskerk-molkwerum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    155757.037,
+    545885.604
+  ],
+  "xAxis": [
+    0.98248,
+    0.18634
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -3.1,
+      -1.5
+    ],
+    [
+      -3.1,
+      1.5
+    ],
+    [
+      3,
+      4.6
+    ],
+    [
+      8,
+      4.6
+    ],
+    [
+      13,
+      4.6
+    ],
+    [
+      3,
+      -4.6
+    ],
+    [
+      8,
+      -4.6
+    ],
+    [
+      13,
+      -4.6
+    ],
+    [
+      18.5,
+      3.1
+    ],
+    [
+      18.5,
+      -3.1
+    ],
+    [
+      20.5,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0104100000128993"
+  ],
+  "description": "Hervormde zaalkerk van circa 1850 met driezijdig gesloten koor onder een schilddak, rondboogvensters in rondboogvelden tussen lisenen en een wit ingangsportaal op het noorden, en een oudere zadeldaktoren met topgevels in het westen; oorsprong op de as van de toren, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 1.35,
+    "eaveNapM": 7.95,
+    "ridgeNapM": 11.45,
+    "towerEaveNapM": 13.8,
+    "towerRidgeNapM": 17.95,
+    "naveM": [
+      15.5,
+      7.44
+    ],
+    "lengthM": 21.9,
+    "towerM": [
+      3.9,
+      5.2
+    ],
+    "built": 1850
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Molkwerum,_Tsjerkestrjitte_14_-_Lebuinuskerk",
+    "https://nl.wikipedia.org/wiki/Lebu%C3%AFnuskerk_(Molkwerum)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/21484",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Lebu%C3%AFnuskerk,_Molkwerum",
+    "https://www.openstreetmap.org/way/293121354",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0104100000128993",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-lebuinuskerk-molkwerum-1-1000.stl",
+    "sint-lebuinuskerk-molkwerum-1-100.stl"
+  ]
+}
