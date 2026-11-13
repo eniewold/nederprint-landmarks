@@ -1,0 +1,100 @@
+{
+  "name": "Meslânzer kerk Midsland",
+  "file": "meslanzer-kerk-midsland.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    148202.39,
+    599629.87
+  ],
+  "xAxis": [
+    0.99999,
+    0.00436
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      0,
+      -11.4
+    ],
+    [
+      3.5,
+      -11.2
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      -15.7,
+      0
+    ],
+    [
+      15.7,
+      0
+    ],
+    [
+      -8.5,
+      -5.6
+    ],
+    [
+      8.5,
+      -5.6
+    ],
+    [
+      -8.5,
+      5.6
+    ],
+    [
+      8.5,
+      5.6
+    ],
+    [
+      -5.6,
+      -8
+    ],
+    [
+      5.6,
+      -8
+    ],
+    [
+      -5.6,
+      8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0093100000215528"
+  ],
+  "description": "Hervormde kruiskerk (1880-1881) met vier zadeldaken in kilgoten, topgevels, portalen aan oost- en westkant en een open achtkante lantaarn met spits op de zuidarm; X naar het oosten langs de oost-westarm, Y naar het noorden.",
+  "realWorld": {
+    "groundNapM": 4.3,
+    "eavesNapM": 12.88,
+    "ridgeNapM": 17.45,
+    "towerBaseTopNapM": 18.6,
+    "lanternCorniceNapM": 22.7,
+    "spireTipNapM": 29.7,
+    "dsmPeakNapM": 33.5,
+    "crossPlanM": [
+      25.7,
+      21.6
+    ],
+    "armWidthM": 9.7
+  },
+  "sources": [
+    "https://www.openstreetmap.org/way/270793640",
+    "https://dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0111.php",
+    "https://commons.wikimedia.org/wiki/File:Kruiskerk_in_Midsland_op_Terschelling_-01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kruiskerk_in_Midsland_op_Terschelling_-02.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kruiskerk_in_Midsland_op_Terschelling_-03.jpg",
+    "https://commons.wikimedia.org/wiki/File:Midsland_kerk_Terschelling.JPG",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_noordwestgevel_met_kerktoren_en_kerkhof_-_Midsland_-_20345617_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0093100000215528",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "meslanzer-kerk-midsland-1-1000.stl",
+    "meslanzer-kerk-midsland-1-100.stl"
+  ]
+}
