@@ -1,0 +1,87 @@
+{
+  "name": "Sint-Laurentiuskerk Kimswerd",
+  "file": "sint-laurentiuskerk-kimswerd.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    158469.904,
+    572749.681
+  ],
+  "xAxis": [
+    0.994595,
+    -0.103834
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12,
+      -5.4
+    ],
+    [
+      -12,
+      5.4
+    ],
+    [
+      -6,
+      -5.4
+    ],
+    [
+      -6,
+      5.4
+    ],
+    [
+      6,
+      -5.4
+    ],
+    [
+      6,
+      5.4
+    ],
+    [
+      12,
+      -5.4
+    ],
+    [
+      12,
+      5.4
+    ],
+    [
+      -20.5,
+      -2
+    ],
+    [
+      -20.5,
+      2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0710100000154788"
+  ],
+  "description": "Eenbeukige kerk met driezijdig gesloten koor onder een schilddak, steunberen en een zadeldaktoren met topgevels west en oost; oorsprong midden tussen toren en koor, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 2,
+    "eaveNapM": 9.4,
+    "naveRidgeNapM": 15.5,
+    "towerEaveNapM": 19.5,
+    "towerRidgeNapM": 24.1,
+    "lengthM": 39.6,
+    "naveWidthM": 9.15,
+    "towerM": [
+      5.05,
+      6
+    ]
+  },
+  "sources": [
+    "https://www.dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0095.php",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Laurentiuskerk,_Kimswerd",
+    "https://www.openstreetmap.org/way/303031266",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0710100000154788",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-laurentiuskerk-kimswerd-1-1000.stl",
+    "sint-laurentiuskerk-kimswerd-1-100.stl"
+  ]
+}
