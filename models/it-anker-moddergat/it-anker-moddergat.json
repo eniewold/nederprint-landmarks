@@ -1,0 +1,99 @@
+{
+  "name": "It Anker Moddergat",
+  "file": "it-anker-moddergat.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    201198.515,
+    602050.239
+  ],
+  "xAxis": [
+    -0.611473,
+    -0.791265
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12,
+      3.48
+    ],
+    [
+      -12,
+      -3.52
+    ],
+    [
+      -7.2,
+      -6.22
+    ],
+    [
+      -4.2,
+      -6.22
+    ],
+    [
+      -8.2,
+      6.28
+    ],
+    [
+      4.3,
+      6.28
+    ],
+    [
+      6,
+      8.98
+    ],
+    [
+      9.2,
+      -7.52
+    ],
+    [
+      16.8,
+      -6.02
+    ],
+    [
+      23.4,
+      0.48
+    ],
+    [
+      23.4,
+      8.48
+    ],
+    [
+      18.8,
+      11.68
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0058100000204054"
+  ],
+  "description": "Bakstenen zaalkerk uit 1889 onder zadeldak met wolfseinde, voorgevel met middenrisaliet, ingangsomlijsting, tweelichtvensters en houten geveltoren met achtkante naaldspits, spitsboogvensters tussen lisenen in de zijgevels, afdak aan de noordwestkant en platte zalen met lichtkoepels achter de kerk; oorsprong midden op de nok van het schip, X-as langs de nok van de straat naar achteren.",
+  "realWorld": {
+    "groundNapM": 1.45,
+    "naveEaveNapM": 7.1,
+    "naveRidgeNapM": 11.64,
+    "hipFootNapM": 9.35,
+    "towerCorniceNapM": 13.6,
+    "spireTopNapM": 19,
+    "hallANapM": 4.62,
+    "hallBNapM": 5.27,
+    "naveM": [
+      22.45,
+      10.96
+    ],
+    "lengthM": 33.87
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Paesens-Moddergat,_Seewei_40_-_Gereformeerde_Kerk",
+    "https://www.openstreetmap.org/way/273751068",
+    "https://commons.wikimedia.org/wiki/File:Gereformeerde_kerk_Moddergat.jpg",
+    "https://commons.wikimedia.org/wiki/File:2023_Moddergat,_grifformearde_tsjerke_It_Anker.jpg",
+    "https://commons.wikimedia.org/wiki/File:2023_Moddergat,_griff._tsjerke_%27t_Anker.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0058100000204054",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "it-anker-moddergat-1-1000.stl",
+    "it-anker-moddergat-1-100.stl"
+  ]
+}
