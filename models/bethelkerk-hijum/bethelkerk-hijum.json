@@ -1,0 +1,48 @@
+{
+  "name": "Bethelkerk Hijum",
+  "file": "bethelkerk-hijum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    180296,
+    589424
+  ],
+  "xAxis": [
+    0.68455,
+    0.72897
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0081100000003653"
+  ],
+  "description": "Voormalige gereformeerde kerk (1877) met dwarsvleugel, middenrisaliet met klokkenstoel en spits, en het woonhuis uit hetzelfde BAG-pand; X langs de nok van het schip naar achteren (noordoost).",
+  "realWorld": {
+    "groundNapM": 0.95,
+    "naveRidgeNapM": 10.4,
+    "wingRidgeNapM": 10.5,
+    "eavesNapM": 6.3,
+    "spireTopNapM": 18.2,
+    "houseRidgeNapM": 7.95,
+    "navePlanM": [
+      9.25,
+      8.56
+    ],
+    "wingPlanM": [
+      7,
+      11.88
+    ]
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Hijum,_Lege_Hearewei_7_-_Bethel_(1877_-_2014)",
+    "https://commons.wikimedia.org/wiki/File:2022_Hijum,_(eardere)_grifformearde_tsjerke_Bethel_mei_de_pastorij.jpg",
+    "https://commons.wikimedia.org/wiki/File:2022_Hijum,_(eardere)_grifformearde_tsjerke_Bethel.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0081100000003653",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "bethelkerk-hijum-1-1000.stl",
+    "bethelkerk-hijum-1-100.stl"
+  ]
+}
