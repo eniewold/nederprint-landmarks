@@ -1,0 +1,108 @@
+{
+  "name": "Johanneskerk Moarre",
+  "file": "johanneskerk-moarre.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    201739.08,
+    598646.57
+  ],
+  "xAxis": [
+    0.98705,
+    -0.1604
+  ],
+  "groundOffsetMetres": -0.2,
+  "groundSamplePoints": [
+    [
+      -7.8,
+      -5.1
+    ],
+    [
+      -1.8,
+      -5.1
+    ],
+    [
+      4.2,
+      -5.1
+    ],
+    [
+      8.7,
+      -5.1
+    ],
+    [
+      -7.8,
+      5.1
+    ],
+    [
+      -1.8,
+      5.1
+    ],
+    [
+      4.2,
+      5.1
+    ],
+    [
+      8.7,
+      5.1
+    ],
+    [
+      -14.1,
+      2.5
+    ],
+    [
+      -14.1,
+      -2.5
+    ],
+    [
+      14.1,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0058100000205799"
+  ],
+  "description": "Eenbeukige romanogotische kerk met driezijdig gesloten koor, steunberen en blinde vensternissen onder een zadeldak met koorschilden, en een houten geveltoren (1843) met kroonlijsten, klokkenstoel en ingesnoerde kap; X langs de as naar het koor, Y naar het noorden, oorsprong op de nokas halverwege het schip op het laagste maaiveld.",
+  "realWorld": {
+    "groundNapM": 2.2,
+    "groundWestNapM": 2.5,
+    "ridgeNapM": 12.72,
+    "eavesNapM": 8.09,
+    "roofPitchDeg": 48.4,
+    "naveM": [
+      26.63,
+      8.22
+    ],
+    "towerM": [
+      3,
+      3.1
+    ],
+    "towerCorniceNapM": 15.3,
+    "towerTopCorniceNapM": 18.45,
+    "towerTopNapM": 20.95,
+    "ahnTopNapM": 21.1,
+    "builtYear": {
+      "church": "2e helft 13e eeuw",
+      "tower": 1843
+    }
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Johanneskerk_(Morra)",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Johanneskerk_(Moarre)",
+    "https://commons.wikimedia.org/wiki/File:Herf._tsjerke,_Moarre.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tsjerke_fan_Moarre.jpg",
+    "https://commons.wikimedia.org/wiki/File:Moarre_tsjerke.JPG",
+    "https://commons.wikimedia.org/wiki/File:Toren_-_Morra_-_20364957_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zuidgevel_-_Morra_-_20160960_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Noordgevel_-_Morra_-_20160957_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Oostgevel_-_Morra_-_20160958_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/44737847",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0058100000205799",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "johanneskerk-moarre-1-1000.stl",
+    "johanneskerk-moarre-1-100.stl"
+  ]
+}
