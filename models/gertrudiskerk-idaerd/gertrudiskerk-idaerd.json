@@ -1,0 +1,84 @@
+{
+  "name": "Gertrudiskerk Idaerd",
+  "file": "gertrudiskerk-idaerd.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    183546.142,
+    570269.974
+  ],
+  "xAxis": [
+    0.983255,
+    0.182236
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12.3,
+      -3
+    ],
+    [
+      -12.3,
+      0
+    ],
+    [
+      -12.3,
+      3
+    ],
+    [
+      -6.3,
+      5.7
+    ],
+    [
+      0,
+      5.7
+    ],
+    [
+      -6.3,
+      -5.8
+    ],
+    [
+      0,
+      -5.8
+    ],
+    [
+      5.7,
+      5.7
+    ],
+    [
+      5.7,
+      -5.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0055100000254943"
+  ],
+  "description": "Zaalkerk uit 1774 met driezijdig gesloten oosteinde, lisenen en 15e-eeuwse zadeldaktoren met topgevels west en oost; oorsprong midden in het schip, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 1.8,
+    "eaveNapM": 6.24,
+    "naveRidgeNapM": 10.55,
+    "towerEaveNapM": 16,
+    "towerRidgeNapM": 20,
+    "lengthM": 20.6,
+    "naveWidthM": 7.25,
+    "towerM": [
+      4.3,
+      5
+    ]
+  },
+  "sources": [
+    "https://www.dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0150.php",
+    "https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0022.php",
+    "https://commons.wikimedia.org/w/index.php?search=Idaerd+kerk&title=Special:MediaSearch&type=image",
+    "https://www.openstreetmap.org/way/291952702",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0055100000254943",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gertrudiskerk-idaerd-1-1000.stl",
+    "gertrudiskerk-idaerd-1-100.stl"
+  ]
+}

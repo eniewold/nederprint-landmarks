@@ -1,0 +1,15 @@
+# Gertrudiskerk (Idaerd)
+
+Zaalkerk met driezijdig gesloten oosteinde uit 1774, gebouwd ter vervanging van de middeleeuwse Sint-Gertrudiskerk, met de 15e-eeuwse ongelede zadeldaktoren (volgens gedenkstenen hersteld in 1541, jongere topgevels west en oost) en een lage aanbouw ten zuiden van de toren. BAG, 3D BAG en AHN bepalen ligging en hoofdvorm: maaiveld circa NAP +1,8 m (AHN-DTM rond de kerk 1,5 aan de oostzijde tot 2,0 aan de westzijde), goot NAP +6,24 m, schipnok NAP +10,55 m, torengoot NAP +16,0 m en torennok NAP +20,0 m.
+
+- Oorsprong RD 183546,142 / 570269,974 midden in het schip, X-as oost langs de nok (`xAxis` [0,983255, 0,182236], 10,5°), voet 0,3 m onder maaiveld. `groundSamplePoints` liggen op het kerkhof ten westen, noorden en zuiden van de kerk, zodat het model niet naar de sloot ten westen of het lagere oosteinde zakt.
+- Onderdelen (één gesloten solid, `building:kerk`): schip van 7,25 m breed met zadeldak (50°) en een driezijdige sluiting met drie steilere schilden (56°); gootlijst rondom met een kraag van 45°; drie lisenen per langsgevel op de traveegrenzen; toren van 4,3 × 5,0 m met zadeldak (58°, nok oost-west) en topgevels die 0,3 m boven het dak uitsteken, elk met een pinakel op de top; lage aanbouw met lessenaarsdak tegen de zuidzijde van de toren; schoorsteen op het zuidelijke dakvlak bij de toren.
+- Gevelreliëf als blinde nissen met spitse kop: vier vensters in de zuidgevel, drie vensters en de ingang in de noordgevel (ingang in de westelijke travee); aan de toren twee galmgaten op elke zijde en drie spaarvelden in elke topgevel.
+
+Geschat met foto's en luchtfoto: de plaats en maat van vensters, ingang, galmgaten en spaarvelden, de lisenen, de pinakels, de schoorsteen en de dakhelling van de aanbouw. De rondboogvensters zijn spitse nissen (printbaar zonder steun). De langsgevels lopen in de BAG 0,35 m naar elkaar toe; het model neemt het gemiddelde. Weggelaten: de wijzerplaat, de windvanen, de gevelsteen boven de ingang, de muurankers en de trapjes langs de topgevels (alle kleiner dan 0,9 m of vlak in de gevel).
+
+- Printbestanden: `gertrudiskerk-idaerd-1-100.stl` en `gertrudiskerk-idaerd-1-1000.stl`.
+- BAG-pand: 0055100000254943 (kerk, toren en aanbouw in één pand).
+- Controle: een 1:1000-export zonder ondersteuning vult minder dan 3 % bij; het PDOK-pand verdwijnt met de landmarkmodellen aan; het PDOK-maaiveld ligt binnen de muren 0,36–0,91 m boven de voet (mediaan 0,75).
+- [Controle op de kaart](http://localhost:3000/kaart/53.11844/5.81357/200/1x1/0).
+- Bronnen: [Monumenten in Nederland, Fryslân (DBNL)](https://www.dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0150.php), [Voorloopige lijst der Nederlandsche monumenten, Friesland (DBNL)](https://www.dbnl.org/tekst/_voo016voor08_01/_voo016voor08_01_0022.php), foto's in [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=Idaerd+kerk&title=Special:MediaSearch&type=image), [OpenStreetMap](https://www.openstreetmap.org/way/291952702), [3D BAG](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0055100000254943), AHN (PDOK WCS) en de PDOK-luchtfoto.
