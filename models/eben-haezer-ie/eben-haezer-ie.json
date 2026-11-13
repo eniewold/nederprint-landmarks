@@ -1,0 +1,45 @@
+{
+  "name": "Eben Haëzer Ie",
+  "file": "eben-haezer-ie.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    202616,
+    593805
+  ],
+  "xAxis": [
+    0.71691,
+    0.69717
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0058100000204705"
+  ],
+  "description": "Gereformeerde kruiskerk uit 1919 met topgevel, roosvenster en houten dakruiter, hoge afgeschuinde achterbouw en later zalencomplex; oorsprong op de as van het schip 2,1 m voor het midden van het dwarsschip, x langs de nok naar de voorgevel (noordoost).",
+  "realWorld": {
+    "groundNapM": 0.6,
+    "eaveNapM": 6.45,
+    "naveRidgeNapM": 13.58,
+    "roofSlope": 1.095,
+    "transeptRidgeNapM": 11,
+    "rearEaveNapM": 9.05,
+    "turretBoxTopNapM": 15.2,
+    "turretDomeTopNapM": 19.05,
+    "turretTipNapM": 19.9,
+    "lengthM": 27.4,
+    "naveWidthM": 13,
+    "transeptWidthM": 18.5
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Ee,_Stienfeksterwei_15_-_Eben_Ha%C3%ABzer",
+    "https://commons.wikimedia.org/wiki/File:Eben_Ha%C3%ABzer_Kerk_Religieus_Erfgoed_in_Frysl%C3%A2n,_17-08-1989,_signatuur_57423.jpg",
+    "https://www.openstreetmap.org/way/273662935",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0058100000204705",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "eben-haezer-ie-1-1000.stl",
+    "eben-haezer-ie-1-100.stl"
+  ]
+}
