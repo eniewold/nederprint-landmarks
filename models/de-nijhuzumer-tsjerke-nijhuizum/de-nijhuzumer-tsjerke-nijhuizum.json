@@ -1,0 +1,87 @@
+{
+  "name": "De Nijhúzumer Tsjerke Nijhuizum",
+  "file": "de-nijhuzumer-tsjerke-nijhuizum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    161556.01,
+    554682.658
+  ],
+  "xAxis": [
+    0.98168,
+    -0.19056
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -4,
+      3.9
+    ],
+    [
+      0,
+      3.9
+    ],
+    [
+      4,
+      3.9
+    ],
+    [
+      -4,
+      -3.9
+    ],
+    [
+      0,
+      -3.9
+    ],
+    [
+      4,
+      -3.9
+    ],
+    [
+      -6.9,
+      1.6
+    ],
+    [
+      -6.9,
+      -1.6
+    ],
+    [
+      6.9,
+      1.6
+    ],
+    [
+      6.9,
+      -1.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0104100000132032"
+  ],
+  "description": "Klein zaalkerkje (klok 1729) onder een zadeldak met schild op het oosten, topgevel met deur op het westen en daarop een vierkante dakruiter met kroonlijst en vierzijdige spits; rondboogvensters in de zuidgevel en één in de noordgevel, witte bakgoot; oorsprong in het midden van de BAG-contour, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 0.7,
+    "eaveNapM": 4.4,
+    "ridgeNapM": 8.15,
+    "turretCorniceNapM": 9.4,
+    "spireTopNapM": 12.1,
+    "hallM": [
+      12.1,
+      6.22
+    ],
+    "turretM": 1.65,
+    "bell": 1729
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Nijhuizum,_Nijhuizum_7_-_Nijh%C3%BAzumer_Tsjerke",
+    "https://commons.wikimedia.org/wiki/Category:Kerk,_Nijhuizum",
+    "https://www.openstreetmap.org/way/293111975",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0104100000132032",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-nijhuzumer-tsjerke-nijhuizum-1-1000.stl",
+    "de-nijhuzumer-tsjerke-nijhuizum-1-100.stl"
+  ]
+}
