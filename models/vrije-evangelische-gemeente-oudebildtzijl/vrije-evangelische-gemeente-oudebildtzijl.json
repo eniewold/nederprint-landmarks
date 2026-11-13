@@ -1,0 +1,100 @@
+{
+  "name": "Vrije Evangelische Gemeente Oudebildtzijl",
+  "file": "vrije-evangelische-gemeente-oudebildtzijl.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177083.11,
+    590755.7
+  ],
+  "xAxis": [
+    0.99961,
+    -0.027922
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      11.4,
+      -3.2
+    ],
+    [
+      11.4,
+      3.2
+    ],
+    [
+      6,
+      -5.9
+    ],
+    [
+      -1,
+      -5.9
+    ],
+    [
+      -8,
+      -5.9
+    ],
+    [
+      -16,
+      -6.8
+    ],
+    [
+      -21.9,
+      0
+    ],
+    [
+      -22,
+      9
+    ],
+    [
+      -16,
+      13.8
+    ],
+    [
+      -4,
+      8
+    ],
+    [
+      3,
+      5.9
+    ],
+    [
+      9,
+      5.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0063100000007159"
+  ],
+  "description": "Bakstenen zaalkerk zonder toren (1910/1918) onder een zadeldak van 44° met de topgevel naar de Van Albadaweg: opstaande gevelrand, penant op de top, hoeklisenen met schouderstukken, lisenen en luifel bij de ingang, hoog spitsboogvenster en twee paar spitsboogvensters; vijf rondboogvensters per langsgevel, een lagere westvleugel met schoorsteen en platte aanbouwen; oorsprong midden op de nok, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 0.95,
+    "ridgeNapM": 10.55,
+    "eaveNapM": 5.77,
+    "roofPitchDeg": 43.7,
+    "westWingRidgeNapM": 8.65,
+    "flatWingNapM": [
+      5.1,
+      4.83
+    ],
+    "chimneyNapM": 9.35,
+    "hallM": [
+      20.82,
+      10
+    ],
+    "built": 1910
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Oudebildtzijl,_van_Albadaweg_39_-_Vrije_Evangelische_Gemeente",
+    "https://reliwiki.nl/index.php/Bestand:Kerkoudebil5576.jpg",
+    "https://www.bondveg.nl/vrije-evangelische-gemeente-te-oude-bildtzijl/",
+    "https://www.openstreetmap.org/way/302679628",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0063100000007159",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "vrije-evangelische-gemeente-oudebildtzijl-1-1000.stl",
+    "vrije-evangelische-gemeente-oudebildtzijl-1-100.stl"
+  ]
+}
