@@ -1,0 +1,101 @@
+{
+  "name": "Galileakapel Leeuwarden",
+  "file": "galileakapel-leeuwarden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    182727.368,
+    579603.652
+  ],
+  "xAxis": [
+    0.10626,
+    0.99434
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.2,
+      -3
+    ],
+    [
+      -8.2,
+      0
+    ],
+    [
+      -8.2,
+      3
+    ],
+    [
+      8.2,
+      -3
+    ],
+    [
+      8.2,
+      0
+    ],
+    [
+      8.2,
+      3
+    ],
+    [
+      -5,
+      -5.9
+    ],
+    [
+      0,
+      -5.9
+    ],
+    [
+      5,
+      -5.9
+    ],
+    [
+      -5,
+      5.9
+    ],
+    [
+      0,
+      5.9
+    ],
+    [
+      5,
+      5.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0080100000340184"
+  ],
+  "description": "Vrijstaande kapel uit 1850 (Schipperskerkje, sinds 1987 De Christengemeenschap) onder een afgeknot schilddak met opgewipte goot op een gootlijst, rondboogvensters en -deur als nissen; X langs de lange as naar het noorden, Y naar het westen, oorsprong in het midden van de muren op maaiveld.",
+  "realWorld": {
+    "groundNapM": 1.4,
+    "eavesNapM": 6.95,
+    "flatRoofNapM": 9.4,
+    "sideRoofPitchDeg": 47,
+    "endRoofPitchDeg": 52,
+    "wallsM": [
+      14.82,
+      10.3
+    ],
+    "roofEdgeM": [
+      15.42,
+      10.9
+    ],
+    "builtYear": 1850
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Galileakapel_(Leeuwarden)",
+    "https://fy.wikipedia.org/wiki/Galil%C3%A9akapel_(Ljouwert)",
+    "https://reliwiki.nl/index.php?title=Leeuwarden,_Droevendal_9_-_Galileakapel",
+    "https://commons.wikimedia.org/wiki/File:Ljouwert,_Galileakapel.jpg",
+    "https://www.wikidata.org/wiki/Q31750977",
+    "https://www.openstreetmap.org/way/302420381",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0080100000340184",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "galileakapel-leeuwarden-1-1000.stl",
+    "galileakapel-leeuwarden-1-100.stl"
+  ]
+}
