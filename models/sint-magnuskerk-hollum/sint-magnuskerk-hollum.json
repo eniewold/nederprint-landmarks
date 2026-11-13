@@ -1,0 +1,45 @@
+{
+  "name": "Sint-Magnuskerk Hollum",
+  "file": "sint-magnuskerk-hollum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171873.021,
+    605528.106
+  ],
+  "xAxis": [
+    0.996149,
+    -0.087681
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0060100000128401"
+  ],
+  "description": "Laatgotische eenbeukige kerk met steunberen, vijfzijdig gesloten koor en zadeldaktoren; oorsprong midden in het schip, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 3.4,
+    "eaveNapM": 12.95,
+    "naveRidgeNapM": 20.62,
+    "towerEaveNapM": 27.2,
+    "towerRidgeNapM": 35.1,
+    "lengthM": 44.1,
+    "naveWidthM": 11.89,
+    "towerM": [
+      8.8,
+      7.8
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Magnuskerk_(Hollum)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/7685",
+    "https://commons.wikimedia.org/wiki/Category:Magnuskerk,_Hollum",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0060100000128401",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-magnuskerk-hollum-1-1000.stl",
+    "sint-magnuskerk-hollum-1-100.stl"
+  ]
+}
