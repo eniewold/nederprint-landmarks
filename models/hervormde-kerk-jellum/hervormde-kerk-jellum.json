@@ -1,0 +1,80 @@
+{
+  "name": "Hervormde kerk Jellum",
+  "file": "hervormde-kerk-jellum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    178839.967,
+    575174.613
+  ],
+  "xAxis": [
+    0.99856,
+    0.05373
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -11.5,
+      0
+    ],
+    [
+      -3,
+      5.5
+    ],
+    [
+      6,
+      5.5
+    ],
+    [
+      -3,
+      -5.5
+    ],
+    [
+      6,
+      -5.5
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      -5
+    ]
+  ],
+  "groundHeight": 46,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0140100000165220"
+  ],
+  "description": "Zaalkerk uit 1895 (nu Theaterkerk Mammemahuis) met vijfzijdige sluiting onder een schilddak, lisenen, gootlijst en rondboogvensters, en een westtoren met galmgaten, uurwerk en achtkante naaldspits; oorsprong midden tussen de langsmuren, x langs de nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 2.3,
+    "eaveNapM": 7.6,
+    "ridgeNapM": 11.66,
+    "roofPitchDeg": 47,
+    "towerCorniceNapM": 15.7,
+    "spireApexNapM": 25,
+    "widthM": 7.57,
+    "lengthM": 23.6,
+    "towerM": [
+      3.93,
+      4.33
+    ],
+    "built": 1895
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Jellum,_Hegedijk_15_-_Protestantse_Kerk_(1895_-_2022)",
+    "https://nl.wikipedia.org/wiki/Kerk_van_Jellum",
+    "https://commons.wikimedia.org/wiki/File:20190419_kerk_van_Jellum2.jpg",
+    "https://commons.wikimedia.org/wiki/File:20190419_kerk_van_Jellum3.jpg",
+    "https://commons.wikimedia.org/wiki/File:2022_Jellum,_tsjerke.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_-_Jellum_-_20120805_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0140100000165220",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-kerk-jellum-1-1000.stl",
+    "hervormde-kerk-jellum-1-100.stl"
+  ]
+}
