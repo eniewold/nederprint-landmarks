@@ -1,0 +1,50 @@
+{
+  "name": "Nicolaestsjerke Húns",
+  "file": "nicolaestsjerke-huns.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    173697.5,
+    574846
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0140100000167070"
+  ],
+  "description": "Gepleisterde eenbeukige terpkerk (13e eeuw) met vijfzijdig gesloten koor onder een veelhoekig schilddak en een houten geveltoren met ingesnoerde achtkante spits; oorsprong midden in het schip, x langs de nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 3,
+    "eaveSouthNapM": 8.82,
+    "eaveNorthNapM": 9.2,
+    "naveRidgeNapM": 14.63,
+    "roofSlope": [
+      1.267,
+      1.308
+    ],
+    "towerCorniceNapM": 15.8,
+    "spireWaistNapM": 17.2,
+    "spireTipNapM": 22,
+    "lengthM": 19.4,
+    "widthM": 8.8,
+    "towerM": [
+      3.45,
+      3.45
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Nicolaaskerk_(Huins)",
+    "https://commons.wikimedia.org/wiki/Category:Nicolaaskerk_(H%C3%BAns)",
+    "https://www.openstreetmap.org/way/522783201",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0140100000167070",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "nicolaestsjerke-huns-1-1000.stl",
+    "nicolaestsjerke-huns-1-100.stl"
+  ]
+}
