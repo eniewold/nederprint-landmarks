@@ -1,0 +1,46 @@
+{
+  "name": "Protestantse Kerk Idskenhuizen",
+  "file": "protestantse-kerk-idskenhuizen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177051.6,
+    549106.9
+  ],
+  "xAxis": [
+    0.17537,
+    0.9845
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0051100001233152"
+  ],
+  "description": "Zaalkerk (1889, verbouwd 1929) onder een steil zadeldak met topgevel en spitsboogvenster, laag ingangsportaal, dakruiter met achtkante spits en een platte zaalaanbouw achter; X langs de nok van de voorgevel (zuid) naar achteren (noord).",
+  "realWorld": {
+    "groundNapM": 0.72,
+    "ridgeNapM": 10.33,
+    "eavesNapM": 6.15,
+    "roofPitchDeg": 43,
+    "turretTopNapM": 12.3,
+    "spireTopNapM": 18.2,
+    "naveM": [
+      20.95,
+      9.1
+    ],
+    "hallRoofNapM": 4.5
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Idskenhuizen,_Bramerstraat_12_-_Protestantse_Kerk",
+    "https://commons.wikimedia.org/wiki/File:2024_Jiskenhuzen,_PKN-tsjerke_%C3%BAt_1889_(earder_de_grifformearde_tsjerke).jpg",
+    "https://commons.wikimedia.org/wiki/File:Idskenhuizen_-_hervormde_kerk.JPG",
+    "https://www.openstreetmap.org/way/286934736",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0051100001233152",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "protestantse-kerk-idskenhuizen-1-1000.stl",
+    "protestantse-kerk-idskenhuizen-1-100.stl"
+  ]
+}
