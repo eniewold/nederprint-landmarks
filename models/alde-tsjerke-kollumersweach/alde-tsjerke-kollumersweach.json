@@ -1,0 +1,103 @@
+{
+  "name": "Alde tsjerke Kollumersweach",
+  "file": "alde-tsjerke-kollumersweach.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    200803.883,
+    586398.791
+  ],
+  "xAxis": [
+    0.999405,
+    -0.034494
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -10,
+      -4.99
+    ],
+    [
+      -10,
+      5.13
+    ],
+    [
+      -4,
+      -4.92
+    ],
+    [
+      -4,
+      5.01
+    ],
+    [
+      -0.5,
+      -4.88
+    ],
+    [
+      -0.5,
+      4.94
+    ],
+    [
+      6,
+      -4.8
+    ],
+    [
+      6,
+      4.81
+    ],
+    [
+      10,
+      -4.75
+    ],
+    [
+      10,
+      4.73
+    ],
+    [
+      14,
+      0
+    ],
+    [
+      -16.23,
+      0.10000000000000009
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0079100000358315"
+  ],
+  "description": "Eenbeukige middeleeuwse zaalkerk met driezijdig gesloten koor onder schilden, steunberen en een ongelede westtoren met zadeldak; oorsprong midden in het schip, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 3.5,
+    "eaveNapM": [
+      9.07,
+      9.59
+    ],
+    "naveRidgeNapM": 14.25,
+    "towerEaveNapM": 17.75,
+    "towerRidgeNapM": 21.35,
+    "towerTopNapM": 22,
+    "lengthM": 28.68,
+    "naveWidthM": [
+      8.55,
+      7.86
+    ],
+    "towerM": [
+      4.43,
+      4.74
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Hervormde_kerk_(Kollumerzwaag)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/23747",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk,_Kollumersweach",
+    "https://www.openstreetmap.org/way/49052929",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0079100000358315",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "alde-tsjerke-kollumersweach-1-1000.stl",
+    "alde-tsjerke-kollumersweach-1-100.stl"
+  ]
+}
