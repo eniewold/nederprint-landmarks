@@ -1,0 +1,88 @@
+{
+  "name": "Koepelkerk Leeuwarden",
+  "file": "koepelkerk-leeuwarden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    183210.766,
+    579411.605
+  ],
+  "xAxis": [
+    0.99985,
+    0.01745
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -4.2,
+      18.4
+    ],
+    [
+      4.2,
+      18.4
+    ],
+    [
+      0,
+      21.4
+    ],
+    [
+      -12.2,
+      13.3
+    ],
+    [
+      12.2,
+      13.3
+    ],
+    [
+      -14.1,
+      4.6
+    ],
+    [
+      14.1,
+      4.6
+    ],
+    [
+      -15.4,
+      -3
+    ],
+    [
+      -16,
+      -11.4
+    ],
+    [
+      3.4,
+      -18
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0080100000358215"
+  ],
+  "description": "Vijfzijdige centraalbouw uit 1923 (Tj. Kuipers) met tienzijdige tamboer en koperen koepel, twee transepten en een kort schip met topgevels en roosvensters, trappenhuizen met halfrond eind, tochtportaal en lage achterbouw met kosterswoning; X naar het oosten, Y naar de voorgevel (noorden), oorsprong in het hart van de koepel op maaiveld.",
+  "realWorld": {
+    "groundNapM": 0.88,
+    "ridgeNapM": 15.05,
+    "pentagonCornersNapM": 14.75,
+    "drumTopNapM": 18,
+    "domeTopNapM": 23.75,
+    "domeSphereRadiusM": 8.47,
+    "pentagonApothemM": 8.15,
+    "transeptGableWidthM": 11.84,
+    "naveWidthM": 10.2,
+    "builtYear": 1923
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Koepelkerk_(Leeuwarden)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/520002",
+    "https://commons.wikimedia.org/wiki/Category:Koepelkerk_(Leeuwarden)",
+    "https://www.wikidata.org/wiki/Q2690846",
+    "https://www.openstreetmap.org/way/302421291",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0080100000358215",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "koepelkerk-leeuwarden-1-1000.stl",
+    "koepelkerk-leeuwarden-1-100.stl"
+  ]
+}
