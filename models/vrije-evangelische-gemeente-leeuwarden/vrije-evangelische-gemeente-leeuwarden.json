@@ -1,0 +1,93 @@
+{
+  "name": "Vrije Evangelische kerk Leeuwarden",
+  "file": "vrije-evangelische-gemeente-leeuwarden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    182872,
+    579606
+  ],
+  "xAxis": [
+    0.99939,
+    -0.0349
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -9,
+      -8.6
+    ],
+    [
+      -5,
+      -8.6
+    ],
+    [
+      -1,
+      -8.6
+    ],
+    [
+      3,
+      -8.6
+    ],
+    [
+      7,
+      -8.6
+    ],
+    [
+      10,
+      -8.6
+    ],
+    [
+      -9.8,
+      10.5
+    ],
+    [
+      -9.8,
+      12
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      9,
+      10.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0080100000367480"
+  ],
+  "description": "Zaalkerk uit 1915 (Hero Feddema, uitgebreid 1933) met topgevel naar het Molenpad, zadeldak met halfschild en een dwarse oostvleugel met overstekende goot, kilgoten, hoekpijlers, dakkapellen en lage aanbouwen; X langs de straatgevel naar het oosten, Y naar het noorden, oorsprong op maaiveld.",
+  "realWorld": {
+    "groundNapM": 0.8,
+    "hallRidgeNapM": 12.7,
+    "wingRidgeNapM": 12.65,
+    "gablePeakNapM": 13.15,
+    "hallEavesNapM": 6.75,
+    "wingEavesNapM": 7.15,
+    "hallRoofPitchDeg": 41,
+    "wingRoofPitchDeg": 35,
+    "builtYear": 1915,
+    "extendedYear": 1933
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Vrije_Evangelische_kerk_(Leeuwarden)",
+    "https://fy.wikipedia.org/wiki/Frije_Evangelyske_Tsjerke_(Ljouwert)",
+    "https://commons.wikimedia.org/wiki/File:Ljouwert,_tsjerke_fan_de_Frije_Evangelyske_Gemeente.jpg",
+    "https://commons.wikimedia.org/wiki/File:Ljouwert,_tsjerke_fan_de_Frije_Evangelyske_Gem._oan_it_M%C3%BBnepaad-Noardvliet.jpg",
+    "https://www.wikidata.org/wiki/Q31751017",
+    "https://www.openstreetmap.org/way/302420818",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0080100000367480",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "vrije-evangelische-gemeente-leeuwarden-1-1000.stl",
+    "vrije-evangelische-gemeente-leeuwarden-1-100.stl"
+  ]
+}
