@@ -1,0 +1,44 @@
+{
+  "name": "Noord-Jeruëlkerk Houtigehage",
+  "file": "noord-jeruelkerk-houtigehage.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    205131.2,
+    574160.9
+  ],
+  "xAxis": [
+    0.61291,
+    -0.79016
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0090100000610213"
+  ],
+  "description": "Zaalkerk (1938) zonder toren onder een steil zadeldak met drie dakkapellen per zijde, ingangsportaal en dakruiter met spits; X langs de nok van de voorgevel (noordwest) naar achteren (zuidoost).",
+  "realWorld": {
+    "groundNapM": 4.9,
+    "ridgeNapM": 14.58,
+    "eavesNapM": 8.25,
+    "roofPitchDeg": 55,
+    "turretTopNapM": 15.5,
+    "spireTopNapM": 16.9,
+    "planM": [
+      17.77,
+      8.74
+    ]
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Houtigehage,_Ds._Visscherwei_71_-_Noord-Jeru%C3%ABl",
+    "https://commons.wikimedia.org/wiki/File:Kerk_Noord_Jeru%C3%ABl,_Houtigehage.JPG",
+    "https://www.openstreetmap.org/way/291371607",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0090100000610213",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "noord-jeruelkerk-houtigehage-1-1000.stl",
+    "noord-jeruelkerk-houtigehage-1-100.stl"
+  ]
+}
