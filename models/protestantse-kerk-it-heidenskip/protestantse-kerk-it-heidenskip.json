@@ -1,0 +1,50 @@
+{
+  "name": "Protestantse Kerk It Heidenskip",
+  "file": "protestantse-kerk-it-heidenskip.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    162663,
+    551384
+  ],
+  "xAxis": [
+    0.76323,
+    0.64612
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0104100000129921"
+  ],
+  "description": "Rechtgesloten zaalkerk (1886) met dwarsarm, geveltoren met uurwerk en ingesnoerde spits op de noordoostgevel en een driezijdig gesloten consistorie onder een schilddak met klokkenstoel; X langs de nok van de consistorie (zuidwest) naar de torengevel (noordoost).",
+  "realWorld": {
+    "groundNapM": -0.65,
+    "ridgeNapM": 6.13,
+    "eavesNapM": 3.85,
+    "roofPitchDeg": 34.5,
+    "transeptPitchDeg": 39.5,
+    "clockStageTopNapM": 7.8,
+    "spireTopNapM": 9.85,
+    "lanternTopNapM": 7.75,
+    "naveM": [
+      21.1,
+      6.63
+    ],
+    "transeptM": [
+      5.53,
+      5.7
+    ]
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/It_Heidenskip,_Branburren_18_-_Protestantse_Kerk",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk,_It_Heidenskip",
+    "https://www.openstreetmap.org/way/293110485",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0104100000129921",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "protestantse-kerk-it-heidenskip-1-1000.stl",
+    "protestantse-kerk-it-heidenskip-1-100.stl"
+  ]
+}
