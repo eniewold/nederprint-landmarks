@@ -1,0 +1,105 @@
+{
+  "name": "Lambertuskerk Menaam",
+  "file": "lambertuskerk-menaam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    173332.38,
+    581094.39
+  ],
+  "xAxis": [
+    0.99635,
+    0.08542
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -15,
+      -6
+    ],
+    [
+      0,
+      -6
+    ],
+    [
+      15,
+      -6
+    ],
+    [
+      -15,
+      6
+    ],
+    [
+      -6,
+      6
+    ],
+    [
+      5,
+      16.8
+    ],
+    [
+      16,
+      16.8
+    ],
+    [
+      20,
+      10
+    ],
+    [
+      25.2,
+      0
+    ],
+    [
+      -23.2,
+      0
+    ],
+    [
+      0.2,
+      12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0083100000003936"
+  ],
+  "description": "Zaalkerk met vijfzijdig gesloten koor onder één steil zadeldak met schilden, toren van drie geledingen met omloop en achtzijdige ingesnoerde spits, en noordvleugel onder een afgeknot schilddak; vensters en velden als nissen; X langs de as naar het koor, Y naar het noorden, oorsprong op de nokas halverwege het schip op maaiveld.",
+  "realWorld": {
+    "groundNapM": 4.3,
+    "ridgeNapM": 21.65,
+    "eavesNapM": 13.08,
+    "roofPitchDeg": 58.7,
+    "towerGalleryNapM": 31.1,
+    "spireTopNapM": 47.6,
+    "ahnTopNapM": 48.6,
+    "towerM": 6.2,
+    "naveM": [
+      38.85,
+      10.4
+    ],
+    "wingEavesNapM": 11,
+    "wingTopNapM": 13.25,
+    "builtYear": {
+      "choir": 1855,
+      "tower": 1866,
+      "nave": 1874
+    }
+  },
+  "sources": [
+    "https://dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0109.php",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk,_Menaam",
+    "https://commons.wikimedia.org/wiki/File:2023_Lambertustsjerke_(Menaam).jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_-_Menaldum_-_20152991_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lambertustsjerke,_Menaam.jpg",
+    "https://commons.wikimedia.org/wiki/File:Menaam,_de_Menamer_toer.jpg",
+    "https://commons.wikimedia.org/wiki/File:Toren,_aanzicht_-_Menaldum_-_20152992_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Consistoriekamer_-_Menaldum_-_20152993_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/302104239",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0083100000003936",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "lambertuskerk-menaam-1-1000.stl",
+    "lambertuskerk-menaam-1-100.stl"
+  ]
+}
