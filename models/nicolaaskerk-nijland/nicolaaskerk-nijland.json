@@ -1,0 +1,102 @@
+{
+  "name": "Nicolaaskerk Nijland",
+  "file": "nicolaaskerk-nijland.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    167742.742,
+    562742.802
+  ],
+  "xAxis": [
+    0.999159,
+    0.041004
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -22.1,
+      0.21
+    ],
+    [
+      -17.7,
+      -4.64
+    ],
+    [
+      -17.7,
+      4.46
+    ],
+    [
+      -12.7,
+      -6.74
+    ],
+    [
+      -3.6,
+      -6.74
+    ],
+    [
+      5,
+      -6.74
+    ],
+    [
+      13.5,
+      -6.74
+    ],
+    [
+      -12.7,
+      6.86
+    ],
+    [
+      -3.6,
+      6.86
+    ],
+    [
+      5,
+      6.86
+    ],
+    [
+      13.5,
+      6.86
+    ],
+    [
+      21.9,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0683100000290062"
+  ],
+  "description": "Laatgotische dorpskerk met vijfzijdig gesloten koor onder één steil dak (58°), steunberen, spitsboogvensters en deuren als nissen, aanbouw in de zuidwesthoek en westtoren met kroonlijst, galmgaten en ingesnoerde naaldspits; oorsprong midden in het schip onder de nok, X-as langs de zuidgevel van west naar oost.",
+  "realWorld": {
+    "groundNapM": 1.85,
+    "eaveNapM": 10.5,
+    "ridgeNapM": 20.2,
+    "roofPitchDeg": 58,
+    "towerWallTopNapM": 26.2,
+    "towerCorniceNapM": 26.8,
+    "spireTopNapM": 46.5,
+    "dsmMaxNapM": 47.5,
+    "naveM": [
+      31.5,
+      12.12
+    ],
+    "churchLengthM": 36.85,
+    "towerM": [
+      6,
+      6.4
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Nijland,_Tsjerkegreft_2_-_Nicolaaskerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39796",
+    "https://commons.wikimedia.org/w/index.php?search=Nijland+RCE",
+    "https://www.openstreetmap.org/way/293032738",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0683100000290062",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "nicolaaskerk-nijland-1-1000.stl",
+    "nicolaaskerk-nijland-1-100.stl"
+  ]
+}
