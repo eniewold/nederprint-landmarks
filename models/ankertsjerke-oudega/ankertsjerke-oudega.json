@@ -1,0 +1,101 @@
+{
+  "name": "Ankertsjerke Oudega",
+  "file": "ankertsjerke-oudega.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    165909.58,
+    556172.78
+  ],
+  "xAxis": [
+    0.98556,
+    -0.16935
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12,
+      -5.15
+    ],
+    [
+      -6,
+      -5.15
+    ],
+    [
+      0,
+      -5.15
+    ],
+    [
+      6,
+      -5.15
+    ],
+    [
+      -12,
+      5.15
+    ],
+    [
+      -6,
+      5.15
+    ],
+    [
+      0,
+      5.15
+    ],
+    [
+      6,
+      5.15
+    ],
+    [
+      -14.5,
+      -3
+    ],
+    [
+      -14.5,
+      3
+    ],
+    [
+      14.25,
+      -1
+    ],
+    [
+      14.25,
+      1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0683100000290095"
+  ],
+  "description": "Ankertsjerke van Oudega (Súdwest-Fryslân): zaalkerk uit 1755 met rondboogvensters, driezijdige oostsluiting met schilddak en een westgevel met hoek- en torenpilasters waarop de houten geveltoren uit 1868 met leien naald staat; X langs de as naar het oosten, Y naar het noorden, oorsprong op de nokas 13 m achter de westgevel op het maaiveld.",
+  "realWorld": {
+    "groundNapM": 0.95,
+    "eavesNapM": 6.08,
+    "ridgeNapM": 12.2,
+    "roofPitchDeg": 54.3,
+    "churchM": [
+      26.95,
+      8.8
+    ],
+    "towerM": [
+      3.2,
+      3.2
+    ],
+    "towerCorniceNapM": 16.1,
+    "spireTopNapM": 22,
+    "ahnTopNapM": 22.8,
+    "rijksmonument": 39811
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Ankertsjerke",
+    "https://www.reliwiki.nl/index.php/Oudega,_Pastorijstrjitte_23_-_Ankerkerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39811",
+    "https://www.openstreetmap.org/way/293323001",
+    "https://www.wikidata.org/wiki/Q2292833",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0683100000290095",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "ankertsjerke-oudega-1-1000.stl",
+    "ankertsjerke-oudega-1-100.stl"
+  ]
+}
