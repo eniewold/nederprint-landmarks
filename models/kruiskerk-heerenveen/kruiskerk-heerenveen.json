@@ -1,0 +1,48 @@
+{
+  "name": "Kruiskerk Heerenveen",
+  "file": "kruiskerk-heerenveen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    191237.5,
+    552239.2
+  ],
+  "xAxis": [
+    0.79112,
+    0.61165
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0074100000350059"
+  ],
+  "description": "Oorsprong in de kruising van de nokken, X naar de achtergevel (noordoost); T-vormige betonkerk uit 1921 zonder toren met zadeldaken en topgevels, plus de verbindingsbouw en zorgvleugel van 2021 in hetzelfde BAG-pand.",
+  "realWorld": {
+    "groundNapM": 0.4,
+    "ridgeNapM": 15.82,
+    "gableTopNapM": 16.17,
+    "naveEaveNapM": 9.52,
+    "cornerBlocksNapM": 7.6,
+    "annexRidgeNapM": 6.27,
+    "linkRoofNapM": 5.2,
+    "wingRoofNapM": 10.12,
+    "wingRimNapM": 7.12,
+    "naveLengthM": 25.4,
+    "armLengthM": 20.2,
+    "armWidthM": 12.3,
+    "built": 1921,
+    "architect": "A. Nauta en C. Draaisma"
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php?title=Heerenveen,_Burgemeester_Falkenaweg_12_-_Kruiskerk_(1921_-_2012)",
+    "https://nl.wikipedia.org/wiki/Kruiskerk_(Heerenveen)",
+    "https://commons.wikimedia.org/wiki/Category:Kruiskerk,_Heerenveen",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0074100000350059",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kruiskerk-heerenveen-1-1000.stl",
+    "kruiskerk-heerenveen-1-100.stl"
+  ]
+}
