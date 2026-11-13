@@ -1,0 +1,96 @@
+{
+  "name": "Maartenskerk Kollum",
+  "file": "maartenskerk-kollum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    205822.123,
+    588444.452
+  ],
+  "xAxis": [
+    0.964095,
+    0.265556
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -14,
+      -7.3
+    ],
+    [
+      -14,
+      12.1
+    ],
+    [
+      -6,
+      -7.3
+    ],
+    [
+      -6,
+      12.1
+    ],
+    [
+      2,
+      -7.3
+    ],
+    [
+      2,
+      12.1
+    ],
+    [
+      10,
+      -7.3
+    ],
+    [
+      10,
+      12.1
+    ],
+    [
+      18,
+      -7.3
+    ],
+    [
+      18,
+      12.1
+    ],
+    [
+      -25.25,
+      -1.5499999999999998
+    ],
+    [
+      -25.25,
+      2.45
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0079100000357791"
+  ],
+  "description": "Gotische kerk met schip en vijfzijdig gesloten koor onder één zadeldak, noordbeuk onder een lessenaarsdak, getrapte steunberen, consistoriekamer en westtoren met naaldspits; oorsprong midden op de nok, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 3,
+    "eaveNapM": 13.75,
+    "ridgeNapM": 21.14,
+    "aisleEaveNapM": 10.25,
+    "towerEaveNapM": 25.2,
+    "spireTopNapM": 49.3,
+    "lengthM": 46.35,
+    "widthM": 14.6,
+    "towerM": [
+      7.2,
+      7
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Maartenskerk_(Kollum)",
+    "https://commons.wikimedia.org/wiki/Category:Maartenskerk_(Kollum)",
+    "https://www.openstreetmap.org/way/45351105",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0079100000357791",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "maartenskerk-kollum-1-1000.stl",
+    "maartenskerk-kollum-1-100.stl"
+  ]
+}
