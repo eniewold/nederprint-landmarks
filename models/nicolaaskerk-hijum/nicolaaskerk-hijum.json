@@ -1,0 +1,44 @@
+{
+  "name": "Nicolaaskerk Hijum",
+  "file": "nicolaaskerk-hijum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    180352.7,
+    589549.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0081100000003623"
+  ],
+  "description": "Romaanse zaalkerk op een terprest met ingebouwde zadeldaktoren (westwerk) en vijfzijdig gesloten koor.",
+  "realWorld": {
+    "groundNapM": 4.55,
+    "eaveNapM": 9.4,
+    "naveRidgeNapM": 15.1,
+    "towerEaveNapM": 17.8,
+    "towerRidgeNapM": 21,
+    "lengthM": 22.97,
+    "widthM": 7.44,
+    "towerM": [
+      3.1,
+      3.1
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Nicolaaskerk_(Hijum)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/24531",
+    "https://commons.wikimedia.org/wiki/Category:Nicolaaskerk_(Hijum)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0081100000003623",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "nicolaaskerk-hijum-1-1000.stl",
+    "nicolaaskerk-hijum-1-100.stl"
+  ]
+}
