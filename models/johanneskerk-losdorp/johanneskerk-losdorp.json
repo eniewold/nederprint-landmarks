@@ -1,0 +1,111 @@
+{
+  "name": "Johanneskerk Losdorp",
+  "file": "johanneskerk-losdorp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    251163.15,
+    599963.47
+  ],
+  "xAxis": [
+    0.990564,
+    0.137051
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -7,
+      -5.6
+    ],
+    [
+      -1.5,
+      -5.6
+    ],
+    [
+      3.5,
+      -5.6
+    ],
+    [
+      8.5,
+      -5.6
+    ],
+    [
+      -7,
+      5.6
+    ],
+    [
+      -1.5,
+      5.6
+    ],
+    [
+      3.5,
+      5.6
+    ],
+    [
+      8.5,
+      5.6
+    ],
+    [
+      10.6,
+      -3
+    ],
+    [
+      10.6,
+      0
+    ],
+    [
+      10.6,
+      3
+    ],
+    [
+      -10.2,
+      3.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0010100000017065"
+  ],
+  "description": "Zaalkerk van drie traveeën met lisenen en een zadeldak tussen sluitgevels (herbouwd 1775-1776), westelijk de toren van 1662 (verhoogd 1848) met ingezwenkt tentdak, witte lantaarn en naaldspits, een tussenlid met zadeldak en een houten achtkante consistorie; oorsprong midden in het schip, +X langs de langsgevels naar het oosten, +Y noord.",
+  "realWorld": {
+    "groundNapM": 3.4,
+    "naveRidgeNapM": 16.3,
+    "naveEavesNapM": [
+      10.02,
+      10.17
+    ],
+    "naveSizeM": [
+      19.3,
+      9.04
+    ],
+    "roofPitchDeg": [
+      53,
+      55
+    ],
+    "towerCorniceNapM": 16.75,
+    "lanternTopNapM": 22.05,
+    "spireTopNapM": 24.6,
+    "towerSizeM": [
+      4.3,
+      4.3
+    ],
+    "consistoryApexNapM": 9.5,
+    "builtYear": 1776,
+    "towerYear": 1662,
+    "towerRaisedYear": 1848
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Losdorp",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9480",
+    "https://www.groningerkerken.nl/downloads/sogk_folder_kerk_losdorp_v3.pdf",
+    "https://www.groningerkerken.nl/downloads/losdorp_kerkbeschrijving_2021_herz_versie.pdf",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Losdorp",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0010100000017065",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "johanneskerk-losdorp-1-1000.stl",
+    "johanneskerk-losdorp-1-100.stl"
+  ]
+}
