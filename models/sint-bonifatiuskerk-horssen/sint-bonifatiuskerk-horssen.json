@@ -1,0 +1,112 @@
+{
+  "name": "Sint-Bonifatiuskerk Horssen",
+  "file": "sint-bonifatiuskerk-horssen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170307.5,
+    429939.4
+  ],
+  "xAxis": [
+    0.99847,
+    -0.0553
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -3,
+      -6.5
+    ],
+    [
+      3,
+      -6.5
+    ],
+    [
+      9.5,
+      -6
+    ],
+    [
+      13,
+      -6
+    ],
+    [
+      20.1,
+      -0.5
+    ],
+    [
+      13,
+      5
+    ],
+    [
+      9.5,
+      5
+    ],
+    [
+      3,
+      5.6
+    ],
+    [
+      -3,
+      5.6
+    ],
+    [
+      -9,
+      6.9
+    ],
+    [
+      -14.5,
+      -2
+    ],
+    [
+      -14.5,
+      1.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0225100000000501"
+  ],
+  "description": "Sint-Bonifatiuskerk (voormalige RK-kerk, rijksmonument 22635) aan het Kerkpad in Horssen: laatgotisch, hoger koor met vijfachtste sluiting, spitsboogvensters als nissen en steunberen, lager schip met rondboogvensters onder een zadeldak met een klein schild naast de toren, en een westtoren van twee geledingen met galmgaten en een achtkante, ingesnoerde naaldspits; lage aanbouw met lessenaarsdak tegen de noordkant van de toren; oorsprong midden in het schip, x-as langs de nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 8.6,
+    "baseNapM": 8.2,
+    "naveRidgeNapM": 22.94,
+    "naveEavesNapM": 15.05,
+    "choirRidgeNapM": 25,
+    "choirEavesNapM": 18.33,
+    "towerWallTopNapM": 28.2,
+    "towerLedgeNapM": 20.6,
+    "spireTopNapM": 44.3,
+    "naveM": [
+      13.6,
+      10.6
+    ],
+    "choirM": [
+      12.5,
+      8.7
+    ],
+    "towerM": [
+      6.9,
+      7.6
+    ],
+    "naveRoofDeg": 56,
+    "choirRoofDeg": 57
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22635",
+    "https://dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0118.php",
+    "https://www.openstreetmap.org/way/293766596",
+    "https://commons.wikimedia.org/wiki/File:Horssen_(Druten)_Rijksmonument_22635_voorm._RK-kerk_Kerkpad_2.JPG",
+    "https://commons.wikimedia.org/wiki/File:Horssen,_de_voormalige_Rooms_Katholieke_kerk_RM22635_IMG_4049_2018-06-06_11.49.jpg",
+    "https://commons.wikimedia.org/wiki/File:Horssen,_kerk_RK_foto4_2011-01-16_15.04.jpg",
+    "https://commons.wikimedia.org/wiki/File:Voormalige_R.K.Kerk,_tekening_plattegrond,_dec-1979,_A.W._-_Horssen_-_20117316_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0225100000000501",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-bonifatiuskerk-horssen-1-1000.stl",
+    "sint-bonifatiuskerk-horssen-1-100.stl"
+  ]
+}
