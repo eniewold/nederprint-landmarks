@@ -1,0 +1,113 @@
+{
+  "name": "Martinuskerk Rijswijk (GLD)",
+  "file": "martinuskerk-rijswijk-gld.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    152847.08,
+    441112.26
+  ],
+  "xAxis": [
+    0.99189,
+    0.12706
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.4,
+      8.9
+    ],
+    [
+      -4.2,
+      8.9
+    ],
+    [
+      -0.28,
+      8.9
+    ],
+    [
+      3.85,
+      8.9
+    ],
+    [
+      -8.1,
+      -8.95
+    ],
+    [
+      -3.87,
+      -8.95
+    ],
+    [
+      0.12,
+      -8.95
+    ],
+    [
+      3.65,
+      -8.95
+    ],
+    [
+      8.1,
+      -10.88
+    ],
+    [
+      17.15,
+      0.13
+    ],
+    [
+      11.3,
+      5.3
+    ],
+    [
+      -11.2,
+      -5.25
+    ],
+    [
+      -11.2,
+      5.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0214100000013222"
+  ],
+  "description": "Martinuskerk (hervormde kerk) aan de Kerkstraat in Rijswijk (Buren), een Gelders-Nederrijns gotische pseudobasiliek: schip met zijbeuken onder één zadeldak met steunberen en spitsboogvensters, een hoger koor met driezijdige sluiting en schilden, een dwarsarm met topgevel aan de zuidkant, en een gepleisterde westtoren met kroonlijst, wijzerplaatkapelletjes, hoekpinakels en een achtkante naaldspits op een vierkante voet; vensters en deuren als blinde nissen; oorsprong op de nok van het schip bij u = 16, x-as langs de zijgevels (7,3 graden), +y naar het noorden.",
+  "realWorld": {
+    "groundNapM": 5.25,
+    "baseNapM": 4.95,
+    "naveRidgeNapM": 21.6,
+    "naveEavesNapM": 11.68,
+    "naveRoofSlopeDeg": 50.8,
+    "choirRidgeNapM": 22.3,
+    "choirEavesNapM": 16.09,
+    "choirRoofSlopeDeg": 54.8,
+    "transeptRidgeNapM": 15.65,
+    "towerCorniceNapM": 24.75,
+    "spireOctagonBaseNapM": 26.75,
+    "spireTopNapM": 36.6,
+    "naveAndAislesM": [
+      16.4,
+      16.25
+    ],
+    "choirM": [
+      10.55,
+      8.75
+    ],
+    "towerSideM": 5,
+    "built": "toren 14e eeuw (onderbouw), kerk 16e eeuw, verbouwd 1860 en 1870, gerestaureerd 1991-1993"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Martinuskerk_(Rijswijk)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/28322",
+    "https://commons.wikimedia.org/wiki/Category:Martinuskerk_(Buren,_Gelderland)",
+    "https://www.wikidata.org/wiki/Q1976573",
+    "https://www.openstreetmap.org/way/276084757",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0214100000013222",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "martinuskerk-rijswijk-gld-1-1000.stl",
+    "martinuskerk-rijswijk-gld-1-100.stl"
+  ]
+}
