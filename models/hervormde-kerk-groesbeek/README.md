@@ -10,7 +10,7 @@ De Hervormde Kerk aan de Kerkstraat in Groesbeek (gemeente Berg en Dal) is nu de
 
 ## Oorsprong en oriëntatie
 
-De oorsprong ligt midden in het schip, op RD 192531,19, 421251,64, op NAP +33,15. Het maaiveld loopt af van west naar oost. Volgens het AHN ligt het op NAP +34,0 voor de toren en +33,85 langs het schip, en op +33,1 tot +33,2 achter de sluiting. Het model staat op het laagste punt. De vlakke voet ligt 0,3 m onder de oorsprong en zit aan de westkant tot 1,2 m in het maaiveld. De catalogus heeft dertien `groundSamplePoints` op 0,6 tot 1,0 m buiten de gevels, en `groundOffsetMetres` -0,3.
+De oorsprong ligt midden in het schip, op RD 192531,19, 421251,64, op NAP +33,15. Het maaiveld loopt af van west naar oost. Volgens het AHN ligt het op NAP +34,0 voor de toren en +33,85 langs het schip, en op +33,1 tot +33,2 achter de sluiting. Het model staat op het laagste punt. De vlakke voet ligt 0,3 m onder de oorsprong en zit aan de westkant tot 1,2 m in het maaiveld. De catalogus heeft dertien `groundSamplePoints` op 0,6 tot 1,0 m buiten de gevels, en `groundOffsetMetres` -0,15 (eerst -0,3; op de kaart stond de voet toen gemiddeld 0,98 m in het terrein).
 
 De X-as loopt langs de nokken naar het oosten: 4,97 graden in RD. Dat is gelijk aan de BAG-zuidgevel, en de nokken in het AHN en de 3D BAG lopen er evenwijdig aan. +Y wijst naar het noorden.
 

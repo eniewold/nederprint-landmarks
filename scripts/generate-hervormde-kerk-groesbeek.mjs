@@ -139,7 +139,7 @@ if(process.argv.includes('--components'))for(const c of solid.decompose())consol
 // rond de sluiting, langs het koor en de sacristie aan de noordkant, en buiten de noordaanbouw.
 const gp=[[-6.7,3],[-6.7,7],[1.98,-1.0],[9.88,-1.0],[18.0,-1.0],[25.2,-1.0],[29.6,.4],[31.4,RV],[29.6,9.4],[24.0,10.7],[-2.6,15],[6,18.2],[18.4,17.7]]
   .map(([u,v])=>[+(u-U0).toFixed(2),+(v-V0).toFixed(2)]);
-await writeLandmark({slug,base:B-G0,nodes:[['building:kerk',solid]],catalog:{name:'Hervormde Kerk Groesbeek',origin:O,xAxis:axis,groundOffsetMetres:-.3,
+await writeLandmark({slug,base:B-G0,nodes:[['building:kerk',solid]],catalog:{name:'Hervormde Kerk Groesbeek',origin:O,xAxis:axis,groundOffsetMetres:-.15,
   groundSamplePoints:gp,
   replacesBuildings:['NL.IMBAG.Pand.0241100000020320'],
   description:'Hervormde kerk in Groesbeek: het hoge 15e-eeuwse koor met driezijdige sluiting, steil leien dak met schilden, steunberen, plint, dakkapellen en spitsboogvensters als nissen; het lagere schip van 1953 met pannendak, steunberen en vier spitsboogvensters; de westtoren met galmgaten en een ingesnoerde achtkante naaldspits; aan de noordkant een platte aanbouw en een sacristie met schilddak en schoorsteen; oorsprong in het schip, x-as langs de nok naar het oosten.',
