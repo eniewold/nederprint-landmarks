@@ -1,0 +1,96 @@
+{
+  "name": "Hervormde kerk Visvliet",
+  "file": "hervormde-kerk-visvliet.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    212588.4,
+    586965.7
+  ],
+  "xAxis": [
+    0.996195,
+    0.087156
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -13.35,
+      -5.56
+    ],
+    [
+      -9.57,
+      -5.32
+    ],
+    [
+      -5.79,
+      -5.08
+    ],
+    [
+      1.82,
+      -4.98
+    ],
+    [
+      9.58,
+      -4.99
+    ],
+    [
+      10.49,
+      5.75
+    ],
+    [
+      4.72,
+      5.73
+    ],
+    [
+      -1.05,
+      5.72
+    ],
+    [
+      -7.07,
+      5.45
+    ],
+    [
+      -12.3,
+      5.05
+    ],
+    [
+      -15.88,
+      -0.43
+    ],
+    [
+      16.3,
+      0.59
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0056100000001881"
+  ],
+  "description": "Oorsprong in het midden van de BAG-contour, X langs de nok van het oostelijke deel (5,0 graden ten noorden van oost); gepleisterde laatgotische zaalkerk met een knik van 4 graden waar de verlenging aansluit, zadeldak met driezijdig koorschild en overstek, westelijke topgevel met borstwering en daarachter een leien dakruiter met voetdak en achtkante naaldspits, twee getrapte steunberen aan de zuidzijde, steunberen op de koorhoeken en vensters en deuren als blinde nissen.",
+  "realWorld": {
+    "groundNapM": 2.3,
+    "ridgeNapM": 13.95,
+    "eaveNapM": 7.66,
+    "roofPitchDeg": 54.1,
+    "choirPitchDeg": 59.7,
+    "turretBaseTopNapM": 16.3,
+    "spireBaseNapM": 16.75,
+    "spireApexNapM": 20.5,
+    "lengthM": 30.8,
+    "widthM": 9.1,
+    "kinkDeg": 4,
+    "turretBaseM": 2.1
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Visvliet",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Visvliet)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18799",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0056100000001881",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-kerk-visvliet-1-1000.stl",
+    "hervormde-kerk-visvliet-1-100.stl"
+  ]
+}
