@@ -1,0 +1,101 @@
+{
+  "name": "Kerk van Breede",
+  "file": "kerk-van-breede-warffum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    231505.742,
+    600507.152
+  ],
+  "xAxis": [
+    0.96349,
+    0.267743
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6,
+      -5
+    ],
+    [
+      -4,
+      -5
+    ],
+    [
+      0.3,
+      -5
+    ],
+    [
+      5.5,
+      -5
+    ],
+    [
+      7.2,
+      -5
+    ],
+    [
+      -6,
+      5
+    ],
+    [
+      -2,
+      5
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      -8.9,
+      -2
+    ],
+    [
+      -8.9,
+      2
+    ],
+    [
+      8.9,
+      -2
+    ],
+    [
+      8.9,
+      2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1651100000003784"
+  ],
+  "description": "Gepleisterde middeleeuwse zaalkerk met rechtgesloten koor onder één zadeldak, verhoogde topgevels met spitsboognissen, drie spitsboogvensters per langsgevel, twee schuine steunberen aan de zuidkant en een dakruiter met uurwerkvoet, achtkante klokkenkamer en ingesnoerde koepel op de westgevel; oorsprong in het midden van het pand, X-as langs de nok naar het oosten (de dakruiter staat naar -X, west).",
+  "realWorld": {
+    "groundNapM": 2.45,
+    "ridgeNapM": 14.3,
+    "eaveNapM": 7.74,
+    "gutterNapM": 8.3,
+    "roofSlopeDeg": 57,
+    "naveM": [
+      16.26,
+      8.52
+    ],
+    "dakruiterDomeNapM": 18.7,
+    "dakruiterTopNapM": 20.3,
+    "built": "1150..1400",
+    "rijksmonument": 38271
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Breede",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Breede",
+    "https://www.openstreetmap.org/way/278037343",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1651100000003784",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-van-breede-warffum-1-1000.stl",
+    "kerk-van-breede-warffum-1-100.stl"
+  ]
+}
