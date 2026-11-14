@@ -1,0 +1,108 @@
+{
+  "name": "Wierdekerk Sauwerd",
+  "file": "wierdekerk-pkn-sauwerd.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    231347.2,
+    590387.2
+  ],
+  "xAxis": [
+    0.999885,
+    0.015184
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -12.4,
+      -2.6
+    ],
+    [
+      -12.4,
+      2.7
+    ],
+    [
+      -8,
+      -4.8
+    ],
+    [
+      -6,
+      -4.8
+    ],
+    [
+      -8,
+      4.9
+    ],
+    [
+      -6,
+      4.9
+    ],
+    [
+      -4.8,
+      -6.5
+    ],
+    [
+      -4.8,
+      6.5
+    ],
+    [
+      -2,
+      9.1
+    ],
+    [
+      2,
+      9.1
+    ],
+    [
+      4.8,
+      5.5
+    ],
+    [
+      -2.5,
+      -9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0053100000001339"
+  ],
+  "description": "Neogotische kruisvormige kerk zonder toren uit 1898 met zadeldaken van 44 graden, schoorstenen op de topgevels, ingangsportaal en steunberen, plus de lage vleugel, tussenbouw en zaal van hetzelfde BAG-pand; oorsprong midden in het schip, +X naar het oosten, ingangsgevel naar -X (west).",
+  "realWorld": {
+    "groundNapM": 1.45,
+    "ridgeNapM": 11.45,
+    "eavesNapM": 7.6,
+    "roofPitchDeg": 44,
+    "naveSizeM": [
+      7.9,
+      16.51
+    ],
+    "westWingSizeM": [
+      6.65,
+      8.02
+    ],
+    "eastWingRidgeNapM": 10.45,
+    "chimneyTopNapM": 12.5,
+    "porchRidgeNapM": 5.78,
+    "lowWingRidgeNapM": 6.7,
+    "linkRoofNapM": 4.5,
+    "hallRidgeNapM": [
+      6.84,
+      6.72
+    ],
+    "builtYear": 1898,
+    "hallBuiltYear": 1988
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Sauwerd,_Kerkstraat_11_-_Protestantse_Kerk",
+    "https://commons.wikimedia.org/wiki/File:Sauwerd_-_gereformeerde_kerk.jpg",
+    "https://www.openstreetmap.org/way/206355335",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0053100000001339",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "wierdekerk-pkn-sauwerd-1-1000.stl",
+    "wierdekerk-pkn-sauwerd-1-100.stl"
+  ]
+}
