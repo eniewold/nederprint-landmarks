@@ -1,0 +1,103 @@
+{
+  "name": "Martinikerk Sneek",
+  "file": "martinikerk-sneek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    173195,
+    560584.5
+  ],
+  "xAxis": [
+    0.996637,
+    0.081939
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -14,
+      13.9
+    ],
+    [
+      4.5,
+      13.9
+    ],
+    [
+      -4.6,
+      19.7
+    ],
+    [
+      -25,
+      7.3
+    ],
+    [
+      -30.7,
+      1.6
+    ],
+    [
+      -25,
+      -7.5
+    ],
+    [
+      -14,
+      -13.9
+    ],
+    [
+      -1,
+      -13.9
+    ],
+    [
+      5.5,
+      -21.7
+    ],
+    [
+      18,
+      -24
+    ],
+    [
+      29.4,
+      4
+    ],
+    [
+      32.1,
+      0.6
+    ],
+    [
+      17,
+      7.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0091100000012083"
+  ],
+  "description": "Grote of Martinikerk op de terp: laatgotisch middenschip met lage zijbeuken onder lessenaarsdaken en één hoog schilddak van 56° met driezijdige west- en oostsluiting, hoeksteunberen, achtkante klokkenkoepel van 1771 op de nok, noorderportaal met fronton, west-, oost- en zuidportaal, consistoriekamer met trapgevel, traptoren, mansardpand, platte aanbouwen en de ovale aanbouw van 2023; oorsprong op de nok, X-as oost langs de nok (4,7° boven oost).",
+  "realWorld": {
+    "groundNapM": 2.6,
+    "ridgeNapM": 29.77,
+    "mainEaveNapM": 19.85,
+    "mainRoofPitchDeg": 56,
+    "aisleEaveNapM": 12.9,
+    "aislePitchDeg": 37,
+    "belfryCapTopNapM": 39.6,
+    "belfryFinialNapM": 41,
+    "lengthM": [
+      -29.2,
+      31.4
+    ],
+    "widthM": 26.4,
+    "built": 1498,
+    "belfry": 1771
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Martinikerk_(Sneek)",
+    "https://commons.wikimedia.org/wiki/Category:Martinikerk_(Sneek)",
+    "https://www.openstreetmap.org/way/285830618",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0091100000012083",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "martinikerk-sneek-1-1000.stl",
+    "martinikerk-sneek-1-100.stl"
+  ]
+}
