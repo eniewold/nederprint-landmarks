@@ -1,0 +1,94 @@
+{
+  "name": "Kerk van Harkstede",
+  "file": "kerk-van-harkstede.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    242329.06,
+    581492.34
+  ],
+  "xAxis": [
+    0.939693,
+    0.34202
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -7,
+      -5.3
+    ],
+    [
+      -2.9,
+      -5.3
+    ],
+    [
+      6.5,
+      -5.4
+    ],
+    [
+      1.75,
+      -10.8
+    ],
+    [
+      -2.2,
+      -8
+    ],
+    [
+      5.8,
+      -8
+    ],
+    [
+      11.6,
+      0
+    ],
+    [
+      -6.5,
+      5.3
+    ],
+    [
+      6.3,
+      5.3
+    ],
+    [
+      1.35,
+      10.6
+    ],
+    [
+      -11,
+      -4.2
+    ],
+    [
+      -11,
+      4.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0040100000011121"
+  ],
+  "description": "Oorsprong midden in het schip op de nok, X langs de nok naar het oosten (20 graden ten noorden van oost); zaalkerk uit 1692-1700 met driezijdige koorsluiting, steunberen, topgevel met lisenen en vazen, portaal en bordestrappen, noordaanbouw met dwarskap en de middeleeuwse zuidtoren met tentdak en achtkante lantaarn.",
+  "realWorld": {
+    "groundNapM": -1,
+    "naveEaveNapM": 11.1,
+    "naveRidgeNapM": 17.9,
+    "roofPitchDeg": 56,
+    "annexRidgeNapM": 15.99,
+    "towerEaveNapM": 13.1,
+    "lanternTopNapM": 22.8,
+    "naveLengthM": 20.2,
+    "naveWidthM": 9.14,
+    "terraceNapM": 0.3
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Harkstede",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/33807",
+    "https://commons.wikimedia.org/wiki/Category:Kerk_van_Harkstede",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0040100000011121",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "kerk-van-harkstede-1-1000.stl",
+    "kerk-van-harkstede-1-100.stl"
+  ]
+}
