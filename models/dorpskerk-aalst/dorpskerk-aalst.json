@@ -1,0 +1,125 @@
+{
+  "name": "Dorpskerk Aalst",
+  "file": "dorpskerk-aalst.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    136974.865,
+    421538.585
+  ],
+  "xAxis": [
+    0.97437,
+    0.22495
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8,
+      4.86
+    ],
+    [
+      -3,
+      4.86
+    ],
+    [
+      2,
+      4.86
+    ],
+    [
+      7,
+      4.86
+    ],
+    [
+      -8,
+      -4.86
+    ],
+    [
+      -4,
+      -4.86
+    ],
+    [
+      -0.5,
+      -4.86
+    ],
+    [
+      -15.7,
+      -1.2
+    ],
+    [
+      -15.7,
+      1.5
+    ],
+    [
+      -12.6,
+      3.6
+    ],
+    [
+      2,
+      -15.7
+    ],
+    [
+      8,
+      -15.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0297100000001352"
+  ],
+  "description": "Dorpskerk (Hervormde kerk, Maria en Sint-Antoniuskerk) in Aalst (Zaltbommel): eenbeukig schip onder zadeldak met goten op een kraag, driezijdig gesloten koor met schilden en steunberen, rondboogvensters als nissen; westtoren met galmgaten, tentdak en vier klokkenkapellen; consistorie onder een afgeknot schilddak met tussenlid; X langs de nok naar het koor (oostnoordoost), Y naar het noordnoordwesten, oorsprong op RD 136974,865, 421538,585 op de noklijn, z = 0 op NAP +3,45.",
+  "realWorld": {
+    "groundNapM": 3.45,
+    "groundSouthNapM": 3.9,
+    "ridgeNapM": 13.3,
+    "eavesNapM": 8.6,
+    "roofPitchDeg": 49.2,
+    "choirPitchDeg": 50.9,
+    "towerEavesNapM": 15.8,
+    "towerPeakNapM": 21.3,
+    "consistoryEavesNapM": [
+      6.74,
+      7.04,
+      7,
+      7.6
+    ],
+    "consistoryFlatNapM": 10.18,
+    "linkRidgeNapM": 8.15,
+    "naveM": [
+      22.3,
+      8.1
+    ],
+    "choirM": [
+      3.2,
+      8.1
+    ],
+    "towerM": [
+      4.6,
+      5.4
+    ],
+    "consistoryM": [
+      9.5,
+      8.3
+    ],
+    "built": "toren en noordmuur schip mogelijk 12e eeuw, koor 15e eeuw, zuidmuur 1922; consistorie nieuw",
+    "bagBouwjaar": 1900,
+    "rijksmonument": [
+      10070,
+      10071
+    ]
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Aalst,_Kerkstraat_1_-_Dorpskerk",
+    "https://nl.wikipedia.org/wiki/Hervormde_kerk_(Aalst)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/10070",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/10071",
+    "https://commons.wikimedia.org/wiki/Category:Maria_en_Sint_Antoniuskerk_(Aalst,_Zaltbommel)",
+    "https://www.openstreetmap.org/way/270731982",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0297100000001352",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "dorpskerk-aalst-1-1000.stl",
+    "dorpskerk-aalst-1-100.stl"
+  ]
+}
