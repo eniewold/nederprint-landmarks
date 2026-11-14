@@ -1,0 +1,111 @@
+{
+  "name": "Noorderkerk Apeldoorn",
+  "file": "noorderkerk-apeldoorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    193613.144,
+    470775.064
+  ],
+  "xAxis": [
+    0.93358,
+    0.35837
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -17.3,
+      0
+    ],
+    [
+      -15.4,
+      4.5
+    ],
+    [
+      -15.4,
+      -4.5
+    ],
+    [
+      -12.45,
+      11.3
+    ],
+    [
+      -8.3,
+      9.6
+    ],
+    [
+      7.1,
+      8
+    ],
+    [
+      0,
+      13.7
+    ],
+    [
+      0,
+      -13.7
+    ],
+    [
+      7.1,
+      -8
+    ],
+    [
+      -8.3,
+      -9.6
+    ],
+    [
+      -12.3,
+      -13.1
+    ],
+    [
+      8.5,
+      7.2
+    ],
+    [
+      8.5,
+      -7.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0200100000800820"
+  ],
+  "description": "Noorderkerk in Apeldoorn (1898, J.A. Wijn): neogotische kruiskerk op een Grieks kruis met kruisvormig leien zadeldak, recht gesloten west- en oostarm met topgevel, driezijdig gesloten dwarsarmen met topgeveltjes en steekkappen, dakkapellen, overhoekse steunberen, toren met vier topgevels en achtzijdige spits links van de westgevel, tweelaags uitbouw met achtzijdige spits rechts, lessenaarsdaken en een portaal met risaliet; X langs de nok van de westarm naar het oosten (oostnoordoost), Y naar het noordnoordwesten, oorsprong op het snijpunt van de nokken op RD 193613,144, 470775,064, z = 0 op NAP +17,85.",
+  "realWorld": {
+    "groundNapM": 17.85,
+    "ridgeNapM": 35.6,
+    "eavesNapM": 26.74,
+    "roofPitchDeg": 54.5,
+    "crossM": [
+      24.95,
+      25.7
+    ],
+    "armWidthM": [
+      12.8,
+      12.66
+    ],
+    "towerShaftTopNapM": 31.3,
+    "towerGableEavesNapM": 35.5,
+    "towerGablesNapM": 40.3,
+    "spireTopNapM": 49.9,
+    "annexSpireNapM": 27.6,
+    "porchRidgeNapM": 23.8,
+    "built": 1898,
+    "architect": "J.A. Wijn",
+    "monument": "rijksmonument 514547"
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php?curid=12265",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/514547",
+    "https://commons.wikimedia.org/wiki/Category:Noorderkerk_(Apeldoorn)",
+    "https://www.wikidata.org/wiki/Q17467162",
+    "https://www.openstreetmap.org/way/263002858",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0200100000800820",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "noorderkerk-apeldoorn-1-1000.stl",
+    "noorderkerk-apeldoorn-1-100.stl"
+  ]
+}
