@@ -1,0 +1,115 @@
+{
+  "name": "Damkerk Hoogezand",
+  "file": "damkerk-hoogezand.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    246582.4,
+    576049.2
+  ],
+  "xAxis": [
+    0.998719,
+    0.050593
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8,
+      -8.9
+    ],
+    [
+      0,
+      -8.9
+    ],
+    [
+      5,
+      -8.6
+    ],
+    [
+      -14.7,
+      0
+    ],
+    [
+      -11.8,
+      -5.5
+    ],
+    [
+      -11.8,
+      5.5
+    ],
+    [
+      -8,
+      9
+    ],
+    [
+      -1,
+      9
+    ],
+    [
+      3.7,
+      11
+    ],
+    [
+      3.7,
+      19.5
+    ],
+    [
+      10,
+      23.1
+    ],
+    [
+      11,
+      -15.9
+    ],
+    [
+      19,
+      0
+    ],
+    [
+      19,
+      4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0018100000010787"
+  ],
+  "description": "Zaalkerk uit 1669 onder een hoog schilddak met steunberen, een hogere westbouw met zadeldak, de aangebouwde pastorie met Vlaamse topgevel en een lage oostvleugel; oorsprong in het midden van de zaal onder de nok, +X langs de lange gevels (oost), noordgevel met de ingangen naar +Y.",
+  "realWorld": {
+    "groundNapM": 2.35,
+    "hallRidgeNapM": 16.55,
+    "hallEavesNapM": [
+      8.3,
+      8.5
+    ],
+    "hallSizeM": [
+      22.1,
+      15.7
+    ],
+    "roofPitchDeg": [
+      46,
+      50
+    ],
+    "westWingRidgeNapM": 12.43,
+    "pastorieRidgeNapM": 12.6,
+    "topgevelNapM": 13.5,
+    "eastWingRidgeNapM": 10.04,
+    "builtYear": 1669,
+    "enlarged": 1734,
+    "roofRenewed": 1926
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Damkerk_(Hoogezand)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22263",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22264",
+    "https://commons.wikimedia.org/wiki/Category:Damkerk_(Hoogezand)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0018100000010787",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "damkerk-hoogezand-1-1000.stl",
+    "damkerk-hoogezand-1-100.stl"
+  ]
+}
