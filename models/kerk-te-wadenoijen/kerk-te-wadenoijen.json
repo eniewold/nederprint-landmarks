@@ -1,0 +1,108 @@
+{
+  "name": "Kerk te Wadenoijen",
+  "file": "kerk-te-wadenoijen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    154446.05,
+    431714.69
+  ],
+  "xAxis": [
+    0.99948,
+    0.03237
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -8.7,
+      -5.9
+    ],
+    [
+      -3.7,
+      -5.9
+    ],
+    [
+      1.3,
+      -5.9
+    ],
+    [
+      4.3,
+      -4.6
+    ],
+    [
+      -8.7,
+      5.9
+    ],
+    [
+      -3.7,
+      5.9
+    ],
+    [
+      1.3,
+      5.9
+    ],
+    [
+      4.3,
+      4.6
+    ],
+    [
+      13.4,
+      0
+    ],
+    [
+      -13.4,
+      0.4
+    ],
+    [
+      -11.4,
+      -3.7
+    ],
+    [
+      -11.4,
+      3.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0281100000000527"
+  ],
+  "description": "Romaans tufstenen schip met lisenen onder een zadeldak, hoger 15e-eeuws koor met driezijdige sluiting en steunberen, en tufstenen westtoren (-x) met ingesnoerde naaldspits; oorsprong midden in het schip.",
+  "realWorld": {
+    "groundNapM": 6.1,
+    "naveRidgeNapM": 16.3,
+    "naveEavesNapM": 11.1,
+    "navePitchDeg": 45,
+    "choirRidgeNapM": 19.15,
+    "choirEavesNapM": 13.45,
+    "choirPitchDeg": 55.4,
+    "towerWallNapM": 18.85,
+    "spireTopNapM": 28.4,
+    "naveM": [
+      13.57,
+      10.41
+    ],
+    "choirM": [
+      9.850000000000001,
+      7.85
+    ],
+    "towerPlanM": [
+      4.44,
+      4.53
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Wadenoijen,_Lingedijk_23_-_Lingekerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35621",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35622",
+    "https://commons.wikimedia.org/wiki/File:KerkWadenoijen.JPG",
+    "https://www.openstreetmap.org/way/298162074",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0281100000000527",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-te-wadenoijen-1-1000.stl",
+    "kerk-te-wadenoijen-1-100.stl"
+  ]
+}
