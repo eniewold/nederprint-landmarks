@@ -1,0 +1,103 @@
+{
+  "name": "Rehoboth Nederhemert",
+  "file": "rehoboth-nederhemert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    139924.31,
+    419419.69
+  ],
+  "xAxis": [
+    0.99956,
+    -0.02967
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12.15,
+      -18.4
+    ],
+    [
+      -17.9,
+      -10.5
+    ],
+    [
+      -17.9,
+      -2.5
+    ],
+    [
+      -18.2,
+      12.5
+    ],
+    [
+      -10,
+      17
+    ],
+    [
+      3,
+      18.3
+    ],
+    [
+      14,
+      18.3
+    ],
+    [
+      18.3,
+      -9.5
+    ],
+    [
+      18.3,
+      8.5
+    ],
+    [
+      14,
+      -16.6
+    ],
+    [
+      3,
+      -17.2
+    ],
+    [
+      -5,
+      -15.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0297100000002625"
+  ],
+  "description": "Rehoboth (hersteld hervormde kerk, rijksmonument 23629) aan het Kerkplein in Nederhemert-Noord: zaalkerkje uit 1776 met driezijdige sluitingen aan noord- en zuidkant onder een leien dak met schilden, een open klokkentorentje met achtkante naaldspits op de nok, rondboogvensters als nissen en een poortje met pilasters en fronton in de zuidelijke sluiting; daartegen de uitbreiding van 2014 met een gebogen kap en glazen lunet, platte daken, twee pannen zadeldaken en de noordvleugel met schild, drie driehoekige dakkapellen en glazen entree; oorsprong in de uitbreiding, x-as langs de gevels naar het oosten.",
+  "realWorld": {
+    "groundNapM": 3.05,
+    "baseNapM": 2.75,
+    "churchRidgeNapM": 15.9,
+    "churchEavesNapM": 8.7,
+    "spireTopNapM": 23.4,
+    "turretCorniceNapM": 18.3,
+    "vaultTopNapM": 11.5,
+    "hallRidgesNapM": 10.3,
+    "northWingRidgeNapM": 8.55,
+    "churchM": [
+      9.92,
+      22.57
+    ],
+    "complexM": [
+      34.67,
+      35
+    ],
+    "built": "kerk 1776; uitbreiding met gebogen kap 2014 (eerste steen 17 september 2014)"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Nederhemert_,_Kerkplein_1_-_Hervormde_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/23629",
+    "https://commons.wikimedia.org/wiki/Category:Hersteld_Hervormde_kerk_(Nederhemert)",
+    "https://www.openstreetmap.org/way/270684948",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0297100000002625",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "rehoboth-nederhemert-1-1000.stl",
+    "rehoboth-nederhemert-1-100.stl"
+  ]
+}
