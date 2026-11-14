@@ -1,0 +1,90 @@
+{
+  "name": "Christelijke Gereformeerde Kerk Aalten",
+  "file": "christelijke-gereformeerde-kerk-aalten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    237012.1,
+    438552.6
+  ],
+  "xAxis": [
+    0.21635,
+    0.97632
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -6,
+      -6.2
+    ],
+    [
+      0,
+      -6.2
+    ],
+    [
+      6,
+      -6.2
+    ],
+    [
+      8.9,
+      -3
+    ],
+    [
+      8.9,
+      3
+    ],
+    [
+      8.9,
+      10
+    ],
+    [
+      4,
+      14.3
+    ],
+    [
+      -4,
+      14.3
+    ],
+    [
+      -16,
+      14.3
+    ],
+    [
+      -26,
+      14.3
+    ],
+    [
+      -30.6,
+      10
+    ],
+    [
+      -22.9,
+      -2.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0197100000028243"
+  ],
+  "description": "Zaalkerk van 1924 met dakruiter op de voorgevel, met twee zadeldakvleugels en een plat foyer met gebogen glasgevel en trommel uit 1998; X langs de nok naar de voorgevel, oorsprong midden in de oude kerk op NAP +36,85.",
+  "realWorld": {
+    "groundNapM": 36.85,
+    "churchRidgeNapM": 47.63,
+    "churchEavesNapM": 42.4,
+    "wingRidgeNapM": 45.7,
+    "foyerRoofNapM": 40.8,
+    "ridgeTurretTopNapM": 51.25
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Aalten,_Berkenhovestraat_9_-_Christelijke_Gereformeerde_Kerk",
+    "https://www.openstreetmap.org/way/44125802",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0197100000028243",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "christelijke-gereformeerde-kerk-aalten-1-1000.stl",
+    "christelijke-gereformeerde-kerk-aalten-1-100.stl"
+  ]
+}
