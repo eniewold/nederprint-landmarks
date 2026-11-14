@@ -1,0 +1,101 @@
+{
+  "name": "Kluizenarij OLV van de Besloten Tuin",
+  "file": "kluizenarij-olv-van-de-besloten-tuin-warfhuizen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    224102.9,
+    595650.15
+  ],
+  "xAxis": [
+    0.973976,
+    0.226651
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      3,
+      -5.3
+    ],
+    [
+      9,
+      -5.3
+    ],
+    [
+      15,
+      -5.3
+    ],
+    [
+      20,
+      -5.3
+    ],
+    [
+      3,
+      5.3
+    ],
+    [
+      9,
+      5.3
+    ],
+    [
+      15,
+      5.3
+    ],
+    [
+      20,
+      5.3
+    ],
+    [
+      24.1,
+      -1.2
+    ],
+    [
+      24.1,
+      1.2
+    ],
+    [
+      -1.5,
+      -2.35
+    ],
+    [
+      -1.5,
+      2.25
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1663100000004566"
+  ],
+  "description": "Neoclassicistische zaalkerk uit 1858 op de wierde van Warfhuizen, sinds 2001 kluiskapel: vijf traveeën met lisenen en rondboogvensters, driezijdige sluiting onder een schilddak met het ingangsportaal en een lunet in de oostgevel, en een bakstenen westtoren uit 1798 met wimbergen en een achtkante ingesnoerde spits; oorsprong midden op de westgevel van het schip, X-as langs de nok naar het oosten (de toren staat naar -X, west).",
+  "realWorld": {
+    "groundNapM": 4.9,
+    "ridgeNapM": 15.08,
+    "eaveNapM": 10.68,
+    "roofPitchDeg": 43.6,
+    "towerCorniceNapM": 17,
+    "spireNapM": 23.8,
+    "naveM": [
+      23.36,
+      9.24
+    ],
+    "towerM": [
+      2.96,
+      3.2
+    ],
+    "built": 1858,
+    "towerBuilt": 1798,
+    "rijksmonument": 24010
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Warfhuizen",
+    "https://commons.wikimedia.org/wiki/Category:Voormalige_Hervormde_Kerk_(Warfhuizen)",
+    "https://www.openstreetmap.org/way/276680152",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1663100000004566",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kluizenarij-olv-van-de-besloten-tuin-warfhuizen-1-1000.stl",
+    "kluizenarij-olv-van-de-besloten-tuin-warfhuizen-1-100.stl"
+  ]
+}
