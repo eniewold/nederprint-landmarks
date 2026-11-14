@@ -1,0 +1,88 @@
+{
+  "name": "Nederlands Hervormde Kerk Brakel",
+  "file": "nederlands-hervormde-kerk-brakel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    135024,
+    425656.3
+  ],
+  "xAxis": [
+    0.99786,
+    -0.0654
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -14,
+      8.85
+    ],
+    [
+      -8,
+      8.85
+    ],
+    [
+      1,
+      8.85
+    ],
+    [
+      8,
+      8.85
+    ],
+    [
+      -14,
+      -8.95
+    ],
+    [
+      -8,
+      -8.95
+    ],
+    [
+      1,
+      -8.95
+    ],
+    [
+      8,
+      -8.95
+    ],
+    [
+      14,
+      5
+    ],
+    [
+      14,
+      -5
+    ],
+    [
+      -22.7,
+      0.4
+    ],
+    [
+      22.4,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0297100000000583"
+  ],
+  "description": "Laatgotische dorpskerk: breed schip en smaller, hoger koor met driezijdige sluiting onder één doorlopend zadeldak van 52 graden, westtoren met traptoren en vierzijdige spits; toren aan de westkant (-X), nissen en steunberen geschat.",
+  "realWorld": {
+    "groundNapM": 3.65,
+    "naveEaveNapM": 8.25,
+    "choirEaveNapM": 13.2,
+    "ridgeNapM": 18.65,
+    "towerShaftNapM": 22.75,
+    "spireTipNapM": 29
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/10066",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Brakel",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0297100000000583",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "nederlands-hervormde-kerk-brakel-1-1000.stl",
+    "nederlands-hervormde-kerk-brakel-1-100.stl"
+  ]
+}
