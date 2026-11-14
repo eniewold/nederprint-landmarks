@@ -1,0 +1,117 @@
+{
+  "name": "Oude Kerk Ermelo",
+  "file": "oude-kerk-ermelo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171638.39,
+    479059.67
+  ],
+  "xAxis": [
+    0.99803,
+    0.06279
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -18.7,
+      -2.65
+    ],
+    [
+      -18.7,
+      2.55
+    ],
+    [
+      -14.9,
+      -4.95
+    ],
+    [
+      -8,
+      -7
+    ],
+    [
+      1.6,
+      -7
+    ],
+    [
+      7.8,
+      -7
+    ],
+    [
+      15.8,
+      -4.15
+    ],
+    [
+      23.7,
+      0.15
+    ],
+    [
+      15.8,
+      4.45
+    ],
+    [
+      8.1,
+      7
+    ],
+    [
+      2.2,
+      7
+    ],
+    [
+      -7.5,
+      7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0233100000015589"
+  ],
+  "description": "Oude Kerk in Ermelo (rijksmonument 15365): romaanse tufstenen westtoren van omstreeks 1200 met rondboogportaal, spaarbogen, gekoppelde nissen en galmgaten en een ingesnoerde achtkante naaldspits tot NAP +56,1, het laatgotische schip onder een zadeldak van 53 graden met steunberen, hoge spitsboogvensters en een oostgevel met schoorsteenblok, het lagere driezijdig gesloten koor met steunberen en de overdekte gang naar De Hoeve; vensters en deuren als nissen; X langs de zuidgevel van het schip naar het koor (oost), Y naar het noorden, oorsprong midden in het schip op het maaiveld (NAP +16,0).",
+  "realWorld": {
+    "groundNapM": 16,
+    "naveRidgeNapM": 33.85,
+    "naveEavesNapM": 25.6,
+    "choirRidgeNapM": 28.43,
+    "choirEavesNapM": 24,
+    "roofPitchDeg": {
+      "nave": 53.3,
+      "choir": 51.5
+    },
+    "towerEavesNapM": 37.9,
+    "spireTopNapM": 56.1,
+    "towerM": [
+      7.6,
+      8.25
+    ],
+    "naveM": [
+      24.25,
+      12.37
+    ],
+    "choirM": [
+      10.66,
+      7.04
+    ],
+    "churchLengthM": 40.96,
+    "built": "toren circa 1200, koor 12e-14e eeuw, schip verhoogd 15e eeuw, restauratie 1970-1973"
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15365",
+    "https://www.reliwiki.nl/index.php/Ermelo,_Kerkbrink_1_-_Oude_Kerk",
+    "https://nl.wikipedia.org/wiki/Oude_Kerk_(Ermelo)",
+    "https://www.wikidata.org/wiki/Q17372746",
+    "https://www.openstreetmap.org/way/285528739",
+    "https://commons.wikimedia.org/wiki/Category:Oude_Kerk_(Ermelo)",
+    "https://commons.wikimedia.org/wiki/File:Ermelo_oude_kerk_2008_002.jpg",
+    "https://commons.wikimedia.org/wiki/File:Ermelo-Oude_kerk.JPG",
+    "https://commons.wikimedia.org/wiki/File:Toren_westzijde_-_Ermelo_-_20072240_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_zuidoostgevel_-_Ermelo_-_20359718_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0233100000015589",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "oude-kerk-ermelo-1-1000.stl",
+    "oude-kerk-ermelo-1-100.stl"
+  ]
+}
