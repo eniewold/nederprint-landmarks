@@ -1,0 +1,104 @@
+{
+  "name": "Pniël Terwolde",
+  "file": "pniel-terwolde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    204335.15,
+    476031.65
+  ],
+  "xAxis": [
+    0.97907,
+    0.20352
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -6.33,
+      -2.02
+    ],
+    [
+      -6.33,
+      1.98
+    ],
+    [
+      -3.04,
+      -3.82
+    ],
+    [
+      -0.04,
+      -3.82
+    ],
+    [
+      2.96,
+      -3.82
+    ],
+    [
+      -3.04,
+      3.78
+    ],
+    [
+      -0.04,
+      3.78
+    ],
+    [
+      6.96,
+      -2.72
+    ],
+    [
+      10.96,
+      -2.72
+    ],
+    [
+      6.96,
+      6.38
+    ],
+    [
+      10.96,
+      6.38
+    ],
+    [
+      13.66,
+      1.48
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0285100000100590"
+  ],
+  "description": "Pniël in Terwolde (Voorst, 1903), voormalige kapel van de Hervormde Evangelisatie, nu woonhuis: zaaltje onder één zadeldak van 43 graden met een witte topgevel aan de straat (afdekking boven het dak, rondvenster, twee rondboogvensters en een vooruitstekend ingangsportaal met frontonnetje), rondboogvensters als nissen in de zijgevels, een lagere aanbouw met scheef zadeldak en schoorsteen en een houten berging; oorsprong midden in het zaaltje, x-as langs de zijgevels (11,74 graden) van de straat naar achteren, +y naar het noorden.",
+  "realWorld": {
+    "groundNapM": 5.7,
+    "baseNapM": 5.4,
+    "naveRidgeNapM": 12.78,
+    "naveEavesNapM": 10.01,
+    "naveRoofSlopeDeg": 42.6,
+    "portalCorniceNapM": 9.85,
+    "portalApexNapM": 10.6,
+    "annexRidgeNapM": 10.82,
+    "annexEavesSouthNapM": 9.05,
+    "annexEavesNorthNapM": 8.44,
+    "chimneyTopNapM": 10.6,
+    "naveM": [
+      10.07,
+      6.03
+    ],
+    "annexM": [
+      7.84,
+      7.505
+    ],
+    "built": 1903
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Terwolde,_Wijkseweg_25_-_Pni%C3%ABl",
+    "https://www.openstreetmap.org/way/268398018",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0285100000100590",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "pniel-terwolde-1-1000.stl",
+    "pniel-terwolde-1-100.stl"
+  ]
+}
