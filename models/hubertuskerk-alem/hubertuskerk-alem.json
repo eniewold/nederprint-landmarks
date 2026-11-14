@@ -1,0 +1,105 @@
+{
+  "name": "Sint-Hubertuskerk Alem",
+  "file": "hubertuskerk-alem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    151704.61,
+    422214.34
+  ],
+  "xAxis": [
+    0.99619,
+    0.08716
+  ],
+  "groundOffsetMetres": -0.36,
+  "groundSamplePoints": [
+    [
+      -10,
+      -6.7
+    ],
+    [
+      -3.2,
+      -6.8
+    ],
+    [
+      5.4,
+      -7.6
+    ],
+    [
+      11.5,
+      -8.55
+    ],
+    [
+      17.1,
+      -5.8
+    ],
+    [
+      17.6,
+      0
+    ],
+    [
+      12,
+      4.5
+    ],
+    [
+      5.4,
+      7.1
+    ],
+    [
+      -3,
+      6.65
+    ],
+    [
+      -10,
+      6.65
+    ],
+    [
+      -16.8,
+      0.05
+    ],
+    [
+      -13.7,
+      -6.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0263100000014781"
+  ],
+  "description": "Sint-Hubertuskerk (1872-1875, A. van Veggel) in Alem, Sint Odradastraat 7: eenbeukige neogotische kruiskerk met zadeldak van 51 graden, dwarsarmen met topgevels, maaswerkvenster en pinakels, smaller koor met driezijdige sluiting, sacristie met aanbouw, lisenen en spitsboogvensters als nissen, en een westtoren met vier wimbergen en een achtzijdige naaldspits; X langs de nok naar het koor (oost), Y naar het noorden, oorsprong in het schip op het maaiveld (NAP +8,2).",
+  "realWorld": {
+    "groundNapM": 8.2,
+    "naveRidgeNapM": 27.49,
+    "naveEavesNapM": 20.16,
+    "naveRoofPitchDeg": 51.3,
+    "transeptRidgeNapM": 27.68,
+    "transeptEavesNapM": 21.49,
+    "choirRidgeNapM": 27.45,
+    "choirEavesNapM": 20.05,
+    "sacristyRidgeNapM": 13.6,
+    "towerSetOffNapM": 28,
+    "belfryEavesNapM": 31.6,
+    "towerGablesNapM": 36,
+    "spireTopNapM": 44.5,
+    "churchM": [
+      31.4,
+      13
+    ],
+    "built": "1872-1875",
+    "architect": "A. van Veggel"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Alem,_Sint_Odradastraat_7_-_Hubertus",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Hubertuskerk_(Alem)",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_-_Alem_-_20005534_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/272026648",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0263100000014781",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "hubertuskerk-alem-1-1000.stl",
+    "hubertuskerk-alem-1-100.stl"
+  ]
+}
