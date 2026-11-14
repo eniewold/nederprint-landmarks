@@ -1,0 +1,109 @@
+{
+  "name": "Westerkerk Aalten",
+  "file": "westerkerk-aalten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    236796.029,
+    438273.893
+  ],
+  "xAxis": [
+    0.44322,
+    0.89642
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      3,
+      7.1
+    ],
+    [
+      9,
+      7.1
+    ],
+    [
+      15,
+      7.1
+    ],
+    [
+      21,
+      7.1
+    ],
+    [
+      3,
+      -7.1
+    ],
+    [
+      9,
+      -7.1
+    ],
+    [
+      15,
+      -7.1
+    ],
+    [
+      21,
+      -7.1
+    ],
+    [
+      -0.6,
+      3.8
+    ],
+    [
+      -0.6,
+      -3.8
+    ],
+    [
+      35.5,
+      0
+    ],
+    [
+      31,
+      5.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0197100000023182"
+  ],
+  "description": "Westerkerk in Aalten (1891, A.H. van den Brand): zaalkerk onder zadeldak met schild aan de achterkant, langsgevels met zes rondboogvensters tussen lisenen, voorgevel met hoeklisenen, pinakels, rondboogvensters en een dakruiter met vierzijdige spits op de top, portaal met topgevel en bordes; lager achterdeel met schilddak en platte aanbouwen; X van de straatgevel langs de nok naar achteren (noordnoordoost), Y naar het westnoordwesten, oorsprong op RD 236796,029, 438273,893, z = 0 op NAP +28,0.",
+  "realWorld": {
+    "groundNapM": 28,
+    "ridgeNapM": 43.15,
+    "eavesNapM": 37.2,
+    "roofPitchDeg": 45,
+    "rearRidgeNapM": 41.32,
+    "porchRidgeNapM": 36.6,
+    "turretShaftTopNapM": 45.7,
+    "turretPeakNapM": 48.3,
+    "naveM": [
+      22.5,
+      11.84
+    ],
+    "rearM": [
+      6.8,
+      9
+    ],
+    "porchM": [
+      4,
+      5.6
+    ],
+    "built": 1891,
+    "architect": "A.H. van den Brand",
+    "bagBouwjaar": 1880,
+    "monument": "gemeentelijk monument"
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Aalten,_Hogestraat_52_-_Westerkerk",
+    "https://archimon.nl/gelderland/aalten.html",
+    "https://commons.wikimedia.org/wiki/Category:Westerkerk_(Aalten)",
+    "https://www.openstreetmap.org/way/44124842",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0197100000023182",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "westerkerk-aalten-1-1000.stl",
+    "westerkerk-aalten-1-100.stl"
+  ]
+}
