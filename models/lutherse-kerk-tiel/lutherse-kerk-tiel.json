@@ -1,0 +1,89 @@
+{
+  "name": "Lutherse Kerk Tiel",
+  "file": "lutherse-kerk-tiel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    158294,
+    433063
+  ],
+  "xAxis": [
+    0.98481,
+    -0.17365
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -11.7,
+      -3.4
+    ],
+    [
+      -8.2,
+      -3.4
+    ],
+    [
+      -4.8,
+      -3.4
+    ],
+    [
+      -0.86,
+      -6.3
+    ],
+    [
+      6.4,
+      -3.6
+    ],
+    [
+      9.6,
+      -3.6
+    ],
+    [
+      14.3,
+      1.45
+    ],
+    [
+      12.5,
+      5.5
+    ],
+    [
+      2,
+      6.6
+    ],
+    [
+      -3,
+      6.6
+    ],
+    [
+      -10.5,
+      10.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0281100000000201"
+  ],
+  "description": "Sint-Caeciliakapel: laatgotisch schip met doorgetrokken dakvlak over de noordwestaanbouw, hoger koor met driezijdige sluiting, dakruiter, traptoren, dakkapel, portaal en steunberen; koor aan +X; vensters, steunberen en dakkapel geschat uit foto's.",
+  "realWorld": {
+    "groundNapM": 7.1,
+    "naveEaveNapM": 14.8,
+    "naveRidgeNapM": 20.6,
+    "choirEaveNapM": 16.75,
+    "choirRidgeNapM": 23.55,
+    "dakruiterNapM": 26.5,
+    "turretSpireNapM": 21.3,
+    "lengthM": 26.7,
+    "widthM": 8.5
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35577",
+    "https://reliwiki.nl/index.php/Tiel,_Kerkstraat_34_-_St._Caeciliakapel",
+    "https://commons.wikimedia.org/wiki/Category:Lutherse_Kerk_(Tiel)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0281100000000201",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "lutherse-kerk-tiel-1-1000.stl",
+    "lutherse-kerk-tiel-1-100.stl"
+  ]
+}
