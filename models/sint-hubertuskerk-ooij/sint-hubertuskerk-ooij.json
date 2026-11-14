@@ -1,0 +1,102 @@
+{
+  "name": "Sint-Hubertuskerk Ooij",
+  "file": "sint-hubertuskerk-ooij.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    193007.5,
+    429599.95
+  ],
+  "xAxis": [
+    0.99558,
+    0.09393
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -21.9,
+      0.05
+    ],
+    [
+      -15.4,
+      9.55
+    ],
+    [
+      -9.9,
+      9.65
+    ],
+    [
+      0.1,
+      9.65
+    ],
+    [
+      13.9,
+      9.65
+    ],
+    [
+      -15.3,
+      -9.55
+    ],
+    [
+      -9.9,
+      -9.55
+    ],
+    [
+      0.1,
+      -9.55
+    ],
+    [
+      13.9,
+      -9.55
+    ],
+    [
+      22.4,
+      -1.35
+    ],
+    [
+      22.4,
+      1.45
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0282100000004704"
+  ],
+  "description": "Sint-Hubertuskerk in Ooij (neogotische pseudobasiliek van C.J.H. Franssen, 1906, toren 1955): schip en zijbeuken onder één dak met een knik, twee dwarse topgevels met grote spitsboogvensters per zijbeuk, een smaller koor met driezijdige sluiting naar het westen, sacristieën met zadeldaken, een dakruiter met achtzijdige lantaarn en naaldspits, dakkapellen, steunberen, en voor de oostgevel aan de dijk de toren met steunberen, vier topgevels en een achtzijdige naaldspits; vensters, deuren en galmgaten als blinde spitsboognissen. X langs de kerk naar het oosten (de toren), Y naar het noorden, oorsprong op de as onder het midden van de nok op het maaiveld aan de koorkant (NAP +11,2).",
+  "realWorld": {
+    "groundNapM": 11.2,
+    "groundEastNapM": 14.2,
+    "ridgeNapM": 30.65,
+    "naveKnickNapM": 23.85,
+    "aisleEavesNapM": 21.2,
+    "navePitchDeg": 53.1,
+    "aislePitchDeg": 36,
+    "crossGableRidgeNapM": 24.7,
+    "apseEavesNapM": 25,
+    "sacristyRidgeNapM": 20.9,
+    "ridgeTurretTopNapM": 39,
+    "towerEavesNapM": 38.2,
+    "towerGableTopNapM": 40.3,
+    "towerTopNapM": 50.5,
+    "lengthM": 42.7,
+    "widthM": 17.5,
+    "built": "1905-1906",
+    "towerBuilt": 1955,
+    "architect": "C.J.H. Franssen",
+    "gemeentelijkMonument": true
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Ooij,_Kerkdijk_24_-_St._Hubertuskerk",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Hubertuskerk_(Ooij)",
+    "https://nl.wikipedia.org/wiki/Lijst_van_gemeentelijke_monumenten_in_Ooij",
+    "https://www.openstreetmap.org/way/275778125",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0282100000004704",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-hubertuskerk-ooij-1-1000.stl",
+    "sint-hubertuskerk-ooij-1-100.stl"
+  ]
+}
