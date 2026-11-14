@@ -1,0 +1,111 @@
+{
+  "name": "Protestantse Kerk Scherpenzeel",
+  "file": "protestantse-gemeente-scherpenzeel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187895.01,
+    538393.37
+  ],
+  "xAxis": [
+    0.99664,
+    0.08194
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6,
+      -4.3
+    ],
+    [
+      -1,
+      -4.3
+    ],
+    [
+      4,
+      -4.3
+    ],
+    [
+      -6.5,
+      4.3
+    ],
+    [
+      6.3,
+      4.3
+    ],
+    [
+      -5.1,
+      7.5
+    ],
+    [
+      5.6,
+      7.5
+    ],
+    [
+      0.2,
+      12.3
+    ],
+    [
+      10.5,
+      0
+    ],
+    [
+      -10.9,
+      0
+    ],
+    [
+      -9.6,
+      2.8
+    ],
+    [
+      -9.6,
+      -2.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0098100000017263"
+  ],
+  "description": "Zaalkerkje uit 1788 onder een pannendak van 53° met een driezijdige oostsluiting onder steile schilden, een noordarm uit 1860 onder een zadeldak van 45° met topgevel, lisenen en rondboogvensters als nissen, hoekpijlers aan de westgevel en een westtoren uit 1879 met drie geledingen, uurwerken, galmgaten, kroonlijst en een achtzijdige spits; oorsprong midden tussen de langsgevels, X-as langs de nok naar het oosten (4,7° linksom).",
+  "realWorld": {
+    "groundNapM": 0.5,
+    "naveRidgeNapM": 10.05,
+    "naveEaveNapM": 5.09,
+    "naveRoofPitchDeg": 53,
+    "apseRoofPitchDeg": [
+      63,
+      68
+    ],
+    "naveM": [
+      18.45,
+      7.02
+    ],
+    "wingM": [
+      9.25,
+      8.05
+    ],
+    "wingRoofPitchDeg": 45,
+    "towerM": [
+      3.42,
+      3.42
+    ],
+    "towerCorniceNapM": 16.2,
+    "towerTopNapM": 26.2,
+    "built": 1788,
+    "wing": 1860,
+    "tower": 1879
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Scherpenzeel,_Grindweg_139_-_Protestantse_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/38873",
+    "https://commons.wikimedia.org/wiki/Category:Protestantse_kerk_(Scherpenzeel,_Friesland)",
+    "https://www.openstreetmap.org/way/268175132",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0098100000017263",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "protestantse-gemeente-scherpenzeel-1-1000.stl",
+    "protestantse-gemeente-scherpenzeel-1-100.stl"
+  ]
+}
