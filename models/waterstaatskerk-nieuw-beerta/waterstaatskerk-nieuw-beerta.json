@@ -1,0 +1,100 @@
+{
+  "name": "Waterstaatskerk Nieuw-Beerta",
+  "file": "waterstaatskerk-nieuw-beerta.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    273610.146,
+    579488.455
+  ],
+  "xAxis": [
+    0.548293,
+    -0.836286
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -11.35,
+      -6.92
+    ],
+    [
+      -1.35,
+      -6.92
+    ],
+    [
+      8.65,
+      -6.92
+    ],
+    [
+      -11.35,
+      6.88
+    ],
+    [
+      -1.35,
+      6.88
+    ],
+    [
+      8.65,
+      6.88
+    ],
+    [
+      -15.35,
+      -4.12
+    ],
+    [
+      -15.35,
+      3.88
+    ],
+    [
+      15.15,
+      0
+    ],
+    [
+      13.45,
+      -5.62
+    ],
+    [
+      13.45,
+      5.58
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1895100000026482"
+  ],
+  "description": "Zaalkerk uit 1856 (E. van der Voort) met driezijdige sluiting onder schilden aan de zuidoostkant en een halsgevel met middenrisaliet, torenschacht en achtkant klokkenkoepeltje aan de noordwestkant; oorsprong midden in de zaal, X-as langs de nok naar het zuidoosten (voorgevel aan -X).",
+  "realWorld": {
+    "groundNapM": 0.15,
+    "eaveNapM": 8.2,
+    "ridgeNapM": 13.6,
+    "roofPitchDeg": 41.4,
+    "apseHipPitchDeg": 50,
+    "apseEndPitchDeg": 59.4,
+    "shaftCorniceNapM": 15.2,
+    "cupolaTopNapM": 20.25,
+    "hallM": [
+      25.7,
+      12.24
+    ],
+    "apseDepthM": 3,
+    "built": 1856,
+    "architect": "E. van der Voort",
+    "rijksmonument": 8874
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Nieuw-Beerta",
+    "https://reliwiki.nl/index.php/Nieuw-Beerta,_Hoofdweg_18_-_Protestantse_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8874",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_Kerk_(Nieuw-Beerta)",
+    "https://commons.wikimedia.org/wiki/File:Kerk_van_Nieuw-Beerta2.jpg",
+    "https://commons.wikimedia.org/wiki/File:Nieuw_Beerta_panaroma_van_de_kerk_in_2013.jpg",
+    "https://www.openstreetmap.org/way/185636680",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1895100000026482",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "waterstaatskerk-nieuw-beerta-1-1000.stl",
+    "waterstaatskerk-nieuw-beerta-1-100.stl"
+  ]
+}
