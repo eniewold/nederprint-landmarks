@@ -1,0 +1,103 @@
+{
+  "name": "Kerk van Uitwierde",
+  "file": "kerk-van-uitwierde-delfzijl.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    255464.7,
+    596081.05
+  ],
+  "xAxis": [
+    0.998583,
+    -0.053207
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -5.2,
+      -6
+    ],
+    [
+      -5.2,
+      6
+    ],
+    [
+      5.2,
+      -6
+    ],
+    [
+      5.2,
+      6
+    ],
+    [
+      0,
+      -9.7
+    ],
+    [
+      0,
+      9.7
+    ],
+    [
+      -16.41,
+      0.105
+    ],
+    [
+      -11.755,
+      -4.695
+    ],
+    [
+      -11.755,
+      4.905
+    ],
+    [
+      -14.255,
+      -4.695
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0010100000011724",
+    "NL.IMBAG.Pand.0010100000016654"
+  ],
+  "description": "Oorsprong in het midden van de kerk op het maaiveld van de wierde (NAP +3,65 m), +Y langs de nok naar het noorden, ingang op -Y; zaalkerk uit 1839 onder een schilddak en de vrijstaande middeleeuwse toren met tentdak ten westen; dakvlakken en hoogtes uit het AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 3.65,
+    "churchBaseM": [
+      8.94,
+      17.8
+    ],
+    "churchRidgeNapM": 14.44,
+    "churchRoofPitchDeg": 48.6,
+    "churchEaveNapM": 8.97,
+    "towerBaseM": [
+      7.71,
+      8
+    ],
+    "towerWallTopNapM": 20.8,
+    "towerRoofPitchDeg": 65.4,
+    "towerApexNapM": 29.27,
+    "towerNeedleTopNapM": 30.85
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0010100000011724",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0010100000016654",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/12324",
+    "https://nl.wikipedia.org/wiki/Kerk_van_Uitwierde",
+    "https://reliwiki.nl/index.php/Uitwierde,_Torenpad_3_-_Dorpskerk",
+    "https://commons.wikimedia.org/wiki/File:Kerk_Uitwierde.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kerk_van_Uitwierde_3.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kerk_van_Uitwierde_4.jpg",
+    "https://commons.wikimedia.org/wiki/File:(2)_Hervormde_kerk,_Torenpad_3,_Uitwierde.JPG",
+    "https://commons.wikimedia.org/wiki/File:Voor,_exterieur_-_Uitwierde_-_20211395_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_TOREN,_NOORDGEVEL_-_Uitwierde_-_20269552_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_TOREN,_WESTGEVEL_-_Uitwierde_-_20269554_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_TOREN,_ZUIDGEVEL_-_Uitwierde_-_20269555_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Toren_-_Uitwierde_-_20211397_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "kerk-van-uitwierde-delfzijl-1-1000.stl",
+    "kerk-van-uitwierde-delfzijl-1-100.stl"
+  ]
+}
