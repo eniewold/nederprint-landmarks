@@ -1,0 +1,116 @@
+{
+  "name": "Sint-Vituskerk Tersoal",
+  "file": "sint-vitus-tersoal.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    178382.68,
+    565355.42
+  ],
+  "xAxis": [
+    0.99998,
+    -0.00698
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      2,
+      -4.5
+    ],
+    [
+      6,
+      -4.5
+    ],
+    [
+      10,
+      -4.5
+    ],
+    [
+      2,
+      4.55
+    ],
+    [
+      6,
+      4.55
+    ],
+    [
+      10,
+      4.55
+    ],
+    [
+      15.7,
+      0.03
+    ],
+    [
+      14.1,
+      -3.2
+    ],
+    [
+      14.1,
+      3.25
+    ],
+    [
+      -1.5,
+      -3.4
+    ],
+    [
+      -1.5,
+      3.6
+    ],
+    [
+      -3,
+      -3.4
+    ],
+    [
+      -3,
+      3.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0055100000254879"
+  ],
+  "description": "Sint-Vituskerk (Fitustsjerke) in Tersoal, protestantse kerk uit 1838 (BAG): zaalkerk met driezijdig gesloten oosteinde onder een zadeldak met steile schilden over de sluiting, overstek met gootlijst, spitsboogvensters als nissen, en een westtoren met terugliggende band, zadeldak tussen twee tuitgevels, zes pinakels, galmgaten en de ingang in de westgevel; X langs de as naar het oosten, Y naar het noorden, oorsprong op RD 178382,68, 565355,42 tegen de oostgevel van de toren in de as, op het maaiveld (NAP +1,45).",
+  "realWorld": {
+    "groundNapM": 1.45,
+    "naveRidgeNapM": 11.85,
+    "naveEavesNapM": 6.607,
+    "navePitch": 1.4,
+    "apsePitch": [
+      1.75,
+      1.9
+    ],
+    "towerBandNapM": 9.8,
+    "towerRidgeNapM": 21.65,
+    "towerPitch": 1.68,
+    "towerEavesNapM": [
+      16.74,
+      17.82
+    ],
+    "pinnacleTopNapM": 22.65,
+    "towerM": [
+      5.43,
+      5.5
+    ],
+    "churchM": [
+      20.33,
+      7.49
+    ],
+    "bagBouwjaar": 1838
+  },
+  "sources": [
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk,_Tersoal",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_naar_het_noord-westen_-_Tersoal_-_20207896_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_noordoostgevel_met_kerktoren_en_kerkhof_-_Tersoal_-_20345811_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Fitustsjerke_(Tersoal).jpg",
+    "https://commons.wikimedia.org/wiki/File:Tersoal,_Fitustsjerke.jpg",
+    "https://www.openstreetmap.org/way/292996415",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0055100000254879",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-vitus-tersoal-1-1000.stl",
+    "sint-vitus-tersoal-1-100.stl"
+  ]
+}
