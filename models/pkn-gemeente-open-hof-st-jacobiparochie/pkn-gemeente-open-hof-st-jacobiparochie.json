@@ -1,0 +1,96 @@
+{
+  "name": "PKN gemeente Open Hof St.-Jacobiparochie",
+  "file": "pkn-gemeente-open-hof-st-jacobiparochie.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    169458.7,
+    587462.6
+  ],
+  "xAxis": [
+    0.99533,
+    0.09654
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8,
+      -5.8
+    ],
+    [
+      0,
+      -5.8
+    ],
+    [
+      8,
+      -5.8
+    ],
+    [
+      13,
+      -5.6
+    ],
+    [
+      -11.4,
+      -3
+    ],
+    [
+      -11.4,
+      3
+    ],
+    [
+      -8.5,
+      5.8
+    ],
+    [
+      -4,
+      6.4
+    ],
+    [
+      -8.6,
+      16
+    ],
+    [
+      3,
+      25.3
+    ],
+    [
+      16.4,
+      -1
+    ],
+    [
+      19,
+      11
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0063100000002195"
+  ],
+  "description": "Zaalkerk uit 1904/1905 zonder toren onder een schilddak, met vlakke gele voorgevel en platgedekte aanbouwen aan de noord- en oostkant; X langs de nok van de voorgevel naar het oosten.",
+  "realWorld": {
+    "groundNapM": 1.1,
+    "eavesNapM": 7.33,
+    "ridgeNapM": 12.47,
+    "roofPitchDeg": 43.8,
+    "frontTopNapM": 8.15,
+    "northWingRoofNapM": 4.64,
+    "lowWingRoofNapM": 4,
+    "eastWingRoofNapM": 5.6,
+    "hallM": [
+      21.3,
+      9.8
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Sint_Jacobiparochie,_Georg_van_Saksenstraat_14_-_De_Open_Hof",
+    "https://www.openstreetmap.org/way/302661445",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0063100000002195",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "pkn-gemeente-open-hof-st-jacobiparochie-1-1000.stl",
+    "pkn-gemeente-open-hof-st-jacobiparochie-1-100.stl"
+  ]
+}
