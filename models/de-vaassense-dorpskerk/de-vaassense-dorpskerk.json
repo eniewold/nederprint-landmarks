@@ -1,0 +1,104 @@
+{
+  "name": "Dorpskerk Vaassen",
+  "file": "de-vaassense-dorpskerk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    194628.28,
+    477986.45
+  ],
+  "xAxis": [
+    0.99844,
+    0.05582
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -7.3,
+      -9.75
+    ],
+    [
+      6.5,
+      -9.75
+    ],
+    [
+      13.25,
+      -9.75
+    ],
+    [
+      -7.3,
+      9.75
+    ],
+    [
+      6.5,
+      9.75
+    ],
+    [
+      13.25,
+      9.75
+    ],
+    [
+      18.59,
+      -4.85
+    ],
+    [
+      18.59,
+      4.85
+    ],
+    [
+      -18.46,
+      -1.95
+    ],
+    [
+      -18.46,
+      1.66
+    ],
+    [
+      -18.1,
+      -6.15
+    ],
+    [
+      -13.4,
+      6.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0232100000016465"
+  ],
+  "description": "Dorpskerk (hervormde kerk) aan het Marktplein in Vaassen: neogotische zaalkerk uit 1853 onder één zadeldak met lisenen, gootlijsten en spitsboogvensters, een oostelijke topgevel met verhoogde gevelrand, hoekpijlers met lantaarntjes, toppinakel, ingangsportaal en roosvenster, tegen de westgevel de laatgotische toren van ca. 1500 met versnijding, gootlijst, achtkante spits met vier wijzerplaatkapellen, en aan weerszijden een lage aanbouw; vensters, deuren en galmgaten als blinde nissen; oorsprong op de nok 10,8 m oostelijk van de toren, x-as langs de as van het schip (3,2 graden), +y naar het noorden.",
+  "realWorld": {
+    "groundNapM": 14.15,
+    "baseNapM": 13.85,
+    "ridgeNapM": 28.9,
+    "eavesNapM": 21.69,
+    "roofSlopeDeg": 39.5,
+    "naveM": [
+      28.93,
+      17.5
+    ],
+    "towerM": [
+      6.76,
+      6.77
+    ],
+    "towerCorniceNapM": 34.2,
+    "spireTopNapM": 53.2,
+    "eastPinnaclesNapM": 25.6,
+    "built": "toren ca. 1500 (1492), schip 1853, consistorie 1934"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Dorpskerk_(Vaassen)",
+    "https://reliwiki.nl/index.php/Vaassen,_Marktplein_7_-_Dorpskerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15362",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_Kerk_(Vaassen)",
+    "https://www.openstreetmap.org/way/284703033",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0232100000016465",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-vaassense-dorpskerk-1-1000.stl",
+    "de-vaassense-dorpskerk-1-100.stl"
+  ]
+}
