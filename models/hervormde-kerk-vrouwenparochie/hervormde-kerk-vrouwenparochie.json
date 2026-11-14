@@ -1,0 +1,107 @@
+{
+  "name": "Hervormde kerk Vrouwenparochie",
+  "file": "hervormde-kerk-vrouwenparochie.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    176076,
+    588260.04
+  ],
+  "xAxis": [
+    0.99744,
+    0.0715
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -9,
+      -5.6
+    ],
+    [
+      -3,
+      -5.6
+    ],
+    [
+      3,
+      -5.6
+    ],
+    [
+      9,
+      -5.6
+    ],
+    [
+      -9,
+      5.6
+    ],
+    [
+      -3,
+      5.6
+    ],
+    [
+      3,
+      5.6
+    ],
+    [
+      9,
+      5.6
+    ],
+    [
+      16.7,
+      0
+    ],
+    [
+      14.6,
+      -4.6
+    ],
+    [
+      14.6,
+      4.6
+    ],
+    [
+      -12.8,
+      -3
+    ],
+    [
+      -12.8,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0063100000004665"
+  ],
+  "description": "Hervormde kerk of Bordenakerk (1670) in Vrouwenparochie, Kerkplein 2: zaalkerk onder een zadeldak van 53,5 graden met een vijfzijdig gesloten koor onder schilden, witte kroonlijst, vensters als spitse nissen, lisenen op de koorhoeken en het ingangsportaal met fronton en oculus in de westgevel; op de westgevel een leibeklede houten geveltoren met galmgaten, een vierzijdige voet en een achtkante naald; X langs de as naar het koor (oost), Y naar het noorden, oorsprong op RD 176076,0, 588260,04 in het schip op het maaiveld (NAP +1,6).",
+  "realWorld": {
+    "groundNapM": 1.6,
+    "naveRidgeNapM": 14.4,
+    "naveEavesNapM": 7.85,
+    "roofPitchDeg": 53.5,
+    "towerBodyTopNapM": 16.5,
+    "spirePeakNapM": 26.2,
+    "churchM": [
+      27.85,
+      9.68
+    ],
+    "towerM": [
+      3.2,
+      3.2
+    ],
+    "built": 1670,
+    "bagBouwjaar": 1670,
+    "rijksmonument": 9525
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Vrouwenparochie,_Kerkplein_2_-_Hervormde_kerk",
+    "https://dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0187.php",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9525",
+    "https://commons.wikimedia.org/wiki/Category:Bordenakerk_(Vrouwenparochie)",
+    "https://www.openstreetmap.org/way/302681422",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0063100000004665",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-kerk-vrouwenparochie-1-1000.stl",
+    "hervormde-kerk-vrouwenparochie-1-100.stl"
+  ]
+}
