@@ -1,0 +1,92 @@
+{
+  "name": "Barnabaskerk",
+  "file": "barnabaskerk-apeldoorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    194127.9,
+    470512.3
+  ],
+  "xAxis": [
+    0.4948,
+    -0.86901
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      15.7,
+      -4
+    ],
+    [
+      15.7,
+      4
+    ],
+    [
+      9.6,
+      -8
+    ],
+    [
+      9.6,
+      8
+    ],
+    [
+      0,
+      -11.35
+    ],
+    [
+      0,
+      11.4
+    ],
+    [
+      -7.2,
+      -7.85
+    ],
+    [
+      -7.2,
+      9.85
+    ],
+    [
+      -14,
+      -8.15
+    ],
+    [
+      -14,
+      8.25
+    ],
+    [
+      -20,
+      -4
+    ],
+    [
+      -21.5,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0200100000085524"
+  ],
+  "description": "Kruiskerk van 1920 (J.A. Heuvelink) zonder toren, met topgevel en trapvormig bekroond middenrisaliet aan de Canadalaan, wolfseinden, twee lage portalen en een achterbouw met mansardekap; X langs de nok naar de voorgevel, oorsprong op de kruising van de nokken op NAP +16,05.",
+  "realWorld": {
+    "groundNapM": 16.05,
+    "ridgeNapM": 30.15,
+    "naveEavesNapM": 23.46,
+    "porchEavesNapM": 21.45,
+    "rearRoofNapM": 23.85,
+    "frontPinnacleTopNapM": 31.1
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Apeldoorn,_Canadalaan_25_-_Barnabaskerk",
+    "https://nl.wikipedia.org/wiki/Barnabaskerk",
+    "https://www.openstreetmap.org/way/262999962",
+    "https://commons.wikimedia.org/wiki/File:Barnabaskerk,_Apeldoorn.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0200100000085524",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "barnabaskerk-apeldoorn-1-1000.stl",
+    "barnabaskerk-apeldoorn-1-100.stl"
+  ]
+}
