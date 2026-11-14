@@ -1,0 +1,100 @@
+{
+  "name": "Stevenskerk Skingen",
+  "file": "stevenskerk-skingen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170419.09,
+    579544.56
+  ],
+  "xAxis": [
+    0.979223,
+    0.202787
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -6,
+      -5
+    ],
+    [
+      -1,
+      -5
+    ],
+    [
+      4,
+      -5
+    ],
+    [
+      -6,
+      5
+    ],
+    [
+      -1,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      10.5,
+      0
+    ],
+    [
+      8.580147736233119,
+      -3.9641832724372428
+    ],
+    [
+      8.580147736233119,
+      3.9641832724372428
+    ],
+    [
+      -10.75,
+      0
+    ],
+    [
+      -9.2,
+      -3
+    ],
+    [
+      -9.2,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0083100000005786"
+  ],
+  "description": "Bakstenen zaalkerk uit 1877 op de terp onder een zadeldak van 40° met een vijfzijdige oostsluiting onder een schild, lisenen, bakgoten, spitsboogvensters en blinde nissen, een westgevel met afgedekte topgevel en een half uitgebouwde westtoren met drie geledingen (deur, venster, wijzerplaten, galmgaten), kroonlijst en een ingesnoerde achtkante spits; oorsprong op de as van het schip, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 1.5,
+    "naveRidgeNapM": 12.09,
+    "naveEaveNapM": 8.5,
+    "naveRoofPitchDeg": 40,
+    "towerCorniceNapM": 17.15,
+    "spireTopNapM": 26.2,
+    "naveM": [
+      18.22,
+      8.56
+    ],
+    "towerM": [
+      3.5999999999999996,
+      3.6
+    ],
+    "built": 1877,
+    "architect": "F. Foppes Brouwer"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Skingen,_Buorren_29_-_Stevenskerk",
+    "https://commons.wikimedia.org/wiki/Category:Stevenstsjerke,_Skingen",
+    "https://www.openstreetmap.org/way/302099578",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0083100000005786",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "stevenskerk-skingen-1-1000.stl",
+    "stevenskerk-skingen-1-100.stl"
+  ]
+}
