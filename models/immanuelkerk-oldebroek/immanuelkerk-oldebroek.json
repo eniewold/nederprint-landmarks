@@ -1,0 +1,110 @@
+{
+  "name": "Immanuëlkerk Oldebroek",
+  "file": "immanuelkerk-oldebroek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    189490.67,
+    495428.83
+  ],
+  "xAxis": [
+    0.61429,
+    -0.78908
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -16.2,
+      -3.8
+    ],
+    [
+      -16.2,
+      0.2
+    ],
+    [
+      -16.2,
+      4.2
+    ],
+    [
+      -11.5,
+      -6.5
+    ],
+    [
+      -3.5,
+      -6.5
+    ],
+    [
+      4.5,
+      -6.5
+    ],
+    [
+      12.5,
+      -6.5
+    ],
+    [
+      16.16,
+      -3.8
+    ],
+    [
+      16.16,
+      0.2
+    ],
+    [
+      16.16,
+      4.2
+    ],
+    [
+      12.5,
+      6.51
+    ],
+    [
+      4.5,
+      6.51
+    ],
+    [
+      -3.5,
+      6.51
+    ],
+    [
+      -11.5,
+      6.51
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0269100000001456"
+  ],
+  "description": "Immanuëlkerk (boerderij uit 1918, kerk sinds 2012) aan de Zuiderzeestraatweg 93 in Oldebroek: voorhuis onder een schilddak met kroonlijst, twee schoorstenen en een dakkapel, tussenzone met hogere goot en een deel onder een zadeldak van 44 graden met topgevel en deeldeur; vensters en deuren als nissen; X langs de nok van de voorgevel naar de achtergevel (zuidoost), Y naar het noordoosten, oorsprong in de deel op het maaiveld (NAP +2,85).",
+  "realWorld": {
+    "groundNapM": 2.85,
+    "frontHouseRidgeNapM": 10.8,
+    "frontHouseEavesNapM": 6.8,
+    "frontHouseRoofPitchDeg": 41.7,
+    "frontHouseHipPitchDeg": 59.5,
+    "chimneyTopNapM": 11.45,
+    "dormerRidgeNapM": 9.3,
+    "barnRidgeNapM": 10.88,
+    "barnEavesNapM": [
+      5.32,
+      5.03
+    ],
+    "barnRoofPitchDeg": 44.4,
+    "lengthM": 30.96,
+    "widthM": 11.61,
+    "built": 1918,
+    "churchSince": 2012
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Oldebroek,_Zuiderzeestraatweg_93_-_Hersteld_Hervormde_Kerk",
+    "https://commons.wikimedia.org/wiki/File:Oldebroek_GM_Zuiderzeestraatweg_93.jpg",
+    "https://www.openstreetmap.org/way/282439478",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0269100000001456",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "immanuelkerk-oldebroek-1-1000.stl",
+    "immanuelkerk-oldebroek-1-100.stl"
+  ]
+}
