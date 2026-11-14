@@ -1,0 +1,95 @@
+{
+  "name": "Kerk van Noordwijk",
+  "file": "kerk-van-noordwijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    213164.24,
+    576258.77
+  ],
+  "xAxis": [
+    0.9486,
+    0.316477
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6,
+      -4.3
+    ],
+    [
+      -2,
+      -4.3
+    ],
+    [
+      2,
+      -4.3
+    ],
+    [
+      6,
+      -4.3
+    ],
+    [
+      -6,
+      4.3
+    ],
+    [
+      -2,
+      4.3
+    ],
+    [
+      2,
+      4.3
+    ],
+    [
+      6,
+      4.3
+    ],
+    [
+      -8.8,
+      -1.5
+    ],
+    [
+      -8.8,
+      1.5
+    ],
+    [
+      8.8,
+      -1.5
+    ],
+    [
+      8.8,
+      1.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0025100000006394"
+  ],
+  "description": "Oorsprong in het midden van de BAG-contour, X langs de nok naar het oosten (18,45 graden ten noorden van oost); rechtgesloten romanogotische zaalkerk onder een zadeldak van 50 graden met bakgoten, verbrede gevelhoeken, schouderstukken en een postament op de oostgevel, spitsboogvensters in verdiepte boogvelden, noordingang, halfrond venster en twee rondboogvensters in de oostgevel, en de houten dakruiter op het westeinde met galmgaten, kroonlijst en achtkante naaldspits.",
+  "realWorld": {
+    "groundNapM": 3.45,
+    "lengthM": 16.1,
+    "widthM": 7.1,
+    "gutterNapM": 7.65,
+    "ridgeNapM": 12.03,
+    "roofPitchDeg": 50.2,
+    "eastPedestalNapM": 12.6,
+    "turretPlanM": 1.9,
+    "turretCorniceNapM": 14.4,
+    "spireTopNapM": 18.8,
+    "ahnDsmMaxNapM": 16.83
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Noordwijk",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Noordwijk,_Groningen)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0025100000006394",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://www.openstreetmap.org/way/279034551"
+  ],
+  "printFiles": [
+    "kerk-van-noordwijk-1-1000.stl",
+    "kerk-van-noordwijk-1-100.stl"
+  ]
+}
