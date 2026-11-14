@@ -1,0 +1,111 @@
+{
+  "name": "Sint-Vituskerk Tytsjerk",
+  "file": "sint-vituskerk-tytsjerk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    190216,
+    580079.6
+  ],
+  "xAxis": [
+    0.99968,
+    0.0253
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6,
+      -4.1
+    ],
+    [
+      -1,
+      -4.1
+    ],
+    [
+      -6,
+      4.2
+    ],
+    [
+      -1,
+      4.2
+    ],
+    [
+      5.8,
+      -5.8
+    ],
+    [
+      5.8,
+      5.3
+    ],
+    [
+      12.8,
+      2.9
+    ],
+    [
+      14.1,
+      0
+    ],
+    [
+      12.9,
+      -3.1
+    ],
+    [
+      -12.9,
+      0
+    ],
+    [
+      -10.4,
+      -2.5
+    ],
+    [
+      -10.4,
+      2.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0737100000025036"
+  ],
+  "description": "Sint-Vituskerk (1716-1726, in 1892 kruiskerk, toren 1905) in Tytsjerk, Buorren 42: schip onder een zadeldak van 53 graden met vier kajuiten, korte transeptarmen onder zadeldaken tussen schoudergevels met pilasters, schouderblokken en tuit, vijfzijdige apsis onder een vijfzijdig schilddak, vensters als nissen; westtoren met spaarvelden en galmgaten, gootlijst, achtzijdig tentdak met vier uurwerkkajuiten, uivormige insnoering en achtkantige spits; X langs de as naar de apsis (oost), Y naar het noorden, oorsprong op RD 190216,0, 580079,6 in het schip op het maaiveld (NAP +1,25).",
+  "realWorld": {
+    "groundNapM": 1.25,
+    "naveRidgeNapM": 11.2,
+    "naveEavesNapM": 6.65,
+    "roofPitchDeg": 52.8,
+    "transeptRidgeNapM": 11.2,
+    "transeptEavesNapM": 6.34,
+    "transeptRoofPitchDeg": 58.3,
+    "transeptGableTopNapM": 13,
+    "towerCorniceNapM": 15,
+    "towerClockPedimentNapM": 18.2,
+    "towerOnionTopNapM": 21.1,
+    "towerSpireTipNapM": 27.25,
+    "churchM": [
+      22.1,
+      9.65
+    ],
+    "towerM": [
+      3.56,
+      3.6
+    ],
+    "built": "1716-1726",
+    "rebuilt": 1892,
+    "towerBuilt": 1905,
+    "bagBouwjaar": 1720,
+    "rijksmonument": 512578
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Vituskerk_(Tietjerk)",
+    "https://reliwiki.nl/index.php/Tytsjerk,_Buorren_42_-_Sint-Vituskerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/512578",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Vituskerk,_Tytsjerk",
+    "https://www.openstreetmap.org/way/277549506",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0737100000025036",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-vituskerk-tytsjerk-1-1000.stl",
+    "sint-vituskerk-tytsjerk-1-100.stl"
+  ]
+}
