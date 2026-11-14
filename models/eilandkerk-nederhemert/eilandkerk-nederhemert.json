@@ -1,0 +1,103 @@
+{
+  "name": "Eilandkerk Nederhemert",
+  "file": "eilandkerk-nederhemert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    138408.77,
+    417911.7
+  ],
+  "xAxis": [
+    0.99616,
+    0.0875
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -2.6,
+      -5.49
+    ],
+    [
+      2.05,
+      -5.49
+    ],
+    [
+      -2.6,
+      5.51
+    ],
+    [
+      2.05,
+      5.51
+    ],
+    [
+      6.6,
+      -3.79
+    ],
+    [
+      8.2,
+      0
+    ],
+    [
+      6.6,
+      3.81
+    ],
+    [
+      -6.7,
+      -4.89
+    ],
+    [
+      -6.7,
+      5.21
+    ],
+    [
+      -9.2,
+      -2.19
+    ],
+    [
+      -9.2,
+      2.21
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0297100000000366"
+  ],
+  "description": "Eilandkerk (voorheen Sint-Servaaskerk) in Nederhemert-Zuid: het laatgotische koor van omstreeks 1550 onder een steil zadeldak met een driezijdige sluiting met schilden, steunberen en spitsboogvensters in diepe spitsboognissen, en de westgevel van de herbouw van 1958 met hoekpinakels, een geveltoren met klokkenkamer en tentdak en een lage voorbouw onder een lessenaarsdak met de ingang; oorsprong midden in het koor, x-as langs de nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 4.95,
+    "baseNapM": 4.65,
+    "choirRidgeNapM": 18.6,
+    "choirEavesNapM": 12.95,
+    "annexEavesNapM": 8.89,
+    "towerCorniceNapM": 20.75,
+    "towerTopNapM": 23.5,
+    "pinnacleTopNapM": 16.3,
+    "choirM": [
+      12.39,
+      9.38
+    ],
+    "annexM": [
+      3.47,
+      8.53
+    ],
+    "towerM": [
+      2.4,
+      2.4
+    ],
+    "built": "koor ca. 1550-1560; toren en schip verwoest 1944; westgevel, geveltoren en voorbouw 1955-1958"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Eilandkerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/23626",
+    "https://www.wikidata.org/wiki/Q17410276",
+    "https://commons.wikimedia.org/wiki/Category:Eilandkerk_(Nederhemert)",
+    "https://www.openstreetmap.org/way/270684765",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0297100000000366",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "eilandkerk-nederhemert-1-1000.stl",
+    "eilandkerk-nederhemert-1-100.stl"
+  ]
+}
