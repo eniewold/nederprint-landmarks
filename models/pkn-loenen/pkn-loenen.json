@@ -1,0 +1,112 @@
+{
+  "name": "PKN Loenen",
+  "file": "pkn-loenen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198173.77,
+    458993.45
+  ],
+  "xAxis": [
+    0.97237,
+    0.23345
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -14.67,
+      0.04
+    ],
+    [
+      -14.67,
+      2.76
+    ],
+    [
+      -12.17,
+      -2.63
+    ],
+    [
+      -8.37,
+      -4.67
+    ],
+    [
+      0,
+      -7.83
+    ],
+    [
+      4.73,
+      -5.83
+    ],
+    [
+      6.13,
+      -4.67
+    ],
+    [
+      9.11,
+      0
+    ],
+    [
+      6.13,
+      4.67
+    ],
+    [
+      0,
+      8.07
+    ],
+    [
+      -6.87,
+      8.14
+    ],
+    [
+      -10.67,
+      5.13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0200100000700586"
+  ],
+  "description": "Nederlandse Hervormde Kerk (PKN) aan de Beekbergerweg in Loenen: kruiskerk (oude dorpskerk, in 1831 naar het oosten verlengd, in 1861 dwarsarmen) onder vier pannen zadeldaken met kilgoten, kopgevels met hoeklisenen, verhoogde gevelrand, rondboogvenster en oculus, een westtoren van drie geledingen met spitsboogvenster, portaal en galmgaten onder een geknikte achtzijdige naaldspits, een veelhoekig traptorentje en een platte aanbouw aan de noordkant; oorsprong op de kruising van de nokken, x-as langs de lange nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 29,
+    "groundNapWestM": 29.5,
+    "baseNapM": 28.7,
+    "ridgeNapM": 39.7,
+    "naveEavesNapM": 35.99,
+    "transeptEavesNapM": 36.2,
+    "towerCorniceNapM": 41.05,
+    "spireTopNapM": 49.6,
+    "turretTopNapM": 39,
+    "annexRoofNapM": [
+      32.95,
+      32.45
+    ],
+    "naveM": [
+      19.12,
+      7.73
+    ],
+    "transeptM": [
+      7.860000000000001,
+      14.29
+    ],
+    "towerM": [
+      3.4,
+      3.75
+    ],
+    "built": "toren middeleeuws, schip verlengd 1831, dwarsarmen 1861"
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8180",
+    "https://www.wikidata.org/wiki/Q17613413",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk_(Loenen)",
+    "https://www.openstreetmap.org/way/51024645",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0200100000700586",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "pkn-loenen-1-1000.stl",
+    "pkn-loenen-1-100.stl"
+  ]
+}
