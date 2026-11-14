@@ -1,0 +1,88 @@
+{
+  "name": "Beth Knesset Jitzchak Nijmegen",
+  "file": "beth-knesset-jitzchak-nijmegen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187814,
+    429045
+  ],
+  "xAxis": [
+    0.95106,
+    0.30902
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12,
+      -6.05
+    ],
+    [
+      -9,
+      -6.05
+    ],
+    [
+      -6,
+      -6.05
+    ],
+    [
+      -3,
+      -6.05
+    ],
+    [
+      0,
+      -6.05
+    ],
+    [
+      3,
+      -6.05
+    ],
+    [
+      6,
+      -6.05
+    ],
+    [
+      9,
+      -6.05
+    ],
+    [
+      10.8,
+      -6.05
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0268100000045637",
+    "NL.IMBAG.Pand.0268100000045529"
+  ],
+  "description": "Synagoge uit 1756 met dubbel schilddak, kroonlijst, classicistische ingangspartij en hoge rondboogvensters, met links het tussenlid met deur 19 en het schooltje uit 1872 met geschulpte topgevel; X langs de Nonnenstraat, voorgevel naar -Y, voet tot NAP +13,8 omdat het terrein achter en aan de Nonnenplaats 2,2 tot 4,3 m lager ligt dan de straat.",
+  "realWorld": {
+    "streetNapM": 18.8,
+    "courtyardNapM": 16.6,
+    "synagogueRidgeNapM": 31.28,
+    "synagogueValleyNapM": 28.46,
+    "synagogueEaveNapM": 26,
+    "schoolRidgeNapM": 27.6,
+    "schoolGableTopNapM": 28.5,
+    "schoolEaveNapM": 23.1,
+    "bayRoofNapM": 22.97,
+    "annexRoofNapM": 21.7,
+    "footprintM": [
+      14.8,
+      10.3
+    ]
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31157",
+    "https://nl.wikipedia.org/wiki/Synagoge_(Nijmegen)",
+    "https://www.openstreetmap.org/way/280744316",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0268100000045637",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0268100000045529",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Synagogue,_Nijmegen"
+  ],
+  "printFiles": [
+    "beth-knesset-jitzchak-nijmegen-1-1000.stl",
+    "beth-knesset-jitzchak-nijmegen-1-100.stl"
+  ]
+}
