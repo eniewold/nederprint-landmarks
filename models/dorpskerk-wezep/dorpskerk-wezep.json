@@ -1,0 +1,104 @@
+{
+  "name": "Dorpskerk Wezep",
+  "file": "dorpskerk-wezep.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    196185.05,
+    497452.51
+  ],
+  "xAxis": [
+    0.56497,
+    -0.82511
+  ],
+  "groundOffsetMetres": -0.25,
+  "groundSamplePoints": [
+    [
+      -20.8,
+      -3.5
+    ],
+    [
+      -20.8,
+      3.5
+    ],
+    [
+      -14,
+      -6.1
+    ],
+    [
+      -7,
+      -6.1
+    ],
+    [
+      2,
+      -9.8
+    ],
+    [
+      10,
+      -9.8
+    ],
+    [
+      17.5,
+      -9.8
+    ],
+    [
+      21.7,
+      -6
+    ],
+    [
+      21.7,
+      4
+    ],
+    [
+      30.2,
+      15
+    ],
+    [
+      24,
+      23.3
+    ],
+    [
+      4,
+      9.5
+    ],
+    [
+      -17.5,
+      6.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0269100000009573"
+  ],
+  "description": "Hervormde Dorpskerk aan de Stationsweg in Wezep: zaalkerk van 1862 met topgevel tussen witte hoekpilasters, ingangsomlijsting en houten dakruiter met naaldspits, het steile dwarsvolume van 1911 met spitsboogvenster en schoorsteen, de aanbouw van 1938 onder een afgeknot schilddak met drie dakkapellen en uitbouw, lage aanbouwen langs het schip en de platte uitbreiding van 2008; vensters als blinde nissen; oorsprong op de as van het schip 20 m achter de voorgevel, x-as langs de as naar achteren (-55,6 graden in RD, zuidoost), +y naar het noordoosten.",
+  "realWorld": {
+    "groundNapM": 4.1,
+    "baseNapM": 3.7499999999999996,
+    "naveRidgeNapM": 15.45,
+    "naveEavesNapM": 10.1,
+    "naveRoofSlopeDeg": 45,
+    "turretTopNapM": 18.15,
+    "spireTopNapM": 22.4,
+    "transeptRidgeNapM": 21.35,
+    "transeptEavesNapM": 10.48,
+    "transeptRoofSlopeDeg": 53,
+    "extension1938FlatNapM": 12.25,
+    "extension1938EavesNapM": 9,
+    "extension2008RoofNapM": 7.64,
+    "lengthM": 49.46,
+    "transeptSpanM": 17.7,
+    "built": "1862 (schip), 1911 (dwarsvolume), 1938 (aanbouw), 2008 (uitbreiding)"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Wezep,_Stationsweg_2_-_Dorpskerk",
+    "https://www.openstreetmap.org/way/271568491",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0269100000009573",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "dorpskerk-wezep-1-1000.stl",
+    "dorpskerk-wezep-1-100.stl"
+  ]
+}
