@@ -1,0 +1,94 @@
+{
+  "name": "Bronkerk Ugchelen",
+  "file": "bronkerk-ugchelen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    192332.1,
+    466503.84
+  ],
+  "xAxis": [
+    -0.34857,
+    0.93728
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -7,
+      6.4
+    ],
+    [
+      -2,
+      6.4
+    ],
+    [
+      3,
+      6.4
+    ],
+    [
+      6.5,
+      7
+    ],
+    [
+      -7,
+      -6.4
+    ],
+    [
+      -3,
+      -6.4
+    ],
+    [
+      -1,
+      -12.5
+    ],
+    [
+      4,
+      -15.4
+    ],
+    [
+      -12.3,
+      0
+    ],
+    [
+      -9.6,
+      3.5
+    ],
+    [
+      -9.6,
+      -3.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0200100000301077"
+  ],
+  "description": "Hervormde zaalkerk (1924) onder een steil zadeldak met voortoren met zadeldak (1932) aan de voorgevel (-x), glazen erker aan de westgevel en halfronde aanbouw (1992) aan de oostkant; oorsprong midden in het schip.",
+  "realWorld": {
+    "groundNapM": 28.95,
+    "ridgeNapM": 41.62,
+    "eavesWallNapM": 33.41,
+    "roofPitchDeg": 56.7,
+    "towerEavesNapM": 43.06,
+    "towerRidgeNapM": 46.1,
+    "annexRoofNapM": 33.05,
+    "annexRadiusM": 11.47,
+    "naveLengthM": 17.3,
+    "naveWidthM": 10.8,
+    "towerPlanM": [
+      3.71,
+      3.8
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Ugchelen,_Hoenderloseweg_10_-_Bronkerk",
+    "https://www.openstreetmap.org/way/262885977",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0200100000301077",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "bronkerk-ugchelen-1-1000.stl",
+    "bronkerk-ugchelen-1-100.stl"
+  ]
+}
