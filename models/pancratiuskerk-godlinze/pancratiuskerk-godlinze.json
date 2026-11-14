@@ -1,0 +1,108 @@
+{
+  "name": "Pancratiuskerk Godlinze",
+  "file": "pancratiuskerk-godlinze.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    249995.02,
+    599399.3
+  ],
+  "xAxis": [
+    0.994881,
+    0.101056
+  ],
+  "groundOffsetMetres": -0.55,
+  "groundSamplePoints": [
+    [
+      -9,
+      -5.5
+    ],
+    [
+      -1,
+      -5.5
+    ],
+    [
+      7,
+      -5.5
+    ],
+    [
+      14,
+      -5.5
+    ],
+    [
+      -9,
+      5.5
+    ],
+    [
+      -1,
+      5.5
+    ],
+    [
+      7,
+      5.5
+    ],
+    [
+      14,
+      5.5
+    ],
+    [
+      19.6,
+      0
+    ],
+    [
+      17.6,
+      -4.2
+    ],
+    [
+      17.6,
+      4.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0010100000014339"
+  ],
+  "description": "Oorsprong midden tussen de langsgevels van het schip op NAP +5,75 m, +X langs de nok naar het oosten, toren op -X; eenbeukige romanogotische kerk met driezijdig gesloten koor onder één dak met schilden en de westtoren in drie geledingen met zadeldak tussen topgevels; dakvlakken en hoogtes uit het AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 5.75,
+    "churchBaseM": [
+      31.9,
+      9.4
+    ],
+    "churchRidgeNapM": 19.13,
+    "churchRoofPitchDeg": 52.6,
+    "churchEaveNapM": 12.97,
+    "towerBaseM": [
+      7.9,
+      7.9
+    ],
+    "towerStagesNapM": [
+      15.6,
+      21.3
+    ],
+    "towerEaveNapM": 27.5,
+    "towerRidgeNapM": 34.3,
+    "towerRoofPitchDeg": 61.8
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0010100000014339",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9469",
+    "https://nl.wikipedia.org/wiki/Pancratiuskerk_(Godlinze)",
+    "https://www.openstreetmap.org/way/48350806",
+    "https://commons.wikimedia.org/wiki/Category:Pancratiuskerk_(Godlinze)",
+    "https://commons.wikimedia.org/wiki/File:Godlinze_-_hervormde_kerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:Godlinze_-_hervormde_kerk_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Romanogotische_kerk_van_Godlinze.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_ZUIDZIJDE_-_Godlinze_-_20315020_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_ZUIDGEVEL_-_Godlinze_-_20261954_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_WESTZIJDE_EN_NOORDZIJDE_-_Godlinze_-_20315019_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Toren_vanuit_het_westen_-_Godlinze_-_20078710_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hervormde_Kerk_en_toren_op_omgracht_kerkhof_vanuit_het_zuid-oosten_-_Godlinze_-_20078711_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "pancratiuskerk-godlinze-1-1000.stl",
+    "pancratiuskerk-godlinze-1-100.stl"
+  ]
+}
