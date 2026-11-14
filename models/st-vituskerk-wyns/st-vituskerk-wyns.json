@@ -1,0 +1,107 @@
+{
+  "name": "St. Vituskerk Wyns",
+  "file": "st-vituskerk-wyns.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    184706,
+    585105.5
+  ],
+  "xAxis": [
+    0.99676,
+    0.08037
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -2,
+      -4.45
+    ],
+    [
+      2,
+      -4.45
+    ],
+    [
+      8,
+      -3.85
+    ],
+    [
+      -1,
+      4.3
+    ],
+    [
+      3,
+      4.3
+    ],
+    [
+      8,
+      3.75
+    ],
+    [
+      12.7,
+      -3
+    ],
+    [
+      13.85,
+      -0.06
+    ],
+    [
+      12.7,
+      2.9
+    ],
+    [
+      -9.2,
+      0.3
+    ],
+    [
+      -6.5,
+      -2.37
+    ],
+    [
+      -6,
+      5.83
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0737100000002950"
+  ],
+  "description": "St. Vituskerk (circa 1200) in Wyns, Wyns 31: laatromaans eenbeukig schip en smaller, hoger koor met vijfzijdige sluiting onder één zadeldak van 58 graden met schilden, vensters en spaarvelden als nissen; westtoren met zadeldak tussen topgevels met pinakels en galmgaten; lijkenhuisje onder een flauw zadeldak tegen de noordzijde van de toren; X langs de as naar het koor (oost), Y naar het noorden, oorsprong op RD 184706,0, 585105,5 in het schip op het maaiveld (NAP +2,4).",
+  "realWorld": {
+    "groundNapM": 2.4,
+    "ridgeNapM": 12.7,
+    "naveEavesNapM": 6.84,
+    "choirEavesNapM": 7.79,
+    "roofPitchDeg": 57.9,
+    "towerEavesNapM": 15.1,
+    "towerRidgeNapM": 18.5,
+    "towerPinnacleNapM": 19.4,
+    "annexRidgeNapM": 5.7,
+    "churchM": [
+      17.71,
+      7.35
+    ],
+    "towerM": [
+      3.95,
+      3.92
+    ],
+    "built": "circa 1200",
+    "towerRecased": 1862,
+    "annexBuilt": "circa 1890",
+    "bagBouwjaar": 1300,
+    "rijksmonument": 35690
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Wyns,_Wyns_31_-_Vituskerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35690",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Vituskerk_(Wyns)",
+    "https://www.openstreetmap.org/way/277545412",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0737100000002950",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "st-vituskerk-wyns-1-1000.stl",
+    "st-vituskerk-wyns-1-100.stl"
+  ]
+}
