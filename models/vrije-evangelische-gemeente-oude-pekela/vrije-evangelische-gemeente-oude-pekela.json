@@ -1,0 +1,94 @@
+{
+  "name": "Vrije Evangelische Gemeente Oude Pekela",
+  "file": "vrije-evangelische-gemeente-oude-pekela.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    263223.145,
+    569337.382
+  ],
+  "xAxis": [
+    0.91472,
+    0.4041
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -5.25,
+      -9.7
+    ],
+    [
+      4.75,
+      -9.7
+    ],
+    [
+      -4.25,
+      0.28
+    ],
+    [
+      -0.25,
+      0.28
+    ],
+    [
+      -8.25,
+      -7.5
+    ],
+    [
+      -8.25,
+      -1.92
+    ],
+    [
+      7.97,
+      -6
+    ],
+    [
+      7.97,
+      4
+    ],
+    [
+      1.4,
+      4
+    ],
+    [
+      0.77,
+      12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0765100000003179"
+  ],
+  "description": "Zaalkerk uit 1890: zaal onder zadeldak met schild aan de achterkant, tuitgevel met schouderstukken en middenrisaliet naar de straat, haakse vleugel onder zadeldak en platte aanbouw; oorsprong in de zaal bij de vleugel, X-as langs de zuidgevel van de voorgevel naar achteren (voorgevel aan -X).",
+  "realWorld": {
+    "groundNapM": 1.5,
+    "eaveAtWallNapM": 6.33,
+    "ridgeNapM": 10.45,
+    "roofPitchDeg": 44,
+    "hipPitchDeg": 53,
+    "gableTopNapM": 10.95,
+    "wingEaveNapM": 5.19,
+    "wingRidgeNapM": 8.05,
+    "annexRoofNapM": 4.75,
+    "hallM": [
+      14.52,
+      8.58
+    ],
+    "wingM": [
+      5.1,
+      9.87
+    ],
+    "built": 1890
+  },
+  "sources": [
+    "https://www.openstreetmap.org/way/285636148",
+    "https://commons.wikimedia.org/wiki/Category:Vrije_Evangelische_Gemeente_(Oude_Pekela)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0765100000003179",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "vrije-evangelische-gemeente-oude-pekela-1-1000.stl",
+    "vrije-evangelische-gemeente-oude-pekela-1-100.stl"
+  ]
+}
