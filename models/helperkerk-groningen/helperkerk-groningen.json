@@ -1,0 +1,108 @@
+{
+  "name": "Helperkerk Groningen",
+  "file": "helperkerk-groningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    234928.88,
+    579820.79
+  ],
+  "xAxis": [
+    0.953717,
+    0.300706
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -11,
+      5.8
+    ],
+    [
+      -6,
+      5.8
+    ],
+    [
+      -1.5,
+      5.8
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      -11,
+      -5.8
+    ],
+    [
+      -6,
+      -5.8
+    ],
+    [
+      -1.5,
+      -5.8
+    ],
+    [
+      4,
+      -8.2
+    ],
+    [
+      9,
+      -8.2
+    ],
+    [
+      -16.4,
+      -1.8
+    ],
+    [
+      -16.4,
+      1.8
+    ],
+    [
+      -13.8,
+      3.6
+    ],
+    [
+      -13.8,
+      -3.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0014100010907537"
+  ],
+  "description": "Oorsprong op de nok van het schip op het maaiveld (NAP +5,90 m), +X langs de nok naar het oosten, toren en voorgevel aan de Coendersweg op -X; zaalkerk van 1900 met topgevel, witte hoekpijlers, lisenen en spitsboogvensters, middentoren met kroonlijst en achtkante spits met klokvormige voet, en de bredere vleugel van 1938 onder een schilddak; dakvlakken en hoogtes uit het AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 5.9,
+    "naveWidthM": 9.76,
+    "lengthM": 28.38,
+    "ridgeNapM": 16.51,
+    "navePitchDeg": 35.1,
+    "naveEaveNapM": 13.08,
+    "wingM": [
+      10.38,
+      14.17
+    ],
+    "towerM": [
+      2.73,
+      2.64
+    ],
+    "towerCorniceNapM": 21.2,
+    "spireTopNapM": 26.1
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010907537",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://nl.wikipedia.org/wiki/Helperkerk",
+    "https://reliwiki.nl/index.php/Groningen,_Coendersweg_58_-_Helperkerk",
+    "https://commons.wikimedia.org/wiki/File:20120610_Helperkerk_Helpman_Groningen_NL.jpg"
+  ],
+  "printFiles": [
+    "helperkerk-groningen-1-1000.stl",
+    "helperkerk-groningen-1-100.stl"
+  ]
+}
