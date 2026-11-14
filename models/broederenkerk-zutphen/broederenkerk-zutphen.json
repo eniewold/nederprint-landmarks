@@ -1,0 +1,106 @@
+{
+  "name": "Broederenkerk Zutphen",
+  "file": "broederenkerk-zutphen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    210295,
+    461901.64
+  ],
+  "xAxis": [
+    0.984808,
+    -0.173648
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -21.8,
+      -10
+    ],
+    [
+      -10.15,
+      -10
+    ],
+    [
+      7.1,
+      -10
+    ],
+    [
+      -4.55,
+      -11.6
+    ],
+    [
+      13.2,
+      -5.9
+    ],
+    [
+      23,
+      -5.9
+    ],
+    [
+      29.4,
+      0.1
+    ],
+    [
+      27.5,
+      5.6
+    ],
+    [
+      -15,
+      14.9
+    ],
+    [
+      0,
+      15
+    ],
+    [
+      -26.1,
+      0.35
+    ],
+    [
+      -26.1,
+      7.7
+    ],
+    [
+      -26.1,
+      -7.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0301100000005195"
+  ],
+  "description": "Gotische dominicanenkerk: driebeukig basilicaal schip met schoorbogen over de lessenaarsdaken, diep koor met driezijdige sluiting onder één zadeldak met schild, dakruiter van 1772, zuidportaal met fronton en attiek, kloostergang tegen de noordbeuk; oorsprong RD (210295, 461901.64), +X langs de nok naar het koor.",
+  "realWorld": {
+    "groundNapM": 10,
+    "ridgeNapM": 32.95,
+    "naveEaveSouthNapM": 25.81,
+    "naveEaveNorthNapM": 25.54,
+    "southAisleEaveNapM": 17.99,
+    "cloisterEaveNapM": 13.45,
+    "ridgeTurretCorniceNapM": 40.8,
+    "ridgeTurretTipNapM": 47.2,
+    "lengthM": 56.7,
+    "widthM": 25.2
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0301100000005195",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/41172",
+    "https://nl.wikipedia.org/wiki/Broederenkerk_(Zutphen)",
+    "https://commons.wikimedia.org/wiki/File:Zutphen_Broederenkerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:Broederenkerk_Zutphen.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zutphen_Bruderkirche.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zutphen,_toren_van_de_Broederenkerk_RM41172_IMG_5619_2018-07-15_09.47.jpg",
+    "https://commons.wikimedia.org/wiki/File:Achtergevel_van_de_Broederenkerk_te_Zutphen_-_Zutphen_-_20226846_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zijgevel_van_de_Broederenkerk_te_Zutphen_-_Zutphen_-_20226847_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:De_voorgevel_van_de_Broederenkerk_te_Zutphen_-_Zutphen_-_20226845_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Noordzijde_van_de_kerk_van_het_vm._Dominicanenklooster_te_Zutphen,_de_Broederenkerk_-_Zutphen_-_20163758_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zuidportaal_van_de_voormalige_Domicanenkerk_te_Zutphen_-_Zutphen_-_20226903_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "broederenkerk-zutphen-1-1000.stl",
+    "broederenkerk-zutphen-1-100.stl"
+  ]
+}
