@@ -1,0 +1,105 @@
+{
+  "name": "Sint-Martinuskerk Gaanderen",
+  "file": "st-martinus-gaanderen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    221183.51,
+    439399.86
+  ],
+  "xAxis": [
+    0.92321,
+    0.3843
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      7.2,
+      -10.4
+    ],
+    [
+      17.2,
+      -10.6
+    ],
+    [
+      27.5,
+      -6.6
+    ],
+    [
+      27.2,
+      0.4
+    ],
+    [
+      14.2,
+      13
+    ],
+    [
+      5.2,
+      14.8
+    ],
+    [
+      -15,
+      0
+    ],
+    [
+      -6.8,
+      10.3
+    ],
+    [
+      0,
+      -13.7
+    ],
+    [
+      -11.6,
+      -11.6
+    ],
+    [
+      -3.8,
+      -25.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0222100000593164"
+  ],
+  "description": "Sint-Martinuskerk in Gaanderen (neogotische hallenkerk van H. Hoogenkamp, 1913-1914, tegen de toren van 1892): drie evenwijdige zadeldaken van middenschip en zijbeuken, een even hoog dwarsschip met driezijdige sluitingen, het koor met driezijdige sluiting, steunberen en spitsboogvensters als nissen, lage aanbouwen met lessenaarsdaken en platte daken, de pastorie met zadeldak, en de oosttoren met hoeksteunberen, traptorentje, galmgaten en achtzijdige naaldspits. X langs het schip naar het oosten (de straatkant met de toren), Y naar het noordnoordwesten, oorsprong op de kruising van de nokken op het maaiveld (NAP +15,25).",
+  "realWorld": {
+    "groundNapM": 15.25,
+    "naveRidgeNapM": 33.35,
+    "aisleRidgeNapM": 30.85,
+    "eavesNapM": 26.35,
+    "roofPitchDeg": 59.5,
+    "leanToPitchDeg": 19,
+    "presbyteryRidgeNapM": 29.5,
+    "towerEavesNapM": 36.4,
+    "spireTopNapM": 52.2,
+    "stairTurretTopNapM": 32.2,
+    "towerM": [
+      5.5,
+      5.6
+    ],
+    "lengthM": 40.8,
+    "transeptLengthM": 26,
+    "widthM": 19,
+    "towerBuilt": 1892,
+    "consecrated": 1914,
+    "architects": [
+      "G. te Riele (toren)",
+      "H. Hoogenkamp (kerk)"
+    ],
+    "gemeentelijkMonument": true
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Gaanderen,_Kerkstraat_70_-_Martinus",
+    "https://commons.wikimedia.org/wiki/File:Kerkstraat_70_-72_Gaanderen.jpg",
+    "https://www.openstreetmap.org/way/54558993",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0222100000593164",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "st-martinus-gaanderen-1-1000.stl",
+    "st-martinus-gaanderen-1-100.stl"
+  ]
+}
