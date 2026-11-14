@@ -1,0 +1,114 @@
+{
+  "name": "Joriskerk Borculo",
+  "file": "joriskerk-borculo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    232823,
+    459143.5
+  ],
+  "xAxis": [
+    0.99872,
+    0.05059
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -15.3,
+      -2
+    ],
+    [
+      -15.3,
+      1
+    ],
+    [
+      -10.5,
+      -7.7
+    ],
+    [
+      -3.6,
+      -7.7
+    ],
+    [
+      1.8,
+      -7.7
+    ],
+    [
+      6.4,
+      -7.7
+    ],
+    [
+      16.4,
+      -1.8
+    ],
+    [
+      15.9,
+      4.5
+    ],
+    [
+      10.7,
+      7.85
+    ],
+    [
+      1.8,
+      7.85
+    ],
+    [
+      -3.6,
+      7.85
+    ],
+    [
+      -9.3,
+      7.85
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1859100000779334"
+  ],
+  "description": "Laatgotische tweebeukige kerk: schip met driezijdig gesloten koor onder een steile kap waarvan het noordvlak met een knik over de smalle noordbeuk doorloopt, lage aanbouw met driezijdige sluiting tegen de noordbeuk, steunberen, spitsboognissen en de zware westtoren met betegelde versnijding, bovenbouw van 1928 met galmgaten, tentdak en achtkante traptoren; oorsprong op de nok halverwege het schip, X-as langs de nok naar het oosten (2,9° linksom van RD-oost).",
+  "realWorld": {
+    "groundNapM": 17.25,
+    "ridgeNapM": 36.6,
+    "southEaveNapM": 28.2,
+    "roofKnickNapM": 28.66,
+    "aisleEaveNapM": 23.8,
+    "naveRoofPitchDeg": [
+      59.7,
+      58.3
+    ],
+    "aisleRoofPitchDeg": 49.5,
+    "towerBaseTopNapM": 28.2,
+    "towerEaveNapM": 39.6,
+    "towerTopNapM": 46.9,
+    "stairTurretTopNapM": 33,
+    "annexTopNapM": 23,
+    "towerPlanM": [
+      7.9,
+      9.8
+    ],
+    "planM": [
+      32.6,
+      16
+    ],
+    "built": [
+      1509,
+      1590
+    ],
+    "restored": 1928
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9881",
+    "https://archimon.nl/gelderland/borculoherv.html",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Joris,_Borculo",
+    "https://www.openstreetmap.org/way/53420635",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1859100000779334",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "joriskerk-borculo-1-1000.stl",
+    "joriskerk-borculo-1-100.stl"
+  ]
+}
