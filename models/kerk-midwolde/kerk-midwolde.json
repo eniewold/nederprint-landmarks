@@ -1,0 +1,107 @@
+{
+  "name": "Kerk Midwolde",
+  "file": "kerk-midwolde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    222216.2,
+    577540.35
+  ],
+  "xAxis": [
+    0.999523,
+    0.030887
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12,
+      -5.6
+    ],
+    [
+      -8,
+      -5.6
+    ],
+    [
+      -4,
+      -5.6
+    ],
+    [
+      0,
+      -5.6
+    ],
+    [
+      4,
+      -5.6
+    ],
+    [
+      7,
+      -5.6
+    ],
+    [
+      -12,
+      5.3
+    ],
+    [
+      -8,
+      5.3
+    ],
+    [
+      -4,
+      5.3
+    ],
+    [
+      0,
+      5.3
+    ],
+    [
+      4,
+      5.3
+    ],
+    [
+      7,
+      5.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0022100000010650"
+  ],
+  "description": "Oorsprong op de nok van het schip, X langs de nok naar het oosten (1,77 graden ten noorden van oost); romaans schip met recht gesloten koor onder één zadeldak, oostgevel met blinde spitsboognissen en pinakel, en de hoge slanke zadeldaktoren met schuin oplopende steunmassa's op de westhoeken, rondboogfries, galmgaten en pinakels.",
+  "realWorld": {
+    "groundNapM": 2.7,
+    "naveEaveNapM": [
+      8.96,
+      9.32
+    ],
+    "naveRidgeNapM": 16.5,
+    "roofPitchDeg": 55.4,
+    "naveLengthM": 25,
+    "naveWidthM": 9.75,
+    "choirWidthM": 9.5,
+    "towerPlanM": [
+      6.2,
+      6.1
+    ],
+    "towerEaveNapM": 28.6,
+    "towerRidgeNapM": 33.9,
+    "towerRoofPitchDeg": 58,
+    "towerPinnacleNapM": 34.9,
+    "towerButtressBaseM": [
+      8,
+      9.7
+    ],
+    "towerButtressTopNapM": 16.5
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Midwolde",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/23982",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Midwolde)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0022100000010650",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "kerk-midwolde-1-1000.stl",
+    "kerk-midwolde-1-100.stl"
+  ]
+}
