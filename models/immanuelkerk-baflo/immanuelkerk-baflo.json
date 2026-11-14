@@ -1,0 +1,95 @@
+{
+  "name": "Immanuelkerk Baflo",
+  "file": "immanuelkerk-baflo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    229907.123,
+    598053.936
+  ],
+  "xAxis": [
+    0.092371,
+    0.995725
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -12.92,
+      -3.75
+    ],
+    [
+      -13.02,
+      0.1
+    ],
+    [
+      -12.92,
+      4.25
+    ],
+    [
+      -8.12,
+      -6.25
+    ],
+    [
+      0.08,
+      -10.65
+    ],
+    [
+      6.38,
+      -6.25
+    ],
+    [
+      -8.62,
+      6.25
+    ],
+    [
+      -6.52,
+      7.75
+    ],
+    [
+      -6.52,
+      13.25
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0053100000006907"
+  ],
+  "description": "Gereformeerde kruiskerk uit 1877 (H. Wind), uitgebreid in 1926 en 1951: schip met tuitgevel en vierkante toren midden voor de gevel met witte kroonlijst en vierzijdige naaldspits op een uitgezwaaide voet, westarm met wolfseind, steilere oostarm als poortgebouw boven een doorgang, schild achter het schip, lager zadeldak en platte aanbouwen achter; oorsprong op de kruising van de nokken, X-as langs de nok van het schip van de voorgevel (zuid) naar achteren; de voet reikt 1,1 m onder het modelmaaiveld omdat het terrein naar achteren 1 m afloopt.",
+  "realWorld": {
+    "groundNapM": 3.6,
+    "groundRearNapM": 2.6,
+    "naveRidgeNapM": 14.37,
+    "naveEaveNapM": 10.33,
+    "roofPitchDeg": 36.9,
+    "crossRidgeNapM": 14.48,
+    "gatewayRoofPitchDeg": 47.2,
+    "westArmHipEndNapM": 12.37,
+    "towerCorniceNapM": 17.95,
+    "spireTopNapM": 24.5,
+    "rearRidgeNapM": 10.05,
+    "flatRoofsNapM": [
+      6.9,
+      7.2,
+      5.6
+    ],
+    "gatewayArchTopNapM": 8,
+    "inUse": 1877,
+    "extended": [
+      1926,
+      1951
+    ],
+    "architect": "H. Wind"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Baflo,_Heerestraat_34_-_Protestantse_Kerk",
+    "https://commons.wikimedia.org/wiki/File:Gereformeerde_kerk_Baflo.jpg",
+    "https://www.openstreetmap.org/way/271249136",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0053100000006907",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "immanuelkerk-baflo-1-1000.stl",
+    "immanuelkerk-baflo-1-100.stl"
+  ]
+}
