@@ -1,0 +1,93 @@
+{
+  "name": "Hervormde Kerk Noordhorn",
+  "file": "hervormde-kerk-noordhorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    222309.727,
+    586525.265
+  ],
+  "xAxis": [
+    0.996666,
+    0.081591
+  ],
+  "groundOffsetMetres": -0.55,
+  "groundSamplePoints": [
+    [
+      -9.4,
+      -5.72
+    ],
+    [
+      0.6,
+      -5.72
+    ],
+    [
+      10.6,
+      -5.72
+    ],
+    [
+      -9.4,
+      5.78
+    ],
+    [
+      0.6,
+      5.78
+    ],
+    [
+      10.6,
+      5.78
+    ],
+    [
+      14.5,
+      -2.92
+    ],
+    [
+      14.5,
+      2.88
+    ],
+    [
+      -20.3,
+      -1.92
+    ],
+    [
+      -20.3,
+      1.58
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0056100000001024"
+  ],
+  "description": "Eenbeukige middeleeuwse kerk met steil zadeldak, rechte oostgevel met spaarvelden en een westtoren (1765) met ingesnoerde achtkante naaldspits; oorsprong midden in de zaal, X-as langs de nok naar het oosten (toren aan -X).",
+  "realWorld": {
+    "groundNapM": 5.3,
+    "eaveNapM": 10.95,
+    "ridgeNapM": 17.2,
+    "roofPitchDeg": 51.8,
+    "towerEaveNapM": 24.2,
+    "spireFootNapM": 26.3,
+    "spireTopNapM": 42.3,
+    "naveM": [
+      27.2,
+      9.84
+    ],
+    "towerM": [
+      6.63,
+      6.68
+    ],
+    "built": "13e eeuw (schip), 1765 (toren)",
+    "rijksmonument": 41089
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Noordhorn,_Torenpad_1_-_Hervormde_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/41089",
+    "https://www.openstreetmap.org/way/278912666",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0056100000001024",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-kerk-noordhorn-1-1000.stl",
+    "hervormde-kerk-noordhorn-1-100.stl"
+  ]
+}
