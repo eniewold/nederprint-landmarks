@@ -1,0 +1,109 @@
+{
+  "name": "Edesche Concertzaal",
+  "file": "edesche-concertzaal.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    174298.06,
+    451194.02
+  ],
+  "xAxis": [
+    0.99813,
+    -0.06105
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -2.8,
+      11
+    ],
+    [
+      2.2,
+      11
+    ],
+    [
+      10.3,
+      -2.5
+    ],
+    [
+      10.3,
+      2.5
+    ],
+    [
+      0.2,
+      -17.3
+    ],
+    [
+      -7.8,
+      -17.3
+    ],
+    [
+      -17.8,
+      -20.4
+    ],
+    [
+      -23.7,
+      -8.5
+    ],
+    [
+      -23.7,
+      -12.5
+    ],
+    [
+      -18.5,
+      -2.5
+    ],
+    [
+      -18.5,
+      6.5
+    ],
+    [
+      -14.8,
+      8.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0228100000006233"
+  ],
+  "description": "Edesche Concertzaal, de voormalige Gereformeerde Kerk of Noorderkerk (A. Kool, 1903) aan de Amsterdamseweg 9 in Ede: kruiskerk met een noordarm met topgevel en groot rondboogvenster aan de straat, dwarsarmen met schilden en een korte zuidarm onder daken van 48 graden, de toren in de oksel met vierkante onderbouw, achtkante klokkenverdieping met galmgaten en kroonlijst en een achtkante spits met vier dakkapelletjes, het ingangsportaal ervoor, de vergaderzalen aan de westkant (zaal met zadeldak, vleugel met schild en dwarse topgevel) en de platte aanbouw van 1977 met de zuidelijke uitbouw; X langs de nok van de dwarsarm naar het oosten, Y naar het noorden, oorsprong op de viering op het maaiveld (NAP +20,25).",
+  "realWorld": {
+    "groundNapM": 20.25,
+    "ridgeNapM": 33.7,
+    "transeptEavesNapM": 28.14,
+    "naveEavesNapM": 28.21,
+    "roofPitchDeg": 48,
+    "towerBaseTopNapM": 30.5,
+    "belfryCorniceNapM": 35.85,
+    "spireTopNapM": 45.4,
+    "towerBaseM": 3.7,
+    "hallRidgeNapM": 30.2,
+    "wingRidgeNapM": 26.9,
+    "annexRoofNapM": 23.8,
+    "crossLengthM": [
+      19.3,
+      17.35
+    ],
+    "built": 1903,
+    "architect": "A. Kool",
+    "renovated": "1977 (aanbouw), 2012-2013"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Noorderkerk_(Ede)",
+    "https://reliwiki.nl/index.php/Ede,_Amsterdamseweg_9_-_Noorderkerk",
+    "https://www.wikidata.org/wiki/Q2202579",
+    "https://commons.wikimedia.org/wiki/Category:Noorderkerk_(Ede)",
+    "https://commons.wikimedia.org/wiki/File:Noorderkerk_Ede01.JPG",
+    "https://commons.wikimedia.org/wiki/File:Noorderkerk_Ede3.JPG",
+    "https://commons.wikimedia.org/wiki/File:Noorderkerk_Ede_portaal.JPG",
+    "https://www.openstreetmap.org/way/271603299",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0228100000006233",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "edesche-concertzaal-1-1000.stl",
+    "edesche-concertzaal-1-100.stl"
+  ]
+}
