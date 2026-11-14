@@ -1,0 +1,115 @@
+{
+  "name": "Oude Kerk Ede",
+  "file": "oude-kerk-ede.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    174506.95,
+    450893.51
+  ],
+  "xAxis": [
+    0.96593,
+    -0.25882
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -22,
+      -5.85
+    ],
+    [
+      -22,
+      5.9
+    ],
+    [
+      -13.9,
+      -10.7
+    ],
+    [
+      -4.5,
+      -10.7
+    ],
+    [
+      -13.9,
+      10.5
+    ],
+    [
+      -4.5,
+      10.5
+    ],
+    [
+      4.9,
+      -15
+    ],
+    [
+      9.7,
+      -15
+    ],
+    [
+      4.9,
+      14.9
+    ],
+    [
+      17.45,
+      -5.85
+    ],
+    [
+      17.4,
+      5.55
+    ],
+    [
+      27.1,
+      -0.15
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0228100000030468"
+  ],
+  "description": "Oude Kerk in Ede (laatgotische kruiskerk, 15e-16e eeuw, rijksmonument 14452): westtoren van drie geledingen met boogfries, borstwering en een leien spits tot NAP +70,0, een schip onder een zadeldak van 47 graden met zijbeuken onder lessenaarsdaken, een hoger dwarsschip met afgewolfde kopgevels, de kruising en het diepe koor onder één zadeldak van 57 graden met een trapgevel boven het schip en een 5/8-sluiting, een dakruiter met naald op de kruising, de sacristie, de traptoren tegen het noordertransept, steunberen en spitsboogvensters als nissen; X langs de nok van het schip naar het koor (oostzuidoost), Y naar het noordnoordoosten, oorsprong in het schip op het maaiveld (NAP +22,4).",
+  "realWorld": {
+    "groundNapM": 22.4,
+    "naveRidgeNapM": 39.2,
+    "naveEavesNapM": 33.85,
+    "aisleEavesNapM": 30.1,
+    "transeptRidgeNapM": 44.05,
+    "transeptEavesNapM": 36.64,
+    "choirEavesNapM": 36.53,
+    "roofPitchDeg": {
+      "nave": 47,
+      "transeptChoir": 57,
+      "apse": 63.6
+    },
+    "towerBalustradeNapM": 54.85,
+    "spireTopNapM": 70,
+    "ridgeTurretTopNapM": 50.6,
+    "stairTurretTopNapM": 38.5,
+    "churchM": [
+      53.23,
+      28.21
+    ],
+    "towerM": [
+      9.9,
+      10.05
+    ],
+    "built": "15e-begin 16e eeuw, toren 15e eeuw met 17e-eeuwse bekroning"
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/14452",
+    "https://nl.wikipedia.org/wiki/Oude_Kerk_(Ede)",
+    "https://www.openstreetmap.org/way/271602340",
+    "https://commons.wikimedia.org/wiki/File:Ede,_de_Oude_Kerk_RM14452_foto1_2012-05-27_10.13.JPG",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_zuid-west_zijde_-_Ede_-_20066836_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_oost-zijde_-_Ede_-_20066832_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_noord-zijde_-_Ede_-_20066830_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Toren_van_de_Oude_kerk_(Ede).jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0228100000030468",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "oude-kerk-ede-1-1000.stl",
+    "oude-kerk-ede-1-100.stl"
+  ]
+}
