@@ -1,0 +1,105 @@
+{
+  "name": "Albatroshuis Nieuwe Pekela",
+  "file": "albatroshuis-nieuwe-pekela.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    261500.8,
+    567623.8
+  ],
+  "xAxis": [
+    0.761538,
+    -0.64812
+  ],
+  "groundOffsetMetres": -0.65,
+  "groundSamplePoints": [
+    [
+      -5.5,
+      5
+    ],
+    [
+      -1.5,
+      5
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      5.5,
+      5
+    ],
+    [
+      -5.5,
+      -5
+    ],
+    [
+      -1.5,
+      -5
+    ],
+    [
+      2,
+      -5
+    ],
+    [
+      5.5,
+      -5
+    ],
+    [
+      7.3,
+      -2.5
+    ],
+    [
+      7.3,
+      2.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0765100000001752"
+  ],
+  "description": "Oorsprong midden in het schip, X langs de nok naar de voorgevel aan de straat (zuidoost, 40,4 graden onder oost); voormalige doopsgezinde zaalkerk uit 1852 met ingezwenkte tuitgevel, hoekpilasters met schouderstenen, deklijst, rondboogveld, spitsboogvensters en deuromlijsting met fronton, lisenen op de zijgevels, driezijdige sluiting onder een schild, en een lage aanbouw met verbindingsdeel.",
+  "realWorld": {
+    "groundNapM": 2.4,
+    "eaveNapM": 8.3,
+    "ridgeNapM": 12.47,
+    "roofPitchDeg": 45,
+    "apseRoofPitchDeg": [
+      56,
+      51,
+      53.5
+    ],
+    "naveLengthM": 15.45,
+    "naveWidthM": 8.4,
+    "gableShoulderNapM": 9.8,
+    "gableCapNapM": [
+      11.3,
+      12.55
+    ],
+    "gableNeckWidthM": 3,
+    "annexPlanM": [
+      16.45,
+      8.86
+    ],
+    "annexRidgeNapM": 6.2,
+    "annexEaveNapM": [
+      5.15,
+      4.7
+    ],
+    "linkRoofNapM": 5.8,
+    "buildYear": 1852
+  },
+  "sources": [
+    "https://www.openstreetmap.org/way/285650131",
+    "https://dbnl.org/tekst/sten009monu04_01/sten009monu04_01_0081.php",
+    "https://commons.wikimedia.org/wiki/File:Nieuwe_Pekela_-_doopsgezinde_kerk.jpg",
+    "https://www.komoot.com/highlight/6272066",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0765100000001752",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "albatroshuis-nieuwe-pekela-1-1000.stl",
+    "albatroshuis-nieuwe-pekela-1-100.stl"
+  ]
+}
