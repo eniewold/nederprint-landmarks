@@ -1,0 +1,102 @@
+{
+  "name": "Kerkje van Oostum",
+  "file": "kerkje-van-oostum-garnwerd.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    229085,
+    588779.1
+  ],
+  "xAxis": [
+    0.976395,
+    0.215991
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -7,
+      -4.3
+    ],
+    [
+      -5,
+      -4.3
+    ],
+    [
+      5,
+      -4.3
+    ],
+    [
+      -7,
+      4.75
+    ],
+    [
+      -5,
+      4.75
+    ],
+    [
+      0,
+      4.75
+    ],
+    [
+      5,
+      4.75
+    ],
+    [
+      8.9,
+      0.2
+    ],
+    [
+      -12.8,
+      0
+    ],
+    [
+      -11,
+      3.3
+    ],
+    [
+      -10.5,
+      -3.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0053100000007620"
+  ],
+  "description": "Oorsprong in het schip op het maaiveld van de wierde (NAP +4,60 m), +X langs de nok naar het oosten; romanogotische zaalkerk met schild boven de oostgevel en een westtoren met dwars zadeldak, steunberen en portaaltje; dakvlakken en hoogtes uit de 3D BAG en het AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 4.6,
+    "naveBaseM": [
+      15.95,
+      7.65
+    ],
+    "naveRidgeNapM": 15,
+    "naveRoofPitchDeg": 56.3,
+    "naveEaveNapM": 9.26,
+    "towerBaseM": [
+      4.31,
+      5.31
+    ],
+    "towerEaveNapM": 15.48,
+    "towerRidgeNapM": 18.88,
+    "towerRoofPitchDeg": 57.7
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0053100000007620",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15575",
+    "https://nl.wikipedia.org/wiki/Kerkje_van_Oostum",
+    "https://commons.wikimedia.org/wiki/File:Oostum_kerk_van_NW.JPG",
+    "https://commons.wikimedia.org/wiki/File:Oostum_Kerk_Wierde.JPG",
+    "https://commons.wikimedia.org/wiki/File:Kerk_vanuit_het_zuid-oosten_-_Oostum_-_20175816_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kerk_vanuit_het_zuid-westen_-_Oostum_-_20175813_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Toren_noord-zijde_-_Oostum_-_20175831_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_zuid-west_zijde_-_Oostum_-_20175827_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_ZUIDOOSTGEVEL_-_Oostum_-_20280907_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_NOORDGEVEL_-_Oostum_-_20280906_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "kerkje-van-oostum-garnwerd-1-1000.stl",
+    "kerkje-van-oostum-garnwerd-1-100.stl"
+  ]
+}
