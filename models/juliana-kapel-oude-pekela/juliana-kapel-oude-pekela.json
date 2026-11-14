@@ -1,0 +1,97 @@
+{
+  "name": "Juliana Kapel Oude Pekela",
+  "file": "juliana-kapel-oude-pekela.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    262561.915,
+    568932.017
+  ],
+  "xAxis": [
+    0.769968,
+    -0.638083
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -8.5,
+      4.3
+    ],
+    [
+      -8.5,
+      -4.3
+    ],
+    [
+      -3.5,
+      4.3
+    ],
+    [
+      -3.5,
+      -4.3
+    ],
+    [
+      2.5,
+      5.45
+    ],
+    [
+      6.5,
+      5.45
+    ],
+    [
+      2.5,
+      -5.45
+    ],
+    [
+      5.5,
+      -5.45
+    ],
+    [
+      -12.45,
+      0
+    ],
+    [
+      -12.2,
+      2.6
+    ],
+    [
+      -12.2,
+      -2.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0765100000002064"
+  ],
+  "description": "Kapel uit 1916: zaal onder zadeldak met geveltoren (klokkenstoel onder breed dak met vierzijdige spits), bredere achterbouw onder schilddak en platte aanbouwen; oorsprong midden in het pand, X-as langs de langsgevels van de voorgevel naar achteren (toren aan -X).",
+  "realWorld": {
+    "groundNapM": 1.85,
+    "eaveAtWallNapM": 6.07,
+    "ridgeNapM": 10.75,
+    "roofPitchDeg": 52,
+    "wingTopNapM": 10.87,
+    "annexRoofNapM": 4.97,
+    "belfryEaveNapM": 12.4,
+    "spireTopNapM": 15,
+    "naveM": [
+      11.71,
+      7.2
+    ],
+    "wingM": [
+      9.26,
+      9.5
+    ],
+    "built": 1916
+  },
+  "sources": [
+    "https://www.openstreetmap.org/way/285650033",
+    "https://commons.wikimedia.org/wiki/Category:Julianakapel_(Oude_Pekela)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0765100000002064",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "juliana-kapel-oude-pekela-1-1000.stl",
+    "juliana-kapel-oude-pekela-1-100.stl"
+  ]
+}
