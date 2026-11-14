@@ -1,0 +1,109 @@
+{
+  "name": "Dorpskerk Zurich",
+  "file": "dorpskerk-zurich.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    155439.95,
+    569456.405
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -4.5,
+      1
+    ],
+    [
+      -4.5,
+      -1
+    ],
+    [
+      2,
+      -4.9
+    ],
+    [
+      6,
+      -4.4
+    ],
+    [
+      10,
+      -4.4
+    ],
+    [
+      14,
+      -4.4
+    ],
+    [
+      2,
+      4.9
+    ],
+    [
+      6,
+      4.4
+    ],
+    [
+      10,
+      4.4
+    ],
+    [
+      14,
+      4.4
+    ],
+    [
+      17.3,
+      -2.8
+    ],
+    [
+      17.3,
+      2.8
+    ],
+    [
+      18.5,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0710100000147856"
+  ],
+  "description": "Zaalkerk uit 1864 met driezijdige oostsluiting onder één zadeldak met schilden, witte bakgoot, lisenen en rondboogvensters, ingangsrisalieten met topgevel aan beide langsgevels, ventilatiekapelletjes, en een vierkante westtoren uit 1913 met klok, borstwering met hoekpijlers, achtkante klokkenlantaarn en achtkante leien naaldspits; oorsprong midden op de westgevel van het schip, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 2.8,
+    "eaveNapM": 8.04,
+    "ridgeNapM": 12,
+    "roofPitchDeg": 47.6,
+    "towerParapetNapM": 14.5,
+    "lanternCorniceNapM": 17,
+    "spireTopNapM": 22.6,
+    "naveWidthM": 7.23,
+    "lengthM": 21.44,
+    "towerWidthM": [
+      3.3,
+      3.65
+    ],
+    "built": 1864,
+    "towerBuilt": 1913,
+    "rijksmonument": 516539
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Zurich,_Kerkstraat_6_-_Dorpskerk",
+    "https://nl.wikipedia.org/wiki/Zurich_(Friesland)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/516539",
+    "https://commons.wikimedia.org/wiki/Category:Dorpskerk_(Zurich)",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_zuidgevel_met_kerktoren_en_kerkhof_-_Z%C3%BCrich_-_20345726_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zurich_Friesland_Kerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:ZURICH_DORPSKERK.jpg",
+    "https://www.openstreetmap.org/way/302054458",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0710100000147856",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "dorpskerk-zurich-1-1000.stl",
+    "dorpskerk-zurich-1-100.stl"
+  ]
+}
