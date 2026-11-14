@@ -1,0 +1,100 @@
+{
+  "name": "Hervormde Kerk Tirns",
+  "file": "hervormde-kerk-tirns.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171016,
+    563597.5
+  ],
+  "xAxis": [
+    0.99974,
+    0.02269
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -7,
+      -4.6
+    ],
+    [
+      -2,
+      -4.6
+    ],
+    [
+      3,
+      -4.6
+    ],
+    [
+      -7,
+      4.6
+    ],
+    [
+      -2,
+      4.6
+    ],
+    [
+      3,
+      4.6
+    ],
+    [
+      -9.1,
+      -2
+    ],
+    [
+      -9.1,
+      2
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      8.2,
+      -3.4
+    ],
+    [
+      8.2,
+      3.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0683100000292087"
+  ],
+  "description": "Hervormde kerk van Tirns (1699, westgevel en dakruiter 1827): driezijdig gesloten zaalkerk onder een zadeldak van 54 graden met een drievlakkig schild boven de sluiting, overstek met gootlijst, rondboogvensters en deur als nissen, westgevel met twee ronde vensters en een halfrond venster in de top, houten dakruiter met vierkante onderbouw, kroonlijst, achtkante lantaarn en achtkant koepeldak; X langs de as naar het oosten, Y naar het noorden, oorsprong op RD 171016,00, 563597,50 onder de nok op het maaiveld (NAP +1,65).",
+  "realWorld": {
+    "groundNapM": 1.65,
+    "ridgeNapM": 11.74,
+    "eavesNapM": 6.5,
+    "roofPitchDeg": 53.7,
+    "apseRoofPitchDeg": 56,
+    "dakruiterCorniceNapM": 14.15,
+    "lanternTopNapM": 16.09,
+    "domeTopNapM": 16.65,
+    "churchM": [
+      17.6,
+      7.7
+    ],
+    "built": 1699,
+    "westFrontAndDakruiter": 1827,
+    "builder": "Oeds Yges",
+    "bagBouwjaar": 1800,
+    "rijksmonument": 39817
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Tirns",
+    "https://reliwiki.nl/index.php/Tirns,_Tsjerkepaed_14_-_Hervormde_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39817",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_van_de_noordgevel_met_dakruiter,_kerkhof_op_de_voorgrond_-_Tirns_-_20399815_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_van_de_westgevel_met_dakruiter_en_zicht_op_het_kerkhof_-_Tirns_-_20399803_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/293004308",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0683100000292087",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-kerk-tirns-1-1000.stl",
+    "hervormde-kerk-tirns-1-100.stl"
+  ]
+}
