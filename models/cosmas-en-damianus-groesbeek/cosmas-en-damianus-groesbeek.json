@@ -1,0 +1,98 @@
+{
+  "name": "Cosmas en Damianuskerk Groesbeek",
+  "file": "cosmas-en-damianus-groesbeek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    192689.56,
+    420931.51
+  ],
+  "xAxis": [
+    0.99396,
+    0.10973
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -27.3,
+      -3.45
+    ],
+    [
+      -27.3,
+      3.55
+    ],
+    [
+      -21.3,
+      15.75
+    ],
+    [
+      -9.5,
+      19.35
+    ],
+    [
+      9.4,
+      25.45
+    ],
+    [
+      21.8,
+      9.35
+    ],
+    [
+      25.4,
+      0.05
+    ],
+    [
+      20.2,
+      -19.15
+    ],
+    [
+      0,
+      -20.05
+    ],
+    [
+      -9.5,
+      -19.15
+    ],
+    [
+      -15.5,
+      -13.45
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0241100000006860"
+  ],
+  "description": "HH. Cosmas en Damianuskerk in Groesbeek (neoromaanse kruiskerk van C.J.H. Franssen, 1920-1922): vier even brede armen onder zadeldaken met deklijsten en gootlijsten, een zevenzijdige apsis met schilddak, in de hoeken lage traveeën met tentdaken en kleine apsiden, een vierkante toren met tentdak en halfrond traptorentje links van de westgevel, een traptorentje met naaldspits rechts ervan, een dakruiter op de kruising, acht dakkapellen, het noordportaal en de sacristie met tentdaken, en de westgevel met drie portalen onder wimbergen; vensters als blinde rondboognissen. X langs het schip naar het oosten (de apsis), Y naar het noorden, oorsprong op de kruising van de nokken op het maaiveld (NAP +42,2).",
+  "realWorld": {
+    "groundNapM": 42.2,
+    "ridgeNapM": 63.15,
+    "eavesNapM": 58.1,
+    "roofPitchDeg": 37.2,
+    "apseEavesNapM": 54.6,
+    "apseTopNapM": 59.3,
+    "baysTopNapM": 53.62,
+    "baysPitchDeg": 42,
+    "northwestTowerTopNapM": 61.3,
+    "southwestTurretTopNapM": 65.1,
+    "ridgeTurretTopNapM": 69.2,
+    "lengthM": 51.2,
+    "transeptLengthM": 38.8,
+    "armWidthM": 13.3,
+    "built": "1920-1922",
+    "architect": "C.J.H. Franssen",
+    "gemeentelijkMonument": true
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Groesbeek,_Pannenstraat_1_-_Cosmas_en_Damianus",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Cosmas_en_Damianus_(Groesbeek)",
+    "https://www.openstreetmap.org/way/275558161",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0241100000006860",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "cosmas-en-damianus-groesbeek-1-1000.stl",
+    "cosmas-en-damianus-groesbeek-1-100.stl"
+  ]
+}
