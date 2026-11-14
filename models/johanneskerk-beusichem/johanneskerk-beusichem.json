@@ -1,0 +1,116 @@
+{
+  "name": "Johanneskerk Beusichem",
+  "file": "johanneskerk-beusichem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    148456.69,
+    440078.08
+  ],
+  "xAxis": [
+    0.94438,
+    0.32887
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -21.1,
+      -2.2
+    ],
+    [
+      -21.1,
+      2.5
+    ],
+    [
+      -12,
+      -8.5
+    ],
+    [
+      -4,
+      -8.5
+    ],
+    [
+      3,
+      -8.5
+    ],
+    [
+      12.4,
+      -5.6
+    ],
+    [
+      19,
+      -4.8
+    ],
+    [
+      21.8,
+      0
+    ],
+    [
+      19.6,
+      4.7
+    ],
+    [
+      15.6,
+      5.4
+    ],
+    [
+      10,
+      12.2
+    ],
+    [
+      -9,
+      8.8
+    ],
+    [
+      0,
+      8.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0214100000006945"
+  ],
+  "description": "Hervormde kerk (St. Johannes de Doper) aan de Markt in Beusichem: tufstenen romaanse toren (ca. 1200) met bakstenen klokkenverdieping en tentdak, pseudobasilicaal schip met zijbeuken onder één zadeldak van 54 graden met lage goten, hoger koor met dezelfde dakvlakken, steunberen, spitsboogvensters als nissen en een vijfzijdige sluiting onder een gebroken schild, en de 19e-eeuwse consistoriekamer onder een lessenaarsdak tegen de noordzijde van het koor; X langs de nok van toren naar koor (oostnoordoost), Y naar het noordnoordwesten, oorsprong in het schip op het maaiveld (NAP +5,8).",
+  "realWorld": {
+    "groundNapM": 5.8,
+    "ridgeNapM": 23.1,
+    "naveEavesNapM": [
+      12.37,
+      12.02
+    ],
+    "roofPitchDeg": 54.3,
+    "choirEavesNapM": 16.5,
+    "apsePitchDeg": 59.5,
+    "consistoryEavesNapM": 9.5,
+    "towerEavesNapM": 26.5,
+    "towerTopNapM": 32,
+    "towerM": [
+      7,
+      7.5
+    ],
+    "churchM": [
+      41.2,
+      15.69
+    ],
+    "built": "toren ca. 1200, schip 14e-15e eeuw, koor begin 16e eeuw, consistoriekamer 19e eeuw"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Nederlands_Hervormde_kerk_(Beusichem)",
+    "https://reliwiki.nl/index.php/Beusichem,_Markt_14_-_Johannes_de_Doper",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/11412",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/11413",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Beusichem",
+    "https://commons.wikimedia.org/wiki/File:Zicht_op_de_kerk_vanuit_het_zuidoosten_-_Beusichem_-_20034371_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_naar_het_noord-westen_-_Beusichem_-_20034370_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Nederlands_Hervormde_Kerk_Beusichem_(2015).jpg",
+    "https://www.openstreetmap.org/way/277340220",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0214100000006945",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "johanneskerk-beusichem-1-1000.stl",
+    "johanneskerk-beusichem-1-100.stl"
+  ]
+}
