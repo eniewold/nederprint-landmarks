@@ -1,0 +1,94 @@
+{
+  "name": "Ontmoetingskerk Zevenaar",
+  "file": "ontmoetingskerk-zevenaar.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    202363.62,
+    437859.22
+  ],
+  "xAxis": [
+    0.38107,
+    0.92455
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -7.9,
+      -5.98
+    ],
+    [
+      -3.9,
+      -5.98
+    ],
+    [
+      0.1,
+      -5.98
+    ],
+    [
+      4.1,
+      -11.88
+    ],
+    [
+      8.1,
+      -11.88
+    ],
+    [
+      10.6,
+      0
+    ],
+    [
+      0.1,
+      8.82
+    ],
+    [
+      6.1,
+      9.82
+    ],
+    [
+      9.9,
+      18.82
+    ],
+    [
+      9.9,
+      25.82
+    ],
+    [
+      -1.9,
+      29.22
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0299100000399642"
+  ],
+  "description": "Hervormde zaalkerk van 1658-1660 met steil zadeldak, tuitgevel met schoorsteen (-x), driezijdige sluiting (+x), dakkapelletje, houten klokkentorentje met lantaarn en helmspits, aanbouw met trapgevel aan de straat (-y), ingangsportaal en zaalgebouw met dubbel zadeldak (+y); oorsprong midden op de nok.",
+  "realWorld": {
+    "groundNapM": 12.15,
+    "ridgeNapM": 27.15,
+    "eavesNapM": 19.75,
+    "roofPitchDeg": 55,
+    "turretLanternTopNapM": 29.75,
+    "spireTipNapM": 38.95,
+    "hallM": [
+      19.75,
+      10.36
+    ],
+    "annexRidgeNapM": 20.2
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Zevenaar,_Marktstraat_24_-_Ontmoetingskerk",
+    "https://nl.wikipedia.org/wiki/Ontmoetingskerk_(Zevenaar)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/40423",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_naar_het_noorden_-_Zevenaar_-_20221774_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/271334295",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0299100000399642",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "ontmoetingskerk-zevenaar-1-1000.stl",
+    "ontmoetingskerk-zevenaar-1-100.stl"
+  ]
+}
