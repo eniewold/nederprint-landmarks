@@ -1,0 +1,93 @@
+{
+  "name": "Lutherse Kerk Zutphen",
+  "file": "lutherse-kerk-zutphen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    210389.3,
+    461853.4
+  ],
+  "xAxis": [
+    0.97245,
+    0.23309
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      8.94,
+      -2.89
+    ],
+    [
+      8.78,
+      0.04
+    ],
+    [
+      8.63,
+      2.78
+    ],
+    [
+      4,
+      -4.5
+    ],
+    [
+      -1,
+      -4.4
+    ],
+    [
+      -6,
+      -4.2
+    ],
+    [
+      4,
+      4.3
+    ],
+    [
+      -1,
+      4
+    ],
+    [
+      -6,
+      3.6
+    ],
+    [
+      -9.1,
+      -2
+    ],
+    [
+      -8.9,
+      1.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0301100000005059"
+  ],
+  "description": "Ingebouwde zaalkerk van 1693 onder één zadeldak met neogotische topgevel van 1850 aan de Beukerstraat (+X): windveren, schoorsteenpinakel, hoekpilasters, lijst, spitsboogvensters, deur en rozet als nissen; gevelindeling geschat uit foto's.",
+  "realWorld": {
+    "groundNapM": 10,
+    "ridgeNapM": 22.45,
+    "eaveNapM": [
+      17.6,
+      18.8
+    ],
+    "roofPitchDeg": 52.4,
+    "pinnacleTopNapM": 24.2,
+    "lengthM": 16.7,
+    "widthM": [
+      6.3,
+      7.3
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Zutphen,_Beukerstraat_10_-_Evangelisch-Lutherse_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/414320",
+    "https://commons.wikimedia.org/wiki/Category:Evangelisch_Lutherse_Kerk_(Zutphen)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0301100000005059",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "lutherse-kerk-zutphen-1-1000.stl",
+    "lutherse-kerk-zutphen-1-100.stl"
+  ]
+}
