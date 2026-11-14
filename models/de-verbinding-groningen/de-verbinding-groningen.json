@@ -1,0 +1,116 @@
+{
+  "name": "De Verbinding Hoogkerk",
+  "file": "de-verbinding-groningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    229166.323,
+    581570.587
+  ],
+  "xAxis": [
+    0.932324,
+    0.361625
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -2.9,
+      -15.8
+    ],
+    [
+      3.1,
+      -15.8
+    ],
+    [
+      -15.4,
+      -17.2
+    ],
+    [
+      -9.4,
+      -17.2
+    ],
+    [
+      -5.5,
+      -12.2
+    ],
+    [
+      -5.5,
+      -8.2
+    ],
+    [
+      5.6,
+      -12.2
+    ],
+    [
+      5.8,
+      -8.7
+    ],
+    [
+      14.6,
+      -3.2
+    ],
+    [
+      14.6,
+      2.8
+    ],
+    [
+      -16,
+      -2.2
+    ],
+    [
+      -16,
+      2.8
+    ],
+    [
+      0.6,
+      36.2
+    ],
+    [
+      -6.4,
+      35.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0014100010922166",
+    "NL.IMBAG.Pand.0014100010922165"
+  ],
+  "description": "Gereformeerde kerk uit 1861 (toren 1908, dwarsvleugel 1920 en 1990): voorkerk met topgevel en zadeldak van 46°, vierkante toren midden in de voorgevel met witte kroonlijst en achtzijdige naaldspits met uitgezwaaide voet, geel ingangsportaal, brede dwarsvleugel met afgeplat zadeldak en topgevels, lager blok achter de kruising, platte zalen erachter en de pastorie uit 1908 met afgeknot schilddak en dakkapel; oorsprong op de kruising van de nokken, X-as oostnoordoost langs de straatgevel.",
+  "realWorld": {
+    "groundNapM": 0.1,
+    "naveRidgeNapM": 10.85,
+    "roofPitchDeg": 46.4,
+    "transeptRoofFlatNapM": 10.85,
+    "towerCorniceNapM": 12.3,
+    "spireTopNapM": 18,
+    "rearBlockRoofNapM": 8.45,
+    "hallRoofNapM": [
+      3.17,
+      3.33,
+      4.1,
+      4.45
+    ],
+    "pastorieRoofNapM": 7.6,
+    "built": 1861,
+    "tower": 1908,
+    "extended": [
+      1920,
+      1960,
+      1990
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Hoogkerk,_Hoendiep_232_-_De_Verbinding",
+    "https://nl.wikipedia.org/wiki/Gereformeerde_kerk_(Hoogkerk)",
+    "https://commons.wikimedia.org/wiki/Category:Gereformeerde_kerk_(Hoogkerk)",
+    "https://www.openstreetmap.org/way/268584179",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010922166",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010922165",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-verbinding-groningen-1-1000.stl",
+    "de-verbinding-groningen-1-100.stl"
+  ]
+}
