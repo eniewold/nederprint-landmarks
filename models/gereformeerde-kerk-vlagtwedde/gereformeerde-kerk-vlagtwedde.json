@@ -1,0 +1,100 @@
+{
+  "name": "Gereformeerde Kerk Vlagtwedde",
+  "file": "gereformeerde-kerk-vlagtwedde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    272193.34,
+    561100
+  ],
+  "xAxis": [
+    -0.031585,
+    0.999501
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -3,
+      5.7
+    ],
+    [
+      -10,
+      5.7
+    ],
+    [
+      -21,
+      4.8
+    ],
+    [
+      -25.7,
+      1
+    ],
+    [
+      -25.5,
+      -7
+    ],
+    [
+      -21,
+      -11.8
+    ],
+    [
+      -15,
+      -11.8
+    ],
+    [
+      -8,
+      -5.7
+    ],
+    [
+      -2,
+      -5.7
+    ],
+    [
+      0.7,
+      3.5
+    ],
+    [
+      0.7,
+      -3.5
+    ],
+    [
+      2.6,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0048100000002317"
+  ],
+  "description": "Zaalkerk uit 1920 onder een zadeldak van 45° met verhoogde topgevels, lisenen en grote vensters, een vierkante geveltoren met luifel, smallere schacht en vierzijdige spits met uitzwenkende voet, en achter een lagere aanbouw met dwars zadeldak, langskap en platte vleugel; oorsprong in de top van de voorgevel, X-as langs de nok naar het noorden (de toren staat aan +X).",
+  "realWorld": {
+    "groundNapM": 3.85,
+    "ridgeNapM": 13.35,
+    "eaveNapM": 8.35,
+    "towerBodyNapM": 11.4,
+    "towerCorniceNapM": 15.3,
+    "spireTopNapM": 18.4,
+    "hallM": [
+      16.3,
+      10
+    ],
+    "annexRidgeNapM": [
+      9.2,
+      9.54
+    ],
+    "flatAnnexNapM": 6.85,
+    "built": 1920,
+    "reliwiki": "01310"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Vlagtwedde,_Vledderkamp_60_-_Gereformeerde_Kerk",
+    "https://www.openstreetmap.org/way/286762104",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0048100000002317",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-vlagtwedde-1-1000.stl",
+    "gereformeerde-kerk-vlagtwedde-1-100.stl"
+  ]
+}
