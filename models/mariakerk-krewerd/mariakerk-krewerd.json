@@ -1,0 +1,98 @@
+{
+  "name": "Mariakerk Krewerd",
+  "file": "mariakerk-krewerd.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    252290.2,
+    597494.36
+  ],
+  "xAxis": [
+    0.996345,
+    0.085417
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -6,
+      -5
+    ],
+    [
+      0,
+      -5
+    ],
+    [
+      6,
+      -5
+    ],
+    [
+      -6,
+      5
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      10.7,
+      -2
+    ],
+    [
+      10.7,
+      2
+    ],
+    [
+      -16.7,
+      -1.5
+    ],
+    [
+      -16.7,
+      1.5
+    ],
+    [
+      -13,
+      -3.8
+    ],
+    [
+      -12,
+      5.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0010100000015250"
+  ],
+  "description": "Oorsprong op de nok, 0,2 m ten oosten van het midden van het schip, X langs de nok naar het oosten (4,9 graden ten noorden van oost); romano-gotische zaalkerk van drie traveeën met lisenen, spitsboogvensters, blindnissen en een schild boven de rechte oostgevel, tegen de gotische westtoren met grote spitsboognis, galmgaten, kroonlijst en steil tentdak, een veelhoekige traptoren en een diagonale steunbeer.",
+  "realWorld": {
+    "groundNapM": 2.85,
+    "naveEaveNapM": 11.25,
+    "naveRidgeNapM": 15.27,
+    "roofPitchDeg": 43.9,
+    "hipPitchDeg": 55.7,
+    "towerCorniceNapM": 18.9,
+    "towerApexNapM": 24.9,
+    "towerRoofPitchDeg": 66.6,
+    "naveLengthM": 19.7,
+    "naveWidthM": 8.35,
+    "towerPlanM": [
+      5.95,
+      5.95
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Mariakerk_(Krewerd)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9479",
+    "https://commons.wikimedia.org/wiki/Category:Mariakerk_(Krewerd)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0010100000015250",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "mariakerk-krewerd-1-1000.stl",
+    "mariakerk-krewerd-1-100.stl"
+  ]
+}
