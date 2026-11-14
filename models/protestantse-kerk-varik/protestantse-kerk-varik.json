@@ -1,0 +1,110 @@
+{
+  "name": "Protestantse Kerk Varik",
+  "file": "protestantse-kerk-varik.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    154039.7,
+    426467.23
+  ],
+  "xAxis": [
+    -0.05633,
+    0.99841
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -10.9,
+      0.01
+    ],
+    [
+      -8.9,
+      3.21
+    ],
+    [
+      -8.9,
+      -3.19
+    ],
+    [
+      -5,
+      5.01
+    ],
+    [
+      0,
+      5.01
+    ],
+    [
+      -5,
+      -4.99
+    ],
+    [
+      0,
+      -4.99
+    ],
+    [
+      6.5,
+      7.31
+    ],
+    [
+      6.5,
+      -7.59
+    ],
+    [
+      13.6,
+      0.01
+    ],
+    [
+      13.9,
+      -5.09
+    ],
+    [
+      10,
+      6.61
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0304100000003879"
+  ],
+  "description": "Hervormde kerk aan de Kerkstraat in Varik (1880): eenbeukige neogotische kruiskerk met driezijdig gesloten koor onder leien zadeldaken, een voorgebouwde toren met ingesnoerde vierzijdige tentspits, hoekpinakels, lisenen en steunberen, de consistorie onder een laag schilddak en de platte gang naar het verenigingsgebouw; vensters en deur als blinde nissen; oorsprong op de as van het schip bij u = 8, x-as langs de zijgevels (93,2 graden, naar het koor), +y naar het westen.",
+  "realWorld": {
+    "groundNapM": 4.88,
+    "baseNapM": 4.58,
+    "naveRidgeNapM": 15.45,
+    "naveEavesNapM": 10.73,
+    "naveRoofSlopeDeg": 48,
+    "transeptRidgeNapM": 14.6,
+    "transeptEavesNapM": 10.46,
+    "choirRidgeNapM": 14.6,
+    "choirEavesNapM": 10.9,
+    "towerSideM": 3.03,
+    "towerCorniceNapM": 17.2,
+    "spireTopNapM": 22,
+    "sacristyEavesNapM": 8.84,
+    "linkRoofNapM": 7.4,
+    "naveM": [
+      12.13,
+      8.42
+    ],
+    "totalLengthM": 22.88,
+    "transeptSpanM": 13.15,
+    "built": "1880 (BAG 1890)"
+  },
+  "sources": [
+    "https://www.dbnl.org/tekst/sten009monu05_01/sten009monu05_01_0204.php",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_WESTGEVEL_-_Varik_-_20295508_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_ZUIDWEST_GEVEL_-_Varik_-_20295509_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_ZUID,_OOSTGEVEL_-_Varik_-_20295510_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Varik_NH_Kerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:N-H_kerk_Varik.jpg",
+    "https://www.openstreetmap.org/way/273742096",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0304100000003879",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "protestantse-kerk-varik-1-1000.stl",
+    "protestantse-kerk-varik-1-100.stl"
+  ]
+}
