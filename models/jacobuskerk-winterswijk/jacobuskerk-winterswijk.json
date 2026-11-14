@@ -1,0 +1,103 @@
+{
+  "name": "Jacobuskerk Winterswijk",
+  "file": "jacobuskerk-winterswijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    246454.6,
+    443429.1
+  ],
+  "xAxis": [
+    -0.4633,
+    0.8862
+  ],
+  "groundOffsetMetres": -0.15,
+  "groundSamplePoints": [
+    [
+      -25.8,
+      -0.07
+    ],
+    [
+      -25.3,
+      8.15
+    ],
+    [
+      -15.9,
+      -12.45
+    ],
+    [
+      -7,
+      -10.15
+    ],
+    [
+      1.6,
+      -12.35
+    ],
+    [
+      -7,
+      9.85
+    ],
+    [
+      10.7,
+      -12.95
+    ],
+    [
+      10.7,
+      12.75
+    ],
+    [
+      21.3,
+      12.25
+    ],
+    [
+      22,
+      -18.45
+    ],
+    [
+      26.4,
+      -6.25
+    ],
+    [
+      30,
+      0
+    ],
+    [
+      26.2,
+      6.75
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0294100000379299"
+  ],
+  "description": "Rooms-katholieke Jacobuskerk aan de Misterstraat in Winterswijk: driebeukige hallenkerk van 1869 onder één zadeldak met steunberen, spitsboogvensters en dakkapellen, de toren van 1901 met diagonale hoeksteunberen, klokkenverdieping en ingesnoerde achtzijdige spits van 1911, de open voorhal met drie bogen en de doopkapel, en de uitbreiding van 1950-1953 met dwarsschip onder een schilddak, koor met halfronde apsis, sacristie en lessenaars; vensters als blinde nissen; oorsprong op de as van het schip 15 m achter de voorgevel naast de toren, x-as langs de as naar het koor (117,6 graden in RD, noordnoordwest), +y naar het westzuidwesten.",
+  "realWorld": {
+    "groundNapM": 35.4,
+    "baseNapM": 35,
+    "naveRidgeNapM": 57,
+    "naveEavesNapM": 49.12,
+    "naveRoofSlopeDeg": 43.5,
+    "transeptRidgeNapM": 58.9,
+    "transeptEavesNapM": 51.49,
+    "apseRidgeNapM": 52.35,
+    "towerCorniceNapM": 67.3,
+    "spireTopNapM": 87.8,
+    "lengthM": 55.25,
+    "transeptSpanM": 24.27,
+    "built": "1867-1869 (schip), 1901 (toren), 1911 (spits), 1950-1953 (dwarsschip, koor, sacristie)"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Jacobuskerk_(Winterswijk)",
+    "https://reliwiki.nl/index.php/Winterswijk,_Misterstraat_20_-_Jacobus",
+    "https://commons.wikimedia.org/wiki/Category:Jacobuskerk_(Winterswijk)",
+    "https://www.openstreetmap.org/way/47305839",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0294100000379299",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "jacobuskerk-winterswijk-1-1000.stl",
+    "jacobuskerk-winterswijk-1-100.stl"
+  ]
+}
