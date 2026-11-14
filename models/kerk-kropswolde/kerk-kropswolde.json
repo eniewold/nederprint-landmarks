@@ -1,0 +1,102 @@
+{
+  "name": "Kerk van Kropswolde",
+  "file": "kerk-kropswolde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    244450.42,
+    574378.59
+  ],
+  "xAxis": [
+    0.999992,
+    -0.00409
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.6,
+      -6
+    ],
+    [
+      0,
+      -6
+    ],
+    [
+      8.6,
+      -6
+    ],
+    [
+      -8.6,
+      6
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      8.6,
+      6
+    ],
+    [
+      -12.2,
+      -4.5
+    ],
+    [
+      -12.2,
+      4.5
+    ],
+    [
+      -15.3,
+      -0.1
+    ],
+    [
+      13.7,
+      -4.35
+    ],
+    [
+      13.7,
+      4.35
+    ],
+    [
+      15.7,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0018100000070109"
+  ],
+  "description": "Driezijdig gesloten zaalkerk uit 1773 met ingezwenkte steunberen en een leien schilddak, tegen de westgevel de toren van 1888 met kroonlijst en achtkante spits; oorsprong midden in de zaal onder de nok, +X langs de langsgevels naar de koorsluiting (oost), +Y noord.",
+  "realWorld": {
+    "groundNapM": 1.8,
+    "hallRidgeNapM": 15.2,
+    "hallEavesNapM": 9.6,
+    "hallSizeM": [
+      26.5,
+      10.63
+    ],
+    "roofPitchDeg": [
+      46.4,
+      54
+    ],
+    "towerCorniceNapM": 17.2,
+    "spireTopNapM": 25,
+    "towerSizeM": [
+      3.16,
+      3.66
+    ],
+    "builtYear": 1773,
+    "towerYear": 1888
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Kropswolde",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22272",
+    "https://commons.wikimedia.org/wiki/Category:Kerk_van_Kropswolde",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "kerk-kropswolde-1-1000.stl",
+    "kerk-kropswolde-1-100.stl"
+  ]
+}
