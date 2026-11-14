@@ -1,0 +1,78 @@
+{
+  "name": "Evangelisch-Lutherse Kerk Culemborg",
+  "file": "evangelisch-lutherse-kerk-culemborg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    143713.2,
+    441101.43
+  ],
+  "xAxis": [
+    0.8805,
+    0.4741
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -8,
+      -5.45
+    ],
+    [
+      -3,
+      -5.45
+    ],
+    [
+      2,
+      -5.45
+    ],
+    [
+      7,
+      -5.45
+    ],
+    [
+      10.95,
+      -2
+    ],
+    [
+      10.95,
+      2
+    ],
+    [
+      -4.5,
+      5.45
+    ],
+    [
+      -1.5,
+      5.45
+    ],
+    [
+      -4.8,
+      9.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0216100000005021"
+  ],
+  "description": "Neoclassicistische zaalkerk uit 1839 met schilddak, zeshoekig koepeltorentje, spitsboogvensters tussen lisenen en kroonlijst; straatgevel aan +X, buurpanden in het westen en noorden blijven PDOK; gevelindeling en torentje geschat uit foto's.",
+  "realWorld": {
+    "groundNapM": 5.25,
+    "eaveNapM": 12,
+    "ridgeNapM": 17.25,
+    "turretDomeNapM": 21.1,
+    "turretFinialNapM": 22.05,
+    "lengthM": 20.15,
+    "widthM": 9.3
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/11525",
+    "https://nl.wikipedia.org/wiki/Lutherse_kerk_(Culemborg)",
+    "https://commons.wikimedia.org/wiki/Category:Evangelische_Lutherse_Kerk,_Culemborg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "evangelisch-lutherse-kerk-culemborg-1-1000.stl",
+    "evangelisch-lutherse-kerk-culemborg-1-100.stl"
+  ]
+}
