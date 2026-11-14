@@ -1,0 +1,107 @@
+{
+  "name": "Janskerk Huizinge",
+  "file": "janskerk-huizinge.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    240633,
+    596189.45
+  ],
+  "xAxis": [
+    0.997564,
+    0.069756
+  ],
+  "groundOffsetMetres": -0.55,
+  "groundSamplePoints": [
+    [
+      -10,
+      -5.6
+    ],
+    [
+      -3,
+      -5.6
+    ],
+    [
+      4,
+      -5.6
+    ],
+    [
+      11,
+      -5.6
+    ],
+    [
+      -10,
+      5.6
+    ],
+    [
+      -3,
+      5.6
+    ],
+    [
+      4,
+      5.6
+    ],
+    [
+      11,
+      5.6
+    ],
+    [
+      20.1,
+      0
+    ],
+    [
+      18.9,
+      -3.7
+    ],
+    [
+      18.9,
+      3.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0024100000148157"
+  ],
+  "description": "Oorsprong midden tussen de langsgevels van het schip op NAP +4,2 m, +X langs de nok naar het oosten, toren op -X; eenbeukige romanogotische kerk met lisenen, een rondgesloten apsis in zeven vlakken onder dakvlakken naar één top en een ongelede westtoren met piramidespits; dakvlakken en hoogtes uit het AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 4.2,
+    "naveBaseM": [
+      28.07,
+      9.78
+    ],
+    "apseRadiusM": 5.1,
+    "naveRidgeNapM": 20.16,
+    "naveEaveNapM": 13.45,
+    "naveRoofPitchDeg": 53.9,
+    "towerBaseM": [
+      8.35,
+      7.92
+    ],
+    "towerEaveNapM": 18.6,
+    "towerSpireTopNapM": 27
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0024100000148157",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://nl.wikipedia.org/wiki/Janskerk_(Huizinge)",
+    "https://www.openstreetmap.org/way/50983946",
+    "https://commons.wikimedia.org/wiki/Category:Johannes_de_Doperkerk,_Huizinge",
+    "https://commons.wikimedia.org/wiki/File:Huizinge_Church.JPG",
+    "https://commons.wikimedia.org/wiki/File:Huizinge_-_hervormde_kerk_-_zijaanzicht.jpg",
+    "https://commons.wikimedia.org/wiki/File:Huizinge_-_Janskerk_-_koor.jpg",
+    "https://commons.wikimedia.org/wiki/File:Huizinge,_Jehannes_de_Dopertsjerke.jpg",
+    "https://commons.wikimedia.org/wiki/File:Johannes_de_Doperkerk1_Huizinge.jpg",
+    "https://commons.wikimedia.org/wiki/File:Johannes_de_Doperkerk2_Huizinge.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_zuid-oosten_-_Huizinge_-_20118396_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_zuidgevel_met_kerktoren_en_kerkhof_-_Huizinge_-_20364874_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_naar_het_noord-westen_-_Huizinge_-_20118446_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_vanuit_het_noord-oosten_-_Huizinge_-_20118393_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Voormalige_noord_ingang_-_Huizinge_-_20118435_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plattegrond_Johannes_de_Doperkerk_Huizinge.jpg"
+  ],
+  "printFiles": [
+    "janskerk-huizinge-1-1000.stl",
+    "janskerk-huizinge-1-100.stl"
+  ]
+}
