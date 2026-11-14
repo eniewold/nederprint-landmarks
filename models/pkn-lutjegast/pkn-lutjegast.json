@@ -1,0 +1,104 @@
+{
+  "name": "PKN Lutjegast",
+  "file": "pkn-lutjegast.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    213053.3,
+    583522.5
+  ],
+  "xAxis": [
+    0.999123,
+    0.041876
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -8.5,
+      -7
+    ],
+    [
+      -8.5,
+      0
+    ],
+    [
+      -8.5,
+      7
+    ],
+    [
+      -5.5,
+      -9.7
+    ],
+    [
+      5.5,
+      -9.7
+    ],
+    [
+      -0.25,
+      -11.2
+    ],
+    [
+      8.2,
+      -7
+    ],
+    [
+      8.2,
+      -2
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      22,
+      3.3
+    ],
+    [
+      30.2,
+      6
+    ],
+    [
+      30.2,
+      10
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0015100000006101"
+  ],
+  "description": "Torenloze kruiskerk uit 1922 (J. de Haan) met twee gekruiste zadeldaken, roosvenster in de topgevel naar de straat, ingangsportaal met getrapte pijlers en de platte zalen van de Kandelaar; oorsprong in het midden van de zaal, +X langs de voorgevel (oost), voorgevel naar -Y (zuid).",
+  "realWorld": {
+    "groundNapM": 1.25,
+    "ridgeNapM": 12.5,
+    "naveEavesNapM": 5.5,
+    "transeptEavesNapM": 7,
+    "roofPitchDeg": 42.5,
+    "hallSizeM": [
+      15.15,
+      18.95
+    ],
+    "porchRidgeNapM": 6.6,
+    "annexRoofNapM": [
+      4.35,
+      4.7,
+      5.4
+    ],
+    "builtYear": 1922,
+    "architect": "J. de Haan"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Lutjegast,_Abel_Tasmanweg_99_-_Gereformeerde_Kerk",
+    "https://www.dbnl.org/tekst/sten009monu04_01/sten009monu04_01_0063.php",
+    "https://commons.wikimedia.org/wiki/File:Lutjegast_-_gereformeerde_kerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lytsegast_(Grinsl%C3%A2n),_grifformearde_tsjerke.jpg",
+    "https://www.openstreetmap.org/way/278972342",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0015100000006101",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "pkn-lutjegast-1-1000.stl",
+    "pkn-lutjegast-1-100.stl"
+  ]
+}
