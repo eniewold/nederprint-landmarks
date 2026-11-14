@@ -96,7 +96,7 @@ if(process.argv.includes('--components'))for(const c of solid.decompose())consol
 // Maaiveldpunten 0,7..0,8 m buiten de muren: langs beide langsgevels, voor de toren en aan de Midstrjitte. Het laagste punt
 // (Merkstrjitte, NAP +0,45) zet de kerk; naar het oosten loopt het maaiveld 1,35 m op en verdwijnt de voet in het terrein.
 const groundSamplePoints=[[-12,5.0],[-6,5.0],[0,5.0],[5,5.0],[-12,-4.8],[-6,-4.8],[0,-4.8],[5,-4.8],[-15.9,-3],[-15.9,3],[17.9,-1.5],[17.7,3]];
-await writeLandmark({slug,base:B,nodes:[['building:kerk',solid]],catalog:{name:'Sint-Michaëlkerk Woudsend',origin:O,xAxis:axis,groundOffsetMetres:-.3,groundSamplePoints,
+await writeLandmark({slug,base:B,nodes:[['building:kerk',solid]],catalog:{name:'Sint-Michaëlkerk Woudsend',origin:O,xAxis:axis,groundOffsetMetres:.15,groundSamplePoints,
   replacesBuildings:['NL.IMBAG.Pand.0683100000293713'],
   description:'Sint-Michaëlkerk (schuilkerk 1792, verlengd met toren 1933) in Woudsend: schuurkerk en pastorie onder één schilddak met goten op klossen, portaal met houten topgeveltje, dakkapel en schoorsteen, lisenen op de naad van 1933, rondboogvensters als nissen; westelijke topgevel met middentoren met waterlijst, galmgaten, vier wimpergen en achtzijdige naaldspits; X langs de nok naar de pastorie (oostzuidoost), Y naar het noordnoordoosten, oorsprong op RD 171214,0, 550708,5 op de noklijn, z = 0 op NAP +0,45.',
   realWorld:{groundNapM:NAP,groundEastNapM:1.8,ridgeNapM:11.47,eavesNapM:6.3,roofPitchDeg:50.4,porchEavesNapM:4.8,dormerNapM:7.4,chimneyNapM:12.25,
