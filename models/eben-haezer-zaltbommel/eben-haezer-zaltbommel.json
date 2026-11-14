@@ -1,0 +1,88 @@
+{
+  "name": "Eben-Haëzer Zaltbommel",
+  "file": "eben-haezer-zaltbommel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    145458.45,
+    425095.07
+  ],
+  "xAxis": [
+    0.89196,
+    0.45212
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      9.7,
+      -8
+    ],
+    [
+      9.7,
+      -2
+    ],
+    [
+      9.7,
+      3
+    ],
+    [
+      -9.6,
+      -1.5
+    ],
+    [
+      -9.6,
+      2
+    ],
+    [
+      -6.2,
+      -5.5
+    ],
+    [
+      -7.1,
+      -6.5
+    ],
+    [
+      -3.6,
+      5.3
+    ],
+    [
+      -1.6,
+      5.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0297100000011937"
+  ],
+  "description": "Zaalkerk met topgevel aan de Korte Steigerstraat (+x): zadeldak met wolfseind, achtkante dakruiter met uivormige koepel op de topgevel, hoeklisenen, getande gevellijst, trapgeveldeel aan -y met plat aanbouwsel en lessenaar achter; oorsprong op de nok midden in de zaal.",
+  "realWorld": {
+    "groundNapM": 6.15,
+    "ridgeNapM": 17.18,
+    "eavesNapM": [
+      12.63,
+      12.78
+    ],
+    "roofPitchDeg": 45,
+    "turretTopNapM": 22.8,
+    "turretDomeNapM": 21.55,
+    "wingRidgeNapM": 13.43,
+    "wingPitchDeg": 49.1,
+    "stepGableTopNapM": 14.3,
+    "hallM": [
+      17.87,
+      8.81
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Zaltbommel,_Korte_Steigerstraat_11_-_Eben_Ha%C3%ABzer",
+    "https://www.openstreetmap.org/way/273070679",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0297100000011937",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "eben-haezer-zaltbommel-1-1000.stl",
+    "eben-haezer-zaltbommel-1-100.stl"
+  ]
+}
