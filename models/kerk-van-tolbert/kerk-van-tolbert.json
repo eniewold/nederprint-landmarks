@@ -1,0 +1,106 @@
+{
+  "name": "Kerk van Tolbert",
+  "file": "kerk-van-tolbert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    220140.263,
+    576622.447
+  ],
+  "xAxis": [
+    0.980168,
+    0.198171
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -3,
+      -3.8
+    ],
+    [
+      -3,
+      3.8
+    ],
+    [
+      4,
+      -5.5
+    ],
+    [
+      10,
+      -5.5
+    ],
+    [
+      15,
+      -5.5
+    ],
+    [
+      21,
+      -5
+    ],
+    [
+      4,
+      5.5
+    ],
+    [
+      10,
+      5.5
+    ],
+    [
+      15,
+      5.5
+    ],
+    [
+      21,
+      5
+    ],
+    [
+      27.6,
+      -2.5
+    ],
+    [
+      27.6,
+      2.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0022100000004604"
+  ],
+  "description": "Middeleeuwse dorpskerk op een verhoogd kerkhof: westtoren met zadeldak in de lengterichting, topgevels met pinakels en galmgaten, een breder en hoger schip met rondboogvensters en een smaller, lager 13e-eeuws koor met spitsboogvensters, rechte oostgevel met steunbeer, dichtgezette vensters en drie klimmende nissen; oorsprong midden op de grens van toren en schip, X-as langs de nok naar het oosten (de toren staat naar -X, west).",
+  "realWorld": {
+    "groundNapM": 5.92,
+    "naveRidgeNapM": 19.75,
+    "naveEaveNapM": 13.57,
+    "choirRidgeNapM": 17.9,
+    "choirEaveNapM": 12.38,
+    "towerEaveNapM": 30.7,
+    "towerRidgeNapM": 35.7,
+    "towerM": [
+      5.9,
+      6.05
+    ],
+    "naveM": [
+      16.1,
+      9.37
+    ],
+    "choirM": [
+      10.7,
+      8.36
+    ],
+    "choirBuilt": "begin 13e eeuw",
+    "towerRaised": "circa 1600",
+    "rijksmonument": 23985
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Tolbert",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Tolbert)",
+    "https://www.openstreetmap.org/way/278638971",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0022100000004604",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-van-tolbert-1-1000.stl",
+    "kerk-van-tolbert-1-100.stl"
+  ]
+}
