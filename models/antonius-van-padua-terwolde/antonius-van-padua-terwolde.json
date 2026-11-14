@@ -1,0 +1,95 @@
+{
+  "name": "Antonius van Padua Terwolde",
+  "file": "antonius-van-padua-terwolde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    199317.5,
+    474644
+  ],
+  "xAxis": [
+    0.0349,
+    0.99939
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -15.2,
+      0
+    ],
+    [
+      -15.2,
+      -4
+    ],
+    [
+      -15.2,
+      3
+    ],
+    [
+      -12.5,
+      5.2
+    ],
+    [
+      -6,
+      6.8
+    ],
+    [
+      4,
+      9.2
+    ],
+    [
+      13,
+      4.4
+    ],
+    [
+      17.3,
+      0
+    ],
+    [
+      15.5,
+      -3.5
+    ],
+    [
+      12,
+      -10.9
+    ],
+    [
+      4,
+      -9.1
+    ],
+    [
+      -14,
+      -6.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0285100000107400"
+  ],
+  "description": "Neogotische kruisvormige pseudobasiliek van H. Kroes (1920-1921) met vierkante toren en tentdak naast de voorgevel; oorsprong midden op de schipas, X-as langs de as van de voorgevel (zuid) naar het koor (noord), maten uit BAG, 3D BAG en AHN, nissen en tentdaktop uit foto's geschat.",
+  "realWorld": {
+    "groundNapM": 4.8,
+    "naveRidgeNapM": 18.15,
+    "naveEaveNapM": 11.9,
+    "transeptRidgeNapM": 15.65,
+    "choirRidgeNapM": 16.9,
+    "aisleGableRidgeNapM": 11.55,
+    "towerCorniceNapM": 22.1,
+    "towerApexNapM": 28.7,
+    "lengthM": 30.9,
+    "transeptWidthM": 16.75,
+    "roofPitchDeg": 54.8
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Terwolde,_Kerkstraat_32_-_Antonius_van_Padua_(1921_-_2015)",
+    "https://www.archimon.nl/gelderland/voorst.html",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0285100000107400",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "antonius-van-padua-terwolde-1-1000.stl",
+    "antonius-van-padua-terwolde-1-100.stl"
+  ]
+}
