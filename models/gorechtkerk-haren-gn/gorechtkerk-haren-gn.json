@@ -1,0 +1,111 @@
+{
+  "name": "Gorechtkerk Haren",
+  "file": "gorechtkerk-haren-gn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    236576.85,
+    576981.28
+  ],
+  "xAxis": [
+    0.908289,
+    0.418343
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -4.15,
+      -16.98
+    ],
+    [
+      4.35,
+      -16.98
+    ],
+    [
+      -0.15,
+      -20.48
+    ],
+    [
+      -6.85,
+      -12.38
+    ],
+    [
+      -11.95,
+      -6.68
+    ],
+    [
+      -12.15,
+      0.62
+    ],
+    [
+      -11.15,
+      13.62
+    ],
+    [
+      -13.05,
+      23.92
+    ],
+    [
+      -11.15,
+      28.12
+    ],
+    [
+      -1.15,
+      30.22
+    ],
+    [
+      20.85,
+      26.32
+    ],
+    [
+      24.85,
+      15.62
+    ],
+    [
+      24.85,
+      4.62
+    ],
+    [
+      11.85,
+      -2.38
+    ],
+    [
+      6.45,
+      -12.78
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0017100000005369"
+  ],
+  "description": "Kruiskerk uit 1913 met steile zadeldaken, toren met portaal en vierzijdige naaldspits voor de voorgevel, platte hoekaanbouwen en een achterbouw met schilden rond een plat dak; oorsprong op de kruising van de nokken, +X langs de nok van het dwarsschip (oostnoordoost), voorgevel naar -Y.",
+  "realWorld": {
+    "groundNapM": 4.9,
+    "ridgeNapM": 17.6,
+    "eavesNapM": [
+      10.5,
+      11.3
+    ],
+    "towerShaftNapM": 21.3,
+    "spirePeakNapM": 29.3,
+    "backFlatRoofNapM": 12.24,
+    "backHipRidgeNapM": 13.85,
+    "roofPitchDeg": 49,
+    "towerWidthM": 3.5,
+    "builtYear": 1913,
+    "architect": "Y. van der Veen",
+    "spireRenewed": 1991
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Haren,_Kerkstraat_14_-_Gorechtkerk",
+    "https://commons.wikimedia.org/wiki/File:Overgrown_Gorechtkerk,_Haren_(2020)_03.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0017100000005369",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gorechtkerk-haren-gn-1-1000.stl",
+    "gorechtkerk-haren-gn-1-100.stl"
+  ]
+}
