@@ -1,0 +1,99 @@
+{
+  "name": "Johannes de Doperkerk Meddo",
+  "file": "kerk-meddo-winterswijk-meddo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    245448.69,
+    447988.63
+  ],
+  "xAxis": [
+    0.95543,
+    0.29521
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8,
+      8.08
+    ],
+    [
+      0,
+      8.08
+    ],
+    [
+      8,
+      8.08
+    ],
+    [
+      -8,
+      -8.22
+    ],
+    [
+      0,
+      -8.22
+    ],
+    [
+      6,
+      -8.22
+    ],
+    [
+      -15.9,
+      0.08
+    ],
+    [
+      -11.9,
+      -5.72
+    ],
+    [
+      11,
+      -22.12
+    ],
+    [
+      18,
+      -22.12
+    ],
+    [
+      20.6,
+      -9.22
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0294100000379208"
+  ],
+  "description": "Neogotische zaalkerk uit 1864: schip met steunberen en spitsboogvensters onder een zadeldak, smaller koor met driezijdige sluiting (+x), dakkapel en schoorsteen, westtoren met ingesnoerde vierzijdige spits (-x), lage aanbouwen en een zaal aan de zuidoostkant; oorsprong midden in het schip.",
+  "realWorld": {
+    "groundNapM": 32.2,
+    "naveEavesNapM": 41.3,
+    "naveRidgeNapM": 48.23,
+    "choirEavesNapM": 44,
+    "towerWallNapM": 53.1,
+    "spireTipNapM": 63.2,
+    "chimneyNapM": 49,
+    "hallRidgeNapM": 41.3,
+    "naveM": [
+      22.1,
+      14.4
+    ],
+    "towerM": [
+      5.03,
+      5.01
+    ],
+    "pitchNaveDeg": 43.9
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Meddo,_Geldereschweg_25_-_Johannes_de_Doperkerk_(1864_-_2022)",
+    "https://nl.wikipedia.org/wiki/Johannes_de_Doperkerk_(Meddo)",
+    "https://commons.wikimedia.org/wiki/File:Kerk_Meddo.jpg",
+    "https://www.openstreetmap.org/way/275121389",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0294100000379208",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-meddo-winterswijk-meddo-1-1000.stl",
+    "kerk-meddo-winterswijk-meddo-1-100.stl"
+  ]
+}
