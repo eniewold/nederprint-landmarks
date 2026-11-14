@@ -1,0 +1,113 @@
+{
+  "name": "Kerk van Ezinge",
+  "file": "kerk-van-ezinge.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    225130,
+    592159.05
+  ],
+  "xAxis": [
+    0.999976,
+    0.006981
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -8,
+      -5.2
+    ],
+    [
+      0,
+      -5.2
+    ],
+    [
+      8,
+      -5.2
+    ],
+    [
+      -8,
+      5.2
+    ],
+    [
+      0,
+      5.2
+    ],
+    [
+      8,
+      5.2
+    ],
+    [
+      -11.75,
+      -2.5
+    ],
+    [
+      -11.75,
+      2.5
+    ],
+    [
+      15.85,
+      0
+    ],
+    [
+      14.3,
+      -3.4
+    ],
+    [
+      14.3,
+      3.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0053100000008906",
+    "NL.IMBAG.Pand.0053100000008892"
+  ],
+  "description": "Oorsprong in het midden van het schip op het maaiveld van de wierde (NAP +5,58 m), +X langs de nok naar het oosten, westgevel op -X; romaanse zaalkerk met vijfzijdige sluiting onder één doorlopend dak en de vrijstaande zadeldaktoren 13 m zuidelijker op de flank van de wierde; dakvlakken en hoogtes uit het AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 5.58,
+    "churchBaseM": [
+      26,
+      8.74
+    ],
+    "churchRidgeNapM": 16.62,
+    "churchRoofPitchDeg": 49.6,
+    "churchEaveNapM": 11.49,
+    "towerGroundNapM": 4.9,
+    "towerBaseM": [
+      5.76,
+      5.76
+    ],
+    "towerEaveNapM": 14.3,
+    "towerRidgeNapM": 18.15,
+    "towerRoofPitchDeg": 53.2
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0053100000008906",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0053100000008892",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15547",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15548",
+    "https://nl.wikipedia.org/wiki/Kerk_van_Ezinge",
+    "https://reliwiki.nl/index.php/Ezinge,_Torenstraat_48_-_Protestantse_Kerk",
+    "https://commons.wikimedia.org/wiki/File:Kerk_Ezinge.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kerk_in_Ezinge.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kerk_van_Ezinge.jpg",
+    "https://commons.wikimedia.org/wiki/File:EZINGE_HERVORMDE_KERK_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:EZINGE_HERVORMDE_KERK_04.jpg",
+    "https://commons.wikimedia.org/wiki/File:Toren_Ezinge.JPG",
+    "https://commons.wikimedia.org/wiki/File:20090228_Church_Ezinge_NL_1.jpg",
+    "https://commons.wikimedia.org/wiki/File:20090228_Church_Ezinge_NL_2.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_kerk_vanuit_het_westen,_met_de_situering_op_de_Wierde_-_Ezinge_-_20399881_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_noord-oostelijke_zijde_kerk_-_Ezinge_-_20399844_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_van_de_toren_in_relatie_met_de_kerk_-_Ezinge_-_20399909_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Achterzijde_-_Ezinge_-_20073201_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_vanuit_het_westen_-_Ezinge_-_20073163_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_vanuit_het_oosten_-_Ezinge_-_20073164_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "kerk-van-ezinge-1-1000.stl",
+    "kerk-van-ezinge-1-100.stl"
+  ]
+}
