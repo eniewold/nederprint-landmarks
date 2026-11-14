@@ -1,0 +1,100 @@
+{
+  "name": "Vrije Baptisten Gemeente Bethel Hattem",
+  "file": "vrije-baptisten-gemeente-bethel-hattem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    200186.4,
+    498516.47
+  ],
+  "xAxis": [
+    0.99265,
+    -0.121
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -20,
+      -10.4
+    ],
+    [
+      -10,
+      -9.8
+    ],
+    [
+      -2,
+      -9.8
+    ],
+    [
+      6,
+      -10.5
+    ],
+    [
+      13,
+      -14
+    ],
+    [
+      16.3,
+      -5.4
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      7.8,
+      11
+    ],
+    [
+      0,
+      16.1
+    ],
+    [
+      -16,
+      16
+    ],
+    [
+      -26.1,
+      12
+    ],
+    [
+      -25.1,
+      -1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0244100000001529"
+  ],
+  "description": "Kerkgebouw Bethel van de Vrije Baptisten Gemeente aan de Hessenweg in Hattem (1920, forse uitbreiding 2003): vierkante kerkzaal onder een rood tentdak met plat middenstuk en een oosterker met drie hoge vensters tussen penanten, een noordvleugel met zadeldak en dakramen, een platte tussenstrook met lichtkoepels, en platte bouwdelen eromheen (westzaal met lichtband, zuidstrook met entree en gekleurde vensters, schuine zuidoostvleugel, noordstrook); oorsprong in de kerkzaal, x-as langs de noordgevel naar het oosten.",
+  "realWorld": {
+    "groundNapM": 4,
+    "baseNapM": 3.7,
+    "hallTopNapM": 12.12,
+    "hallEavesNapM": 8.41,
+    "bayRoofNapM": 9.8,
+    "wingRidgeNapM": 11.78,
+    "wingEavesNapM": 7.1,
+    "westHallRoofNapM": 8.42,
+    "northStripNapM": 7.15,
+    "southEastWingNapM": 7.2,
+    "complexM": [
+      40.6,
+      28
+    ],
+    "built": 1920,
+    "extended": 2003
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Hattem,_Hessenweg_84_-_Bethel",
+    "https://www.openstreetmap.org/way/271963665",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0244100000001529",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "vrije-baptisten-gemeente-bethel-hattem-1-1000.stl",
+    "vrije-baptisten-gemeente-bethel-hattem-1-100.stl"
+  ]
+}
