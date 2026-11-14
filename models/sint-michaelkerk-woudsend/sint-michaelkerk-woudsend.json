@@ -1,0 +1,112 @@
+{
+  "name": "Sint-Michaëlkerk Woudsend",
+  "file": "sint-michaelkerk-woudsend.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171214,
+    550708.5
+  ],
+  "xAxis": [
+    0.92455,
+    -0.38107
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12,
+      5
+    ],
+    [
+      -6,
+      5
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      -12,
+      -4.8
+    ],
+    [
+      -6,
+      -4.8
+    ],
+    [
+      0,
+      -4.8
+    ],
+    [
+      5,
+      -4.8
+    ],
+    [
+      -15.9,
+      -3
+    ],
+    [
+      -15.9,
+      3
+    ],
+    [
+      17.9,
+      -1.5
+    ],
+    [
+      17.7,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0683100000293713"
+  ],
+  "description": "Sint-Michaëlkerk (schuilkerk 1792, verlengd met toren 1933) in Woudsend: schuurkerk en pastorie onder één schilddak met goten op klossen, portaal met houten topgeveltje, dakkapel en schoorsteen, lisenen op de naad van 1933, rondboogvensters als nissen; westelijke topgevel met middentoren met waterlijst, galmgaten, vier wimpergen en achtzijdige naaldspits; X langs de nok naar de pastorie (oostzuidoost), Y naar het noordnoordoosten, oorsprong op RD 171214,0, 550708,5 op de noklijn, z = 0 op NAP +0,45.",
+  "realWorld": {
+    "groundNapM": 0.45,
+    "groundEastNapM": 1.8,
+    "ridgeNapM": 11.47,
+    "eavesNapM": 6.3,
+    "roofPitchDeg": 50.4,
+    "porchEavesNapM": 4.8,
+    "dormerNapM": 7.4,
+    "chimneyNapM": 12.25,
+    "towerLedgeNapM": 12,
+    "towerCorniceNapM": 15.6,
+    "gablePeaksNapM": 17.6,
+    "spirePeakNapM": 23.3,
+    "churchM": [
+      32,
+      8.3
+    ],
+    "pastorieM": [
+      8.9,
+      8.9
+    ],
+    "towerM": [
+      3.2,
+      3.2
+    ],
+    "built": "schuilkerk 1792 (Abraham Bruinsma), verlenging met toren 1933 (H. van der Bijl)",
+    "bagBouwjaar": 1800,
+    "rijksmonument": 506129
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Woudsend,_Midstrjitte_46_-_Micha%C3%ABl",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/506129",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Micha%C3%ABlkerk,_Woudsend",
+    "https://www.openstreetmap.org/way/288242268",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0683100000293713",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-michaelkerk-woudsend-1-1000.stl",
+    "sint-michaelkerk-woudsend-1-100.stl"
+  ]
+}
