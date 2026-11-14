@@ -1,0 +1,109 @@
+{
+  "name": "Petrus en Pauluskerk Loppersum",
+  "file": "petrus-en-pauluskerk-loppersum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    245650.39,
+    594808.04
+  ],
+  "xAxis": [
+    0.980615,
+    0.195946
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -15,
+      -10.4
+    ],
+    [
+      -9.5,
+      -10.4
+    ],
+    [
+      -3.5,
+      -10.4
+    ],
+    [
+      4,
+      -13
+    ],
+    [
+      13.5,
+      -13
+    ],
+    [
+      -15,
+      6.45
+    ],
+    [
+      -8,
+      6.45
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      20,
+      13
+    ],
+    [
+      -28.5,
+      0
+    ],
+    [
+      28.3,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0024100000145981"
+  ],
+  "description": "Oorsprong midden tussen de langsgevels van het schip op NAP +2,6 m, +X langs de nok naar het oosten, toren op -X; kruiskerk met smalle zuidbeuk, zuiddwarsarm en zuidkapel met topgevels, noorddwarsarm en Mariakapel onder één langsdak met driezijdige sluiting, laatgotisch koor met vijfzijdige sluiting en steunberen, en een massieve zadeldaktoren; dakvlakken en hoogtes uit het AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 2.6,
+    "naveWidthM": 11.5,
+    "lengthM": 55.35,
+    "naveRidgeNapM": 24.2,
+    "naveEaveNapM": [
+      14.83,
+      14.4
+    ],
+    "transeptRidgeNapM": 18.82,
+    "southChapelRidgeNapM": 18.72,
+    "northWingRidgeNapM": 17.3,
+    "aisleEaveNapM": 10.47,
+    "towerBaseM": [
+      9.8,
+      11.6
+    ],
+    "towerEaveNapM": 30.48,
+    "towerRidgeNapM": 41.5
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0024100000145981",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://nl.wikipedia.org/wiki/Petrus_en_Pauluskerk_(Loppersum)",
+    "https://www.openstreetmap.org/way/50985624",
+    "https://commons.wikimedia.org/wiki/Category:Petrus-_en_Pauluskerk,_Loppersum",
+    "https://commons.wikimedia.org/wiki/File:Petrus_en_Pauluskerk_Loppersum.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_zuidoosten_-_Loppersum_-_20327946_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_noorden_-_Loppersum_-_20322775_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Noord_oost_zijde_kerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zijkant_Zuid_Oost.jpg",
+    "https://commons.wikimedia.org/wiki/File:KerkLoppersum.JPG",
+    "https://commons.wikimedia.org/wiki/File:Plattegrond_Petrus_en_Pauluskerk_Loppersum.jpg"
+  ],
+  "printFiles": [
+    "petrus-en-pauluskerk-loppersum-1-1000.stl",
+    "petrus-en-pauluskerk-loppersum-1-100.stl"
+  ]
+}
