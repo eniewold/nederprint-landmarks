@@ -1,0 +1,115 @@
+{
+  "name": "Immanuëlkerk Ermelo",
+  "file": "immanuelkerk-ermelo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170635.95,
+    479128.21
+  ],
+  "xAxis": [
+    0.96502,
+    -0.26219
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -16,
+      0
+    ],
+    [
+      -13.8,
+      -5.24
+    ],
+    [
+      -13.8,
+      5.26
+    ],
+    [
+      -9.3,
+      6.71
+    ],
+    [
+      0.2,
+      9.65
+    ],
+    [
+      8.7,
+      6.71
+    ],
+    [
+      14,
+      2.76
+    ],
+    [
+      -8,
+      -12.74
+    ],
+    [
+      -10.6,
+      -6.64
+    ],
+    [
+      -0.3,
+      -15.94
+    ],
+    [
+      9.7,
+      -15.94
+    ],
+    [
+      29.7,
+      8.96
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0233100000009908"
+  ],
+  "description": "Immanuëlkerk in Ermelo (Stationsstraat 137), gereformeerde kruiskerk van 1898-1899 met de toren van 1921-1922: schip met wolfseind en lagere oostbeuk, dwarsschip met topgevels en het grote maaswerkvenster in de oostgevel, korte noordarm, pinakelpijlers op de gevelhoeken, portaal met schuine deur, spitsboogvensters als nissen, toren met versnijding, balkon, galmgaten, wijzerplaten, kroonlijst en achtkante naaldspits, portaaltjes aan de torenvoet, en in hetzelfde BAG-pand de platte uitbreidingen en de pastorie met dwarsvleugel en erkers; X langs de zuidgevel naar het oosten, Y naar het noorden, oorsprong op de kruising van de nokken op het maaiveld (NAP +13,25).",
+  "realWorld": {
+    "groundNapM": 13.25,
+    "ridgeNapM": 26.55,
+    "eavesNapM": 20.45,
+    "naveHalfHipNapM": 23.74,
+    "aisleRidgeNapM": 24.32,
+    "towerCorniceNapM": 34.05,
+    "spireBaseNapM": 35.55,
+    "spireTipNapM": 50.6,
+    "towerM": 4.7,
+    "roofPitchDeg": {
+      "nave": 40,
+      "aisle": 49,
+      "transept": 45,
+      "northArm": 54
+    },
+    "churchM": [
+      26.35,
+      24.18
+    ],
+    "parsonageRidgeNapM": 25.32,
+    "flatRoofsNapM": [
+      20.85,
+      19.72,
+      16.93,
+      16.85,
+      16.48
+    ],
+    "built": 1899,
+    "towerBuilt": "1921-1922",
+    "architect": "E. Knevel"
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Ermelo,_Stationsstraat_137_-_Immanu%C3%ABlkerk",
+    "https://commons.wikimedia.org/wiki/File:Ermelo-stationsstraat-185770.jpg",
+    "https://www.openstreetmap.org/way/285527441",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0233100000009908",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "immanuelkerk-ermelo-1-1000.stl",
+    "immanuelkerk-ermelo-1-100.stl"
+  ]
+}
