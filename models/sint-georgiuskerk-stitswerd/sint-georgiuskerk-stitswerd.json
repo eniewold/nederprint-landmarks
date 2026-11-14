@@ -1,0 +1,86 @@
+{
+  "name": "Georgiuskerk Stitswerd",
+  "file": "sint-georgiuskerk-stitswerd.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    235650.39,
+    597873.67
+  ],
+  "xAxis": [
+    0.99772,
+    -0.067493
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6,
+      -4.9
+    ],
+    [
+      0,
+      -4.9
+    ],
+    [
+      6,
+      -4.9
+    ],
+    [
+      -6,
+      4.9
+    ],
+    [
+      0,
+      4.9
+    ],
+    [
+      6,
+      4.9
+    ],
+    [
+      9.5,
+      -2
+    ],
+    [
+      9.5,
+      2
+    ],
+    [
+      -9.5,
+      -2
+    ],
+    [
+      -9.5,
+      2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1651100000012708"
+  ],
+  "description": "Oorsprong in het midden van de BAG-contour, X langs de nok naar het oosten (3,87 graden ten zuiden van oost); gepleisterde, recht gesloten zaalkerk onder een schilddak met kroonlijst, drie spitsboogvensters per langsgevel, de ingang met venster in de oostgevel en een houten dakruiter met voetdak en ingesnoerde achtkante spits op het westelijke eind van de nok.",
+  "realWorld": {
+    "groundNapM": 3.4,
+    "eaveNapM": 9.28,
+    "ridgeNapM": 14.94,
+    "roofPitchDeg": 53.9,
+    "hipPitchDeg": 59.2,
+    "turretBaseTopNapM": 16.3,
+    "spireBaseNapM": 17.6,
+    "spireApexNapM": 23.3,
+    "lengthM": 17.45,
+    "widthM": 8.27,
+    "turretBaseM": 2.5
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Georgiuskerk_(Stitswerd)",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Joriskerk,_Stitswerd",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1651100000012708",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-georgiuskerk-stitswerd-1-1000.stl",
+    "sint-georgiuskerk-stitswerd-1-100.stl"
+  ]
+}
