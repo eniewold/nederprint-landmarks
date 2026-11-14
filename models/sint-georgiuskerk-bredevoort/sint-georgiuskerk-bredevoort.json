@@ -1,0 +1,114 @@
+{
+  "name": "Sint-Georgiuskerk Bredevoort",
+  "file": "sint-georgiuskerk-bredevoort.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    239486.65,
+    439996.31
+  ],
+  "xAxis": [
+    0.63473,
+    0.77273
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      15.2,
+      -0.86
+    ],
+    [
+      15.2,
+      1.34
+    ],
+    [
+      11.6,
+      -4.86
+    ],
+    [
+      13.9,
+      3.44
+    ],
+    [
+      4.5,
+      -4.96
+    ],
+    [
+      8.7,
+      -4.96
+    ],
+    [
+      -5.8,
+      -8.56
+    ],
+    [
+      -3,
+      -8.56
+    ],
+    [
+      -11.5,
+      -8.96
+    ],
+    [
+      -14.9,
+      -5.96
+    ],
+    [
+      -14.4,
+      0.04
+    ],
+    [
+      8.7,
+      4.84
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0197100000018793",
+    "NL.IMBAG.Pand.0197100000046358"
+  ],
+  "description": "Rooms-katholieke Sint-Georgiuskerk (A. Tepe, 1875-1876) in Bredevoort: neogotische kruiskerk met eenbeukig schip en koor met driezijdige sluiting onder één zadeldak van 51 graden, dwarsschip met even hoge nok en topgevels met schouderstukken en pinakel, dakkapellen, steunberen en spitsboogvensters als nissen, een lage sacristie met zadeldak en schild tegen het koor, en de voortoren met hoeksteunberen, klokkenverdieping, kraag en achtkante naaldspits, met de aanbouw van 2013 aan de noordwestkant als plat blok (de PDOK-reconstructie ervan nam punten van de kerkgoot mee); X langs de nok van het koor naar de toren (noordoost), Y naar het noordwesten, oorsprong in het schip op het maaiveld (NAP +28,0).",
+  "realWorld": {
+    "groundNapM": 28,
+    "ridgeNapM": 41.9,
+    "eavesNapM": 36.97,
+    "roofPitchDeg": 50.7,
+    "transeptRidgeNapM": 42,
+    "transeptEavesNapM": 36.94,
+    "transeptPitchDeg": 59.5,
+    "sacristyRidgeNapM": 33.8,
+    "annexRoofNapM": 31.35,
+    "sacristyEavesNapM": 31.47,
+    "towerEavesNapM": 46.4,
+    "spireSetNapM": 48,
+    "spireTopNapM": 62,
+    "towerM": [
+      4.5,
+      4.5
+    ],
+    "churchM": [
+      27.11,
+      15.1
+    ],
+    "built": "1875-1876",
+    "architect": "A. Tepe"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Georgiuskerk_(Bredevoort)",
+    "https://www.wikidata.org/wiki/Q1997658",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Georgiuskerk,_Bredevoort",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_-_Bredevoort_-_20041786_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_-_Bredevoort_-_20041787_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bredevoort_(NL),_Sint-Georgius-Kerk_--_2018_--_1792.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bredevoort_Gregrorius_kerk.jpg",
+    "https://www.openstreetmap.org/way/44134811",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0197100000018793",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-georgiuskerk-bredevoort-1-1000.stl",
+    "sint-georgiuskerk-bredevoort-1-100.stl"
+  ]
+}
