@@ -1,0 +1,104 @@
+{
+  "name": "Protestantse kerk Scharsterbrug",
+  "file": "protestantse-kerk-scharsterbrug.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    181270.38,
+    550716.6
+  ],
+  "xAxis": [
+    0.90668,
+    -0.42183
+  ],
+  "groundOffsetMetres": -0.35,
+  "groundSamplePoints": [
+    [
+      -13.45,
+      -3.42
+    ],
+    [
+      -13.9,
+      0
+    ],
+    [
+      -13.45,
+      3.38
+    ],
+    [
+      -9.4,
+      -6.17
+    ],
+    [
+      -9.4,
+      6.18
+    ],
+    [
+      -2,
+      -4.67
+    ],
+    [
+      3,
+      -4.67
+    ],
+    [
+      -1,
+      4.68
+    ],
+    [
+      8,
+      -8.87
+    ],
+    [
+      13.7,
+      -5.92
+    ],
+    [
+      15.4,
+      3.08
+    ],
+    [
+      10,
+      11.38
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0051100001229634"
+  ],
+  "description": "Protestantse kerk van Scharsterbrug (De Fryske Marren): hervormde kerk uit 1914 van G. Stapensea met een westtoren met portaal en leien tentdak, twee lage vleugels naast de toren, een schip onder een steil zadeldak en aan de oostkant de kosterswoning (dwarsvleugel met schilddak, woonvleugel met topgevel) en de platte vergaderruimte; X langs de as naar het oostzuidoosten, Y naar het noordnoordoosten, oorsprong op de as 6 m achter de westgevel van het schip op het maaiveld.",
+  "realWorld": {
+    "groundNapM": 0.8,
+    "naveEavesNapM": 6.08,
+    "naveRidgeNapM": 11.25,
+    "roofPitchDeg": 52.9,
+    "naveM": [
+      16.4,
+      7.84
+    ],
+    "towerM": [
+      4.4,
+      4.4
+    ],
+    "towerCorniceNapM": 16.1,
+    "towerTopNapM": 20.1,
+    "ahnTowerTopNapM": 19.7,
+    "wingRidgeNapM": 8.15,
+    "houseRidgeNapM": 8.54,
+    "crossRidgeNapM": 8.3,
+    "built": 1914,
+    "architect": "G. Stapensea"
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Scharsterbrug,_Hollandiastraat_8_-_Protestantse_Kerk",
+    "https://commons.wikimedia.org/wiki/Category:Kerk_van_Scharsterbrug",
+    "https://www.openstreetmap.org/way/290772616",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0051100001229634",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "protestantse-kerk-scharsterbrug-1-1000.stl",
+    "protestantse-kerk-scharsterbrug-1-100.stl"
+  ]
+}
