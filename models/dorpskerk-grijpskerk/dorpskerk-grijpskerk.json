@@ -1,0 +1,114 @@
+{
+  "name": "Dorpskerk Grijpskerk",
+  "file": "dorpskerk-grijpskerk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    216239.03,
+    586745.69
+  ],
+  "xAxis": [
+    0.996195,
+    0.087156
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -14,
+      -5.6
+    ],
+    [
+      -8,
+      -5.6
+    ],
+    [
+      0,
+      -5.6
+    ],
+    [
+      8,
+      -5.6
+    ],
+    [
+      15,
+      -5.6
+    ],
+    [
+      -14,
+      5.6
+    ],
+    [
+      -8,
+      5.6
+    ],
+    [
+      0,
+      5.6
+    ],
+    [
+      8,
+      5.6
+    ],
+    [
+      15,
+      5.6
+    ],
+    [
+      -19.5,
+      -2.5
+    ],
+    [
+      -19.5,
+      2.5
+    ],
+    [
+      19.8,
+      -3
+    ],
+    [
+      19.8,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0056100000000508"
+  ],
+  "description": "Oorsprong in het midden van de kerk op het maaiveld (NAP +2,40 m), +X langs de nok naar het oosten, westgevel met dakruiter op -X; zaalkerk van 1605 met steunberen, de dakruiter van 1612 met de zeskante spits van 2000 en de classicistische oostgevel van 1856; dakvlakken en hoogtes uit het AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 2.4,
+    "baseM": [
+      37.32,
+      8.94
+    ],
+    "ridgeNapM": 14.57,
+    "roofPitchDeg": 51,
+    "eaveNapM": 9.05,
+    "eastPilasterNapM": 10.5,
+    "turretBaseM": [
+      2.8,
+      2.8
+    ],
+    "spireBaseM": 3.5,
+    "spireTopNapM": 33
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0056100000000508",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18789",
+    "https://nl.wikipedia.org/wiki/Kerk_van_Grijpskerk",
+    "https://commons.wikimedia.org/wiki/File:NH_Kerk_Grijpskerk_-_voorzijde_(2007).jpg",
+    "https://commons.wikimedia.org/wiki/File:NH_Kerk_Grijpskerk_-_zijzijde_(2007).jpg",
+    "https://commons.wikimedia.org/wiki/File:Kerk_Grijpskerk_-_achterzijde.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hervormde_kerk_Grijpskerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:De_hervormde_kerk_van_Grijpskerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:Grypskerk,_herfoarme_tsjerke.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_zuidoostgevel_-_Grijpskerk_-_20364168_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_zuidoosten_-_Grijpskerk_-_20410460_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "dorpskerk-grijpskerk-1-1000.stl",
+    "dorpskerk-grijpskerk-1-100.stl"
+  ]
+}
