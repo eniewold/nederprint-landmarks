@@ -1,0 +1,98 @@
+{
+  "name": "Kerk van Onderdendam",
+  "file": "kerk-van-onderdendam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    235118.369,
+    595001.583
+  ],
+  "xAxis": [
+    0.150167,
+    0.988661
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -5,
+      -6.1
+    ],
+    [
+      -5,
+      6.1
+    ],
+    [
+      0,
+      -6.1
+    ],
+    [
+      0,
+      6.1
+    ],
+    [
+      5,
+      -6.1
+    ],
+    [
+      5,
+      6.1
+    ],
+    [
+      11.1,
+      0
+    ],
+    [
+      -11.1,
+      0
+    ],
+    [
+      9.32,
+      4.36
+    ],
+    [
+      -9.32,
+      4.36
+    ],
+    [
+      -9.32,
+      -4.36
+    ],
+    [
+      9.32,
+      -4.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0005100000002319"
+  ],
+  "description": "Zaalkerk uit 1840 met driezijdige sluiting aan beide einden, rondom schilddak van 45° en een achtzijdige dakruiter met spits boven de noordkop; oorsprong midden in de zaal, X-as langs de langsgevels naar het noorden (dakruiter aan +X).",
+  "realWorld": {
+    "groundNapM": 0.35,
+    "eaveAtWallNapM": 6.6,
+    "ridgeNapM": 11.94,
+    "roofPitchDeg": 45,
+    "dakruiterCorniceNapM": 15.2,
+    "spireTopNapM": 21.35,
+    "hallM": [
+      20.6,
+      10.67
+    ],
+    "built": 1840,
+    "architect": "W.K. Dusseldorp",
+    "rijksmonument": 8736
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Hervormde_kerk_(Onderdendam)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8736",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Onderdendam)",
+    "https://www.openstreetmap.org/way/52785558",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0005100000002319",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-van-onderdendam-1-1000.stl",
+    "kerk-van-onderdendam-1-100.stl"
+  ]
+}
