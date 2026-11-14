@@ -1,0 +1,112 @@
+{
+  "name": "N.H. Petruskerk Beesd",
+  "file": "nh-petruskerk-beesd.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    141557.38,
+    432873.4
+  ],
+  "xAxis": [
+    0.97742,
+    0.21132
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8,
+      -8.8
+    ],
+    [
+      8,
+      -8.8
+    ],
+    [
+      -8,
+      8.8
+    ],
+    [
+      8,
+      8.8
+    ],
+    [
+      -12.8,
+      -5
+    ],
+    [
+      12.8,
+      -6.2
+    ],
+    [
+      16.5,
+      -4.9
+    ],
+    [
+      22.4,
+      1.5
+    ],
+    [
+      18.6,
+      8.2
+    ],
+    [
+      -24.8,
+      3.7
+    ],
+    [
+      -19.25,
+      -1.8
+    ],
+    [
+      -19.25,
+      9.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0236100000022771",
+    "NL.IMBAG.Pand.0236100000004637",
+    "NL.IMBAG.Pand.0236100000021235"
+  ],
+  "description": "Sint-Pieterskerk of Petruskerk in Beesd: wit gepleisterde zaalkerk uit 1825 met kroonlijst, vijf spitsboogvensters per langsgevel en een afgeknot schilddak, en de vrijstaande, onvoltooide laatgotische toren (circa 1500 en tweede kwart 16e eeuw) met overhoekse steunberen, spitsboognissen en een achtkante aanzet met tentdakje; X langs de langsgevels naar het oosten (oostnoordoost), Y naar het noorden, oorsprong in het midden van het schip op RD 141557,38, 432873,40, z = 0 op NAP +4,75.",
+  "realWorld": {
+    "groundNapM": 4.75,
+    "naveEavesNapM": 13.55,
+    "naveFlatRoofNapM": 19.8,
+    "roofPitchDeg": 54.3,
+    "naveM": [
+      23.95,
+      16.02
+    ],
+    "towerM": [
+      9.5,
+      9.37
+    ],
+    "towerLowerStageNapM": 21.2,
+    "porchRoofNapM": 10.85,
+    "houseEavesNapM": 11.61,
+    "houseRidgeNapM": 14.85,
+    "towerUpperStageNapM": 32.8,
+    "towerOctagonNapM": 35,
+    "towerTopNapM": 36.3,
+    "built": "toren ca. 1500 en 2e kwart 16e eeuw, kerk 1825",
+    "monument": "rijksmonumenten 16482 en 16483"
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php?curid=12543",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16482",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16483",
+    "https://commons.wikimedia.org/wiki/Category:Petruskerk_(Beesd)",
+    "https://www.wikidata.org/wiki/Q17374061",
+    "https://www.openstreetmap.org/way/47779594",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0236100000022771",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0236100000004637",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0236100000021235",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "nh-petruskerk-beesd-1-1000.stl",
+    "nh-petruskerk-beesd-1-100.stl"
+  ]
+}
