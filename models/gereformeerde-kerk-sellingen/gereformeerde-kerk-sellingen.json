@@ -1,0 +1,99 @@
+{
+  "name": "Gereformeerde Kerk Sellingen",
+  "file": "gereformeerde-kerk-sellingen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    273281.579,
+    552543.004
+  ],
+  "xAxis": [
+    0.23599,
+    -0.971755
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      14.6,
+      -3
+    ],
+    [
+      14.6,
+      0
+    ],
+    [
+      14.6,
+      3
+    ],
+    [
+      12,
+      -5.9
+    ],
+    [
+      12,
+      5.9
+    ],
+    [
+      7,
+      -5.9
+    ],
+    [
+      2,
+      -5.9
+    ],
+    [
+      -2,
+      -5.9
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      -2,
+      6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0048100000003891"
+  ],
+  "description": "Zaalkerk zonder toren uit 1911 onder een zadeldak van 45° met lisenen, gepleisterde voorgevel en plat entreeportaal; daarachter een dwarsvleugel onder een steil zadeldak, een lessenaar en platte aanbouwen; oorsprong midden in het schip, X-as langs de nok naar de voorgevel (zuidzuidoost).",
+  "realWorld": {
+    "groundNapM": 9.15,
+    "naveRidgeNapM": 18.65,
+    "naveEaveNapM": 13.65,
+    "crossRidgeNapM": 17.35,
+    "crossEaveNapM": 12.65,
+    "annexFlatNapM": 11.95,
+    "westAnnexNapM": 11.35,
+    "porchNapM": 12.25,
+    "naveM": [
+      22.5,
+      9.96
+    ],
+    "crossWingM": [
+      6.97,
+      16.69
+    ],
+    "built": 1911,
+    "bagBuilt": 1915,
+    "reliwiki": "01192"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Sellingen,_Dorpsstraat_11_-_Gereformeerde_Kerk_(1911_-_2021)",
+    "https://commons.wikimedia.org/wiki/File:PKN-G-K_Gereformeerde-Kerk_Sellingen.jpg",
+    "https://www.openstreetmap.org/way/286772230",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0048100000003891",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-sellingen-1-1000.stl",
+    "gereformeerde-kerk-sellingen-1-100.stl"
+  ]
+}
