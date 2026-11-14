@@ -1,0 +1,102 @@
+{
+  "name": "Petruskerk Pieterburen",
+  "file": "petruskerk-pieterburen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    225758,
+    602014.4
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -11.4,
+      -6.4
+    ],
+    [
+      -6.2,
+      -5.4
+    ],
+    [
+      -2.75,
+      -5.4
+    ],
+    [
+      0.73,
+      -5.4
+    ],
+    [
+      7.4,
+      -5.4
+    ],
+    [
+      -5.4,
+      5.4
+    ],
+    [
+      -11.4,
+      5.3
+    ],
+    [
+      7.75,
+      5.4
+    ],
+    [
+      11.1,
+      5.4
+    ],
+    [
+      -15,
+      0
+    ],
+    [
+      16.3,
+      0
+    ],
+    [
+      -2.9,
+      7
+    ],
+    [
+      7.4,
+      7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1663100000002000"
+  ],
+  "description": "Oorsprong midden tussen de langsgevels, X naar het oosten langs de nokken; gotische kerk met zadeldak op het schip, hoger koor met driezijdige sluiting onder een schilddak, noordelijke dwarsbeuk met topgevel, verjongende steunberen en spitsboogvensters als nissen, en een westtoren (1805-1808) met aanbouwen, balustrade en achtkante dubbele lantaarn.",
+  "realWorld": {
+    "groundNapM": 2.35,
+    "naveRidgeNapM": 16.95,
+    "navePitchDeg": 54.9,
+    "choirRidgeNapM": 19.45,
+    "choirEaveNapM": 11.7,
+    "transeptRidgeNapM": 17,
+    "transeptPitchDeg": 56.1,
+    "towerRoofNapM": 18.45,
+    "towerBalustradeNapM": 19.35,
+    "lanternTopNapM": 25.8,
+    "tipNapM": 31.3,
+    "lengthM": 29.7,
+    "widthM": 9.4,
+    "transeptDepthM": 4
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Petruskerk_(Pieterburen)",
+    "https://commons.wikimedia.org/wiki/Category:Petruskerk_(Pieterburen)",
+    "https://www.openstreetmap.org/way/273206352",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1663100000002000",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "petruskerk-pieterburen-1-1000.stl",
+    "petruskerk-pieterburen-1-100.stl"
+  ]
+}
