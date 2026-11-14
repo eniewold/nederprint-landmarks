@@ -1,0 +1,100 @@
+{
+  "name": "De Oever Ermelo",
+  "file": "de-oever-ermelo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171428.13,
+    479181.88
+  ],
+  "xAxis": [
+    0.89509,
+    0.44589
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -19.4,
+      -5.25
+    ],
+    [
+      -13.4,
+      -5.25
+    ],
+    [
+      -7.4,
+      -5.25
+    ],
+    [
+      -1.4,
+      -5.25
+    ],
+    [
+      4.6,
+      -5.25
+    ],
+    [
+      8.5,
+      -2.55
+    ],
+    [
+      8.5,
+      2.45
+    ],
+    [
+      8.2,
+      5.75
+    ],
+    [
+      -22.1,
+      -1.55
+    ],
+    [
+      -22.1,
+      5.45
+    ],
+    [
+      -19.6,
+      9.04
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0233100000014344"
+  ],
+  "description": "De Oever in Ermelo (Van Beekweg 15), het jeugdgebouw van 1900 dat sinds 1983 kerk van de NGK is: bakstenen zaal onder een gebroken kap met tuitgevels, overkragende goten, voorgevel met deur onder een segmentboog, kleine vensters en zoldervensters, hoge vensters in de zuidoostgevel als nissen, en de platte uitbreiding achter en naast de zaal met de ingang; X langs de zuidoostgevel naar de voorgevel (noordoost), Y naar het noordwesten, oorsprong midden in de zaal op het maaiveld (NAP +14,75).",
+  "realWorld": {
+    "groundNapM": 14.75,
+    "eavesNapM": 20.9,
+    "kneeNapM": 23.05,
+    "ridgeNapM": 24.75,
+    "roofPitchDeg": {
+      "lower": 57,
+      "upper": 28
+    },
+    "flatRoofNapM": 18.65,
+    "annexRoofNapM": 17.3,
+    "hallM": [
+      15.58,
+      9.11
+    ],
+    "buildingM": [
+      29.18,
+      15.36
+    ],
+    "built": 1900,
+    "renovated": "2003-2004"
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Ermelo,_van_Beekweg_15_-_Jeugdgebouw",
+    "https://www.openstreetmap.org/way/285521492",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0233100000014344",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-oever-ermelo-1-1000.stl",
+    "de-oever-ermelo-1-100.stl"
+  ]
+}
