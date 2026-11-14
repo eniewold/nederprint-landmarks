@@ -1,0 +1,100 @@
+{
+  "name": "Gereformeerde Kerk Spijk",
+  "file": "gereformeerde-kerk-spijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    251443,
+    601276
+  ],
+  "xAxis": [
+    0.989016,
+    -0.147809
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12.4,
+      -3
+    ],
+    [
+      -12.4,
+      0.6
+    ],
+    [
+      -12.4,
+      4.6
+    ],
+    [
+      -9.5,
+      -6.3
+    ],
+    [
+      -6,
+      -6.3
+    ],
+    [
+      -2.5,
+      -6.3
+    ],
+    [
+      -9.5,
+      7.5
+    ],
+    [
+      -6,
+      7.5
+    ],
+    [
+      -2.6,
+      7.5
+    ],
+    [
+      2,
+      -10.2
+    ],
+    [
+      9,
+      -10.1
+    ],
+    [
+      1.5,
+      11
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0010100000018587"
+  ],
+  "description": "Zaalkerk uit 1905 van Ytzen van der Veen op een T-vormige plattegrond: voorbouw met asymmetrisch front, toren met leien spits en getrapte topgevel met topstuk, haaks daarachter de zaal onder een zadeldak met twee topgevels; oorsprong op de westgevel van de zaal in de as van de voorbouw, X-as langs de nok van de voorbouw naar het oosten (de voorgevel staat naar -X, west).",
+  "realWorld": {
+    "groundNapM": 1.2,
+    "frontRidgeNapM": 14.8,
+    "hallRidgeNapM": 14.85,
+    "eaveNapM": 8,
+    "towerTopNapM": 20.2,
+    "spireTopNapM": 22.6,
+    "frontWingM": [
+      10.85,
+      10.97
+    ],
+    "hallM": [
+      12,
+      19.37
+    ],
+    "built": 1905,
+    "architect": "Ytzen van der Veen",
+    "reliwiki": "01203"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Spijk,_Hoofdweg_Zuid_5_-_Gereformeerde_Kerk_(1905_-_2016)",
+    "https://www.openstreetmap.org/way/48351251",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0010100000018587",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-spijk-1-1000.stl",
+    "gereformeerde-kerk-spijk-1-100.stl"
+  ]
+}
