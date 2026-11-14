@@ -1,0 +1,101 @@
+{
+  "name": "Gereformeerde Kerk Ten Boer",
+  "file": "gereformeerde-kerk-ten-boer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    242096.4,
+    588621.81
+  ],
+  "xAxis": [
+    0.698415,
+    0.715693
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -0.8,
+      -4
+    ],
+    [
+      -0.8,
+      0
+    ],
+    [
+      -0.8,
+      4
+    ],
+    [
+      5,
+      6.7
+    ],
+    [
+      12,
+      6.7
+    ],
+    [
+      19,
+      6.7
+    ],
+    [
+      41,
+      11.4
+    ],
+    [
+      46.2,
+      0
+    ],
+    [
+      46.2,
+      -12
+    ],
+    [
+      37,
+      -18.9
+    ],
+    [
+      20,
+      -15.9
+    ],
+    [
+      2.6,
+      -7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0009100007678862"
+  ],
+  "description": "Eclectische zaalkerk uit 1896 met een zadeldak met schild achter, een voorgevel met hoekpijlers, pinakels en roosvenster, een dakruiter met lantaarn en achtzijdige spits, lisenen langs de noordwestgevel en de platte aanbouw van 1980 langs de zuidoostkant en achter; oorsprong in het midden van de voorgevel, X-as langs de nok naar het noordoosten (de voorgevel staat naar -X, zuidwest).",
+  "realWorld": {
+    "groundNapM": 0.5,
+    "ridgeNapM": 12.27,
+    "eaveNapM": 7.6,
+    "ruiterCorniceNapM": 15.3,
+    "spireTopNapM": 19.3,
+    "naveM": [
+      22.87,
+      11.78
+    ],
+    "annexRoofNapM": [
+      3.57,
+      4.12,
+      5.12
+    ],
+    "built": 1896,
+    "annex": 1980,
+    "reliwiki": "01236"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Ten_Boer,_Wigboldstraat_3_-_Gereformeerde_Kerk",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_noordwestgevel_met_dakruiter_-_Ten_Boer_-_20364889_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/52798893",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0009100007678862",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-ten-boer-1-1000.stl",
+    "gereformeerde-kerk-ten-boer-1-100.stl"
+  ]
+}
