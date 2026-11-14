@@ -1,0 +1,102 @@
+{
+  "name": "Hervormde kerk Terwispel",
+  "file": "protestantse-gemeente-terwispel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198680,
+    559292.76
+  ],
+  "xAxis": [
+    0.99966,
+    -0.02618
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -7,
+      -6
+    ],
+    [
+      0,
+      -6
+    ],
+    [
+      7,
+      -6
+    ],
+    [
+      -7,
+      6
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      -10.9,
+      -3.5
+    ],
+    [
+      -11.2,
+      0
+    ],
+    [
+      -10.9,
+      3.5
+    ],
+    [
+      14.9,
+      0
+    ],
+    [
+      12.9,
+      -4.4
+    ],
+    [
+      12.9,
+      4.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0086100000354165"
+  ],
+  "description": "Hervormde kerk van de Protestantse Gemeente Terwispel, De Streek 25: neoclassicistische zaalkerk uit 1864 met vier traveeën, lisenen, kroonlijst, zadeldak van 45 graden en steile schilden over de driezijdige oostsluiting, rondboogvensters als nissen, en een in de westgevel gebouwde toren met rondboogvenster, wijzerplaten, gekoppelde galmgaten, kroonlijst en ingesnoerde achtkante spits; X langs de as naar het oosten, Y naar het noorden, oorsprong op RD 198680,0, 559292,76 midden in het schip op het maaiveld (NAP +1,55).",
+  "realWorld": {
+    "groundNapM": 1.55,
+    "naveRidgeNapM": 15.05,
+    "naveEavesNapM": 9.95,
+    "roofPitchDeg": 45,
+    "towerCorniceNapM": 19.45,
+    "spireBaseNapM": 21,
+    "spireApexNapM": 32,
+    "towerM": [
+      4.7,
+      4.7
+    ],
+    "churchM": [
+      24.04,
+      10.2
+    ],
+    "built": 1864,
+    "bagBouwjaar": 1910
+  },
+  "sources": [
+    "https://en.opsterland.nl/24-hervormde-kerk",
+    "https://www.frieslandwonderland.nl/bezienswaardigheden/terwispel",
+    "https://commons.wikimedia.org/wiki/Category:Kerk,_Terwispel",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_-_Terwispel_-_20207834_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/289244592",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0086100000354165",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "protestantse-gemeente-terwispel-1-1000.stl",
+    "protestantse-gemeente-terwispel-1-100.stl"
+  ]
+}
