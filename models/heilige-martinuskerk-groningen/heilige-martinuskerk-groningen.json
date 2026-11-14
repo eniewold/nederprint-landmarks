@@ -1,0 +1,95 @@
+{
+  "name": "Heilige Martinuskerk Groningen",
+  "file": "heilige-martinuskerk-groningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    233016.5,
+    581352.8
+  ],
+  "xAxis": [
+    0.997564,
+    -0.069756
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -3,
+      12.1
+    ],
+    [
+      0,
+      12.1
+    ],
+    [
+      3,
+      12.1
+    ],
+    [
+      4.7,
+      10
+    ],
+    [
+      4.7,
+      6
+    ],
+    [
+      5.45,
+      -2.5
+    ],
+    [
+      5.45,
+      -6.5
+    ],
+    [
+      6.3,
+      -13
+    ],
+    [
+      0,
+      -16.6
+    ],
+    [
+      -2.5,
+      -16.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0014100010935471",
+    "NL.IMBAG.Pand.0014100010980947"
+  ],
+  "description": "Oorsprong in het midden van de kerk op het maaiveld (NAP +0,40 m), +X langs de straatgevel naar het oosten (4 graden onder oost), +Y naar de Witte de Withstraat; zaalkerk van 1917 zonder toren met de woning boven de ingang: voorhuis met steile dakschilden en plat dak, straatgevel met lisenen, erker en dakkapel, kerkzaal met dakterras en rondboogramen, lage koorruimte en parochiezaal met lessenaarsdak; hoogtes en dakvlakken uit AHN en 3D BAG, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 0.4,
+    "baseM": [
+      7.6,
+      22.7
+    ],
+    "houseFlatRoofNapM": 12.15,
+    "houseRoofPitchDeg": 47.2,
+    "frontEaveNapM": 9.02,
+    "eastEaveNapM": 9.6,
+    "hallRoofNapM": 5.3,
+    "choirRoofNapM": 3.4,
+    "parishHallRoofNapM": [
+      5.45,
+      4.05
+    ],
+    "chimneyTopNapM": 13.3
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Groningen,_Witte_de_Withstraat_2_-_Sint_Martinuskerk",
+    "https://groningen.oudkatholiek.nl/wie-zijn-wij/gebouw/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010935471",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010980947",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.openstreetmap.org/way/269642924"
+  ],
+  "printFiles": [
+    "heilige-martinuskerk-groningen-1-1000.stl",
+    "heilige-martinuskerk-groningen-1-100.stl"
+  ]
+}
