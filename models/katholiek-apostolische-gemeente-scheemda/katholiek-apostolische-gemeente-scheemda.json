@@ -1,0 +1,103 @@
+{
+  "name": "Katholiek Apostolische Kerk Scheemda",
+  "file": "katholiek-apostolische-gemeente-scheemda.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    261280,
+    576768.3
+  ],
+  "xAxis": [
+    0.99901,
+    0.044491
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -9,
+      -5.6
+    ],
+    [
+      -4,
+      -5.6
+    ],
+    [
+      2,
+      -5.6
+    ],
+    [
+      8,
+      -5.6
+    ],
+    [
+      3,
+      5.2
+    ],
+    [
+      8,
+      5.2
+    ],
+    [
+      -8,
+      6.2
+    ],
+    [
+      -3.5,
+      6
+    ],
+    [
+      11.3,
+      -3
+    ],
+    [
+      11.3,
+      2.5
+    ],
+    [
+      -11.4,
+      -3
+    ],
+    [
+      -11.4,
+      2.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1895100000016003"
+  ],
+  "description": "Expressionistische zaalkerk uit 1918 met zadeldak tussen opgemetselde topgevels, voorgevel met hoekpenanten, verdiept portaal en ruitvenster, ossenogen in beide dakschilden, en een lagere westelijke aanbouw met dwarskap, plat deel en lage gang; oorsprong midden in het schip, +X langs de langsgevels naar de voorgevel (oost).",
+  "realWorld": {
+    "groundNapM": 0.2,
+    "ridgeNapM": 9.86,
+    "eavesNapM": 4.36,
+    "roofPitchDeg": 51,
+    "gableTopNapM": 10.1,
+    "frontCornerNapM": 5.23,
+    "naveSizeM": [
+      17.41,
+      8.89
+    ],
+    "annexRidgeNapM": 7.02,
+    "crossGableRidgeNapM": 7,
+    "flatRoofNapM": 3.7,
+    "corridorRoofNapM": 2.66,
+    "builtYear": 1918,
+    "bagBuiltYear": 1925
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Scheemda,_Stationsstraat_77_-_Katholiek_Apostolische_Kerk",
+    "https://commons.wikimedia.org/wiki/File:Apostolische_kerk_Scheemda_-_voorzijde.jpg",
+    "https://commons.wikimedia.org/wiki/File:Apostolische_kerk_Scheemda_-_zijzijde.jpg",
+    "https://commons.wikimedia.org/wiki/File:Apostolische_kerk_Scheemda.jpg",
+    "https://www.openstreetmap.org/way/191470660",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1895100000016003",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "katholiek-apostolische-gemeente-scheemda-1-1000.stl",
+    "katholiek-apostolische-gemeente-scheemda-1-100.stl"
+  ]
+}
