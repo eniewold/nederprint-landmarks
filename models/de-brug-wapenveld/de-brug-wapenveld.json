@@ -1,0 +1,97 @@
+{
+  "name": "De Brug Wapenveld",
+  "file": "de-brug-wapenveld.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    202088.97,
+    493266.62
+  ],
+  "xAxis": [
+    0.92607,
+    0.37736
+  ],
+  "groundOffsetMetres": -0.6,
+  "groundSamplePoints": [
+    [
+      -8.08,
+      -6.35
+    ],
+    [
+      -0.08,
+      -6.35
+    ],
+    [
+      7.92,
+      -6.35
+    ],
+    [
+      -11.88,
+      -2.55
+    ],
+    [
+      -11.88,
+      2.45
+    ],
+    [
+      0.92,
+      12.96
+    ],
+    [
+      7.92,
+      9.66
+    ],
+    [
+      13.92,
+      -6.35
+    ],
+    [
+      20.92,
+      -6.35
+    ],
+    [
+      18.92,
+      9.66
+    ],
+    [
+      30.92,
+      9.66
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0246100000010937"
+  ],
+  "description": "Bakstenen zaalkerk uit 1914 zonder toren onder een zadeldak van 43 graden, voorgevel (-x) met hoekpijlers, gevelrand en windvaansokkel, zijgevels met lisenen en rondboogvensters; paviljoen met schilddak aan de noordkant en aanbouwen met plat dak en zadeldak achter de kerk; oorsprong midden in de kerkzaal.",
+  "realWorld": {
+    "groundNapM": 4.3,
+    "hallRidgeNapM": 15.62,
+    "hallEavesNapM": 10.42,
+    "hallPitchDeg": 43.2,
+    "hallM": [
+      22.17,
+      11.09
+    ],
+    "pavilionRidgeNapM": 13.15,
+    "pavilionEavesNapM": 9.5,
+    "pavilionSideM": 8.06,
+    "annexRidgeNapM": 10.4,
+    "annexFlatNapM": [
+      8,
+      7.65
+    ],
+    "lengthM": 51.07
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Wapenveld,_Kanaaldijk_57_-_De_Brug",
+    "https://www.openstreetmap.org/way/265811644",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0246100000010937",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-brug-wapenveld-1-1000.stl",
+    "de-brug-wapenveld-1-100.stl"
+  ]
+}
