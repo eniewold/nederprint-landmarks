@@ -1,0 +1,102 @@
+{
+  "name": "Immanuëlkerk Druten",
+  "file": "immanuelkerk-druten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170047,
+    433807.57
+  ],
+  "xAxis": [
+    0.98769,
+    -0.15643
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      10.1,
+      -3
+    ],
+    [
+      10.1,
+      0
+    ],
+    [
+      10.1,
+      3
+    ],
+    [
+      5,
+      -6.6
+    ],
+    [
+      0,
+      -6.6
+    ],
+    [
+      -5,
+      -6.6
+    ],
+    [
+      5.5,
+      6.6
+    ],
+    [
+      0,
+      6.6
+    ],
+    [
+      -5,
+      6.6
+    ],
+    [
+      -10.1,
+      -4.8
+    ],
+    [
+      -10.1,
+      4.8
+    ],
+    [
+      -12.1,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0225100000000734"
+  ],
+  "description": "Immanuëlkerk in Druten (1859-1860, D.A. Verbrugh): neogotische zaalkerk met driezijdige westsluiting onder een zadeldak met schilden, open dakruiter met achtzijdige spits op de nok achter de voorgevel, voorgevel met hoekpilasters als pinakels, accoladeomlijsting om de deur, spitsboogvensters en oculus, zijmuren met lisenen en spitsboogvensters; X langs de nok naar de voorgevel (oostzuidoost), Y naar het noordnoordoosten, oorsprong midden tussen de zijmuren op het maaiveld (NAP +8,5).",
+  "realWorld": {
+    "groundNapM": 8.5,
+    "ridgeNapM": 21.95,
+    "eavesNapM": 18.03,
+    "roofPitchDeg": 33.8,
+    "apseHipPitchDeg": 44.4,
+    "turretBaseTopNapM": 23.3,
+    "lanternNapM": [
+      23.6,
+      24.85
+    ],
+    "spireTopNapM": 28.7,
+    "pilasterCapNapM": 20.1,
+    "naveM": [
+      20.02,
+      11.69
+    ],
+    "built": "1859-1860",
+    "architect": "D.A. Verbrugh"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Druten,_Kattenburg_59_-_Immanu%C3%ABlkerk",
+    "https://www.openstreetmap.org/way/293921473",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0225100000000734",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "immanuelkerk-druten-1-1000.stl",
+    "immanuelkerk-druten-1-100.stl"
+  ]
+}
