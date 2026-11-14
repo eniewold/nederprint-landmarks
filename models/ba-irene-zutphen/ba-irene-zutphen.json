@@ -1,0 +1,85 @@
+{
+  "name": "B.A. Irene Zutphen",
+  "file": "ba-irene-zutphen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    209391.09,
+    461850.41
+  ],
+  "xAxis": [
+    0.94262,
+    0.33387
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -5,
+      -4.97
+    ],
+    [
+      0,
+      -4.97
+    ],
+    [
+      5,
+      -4.97
+    ],
+    [
+      -5,
+      4.92
+    ],
+    [
+      0,
+      4.92
+    ],
+    [
+      5,
+      4.92
+    ],
+    [
+      -7.8,
+      -2.17
+    ],
+    [
+      -7.8,
+      2.13
+    ],
+    [
+      8.5,
+      -3.72
+    ],
+    [
+      10.2,
+      -3.72
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0301100000015145"
+  ],
+  "description": "Kerkzaal (Irenekapel) van 1908/1919 met zadeldak, tuitgevel met twee spitsboogdeuren (-x), drie spitsboogvensters per langsgevel onder een gootlijst, windveren over beide kopgevels en een lage platte aanbouw aan de oostkant (+x); oorsprong midden op de nok.",
+  "realWorld": {
+    "groundNapM": 7.75,
+    "ridgeNapM": 16.42,
+    "eavesNapM": 13.2,
+    "roofPitchDeg": 37.6,
+    "hallM": [
+      14.05,
+      8.35
+    ],
+    "annexRoofNapM": 11.1
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Zutphen,_Schoolstraat_51_-_Irenekapel",
+    "https://www.openstreetmap.org/way/269590179",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0301100000015145",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "ba-irene-zutphen-1-1000.stl",
+    "ba-irene-zutphen-1-100.stl"
+  ]
+}
