@@ -1,0 +1,111 @@
+{
+  "name": "Lytse Tsjerke Ternaard",
+  "file": "lytse-tsjerke-ternaard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    193703.31,
+    599800.62
+  ],
+  "xAxis": [
+    -0.30403,
+    0.95266
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      7,
+      -5
+    ],
+    [
+      0,
+      -5
+    ],
+    [
+      -7,
+      -5
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      -7,
+      5
+    ],
+    [
+      -12,
+      -5
+    ],
+    [
+      -17,
+      -5
+    ],
+    [
+      -12,
+      5
+    ],
+    [
+      -17,
+      5
+    ],
+    [
+      11,
+      -2.5
+    ],
+    [
+      11,
+      2.5
+    ],
+    [
+      -19.4,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0058100000202790"
+  ],
+  "description": "Lytse Tsjerke (voormalige gereformeerde kerk, A. Nauta 1921) in Ternaard, Nesserwei 6: rechtgesloten zaalkerk onder een zadeldak van 46 graden met een schild aan de achterkant, voorgevel met hoeklisenen, ingangsrisaliet met puntgevel, gekoppelde rondboogvensters en rond venster als nissen, langsgevels met lisenen in vijf traveeën, lager zaaltje met ongelijk zadeldak en een schoorsteen; X langs de as naar de voorgevel (noordnoordwest), Y naar het westzuidwesten, oorsprong op RD 193703,31, 599800,62 in het schip op het maaiveld (NAP +0,95).",
+  "realWorld": {
+    "groundNapM": 0.95,
+    "naveRidgeNapM": 10.91,
+    "naveEavesNapM": 6.55,
+    "roofPitchDeg": 45.7,
+    "hipPitchDeg": 50,
+    "annexRidgeNapM": 6.1,
+    "annexEavesNapM": [
+      3.77,
+      4.3
+    ],
+    "chimneyTopNapM": 8.1,
+    "portalApexNapM": 5.75,
+    "churchM": [
+      17.92,
+      8.51
+    ],
+    "annexM": [
+      9.8,
+      8.51
+    ],
+    "built": 1921,
+    "architect": "A. Nauta",
+    "bagBouwjaar": 1921
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Ternaard,_Nesserwei_6_-_Lytse_Tsjerke",
+    "https://archimon.nl/architects/anauta.html",
+    "https://www.openstreetmap.org/way/274090415",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0058100000202790",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "lytse-tsjerke-ternaard-1-1000.stl",
+    "lytse-tsjerke-ternaard-1-100.stl"
+  ]
+}
