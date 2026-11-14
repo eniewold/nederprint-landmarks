@@ -1,0 +1,98 @@
+{
+  "name": "H. Fredericuskerk Sloten",
+  "file": "h-fredericus-kerk-sloten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    172324,
+    545411.5
+  ],
+  "xAxis": [
+    0.97705,
+    0.21303
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6,
+      8
+    ],
+    [
+      -1,
+      8
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      -10,
+      6.5
+    ],
+    [
+      14,
+      0
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      11.3,
+      -4.5
+    ],
+    [
+      11.3,
+      -7
+    ],
+    [
+      8.5,
+      -8.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0653100000148073"
+  ],
+  "description": "H. Fredericuskerk in Sloten (De Fryske Marren): rooms-katholieke zaalkerk uit 1933 van A. Witteveen onder een steil zadeldak met smaller recht gesloten koor, laag portaal met spitsboogdeur, steunberen en spitsboogvensters, sacristie en lage aanbouwen, en een zuidtoren met zadeldak, topgevels en hoekpijlers; X langs de as naar het oosten (naar het portaal), Y naar het noorden, oorsprong op RD 172324,0, 545411,5 in het schip op het maaiveld (NAP +1,6).",
+  "realWorld": {
+    "groundNapM": 1.6,
+    "naveRidgeNapM": 15.09,
+    "naveEavesNapM": 7.18,
+    "choirEavesNapM": 9.29,
+    "roofPitchDeg": 55.9,
+    "portalRidgeNapM": 11.3,
+    "towerEavesNapM": 20,
+    "towerRidgeNapM": 23.13,
+    "towerM": [
+      4.32,
+      4.43
+    ],
+    "churchM": [
+      25.22,
+      10.73
+    ],
+    "built": 1933,
+    "architect": "A. Witteveen",
+    "bagBouwjaar": 1918
+  },
+  "sources": [
+    "https://dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0165.php",
+    "https://gcatholic.org/churches/europe-west/66000",
+    "https://commons.wikimedia.org/wiki/File:20190627_Sint-Fredericuskerk_Sloten.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_zuidwest_gevel_met_kerktoren_-_Sloten_-_20345799_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Sloten_Friesland_Kapelstreek_223.JPG",
+    "https://www.openstreetmap.org/way/286968324",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0653100000148073",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "h-fredericus-kerk-sloten-1-1000.stl",
+    "h-fredericus-kerk-sloten-1-100.stl"
+  ]
+}
