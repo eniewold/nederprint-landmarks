@@ -1,0 +1,104 @@
+{
+  "name": "Evangelisch-Lutherse Kerk Apeldoorn",
+  "file": "evangelisch-lutherse-kerk-apeldoorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    193880,
+    470240.37
+  ],
+  "xAxis": [
+    -0.45834,
+    0.88878
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -5,
+      0.1
+    ],
+    [
+      -4.1,
+      -2.6
+    ],
+    [
+      -3,
+      3.4
+    ],
+    [
+      1.5,
+      5.3
+    ],
+    [
+      7.5,
+      5.2
+    ],
+    [
+      13,
+      5.2
+    ],
+    [
+      1.5,
+      -5.2
+    ],
+    [
+      7.5,
+      -5.2
+    ],
+    [
+      13,
+      -5.2
+    ],
+    [
+      17.5,
+      -5.4
+    ],
+    [
+      23,
+      13.5
+    ],
+    [
+      30.5,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0200100000301666"
+  ],
+  "description": "Neogotische zaalkerk uit 1896 met middentoren in de voorgevel: portaal met wimperg, gekoppelde spitsboogvensters, witte kroonlijst en geknikte achtkante spits, veelhoekig traptorentje en portaaltje met kruisende zadeldaken naast de toren, schip onder een zadeldak van 53° met zes spitsboogvensters per zijde, veelhoekige uitbouw met schilddak en platte aanbouwen achter; oorsprong op de nok bij de voorgevel, X-as langs de nok naar achteren (117,3° linksom van RD-oost).",
+  "realWorld": {
+    "groundNapM": 17.2,
+    "naveRidgeNapM": 31.2,
+    "naveEaveNapM": 25.24,
+    "roofPitchDeg": 53.2,
+    "naveM": [
+      16.7,
+      8.9
+    ],
+    "towerPlanM": [
+      3.7,
+      3.4
+    ],
+    "towerCorniceNapM": 33,
+    "spireTopNapM": 39,
+    "apseRidgeNapM": 25.4,
+    "annexRoofNapM": [
+      20.87,
+      21.75
+    ],
+    "built": 1896
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Apeldoorn,_Professor_R%C3%B6ntgenstraat_9_-_Evangelisch-Lutherse_Kerk",
+    "https://www.openstreetmap.org/way/262999948",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0200100000301666",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "evangelisch-lutherse-kerk-apeldoorn-1-1000.stl",
+    "evangelisch-lutherse-kerk-apeldoorn-1-100.stl"
+  ]
+}
