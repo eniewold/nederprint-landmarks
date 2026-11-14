@@ -1,0 +1,104 @@
+{
+  "name": "Gereformeerde Kerk Winsum",
+  "file": "gereformeerde-kerk-winsum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171242.132,
+    573508.119
+  ],
+  "xAxis": [
+    0.906308,
+    -0.422618
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12.85,
+      0.02
+    ],
+    [
+      -11.15,
+      -6.18
+    ],
+    [
+      -11.15,
+      7.82
+    ],
+    [
+      -11.15,
+      13.82
+    ],
+    [
+      -7.85,
+      -9.28
+    ],
+    [
+      -1.85,
+      -5.08
+    ],
+    [
+      4.15,
+      -4.98
+    ],
+    [
+      8.95,
+      -2.18
+    ],
+    [
+      8.95,
+      7.82
+    ],
+    [
+      8.95,
+      16.82
+    ],
+    [
+      0.15,
+      20.92
+    ],
+    [
+      -8.85,
+      17.42
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0140100000167649",
+    "NL.IMBAG.Pand.1949100011084492"
+  ],
+  "description": "Zaalkerk uit 1891 (W. Th. Nauta), in 1971 verbouwd: zadeldak van 44,5° met oostschild, vlakke westgevel met middendeel, wit kruis en klokkenstoel op de top, rondboogvensters in de zuidgevel, platte aanbouwen in twee hoogtes rondom de west- en noordkant met ingangsportaal; oorsprong midden in de kerkzaal, X-as oostzuidoost langs de nok.",
+  "realWorld": {
+    "groundNapM": 0.62,
+    "eaveNapM": 6.35,
+    "ridgeNapM": 10.45,
+    "roofPitchDeg": 44.4,
+    "hipPitchDeg": 51.1,
+    "belfryTopNapM": 13,
+    "annexRoofNapM": [
+      4,
+      5.3
+    ],
+    "naveM": [
+      16.3,
+      8.36
+    ],
+    "built": 1891,
+    "rebuilt": 1971,
+    "architect": "W. Th. Nauta"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Winsum,_Spannumerdyk_5_-_Gereformeerde_Kerk",
+    "https://commons.wikimedia.org/wiki/File:2023_Winsum,_grifformearde_Anna_Tsjerke.jpg",
+    "https://commons.wikimedia.org/wiki/File:Winsum,_Annatsjerke_(Spannumerdyk).jpg",
+    "https://www.openstreetmap.org/way/292903979",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0140100000167649",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1949100011084492",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-winsum-1-1000.stl",
+    "gereformeerde-kerk-winsum-1-100.stl"
+  ]
+}
