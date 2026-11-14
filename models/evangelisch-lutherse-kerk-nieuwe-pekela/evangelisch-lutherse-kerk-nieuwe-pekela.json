@@ -1,0 +1,91 @@
+{
+  "name": "Lutherse kerk Nieuwe Pekela",
+  "file": "evangelisch-lutherse-kerk-nieuwe-pekela.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    261711.7,
+    567943.4
+  ],
+  "xAxis": [
+    0.78665,
+    -0.61739
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -7,
+      -5.9
+    ],
+    [
+      0,
+      -5.9
+    ],
+    [
+      7,
+      -5.9
+    ],
+    [
+      -7,
+      5.9
+    ],
+    [
+      0,
+      5.9
+    ],
+    [
+      7,
+      5.9
+    ],
+    [
+      -9.9,
+      -3
+    ],
+    [
+      -9.9,
+      0
+    ],
+    [
+      -9.9,
+      3
+    ],
+    [
+      12.3,
+      0
+    ],
+    [
+      9.9,
+      -3.6
+    ],
+    [
+      9.9,
+      3.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0765100000001947"
+  ],
+  "description": "Oorsprong midden in het schip, X naar de toren (ZO); zaalkerk met schilddak, lisenen en spitsboogvensters, voorgevel met ingezwenkte schouders en pinakels, geveltoren met lantaarn en achtkante spits.",
+  "realWorld": {
+    "groundNapM": 1.95,
+    "eaveNapM": 11.3,
+    "naveRidgeNapM": 15.36,
+    "towerTopNapM": 17.55,
+    "spireTipNapM": 25,
+    "naveLengthM": 18.2,
+    "naveWidthM": 10.12
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Lutherse_kerk_(Nieuwe_Pekela)",
+    "https://commons.wikimedia.org/wiki/File:Noord-west_zijde_exterieur_-_Nieuwe_Pekela_-_20164480_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zuid-zijde_exterieur_-_Nieuwe_Pekela_-_20164479_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0765100000001947",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://www.openstreetmap.org/way/285651251"
+  ],
+  "printFiles": [
+    "evangelisch-lutherse-kerk-nieuwe-pekela-1-1000.stl",
+    "evangelisch-lutherse-kerk-nieuwe-pekela-1-100.stl"
+  ]
+}
