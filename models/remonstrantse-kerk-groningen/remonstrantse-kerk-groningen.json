@@ -1,0 +1,124 @@
+{
+  "name": "Remonstrantse Kerk Groningen",
+  "file": "remonstrantse-kerk-groningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    233858.24,
+    581416.14
+  ],
+  "xAxis": [
+    -0.324908,
+    0.945746
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -12,
+      -9.12
+    ],
+    [
+      -6,
+      -9.12
+    ],
+    [
+      0,
+      -9.12
+    ],
+    [
+      6,
+      -9.12
+    ],
+    [
+      12,
+      -9.12
+    ],
+    [
+      -4,
+      9.08
+    ],
+    [
+      0,
+      9.08
+    ],
+    [
+      4,
+      9.08
+    ],
+    [
+      6,
+      17.68
+    ],
+    [
+      10,
+      17.98
+    ],
+    [
+      15.9,
+      -7.62
+    ],
+    [
+      16,
+      -2.82
+    ],
+    [
+      16,
+      3.28
+    ],
+    [
+      15.5,
+      8.08
+    ],
+    [
+      -14.4,
+      -6.12
+    ],
+    [
+      -14.4,
+      -0.12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0014100010920625"
+  ],
+  "description": "Oorsprong op de nok van de zaal op het maaiveld (NAP +4,95 m), +X langs de nok naar de voorgevel aan de Coehoornsingel (NNW); zaalkerk van 1883 onder één zadeldak met topgevel, vier pilasters, drie portalen met puntgevel, rondboogvensters en dakkapellen, fronttoren met kroonlijst, klokkenverdieping met puntgeveltjes en achtkante naaldspits, een lagere aanbouw met schilddak achter de zaal en de rotonde van 2005 aan de westkant; dakvlakken en hoogtes uit 3D BAG en AHN, gevelindeling uit foto's.",
+  "realWorld": {
+    "groundNapM": 4.95,
+    "hallWidthM": 16.3,
+    "hallLengthM": 22.5,
+    "lengthM": 28.5,
+    "ridgeNapM": 24.21,
+    "roofPitchDeg": 36.1,
+    "eaveNapM": 18.26,
+    "innerPilasterTopNapM": 24.4,
+    "cornerPilasterTopNapM": 19.7,
+    "towerShaftM": [
+      3,
+      4.95
+    ],
+    "towerCorniceNapM": 27,
+    "belfryTopNapM": 30.2,
+    "spireTopNapM": 38.4,
+    "annexRidgeNapM": 17.85,
+    "rotundaRadiusM": 4.05,
+    "rotundaRoofNapM": [
+      17.6,
+      19.8
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010920625",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://nl.wikipedia.org/wiki/Remonstrantse_kerk_(Groningen)",
+    "https://reliwiki.nl/index.php/Groningen,_Coehoornsingel_14_-_Remonstrantse_Kerk",
+    "https://commons.wikimedia.org/wiki/File:20100423_Coehoornsingel_14_(Remonstrantse_kerk)_Groningen_NL.jpg",
+    "https://commons.wikimedia.org/wiki/File:Reformist_Protestant_Church_in_Groningen,_Groningen.jpg"
+  ],
+  "printFiles": [
+    "remonstrantse-kerk-groningen-1-1000.stl",
+    "remonstrantse-kerk-groningen-1-100.stl"
+  ]
+}
