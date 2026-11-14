@@ -1,0 +1,104 @@
+{
+  "name": "Vrijzinnigen Velp",
+  "file": "vrijzinnigen-velp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    194983.83,
+    445251.35
+  ],
+  "xAxis": [
+    -0.01047,
+    0.99995
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -7.35,
+      -6.8
+    ],
+    [
+      0.15,
+      -6.8
+    ],
+    [
+      7.65,
+      -6.8
+    ],
+    [
+      -7.35,
+      7
+    ],
+    [
+      0.15,
+      7
+    ],
+    [
+      6.65,
+      9.2
+    ],
+    [
+      -13.2,
+      0
+    ],
+    [
+      -11.6,
+      4.5
+    ],
+    [
+      -10.65,
+      -4.5
+    ],
+    [
+      13.05,
+      -2.5
+    ],
+    [
+      11.25,
+      2.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0275100000003710"
+  ],
+  "description": "Kerk van de Nederlandse Protestantenbond (De Sprang - Vrijzinnigen Velp) aan de Dr. Fabiusstraat 12 in Velp: zaalkerk zonder toren uit 1905 (A.J.G. Jansen) onder één zadeldak met windveren en gootlijsten, aan de straatkant twee dwarse topgevels met toppinakels, penanten met postjes, een schoorsteen, twee kleine dakkapellen en de ingangstravee met rondboogdeur, in het zuiden een driezijdige apsis met leien schilddak en lisenen, in het noorden een topgevel met waaiervenster en twee lage aanbouwen; vensters en deuren als blinde nissen; oorsprong op de nok in het midden van het schip, x-as langs de nok naar het noorden (90,6 graden), +y naar het westen.",
+  "realWorld": {
+    "groundNapM": 16.4,
+    "baseNapM": 16.099999999999998,
+    "ridgeNapM": 28.62,
+    "eavesNapM": [
+      23.74,
+      24.02
+    ],
+    "roofSlopeDeg": [
+      38.7,
+      38
+    ],
+    "naveM": [
+      20.7,
+      12
+    ],
+    "crossGablesRidgeNapM": 26.72,
+    "crossGablePinnaclesNapM": 27.85,
+    "chimneyNapM": 26.8,
+    "apseRidgeNapM": 23.5,
+    "annexesNapM": [
+      19.3,
+      20.2
+    ],
+    "built": "1905"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Velp,_Doctor_Fabiusstraat_12_-_Nederlandse_Protestanten_Bond",
+    "https://www.openstreetmap.org/way/281958481",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0275100000003710",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "vrijzinnigen-velp-1-1000.stl",
+    "vrijzinnigen-velp-1-100.stl"
+  ]
+}
