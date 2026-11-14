@@ -1,0 +1,115 @@
+{
+  "name": "Semsstraatkerk Stadskanaal",
+  "file": "semsstraatkerk-stadskanaal.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    258180.64,
+    558750.26
+  ],
+  "xAxis": [
+    0.71934,
+    0.69466
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -10,
+      -6.8
+    ],
+    [
+      -3,
+      -6.8
+    ],
+    [
+      4,
+      -6.8
+    ],
+    [
+      10,
+      -6.8
+    ],
+    [
+      -10,
+      6.8
+    ],
+    [
+      -3,
+      6.8
+    ],
+    [
+      4,
+      6.8
+    ],
+    [
+      9,
+      6.8
+    ],
+    [
+      -13.7,
+      -4.5
+    ],
+    [
+      -13.7,
+      4.5
+    ],
+    [
+      25.6,
+      -5
+    ],
+    [
+      22.9,
+      2.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0037100000013413"
+  ],
+  "description": "Semsstraatkerk (1830) in Stadskanaal: zaalkerk met schilddak, lisenen en rondboogvensters, westtoren uit circa 1850 met kroonlijst, achtkante lantaarn en ingezwenkte spits, en een nieuwere zaal met plat dak en mansardekanten tegen de oostkant; oorsprong midden in het schip, +X langs de nok naar het noordoosten.",
+  "realWorld": {
+    "groundNapM": 6.4,
+    "naveSizeM": [
+      25.9,
+      12.16
+    ],
+    "naveRidgeNapM": 19.58,
+    "naveEavesNapM": 12,
+    "naveRoofPitchDeg": [
+      51,
+      53
+    ],
+    "towerSizeM": [
+      4,
+      3.7
+    ],
+    "towerCorniceNapM": 24.4,
+    "lanternTopNapM": 27.4,
+    "spireTopNapM": 33.8,
+    "hallRoofNapM": 13.54,
+    "hallEavesNapM": [
+      10.4,
+      11.6
+    ],
+    "leanToRoofNapM": [
+      10.4,
+      12
+    ],
+    "builtYear": 1830,
+    "towerBuiltYear": 1850,
+    "clockYear": 1866
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Stadskanaal,_Semsstraat_2_-_Semsstraatkerk",
+    "https://commons.wikimedia.org/wiki/Category:Semsstraatkerk_(Stadskanaal)",
+    "https://www.openstreetmap.org/way/286548998",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0037100000013413",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "semsstraatkerk-stadskanaal-1-1000.stl",
+    "semsstraatkerk-stadskanaal-1-100.stl"
+  ]
+}
