@@ -1,0 +1,108 @@
+{
+  "name": "Martinuskerk Reahûs",
+  "file": "martinuskerk-reahus.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171722.48,
+    565527.07
+  ],
+  "xAxis": [
+    0.97437,
+    0.22495
+  ],
+  "groundOffsetMetres": -0.2,
+  "groundSamplePoints": [
+    [
+      -3.5,
+      -8.3
+    ],
+    [
+      0.5,
+      -8.3
+    ],
+    [
+      -10,
+      8.3
+    ],
+    [
+      -5,
+      8.3
+    ],
+    [
+      -0.5,
+      8.3
+    ],
+    [
+      6,
+      10.9
+    ],
+    [
+      -18.75,
+      1.55
+    ],
+    [
+      -18.75,
+      -1.55
+    ],
+    [
+      -13.55,
+      -5.95
+    ],
+    [
+      -13.55,
+      5.55
+    ],
+    [
+      19,
+      0
+    ],
+    [
+      15.5,
+      -8.35
+    ],
+    [
+      15.5,
+      8.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0140100000167750"
+  ],
+  "description": "Sint-Martinuskerk van Reahûs (Súdwest-Fryslân): neogotische pseudobasiliek uit 1892 van Alfred Tepe met drie beuken onder één zadeldak, een smaller koor met driezijdige sluiting, twee achtkant gesloten zijkapellen met tentkappen, platte aanbouwen en een westtoren met traptorentje en leien naaldspits; X langs de as naar het oosten, Y naar het noorden, oorsprong op de as 18 m achter de westgevel van de toren op het maaiveld.",
+  "realWorld": {
+    "groundNapM": 0.25,
+    "eavesNapM": 9.1,
+    "ridgeNapM": 17.8,
+    "roofPitchDeg": 48.8,
+    "choirPitchDeg": 64,
+    "churchM": [
+      36.15,
+      15.1
+    ],
+    "towerM": [
+      5.2,
+      5.2
+    ],
+    "towerCorniceNapM": 23.2,
+    "spireTopNapM": 39.8,
+    "ahnTopNapM": 40.24,
+    "chapelTopNapM": 14.9,
+    "built": 1892,
+    "bagBouwjaar": 1870
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Martinuskerk_(Roodhuis)",
+    "https://www.reliwiki.nl/index.php/Reahus,_Slypsterwei_3_-_Martinus",
+    "https://commons.wikimedia.org/wiki/Category:Martinuskerk,_Reah%C3%BBs",
+    "https://www.openstreetmap.org/way/292960906",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0140100000167750",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "martinuskerk-reahus-1-1000.stl",
+    "martinuskerk-reahus-1-100.stl"
+  ]
+}
