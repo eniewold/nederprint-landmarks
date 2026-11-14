@@ -1,0 +1,101 @@
+{
+  "name": "Gasthuiskerk Hattem",
+  "file": "gasthuiskerk-hattem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    201318.73,
+    498805
+  ],
+  "xAxis": [
+    0.9998,
+    -0.02024
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -19,
+      10.4
+    ],
+    [
+      -13,
+      10.4
+    ],
+    [
+      -6,
+      10.3
+    ],
+    [
+      0,
+      10.6
+    ],
+    [
+      7,
+      10.4
+    ],
+    [
+      -17,
+      -10.3
+    ],
+    [
+      -6,
+      -11.1
+    ],
+    [
+      0,
+      -11.1
+    ],
+    [
+      6,
+      -11.1
+    ],
+    [
+      -23.2,
+      0
+    ],
+    [
+      -23,
+      6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0244100000006064"
+  ],
+  "description": "Gasthuiskerk (1899, gereformeerd, nu NGK) aan de Achterstraat in Hattem: brede zaalkerk onder een steil zadeldak met aan beide kopse kanten een topgevel met middenrisaliet, grote rondboog, rondboogvensters en roosvenster als nissen en een middenpijler boven de nok (aan de straat met schouders en klauwstukken, aan de Gasthuissteeg met pilasters), en aan de westkant het zalencentrum met ingang en luifel onder een rondom lopend steil dak om een verdiept plat dak; oorsprong op de nok halverwege, x-as langs de goten naar het oosten.",
+  "realWorld": {
+    "groundNapM": 5.7,
+    "baseNapM": 5.3,
+    "ridgeNapM": 25.62,
+    "eavesNapM": 15.5,
+    "northPierNapM": 26.45,
+    "southPierNapM": 26.17,
+    "annexEavesNapM": 13.8,
+    "annexRidgeNapM": 16.45,
+    "annexFlatRoofNapM": 13.88,
+    "hallM": [
+      18.86,
+      19.8
+    ],
+    "annexM": [
+      12.5,
+      19.8
+    ],
+    "roofSlopeDeg": 47,
+    "built": 1899
+  },
+  "sources": [
+    "https://www.openstreetmap.org/way/271811361",
+    "https://reliwiki.nl/index.php/Hattem,_Achterstraat_tpv_11_-_Gereformeerde_Kerk_(1839_-_1899)",
+    "https://commons.wikimedia.org/wiki/File:GasthuiskerkHattem2023-1.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hattem_Gasthuissteeg_seen_from_the_east.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0244100000006064",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gasthuiskerk-hattem-1-1000.stl",
+    "gasthuiskerk-hattem-1-100.stl"
+  ]
+}
