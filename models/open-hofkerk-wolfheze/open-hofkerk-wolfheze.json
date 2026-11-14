@@ -1,0 +1,101 @@
+{
+  "name": "Open Hofkerk Wolfheze",
+  "file": "open-hofkerk-wolfheze.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    182875.9,
+    446042.02
+  ],
+  "xAxis": [
+    0.96902,
+    0.247
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -3.5,
+      9.85
+    ],
+    [
+      3.5,
+      9.85
+    ],
+    [
+      6.6,
+      9.85
+    ],
+    [
+      8.55,
+      -3
+    ],
+    [
+      8.55,
+      3
+    ],
+    [
+      8.5,
+      7.5
+    ],
+    [
+      8.5,
+      -7.5
+    ],
+    [
+      -8.55,
+      -3
+    ],
+    [
+      -8.55,
+      3
+    ],
+    [
+      -8.5,
+      -7.5
+    ],
+    [
+      -4,
+      -9.85
+    ],
+    [
+      4,
+      -9.85
+    ],
+    [
+      6.6,
+      -9.85
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0274100000000578"
+  ],
+  "description": "Voormalige gereformeerde Open Hofkerk (1925, H. Gazenbeek) aan de Lawijckerhof in Wolfheze, sinds 2024 vier woningen: kruiskerk met vier gelijke steile zadeldaken en topgevels met lage goten, een dakruiter met klokvormige voet en naaldspits op de kruising, de losse klokkentoren met piramidedak in de noordwesthoek, de platte hoekaanbouwen van de verbouwing en de ingang met omlijsting en luifel in de noordgevel; vensters als blinde nissen; oorsprong op de kruising van de nokken, x-as langs de dwarsarm (14,3 graden in RD, oost-noordoost), +y naar de ingang (noord-noordwest).",
+  "realWorld": {
+    "groundNapM": 31.65,
+    "baseNapM": 31.3,
+    "ridgeNapM": 42.3,
+    "eavesNapM": 34.71,
+    "roofSlopeDeg": 54.7,
+    "armWidthM": 10.76,
+    "mainArmLengthM": 18,
+    "crossArmLengthM": 15.46,
+    "cornerAnnexTopNapM": 34.45,
+    "turretSpireTopNapM": 46.65,
+    "belfryTopNapM": 41.15,
+    "built": "1925; verbouwd tot woningen 2021-2024"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Wolfheze,_Lawijckerhof_6_-_Open_Hof_(Burchtkerk)_(1925_-_2017)",
+    "https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.0274.bp0203wh-va02/b_NL.IMRO.0274.bp0203wh-va02_tb7.pdf",
+    "https://www.openstreetmap.org/way/297590645",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0274100000000578",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "open-hofkerk-wolfheze-1-1000.stl",
+    "open-hofkerk-wolfheze-1-100.stl"
+  ]
+}
