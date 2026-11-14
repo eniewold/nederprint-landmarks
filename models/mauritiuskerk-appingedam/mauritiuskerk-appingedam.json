@@ -1,0 +1,108 @@
+{
+  "name": "Mauritiuskerk Marsum",
+  "file": "mauritiuskerk-appingedam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    254094,
+    595824
+  ],
+  "xAxis": [
+    0.99556,
+    0.09411
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -5,
+      4.4
+    ],
+    [
+      0,
+      4.4
+    ],
+    [
+      5,
+      4.4
+    ],
+    [
+      -5,
+      -5
+    ],
+    [
+      0,
+      -5
+    ],
+    [
+      5,
+      -5
+    ],
+    [
+      11.1,
+      -0.3
+    ],
+    [
+      9.9,
+      3
+    ],
+    [
+      9.9,
+      -3.6
+    ],
+    [
+      -7.3,
+      4.3
+    ],
+    [
+      -7.3,
+      -4.9
+    ],
+    [
+      -8.6,
+      2.3
+    ],
+    [
+      -8.6,
+      -3.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0003100000118534"
+  ],
+  "description": "Romaanse zaalkerk op de wierde van Marsum (Appingedam) met halfrond koor onder een kegelschild en zadeldaktoren in het westen (-X); vensters, galmgaten, deur en dichtgezette zuidingang als nissen, rondboogfries als kraag; gevelindeling geschat uit foto's.",
+  "realWorld": {
+    "groundNapM": 2.75,
+    "towerDoorPathNapM": 2.2,
+    "naveRidgeNapM": 12.65,
+    "naveEaveNapM": [
+      7.7,
+      7.8
+    ],
+    "roofPitchDeg": 51,
+    "apseEaveNapM": 7.75,
+    "towerRidgeNapM": 19.4,
+    "towerEaveNapM": 15.1,
+    "naveM": [
+      13.7,
+      7.9
+    ],
+    "apseRadiusM": 3.55,
+    "towerM": [
+      4.5,
+      4.4
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Mauritiuskerk_(Marsum)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8252",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk_(Marsum,_Groningen)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0003100000118534",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "mauritiuskerk-appingedam-1-1000.stl",
+    "mauritiuskerk-appingedam-1-100.stl"
+  ]
+}
