@@ -1,0 +1,105 @@
+{
+  "name": "Zonnebrinkkerk Winterswijk",
+  "file": "zonnebrinkkerk-winterswijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    246812.52,
+    443228.76
+  ],
+  "xAxis": [
+    0.84989,
+    -0.52696
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -14.55,
+      4.5
+    ],
+    [
+      -14.55,
+      -0.7
+    ],
+    [
+      -6.85,
+      12.5
+    ],
+    [
+      -2.85,
+      10.5
+    ],
+    [
+      8.25,
+      3.3
+    ],
+    [
+      13.15,
+      -5.7
+    ],
+    [
+      23.05,
+      -15.7
+    ],
+    [
+      -10.45,
+      -7.7
+    ],
+    [
+      -7.55,
+      -13.7
+    ],
+    [
+      -1.85,
+      -18.3
+    ],
+    [
+      6.75,
+      -35.7
+    ],
+    [
+      16.15,
+      -43.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0294100000411401"
+  ],
+  "description": "Kruiskerk van Tjeerd Kuipers (1906): schip en dwarsschip met zadeldaken, topgevel met pinakel en ingangsportaal naar de straat (-x), toren met uurwerkfrontons en achtkante naaldspits, lage aanbouwen en het kerkcentrum van 1981 met afgeknotte schilddaken naar -y; oorsprong op de kruising van de nokken.",
+  "realWorld": {
+    "groundNapM": 34.4,
+    "ridgeNapM": 46.05,
+    "eavesNapM": 41.35,
+    "roofPitchDeg": 41.6,
+    "towerCorniceNapM": 48.7,
+    "spireTipNapM": 58.6,
+    "naveM": [
+      19.15,
+      10.6
+    ],
+    "transeptM": [
+      10.2,
+      19.6
+    ],
+    "towerM": [
+      2.9,
+      3.67
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Winterswijk,_Zonnebrink_61_-_Zonnebrinkkerk",
+    "https://nl.wikipedia.org/wiki/Zonnebrinkkerk",
+    "https://www.wikidata.org/wiki/Q2617346",
+    "https://commons.wikimedia.org/wiki/Category:Zonnebrinkkerk_(Winterswijk)",
+    "https://www.openstreetmap.org/way/275456767",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0294100000411401",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "zonnebrinkkerk-winterswijk-1-1000.stl",
+    "zonnebrinkkerk-winterswijk-1-100.stl"
+  ]
+}
