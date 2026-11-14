@@ -1,0 +1,106 @@
+{
+  "name": "Sint-Martinuskerk Twello",
+  "file": "sint-martinus-twello.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    203091.14,
+    471460.25
+  ],
+  "xAxis": [
+    0.87907,
+    -0.4767
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -33.6,
+      0
+    ],
+    [
+      -29.3,
+      7.5
+    ],
+    [
+      -29.3,
+      -7.5
+    ],
+    [
+      -25.5,
+      11
+    ],
+    [
+      -25.5,
+      -11
+    ],
+    [
+      -12,
+      11
+    ],
+    [
+      -12,
+      -11
+    ],
+    [
+      2.2,
+      11
+    ],
+    [
+      2.2,
+      -11
+    ],
+    [
+      14.3,
+      11.7
+    ],
+    [
+      14.3,
+      -11.7
+    ],
+    [
+      23,
+      -12.4
+    ],
+    [
+      32.2,
+      -4.4
+    ],
+    [
+      34.4,
+      -1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0285100000103551"
+  ],
+  "description": "Neogotische pseudobasiliek van G. te Riele (1887-1888) met toren van circa 75 m, dakruiter, veelhoekige zijkapellen, koor met vijfachtste sluiting en achtzijdige kapel; oorsprong midden op de schipas, X-as langs de as van de toren (west-noordwest) naar het koor (oost-zuidoost), maten uit BAG, 3D BAG en AHN, nissen, dakkapellen en dakruitertop uit foto's geschat.",
+  "realWorld": {
+    "groundNapM": 6.15,
+    "naveRidgeNapM": 30.85,
+    "roofKinkNapM": 21.22,
+    "aisleEaveNapM": 17.32,
+    "choirEaveNapM": 21.73,
+    "towerCorniceNapM": 41.5,
+    "towerSpireBaseNapM": 47.5,
+    "towerApexNapM": 78.3,
+    "dakruiterApexNapM": 46,
+    "lengthM": 65.75,
+    "widthM": 20.6,
+    "upperRoofPitchDeg": 59.8,
+    "aisleRoofPitchDeg": 39.7
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Twello_(Duistervoorde),_Kerklaan_16_-_Martinus",
+    "https://www.archimon.nl/gelderland/voorst.html",
+    "https://commons.wikimedia.org/wiki/Category:Martinuskerk,_Twello",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0285100000103551",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-martinus-twello-1-1000.stl",
+    "sint-martinus-twello-1-100.stl"
+  ]
+}
