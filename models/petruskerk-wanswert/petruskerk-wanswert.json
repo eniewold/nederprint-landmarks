@@ -1,0 +1,116 @@
+{
+  "name": "Petruskerk Wânswert",
+  "file": "petruskerk-wanswert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    185836,
+    590595.9
+  ],
+  "xAxis": [
+    0.9978,
+    -0.06627
+  ],
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      -8,
+      -5.6
+    ],
+    [
+      -2,
+      -5.6
+    ],
+    [
+      4,
+      -5.6
+    ],
+    [
+      10,
+      -4.9
+    ],
+    [
+      -8,
+      5.3
+    ],
+    [
+      -2,
+      5.3
+    ],
+    [
+      4,
+      5.3
+    ],
+    [
+      10,
+      4.5
+    ],
+    [
+      16.9,
+      0
+    ],
+    [
+      15.5,
+      -3.6
+    ],
+    [
+      15.5,
+      3.5
+    ],
+    [
+      -19,
+      -3
+    ],
+    [
+      -19,
+      2.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1722100000004746"
+  ],
+  "description": "Petruskerk (Petrustsjerke) in Wânswert op de terp: eenbeukig schip onder een zadeldak van 56 graden dat doorloopt over het smallere, hoger gemuurde koor met een vijfzijdige sluiting onder schilden, witte kroonlijst, spitse vensters als nissen, en een zware zadeldaktoren met topgevels west en oost, galmgaten en de ingang in de westgevel; X langs de as naar het koor (oost), Y naar het noorden, oorsprong op RD 185836,0, 590595,9 in het schip op het maaiveld (NAP +4,2).",
+  "realWorld": {
+    "groundNapM": 4.2,
+    "naveRidgeNapM": 17.64,
+    "naveEavesNapM": [
+      10.7,
+      10.45
+    ],
+    "choirEavesNapM": [
+      11.95,
+      11.6
+    ],
+    "roofPitchDeg": 56.1,
+    "towerEavesNapM": [
+      23.2,
+      22
+    ],
+    "towerRidgeNapM": 29.6,
+    "churchM": [
+      27.55,
+      9.48
+    ],
+    "towerM": [
+      7.17,
+      8.45
+    ],
+    "bagBouwjaar": 1335,
+    "rijksmonument": 15643
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Petruskerk_(Wanswerd)",
+    "https://www.wikidata.org/wiki/Q2778146",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15643",
+    "https://commons.wikimedia.org/wiki/Category:Petruskerk_(W%C3%A2nswert)",
+    "https://www.openstreetmap.org/way/302086814",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1722100000004746",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "petruskerk-wanswert-1-1000.stl",
+    "petruskerk-wanswert-1-100.stl"
+  ]
+}
