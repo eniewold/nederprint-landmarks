@@ -1,0 +1,86 @@
+{
+  "name": "Pepergasthuiskerk Groningen",
+  "file": "pepergasthuiskerk-groningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    234094.4,
+    581860.4
+  ],
+  "xAxis": [
+    0.953191,
+    0.30237
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -13.4,
+      -3.5
+    ],
+    [
+      -13.4,
+      0
+    ],
+    [
+      -13.4,
+      3.5
+    ],
+    [
+      -5.5,
+      -5.2
+    ],
+    [
+      -2.5,
+      -5.2
+    ],
+    [
+      0.5,
+      -5.2
+    ],
+    [
+      3.5,
+      -5.2
+    ],
+    [
+      6.5,
+      -5.2
+    ],
+    [
+      9.5,
+      -5.2
+    ],
+    [
+      12,
+      -5.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0014100010956007"
+  ],
+  "description": "Gasthuiskapel uit 1482 met voorgevel van 1834; oorsprong midden van de BAG-contour, +X langs de nok naar het oosten (17,6 graden), steil zadeldak, dakruiter met achtkante spits; vensterbreedtes en de dakruiter geschat van foto's.",
+  "realWorld": {
+    "groundNapM": 5.85,
+    "gutterNapM": 11.98,
+    "ridgeNapM": 19.2,
+    "roofPitchDeg": 58.6,
+    "lengthM": 25.25,
+    "widthM": 8.8,
+    "flecheBodyTopNapM": 20.4,
+    "flecheTopNapM": 28
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Groningen,_Peperstraat_22_-_Pepergasthuiskerk",
+    "https://nl.wikipedia.org/wiki/Pepergasthuiskerk",
+    "https://nl.wikipedia.org/wiki/Pepergasthuis",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18661",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010956007",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://commons.wikimedia.org/wiki/Category:Pepergasthuis"
+  ],
+  "printFiles": [
+    "pepergasthuiskerk-groningen-1-1000.stl",
+    "pepergasthuiskerk-groningen-1-100.stl"
+  ]
+}
