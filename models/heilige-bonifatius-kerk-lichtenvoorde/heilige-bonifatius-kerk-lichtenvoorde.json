@@ -1,0 +1,99 @@
+{
+  "name": "Heilige Bonifatiuskerk Lichtenvoorde",
+  "file": "heilige-bonifatius-kerk-lichtenvoorde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    235910,
+    444977
+  ],
+  "xAxis": [
+    0.31233,
+    0.94997
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.4,
+      14.2
+    ],
+    [
+      2.6,
+      14.2
+    ],
+    [
+      11.7,
+      14.2
+    ],
+    [
+      23.6,
+      2.1
+    ],
+    [
+      23.7,
+      -8
+    ],
+    [
+      20.2,
+      9.6
+    ],
+    [
+      -26.3,
+      2.25
+    ],
+    [
+      -23.8,
+      8.5
+    ],
+    [
+      -20.4,
+      -10.9
+    ],
+    [
+      -15.3,
+      -13.95
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1586100000002623"
+  ],
+  "description": "Heilige Bonifatiuskerk (RK, W. te Riele, 1912-1913) in Lichtenvoorde: neogotische kerk met schip en zijbeuken onder één gebroken zadeldak met vier dakkapellen met topgevels en drie kleine dakkapelletjes per kant, smaller koor met steiler dak, driezijdige sluiting en topgeveltjes, zijkapellen met schilddaken, sacristievleugel, sacristie, plat bijgebouw, schoorsteen, doopkapel, portalen, steunberen, dakruiter en spitsboogvensters als nissen; toren naast de noordgevel met hoeksteunberen, achtkante klokkenverdieping met hoektorentjes, klokwimpergen en achtkante spits; oorsprong midden in het schip, x-as langs de nok naar de noordgevel.",
+  "realWorld": {
+    "groundNapM": 20.8,
+    "baseNapM": 20.3,
+    "naveRidgeNapM": 42,
+    "roofBreakNapM": 32.85,
+    "aisleEavesNapM": 29.7,
+    "choirEavesNapM": 34.2,
+    "dormerTopNapM": 37.7,
+    "ridgeTurretTopNapM": 54.5,
+    "towerShaftNapM": 42.3,
+    "belfryTopNapM": 52.5,
+    "spireTopNapM": 70.5,
+    "naveRoofDeg": 52.9,
+    "aisleRoofDeg": 34.2,
+    "choirRoofDeg": 62.1,
+    "hallM": [
+      31.2,
+      23.1
+    ],
+    "towerM": [
+      7.4,
+      7.8
+    ]
+  },
+  "sources": [
+    "https://www.openstreetmap.org/way/263655377",
+    "https://archimon.nl/gelderland/lichtenvoordebonifatius.html",
+    "https://paulus-ludger.nl/index.php/lichtenvoorde-historie",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1586100000002623",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "heilige-bonifatius-kerk-lichtenvoorde-1-1000.stl",
+    "heilige-bonifatius-kerk-lichtenvoorde-1-100.stl"
+  ]
+}
