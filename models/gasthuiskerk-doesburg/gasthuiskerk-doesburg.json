@@ -1,0 +1,106 @@
+{
+  "name": "Gasthuiskerk Doesburg",
+  "file": "gasthuiskerk-doesburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    206386.71,
+    447727.66
+  ],
+  "xAxis": [
+    0.80799,
+    0.5892
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -7.5,
+      -5.3
+    ],
+    [
+      0.2,
+      -5.3
+    ],
+    [
+      8.5,
+      -5.3
+    ],
+    [
+      -14.3,
+      -5.8
+    ],
+    [
+      -17.5,
+      -2.6
+    ],
+    [
+      -16.2,
+      2.3
+    ],
+    [
+      -6,
+      10.2
+    ],
+    [
+      1,
+      10.2
+    ],
+    [
+      8.5,
+      10.6
+    ],
+    [
+      16.5,
+      10.6
+    ],
+    [
+      20.4,
+      6.3
+    ],
+    [
+      14.6,
+      -1.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0221100000311877"
+  ],
+  "description": "Gasthuiskerk (Antoniuskapel, vanaf circa 1380) in Doesburg, Gasthuisstraat 41: bakstenen zaalkerk van drie traveeën onder een zadeldak van 52 graden met dakkapellen, steunberen en spitsboogvensters als nissen, de rechte koorgevel met topstuk, de toren met drie geledingen, nissen en ingesnoerde naaldspits tegen de zuidelijke helft van de westgevel, het portaal, de glazen foyer en het beukrestant op de plek van de gesloopte noordbeuk, en het huis met schilddak en glazen paviljoen tegen de koorgevel; X langs de nok van west naar oost (noordoost), Y naar het noordwesten, oorsprong op de nok op het maaiveld (NAP +13,0).",
+  "realWorld": {
+    "groundNapM": 13,
+    "naveRidgeNapM": 28.4,
+    "naveRoofPitchDeg": 52.4,
+    "naveEavesNapM": 22.65,
+    "aisleEavesNapM": 18.12,
+    "foyerRoofNapM": 17.45,
+    "houseRidgeNapM": 19.89,
+    "towerLedgesNapM": [
+      19.9,
+      26.4
+    ],
+    "towerEavesNapM": 32.9,
+    "spireSetNapM": 36.3,
+    "spireTopNapM": 44,
+    "churchM": [
+      30.42,
+      9.05
+    ],
+    "built": "circa 1380-15e eeuw",
+    "rijksmonument": 12955
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Gasthuiskerk_(Doesburg)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/12955",
+    "https://commons.wikimedia.org/wiki/Category:Gasthuiskerk,_Doesburg",
+    "https://www.openstreetmap.org/way/267793208",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0221100000311877",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gasthuiskerk-doesburg-1-1000.stl",
+    "gasthuiskerk-doesburg-1-100.stl"
+  ]
+}
