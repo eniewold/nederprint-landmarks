@@ -1,0 +1,96 @@
+{
+  "name": "Sint-Nicolaaskerk Appingedam",
+  "file": "sint-nicolaaskerk-appingedam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    253061.26,
+    593808.45
+  ],
+  "xAxis": [
+    -0.204496,
+    0.978867
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -10.6,
+      4.9
+    ],
+    [
+      -6.8,
+      4.9
+    ],
+    [
+      -2.9,
+      4.9
+    ],
+    [
+      1,
+      4.9
+    ],
+    [
+      5.1,
+      7.3
+    ],
+    [
+      -6.8,
+      -5.9
+    ],
+    [
+      -2.9,
+      -4.9
+    ],
+    [
+      1,
+      -4.9
+    ],
+    [
+      4,
+      -7.3
+    ],
+    [
+      -15.3,
+      0
+    ],
+    [
+      -13.8,
+      -2.5
+    ],
+    [
+      10.5,
+      4.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0003100000119902"
+  ],
+  "description": "Neogotische zaalkerk (1900-1901) met dwarsarmen, vijfzijdig koor, sacristie en een slanke toren boven het ingangsportaal in de voorgevel; oorsprong op de nok halverwege het schip, +X naar het koor (noord), maaiveld NAP +1,15 m onder z = 0.",
+  "realWorld": {
+    "groundNapM": 1.55,
+    "naveEaveNapM": 8.45,
+    "naveRidgeNapM": 14.66,
+    "transeptRidgeNapM": 12.6,
+    "sacristyRidgeNapM": 8.2,
+    "belfryBaseNapM": 15.7,
+    "spireBaseNapM": 17.6,
+    "spireTipNapM": 21.4,
+    "naveWidthM": 7.86,
+    "lengthM": 27.8
+  },
+  "sources": [
+    "https://www.dbnl.org/tekst/sten009monu04_01/sten009monu04_01_0009.php",
+    "https://www.openstreetmap.org/way/114656637",
+    "https://commons.wikimedia.org/wiki/File:Building_in_Appingedam_06.JPG",
+    "https://commons.wikimedia.org/wiki/File:Appingedam_-_Sint-Nicolaaskerk_-_achterzijde.jpg",
+    "https://commons.wikimedia.org/wiki/File:Appingedam_-_Solwerderstraat_45-47.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0003100000119902",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-nicolaaskerk-appingedam-1-1000.stl",
+    "sint-nicolaaskerk-appingedam-1-100.stl"
+  ]
+}
