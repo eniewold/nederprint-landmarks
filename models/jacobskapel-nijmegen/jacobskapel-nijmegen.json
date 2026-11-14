@@ -1,0 +1,98 @@
+{
+  "name": "Sint-Jacobskapel Nijmegen",
+  "file": "jacobskapel-nijmegen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187546.58,
+    428989.24
+  ],
+  "xAxis": [
+    0.92849,
+    -0.37137
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -3.4,
+      -4.45
+    ],
+    [
+      -0.8,
+      -4.45
+    ],
+    [
+      1.6,
+      -4.45
+    ],
+    [
+      4.15,
+      -3.65
+    ],
+    [
+      5.7,
+      0
+    ],
+    [
+      4.15,
+      3.65
+    ],
+    [
+      1.4,
+      4.45
+    ],
+    [
+      -2.3,
+      4.45
+    ],
+    [
+      -3.9,
+      4.45
+    ],
+    [
+      -5.45,
+      2.35
+    ],
+    [
+      -5.15,
+      -1.85
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0268100000009723"
+  ],
+  "description": "Sint-Jacobskapel (Glashuis, omstreeks 1438) aan het Glashuis in Nijmegen: bakstenen kapel met een kort schip onder een steil zadeldak, driezijdige koorsluiting onder drie schilden, schuine steunberen met versnijdingen op de koorhoeken en een steunbeer langs de noordgevel, spitsboogvensters, deur en nissen als blinde nissen, gootlijst, schoorsteen op de westelijke topgevel en een dakkapel op het zuidelijke dakvlak; oorsprong midden in het schip, x-as langs de nok naar het koor.",
+  "realWorld": {
+    "groundNapM": 13.55,
+    "baseNapM": 13.25,
+    "ridgeNapM": 24.8,
+    "eavesNapM": 19.68,
+    "chimneyTopNapM": 25.9,
+    "dormerTopNapM": 22.15,
+    "naveM": [
+      6.9,
+      7.22
+    ],
+    "choirDepthM": 2.09,
+    "roofSlopeDeg": 52.6,
+    "built": "omstreeks 1438 (BAG-bouwjaar 1400), gerestaureerd 1965"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Jacobskapel_(Nijmegen)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31128",
+    "https://reliwiki.nl/index.php/Nijmegen,_Glashuis_4_-_St._Jacobskapel",
+    "https://www.wikidata.org/wiki/Q2042022",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Jacobskapel_(Nijmegen)",
+    "https://commons.wikimedia.org/wiki/File:Nijmegen_2026_117.jpg",
+    "https://www.openstreetmap.org/way/280756387",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0268100000009723",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "jacobskapel-nijmegen-1-1000.stl",
+    "jacobskapel-nijmegen-1-100.stl"
+  ]
+}
