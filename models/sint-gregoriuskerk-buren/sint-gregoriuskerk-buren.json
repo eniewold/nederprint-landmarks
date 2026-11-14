@@ -1,0 +1,106 @@
+{
+  "name": "Sint-Gregoriuskerk Buren",
+  "file": "sint-gregoriuskerk-buren.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    150923.94,
+    435822.75
+  ],
+  "xAxis": [
+    0.57358,
+    0.81915
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6,
+      6.3
+    ],
+    [
+      -1,
+      6.3
+    ],
+    [
+      5,
+      6.3
+    ],
+    [
+      11.3,
+      4
+    ],
+    [
+      13.9,
+      0
+    ],
+    [
+      11.1,
+      -5.8
+    ],
+    [
+      4.3,
+      -7.5
+    ],
+    [
+      -1,
+      -6.4
+    ],
+    [
+      -7,
+      -6.4
+    ],
+    [
+      -9.3,
+      -4.6
+    ],
+    [
+      -13.2,
+      0
+    ],
+    [
+      -9.3,
+      3.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0214100000003340"
+  ],
+  "description": "Sint-Gregoriuskerk (1886-1887, G. te Riele Wzn) in Buren, Kornedijk 3: neogotische pseudobasiliek met het steile zadeldak van het middenschip dat in een knik overgaat in de lessenaarsdaken van de zijbeuken, dakkapellen, steunberen en lancetvensters als nissen, het koor met 5/8-sluiting onder doorlopende nok, de sacristie met eindschild, de uitgebouwde biechtstoel, en de westtoren met overhoekse steunberen, galmgaten, traptoren met 5/8-sluiting en ingesnoerde naaldspits; X langs de nok van de toren naar het koor (noordoost), Y naar het noordwesten, oorsprong in het schip op het maaiveld (NAP +4,6).",
+  "realWorld": {
+    "groundNapM": 4.6,
+    "naveRidgeNapM": 19,
+    "naveRoofPitchDeg": 58.5,
+    "naveKneeNapM": 13.29,
+    "aisleEavesNapM": 11.65,
+    "aisleRoofPitchDeg": 38.7,
+    "choirEavesNapM": 14.14,
+    "sacristyEavesNapM": 9.1,
+    "sacristyRidgeNapM": 11.35,
+    "towerEavesNapM": 20,
+    "spireSetNapM": 21.9,
+    "spireTopNapM": 31,
+    "stairTurretTopNapM": 17,
+    "churchM": [
+      25.55,
+      11.15
+    ],
+    "built": "1886-1887",
+    "architect": "G. te Riele Wzn",
+    "rijksmonument": 523119
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Buren,_Kornedijk_3_-_Gregorius",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/523119",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Gregoriuskerk_(Buren,_Gelderland)",
+    "https://www.openstreetmap.org/way/277279009",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0214100000003340",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-gregoriuskerk-buren-1-1000.stl",
+    "sint-gregoriuskerk-buren-1-100.stl"
+  ]
+}
