@@ -1,0 +1,106 @@
+{
+  "name": "Sint Maartenskerk Ophemert",
+  "file": "sint-maartenskerk-ophemert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    155228.38,
+    428571.56
+  ],
+  "xAxis": [
+    0.92653,
+    0.37622
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.5,
+      -7.9
+    ],
+    [
+      -2.3,
+      -7.9
+    ],
+    [
+      3.9,
+      -7.9
+    ],
+    [
+      -8.5,
+      7.9
+    ],
+    [
+      -2.3,
+      7.9
+    ],
+    [
+      3.9,
+      7.9
+    ],
+    [
+      -18.5,
+      -2
+    ],
+    [
+      -18.5,
+      2
+    ],
+    [
+      12.2,
+      -4.76
+    ],
+    [
+      12.2,
+      4.76
+    ],
+    [
+      18.5,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0304100000000378"
+  ],
+  "description": "Sint Maartenskerk (hervormde kerk) aan de Molenstraat in Ophemert: laatgotisch veelhoekig gesloten koor met steunberen en plint, zaalschip van 1858/1955 onder één doorlopend leien zadeldak met opgelichte goten en topgevelstukken, en een laatgotische westtoren in drie geledingen met spaarvelden, galmgeleding en een ingesnoerde achtkante naaldspits op een vierkante voet; vensters, deuren en spaarvelden als blinde nissen; oorsprong op de nok bij u = 10,5, x-as langs de zijgevels (22,1 graden), +y naar het noorden.",
+  "realWorld": {
+    "groundNapM": 6.35,
+    "baseNapM": 6.05,
+    "ridgeNapM": 22.8,
+    "naveEavesNapM": 13.8,
+    "choirEavesNapM": 16.98,
+    "roofSlopeDeg": 55.8,
+    "towerBandsNapM": [
+      19.4,
+      26.4
+    ],
+    "towerCorniceNapM": 31,
+    "spireOctagonBaseNapM": 33,
+    "spireTopNapM": 46,
+    "naveM": [
+      16.37,
+      14.2
+    ],
+    "choirM": [
+      11.829999999999998,
+      7.92
+    ],
+    "towerSideM": 6.7,
+    "built": "koor en toren eerste helft 16e eeuw, schip 1858 en 1955"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Ophemert,_Molenstraat_17_-_Sint_Maartenskerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30352",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30353",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Maartenkerk_(Ophemert)",
+    "https://www.openstreetmap.org/way/273758134",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0304100000000378",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-maartenskerk-ophemert-1-1000.stl",
+    "sint-maartenskerk-ophemert-1-100.stl"
+  ]
+}
