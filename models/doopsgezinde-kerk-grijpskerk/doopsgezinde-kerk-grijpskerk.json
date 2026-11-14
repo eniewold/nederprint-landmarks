@@ -1,0 +1,86 @@
+{
+  "name": "Doopsgezinde Kerk Grijpskerk",
+  "file": "doopsgezinde-kerk-grijpskerk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    216498.73,
+    586708.33
+  ],
+  "xAxis": [
+    0.059306,
+    0.99824
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -6,
+      4.61
+    ],
+    [
+      0,
+      4.61
+    ],
+    [
+      6,
+      4.61
+    ],
+    [
+      -6,
+      -4.61
+    ],
+    [
+      0,
+      -4.61
+    ],
+    [
+      6,
+      -4.61
+    ],
+    [
+      -9.25,
+      -2
+    ],
+    [
+      -9.25,
+      2
+    ],
+    [
+      9.25,
+      -2
+    ],
+    [
+      9.25,
+      2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0056100000000479"
+  ],
+  "description": "Zaalkerk uit 1892 onder een schilddak met opgetrokken lijstgevel aan de Herestraat; oorsprong midden BAG-contour, X-as langs de nok naar de voorgevel (noord).",
+  "realWorld": {
+    "groundNapM": 1.15,
+    "lengthM": 17,
+    "widthM": 7.72,
+    "eavesNapM": 6.57,
+    "frontCorniceNapM": 8.05,
+    "ridgeNapM": 10.58,
+    "built": 1892
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18788",
+    "https://reliwiki.nl/index.php/Grijpskerk,_Herestraat_18_-_Doopsgezinde_Kerk",
+    "https://commons.wikimedia.org/wiki/File:Doopsgezinde_Vermaning_Grijpskerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:Doopsgezinde_Vermaning_Grijpskerk_-_voorzijde.jpg",
+    "https://commons.wikimedia.org/wiki/File:Voorgevel_met_kroonlijst,_gevelsteen_boven_de_deur,_boogvormige_ramen_met_roedenverdeling_-_Grijpskerk_-_20400769_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zijgevel_met_muurbegroeiing,_boogvormige_ramen_met_roedenverdeling,_haan_op_de_nok_-_Grijpskerk_-_20400771_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0056100000000479",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "doopsgezinde-kerk-grijpskerk-1-1000.stl",
+    "doopsgezinde-kerk-grijpskerk-1-100.stl"
+  ]
+}
