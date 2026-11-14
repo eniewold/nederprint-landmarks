@@ -1,0 +1,90 @@
+{
+  "name": "Doopsgezinde Kerk Stavoren",
+  "file": "doopsgezinde-kerk-stavoren.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    153136.558,
+    543978.232
+  ],
+  "xAxis": [
+    0.96363,
+    0.26724
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.1,
+      -2
+    ],
+    [
+      -8.1,
+      2
+    ],
+    [
+      -6,
+      -4.1
+    ],
+    [
+      -2,
+      -4.1
+    ],
+    [
+      2,
+      -4.1
+    ],
+    [
+      5.5,
+      -4.1
+    ],
+    [
+      8.1,
+      -1
+    ],
+    [
+      8.1,
+      1
+    ],
+    [
+      5.5,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      -3,
+      3.85
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0104100000131161"
+  ],
+  "description": "Torenloze zaalkerk uit 1851 onder een zadeldak met driezijdige oostsluiting, gepleisterde topgevel met hoekpijlers, luifel, lunetvenster en sokkel aan de Voorstraat; X langs de nok van de topgevel naar de sluiting.",
+  "realWorld": {
+    "groundNapM": 1.15,
+    "eavesNapM": 6.26,
+    "ridgeNapM": 10.4,
+    "roofPitchDeg": 50,
+    "gableTopNapM": 10.6,
+    "pinnacleTopNapM": 11.15,
+    "pierTopNapM": 6.86,
+    "planM": [
+      14.81,
+      6.9
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Stavoren,_Voorstraat_43_-_Vermaning",
+    "https://www.openstreetmap.org/way/287503107",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0104100000131161",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "doopsgezinde-kerk-stavoren-1-1000.stl",
+    "doopsgezinde-kerk-stavoren-1-100.stl"
+  ]
+}
