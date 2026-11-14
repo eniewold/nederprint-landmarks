@@ -1,0 +1,106 @@
+{
+  "name": "Sint-Petruskerk Twijzel",
+  "file": "sint-petruskerk-twijzel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    202817,
+    583929.3
+  ],
+  "xAxis": [
+    0.99523,
+    0.09758
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6,
+      -5.3
+    ],
+    [
+      0,
+      -5.3
+    ],
+    [
+      6,
+      -5.3
+    ],
+    [
+      -6,
+      4.7
+    ],
+    [
+      0,
+      4.7
+    ],
+    [
+      6,
+      4.7
+    ],
+    [
+      11.5,
+      -4.4
+    ],
+    [
+      11.5,
+      3.7
+    ],
+    [
+      13.9,
+      -0.1
+    ],
+    [
+      -14.9,
+      -0.4
+    ],
+    [
+      -12,
+      -3.7
+    ],
+    [
+      -12,
+      2.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0059100000822851"
+  ],
+  "description": "Sint-Petruskerk (1692) in Twijzel, Tsjerkebuorren 15: zaalkerk onder een zadeldak van 53 graden met een driezijdig gesloten koor onder schilden, spitsboogvensters als nissen, lisenen op de koorhoeken en het ingangsportaal met fronton aan de zuidkant; westtoren (13e eeuw, 1787) met zadeldak tussen topgevels, topstukken, hoekblokken en galmgaten; X langs de as naar het koor (oost), Y naar het noorden, oorsprong op RD 202817,0, 583929,3 in het schip op het maaiveld (NAP +4,3).",
+  "realWorld": {
+    "groundNapM": 4.3,
+    "naveRidgeNapM": 15.8,
+    "naveEavesNapM": 10.25,
+    "roofPitchDeg": 52.6,
+    "towerRidgeNapM": 27.2,
+    "towerEavesNapM": 23.45,
+    "towerRoofPitchDeg": 55.4,
+    "towerPinnacleNapM": 28.1,
+    "churchM": [
+      22.86,
+      8.49
+    ],
+    "towerM": [
+      4.7,
+      5.17
+    ],
+    "built": 1692,
+    "towerRebuilt": 1787,
+    "bagBouwjaar": 1692,
+    "rijksmonument": 7054
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Petruskerk_(Twijzel)",
+    "https://reliwiki.nl/index.php/Twijzel,_Tsjerkebuorren_15_-_Petruskerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/7054",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Petruskerk_(Twijzel)",
+    "https://www.openstreetmap.org/way/49375333",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0059100000822851",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-petruskerk-twijzel-1-1000.stl",
+    "sint-petruskerk-twijzel-1-100.stl"
+  ]
+}
