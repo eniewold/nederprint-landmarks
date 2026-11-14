@@ -1,0 +1,103 @@
+{
+  "name": "Kandelaarkerk Schildwolde",
+  "file": "kandelaarkerk-schildwolde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    249795.95,
+    582719.51
+  ],
+  "xAxis": [
+    0.828158,
+    -0.560494
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      10.3,
+      -3.79
+    ],
+    [
+      10.3,
+      4.41
+    ],
+    [
+      4,
+      -6.49
+    ],
+    [
+      7.5,
+      -6.49
+    ],
+    [
+      0,
+      6.51
+    ],
+    [
+      4,
+      6.51
+    ],
+    [
+      7.5,
+      6.51
+    ],
+    [
+      -10,
+      -9.29
+    ],
+    [
+      -5,
+      -9.29
+    ],
+    [
+      -9.5,
+      9.31
+    ],
+    [
+      -5,
+      9.31
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0040100000016725"
+  ],
+  "description": "T-vormige gereformeerde kerk uit 1911 met zadeldaken (schip 45, dwarsschip 52 graden), geveltoren met open klokkenverdieping en ingesnoerde achtkante naaldspits, hoekposten, lisenen en rondboogvensters als nissen, plus de lage zuidaanbouw, verenigingsgebouw, zaal en lage vleugel van hetzelfde BAG-pand; oorsprong op de as van het schip, +X naar de ingangsgevel (OZO, Hoofdweg), modelhoogte 0 is NAP 0.",
+  "realWorld": {
+    "groundNapM": 0,
+    "ridgeNapM": 11.6,
+    "eavesNapM": 5.9,
+    "navePitchDeg": 45,
+    "transeptPitchDeg": 52,
+    "naveWidthM": 11.44,
+    "transeptSizeM": [
+      8.88,
+      17
+    ],
+    "towerSizeM": 3.5,
+    "belfryNapM": [
+      11,
+      13.9
+    ],
+    "spireBaseNapM": 14.2,
+    "spireTopNapM": 21.3,
+    "annexRoofNapM": 3.05,
+    "hallFlatRoofNapM": 3.75,
+    "hallRidgeNapM": 6.95,
+    "builtYear": 1911,
+    "architect": "S. Blokzijl"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Schildwolde,_Hoofdweg_32_-_Kandelaarkerk",
+    "https://commons.wikimedia.org/wiki/File:SchildwoldeGKVrijgemaakt.jpg",
+    "https://www.openstreetmap.org/way/52818277",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0040100000016725",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kandelaarkerk-schildwolde-1-1000.stl",
+    "kandelaarkerk-schildwolde-1-100.stl"
+  ]
+}
