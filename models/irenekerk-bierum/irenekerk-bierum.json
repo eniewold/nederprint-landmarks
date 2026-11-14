@@ -1,0 +1,93 @@
+{
+  "name": "Irenekerk Bierum",
+  "file": "irenekerk-bierum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    253235.96,
+    600413.96
+  ],
+  "xAxis": [
+    0.955278,
+    0.295708
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      11.76,
+      -4.79
+    ],
+    [
+      11.76,
+      4.71
+    ],
+    [
+      7.66,
+      -6.59
+    ],
+    [
+      -11.74,
+      2.21
+    ],
+    [
+      -15.24,
+      -4.79
+    ],
+    [
+      -0.34,
+      -8.79
+    ],
+    [
+      -0.34,
+      -15.79
+    ],
+    [
+      -0.34,
+      -23.8
+    ],
+    [
+      -6.34,
+      -28.2
+    ],
+    [
+      -14.24,
+      -14.79
+    ],
+    [
+      -14.24,
+      -22.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0010100000018048"
+  ],
+  "description": "Gelede zaalkerk uit 1890 (aannemer Scheltens) met topgevel, roosvenster en dakruiter met achtkante naald naar de Hereweg, ingangsportaal en het aangebouwde zalencentrum Irene; oorsprong in het midden van het kerkschip, +X langs de nok naar de voorgevel (17,2 graden ten noorden van oost).",
+  "realWorld": {
+    "groundNapM": 1.55,
+    "naveEaveNapM": 9.12,
+    "naveRidgeNapM": 13.8,
+    "turretBaseTopNapM": 14.85,
+    "lanternTopNapM": 16.85,
+    "spireTipNapM": 19,
+    "hallRidgeNapM": 9.1,
+    "hallWingRidgeNapM": 9,
+    "porchRidgeNapM": 6.35,
+    "naveWidthM": 11.69,
+    "naveLengthM": 21.88,
+    "roofPitchDeg": 38.7
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0010100000018048",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://reliwiki.nl/index.php/Bierum,_Hereweg_27_-_Irenekerk",
+    "https://commons.wikimedia.org/wiki/File:Gereformeerde_kerk_van_Bierum.jpg",
+    "https://www.openstreetmap.org/way/278809559"
+  ],
+  "printFiles": [
+    "irenekerk-bierum-1-1000.stl",
+    "irenekerk-bierum-1-100.stl"
+  ]
+}
