@@ -1,0 +1,103 @@
+{
+  "name": "Hervormde kerk Rehoboth Harskamp",
+  "file": "hervormde-gemeente-harskamp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    179868.15,
+    460452.68
+  ],
+  "xAxis": [
+    0.99063,
+    -0.13658
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -6.8,
+      -6.52
+    ],
+    [
+      5,
+      -6.52
+    ],
+    [
+      -6.8,
+      6.58
+    ],
+    [
+      5,
+      6.58
+    ],
+    [
+      16.6,
+      -2.72
+    ],
+    [
+      16.6,
+      2.78
+    ],
+    [
+      -39.79,
+      -8.08
+    ],
+    [
+      -42.79,
+      1.46
+    ],
+    [
+      -32.52,
+      -11.87
+    ],
+    [
+      -18.21,
+      -7.37
+    ],
+    [
+      -36.14,
+      9.64
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0228100000051235"
+  ],
+  "description": "Hervormde kerk Rehoboth (1928) in Harskamp: zaalkerk onder een steil zadeldak met bakgoten, dakruiter met klokkenstoel en vierzijdige spits, steunberen en vensterparen als nissen en twee platte portalen, de voorbouw van 1991 met eigen topgevel en luifel aan de oostkant, en aan de westkant de tussenbouw en het verenigingsgebouw 't Anker (2003) met mansardrand, dwarse topgevel en dakkapel; oorsprong in het schip, x-as langs de nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 23.85,
+    "ridgeNapM": 35.45,
+    "eavesNapM": 27.86,
+    "turretTopNapM": 40,
+    "frontRidgeNapM": 33.6,
+    "ankerRoofNapM": 30.85,
+    "ankerEavesNapM": 27.75,
+    "naveM": [
+      24.19,
+      11.45
+    ],
+    "frontM": [
+      3.69,
+      9.4
+    ],
+    "ankerM": [
+      23.95,
+      20
+    ],
+    "built": 1928
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Harskamp,_Edeseweg_143_-_Rehoboth",
+    "https://www.openstreetmap.org/way/271889558",
+    "https://commons.wikimedia.org/wiki/File:Harskamp,_kerk_foto5_2010-04-18_16.55.JPG",
+    "https://commons.wikimedia.org/wiki/File:20161031_protestantse_kerk1_Harskamp.jpg",
+    "https://commons.wikimedia.org/wiki/File:20161031_protestantse_kerk2_Harskamp.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0228100000051235",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-gemeente-harskamp-1-1000.stl",
+    "hervormde-gemeente-harskamp-1-100.stl"
+  ]
+}
