@@ -1,0 +1,100 @@
+{
+  "name": "Elisabethkapel Arnhem",
+  "file": "elisabethkapel-arnhem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    189247,
+    444217.3
+  ],
+  "xAxis": [
+    0.99997,
+    -0.00785
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -18,
+      0
+    ],
+    [
+      -16.5,
+      4.6
+    ],
+    [
+      -16.5,
+      -4.6
+    ],
+    [
+      -10.6,
+      9.5
+    ],
+    [
+      -10.6,
+      -9.5
+    ],
+    [
+      -1.25,
+      8.6
+    ],
+    [
+      7.2,
+      8.6
+    ],
+    [
+      13.5,
+      8
+    ],
+    [
+      -1.25,
+      -8.6
+    ],
+    [
+      7.2,
+      -8.6
+    ],
+    [
+      15,
+      -8.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0202100000269124"
+  ],
+  "description": "Neogotische kapel van het Sint Elisabeth's Gasthuis (onderkerk 1897, bovenkerk 1904-1905): driebeukige hallenkerk van vijf travees met zadeldak over middenbeuk en koor, schilden boven de 5/8-sluiting op het westen, dwarse schilddaken per travee, steunberen met versnijdingen en pinakels, koorkapellen met plat dak achter een balustrade, dakkapellen op de koorschilden en een achtkante dakruiter met naaldspits; oorsprong op de nok midden tussen de langsgevels, X-as langs de nok naar het oosten (0,45° rechtsom van RD-oost).",
+  "realWorld": {
+    "groundNapM": 25.3,
+    "ridgeNapM": 48,
+    "mainEaveNapM": 41.3,
+    "roofPitchDeg": 59.2,
+    "aisleRidgeNapM": 45.1,
+    "aisleEaveNapM": 41.6,
+    "chapelRoofNapM": 33.6,
+    "turretLanternNapM": 52.6,
+    "spireTopNapM": 61,
+    "planM": [
+      33.1,
+      14.2
+    ],
+    "bays": 5,
+    "built": [
+      1897,
+      1905
+    ]
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/516739",
+    "https://www.wikidata.org/wiki/Q17592799",
+    "https://commons.wikimedia.org/wiki/Category:Kapel_van_het_Sint_Elisabethgasthuis",
+    "https://www.openstreetmap.org/way/266930809",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0202100000269124",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "elisabethkapel-arnhem-1-1000.stl",
+    "elisabethkapel-arnhem-1-100.stl"
+  ]
+}
