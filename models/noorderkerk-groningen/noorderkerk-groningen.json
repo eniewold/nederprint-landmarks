@@ -1,0 +1,109 @@
+{
+  "name": "Noorderkerk Groningen",
+  "file": "noorderkerk-groningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    233201.25,
+    582981.75
+  ],
+  "xAxis": [
+    0.799685,
+    0.60042
+  ],
+  "groundOffsetMetres": -0.7,
+  "groundSamplePoints": [
+    [
+      -24,
+      0
+    ],
+    [
+      -24,
+      5
+    ],
+    [
+      -24,
+      -5
+    ],
+    [
+      -23.4,
+      9.8
+    ],
+    [
+      -23.4,
+      -9.8
+    ],
+    [
+      -18.6,
+      13.4
+    ],
+    [
+      -10,
+      10.4
+    ],
+    [
+      -0.25,
+      15.6
+    ],
+    [
+      -0.25,
+      -17.9
+    ],
+    [
+      5,
+      -14.5
+    ],
+    [
+      -5.5,
+      14.5
+    ],
+    [
+      18,
+      -14.7
+    ],
+    [
+      27,
+      2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0014100010956271"
+  ],
+  "description": "Gereformeerde kruiskerk uit 1920 van Kuiler en Drewes (sinds 2008 appartementen): schip met voorgevel tussen twee lage vierkante torens met steile tentdaken en rondboogtopgevels, korte koorarm met driezijdige sluiting, dwarsschip met vijfzijdige koppen, steunberen en rozetten, zadeldaken van 45 graden, dakruiter met klokvormige kap op de kruising, en de nieuwbouw van de appartementen in hetzelfde BAG-pand; oorsprong op de kruising van de nokken, X-as langs de kerkas van de Akkerstraat naar het koor.",
+  "realWorld": {
+    "groundNapM": 2.45,
+    "ridgeNapM": 21.97,
+    "roofPitchDeg": 45,
+    "eaveBandNapM": 15.3,
+    "towerSquareM": 5.9,
+    "towerShaftNapM": 19,
+    "towerGableCrownNapM": 21.6,
+    "towerPeakNapM": 31.3,
+    "dakruiterTopNapM": 27.35,
+    "naveWidthM": 18.8,
+    "transeptWidthM": 13,
+    "lengthM": 38,
+    "widthAcrossTranseptM": 29.2,
+    "annexRoofNapM": [
+      6.9,
+      7.05,
+      9.75,
+      13
+    ],
+    "built": 1920,
+    "architect": "Kuiler en Drewes"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Groningen,_Akkerstraat_28_-_Noorderkerk",
+    "https://www.openstreetmap.org/relation/3610658",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010956271",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "noorderkerk-groningen-1-1000.stl",
+    "noorderkerk-groningen-1-100.stl"
+  ]
+}
