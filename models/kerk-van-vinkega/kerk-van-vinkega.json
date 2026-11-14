@@ -1,0 +1,105 @@
+{
+  "name": "Kerk van Vinkega",
+  "file": "kerk-van-vinkega.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    203894.79,
+    543283.98
+  ],
+  "xAxis": [
+    0.986572,
+    0.163326
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -2.4,
+      -1
+    ],
+    [
+      -2.4,
+      1
+    ],
+    [
+      -0.8,
+      -3
+    ],
+    [
+      -0.8,
+      3
+    ],
+    [
+      5,
+      4.5
+    ],
+    [
+      5,
+      -4.5
+    ],
+    [
+      11,
+      4.5
+    ],
+    [
+      11,
+      -4.5
+    ],
+    [
+      16,
+      4.5
+    ],
+    [
+      16,
+      -4.5
+    ],
+    [
+      22,
+      3
+    ],
+    [
+      22,
+      -3.2
+    ],
+    [
+      24.8,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0098100000017652"
+  ],
+  "description": "Zaalkerk uit 1899 met driezijdig gesloten oostkant onder zadeldak met schilden, steunberen, consistorie met schilddak, westtoren met lage hoekportalen en sinds 2022 een houten lantaarn met achtkante leien spits; oorsprong midden op de westgevel van het schip, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 2.35,
+    "eaveNapM": 7.74,
+    "ridgeNapM": 11.2,
+    "consistoryRidgeNapM": 7.34,
+    "towerMasonryNapM": 12.2,
+    "lanternTopNapM": 15.55,
+    "spireTopNapM": 25.45,
+    "naveM": [
+      19.85,
+      7.2
+    ],
+    "lengthM": 25.35,
+    "built": 1899,
+    "spire": 2022
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Vinkega,_Noordwolderweg_23_-_Ned._Herv._Kerk",
+    "https://commons.wikimedia.org/wiki/File:Vinkega_kerk_herbouw_kerktoren_2022.jpg",
+    "https://commons.wikimedia.org/wiki/File:Finkegea,_tsjerke.jpg",
+    "https://commons.wikimedia.org/wiki/File:Torenspits_uit_Haarlem_voor_kerk_in_Vinkega.jpg",
+    "https://commons.wikimedia.org/wiki/File:Aanzicht,_Kerk_%3F_-_Vinkega_-_20242547_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/282423691",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0098100000017652",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-van-vinkega-1-1000.stl",
+    "kerk-van-vinkega-1-100.stl"
+  ]
+}
