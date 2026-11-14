@@ -1,0 +1,114 @@
+{
+  "name": "Eben Haëzer Twijzelerheide",
+  "file": "eben-haezer-twijzelerheide.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198769.66,
+    583934.61
+  ],
+  "xAxis": [
+    0.93067,
+    -0.36585
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -0.7,
+      -2.5
+    ],
+    [
+      -0.7,
+      2.5
+    ],
+    [
+      2,
+      -5.1
+    ],
+    [
+      7,
+      -5.1
+    ],
+    [
+      11.6,
+      -5.1
+    ],
+    [
+      14,
+      -8.8
+    ],
+    [
+      17,
+      -8.8
+    ],
+    [
+      19.3,
+      -6
+    ],
+    [
+      19.3,
+      2.2
+    ],
+    [
+      17.2,
+      10
+    ],
+    [
+      2,
+      20.6
+    ],
+    [
+      7,
+      20.6
+    ],
+    [
+      -4.8,
+      13
+    ],
+    [
+      -4.8,
+      18
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0059100000831754"
+  ],
+  "description": "Eben Haëzer in Twijzelerheide (1878): T-vormige hervormde kerk met een schip onder een zadeldak van 40 graden en een dwarsvleugel onder een zadeldak van 50 graden met even hoge nokken, overstekken met goot, steunberen tegen de zuidmuur en de oostmuur, rondboog- en spitsboogvensters, rond venster en deur als nissen, houten dakruiter met galmgaten, kroonlijst en vierzijdige spits op de westgevel, en aan de noordkant de platte gang, de entree en het zaaltje onder een eigen zadeldak; X langs de as naar het oosten (-21,46 graden in RD), Y naar het noorden, oorsprong op RD 198769,66, 583934,61 midden in de westgevel op het maaiveld (NAP +1,2).",
+  "realWorld": {
+    "groundNapM": 1.2,
+    "naveRidgeNapM": 9.38,
+    "naveEavesNapM": 5.9,
+    "naveRoofPitchDeg": 40.2,
+    "transeptRidgeNapM": 9.37,
+    "transeptEavesNapM": 5.93,
+    "transeptRoofPitchDeg": 50.4,
+    "dakruiterCorniceNapM": 11.45,
+    "spireTopNapM": 13.45,
+    "naveM": [
+      12.63,
+      8.23
+    ],
+    "transeptM": [
+      5.69,
+      15.89
+    ],
+    "hallRidgeNapM": 8.05,
+    "corridorRoofNapM": 4.75,
+    "built": 1878,
+    "bagBouwjaar": 1878
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Twijzelerheide,_Smitswei_1_-_Eben_Ha%C3%ABzer",
+    "https://www.dbnl.org/tekst/sten009monu06_01/sten009monu06_01_0179.php",
+    "https://en.wikipedia.org/wiki/Twijzelerheide",
+    "https://www.openstreetmap.org/way/275030814",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0059100000831754",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "eben-haezer-twijzelerheide-1-1000.stl",
+    "eben-haezer-twijzelerheide-1-100.stl"
+  ]
+}
