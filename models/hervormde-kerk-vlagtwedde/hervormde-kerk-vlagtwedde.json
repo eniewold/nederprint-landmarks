@@ -1,0 +1,90 @@
+{
+  "name": "Hervormde Kerk Vlagtwedde",
+  "file": "hervormde-kerk-vlagtwedde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    270430.71,
+    561589.24
+  ],
+  "xAxis": [
+    0.98061,
+    0.19595
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -12,
+      -4.9
+    ],
+    [
+      -5,
+      -4.9
+    ],
+    [
+      1,
+      -4.9
+    ],
+    [
+      7.2,
+      -4.9
+    ],
+    [
+      -12,
+      5.1
+    ],
+    [
+      -5,
+      5.1
+    ],
+    [
+      2,
+      5.1
+    ],
+    [
+      12,
+      5.1
+    ],
+    [
+      -20.6,
+      0
+    ],
+    [
+      16.9,
+      0.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0048100000004433"
+  ],
+  "description": "Oorsprong midden in het schip op maaiveld, X langs de nok van de toren (west) naar het koor (oost); middeleeuwse zaalkerk met driezijdige sluiting, steunberen en overstek, westtoren uit 1856 met kroonlijst en vierzijdige spits, en een moderne achtkante aanbouw met gang aan de noordzijde.",
+  "realWorld": {
+    "groundNapM": 4.9,
+    "ridgeNapM": 17.73,
+    "eavesNapM": 12.65,
+    "roofPitchDeg": [
+      50,
+      47.4
+    ],
+    "hipPitchDeg": 57,
+    "towerCorniceNapM": 18.2,
+    "spirePeakNapM": 23.7,
+    "naveLengthM": 31.75,
+    "naveWidthM": 8.47,
+    "built": "laat 13e eeuw, koor 16e eeuw, toren 1856"
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/37466",
+    "https://www.reliwiki.nl/index.php/Vlagtwedde,_Kerkstraat_1_-_Hervormde_Kerk",
+    "https://nl.wikipedia.org/wiki/Kerk_van_Vlagtwedde",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Vlagtwedde)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0048100000004433",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-kerk-vlagtwedde-1-1000.stl",
+    "hervormde-kerk-vlagtwedde-1-100.stl"
+  ]
+}
