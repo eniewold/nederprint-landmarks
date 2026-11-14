@@ -1,0 +1,116 @@
+{
+  "name": "Hervormde Kerk Elspeet",
+  "file": "hervormde-kerk-elspeet.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    182293.6,
+    478336.95
+  ],
+  "xAxis": [
+    0.99966,
+    -0.02618
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -15.4,
+      0.33
+    ],
+    [
+      -11,
+      -8.5
+    ],
+    [
+      -11,
+      8.5
+    ],
+    [
+      -1.5,
+      -19.2
+    ],
+    [
+      3.5,
+      -19.2
+    ],
+    [
+      5.8,
+      -9.5
+    ],
+    [
+      5.8,
+      10
+    ],
+    [
+      9.5,
+      -4.5
+    ],
+    [
+      15,
+      0.2
+    ],
+    [
+      9.5,
+      4.9
+    ],
+    [
+      0,
+      20.2
+    ],
+    [
+      -3,
+      20.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0302100000114630"
+  ],
+  "description": "Hervormde Kerk (Dorpskerk) in Elspeet (laatgotisch koor, toren circa 1800, schip in de 19e en 20e eeuw tot dwarskerk verbouwd; rijksmonument 30847): bakstenen westtoren van twee geledingen met spaarvelden, uurwerk en een achtkante leien spits tot NAP +62,5, een kort schip onder een zadeldak van 56 graden, een brede dwarskerk onder een zadeldak van 52 graden met topgevels, pinakels en vier dakkapellen, het witte koor met driezijdige sluiting en steunberen, lage aanbouwen met schilddaken en twee platte entreegebouwen; vensters en deuren als nissen; X langs de nok van schip en koor naar het oosten, Y naar het noorden, oorsprong op de kruising van de nokken op het maaiveld (NAP +30,8).",
+  "realWorld": {
+    "groundNapM": 30.8,
+    "naveRidgeNapM": 44.25,
+    "naveEavesNapM": 37.8,
+    "bodyRidgeNapM": 44.35,
+    "bodyEavesNapM": 37.95,
+    "choirRidgeNapM": 43.3,
+    "choirEavesNapM": 37.72,
+    "roofPitchDeg": {
+      "nave": 56.3,
+      "body": 52,
+      "choir": 55.4
+    },
+    "towerLedgeNapM": 44.2,
+    "towerCorniceNapM": 50.5,
+    "spireTopNapM": 62.5,
+    "annexRidgeNapM": 36.6,
+    "entranceRoofNapM": 33.75,
+    "churchM": [
+      28.77,
+      37.86
+    ],
+    "towerM": [
+      5.18,
+      5.44
+    ],
+    "built": "koor 15e eeuw, toren circa 1800, schip verbouwd 19e-20e eeuw (1920, 1991)"
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30847",
+    "https://www.reliwiki.nl/index.php/Elspeet,_Nunspeterweg_5_-_Dorpskerk",
+    "https://www.wikidata.org/wiki/Q17437794",
+    "https://www.openstreetmap.org/way/286870126",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk_(Elspeet)",
+    "https://commons.wikimedia.org/wiki/File:2023_Elspeet,_Nederl%C3%A2nsk_Herfoarme_tsjerke_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Elspeet_PKN_Kerk_(3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Elspeet_PKN_Kerk_(4).jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0302100000114630",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-kerk-elspeet-1-1000.stl",
+    "hervormde-kerk-elspeet-1-100.stl"
+  ]
+}
