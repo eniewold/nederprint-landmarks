@@ -88,7 +88,7 @@ if(process.argv.includes('--components'))for(const c of solid.decompose())consol
 // dwarsvleugel, de noord- en westkant van de westvleugel en de zuidkant van de tussenbouw.
 const gp=[[1,-.65],[8,-.65],[15,-.65],[18.77,1.5],[20.27,KV],[18.77,7.5],[14,9.62],[11.58,14],[8,17.78],[-6,31.16],[-17.42,25.7],[-10.77,14],[-13.5,20.21],[-6,7.7],[-3.2,4.5]]
   .map(([u,v])=>[+(u-U0).toFixed(2),+(v-V0).toFixed(2)]);
-await writeLandmark({slug,base:B-G0,nodes:[['building:kerk',solid]],catalog:{name:"Maranathakerk 't Loo",origin:O,xAxis:axis,groundOffsetMetres:-.3,
+await writeLandmark({slug,base:B-G0,nodes:[['building:kerk',solid]],catalog:{name:"Maranathakerk 't Loo",origin:O,xAxis:axis,groundOffsetMetres:-.6,
   groundSamplePoints:gp,
   replacesBuildings:['NL.IMBAG.Pand.0269100000006491','NL.IMBAG.Pand.0269100000006485'],
   description:"Maranathakerk (1918) in 't Loo, Verlengde Looweg 25: zaalkerk onder een zadeldak van 43 graden met topgevels, rondboogvensters als nissen, ingangsportaal met zadeldakje en klokkenstoel (1995) met vierzijdige spits op de voorgevel; dwarsvleugel met schild, plat gedekte tussenbouw en westvleugel met schilden (1996); X langs de nok naar de voorgevel (oostnoordoost), Y naar het noordnoordwesten, oorsprong in de kerkzaal op het maaiveld (NAP +5,05).",
