@@ -1,0 +1,102 @@
+{
+  "name": "St. Victorkerk Wamel",
+  "file": "st-victor-kerk-wamel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    160535.26,
+    432508.93
+  ],
+  "xAxis": [
+    0.97196,
+    0.23514
+  ],
+  "groundOffsetMetres": -0.25,
+  "groundSamplePoints": [
+    [
+      -24.4,
+      0
+    ],
+    [
+      -22.3,
+      7.1
+    ],
+    [
+      -12,
+      10.4
+    ],
+    [
+      -4,
+      10.4
+    ],
+    [
+      9.3,
+      15.6
+    ],
+    [
+      17.2,
+      16.5
+    ],
+    [
+      26.7,
+      0
+    ],
+    [
+      21,
+      -12.9
+    ],
+    [
+      9.3,
+      -15.8
+    ],
+    [
+      -9,
+      -10.5
+    ],
+    [
+      -16,
+      -10.5
+    ],
+    [
+      -23.4,
+      -5.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0668100000000741"
+  ],
+  "description": "Rooms-katholieke Sint-Victor-en-Gezellenkerk aan de Sint Victorstraat in Wamel (J.J.M. van Halteren, 1952-1954): driebeukige kruisbasiliek met westbouw (portiek van drie bogen, roosvenster), traptorentje, doopkapel met uitbouw, schip en koor onder één zadeldak tussen topgevels met schoorsteenvormige top, lessenaarsdaken op de zijbeuken, dwarsschip, halfronde apsis, twee lage vleugels naast het koor en een slanke toren met laag tentdak; vensters en galmgaten als blinde nissen; oorsprong op de as van het schip, x-as langs de as (13,6 graden in RD, naar de apsis), +y naar het noorden.",
+  "realWorld": {
+    "groundNapM": 9.4,
+    "baseNapM": 9.05,
+    "naveRidgeNapM": 25.65,
+    "naveEavesNapM": 20.77,
+    "naveRoofSlopeDeg": 37,
+    "aisleEavesNapM": 15,
+    "westworkRidgeNapM": 22.1,
+    "transeptRidgeNapM": 21.7,
+    "transeptEavesNapM": 17.7,
+    "apseEavesNapM": 18.85,
+    "towerSideM": 2.9,
+    "towerEavesNapM": 29.2,
+    "towerTopNapM": 30.1,
+    "wingRidgeNapM": 16.9,
+    "lengthM": 49.34,
+    "transeptSpanM": 29.700000000000003,
+    "built": "1952-1954 (BAG 1555)",
+    "architect": "J.J.M. van Halteren"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Wamel,_Sint_Victorstraat_1_-_Victor",
+    "https://www.openstreetmap.org/way/293709073",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0668100000000741",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "st-victor-kerk-wamel-1-1000.stl",
+    "st-victor-kerk-wamel-1-100.stl"
+  ]
+}
