@@ -1,0 +1,114 @@
+{
+  "name": "Willibrorduskerk Steenderen",
+  "file": "willibrorduskerk-steenderen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    209867.82,
+    453250.34
+  ],
+  "xAxis": [
+    0.85717,
+    0.51504
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -9.7,
+      7.88
+    ],
+    [
+      -4.85,
+      7.88
+    ],
+    [
+      -0.01,
+      7.88
+    ],
+    [
+      4.83,
+      7.88
+    ],
+    [
+      9.68,
+      7.88
+    ],
+    [
+      -9.7,
+      -7.89
+    ],
+    [
+      -4.85,
+      -7.89
+    ],
+    [
+      -0.01,
+      -7.89
+    ],
+    [
+      4.8,
+      -11.26
+    ],
+    [
+      10.8,
+      -11.26
+    ],
+    [
+      14.25,
+      7.46
+    ],
+    [
+      14.25,
+      -7.34
+    ],
+    [
+      20.76,
+      -0.04
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1876100000016303"
+  ],
+  "description": "Rooms-katholieke Willibrorduskerk in Steenderen (Bronckhorst, 1862-1864, H.J. Wennekers): zaalkerk onder één zadeldak met steunberen, hoge vensters als nissen en dakkapelletjes, hoekpijlers aan de westgevel, een lager koor met ronde apsis onder een kegeldak, lage sacristieën met dwarse zadeldaken aan weerszijden van het koor, een platte aanbouw aan de zuidkant en een westtoren van vier geledingen met kroonlijst en ingesnoerde achtkante naaldspits; oorsprong op de nok van het schip bij u = 13,2, x-as langs de zijgevels (31,0 graden), +y naar het noordwesten.",
+  "realWorld": {
+    "groundNapM": 9.85,
+    "baseNapM": 9.549999999999999,
+    "naveRidgeNapM": 26.62,
+    "naveEavesNapM": 19.11,
+    "naveRoofSlopeDeg": 46.7,
+    "choirRidgeNapM": 23.7,
+    "choirEavesNapM": 20.32,
+    "sacristyRidgeNapM": 17.7,
+    "annexRoofNapM": 13.25,
+    "towerCorniceNapM": 34.8,
+    "spireOctagonBaseNapM": 37,
+    "spireTopNapM": 47.3,
+    "naveM": [
+      24.22,
+      14.170000000000002
+    ],
+    "choirM": [
+      7.860000000000003,
+      6.760000000000001
+    ],
+    "towerM": [
+      4.21,
+      4.48
+    ],
+    "built": "1862-1864"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Willibrorduskerk_(Steenderen)",
+    "https://commons.wikimedia.org/wiki/Category:Willibrorduskerk_(Steenderen)",
+    "https://www.openstreetmap.org/way/268717168",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1876100000016303",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "willibrorduskerk-steenderen-1-1000.stl",
+    "willibrorduskerk-steenderen-1-100.stl"
+  ]
+}
