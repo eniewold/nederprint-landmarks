@@ -1,0 +1,88 @@
+{
+  "name": "Doopsgezinde Kerk Winterswijk",
+  "file": "doopsgezinde-kerk-winterswijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    246545.1,
+    443454.89
+  ],
+  "xAxis": [
+    0.78704,
+    -0.6169
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -4.2,
+      -4.9
+    ],
+    [
+      -0.2,
+      -4.9
+    ],
+    [
+      3.8,
+      -4.9
+    ],
+    [
+      -4.2,
+      4.9
+    ],
+    [
+      -0.2,
+      4.9
+    ],
+    [
+      -6.9,
+      -2.2
+    ],
+    [
+      -6.9,
+      1.8
+    ],
+    [
+      6.2,
+      -1.2
+    ],
+    [
+      6.2,
+      0.8
+    ],
+    [
+      7,
+      -3.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0294100000397761"
+  ],
+  "description": "Schuilkerk uit 1711: bakstenen zaal onder een steil tentdak met één top, waterlijst, hoekpijlers, gepleisterde voorgevel (+x) met ingang en rondboogvensters, blinde straatgevel (-y) en laag aanbouwtje; oorsprong midden in de zaal.",
+  "realWorld": {
+    "groundNapM": 35.65,
+    "eavesNapM": 42.6,
+    "roofTopNapM": 51.6,
+    "pitchLongSidesDeg": 65.1,
+    "pitchEndsDeg": 58.9,
+    "hallM": [
+      10.87,
+      8.36
+    ],
+    "annexRidgeNapM": 39.27
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Winterswijk,_Torenstraat_3_-_Doopsgezinde_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39059",
+    "https://commons.wikimedia.org/wiki/Category:Schuilkerk_(Winterswijk)",
+    "https://www.openstreetmap.org/way/275450594",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0294100000397761",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "doopsgezinde-kerk-winterswijk-1-1000.stl",
+    "doopsgezinde-kerk-winterswijk-1-100.stl"
+  ]
+}
