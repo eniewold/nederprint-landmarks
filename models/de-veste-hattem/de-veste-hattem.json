@@ -1,0 +1,108 @@
+{
+  "name": "De Veste Hattem",
+  "file": "de-veste-hattem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    201436.82,
+    498675.89
+  ],
+  "xAxis": [
+    0.98248,
+    -0.18635
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -10.6,
+      4.24
+    ],
+    [
+      -6.1,
+      4.24
+    ],
+    [
+      -0.1,
+      4.24
+    ],
+    [
+      5.9,
+      4.24
+    ],
+    [
+      9.7,
+      4.24
+    ],
+    [
+      -11.7,
+      -1.86
+    ],
+    [
+      -11.7,
+      1.64
+    ],
+    [
+      -10.9,
+      -6.36
+    ],
+    [
+      -10.9,
+      -11.36
+    ],
+    [
+      -7.1,
+      -14.86
+    ],
+    [
+      -0.1,
+      -7.36
+    ],
+    [
+      2.9,
+      -11.36
+    ],
+    [
+      8.9,
+      -18.46
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0244100000006499"
+  ],
+  "description": "De Veste in Hattem, kerk van de Christelijke Gereformeerde Kerk in de voormalige Heemstraschool uit 1860: de lange zaal met pannen zadeldak en goten met overstek, hoekpijler en lisenen, de deur met bovenlicht, een rechthoekig venster en vier rondboogvensters als nissen in de noordgevel en een venster in de westgevel; de lagere zuidvleugel met zadeldak dwars daarop en de platte aanbouwen van 1996 rond het hofje; oorsprong midden in de zaal, x-as langs de nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 4.55,
+    "groundStreetWestNapM": 4.9,
+    "groundCourtyardNapM": 5.2,
+    "hallEavesNapM": 9.84,
+    "hallRidgeNapM": 13.4,
+    "wingEavesNapM": [
+      8.64,
+      8.28
+    ],
+    "wingRidgeNapM": 12,
+    "flatRoofNapM": 8.1,
+    "hallM": [
+      21.65,
+      6.72
+    ],
+    "wingM": [
+      5.89,
+      8.92
+    ],
+    "built": "1860 (school), kerk sinds 1960, verbouwd en uitgebreid 1996"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Hattem,_Korte_Kerkstraat_8_-_De_Veste",
+    "https://www.openstreetmap.org/way/271811417",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0244100000006499",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-veste-hattem-1-1000.stl",
+    "de-veste-hattem-1-100.stl"
+  ]
+}
