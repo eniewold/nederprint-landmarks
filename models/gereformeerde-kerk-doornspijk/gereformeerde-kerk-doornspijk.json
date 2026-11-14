@@ -1,0 +1,108 @@
+{
+  "name": "Gereformeerde Kerk Doornspijk",
+  "file": "gereformeerde-kerk-doornspijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    184268.5,
+    492362.9
+  ],
+  "xAxis": [
+    0.74022,
+    -0.67237
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      17.2,
+      -3
+    ],
+    [
+      17.2,
+      2.5
+    ],
+    [
+      17.9,
+      6.8
+    ],
+    [
+      12,
+      -6.2
+    ],
+    [
+      9,
+      -6.2
+    ],
+    [
+      -3,
+      -10.6
+    ],
+    [
+      3,
+      -10.6
+    ],
+    [
+      -3,
+      10.8
+    ],
+    [
+      3,
+      10.8
+    ],
+    [
+      11,
+      6.6
+    ],
+    [
+      15.4,
+      9.3
+    ],
+    [
+      -15,
+      1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0230100000000496"
+  ],
+  "description": "Gereformeerde kerk van Doornspijk (1923, H. Onvlee): kruiskerk met even hoog schip en dwarsschip onder zadeldaken van 54 graden met topgevels en lancetgroepen, ingangsgevel met rondboogdeur, vierkante toren met galmgaten, wijzerplaten en vierzijdige spits tegen de oosthoek, hoekportalen en lagere bijgebouwen met schild-, tent- en plat dak achter de kerk; X langs de nok van het schip naar de ingangsgevel (zuidoost), Y naar het noordoosten, oorsprong op de kruising van de nokken op het maaiveld (NAP +3,45).",
+  "realWorld": {
+    "groundNapM": 3.45,
+    "ridgeNapM": 17.7,
+    "eavesNapM": 10.38,
+    "roofPitchDeg": 53.7,
+    "towerCorniceNapM": 22.6,
+    "spireSetNapM": 23,
+    "spireTopNapM": 30.2,
+    "towerM": [
+      3.38,
+      3.39
+    ],
+    "naveM": [
+      24.57,
+      10.76
+    ],
+    "transeptM": [
+      11,
+      19.8
+    ],
+    "annexHipTopNapM": 11.48,
+    "hallTopNapM": 11,
+    "flatRoofNapM": 6.15,
+    "built": 1923,
+    "architect": "H. Onvlee"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Doornspijk,_Zuiderzeestraatweg_84_-_Gereformeerde_Kerk",
+    "https://www.openstreetmap.org/way/282498822",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0230100000000496",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-doornspijk-1-1000.stl",
+    "gereformeerde-kerk-doornspijk-1-100.stl"
+  ]
+}
