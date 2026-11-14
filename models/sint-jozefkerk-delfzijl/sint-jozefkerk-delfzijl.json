@@ -1,0 +1,100 @@
+{
+  "name": "Sint-Jozefkerk Delfzijl",
+  "file": "sint-jozefkerk-delfzijl.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    257339.01,
+    595000.07
+  ],
+  "xAxis": [
+    0.993048,
+    -0.117711
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -18.95,
+      0
+    ],
+    [
+      -14.36,
+      6.6
+    ],
+    [
+      -8.36,
+      7
+    ],
+    [
+      0,
+      7.9
+    ],
+    [
+      4.95,
+      6.7
+    ],
+    [
+      10.95,
+      0
+    ],
+    [
+      8.34,
+      -7.1
+    ],
+    [
+      2.64,
+      -9.9
+    ],
+    [
+      -4.56,
+      -16.1
+    ],
+    [
+      -8.36,
+      -27.7
+    ],
+    [
+      -13.36,
+      -24
+    ],
+    [
+      -17.55,
+      -15.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0010100000010445"
+  ],
+  "description": "Neogotische kruisbasiliek uit 1924-1925 (C. Hardeman) met lichtbeuk, smalle zijbeuken, transept met schilden, veelhoekig koor, westtoren met ingesnoerde spits, doopkapel, traptoren, sacristie en de aangebouwde pastorie; oorsprong in de viering, +X langs de nok naar het koor (6,76 graden ten zuiden van oost).",
+  "realWorld": {
+    "groundNapM": 1.25,
+    "naveEaveNapM": 8.9,
+    "naveRidgeNapM": 13.7,
+    "aisleEaveNapM": 5.9,
+    "transeptEaveNapM": 9.3,
+    "choirEaveNapM": 9.1,
+    "towerTopNapM": 19,
+    "spireKinkNapM": 21.3,
+    "spireTipNapM": 31,
+    "pastorieEaveNapM": 8.7,
+    "pastorieFlatNapM": 11.5,
+    "churchLengthM": 28.31,
+    "transeptLengthM": 14.32,
+    "roofPitchDeg": 47.8
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0010100000010445",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://reliwiki.nl/index.php/Delfzijl,_Buitensingel_16_-_Sint-Jozefkerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/516183",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Jozefkerk,_Delfzijl",
+    "https://www.openstreetmap.org/way/48354899"
+  ],
+  "printFiles": [
+    "sint-jozefkerk-delfzijl-1-1000.stl",
+    "sint-jozefkerk-delfzijl-1-100.stl"
+  ]
+}
