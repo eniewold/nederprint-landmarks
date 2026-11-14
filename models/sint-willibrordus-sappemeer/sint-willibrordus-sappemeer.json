@@ -1,0 +1,88 @@
+{
+  "name": "Sint-Willibrorduskerk Sappemeer",
+  "file": "sint-willibrordus-sappemeer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    248350,
+    576117.5
+  ],
+  "xAxis": [
+    0.99901,
+    0.04449
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -12.6,
+      10.6
+    ],
+    [
+      -1.1,
+      10.6
+    ],
+    [
+      6,
+      10.6
+    ],
+    [
+      -12.6,
+      -9.3
+    ],
+    [
+      -6.75,
+      -9.3
+    ],
+    [
+      -1.1,
+      -9.3
+    ],
+    [
+      6,
+      -13.2
+    ],
+    [
+      15.6,
+      -13.2
+    ],
+    [
+      -22.1,
+      0.6
+    ],
+    [
+      -22.1,
+      -3.5
+    ],
+    [
+      19.9,
+      -6.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0018100000124263"
+  ],
+  "description": "Hallenkerk van Cuypers (1872-1873) met dwarse puntgevels boven de zijbeuktraveeën, vijfzijdig koor, westtoren met vier puntgevels en achtzijdige spits, traptoren, sacristie en de aangebouwde pastorie (zelfde BAG-pand); x van toren naar koor, z = NAP - 1,95 m.",
+  "realWorld": {
+    "groundNapM": 1.95,
+    "naveRidgeNapM": 18.4,
+    "aisleGableRidgeNapM": 14,
+    "apseEaveNapM": 13.2,
+    "towerCorniceNapM": 24.3,
+    "towerGableNapM": 30.3,
+    "spireTopNapM": 42.3,
+    "stairTurretTopNapM": 23.1,
+    "pastorieTopNapM": 13.6
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0018100000124263",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Willibrorduskerk_(Sappemeer)",
+    "https://archimon.nl/groningen/sappemeerwillibrord.html"
+  ],
+  "printFiles": [
+    "sint-willibrordus-sappemeer-1-1000.stl",
+    "sint-willibrordus-sappemeer-1-100.stl"
+  ]
+}
