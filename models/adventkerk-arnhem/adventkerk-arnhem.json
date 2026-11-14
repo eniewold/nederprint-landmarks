@@ -1,0 +1,89 @@
+{
+  "name": "Adventkerk Arnhem",
+  "file": "adventkerk-arnhem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    191614.4,
+    443791
+  ],
+  "xAxis": [
+    0.95846,
+    0.28524
+  ],
+  "groundOffsetMetres": -0.5,
+  "groundSamplePoints": [
+    [
+      -3,
+      6.3
+    ],
+    [
+      0.4,
+      6.3
+    ],
+    [
+      5.6,
+      6.3
+    ],
+    [
+      6.6,
+      6.3
+    ],
+    [
+      -2.5,
+      -11.6
+    ],
+    [
+      1.5,
+      -11.6
+    ],
+    [
+      6,
+      -11.6
+    ],
+    [
+      8,
+      -9.2
+    ],
+    [
+      8,
+      -10.4
+    ],
+    [
+      -4.2,
+      -9.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0202100000244539"
+  ],
+  "description": "Herenhuis Parkstraat 46 (circa 1880-1890), kerkgebouw van de Zevende-dags Adventisten: lijstgevel met kroonlijst, risaliet met bordestrap en balkon, afgeplat schilddak met twee dakkapellen en schoorstenen, platte achteraanbouw; X langs de voorgevel naar het oostnoordoosten, Y naar de straat, oorsprong in het hoofdhuis op NAP +13,1.",
+  "realWorld": {
+    "groundNapM": 13.1,
+    "corniceNapM": 25,
+    "rearEavesNapM": 23.6,
+    "roofTopNapM": 26.9,
+    "dormerTopNapM": 26.45,
+    "chimneyTopNapM": 27.7,
+    "annexRoofNapM": 19.5,
+    "frontWidthM": 10.91,
+    "depthM": 16.47
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/516917",
+    "https://www.wikidata.org/wiki/Q17593146",
+    "https://www.openstreetmap.org/way/266772518",
+    "https://commons.wikimedia.org/wiki/File:Arnhem_Rijksmonument_516917_Parkstraat_46.JPG",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_evenzijde_-_Arnhem_-_20025530_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_evenzijde_-_Arnhem_-_20025529_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0202100000244539",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "adventkerk-arnhem-1-1000.stl",
+    "adventkerk-arnhem-1-100.stl"
+  ]
+}
