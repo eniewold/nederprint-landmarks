@@ -1,0 +1,115 @@
+{
+  "name": "Lukaskerk Ermelo",
+  "file": "lukaskerk-ermelo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170277.09,
+    479476.79
+  ],
+  "xAxis": [
+    0.99824,
+    -0.05931
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -15.13,
+      -3.37
+    ],
+    [
+      -15.13,
+      3.13
+    ],
+    [
+      15.32,
+      -3.37
+    ],
+    [
+      15.32,
+      3.13
+    ],
+    [
+      -11.93,
+      -6.07
+    ],
+    [
+      12.12,
+      -6.07
+    ],
+    [
+      0.07,
+      -12.37
+    ],
+    [
+      -11.93,
+      6.08
+    ],
+    [
+      12.12,
+      6.08
+    ],
+    [
+      -7.17,
+      11.63
+    ],
+    [
+      7.13,
+      11.63
+    ],
+    [
+      -4.03,
+      14.73
+    ],
+    [
+      4.02,
+      14.73
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0233100000008160"
+  ],
+  "description": "Lukaskerk op Veldwijk in Ermelo (rijksmonument, 1889-1890, kort daarna met een breed transept tot kruiskerk uitgebreid): even hoge zadeldaken van schip en transept met tuitgevels, opzetstukken en hoekpilasters, het ondiep uitgebouwde zuideinde met dakschild en gemetselde schouders, de consistoriekamer onder een schilddak, lage uitbouwtjes in de oksels, en aan de noordkant het ingangsrisaliet dat boven de nok achtzijdig wordt met balustrade, klokkenstoel en achtzijdige naaldspits; rondboogvensters en deuren als nissen. X langs het transept naar het oosten, Y naar het noorden (voorgevel), oorsprong op de kruising van de nokken op het maaiveld (NAP +11,7).",
+  "realWorld": {
+    "groundNapM": 11.7,
+    "ridgeNapM": 24.1,
+    "eavesNapM": 17.81,
+    "roofPitchDeg": {
+      "transept": 49.5,
+      "nave": 44,
+      "southHip": 52.5,
+      "consistory": 50
+    },
+    "southCorniceNapM": 21.1,
+    "consistoryEavesNapM": 16.75,
+    "consistoryTopNapM": 19.45,
+    "towerCorniceNapM": 27.2,
+    "belfryCorniceNapM": 30.6,
+    "spireTopNapM": 37.6,
+    "transeptM": [
+      29.05,
+      10.75
+    ],
+    "naveWidthM": 12.9,
+    "lengthM": 26.47,
+    "designed": 1889,
+    "consecrated": 1890,
+    "transeptAdded": "ca. 1901",
+    "rijksmonument": 523888
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Ermelo,_Veldwijk_75_-_Lucaskerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/523888",
+    "https://commons.wikimedia.org/wiki/Category:Lucaskerk_(Ermelo)",
+    "https://www.openstreetmap.org/way/285485409",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0233100000008160",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "lukaskerk-ermelo-1-1000.stl",
+    "lukaskerk-ermelo-1-100.stl"
+  ]
+}
