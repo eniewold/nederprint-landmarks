@@ -1,0 +1,92 @@
+{
+  "name": "Maranathakerk Bedum",
+  "file": "maranathakerk-bedum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    236090.45,
+    591168.2
+  ],
+  "xAxis": [
+    0.986286,
+    0.165048
+  ],
+  "groundOffsetMetres": -0.2,
+  "groundSamplePoints": [
+    [
+      -4.8,
+      16.95
+    ],
+    [
+      4.2,
+      16.95
+    ],
+    [
+      -8.2,
+      6.45
+    ],
+    [
+      -8.6,
+      1.45
+    ],
+    [
+      -18.3,
+      -4.05
+    ],
+    [
+      -18.3,
+      -10.05
+    ],
+    [
+      14.1,
+      2.95
+    ],
+    [
+      14.1,
+      -3.05
+    ],
+    [
+      4.2,
+      -24.05
+    ],
+    [
+      0.6,
+      -24.25
+    ],
+    [
+      -3.8,
+      -24.05
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0005100000005908"
+  ],
+  "description": "Kruiskerk uit 1878 (H. Wind) met geveltoren en achtkante naaldspits aan de noordkant, ronde zaal met kegeldak aan de zuidkant en latere aanbouwen; oorsprong op de kruising van schip en dwarsschip, +X dwars op het schip naar het oosten (9,5 graden ten noorden van oost).",
+  "realWorld": {
+    "groundNapM": -0.22,
+    "naveEaveNapM": 10.9,
+    "naveRidgeNapM": 16.15,
+    "transeptRidgeNapM": 13.75,
+    "towerCorniceNapM": 17.8,
+    "spireTipNapM": 33,
+    "roundHallApexNapM": 12.45,
+    "roundHallRadiusM": 6.53,
+    "naveWidthM": 13.8,
+    "naveLengthM": 26.2,
+    "roofPitchDeg": 37
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0005100000005908",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://reliwiki.nl/index.php/Bedum,_Grotestraat_33_-_Maranathakerk",
+    "https://gereformeerdekerken.info/2025/09/02/verbouwplannen-voor-maranathakerk-bedum/",
+    "https://www.openstreetmap.org/way/270480254"
+  ],
+  "printFiles": [
+    "maranathakerk-bedum-1-1000.stl",
+    "maranathakerk-bedum-1-100.stl"
+  ]
+}
