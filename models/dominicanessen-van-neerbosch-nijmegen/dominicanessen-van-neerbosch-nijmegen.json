@@ -1,0 +1,105 @@
+{
+  "name": "Dominicanessen van Neerbosch",
+  "file": "dominicanessen-van-neerbosch-nijmegen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    184968.37,
+    427356.51
+  ],
+  "xAxis": [
+    0.57897,
+    -0.81535
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -8,
+      6.4
+    ],
+    [
+      8,
+      6.4
+    ],
+    [
+      0,
+      7.9
+    ],
+    [
+      -7,
+      -6.3
+    ],
+    [
+      7,
+      -6.3
+    ],
+    [
+      -11.8,
+      -3
+    ],
+    [
+      -11.8,
+      3
+    ],
+    [
+      12.9,
+      2.1
+    ],
+    [
+      15.9,
+      -1.5
+    ],
+    [
+      12.9,
+      -5.3
+    ],
+    [
+      -3.4,
+      -12
+    ],
+    [
+      3.8,
+      -12
+    ],
+    [
+      -2,
+      -19.9
+    ],
+    [
+      2.6,
+      -19.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0268100000028576"
+  ],
+  "description": "Voormalig moederhuis (klooster Rosastichting) van de Dominicanessen van Neerbosch aan de Dennenstraat: twee bouwlagen onder een schilddak met twee schoorstenen, kroonlijst, middenrisaliet met stoep en dakkapel met segmentboog, achtervleugel met zadeldak en aanbouw met schilddak; oorsprong op het midden van de nok, X langs de nok naar het zuidoosten.",
+  "realWorld": {
+    "groundNapM": 10.45,
+    "eaveNapM": 20.2,
+    "ridgeNapM": 25.64,
+    "chimneyTopNapM": 27.2,
+    "wingRidgeNapM": 19.25,
+    "annexRidgeNapM": 18.75,
+    "mainBlockM": [
+      21.7,
+      10.8
+    ],
+    "bagBouwjaar": 1912
+  },
+  "sources": [
+    "https://www.dominicanessenvanneerbosch.nl/contact/",
+    "https://www.openstreetmap.org/way/291824894",
+    "https://commons.wikimedia.org/wiki/File:Nijmegen_0268_2302_klooster_Rosastichting_Dennenstraat_97.JPG",
+    "https://commons.wikimedia.org/wiki/File:Dennenstraat_Voormalig_kloostergebouw_Rosastichting_uit_1849_Neerbosch-Oost_Hees-Heseveld.jpg",
+    "https://commons.wikimedia.org/wiki/File:Dennenstraat_97_(was_95a)_-_klooster_van_de_Dominicanessen_van_Neerb..._-_F78181_-_Van_der_Grinten.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0268100000028576",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "dominicanessen-van-neerbosch-nijmegen-1-1000.stl",
+    "dominicanessen-van-neerbosch-nijmegen-1-100.stl"
+  ]
+}
