@@ -1,0 +1,104 @@
+{
+  "name": "Sint-Martinuskerk Doornenburg",
+  "file": "sint-martinus-doornenburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    197201.64,
+    433697.43
+  ],
+  "xAxis": [
+    0.84245,
+    0.53877
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -22,
+      -7.95
+    ],
+    [
+      -14,
+      -7.95
+    ],
+    [
+      -6,
+      -7.95
+    ],
+    [
+      -22,
+      8.25
+    ],
+    [
+      -14,
+      8.25
+    ],
+    [
+      -6,
+      8.25
+    ],
+    [
+      -27.3,
+      0
+    ],
+    [
+      1,
+      12.65
+    ],
+    [
+      10,
+      12.65
+    ],
+    [
+      20.5,
+      12.55
+    ],
+    [
+      28.9,
+      0
+    ],
+    [
+      1,
+      -12.05
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1705100000017991"
+  ],
+  "description": "Sint-Martinuskerk (1951-1952, Th. Nix) in Doornenburg, Pannerdenseweg 48: driebeukige basiliek onder zadel- en lessenaarsdaken van 31 graden met de westtoren van 1961 (zadeldak dwars op de kerk en een naald), het oostwerk met een vierkante toren onder een tentdak, vier hoekblokken met platte daken, zijkapellen met hoge vensters en het driezijdig gesloten koor, de doopkapel met tentdak, de vleugel van dagkapel en sacristie en de pastorie met schilddak en plat bovendak; vensters als nissen; X langs de nok van zuidwest naar noordoost, Y naar het noordwesten, oorsprong op de as van het schip op het maaiveld (NAP +11,45).",
+  "realWorld": {
+    "groundNapM": 11.45,
+    "naveRidgeNapM": 22.4,
+    "roofPitchDeg": 31,
+    "naveEavesNapM": 19.46,
+    "aisleEavesNapM": 16.25,
+    "towerEavesNapM": 28.7,
+    "towerRidgeNapM": 30.65,
+    "towerNeedleTopNapM": 34.6,
+    "crossingEavesNapM": 26.95,
+    "crossingApexNapM": 31.65,
+    "cornerBlocksNapM": 22.6,
+    "parsonageEavesNapM": 20.3,
+    "parsonageTopNapM": 23.05,
+    "churchM": [
+      54.6,
+      23.1
+    ],
+    "built": "1951-1952, toren 1960-1961",
+    "architect": "Th. Nix (Taen, Nix en De Jonge)"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Doornenburg,_Pannerdenseweg_48_-_Martinus_(1951_-_2015)",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Martinuskerk_(Doornenburg)",
+    "https://www.openstreetmap.org/way/282142388",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1705100000017991",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-martinus-doornenburg-1-1000.stl",
+    "sint-martinus-doornenburg-1-100.stl"
+  ]
+}
