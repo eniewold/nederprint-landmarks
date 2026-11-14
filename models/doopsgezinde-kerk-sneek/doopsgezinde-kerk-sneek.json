@@ -1,0 +1,99 @@
+{
+  "name": "Doopsgezinde Kerk Sneek",
+  "file": "doopsgezinde-kerk-sneek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    173505.044,
+    560522.817
+  ],
+  "xAxis": [
+    0.99051,
+    -0.13744
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -16,
+      -3
+    ],
+    [
+      -16,
+      3
+    ],
+    [
+      -13,
+      -8.5
+    ],
+    [
+      -13,
+      8.5
+    ],
+    [
+      -5,
+      -8.5
+    ],
+    [
+      -5,
+      8.5
+    ],
+    [
+      3,
+      -8.5
+    ],
+    [
+      3,
+      8.5
+    ],
+    [
+      10,
+      -7.8
+    ],
+    [
+      10,
+      7.8
+    ],
+    [
+      18.1,
+      -3
+    ],
+    [
+      18.1,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0091100000016715"
+  ],
+  "description": "Neoclassicistische zaalkerk uit 1842 onder een afgeplat schilddak met afgeronde oosthoeken, gepleisterde frontpartij met vier pilasters en fronton aan de Singel en een lagere achterbouw met lunetvensters; X langs de as van de frontpartij naar de achterbouw.",
+  "realWorld": {
+    "groundNapM": 0.8,
+    "eavesNapM": 10.25,
+    "roofFlatNapM": 16.2,
+    "roofPitchDeg": 47,
+    "pedimentTopNapM": 12.95,
+    "rearEavesNapM": 10.35,
+    "rearFlatNapM": 13.1,
+    "planM": [
+      32.5,
+      15.54
+    ],
+    "frontPartM": [
+      3.03,
+      9.67
+    ]
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Sneek,_Singel_28_-_Doopsgezinde_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34067",
+    "https://www.openstreetmap.org/way/285831719",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0091100000016715",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "doopsgezinde-kerk-sneek-1-1000.stl",
+    "doopsgezinde-kerk-sneek-1-100.stl"
+  ]
+}
