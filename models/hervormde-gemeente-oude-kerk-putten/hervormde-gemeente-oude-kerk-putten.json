@@ -1,0 +1,109 @@
+{
+  "name": "Oude Kerk Putten",
+  "file": "hervormde-gemeente-oude-kerk-putten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170049.19,
+    474765.78
+  ],
+  "xAxis": [
+    0.99948,
+    -0.03228
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -4,
+      -12
+    ],
+    [
+      2.7,
+      -12
+    ],
+    [
+      9,
+      -12
+    ],
+    [
+      -4,
+      21
+    ],
+    [
+      1.6,
+      21
+    ],
+    [
+      7,
+      21
+    ],
+    [
+      -17.3,
+      -1.5
+    ],
+    [
+      -17.3,
+      1.5
+    ],
+    [
+      -17.8,
+      8
+    ],
+    [
+      16.7,
+      0
+    ],
+    [
+      16.7,
+      8.8
+    ],
+    [
+      14.7,
+      -8.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0273100000017606",
+    "NL.IMBAG.Pand.0273100000017605",
+    "NL.IMBAG.Pand.0273100000064239"
+  ],
+  "description": "Oude Kerk (Hervormde Gemeente) aan het Kerkplein in Putten: laatgotisch schip met driezijdig gesloten koor en steunberen onder één doorlopende nok, een noordbeuk met eigen zadeldak, zuid- en noordvleugels onder twee evenwijdige daken met een gemeenschappelijk schild, lessenaars- en platte aanbouwen, schoorstenen, en een bakstenen westtoren in drie geledingen met galmgaten en een ingesnoerde achtkante naaldspits op een vierkante voet; vensters en deuren als blinde nissen; oorsprong op de nok van het schip bij u = 10, x-as langs de nok (-1,85 graden), +y naar het noorden.",
+  "realWorld": {
+    "groundNapM": 17.5,
+    "baseNapM": 17.2,
+    "naveRidgeNapM": 32.35,
+    "aisleRidgeNapM": 31.55,
+    "northWingRidgeNapM": 30.85,
+    "southWingRidgeNapM": 31.25,
+    "choirEavesNapM": 24.9,
+    "towerBandsNapM": [
+      24.5,
+      29.7
+    ],
+    "towerCorniceNapM": 35,
+    "spireOctagonBaseNapM": 38,
+    "spireTopNapM": 58,
+    "towerSideM": 6.5,
+    "built": "schip en koor 15e eeuw, noordbeuk 16e eeuw, zuidvleugel 1932"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Putten,_Kerkplein_11_-_Oude_Kerk",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/32222",
+    "https://commons.wikimedia.org/wiki/File:20160707_Oude_Kerk_Putten.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_ZUIDGEVEL_-_Putten_-_20279502_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_ZUIDOOST_ZIJDE_-_Putten_-_20279504_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_NOORDOOST_ZIJDE_-_Putten_-_20279505_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_OVERZICHT_WESTGEVEL_-_Putten_-_20279501_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/286076407",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0273100000017606",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0273100000017605",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-gemeente-oude-kerk-putten-1-1000.stl",
+    "hervormde-gemeente-oude-kerk-putten-1-100.stl"
+  ]
+}
