@@ -1,0 +1,94 @@
+{
+  "name": "Rehoboth Teuge",
+  "file": "rehoboth-teuge.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    200073.68,
+    471946.06
+  ],
+  "xAxis": [
+    0.88371,
+    -0.46803
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -5.4,
+      -2.2
+    ],
+    [
+      -5.4,
+      2.2
+    ],
+    [
+      -3,
+      -3.8
+    ],
+    [
+      1,
+      -3.8
+    ],
+    [
+      4,
+      -3.8
+    ],
+    [
+      7,
+      -3.5
+    ],
+    [
+      -3,
+      3.8
+    ],
+    [
+      1,
+      3.8
+    ],
+    [
+      7,
+      5.2
+    ],
+    [
+      9.6,
+      -1.6
+    ],
+    [
+      9.6,
+      3.2
+    ],
+    [
+      11.9,
+      0.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0285100000107059"
+  ],
+  "description": "Kleine zaalkerk (1907) onder een zadeldak met windveren, voorgevel met ingang naar de Rijksstraatweg (-x), platte aanbouwen uit 1936 en 1976 achter de zaal; oorsprong midden in de zaal.",
+  "realWorld": {
+    "groundNapM": 5.65,
+    "ridgeNapM": 12.3,
+    "eavesWallNapM": 9.41,
+    "roofPitchDeg": 43.8,
+    "chimneyTopNapM": 11.8,
+    "annex1936RoofNapM": 9.35,
+    "annex1976RoofNapM": 8.95,
+    "naveLengthM": 9.3,
+    "naveWidthM": 6.02
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/523350",
+    "https://www.wikidata.org/wiki/Q17600654",
+    "https://commons.wikimedia.org/wiki/Category:Rehoboth,_Teuge",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0285100000107059",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "rehoboth-teuge-1-1000.stl",
+    "rehoboth-teuge-1-100.stl"
+  ]
+}
