@@ -1,0 +1,104 @@
+{
+  "name": "De Ontmoeting Workum",
+  "file": "de-ontmoeting-workum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    158578.576,
+    554543.229
+  ],
+  "xAxis": [
+    0.79522,
+    -0.606322
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -13.8,
+      -1.3
+    ],
+    [
+      -13.8,
+      1.7
+    ],
+    [
+      -11,
+      -3.9
+    ],
+    [
+      -7,
+      -3.9
+    ],
+    [
+      -1,
+      -3.8
+    ],
+    [
+      4,
+      -3.8
+    ],
+    [
+      -10,
+      3.9
+    ],
+    [
+      -4,
+      3.9
+    ],
+    [
+      2,
+      3.9
+    ],
+    [
+      9,
+      3.9
+    ],
+    [
+      13.8,
+      -1.2
+    ],
+    [
+      13.8,
+      1.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0104100000127980"
+  ],
+  "description": "Baptistenkerk (Beth-El) uit 1890: witte topgevel aan de Súd met opstaande gevelrand, schouderstukken, pinakel en drie rondboogvensters, zaal onder een zadeldak van 49° met een schild naar achteren, plat tussenlid en achterzaal met eigen zadeldak; oorsprong in de zaal, X-as zuidoost langs de nok naar de straat.",
+  "realWorld": {
+    "groundNapM": 1,
+    "hallRidgeNapM": 8.4,
+    "hallEavesNapM": [
+      4.46,
+      5.09
+    ],
+    "hallPitchDeg": 49.2,
+    "rearRidgeNapM": 8.6,
+    "linkRoofNapM": 4.95,
+    "gablePeakNapM": 8.85,
+    "finialTopNapM": 10.1,
+    "hallM": [
+      15.9,
+      6.25
+    ],
+    "rearHallM": [
+      7.97,
+      6.2
+    ],
+    "built": 1890
+  },
+  "sources": [
+    "https://commons.wikimedia.org/wiki/File:20140529_S%C3%BAd_52_(Baptistenkerk_Beth_El)_Workum_Fr_NL.jpg",
+    "https://workum.nl/en/activity/baptist-church-the-little-white-church-on-it-sud",
+    "https://www.openstreetmap.org/way/293113725",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0104100000127980",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-ontmoeting-workum-1-1000.stl",
+    "de-ontmoeting-workum-1-100.stl"
+  ]
+}
