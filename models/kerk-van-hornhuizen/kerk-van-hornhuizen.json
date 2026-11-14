@@ -1,0 +1,99 @@
+{
+  "name": "Kerk van Hornhuizen",
+  "file": "kerk-van-hornhuizen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    219694.6,
+    600609
+  ],
+  "xAxis": [
+    0.999992,
+    0.004014
+  ],
+  "groundOffsetMetres": -0.2,
+  "groundSamplePoints": [
+    [
+      -7.5,
+      -5.8
+    ],
+    [
+      0,
+      -5.8
+    ],
+    [
+      7.5,
+      -5.8
+    ],
+    [
+      -7.5,
+      5.8
+    ],
+    [
+      0,
+      5.8
+    ],
+    [
+      7.5,
+      5.8
+    ],
+    [
+      14.3,
+      0
+    ],
+    [
+      12.5,
+      -3.6
+    ],
+    [
+      12.5,
+      3.6
+    ],
+    [
+      -17.4,
+      0
+    ],
+    [
+      -13,
+      -4.4
+    ],
+    [
+      -17,
+      6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1663100000000914"
+  ],
+  "description": "Oorsprong midden in het schip op de nok, X langs de nok naar het oosten (0,23 graden ten noorden van oost); neogotische zaalkerk uit 1850 met lisenen, spitsboogvensters en driezijdige koorsluiting onder één leien dak, tegen de zware middeleeuwse westtoren met schuine steunberen, traptoren, tentdak met dakkapellen, houten klokkenkast en achtkante lantaarn met koepel.",
+  "realWorld": {
+    "groundNapM": 2.65,
+    "naveGroundNapM": 3.1,
+    "naveEaveNapM": 8.69,
+    "naveRidgeNapM": 14.5,
+    "roofPitchDeg": 49,
+    "towerEaveNapM": 17.2,
+    "towerRoofPitchDeg": 48,
+    "clockCaseTopNapM": 22.7,
+    "domeTopNapM": 26.95,
+    "naveLengthM": 23.7,
+    "naveWidthM": 10.1,
+    "towerPlanM": [
+      6.9,
+      7.26
+    ]
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Hornhuizen",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/23670",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk,_Hornhuizen",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1663100000000914",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "kerk-van-hornhuizen-1-1000.stl",
+    "kerk-van-hornhuizen-1-100.stl"
+  ]
+}
