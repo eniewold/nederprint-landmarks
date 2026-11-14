@@ -1,0 +1,97 @@
+{
+  "name": "Sint-Antoniuskerk Musselkanaal",
+  "file": "sint-antoniuskerk-musselkanaal.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    263345.28,
+    551893.96
+  ],
+  "xAxis": [
+    0.802817,
+    0.596225
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -12,
+      9.2
+    ],
+    [
+      -4,
+      9.2
+    ],
+    [
+      4,
+      9.2
+    ],
+    [
+      11,
+      9.2
+    ],
+    [
+      4,
+      -13.2
+    ],
+    [
+      11,
+      -12.2
+    ],
+    [
+      17,
+      -12.1
+    ],
+    [
+      21.1,
+      0
+    ],
+    [
+      -17.6,
+      -6
+    ],
+    [
+      -17.4,
+      5.8
+    ],
+    [
+      -11,
+      -9.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0037100000017540"
+  ],
+  "description": "Neogotische hallenkerk (koor 1905, schip en toren 1926-1927) onder één leien zadeldak met vijf dwarse topgevels per zijbeuk, koor met driezijdige sluiting en dakruiter, westtoren met achtkante gebroken spits, doopkapel, portaal met traptoren, sacristie en platte aanbouw; oorsprong op de nok midden in het schip, +X langs de as naar het koor (noordoost), +Y noordwest.",
+  "realWorld": {
+    "groundNapM": 9.35,
+    "naveRidgeNapM": 25.8,
+    "roofPitchDeg": 51.1,
+    "aisleGableRidgeNapM": 19.5,
+    "aisleGableEavesNapM": 16.2,
+    "choirEavesNapM": 21.25,
+    "choirPitchDeg": 48.2,
+    "towerSizeM": 5,
+    "towerCorniceNapM": 29.6,
+    "spireTopNapM": 40.9,
+    "ridgeTurretTopNapM": 28.8,
+    "widthM": 16.3,
+    "lengthM": 38.5,
+    "choirYear": 1905,
+    "naveAndTowerYear": 1927
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Antoniuskerk_(Musselkanaal)",
+    "https://reliwiki.nl/index.php/Musselkanaal,_Sluisstraat_78_-_Antonius_van_Padua",
+    "https://commons.wikimedia.org/wiki/File:Musselkanaal,_kerk3_foto2_2011-05-09_14.05.JPG",
+    "https://www.wikidata.org/wiki/Q18654861",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0037100000017540",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-antoniuskerk-musselkanaal-1-1000.stl",
+    "sint-antoniuskerk-musselkanaal-1-100.stl"
+  ]
+}
