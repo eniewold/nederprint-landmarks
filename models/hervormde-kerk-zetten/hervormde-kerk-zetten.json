@@ -1,0 +1,92 @@
+{
+  "name": "Hervormde Kerk Zetten",
+  "file": "hervormde-kerk-zetten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177620,
+    437900
+  ],
+  "xAxis": [
+    0.993373,
+    0.114937
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -3,
+      9.2
+    ],
+    [
+      3.5,
+      9.3
+    ],
+    [
+      12.1,
+      9.3
+    ],
+    [
+      16,
+      9.3
+    ],
+    [
+      -1.2,
+      -7.1
+    ],
+    [
+      4.2,
+      -7.1
+    ],
+    [
+      8.1,
+      -7.1
+    ],
+    [
+      -9.9,
+      4.8
+    ],
+    [
+      -9,
+      -1.6
+    ],
+    [
+      21,
+      4.2
+    ],
+    [
+      10.9,
+      -3.2
+    ],
+    [
+      14.8,
+      -0.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1734101000027725"
+  ],
+  "description": "Westtoren met achtkante leien spits, schip en driezijdig gesloten koor onder één zadeldak, zuidelijke dwarsvleugel van 1911 met schild en twee topgevels, ingangsgevel aan de Kerkstraat; oorsprong RD (177620, 437900), +X langs de schipnok naar het koor.",
+  "realWorld": {
+    "groundNapM": 9.1,
+    "naveEaveNapM": 16.8,
+    "naveRidgeNapM": 22.9,
+    "towerEaveNapM": 26.9,
+    "spireTipNapM": 35.9,
+    "lengthM": 30.4,
+    "widthM": 17.1
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1734101000027725",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/36761",
+    "https://nl.wikipedia.org/wiki/Hervormde_kerk_(Zetten)",
+    "https://commons.wikimedia.org/wiki/File:Zetten,_de_Dorpskerk_RM36761_foto4_2014-11-24_10.38.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zetten_Rijksmonument_36761_NH_kerk_achterkant.JPG",
+    "https://commons.wikimedia.org/wiki/File:Zetten_Rijksmonument_36762_toren_NH_kerk_kerkstraat_11.JPG"
+  ],
+  "printFiles": [
+    "hervormde-kerk-zetten-1-1000.stl",
+    "hervormde-kerk-zetten-1-100.stl"
+  ]
+}
