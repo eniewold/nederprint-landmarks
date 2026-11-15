@@ -1,0 +1,92 @@
+{
+  "name": "Sint-Annakapel Blitterswijck",
+  "file": "sint-annakapel-blitterswijck.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    204963.9,
+    393637.34
+  ],
+  "xAxis": [
+    0.999877,
+    -0.015707
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -5.68,
+      4.1
+    ],
+    [
+      -5.68,
+      -4.1
+    ],
+    [
+      -2.73,
+      4.1
+    ],
+    [
+      -2.73,
+      -4.1
+    ],
+    [
+      0.25,
+      4.1
+    ],
+    [
+      0.25,
+      -4.1
+    ],
+    [
+      3.26,
+      4.1
+    ],
+    [
+      3.26,
+      -4.1
+    ],
+    [
+      -8.4,
+      2.3
+    ],
+    [
+      -8.4,
+      -2.3
+    ],
+    [
+      8.5,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0984100001094293"
+  ],
+  "description": "Kapel uit 1833: bakstenen zaal met lisenen en driezijdige koorsluiting onder een leien dak, topgevel met ingangsomlijsting en pinakel, achtkante dakruiter; oorsprong midden in de zaal, X-as langs de nok naar het koor (oost), z boven NAP +16,28.",
+  "realWorld": {
+    "groundNapM": 16.28,
+    "eavesNapM": 20.53,
+    "ridgeNapM": 23.97,
+    "roofPitchDeg": 46.4,
+    "lengthM": 15.08,
+    "widthM": 6.56,
+    "turretSpireTopNapM": 26.92,
+    "pinnacleTopNapM": 24.47,
+    "built": 1833
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/28432",
+    "https://reliwiki.nl/index.php/Blitterswijck,_Beeteweg_1_-_St._Annakapel",
+    "https://nl.wikipedia.org/wiki/Sint-Annakapel_(Blitterswijck)",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Annakapel_(Blitterswijck)",
+    "https://www.wikidata.org/wiki/Q17430012",
+    "https://www.openstreetmap.org/way/270033618",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0984100001094293",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-annakapel-blitterswijck-1-1000.stl",
+    "sint-annakapel-blitterswijck-1-100.stl"
+  ]
+}
