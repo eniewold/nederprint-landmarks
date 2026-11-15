@@ -1,0 +1,92 @@
+{
+  "name": "Michaëlkerk Maastricht",
+  "file": "michael-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177302.89,
+    315546.3
+  ],
+  "xAxis": [
+    0.99144,
+    -0.13053
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -19.6,
+      0
+    ],
+    [
+      -17.3,
+      5.5
+    ],
+    [
+      -17.6,
+      -5.5
+    ],
+    [
+      -13.9,
+      9.5
+    ],
+    [
+      -13.9,
+      -9.5
+    ],
+    [
+      -7,
+      12.2
+    ],
+    [
+      11,
+      12.2
+    ],
+    [
+      24,
+      0
+    ],
+    [
+      -7,
+      -12.1
+    ],
+    [
+      3,
+      -12.1
+    ],
+    [
+      11,
+      -12.1
+    ],
+    [
+      16,
+      16.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000024320"
+  ],
+  "description": "Sint-Michaëlkerk in Heugem: 18de-eeuwse fronttoren met klokvormig dak, schip van Peutz (1961) met geknikt zadeldak en neoromaans koor met drie absiden (1905); oorsprong midden schip op maaiveld, +X langs de as naar het koor (oost).",
+  "realWorld": {
+    "groundNapM": 48.15,
+    "naveRidgeNapM": 63.5,
+    "naveEavesNapM": 54.9,
+    "choirRidgeNapM": 63.5,
+    "apseRidgeNapM": 60.5,
+    "towerEavesNapM": 64.3,
+    "towerTopNapM": 71,
+    "lengthM": 42.1,
+    "widthM": 30.5
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/view.jsp?content=620",
+    "https://www.openstreetmap.org/way/274949617",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000024320",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "michael-maastricht-1-1000.stl",
+    "michael-maastricht-1-100.stl"
+  ]
+}
