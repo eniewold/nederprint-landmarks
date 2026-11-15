@@ -1,0 +1,94 @@
+{
+  "name": "Sterrepleinkerk Maastricht",
+  "file": "sterrepleinkerk-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177029.2,
+    318139.7
+  ],
+  "xAxis": [
+    0.92355,
+    0.38349
+  ],
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      -7,
+      6.9
+    ],
+    [
+      0,
+      6.9
+    ],
+    [
+      7,
+      6.9
+    ],
+    [
+      -7,
+      -6.9
+    ],
+    [
+      0,
+      -6.9
+    ],
+    [
+      7,
+      -6.9
+    ],
+    [
+      10.4,
+      4.5
+    ],
+    [
+      10.4,
+      -4.5
+    ],
+    [
+      -18.2,
+      2.5
+    ],
+    [
+      -18.2,
+      -2.5
+    ],
+    [
+      -15,
+      5.8
+    ],
+    [
+      -15,
+      -5.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000023103"
+  ],
+  "description": "Voormalige Gereformeerde kerk van Kortlang (1926): zaalkerk met hoog zadeldak, toren met ingesnoerde vierzijdige spits in de topgevel aan het Sterreplein, lancetparen en dakkapellen, lager tussendeel en westvleugel met schilddak; oorsprong midden in het schip op maaiveld, +X langs de as naar de toren (oostnoordoost).",
+  "realWorld": {
+    "groundNapM": 48.05,
+    "naveRidgeNapM": 61.92,
+    "naveEavesNapM": 53.8,
+    "midRidgeNapM": 60.4,
+    "wingRidgeNapM": 56,
+    "towerEavesNapM": 63.2,
+    "spireTopNapM": 71.05,
+    "lengthM": 27.4,
+    "widthM": 12.3
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sterrepleinkerk",
+    "https://www.wikidata.org/wiki/Q16761553",
+    "https://www.openstreetmap.org/way/276450361",
+    "https://commons.wikimedia.org/wiki/Category:Sterrepleinkerk_(Maastricht)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000023103",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sterrepleinkerk-maastricht-1-1000.stl",
+    "sterrepleinkerk-maastricht-1-100.stl"
+  ]
+}
