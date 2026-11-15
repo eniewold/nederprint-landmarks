@@ -1,0 +1,98 @@
+{
+  "name": "Sint-Janskerk Nieuwstadt",
+  "file": "sint-janskerk-nieuwstadt.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188180.11,
+    338619.67
+  ],
+  "xAxis": [
+    0.95159,
+    0.30736
+  ],
+  "groundOffsetMetres": -0.25,
+  "groundSamplePoints": [
+    [
+      -16,
+      10.2
+    ],
+    [
+      -6,
+      10.2
+    ],
+    [
+      4,
+      10.2
+    ],
+    [
+      14,
+      9.1
+    ],
+    [
+      -16,
+      -10.3
+    ],
+    [
+      -6,
+      -10.3
+    ],
+    [
+      4,
+      -10.3
+    ],
+    [
+      15,
+      -10.8
+    ],
+    [
+      22.6,
+      -0.3
+    ],
+    [
+      20.5,
+      4.5
+    ],
+    [
+      20.5,
+      -5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1711100000015602"
+  ],
+  "description": "Mergelstenen basiliek (13e eeuw) met lichtbeuk en dakruiter, zijbeuken met pseudo-transepten, 14e-eeuws koor met driezijdige sluiting, sacristie en noordelijke aanbouw, en de vierkante westtoren met tentdak van Wielders (1927-1933); oorsprong op de as midden in het schip, +X langs de as naar het koor (oostnoordoost).",
+  "realWorld": {
+    "groundNapM": 35.8,
+    "modelZeroNapM": 35.55,
+    "naveRidgeNapM": 53.9,
+    "naveEavesNapM": 48.5,
+    "aisleEavesNapM": 41.65,
+    "westBayRidgeNapM": 50.3,
+    "pseudoTranseptRidgeNapM": 44.8,
+    "choirRidgeNapM": 49.55,
+    "choirEavesNapM": 44,
+    "sacristyRidgeNapM": 43.2,
+    "northAnnexRidgeNapM": 43,
+    "towerEavesNapM": 60.3,
+    "towerTopNapM": 71,
+    "ridgeTurretTopNapM": 57.6,
+    "lengthM": 43.1,
+    "widthM": 19.1
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Janskerk_(Nieuwstadt)",
+    "https://www.wikidata.org/wiki/Q2112395",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34954",
+    "https://www.openstreetmap.org/way/455152436",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Janskerk,_Nieuwstadt",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1711100000015602",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-janskerk-nieuwstadt-1-1000.stl",
+    "sint-janskerk-nieuwstadt-1-100.stl"
+  ]
+}
