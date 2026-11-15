@@ -1,0 +1,93 @@
+{
+  "name": "Synagoge Maastricht",
+  "file": "synagoge-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    176180.063,
+    318028.534
+  ],
+  "xAxis": [
+    0.99087,
+    0.13485
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      11.9,
+      -7
+    ],
+    [
+      11.9,
+      7
+    ],
+    [
+      4,
+      -12.3
+    ],
+    [
+      4,
+      12.3
+    ],
+    [
+      8.5,
+      -12.3
+    ],
+    [
+      8.5,
+      12.3
+    ],
+    [
+      0,
+      -8.5
+    ],
+    [
+      0,
+      8.5
+    ],
+    [
+      -7.98,
+      -4.67
+    ],
+    [
+      -7.98,
+      4.67
+    ],
+    [
+      -12,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000017533"
+  ],
+  "description": "Neoclassicistische synagoge van Mathijs Hermans (1840): gebedszaal onder zadeldak met halfronde apsis, halve kegel en ingangsportaal aan de westkant, voorhuis onder schilddak met segmentboog en rondboogvenster aan de Bogaardenstraat; oorsprong op de zaalas tegen de westgevel van het voorhuis op maaiveld, +X langs de as naar de straat (oost).",
+  "realWorld": {
+    "groundNapM": 47.47,
+    "hallRidgeNapM": 58.82,
+    "hallEavesNapM": 56.56,
+    "apseEavesNapM": 56.62,
+    "frontRidgeNapM": 59.22,
+    "frontEavesNapM": 56.45,
+    "archTopNapM": 58.92,
+    "lanternTopNapM": 59.42,
+    "lengthM": 22.1,
+    "frontWidthM": 22.94,
+    "hallWidthM": 15.32,
+    "apseRadiusM": 5.8
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Synagoge_(Maastricht)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/26930",
+    "https://www.openstreetmap.org/way/276240223",
+    "https://commons.wikimedia.org/wiki/Category:Synagoge_(Maastricht)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000017533",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "synagoge-maastricht-1-1000.stl",
+    "synagoge-maastricht-1-100.stl"
+  ]
+}
