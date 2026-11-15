@@ -1,0 +1,107 @@
+{
+  "name": "Kerk van Woltersum",
+  "file": "kerk-woltersum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    244619.5,
+    587966.705
+  ],
+  "xAxis": [
+    0.993068,
+    0.117537
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.3,
+      -6.3
+    ],
+    [
+      -2.5,
+      -6.3
+    ],
+    [
+      2,
+      -6.3
+    ],
+    [
+      6.5,
+      -6.3
+    ],
+    [
+      -7,
+      6.3
+    ],
+    [
+      -1.8,
+      6.3
+    ],
+    [
+      3,
+      6.3
+    ],
+    [
+      7,
+      6.3
+    ],
+    [
+      -10.2,
+      -3
+    ],
+    [
+      -10.4,
+      3
+    ],
+    [
+      10.2,
+      -3.5
+    ],
+    [
+      10.2,
+      3.5
+    ],
+    [
+      13.1,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0009100007679769"
+  ],
+  "description": "Zaalkerk onder een zadeldak met westelijk schild, vier rondboogvensters per langsgevel, twee schuine steunberen aan de noordkant en een aanbouwtje aan de zuidkant, met een half uitgebouwde oosttoren van 1838: vierkante romp met ingang, overgang met hoekschilden en wijzerplaat, achtkante klokkenverdieping met rondboognissen en een klokvormige achtkante spits; oorsprong in het midden van de zaal, X-as langs de nok naar het oosten (de toren staat naar +X).",
+  "realWorld": {
+    "groundNapM": 1.1,
+    "ridgeNapM": 15.33,
+    "eaveNapM": 8.6,
+    "roofSlopeDeg": 51,
+    "hipSlopeDeg": 54,
+    "naveM": [
+      18.6,
+      10.96
+    ],
+    "towerSquareM": 4.3,
+    "towerShaftTopNapM": 14,
+    "belfryTopNapM": 20,
+    "spireFootNapM": 20.6,
+    "spireTopNapM": 28.7,
+    "vaneTopNapM": 30.1,
+    "built": 1838
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Woltersum",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9798",
+    "https://reliwiki.nl/index.php/Woltersum,_Kerkpad_4_-_Hervormde_Kerk",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Woltersum)",
+    "https://www.openstreetmap.org/way/270329474",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0009100007679769",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-woltersum-1-1000.stl",
+    "kerk-woltersum-1-100.stl"
+  ]
+}
