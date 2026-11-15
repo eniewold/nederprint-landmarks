@@ -1,0 +1,92 @@
+{
+  "name": "Vennekerk Winschoten",
+  "file": "vennekerk-winschoten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    265116.26,
+    574428.99
+  ],
+  "xAxis": [
+    0.895712,
+    0.444635
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      25.35,
+      0
+    ],
+    [
+      23.15,
+      -6.8
+    ],
+    [
+      23.15,
+      6.8
+    ],
+    [
+      13.95,
+      6.9
+    ],
+    [
+      18.95,
+      -7.2
+    ],
+    [
+      -0.05,
+      -15
+    ],
+    [
+      -0.05,
+      15
+    ],
+    [
+      7.45,
+      -10.8
+    ],
+    [
+      -22.45,
+      -0.1
+    ],
+    [
+      -21.05,
+      21
+    ],
+    [
+      -32.75,
+      14.9
+    ],
+    [
+      -14.05,
+      -11.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1895100000002559"
+  ],
+  "description": "Oorsprong op de kruising van de nokken van schip en dwarsschip, x langs het schip naar de voorgevel aan de Venne (ONO); neogotische kerk uit 1901 met torenrisaliet en naaldspits, dwarsschip van 1924 en platte bijgebouwen Irene.",
+  "realWorld": {
+    "groundNapM": 2.6,
+    "naveRidgeNapM": 15.9,
+    "transeptRidgeNapM": 18.6,
+    "clockStageNapM": 18.5,
+    "belfryNapM": 23.6,
+    "towerPeakNapM": 31.9,
+    "naveWidthM": 12,
+    "transeptLengthM": 28.4
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Winschoten,_Venne_152_-_Vennekerk",
+    "https://www.wikidata.org/wiki/Q115182683",
+    "https://commons.wikimedia.org/wiki/Category:Vennekerk_Irene_(Winschoten)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1895100000002559",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "vennekerk-winschoten-1-1000.stl",
+    "vennekerk-winschoten-1-100.stl"
+  ]
+}
