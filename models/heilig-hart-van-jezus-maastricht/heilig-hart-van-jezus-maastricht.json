@@ -1,0 +1,116 @@
+{
+  "name": "Heilig Hart van Jezuskerk Oud-Caberg",
+  "file": "heilig-hart-van-jezus-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    174748.7,
+    319483.03
+  ],
+  "xAxis": [
+    -0.629386,
+    -0.777093
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -22.8,
+      -0.1
+    ],
+    [
+      -22.1,
+      -4
+    ],
+    [
+      -22.1,
+      3.8
+    ],
+    [
+      -10,
+      -5.9
+    ],
+    [
+      -3,
+      -9.5
+    ],
+    [
+      5,
+      -11.4
+    ],
+    [
+      13.7,
+      -11.4
+    ],
+    [
+      17.6,
+      -6
+    ],
+    [
+      17.6,
+      5
+    ],
+    [
+      13.5,
+      12
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      -12,
+      5.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000009660"
+  ],
+  "description": "Eenbeukige neogotische kerk uit 1876-1877 (J. Kayser) met toren van rond 1900 (W. Sprenger) en een breed oostdeel uit 1936-1937 (A.J.N. Boosten): toren met achtzijdige spits voor de voorgevel, lage voorbouw met lessenaarsdaken, schip met steunberen en dakkapelletjes, oostdeel met geknikt zadeldak, dwarsdak aan de noordwestkant en lage aanbouwen; oorsprong op de nok waar schip en oostdeel elkaar raken, X-as langs de nok van de toren naar de zuidwestgevel.",
+  "realWorld": {
+    "groundNapM": 64,
+    "towerM": [
+      5.32,
+      4.7
+    ],
+    "towerEaveNapM": 83,
+    "spireTopNapM": 91.3,
+    "frontLeanToEaveNapM": [
+      71.18,
+      71.32
+    ],
+    "naveWidthM": 9.76,
+    "naveEaveNapM": [
+      73.16,
+      73.4
+    ],
+    "naveRidgeNapM": 78.9,
+    "eastWidthM": 21.84,
+    "eastRidgeNapM": 80.57,
+    "eastRoofDeg": [
+      48,
+      34
+    ],
+    "eastAisleEaveNapM": [
+      70.02,
+      69.69
+    ],
+    "transeptRidgeNapM": 75.02,
+    "transeptRoofDeg": 60,
+    "lengthM": 38.8,
+    "built": "1876-1877, toren ca. 1900, oostdeel 1936-1937"
+  },
+  "sources": [
+    "https://archimon.nl/limburg/maastricht2.html",
+    "https://commons.wikimedia.org/wiki/Category:Heilig_Hart_van_Jezuskerk_(Maastricht)",
+    "https://www.openstreetmap.org/way/275792652",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000009660",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "heilig-hart-van-jezus-maastricht-1-1000.stl",
+    "heilig-hart-van-jezus-maastricht-1-100.stl"
+  ]
+}
