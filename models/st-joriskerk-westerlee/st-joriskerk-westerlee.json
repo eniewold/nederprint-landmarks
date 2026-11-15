@@ -1,0 +1,107 @@
+{
+  "name": "St. Joriskerk",
+  "file": "st-joriskerk-westerlee.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    261694,
+    573999
+  ],
+  "xAxis": [
+    0.96288,
+    0.269928
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.4,
+      -5.65
+    ],
+    [
+      -3,
+      -5.65
+    ],
+    [
+      2.9,
+      -5.65
+    ],
+    [
+      8.6,
+      -5.65
+    ],
+    [
+      -8.4,
+      6
+    ],
+    [
+      -3,
+      6
+    ],
+    [
+      2.9,
+      6
+    ],
+    [
+      8.6,
+      6
+    ],
+    [
+      12.3,
+      -2.5
+    ],
+    [
+      12.3,
+      2.5
+    ],
+    [
+      -15.3,
+      0.2
+    ],
+    [
+      -12.4,
+      -3.2
+    ],
+    [
+      -12.4,
+      3.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1895100000014333"
+  ],
+  "description": "Bakstenen zaalkerk uit 1776 met lisenen en vier rondboogvensters per langsgevel, zadeldak met wolfeinden, afgeschuinde noordwesthoek met oculus, en een westtoren met versnijding, ingangsportaal in de noordgevel, galmgaten, daklijst, tentdak met uitgezwenkte voet, lantaarn en spitsje; oorsprong ongeveer in het midden van het schip, X-as langs de nok naar het oosten (de toren staat naar -X, west).",
+  "realWorld": {
+    "groundNapM": 1.95,
+    "ridgeNapM": 14.45,
+    "eaveNapM": 8.37,
+    "gutterNapM": 8.6,
+    "hipStartNapM": 10.52,
+    "roofSlopeDeg": 50,
+    "naveM": [
+      22.9,
+      10.1
+    ],
+    "towerM": [
+      4.28,
+      4.28
+    ],
+    "towerCorniceNapM": 14.85,
+    "towerRoofTopNapM": 20.3,
+    "lanternTopNapM": 21.7,
+    "towerTopNapM": 24,
+    "built": 1776
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Westerlee",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Westerlee,_Groningen",
+    "https://www.openstreetmap.org/way/184612936",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1895100000014333",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "st-joriskerk-westerlee-1-1000.stl",
+    "st-joriskerk-westerlee-1-100.stl"
+  ]
+}
