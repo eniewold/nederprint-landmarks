@@ -1,0 +1,100 @@
+{
+  "name": "Koepelkerk Maastricht",
+  "file": "heilig-hart-van-jezuskerk-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177562.7,
+    317545.85
+  ],
+  "xAxis": [
+    0.94777,
+    0.31896
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      0,
+      26.6
+    ],
+    [
+      -9,
+      26.6
+    ],
+    [
+      10,
+      26.8
+    ],
+    [
+      -26.5,
+      0
+    ],
+    [
+      -26.4,
+      9
+    ],
+    [
+      -24,
+      -16
+    ],
+    [
+      -23.9,
+      -28
+    ],
+    [
+      -15,
+      -30.1
+    ],
+    [
+      -4,
+      -35.8
+    ],
+    [
+      19.4,
+      0
+    ],
+    [
+      17.9,
+      16
+    ],
+    [
+      14.6,
+      -21.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000026987"
+  ],
+  "description": "Heilig Hart van Jezuskerk (Koepelkerk): oorsprong in het hart van de koepel, x langs de gevels (18,6 graden linksom van RD-oost), y haaks erop; achthoekige trommel met bolkap, bovenband met pijlers en een krans van platte bouwvolumes naar AHN en BAG.",
+  "realWorld": {
+    "groundNapM": 47.8,
+    "drumApothemM": 17.1,
+    "drumTopNapM": 68,
+    "bandTopNapM": 71,
+    "domeSphereRadiusM": 18,
+    "domeTopNapM": 80.19999999999999,
+    "towerStumpsNapM": [
+      64.3,
+      64.4
+    ],
+    "choirTopNapM": 67.3,
+    "portalTopNapM": 55,
+    "interiorVaultHeightM": 29,
+    "interiorDomeDiameterM": 24
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Koepelkerk_(Maastricht)",
+    "https://www.wikidata.org/wiki/Q2426337",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/506644",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0 (pand 0935100000026987)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000026987",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0 (dsm_05m, dtm_05m)",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Koepelkerk_(Maastricht)"
+  ],
+  "printFiles": [
+    "heilig-hart-van-jezuskerk-maastricht-1-1000.stl",
+    "heilig-hart-van-jezuskerk-maastricht-1-100.stl"
+  ]
+}
