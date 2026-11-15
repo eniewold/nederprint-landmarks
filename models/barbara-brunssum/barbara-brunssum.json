@@ -1,0 +1,91 @@
+{
+  "name": "Sint-Barbarakerk Brunssum",
+  "file": "barbara-brunssum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    194651.319,
+    327557.618
+  ],
+  "xAxis": [
+    0.162459,
+    0.986715
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -24,
+      -5
+    ],
+    [
+      -24,
+      5
+    ],
+    [
+      -18,
+      9.3
+    ],
+    [
+      -6,
+      10.6
+    ],
+    [
+      4,
+      12.3
+    ],
+    [
+      13,
+      18.1
+    ],
+    [
+      18,
+      10
+    ],
+    [
+      27.5,
+      -4.7
+    ],
+    [
+      14.5,
+      -20.4
+    ],
+    [
+      -21,
+      -9.2
+    ],
+    [
+      6,
+      -23.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0899100000251193"
+  ],
+  "description": "Eenbeukige traditionalistische kerk van Kropholler (1920, verlengd 1951); oorsprong op de nok 23 m achter de voorgevel op NAP +93,85 m, x langs de nok naar het noorden (koor), y naar het westen; zadeldak met noordschild, twee lage dwarsvleugels met schilddaken, vlak koorblok, steunberen met getrapte koppen, kruis op de voorgevel.",
+  "realWorld": {
+    "groundNapM": 93.85,
+    "naveRidgeNapM": 107.7,
+    "naveGutterNapM": 99.35,
+    "crossTopNapM": 110.45,
+    "wingRidgeNapM": 102.85,
+    "choirBlockNapM": 102.35,
+    "lengthM": 40.1,
+    "naveWidthM": 16.7,
+    "transeptWidthM": 36.8
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Brunssum,_Schildstraat_44_-_Barbara",
+    "https://nl.wikipedia.org/wiki/Sint-Barbarakerk_(Treebeek)",
+    "https://archimon.nl/limburg/brunssum.html",
+    "https://www.openstreetmap.org/way/277467011",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0899100000251193",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "barbara-brunssum-1-1000.stl",
+    "barbara-brunssum-1-100.stl"
+  ]
+}
