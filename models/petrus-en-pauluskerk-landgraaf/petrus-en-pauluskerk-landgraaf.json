@@ -1,0 +1,111 @@
+{
+  "name": "Sint-Petrus en Pauluskerk Schaesberg Landgraaf",
+  "file": "petrus-en-pauluskerk-landgraaf.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    199174.873,
+    322992.586
+  ],
+  "xAxis": [
+    0.977231,
+    0.212178
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -27,
+      0
+    ],
+    [
+      -27,
+      -3.5
+    ],
+    [
+      -22.5,
+      5
+    ],
+    [
+      -22.5,
+      -5
+    ],
+    [
+      -10,
+      6.7
+    ],
+    [
+      -3,
+      6.7
+    ],
+    [
+      -10,
+      -6.7
+    ],
+    [
+      -3,
+      -6.7
+    ],
+    [
+      11,
+      17.1
+    ],
+    [
+      25.6,
+      0
+    ],
+    [
+      14.23,
+      -27.33
+    ],
+    [
+      20.32,
+      -19.65
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0882100000026825"
+  ],
+  "description": "Rooms-katholieke Sint-Petrus en Pauluskerk in Schaesberg (Landgraaf): eenbeukig classicistisch schip (1663-1666) met dakkapellen en steunberen, bakstenen westtoren (1698) onder een geknikte spits met vierkante voet en achtkante naald, veelhoekige hoekkapellen, dwarsschip met driezijdig gesloten armen en koor met driezijdige sluiting (1914, Jan Stuyt) met achtkante dakruiter, lage aanbouwen en sacristie, ingangsportalen en de kapel uit 1958; oorsprong op de as van het schip bij de westgevel van de hoekkapellen, X-as langs de nok van toren naar koor.",
+  "realWorld": {
+    "groundNapM": 148.3,
+    "streetEastNapM": 149,
+    "towerM": [
+      7.4,
+      8.46
+    ],
+    "towerEaveNapM": 170.5,
+    "spireKinkNapM": 174,
+    "spireTopNapM": 187.6,
+    "naveWidthM": 11.86,
+    "naveEaveNapM": 158.85,
+    "naveRidgeNapM": 167.75,
+    "transeptM": [
+      11.9,
+      27.8
+    ],
+    "transeptEaveNapM": 160.2,
+    "transeptRidgeNapM": 167.8,
+    "choirWidthM": 11.5,
+    "choirEaveNapM": 160.1,
+    "crossingTurretTopNapM": 177.2,
+    "sacristyRidgeNapM": 158.1,
+    "chapel1958RidgeNapM": 155.5,
+    "lengthM": 51,
+    "built": "schip 1663-1666, toren 1698, dwarsschip en koor 1914 (Jan Stuyt), kapel 1958"
+  },
+  "sources": [
+    "https://archimon.nl/limburg/schaesbergpetrus.html",
+    "https://religiana.com/node/16726",
+    "https://commons.wikimedia.org/wiki/Category:Petrus_en_Pauluskerk_(Schaesberg)",
+    "https://www.openstreetmap.org/way/283486484",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0882100000026825",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "petrus-en-pauluskerk-landgraaf-1-1000.stl",
+    "petrus-en-pauluskerk-landgraaf-1-100.stl"
+  ]
+}
