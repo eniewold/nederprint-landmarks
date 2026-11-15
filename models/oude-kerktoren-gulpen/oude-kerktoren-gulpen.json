@@ -1,0 +1,92 @@
+{
+  "name": "Oude Kerktoren Gulpen",
+  "file": "oude-kerktoren-gulpen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    190480.04,
+    314244.02
+  ],
+  "xAxis": [
+    0.8508,
+    0.5255
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -7.2,
+      -17.4
+    ],
+    [
+      -3.2,
+      -17.4
+    ],
+    [
+      0.8,
+      -17.4
+    ],
+    [
+      4.3,
+      -14.1
+    ],
+    [
+      4.3,
+      -8.1
+    ],
+    [
+      4.7,
+      -2.1
+    ],
+    [
+      4.7,
+      1.9
+    ],
+    [
+      -10.1,
+      -14.1
+    ],
+    [
+      -10.1,
+      -8.1
+    ],
+    [
+      -10.1,
+      0.9
+    ],
+    [
+      0.3,
+      5
+    ],
+    [
+      -1.9,
+      6.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1729100001039932"
+  ],
+  "description": "Romaanse toren met tentdak, pastorie van 1732 tegen twee zijden, lessenaarsaanbouw en schuine steunbeer; oorsprong in het hart van de toren, X-as langs de oostgevel naar het noordoosten.",
+  "realWorld": {
+    "groundNapM": 105.3,
+    "towerEaveNapM": 122,
+    "towerApexNapM": 126.7,
+    "towerPlanM": [
+      8,
+      8.4
+    ],
+    "pastorieRidgeNapM": 117.85,
+    "cemeteryNorthNapM": 108.5
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerktoren_van_Gulpen",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18826",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1729100001039932",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Kerktoren_van_Gulpen"
+  ],
+  "printFiles": [
+    "oude-kerktoren-gulpen-1-1000.stl",
+    "oude-kerktoren-gulpen-1-100.stl"
+  ]
+}
