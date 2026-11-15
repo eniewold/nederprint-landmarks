@@ -1,0 +1,97 @@
+{
+  "name": "Sint-Lambertuskerk Mheer",
+  "file": "sint-lambertuskerk-mheer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    183529.64,
+    310139.07
+  ],
+  "xAxis": [
+    0.94832,
+    0.3173
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      2,
+      -6.4
+    ],
+    [
+      7,
+      -6.4
+    ],
+    [
+      12,
+      -6.4
+    ],
+    [
+      -3.5,
+      -10.1
+    ],
+    [
+      -10,
+      -9.7
+    ],
+    [
+      7,
+      6.4
+    ],
+    [
+      12,
+      6.4
+    ],
+    [
+      -3.5,
+      10.1
+    ],
+    [
+      -10,
+      9.7
+    ],
+    [
+      -14.5,
+      -7.5
+    ],
+    [
+      -16.2,
+      0
+    ],
+    [
+      -14.5,
+      7.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0936100000004383"
+  ],
+  "description": "Neogotische kruiskerk van Cuypers (1876-1881) met oosttoren, ingesnoerde naaldspits en traptorentje, driezijdig westkoor tussen lage zijkapellen en dakruiter op de kruising; oorsprong op de as bij de oostmuur van het transept, +X langs de as naar de toren (oostnoordoost).",
+  "realWorld": {
+    "groundNapM": 165.5,
+    "modelZeroNapM": 165.1,
+    "ridgeNapM": 180.3,
+    "naveEavesNapM": 173.36,
+    "transeptEavesNapM": 174.6,
+    "choirEavesNapM": 174.02,
+    "chapelEavesNapM": 170.1,
+    "towerEavesNapM": 191,
+    "spireTopNapM": 211.3,
+    "stairTurretTopNapM": 184.5,
+    "ridgeTurretTopNapM": 185.9,
+    "lengthM": 34.1,
+    "widthTranseptM": 18.6
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Lambertuskerk_(Mheer)",
+    "https://www.openstreetmap.org/way/274554120",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Lambertuskerk,_Mheer",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0936100000004383",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-lambertuskerk-mheer-1-1000.stl",
+    "sint-lambertuskerk-mheer-1-100.stl"
+  ]
+}
