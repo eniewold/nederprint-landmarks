@@ -1,0 +1,109 @@
+{
+  "name": "Kerk van Klein Wetsinge",
+  "file": "kerk-klein-wetsinge.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    231169.068,
+    590984.695
+  ],
+  "xAxis": [
+    0.994393,
+    0.105743
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8,
+      -5.3
+    ],
+    [
+      -4,
+      -5.3
+    ],
+    [
+      0,
+      -5.3
+    ],
+    [
+      4,
+      -5.3
+    ],
+    [
+      8,
+      -5.3
+    ],
+    [
+      -8,
+      5.3
+    ],
+    [
+      -4,
+      5.3
+    ],
+    [
+      0,
+      5.3
+    ],
+    [
+      4,
+      5.3
+    ],
+    [
+      8,
+      5.3
+    ],
+    [
+      -10.6,
+      -2.5
+    ],
+    [
+      -10.6,
+      2.5
+    ],
+    [
+      10.9,
+      -2.5
+    ],
+    [
+      10.9,
+      2.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0053100000001837"
+  ],
+  "description": "Neoclassicistische zaalkerk van zes traveeën met lisenen en rondboogvensters onder een zadeldak met westelijk schild en bakgoot, een uitkijkpunt in het zuidelijke dakvlak, en een oostelijke voorgevel met middenrisaliet, ingangspartij en hoofdgestel waarop een houten uurwerkkamer met wijzerplaten, borstwering, achtkante klokkenkamer en ingesnoerde achtkante spits staan; oorsprong in het midden van het pand, X-as langs de nok naar het oosten (de voorgevel en de toren staan naar +X).",
+  "realWorld": {
+    "groundNapM": 0.8,
+    "ridgeNapM": 11.2,
+    "eaveNapM": 6.36,
+    "gutterNapM": 6.5,
+    "roofSlopeDeg": 47,
+    "hipSlopeDeg": 51,
+    "naveM": [
+      19.51,
+      8.95
+    ],
+    "corniceNapM": 10.55,
+    "clockStageTopNapM": 12.6,
+    "belfryTopNapM": 15,
+    "spireTopNapM": 20.4,
+    "finialTopNapM": 21.4,
+    "built": 1840,
+    "architect": "P.M. Kruizinga"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Kerk_van_Klein_Wetsinge",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Wetsinge)",
+    "https://www.openstreetmap.org/way/51880955",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0053100000001837",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerk-klein-wetsinge-1-1000.stl",
+    "kerk-klein-wetsinge-1-100.stl"
+  ]
+}
