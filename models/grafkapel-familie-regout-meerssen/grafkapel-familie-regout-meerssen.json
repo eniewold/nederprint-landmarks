@@ -1,0 +1,97 @@
+{
+  "name": "Grafkapel familie Regout Meerssen",
+  "file": "grafkapel-familie-regout-meerssen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    180920.26,
+    321635.48
+  ],
+  "xAxis": [
+    0.9603,
+    0.279
+  ],
+  "groundOffsetMetres": 0.1,
+  "groundSamplePoints": [
+    [
+      -5,
+      0
+    ],
+    [
+      -5,
+      -2
+    ],
+    [
+      -5,
+      2
+    ],
+    [
+      -5,
+      -7
+    ],
+    [
+      -4.9,
+      -12
+    ],
+    [
+      -3.2,
+      -19
+    ],
+    [
+      0.5,
+      -24.9
+    ],
+    [
+      4.6,
+      -8
+    ],
+    [
+      4.4,
+      -18
+    ],
+    [
+      -2,
+      4
+    ],
+    [
+      1.5,
+      4
+    ],
+    [
+      5.2,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0938100000007188"
+  ],
+  "description": "Neogotische grafkapel (1869) met driezijdige sluiting en schermgevel naar de Markt; oorsprong op de nok midden in de kapel, x langs de nok naar het oosten, met het dak van de grafkelder als terras ten zuiden.",
+  "realWorld": {
+    "groundNapM": 60.6,
+    "eaveNapM": 66.15,
+    "ridgeNapM": 68.25,
+    "gableApexNapM": 69.1,
+    "crenelPierTopNapM": 68.35,
+    "cryptDeckNapM": [
+      61.7,
+      62.2
+    ],
+    "chapelWidthM": 6.5,
+    "chapelLengthM": 8.6,
+    "cryptLengthM": 22.7,
+    "built": 1869,
+    "rijksmonument": 507229
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/507229",
+    "https://commons.wikimedia.org/wiki/Category:Mausoleum_Regout_family",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0938100000007188",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "grafkapel-familie-regout-meerssen-1-1000.stl",
+    "grafkapel-familie-regout-meerssen-1-100.stl"
+  ]
+}
