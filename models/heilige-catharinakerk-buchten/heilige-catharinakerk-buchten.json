@@ -1,0 +1,103 @@
+{
+  "name": "Heilige Catharinakerk Buchten",
+  "file": "heilige-catharinakerk-buchten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    184552.047,
+    339564.622
+  ],
+  "xAxis": [
+    0.996779,
+    -0.080199
+  ],
+  "groundOffsetMetres": -0.4,
+  "groundSamplePoints": [
+    [
+      -14,
+      -8.42
+    ],
+    [
+      -3,
+      -8.42
+    ],
+    [
+      5,
+      -8.42
+    ],
+    [
+      13,
+      -8.42
+    ],
+    [
+      -8.6,
+      -12.42
+    ],
+    [
+      -12,
+      12.48
+    ],
+    [
+      -2,
+      12.48
+    ],
+    [
+      8,
+      12.48
+    ],
+    [
+      16.7,
+      19.48
+    ],
+    [
+      -23,
+      3.98
+    ],
+    [
+      -18.6,
+      -6.72
+    ],
+    [
+      26.3,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1883100000033747"
+  ],
+  "description": "Mergelstenen zaalkerk (F.P.J. Peutz, 1961–1963) tegen de middeleeuwse toren; oorsprong op de nok boven het midden van het schip op NAP +33,1 m, x langs de nok van de toren (west) naar het halfronde koor (oost), y naar het noorden; toren met ingesnoerde naaldspits, doopkapel en Sint-Jozefkapel met absis, noordelijke zijbeuk met lessenaarsdak, sacristie met plat dak en schoorsteen, portaal met rond dak.",
+  "realWorld": {
+    "groundNapM": 33.1,
+    "naveRidgeNapM": 48.95,
+    "naveGutterNapM": 43.66,
+    "aisleRoofNapM": [
+      40.3,
+      42.55
+    ],
+    "sacristyRoofNapM": 37.65,
+    "chapelRidgeNapM": [
+      40.7,
+      40.6
+    ],
+    "porchCrownNapM": 40.5,
+    "towerCorniceNapM": 56.05,
+    "spirePeakNapM": 70,
+    "lengthM": 47.9,
+    "naveWidthM": 15.44
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Buchten,_Kerkvonderen_7_-_Catharina",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0031.php",
+    "https://commons.wikimedia.org/wiki/Category:Catharinakerk_(Buchten)",
+    "https://www.openstreetmap.org/way/285108197",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1883100000033747",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "heilige-catharinakerk-buchten-1-1000.stl",
+    "heilige-catharinakerk-buchten-1-100.stl"
+  ]
+}
