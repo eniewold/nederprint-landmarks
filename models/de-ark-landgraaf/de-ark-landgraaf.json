@@ -1,0 +1,97 @@
+{
+  "name": "De Ark Landgraaf",
+  "file": "de-ark-landgraaf.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    199403.56,
+    323556.56
+  ],
+  "xAxis": [
+    0.919042,
+    0.39416
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -6.04,
+      -13.55
+    ],
+    [
+      -0.04,
+      -13.55
+    ],
+    [
+      5.96,
+      -13.55
+    ],
+    [
+      -8.34,
+      -8.75
+    ],
+    [
+      -14.54,
+      -0.75
+    ],
+    [
+      -14.54,
+      10.25
+    ],
+    [
+      -11.73,
+      13.65
+    ],
+    [
+      -2.83,
+      15.55
+    ],
+    [
+      8.37,
+      -8.75
+    ],
+    [
+      8.37,
+      0.25
+    ],
+    [
+      8.37,
+      9.25
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0882100000011045"
+  ],
+  "description": "Protestantse kerk De Ark in Schaesberg (Peter Sigmond, 1967): lage bakstenen doos met platte daken en een hoger achterblok, boven de kerkzaal drie steile leien kappen met elk een uitkragende glazen kop aan de straat en kilgoten die in het midden tot bijna de nok oplopen; oorsprong midden in de kerkzaal, X-as langs de voorgevel aan Op de Heugden, voorzijde naar -Y.",
+  "realWorld": {
+    "groundNapM": 158.2,
+    "ridgeNapM": 168.1,
+    "valleyApexNapM": 167.85,
+    "flatRoofNapM": 161.8,
+    "rearBlockNapM": 163.1,
+    "hallM": [
+      15.07,
+      25.55
+    ],
+    "roofSpacingM": 4.75,
+    "roofFlankDeg": 74,
+    "cantileverM": 1.4,
+    "built": "1967 (architect Peter Sigmond)"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/De_Ark_(Landgraaf)",
+    "https://www.reliwiki.nl/index.php/Schaesberg,_Op_de_Heugden_23_-_De_Ark",
+    "https://www.wikidata.org/wiki/Q13571154",
+    "https://commons.wikimedia.org/wiki/File:Het_protestantse_kerkgebouw_De_Ark.jpg",
+    "https://commons.wikimedia.org/wiki/File:De_Ark_exterieur.jpg",
+    "https://www.openstreetmap.org/way/284534439",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0882100000011045",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "de-ark-landgraaf-1-1000.stl",
+    "de-ark-landgraaf-1-100.stl"
+  ]
+}
