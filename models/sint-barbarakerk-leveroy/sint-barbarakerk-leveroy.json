@@ -1,0 +1,107 @@
+{
+  "name": "Sint-Barbarakerk Leveroy",
+  "file": "sint-barbarakerk-leveroy.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187029.347,
+    362383.369
+  ],
+  "xAxis": [
+    0.991783,
+    0.12793
+  ],
+  "groundOffsetMetres": -0.55,
+  "groundSamplePoints": [
+    [
+      -19.4,
+      0
+    ],
+    [
+      -19.4,
+      -4.5
+    ],
+    [
+      -16,
+      7.6
+    ],
+    [
+      -8,
+      12.6
+    ],
+    [
+      0,
+      12.6
+    ],
+    [
+      5.9,
+      20.6
+    ],
+    [
+      12.8,
+      8
+    ],
+    [
+      15.6,
+      -0.06
+    ],
+    [
+      10.1,
+      -9
+    ],
+    [
+      0,
+      -12.6
+    ],
+    [
+      -10,
+      -14.2
+    ],
+    [
+      -14.3,
+      -10
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0946100000201163"
+  ],
+  "description": "Rooms-katholieke Sint-Barbarakerk in Leveroy (Nederweert): bakstenen kruiskerk van Jos Wielders (1949, op de fundamenten van zijn kerk uit 1923-1925) met gelijke nokken voor schip, dwarsschip en koor, noordbeuk onder een doorgeschoten dakvlak, lage gang en hoekaanbouw aan de zuidkant, halfronde apsis onder een halve kegel, sacristie met zadeldak, en een vierkante toren met ingang onder een tentdak met overstek en een ingesnoerde achtkante naaldspits met dakkapelletjes; oorsprong in het midden van de viering, X-as langs de nok van west naar oost.",
+  "realWorld": {
+    "groundNapM": 30.2,
+    "ridgeNapM": 44.65,
+    "eaveNapM": 38.2,
+    "naveWidthM": 13.56,
+    "transeptM": [
+      13.3,
+      20.5
+    ],
+    "lengthM": 32.8,
+    "aisleEaveNapM": 34.4,
+    "apseRadiusM": 5.29,
+    "apseEaveNapM": 37.3,
+    "sacristyRidgeNapM": 37.45,
+    "towerM": [
+      6.9,
+      6.9
+    ],
+    "towerCorniceNapM": 52,
+    "needleBaseNapM": 54.3,
+    "spireTopNapM": 60.6,
+    "built": "1923-1925 (Jos Wielders), opgeblazen 1944, herbouwd en in gebruik 1949 (Jos Wielders)"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Barbarakerk_(Leveroy)",
+    "https://commons.wikimedia.org/wiki/Category:Barbarakerk_(Leveroy)",
+    "https://www.openstreetmap.org/way/278435740",
+    "https://www.wikidata.org/wiki/Q24258348",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0946100000201163",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-barbarakerk-leveroy-1-1000.stl",
+    "sint-barbarakerk-leveroy-1-100.stl"
+  ]
+}
