@@ -1,0 +1,97 @@
+{
+  "name": "Mariakapel Beek",
+  "file": "mariakapel-beek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    183104.11,
+    326277.23
+  ],
+  "xAxis": [
+    0.901077,
+    -0.433659
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -10.9,
+      0
+    ],
+    [
+      -4.99,
+      4.9
+    ],
+    [
+      -4.99,
+      -4.9
+    ],
+    [
+      -1.42,
+      4.9
+    ],
+    [
+      -1.42,
+      -4.9
+    ],
+    [
+      2.15,
+      4.9
+    ],
+    [
+      2.15,
+      -4.9
+    ],
+    [
+      5.71,
+      4.9
+    ],
+    [
+      5.71,
+      -4.9
+    ],
+    [
+      9.6,
+      3.2
+    ],
+    [
+      9.6,
+      -3.2
+    ],
+    [
+      14.2,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0888100000003045"
+  ],
+  "description": "Neogotische kapel (L. Lemmens, 1861-1862) in Geverik: zaal met steunberen en driezijdige koorsluiting onder een leien dak, lage sacristie en westtoren met achtkante spits; oorsprong op de as van de zaal, X-as naar het koor (oostzuidoost), z boven NAP +100,69.",
+  "realWorld": {
+    "groundNapM": 100.69,
+    "naveEavesNapM": 109.2,
+    "naveRidgeNapM": 114.16,
+    "roofPitchDeg": 50.9,
+    "naveWidthM": 8.05,
+    "lengthWithTowerM": 23.54,
+    "towerWidthM": 4.02,
+    "towerCorniceNapM": 115.94,
+    "spireBaseNapM": 117.54,
+    "spireTopNapM": 123.59,
+    "sacristyRidgeNapM": 106.24
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8770",
+    "https://reliwiki.nl/index.php/Geverik,_Kapelstraat_14_-_Mariakapel",
+    "https://commons.wikimedia.org/wiki/Category:Mariakapel_(Geverik)",
+    "https://www.openstreetmap.org/way/278302929",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0888100000003045",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "mariakapel-beek-1-1000.stl",
+    "mariakapel-beek-1-100.stl"
+  ]
+}
