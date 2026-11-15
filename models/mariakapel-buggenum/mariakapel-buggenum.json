@@ -1,0 +1,90 @@
+{
+  "name": "Mariakapel Buggenum",
+  "file": "mariakapel-buggenum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    196229.12,
+    360765.24
+  ],
+  "xAxis": [
+    0.916363,
+    -0.400349
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      1.4,
+      3.6
+    ],
+    [
+      1.4,
+      -3.6
+    ],
+    [
+      -1.4,
+      3.6
+    ],
+    [
+      -1.4,
+      -3.6
+    ],
+    [
+      -2.2,
+      3.6
+    ],
+    [
+      -2.2,
+      -3.6
+    ],
+    [
+      3.9,
+      1.2
+    ],
+    [
+      3.9,
+      -1.2
+    ],
+    [
+      -5.7,
+      0
+    ],
+    [
+      -4.4,
+      2.6
+    ],
+    [
+      -4.4,
+      -2.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1640100000035558"
+  ],
+  "description": "Mariakapel uit 1899: bakstenen zaal met steunberen onder een leien zadeldak, topgevels met afdeklaag en pinakel, driezijdige apsis met schilddak; oorsprong midden in de zaal, X-as langs de nok naar de voorgevel (oost-zuidoost), z boven NAP +23,68.",
+  "realWorld": {
+    "groundNapM": 23.68,
+    "eavesNapM": 28.07,
+    "ridgeNapM": 32.09,
+    "roofPitchDeg": 55.6,
+    "apseRoofPitchDeg": 58.8,
+    "lengthM": 7.95,
+    "widthM": 5.5,
+    "pinnacleTopNapM": 33.54,
+    "built": 1899
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/520282",
+    "https://reliwiki.nl/index.php/Buggenum,_Bergstraat_28_-_Mariakapel",
+    "https://commons.wikimedia.org/wiki/Category:Mariakapel_(Buggenum)",
+    "https://www.openstreetmap.org/way/289588998",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1640100000035558",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "mariakapel-buggenum-1-1000.stl",
+    "mariakapel-buggenum-1-100.stl"
+  ]
+}
