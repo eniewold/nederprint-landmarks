@@ -1,0 +1,99 @@
+{
+  "name": "Sint-Bavokerk Nuth",
+  "file": "sint-bavokerk-nuth.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    189973.3,
+    325582.09
+  ],
+  "xAxis": [
+    0.99166,
+    0.12888
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -34.9,
+      0
+    ],
+    [
+      -26,
+      -10.2
+    ],
+    [
+      -16,
+      -10.2
+    ],
+    [
+      -6,
+      -13.9
+    ],
+    [
+      3,
+      -13.9
+    ],
+    [
+      15,
+      -12.7
+    ],
+    [
+      -26,
+      10.2
+    ],
+    [
+      -16,
+      10.2
+    ],
+    [
+      -6,
+      13.9
+    ],
+    [
+      3,
+      13.9
+    ],
+    [
+      15,
+      12.7
+    ],
+    [
+      26.2,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0951100000003208"
+  ],
+  "description": "Westtoren en schip van 1763 met de uitbreiding van Ramakers (1923): lage zijbeuken, transept met vierkante vieringtoren onder een achtzijdig tentdak, lager koor met halfronde apsis en kooromgang; oorsprong midden in de vieringtoren, +X langs de as naar de apsis (oostnoordoost).",
+  "realWorld": {
+    "groundNapM": 86.3,
+    "modelZeroNapM": 86,
+    "naveRidgeNapM": 105,
+    "naveEavesNapM": 97.4,
+    "transeptRidgeNapM": 105.1,
+    "crossingEavesNapM": 107.2,
+    "crossingTopNapM": 114.4,
+    "choirRidgeNapM": 102.2,
+    "choirEavesNapM": 95.8,
+    "aisleEavesNapM": 89.4,
+    "towerCorniceNapM": 110.3,
+    "spireTopNapM": 122,
+    "lengthM": 60.5,
+    "widthTransseptM": 26.2
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Bavokerk_(Nuth)",
+    "https://www.openstreetmap.org/way/277864438",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Bavokerk_(Nuth)",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0951100000003208",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-bavokerk-nuth-1-1000.stl",
+    "sint-bavokerk-nuth-1-100.stl"
+  ]
+}
