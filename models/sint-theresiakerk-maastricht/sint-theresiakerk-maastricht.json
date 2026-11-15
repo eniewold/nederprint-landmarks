@@ -1,0 +1,95 @@
+{
+  "name": "Sint-Theresiakerk Maastricht",
+  "file": "sint-theresiakerk-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    175343.31,
+    317002.14
+  ],
+  "xAxis": [
+    0.50302,
+    0.86427
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      2,
+      -21.6
+    ],
+    [
+      14,
+      -21.6
+    ],
+    [
+      26,
+      -21.6
+    ],
+    [
+      -4.7,
+      -21.7
+    ],
+    [
+      -11.6,
+      -21.7
+    ],
+    [
+      -22.2,
+      0
+    ],
+    [
+      -19,
+      -8.5
+    ],
+    [
+      16,
+      14.4
+    ],
+    [
+      -4.9,
+      20.4
+    ],
+    [
+      41.1,
+      4
+    ],
+    [
+      41.1,
+      -4
+    ],
+    [
+      -39.5,
+      19.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000013807"
+  ],
+  "description": "Driebeukige kerk van Kunrader steen (Van Groenendael, 1934) met tweetorenfront en narthex, transept, halfronde apsis, zware toren met tentdak naast het koor, souterrain-arcade aan de zuidkant, aanbouw en pastorie; oorsprong op de transeptnok op het lage zuidmaaiveld, +X langs de kerkas naar het front (noordoost).",
+  "realWorld": {
+    "groundNapM": 61.65,
+    "plazaNapM": 65.05,
+    "naveRidgeNapM": 90.15,
+    "naveEavesNapM": 80.55,
+    "aisleEavesNapM": 71.25,
+    "frontTowerTopNapM": 97.15,
+    "towerCornicheNapM": 106.85,
+    "towerTopNapM": 125.15,
+    "lengthM": 56.1,
+    "widthTranseptM": 34.5
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Theresiakerk_(Maastricht)",
+    "https://www.wikidata.org/wiki/Q16761552",
+    "https://www.openstreetmap.org/way/666536385",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Theresiakerk_(Maastricht)",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000013807",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-theresiakerk-maastricht-1-1000.stl",
+    "sint-theresiakerk-maastricht-1-100.stl"
+  ]
+}
