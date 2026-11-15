@@ -1,0 +1,91 @@
+{
+  "name": "Sint-Servaaskapel Nunhem",
+  "file": "sint-servaaskapel-nunhem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    195470.33,
+    362491.93
+  ],
+  "xAxis": [
+    0.23514,
+    0.97196
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -4,
+      -3.8
+    ],
+    [
+      -1.25,
+      -4
+    ],
+    [
+      1.5,
+      -3.8
+    ],
+    [
+      3.2,
+      -3.8
+    ],
+    [
+      5.3,
+      -2.6
+    ],
+    [
+      7.9,
+      0
+    ],
+    [
+      5.3,
+      2.6
+    ],
+    [
+      2.2,
+      5.6
+    ],
+    [
+      -2,
+      3.8
+    ],
+    [
+      -4,
+      3.8
+    ],
+    [
+      -6,
+      -2
+    ],
+    [
+      -6,
+      2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1640100000033396"
+  ],
+  "description": "Neogotische bedevaartskapel (1891) met driezijdig koor, dakruiter, ingangstopgevel, sacristie en putoverkapping; oorsprong midden in het schip, x langs de nok naar het koor (noordnoordoost), dakvlakken als planvergelijkingen.",
+  "realWorld": {
+    "groundNapM": 28.1,
+    "eaveNapM": 32.25,
+    "ridgeNapM": 36.4,
+    "spireTipNapM": 42.1,
+    "entranceGableNapM": 35,
+    "footprintM2": 59.7
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Servaaskapel_(Nunhem)",
+    "https://www.wikidata.org/wiki/Q26233868",
+    "https://www.openstreetmap.org/way/289591601",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1640100000033396",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Servaaskapel_(Nunhem)"
+  ],
+  "printFiles": [
+    "sint-servaaskapel-nunhem-1-1000.stl",
+    "sint-servaaskapel-nunhem-1-100.stl"
+  ]
+}
