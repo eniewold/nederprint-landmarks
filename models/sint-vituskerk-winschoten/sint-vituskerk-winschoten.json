@@ -1,0 +1,92 @@
+{
+  "name": "Sint-Vituskerk Winschoten",
+  "file": "sint-vituskerk-winschoten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    265287,
+    574449
+  ],
+  "xAxis": [
+    0.57215,
+    0.82015
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -14,
+      -5.4
+    ],
+    [
+      -6,
+      -5.4
+    ],
+    [
+      2,
+      -5.4
+    ],
+    [
+      8,
+      -5.4
+    ],
+    [
+      12.5,
+      -5.4
+    ],
+    [
+      -8,
+      8.6
+    ],
+    [
+      -3,
+      8.6
+    ],
+    [
+      7,
+      9.6
+    ],
+    [
+      -17.1,
+      0
+    ],
+    [
+      -17.1,
+      3
+    ],
+    [
+      16.9,
+      1.6
+    ],
+    [
+      12,
+      5.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1895100000008458"
+  ],
+  "description": "Neogotische pseudobasiliek van Alfred Tepe (1880): steil zadeldak met driezijdige koorsluiting, lessenaarsdaken over de zijbeuken, westtoren met achtzijdige leien spits, achtzijdige traptoren, sacristie met schilddak en platte aanbouw; x van toren naar koor, z = NAP - 2,70 m.",
+  "realWorld": {
+    "groundNapM": 2.7,
+    "naveRidgeNapM": 16.75,
+    "naveEaveNapM": 11.99,
+    "aisleEaveNapM": 9.55,
+    "aisleTopNapM": 11.5,
+    "towerCorniceNapM": 21,
+    "spireTopNapM": 37.5,
+    "stairTurretTopNapM": 16.95,
+    "sacristyTopNapM": 9.56
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Vituskerk_(Winschoten)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1895100000008458",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Vituskerk_(Winschoten)"
+  ],
+  "printFiles": [
+    "sint-vituskerk-winschoten-1-1000.stl",
+    "sint-vituskerk-winschoten-1-100.stl"
+  ]
+}
