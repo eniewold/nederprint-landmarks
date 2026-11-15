@@ -1,0 +1,106 @@
+{
+  "name": "Sint-Pancratiuskerk Heerlen",
+  "file": "sint-pancratiuskerk-heerlen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    196726,
+    322164
+  ],
+  "xAxis": [
+    0.92784,
+    0.37299
+  ],
+  "groundOffsetMetres": 0.2,
+  "groundSamplePoints": [
+    [
+      -33.5,
+      0
+    ],
+    [
+      -29,
+      -5.9
+    ],
+    [
+      -15,
+      -10.4
+    ],
+    [
+      -6.8,
+      -10.8
+    ],
+    [
+      0.3,
+      -14.6
+    ],
+    [
+      10,
+      -23.9
+    ],
+    [
+      23.8,
+      -12
+    ],
+    [
+      28.6,
+      0.35
+    ],
+    [
+      15,
+      11
+    ],
+    [
+      0.3,
+      16.7
+    ],
+    [
+      -15,
+      11.1
+    ],
+    [
+      -29,
+      6.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0917100000050176"
+  ],
+  "description": "Driebeukige kruisbasiliek: romaans schip met zijbeuken, westtoren (grotendeels 14e eeuw) met traptoren en ingesnoerde spits, neoromaans transept, vieringtoren met tentdak en koor met halfronde apsis van Jos Cuypers (1901-1903), lage aanbouwen langs het koor; oorsprong op RD 196726/322164 in de viering, X-as op 21,9 graden.",
+  "realWorld": {
+    "groundNapM": 114.4,
+    "naveRidgeNapM": 133.2,
+    "naveEaveNapM": 127.6,
+    "naveRoofSlopeDeg": 47.2,
+    "aisleEaveNapM": [
+      120.4,
+      120.5
+    ],
+    "transeptRidgeNapM": 133.2,
+    "choirRidgeNapM": 133.2,
+    "apseTopNapM": 129.4,
+    "crossingTowerEaveNapM": 136.8,
+    "crossingTowerTopNapM": 145.5,
+    "towerM": [
+      9.4,
+      10.6
+    ],
+    "towerEaveNapM": 140.5,
+    "spireTopNapM": 160.8,
+    "built": "schip late 12e eeuw, toren grotendeels 14e eeuw, transept, vieringtoren en koor 1901-1903, aanbouw 1961"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Pancratiuskerk_(Heerlen)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/21228",
+    "https://commons.wikimedia.org/wiki/Category:Pancratiuskerk,_Heerlen",
+    "https://www.openstreetmap.org/way/280327460",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0917100000050176",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-pancratiuskerk-heerlen-1-1000.stl",
+    "sint-pancratiuskerk-heerlen-1-100.stl"
+  ]
+}
