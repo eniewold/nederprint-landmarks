@@ -1,0 +1,103 @@
+{
+  "name": "Johannes Evangelistkerk Hoensbroek",
+  "file": "johannes-evangelistkerk-hoensbroek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    192797,
+    325957
+  ],
+  "xAxis": [
+    0.64279,
+    0.76604
+  ],
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      -21.4,
+      0.65
+    ],
+    [
+      -19,
+      -8.4
+    ],
+    [
+      -19,
+      9.7
+    ],
+    [
+      -14,
+      -10.9
+    ],
+    [
+      -7.4,
+      -12.1
+    ],
+    [
+      6,
+      -10.9
+    ],
+    [
+      16,
+      -12.4
+    ],
+    [
+      23,
+      0.65
+    ],
+    [
+      16,
+      13.4
+    ],
+    [
+      6,
+      12.2
+    ],
+    [
+      -7.4,
+      13.4
+    ],
+    [
+      -14,
+      12.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0917100000008154"
+  ],
+  "description": "Neogotische basiliek van Caspar Franssen (1904-1906): driebeukig schip van vier traveeën met steunberen, vijfzijdig gesloten koor, dakruiter op de nok, westgevel met diepe steunberen en open portaal, lage aanbouwen met schilddak langs het koor en een achtkant traptorentje; oorsprong op RD 192797/325957, X-as op 50 graden.",
+  "realWorld": {
+    "groundNapM": 83,
+    "naveRidgeNapM": 107,
+    "naveEaveNapM": 99.55,
+    "naveRoofSlopeDeg": 55.4,
+    "aisleEaveNapM": 91.45,
+    "aisleRoofTopNapM": 94.6,
+    "ridgeTurretTopNapM": 119.3,
+    "stairTurretWallNapM": 102,
+    "stairTurretTopNapM": 106,
+    "annexRidgeNapM": 91.2,
+    "porchNapM": [
+      86.4,
+      88.6
+    ],
+    "lengthM": 43,
+    "widthM": 21.5,
+    "built": "1904-1906, restauratie 1991"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Johannes_Evangelistkerk_(Hoensbroek)",
+    "https://www.wikidata.org/wiki/Q18986549",
+    "https://commons.wikimedia.org/wiki/Category:Johannes_Evangelistkerk_(Hoensbroek)",
+    "https://www.openstreetmap.org/way/279295584",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0917100000008154",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "johannes-evangelistkerk-hoensbroek-1-1000.stl",
+    "johannes-evangelistkerk-hoensbroek-1-100.stl"
+  ]
+}
