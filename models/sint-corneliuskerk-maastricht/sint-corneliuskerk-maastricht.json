@@ -1,0 +1,95 @@
+{
+  "name": "Sint-Corneliuskerk Maastricht",
+  "file": "sint-corneliuskerk-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    176232.59,
+    320875.09
+  ],
+  "xAxis": [
+    0.92718,
+    0.37461
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -24.2,
+      1.2
+    ],
+    [
+      -24.2,
+      -1.5
+    ],
+    [
+      -19.6,
+      -4.1
+    ],
+    [
+      -14.4,
+      6
+    ],
+    [
+      -10.1,
+      6
+    ],
+    [
+      -14.8,
+      -6
+    ],
+    [
+      -9,
+      -8.3
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      0,
+      -11
+    ],
+    [
+      7,
+      12.1
+    ],
+    [
+      7,
+      -12.1
+    ],
+    [
+      15.6,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000017768"
+  ],
+  "description": "Sint-Corneliuskerk in Borgharen (Kayser, 1887-1888): westtoren met achtzijdige naaldspits en lucarnes, schip van drie traveeën, dwarsschip met driezijdige armen, trapgevel boven de kruising, driezijdig koor en platte sacristie; oorsprong in de kruising op maaiveld, +X langs de as naar het koor (oostnoordoost).",
+  "realWorld": {
+    "groundNapM": 45.45,
+    "naveRidgeNapM": 61.45,
+    "naveEavesNapM": 54.91,
+    "transeptRidgeNapM": 61.45,
+    "choirRidgeNapM": 59.65,
+    "stepGableTopNapM": 62.25,
+    "towerEavesNapM": 69.95,
+    "spireTopNapM": 84.05,
+    "sacristyRoofNapM": 49.15,
+    "lengthM": 38.1,
+    "widthM": 22.6
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Corneliuskerk_(Borgharen)",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Corneliuskerk_(Borgharen)",
+    "https://www.openstreetmap.org/way/276323479",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000017768",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-corneliuskerk-maastricht-1-1000.stl",
+    "sint-corneliuskerk-maastricht-1-100.stl"
+  ]
+}
