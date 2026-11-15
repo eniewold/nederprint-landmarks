@@ -1,0 +1,87 @@
+{
+  "name": "Pater Karel Kapel Munstergeleen",
+  "file": "pater-karel-kapel-munstergeleen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187994.5,
+    331918.5
+  ],
+  "xAxis": [
+    0.17708,
+    0.9842
+  ],
+  "groundOffsetMetres": -0.55,
+  "groundSamplePoints": [
+    [
+      -11,
+      -0.5
+    ],
+    [
+      -11,
+      1.5
+    ],
+    [
+      -11,
+      4
+    ],
+    [
+      -11,
+      -5
+    ],
+    [
+      -7,
+      -7
+    ],
+    [
+      -3,
+      6.2
+    ],
+    [
+      4,
+      6.2
+    ],
+    [
+      12,
+      3.8
+    ],
+    [
+      20,
+      10.3
+    ],
+    [
+      29.4,
+      5.5
+    ],
+    [
+      27.9,
+      -1.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1883100000051685"
+  ],
+  "description": "Kapel in de vakwerkschuur van de watermolenhoeve (kapel sinds 1954) met molen- en woonvleugel; oorsprong in de kapelschuur, x langs de nok noordwaarts, zadeldaken met wolfseinden als vlakken.",
+  "realWorld": {
+    "groundNapM": 50.9,
+    "chapelRidgeNapM": 58.3,
+    "crossRidgeNapM": 58.3,
+    "wingRidgeNapM": 57.5,
+    "eastGableHipEaveNapM": 56.6,
+    "footprintM2": 352
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Pater_Karelkapel",
+    "https://www.openstreetmap.org/way/274639079",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1883100000051685",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16044",
+    "https://commons.wikimedia.org/wiki/Category:Molen_van_Carolus_Houben"
+  ],
+  "printFiles": [
+    "pater-karel-kapel-munstergeleen-1-1000.stl",
+    "pater-karel-kapel-munstergeleen-1-100.stl"
+  ]
+}
