@@ -1,0 +1,90 @@
+{
+  "name": "Leenderkapel Landgraaf",
+  "file": "leenderkapel-landgraaf.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198215.95,
+    323031.39
+  ],
+  "xAxis": [
+    0.967709,
+    0.252069
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -2.4,
+      -3.3
+    ],
+    [
+      -0.8,
+      -3.3
+    ],
+    [
+      0.9,
+      -3.3
+    ],
+    [
+      -2.4,
+      3.3
+    ],
+    [
+      -0.8,
+      3.3
+    ],
+    [
+      0.9,
+      3.3
+    ],
+    [
+      -3.9,
+      -1.6
+    ],
+    [
+      -3.9,
+      1.6
+    ],
+    [
+      3.9,
+      0
+    ],
+    [
+      3,
+      -2.5
+    ],
+    [
+      3,
+      2.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0882100000010475"
+  ],
+  "description": "Kapel uit de eerste helft van de 17e eeuw (BAG 1644) op de Leenderberg: zaal van Kunradersteen en mergel met een driezijdige sluiting onder drie schilden, steil leien zadeldak, bakstenen westtopgevel met hardstenen afdeklaag, deuromlijsting en gedenksteen, oculi in de gevels; oorsprong midden in de zaal, X-as langs de nok naar de sluiting (oost-noordoost), z boven NAP +139,62.",
+  "realWorld": {
+    "groundNapM": 139.62,
+    "eavesNapM": 143.95,
+    "ridgeNapM": 147.85,
+    "roofPitchDeg": 56.3,
+    "hipPitchDeg": 63,
+    "lengthM": 6.4,
+    "widthM": 5.2,
+    "built": "eerste helft 17e eeuw (BAG 1644), gerestaureerd 1998"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Leenderkapel",
+    "https://www.wikidata.org/wiki/Q5436182",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/23836",
+    "https://commons.wikimedia.org/wiki/Category:Leenderkapel_(Schaesberg)",
+    "https://www.openstreetmap.org/way/284534441",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0882100000010475",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "leenderkapel-landgraaf-1-1000.stl",
+    "leenderkapel-landgraaf-1-100.stl"
+  ]
+}
