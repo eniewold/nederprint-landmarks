@@ -1,0 +1,104 @@
+{
+  "name": "Centrumkerk Winsum",
+  "file": "centrumkerk-winsum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    230153.977,
+    594363.803
+  ],
+  "xAxis": [
+    0.994613,
+    0.103661
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -19.75,
+      -3.37
+    ],
+    [
+      -19.75,
+      3.13
+    ],
+    [
+      -19.75,
+      -9.37
+    ],
+    [
+      -14.35,
+      -13.57
+    ],
+    [
+      -6.35,
+      -13.57
+    ],
+    [
+      0.65,
+      -9.57
+    ],
+    [
+      8.65,
+      -6.57
+    ],
+    [
+      13.55,
+      -4.37
+    ],
+    [
+      14.05,
+      0.03
+    ],
+    [
+      13.55,
+      4.63
+    ],
+    [
+      7.65,
+      6.53
+    ],
+    [
+      0,
+      9.53
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0053100000005569"
+  ],
+  "description": "Kerk zonder toren uit 1870-1871 (G. Schotanus), in 2013-2014 verlengd en energieneutraal verbouwd: zadeldak van 38,5° met schilden, dwarsschip met afgeplat schilddak en afgeschuinde hoeken, risaliet met afgeknotte topgevel aan het plein, platte aanbouw aan de zuidwestkant; staat op de rand van de wierde, model op het lage maaiveld (NAP +1,8); oorsprong op de kruising, X-as oost langs de nok.",
+  "realWorld": {
+    "groundNapM": 1.8,
+    "plazaNapM": 3.9,
+    "eaveNapM": 11.17,
+    "ridgeNapM": 15.7,
+    "roofPitchDeg": 38.5,
+    "transeptTopNapM": 13.9,
+    "risalitTopNapM": 14.55,
+    "annexRoofNapM": 8.3,
+    "hallM": [
+      31.55,
+      11.4
+    ],
+    "transeptM": [
+      8.1,
+      17.38
+    ],
+    "built": 1871,
+    "rebuilt": 2014,
+    "architect": "G. Schotanus; verbouwing Zilt Architecten"
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Winsum,_Hoofdstraat_Winsum_36_-_Centrumkerk",
+    "https://pgwh.nl/wp-content/uploads/2025/05/20250320-Korte-achtergrond-info-Centrumkerk-Winsum-energieneutraal.pdf",
+    "https://commons.wikimedia.org/wiki/File:Winsum_-_Centrumkerk.jpg",
+    "https://www.openstreetmap.org/way/270976568",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0053100000005569",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "centrumkerk-winsum-1-1000.stl",
+    "centrumkerk-winsum-1-100.stl"
+  ]
+}
