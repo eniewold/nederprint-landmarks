@@ -1,0 +1,94 @@
+{
+  "name": "Sint-Petrus' Bandenkerk Heer",
+  "file": "sint-petrus-banden-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    178932.46,
+    316794.54
+  ],
+  "xAxis": [
+    0.98271,
+    -0.18515
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      26.8,
+      -7.2
+    ],
+    [
+      26.8,
+      0
+    ],
+    [
+      26.8,
+      7.4
+    ],
+    [
+      12.5,
+      11.5
+    ],
+    [
+      2.5,
+      11.5
+    ],
+    [
+      -19.5,
+      11.4
+    ],
+    [
+      -26.8,
+      0
+    ],
+    [
+      -23.5,
+      -13
+    ],
+    [
+      -17.5,
+      -17.2
+    ],
+    [
+      -7,
+      -15.6
+    ],
+    [
+      4.5,
+      -11.2
+    ],
+    [
+      15.5,
+      -11.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000037888"
+  ],
+  "description": "Neoromaanse kruisbasiliek (Caspar Franssen, 1903-1905) met dubbeltorenfront, traptoren, doopkapel, transept, apsis met twee kleine apsiden en sacristie; oorsprong midden op de as op maaiveld, +X langs de nok naar het torenfront (oost).",
+  "realWorld": {
+    "groundNapM": 57.3,
+    "ridgeNapM": 78.2,
+    "eavesNapM": 73,
+    "aisleEavesNapM": 64.8,
+    "towerCorniceNapM": 89.3,
+    "towerSpireTopNapM": 99.3,
+    "apseRoofTopNapM": 74.2,
+    "lengthM": 52,
+    "widthM": 31.3
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Petrus'_Bandenkerk_(Maastricht)",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Petrus'_Bandenkerk_(Heer,_Maastricht)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/506637",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000037888",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-petrus-banden-maastricht-1-1000.stl",
+    "sint-petrus-banden-maastricht-1-100.stl"
+  ]
+}
