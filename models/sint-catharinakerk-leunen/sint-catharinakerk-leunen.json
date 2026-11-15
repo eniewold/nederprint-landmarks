@@ -1,0 +1,118 @@
+{
+  "name": "Sint-Catharinakerk Leunen",
+  "file": "sint-catharinakerk-leunen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    196089.946,
+    391366.499
+  ],
+  "xAxis": [
+    0.99936,
+    0.035772
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -19.5,
+      0
+    ],
+    [
+      -18.8,
+      3.5
+    ],
+    [
+      -16,
+      5.4
+    ],
+    [
+      -10,
+      5.9
+    ],
+    [
+      -2,
+      5.9
+    ],
+    [
+      9,
+      9.3
+    ],
+    [
+      17,
+      3.2
+    ],
+    [
+      22,
+      -2.5
+    ],
+    [
+      16,
+      -11.2
+    ],
+    [
+      0,
+      -32.5
+    ],
+    [
+      -10.7,
+      -18
+    ],
+    [
+      9.7,
+      -20
+    ],
+    [
+      -17.5,
+      -4.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0984100000409561"
+  ],
+  "description": "Rooms-katholieke Sint-Catharinakerk in Leunen: laatgotisch koor (1433) met driezijdige sluiting en steunberen, neogotisch eenbeukig schip (1889) met steunberen en dakkapellen, westtoren (1907) met hoeksteunberen, galmgaten en achtkante leien spits met dakkapellen, achtkante traptoren, aanbouwen uit 1935 en de zijvleugel van 1965-1966 onder betonnen vouwschalen; oorsprong op de as van het schip, X-as langs de nok van toren naar koor.",
+  "realWorld": {
+    "groundNapM": 25.2,
+    "terraceWestNapM": 25.7,
+    "towerM": [
+      5.2,
+      5
+    ],
+    "towerEaveNapM": 48.5,
+    "spireTopNapM": 66,
+    "naveM": [
+      22.4,
+      10.1
+    ],
+    "naveEaveNapM": 34.3,
+    "naveRidgeNapM": 41.6,
+    "choirWidthM": 7.4,
+    "choirEaveNapM": 35,
+    "choirRidgeNapM": 40.4,
+    "stairTurretTopNapM": 39.3,
+    "sacristyRidgeNapM": 32,
+    "wingM": [
+      18.8,
+      26.75
+    ],
+    "wingFoldRidgeNapM": 34,
+    "wingFoldValleyNapM": 33.15,
+    "wingFoldPitchM": 2.8,
+    "lengthM": 40.6,
+    "built": "koor 1433 (restauratie 1904, C. Franssen), schip 1889 en toren 1907 (E. Corbey), sacristie en kapellen 1935, zijvleugel 1965-1966 (A. Swinkels)"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Catharinakerk_(Leunen)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/37219",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Catharinakerk_(Leunen)",
+    "https://www.openstreetmap.org/way/268213325",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0984100000409561",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-catharinakerk-leunen-1-1000.stl",
+    "sint-catharinakerk-leunen-1-100.stl"
+  ]
+}
