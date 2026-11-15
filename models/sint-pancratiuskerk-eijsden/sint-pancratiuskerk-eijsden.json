@@ -1,0 +1,91 @@
+{
+  "name": "Sint-Pancratiuskerk Mesch",
+  "file": "sint-pancratiuskerk-eijsden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    179312.431,
+    308218.057
+  ],
+  "xAxis": [
+    0.880477,
+    0.474088
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8,
+      4.5
+    ],
+    [
+      -2,
+      4.5
+    ],
+    [
+      4,
+      4.5
+    ],
+    [
+      10,
+      4.5
+    ],
+    [
+      -6,
+      -4.5
+    ],
+    [
+      -1,
+      -4.5
+    ],
+    [
+      2.5,
+      -4.5
+    ],
+    [
+      -15.4,
+      0
+    ],
+    [
+      -15.4,
+      2.8
+    ],
+    [
+      6,
+      -8.3
+    ],
+    [
+      18.8,
+      -0.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0905100000011274"
+  ],
+  "description": "Romaans schip met gotisch koor onder één leien dak, neoromaanse westtoren met piramidedak, traptorentje, sacristie en aanbouw; oorsprong in de nok van het schip, x-as langs de nok naar het koor.",
+  "realWorld": {
+    "groundNapM": 67.7,
+    "naveEavesNapM": 74.86,
+    "naveRidgeNapM": 79.5,
+    "towerEavesNapM": 87.9,
+    "towerPeakNapM": 94.7,
+    "turretPeakNapM": 74.5,
+    "sacristyRidgeNapM": 75.57,
+    "annexRoofNapM": 70.6,
+    "naveWidthM": 7.6,
+    "lengthM": 32.8
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15509",
+    "https://nl.wikipedia.org/wiki/Sint-Pancratiuskerk_(Mesch)",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Pancratiuskerk_(Mesch)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0905100000011274",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-pancratiuskerk-eijsden-1-1000.stl",
+    "sint-pancratiuskerk-eijsden-1-100.stl"
+  ]
+}
