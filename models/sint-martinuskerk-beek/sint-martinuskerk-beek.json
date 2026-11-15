@@ -1,0 +1,89 @@
+{
+  "name": "Sint-Martinuskerk Beek",
+  "file": "sint-martinuskerk-beek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    183843.81,
+    327737.86
+  ],
+  "xAxis": [
+    0.974644,
+    0.22376
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -20,
+      -10.5
+    ],
+    [
+      -10,
+      -10.5
+    ],
+    [
+      -20,
+      10.5
+    ],
+    [
+      -10,
+      10.5
+    ],
+    [
+      -46.3,
+      -2
+    ],
+    [
+      -36,
+      -13
+    ],
+    [
+      -30,
+      13
+    ],
+    [
+      -32,
+      -18.1
+    ],
+    [
+      -40.4,
+      16
+    ],
+    [
+      -46.3,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0888100000012615"
+  ],
+  "description": "Neoromaanse kruisbasiliek; oorsprong in het hart van de viering op NAP +78,9 m, x langs de nok naar het koor (oost-noordoost), y naar het noorden; toren in de noordwesthoek met tentdak, westtransept, oosttransept met vieringsdakruiter, apsis met twee zijapsissen.",
+  "realWorld": {
+    "groundNapM": 78.9,
+    "naveRidgeNapM": 98.2,
+    "naveGutterNapM": 93.5,
+    "transeptRidgeNapM": 97.1,
+    "westTranseptRidgeNapM": 93.45,
+    "towerEavesNapM": 114.8,
+    "towerPeakNapM": 122.17,
+    "roofTurretPeakNapM": 111.4,
+    "apseGutterNapM": 89.84,
+    "lengthM": 61,
+    "transeptWidthM": 30.6
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Martinuskerk_(Beek,_Nederlands_Limburg)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8752",
+    "https://commons.wikimedia.org/wiki/Category:Martinuskerk_(Beek,_Limburg)",
+    "https://www.openstreetmap.org/way/275339051",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0888100000012615",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-martinuskerk-beek-1-1000.stl",
+    "sint-martinuskerk-beek-1-100.stl"
+  ]
+}
