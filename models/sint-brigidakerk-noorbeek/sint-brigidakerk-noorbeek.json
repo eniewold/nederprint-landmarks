@@ -1,0 +1,98 @@
+{
+  "name": "Sint-Brigidakerk Noorbeek",
+  "file": "sint-brigidakerk-noorbeek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    184766,
+    308827
+  ],
+  "xAxis": [
+    0.85896,
+    0.51204
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -17.2,
+      -4
+    ],
+    [
+      -17.2,
+      2
+    ],
+    [
+      -13,
+      6
+    ],
+    [
+      -12,
+      -7.9
+    ],
+    [
+      -4,
+      -7.9
+    ],
+    [
+      4,
+      -7.9
+    ],
+    [
+      11,
+      -7
+    ],
+    [
+      -4,
+      10.8
+    ],
+    [
+      3,
+      10.8
+    ],
+    [
+      9,
+      13.7
+    ],
+    [
+      14.2,
+      8
+    ],
+    [
+      14.8,
+      1.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0936100000008003"
+  ],
+  "description": "Romaans-gotische driebeukige kerk op de kerkheuvel met westtoren en geknikte spits, basilicaal schip met lichtbeuk, driezijdig koor en bakstenen sacristieën; oorsprong in het schip, +X langs de as van de toren naar het koor (oostnoordoost).",
+  "realWorld": {
+    "groundNapM": 144,
+    "modelZeroNapM": 143.7,
+    "naveRidgeNapM": 158.65,
+    "naveEavesNapM": 153.1,
+    "choirRidgeNapM": 158.25,
+    "choirEavesNapM": 152.82,
+    "southAisleEavesNapM": 150.1,
+    "northAisleEavesNapM": 149.45,
+    "towerEavesNapM": 163.4,
+    "spireKinkNapM": 167.4,
+    "spireTopNapM": 180.9,
+    "sacristyRidgeNapM": 149.8,
+    "lengthM": 31.1,
+    "widthM": 16.5
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Brigidakerk_(Noorbeek)",
+    "https://www.openstreetmap.org/way/274553534",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Brigidakerk_(Noorbeek)",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0936100000008003",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-brigidakerk-noorbeek-1-1000.stl",
+    "sint-brigidakerk-noorbeek-1-100.stl"
+  ]
+}
