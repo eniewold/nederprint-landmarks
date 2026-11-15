@@ -1,0 +1,91 @@
+{
+  "name": "Kerkhofkapel Cadier en Keer",
+  "file": "kerkhofkapel-cadier-en-keer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    180891.99,
+    316575.15
+  ],
+  "xAxis": [
+    0.807733,
+    -0.589549
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -2.45,
+      3.25
+    ],
+    [
+      -2.45,
+      -3.25
+    ],
+    [
+      0,
+      3.25
+    ],
+    [
+      0,
+      -3.25
+    ],
+    [
+      2.45,
+      3.25
+    ],
+    [
+      2.45,
+      -3.25
+    ],
+    [
+      -4.95,
+      -1.5
+    ],
+    [
+      -4.95,
+      0
+    ],
+    [
+      -4.95,
+      1.5
+    ],
+    [
+      5,
+      -1.6
+    ],
+    [
+      5,
+      1.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0936100000005988"
+  ],
+  "description": "Bid- en grafkapel van rond 1892: bakstenen zaal op een grafkelder onder een leien zadeldak, mergel hoekblokken en daklijst, deuromlijsting en klokkengevel op de voorgevel; oorsprong midden in de zaal, X-as langs de nok naar de voorgevel (zuidoost), z boven NAP +105,10 (maaiveld achter de kapel, voorgevel NAP +108,45).",
+  "realWorld": {
+    "groundRearNapM": 105.1,
+    "groundFrontNapM": 108.45,
+    "eavesNapM": 112.01,
+    "ridgeNapM": 113.72,
+    "roofPitchDeg": 35.4,
+    "lengthM": 8.17,
+    "widthM": 4.81,
+    "bellGableTopNapM": 114.75,
+    "built": 1892
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/491726",
+    "https://nl.wikipedia.org/wiki/Kerkhofkapel_(Cadier_en_Keer)",
+    "https://commons.wikimedia.org/wiki/Category:Kerkhofkapel,_Cadier_en_Keer",
+    "https://www.wikidata.org/wiki/Q17456655",
+    "https://www.openstreetmap.org/way/277126416",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0936100000005988",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerkhofkapel-cadier-en-keer-1-1000.stl",
+    "kerkhofkapel-cadier-en-keer-1-100.stl"
+  ]
+}
