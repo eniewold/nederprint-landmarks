@@ -1,0 +1,106 @@
+{
+  "name": "Sint-Andrieskapel Maastricht",
+  "file": "sint-andrieskapel-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    176185.503,
+    318314.435
+  ],
+  "xAxis": [
+    0.995805,
+    -0.091502
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -5.3,
+      5.4
+    ],
+    [
+      1.7,
+      5.4
+    ],
+    [
+      8.9,
+      5.4
+    ],
+    [
+      -9.6,
+      -5.4
+    ],
+    [
+      1.7,
+      -5.4
+    ],
+    [
+      5.3,
+      -5.4
+    ],
+    [
+      8.9,
+      -5.4
+    ],
+    [
+      -12.8,
+      -2.5
+    ],
+    [
+      -12.8,
+      2.5
+    ],
+    [
+      14.4,
+      0
+    ],
+    [
+      12.9,
+      3.9
+    ],
+    [
+      12.9,
+      -3.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000017559"
+  ],
+  "description": "Eenbeukige laatgotische kloosterkapel (ca. 1435, gewijd 1471) met driezijdig gesloten koor, getrapte steunberen met topgeveltjes, overhoekse steunbeer op de noordwesthoek, leien zadeldak met schild over het koor, westelijke topgevel met opstaande gevelrand, schouderstukken en spitsboogvensters boven een bakstenen onderzone met de entree, en blinde nissen voor de vensters; oorsprong midden tussen de langsgevels, X-as langs de nok naar het koor. De kloostervleugel tegen de zuidgevel is een eigen pand en staat er niet in.",
+  "realWorld": {
+    "groundNapM": 46.4,
+    "lengthM": 25.25,
+    "widthM": 9.23,
+    "eaveNapM": 56.8,
+    "ridgeNapM": 64.2,
+    "roofSlopeDeg": 58,
+    "apseRoofSlopeDeg": [
+      64,
+      68
+    ],
+    "gableCopingAboveRoofM": 0.45,
+    "westZoneTopNapM": 54.6,
+    "buttressStepsNapM": [
+      50.6,
+      53.3,
+      56
+    ],
+    "bayM": 3.5,
+    "built": "ca. 1435, gewijd 1471; gerestaureerd 1982-1985 en 2018"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Andrieskapel_(Maastricht)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/26645",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Andrieskapel_(Maastricht)",
+    "https://www.openstreetmap.org/way/276240217",
+    "https://www.wikidata.org/wiki/Q16918005",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000017559",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-andrieskapel-maastricht-1-1000.stl",
+    "sint-andrieskapel-maastricht-1-100.stl"
+  ]
+}
