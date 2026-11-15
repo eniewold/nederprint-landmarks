@@ -1,0 +1,101 @@
+{
+  "name": "Vrije Evangelische Gemeente Winschoten",
+  "file": "vrije-evangelische-gemeente-winschoten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    265278.48,
+    574004.357
+  ],
+  "xAxis": [
+    0.91389,
+    -0.40589
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -8.8,
+      7.2
+    ],
+    [
+      -2.8,
+      7.2
+    ],
+    [
+      3.2,
+      7.2
+    ],
+    [
+      9.2,
+      7.2
+    ],
+    [
+      -0.8,
+      -4.8
+    ],
+    [
+      3.7,
+      -4.8
+    ],
+    [
+      8.7,
+      -7.12
+    ],
+    [
+      -12.8,
+      -1.1
+    ],
+    [
+      -12.8,
+      4.4
+    ],
+    [
+      12.57,
+      -4.1
+    ],
+    [
+      12.57,
+      3.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1895100000003777"
+  ],
+  "description": "Zaalkerk uit 1876: zaal onder zadeldak met ingezwenkte, getrapte voorgevel met hoekpijlers, pilasters, kroonlijst en portaal naar de straat, lisenen en rondboogvensters langs de noordgevel, lagere aanbouw onder lessenaarsdak aan de oostkant; oorsprong in de zaal bij de aanbouw, X-as langs de noordgevel van de voorgevel naar achteren (voorgevel aan -X).",
+  "realWorld": {
+    "groundNapM": 2.45,
+    "groundFrontNapM": 2.85,
+    "ridgeNapM": 12.3,
+    "eaveNorthNapM": 8.51,
+    "eaveSouthNapM": 8.29,
+    "roofPitchDeg": 36,
+    "gableTopNapM": 12.5,
+    "piersTopNapM": 10.6,
+    "annexRoofNapM": [
+      7.37,
+      6.73
+    ],
+    "hallM": [
+      17.93,
+      10.6
+    ],
+    "annexM": [
+      6.31,
+      12.92
+    ],
+    "built": 1876
+  },
+  "sources": [
+    "https://www.openstreetmap.org/way/194936126",
+    "https://reliwiki.nl/index.php/Winschoten,_Liefkensdwarsstraat_8_-_Vrije_Evangelische_Gemeente",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1895100000003777",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "vrije-evangelische-gemeente-winschoten-1-1000.stl",
+    "vrije-evangelische-gemeente-winschoten-1-100.stl"
+  ]
+}
