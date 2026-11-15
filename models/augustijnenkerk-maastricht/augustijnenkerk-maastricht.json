@@ -1,0 +1,104 @@
+{
+  "name": "Augustijnenkerk Maastricht",
+  "file": "augustijnenkerk-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    176565.12,
+    317926.81
+  ],
+  "xAxis": [
+    0.993572,
+    0.113203
+  ],
+  "groundOffsetMetres": -0.15,
+  "groundSamplePoints": [
+    [
+      -14,
+      -8.9
+    ],
+    [
+      -2,
+      -8.9
+    ],
+    [
+      10,
+      -8.9
+    ],
+    [
+      16,
+      -8.9
+    ],
+    [
+      19,
+      -5
+    ],
+    [
+      19,
+      5
+    ],
+    [
+      14,
+      9.5
+    ],
+    [
+      4,
+      9.5
+    ],
+    [
+      -8,
+      9.5
+    ],
+    [
+      -23.9,
+      -5.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000021472"
+  ],
+  "description": "Zaalkerk van vijf traveeën in vroege Luikse barok (1609-1661) met barokke oostgevel aan de Kesselskade (pilasterorden, attiek, voluten en fronton), leien zadeldak met wolfseind, dakkapellen en dakruiter, rechthoekig koor van rond 1920, dwarse noordvleugel, westaanbouw en lage bouwdelen met plat dak in hetzelfde pand; oorsprong onder de nok van het schip, X-as langs de nok van het koor naar de voorgevel.",
+  "realWorld": {
+    "groundNapM": 47.3,
+    "groundWestNapM": 49,
+    "naveM": [
+      36.65,
+      16.35
+    ],
+    "naveEaveNapM": [
+      62.79,
+      62.19
+    ],
+    "naveRidgeNapM": 74.8,
+    "naveRoofSlopeDeg": [
+      57.5,
+      55.4
+    ],
+    "facadeAtticNapM": 65.9,
+    "facadeApexNapM": 75.3,
+    "turretTopNapM": 81.7,
+    "bayM": 6.24,
+    "choirRidgeNapM": 69.5,
+    "choirEaveNapM": 61.75,
+    "wingRidgeNapM": 64.85,
+    "annexTopNapM": 61.75,
+    "lowRoofNapM": 53.1,
+    "chimneyTopNapM": 70.7,
+    "built": "1609-1661, koor ca. 1920"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Augustijnenkerk_(Maastricht)",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/27175",
+    "https://commons.wikimedia.org/wiki/Category:Augustijnenkerk_(Maastricht)",
+    "https://www.openstreetmap.org/way/275826845",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000021472",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "augustijnenkerk-maastricht-1-1000.stl",
+    "augustijnenkerk-maastricht-1-100.stl"
+  ]
+}
