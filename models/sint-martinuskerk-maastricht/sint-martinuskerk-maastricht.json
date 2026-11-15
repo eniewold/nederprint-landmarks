@@ -1,0 +1,93 @@
+{
+  "name": "Sint-Martinuskerk Maastricht",
+  "file": "sint-martinuskerk-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    176897.3,
+    317914.27
+  ],
+  "xAxis": [
+    0.99051,
+    -0.13744
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      7,
+      11.4
+    ],
+    [
+      19,
+      11.4
+    ],
+    [
+      7,
+      -11.4
+    ],
+    [
+      19,
+      -11.4
+    ],
+    [
+      31.7,
+      5.5
+    ],
+    [
+      31.7,
+      -5.5
+    ],
+    [
+      3.6,
+      16.2
+    ],
+    [
+      0,
+      -21.4
+    ],
+    [
+      -22.2,
+      0
+    ],
+    [
+      -14,
+      -11
+    ],
+    [
+      -12,
+      20.2
+    ],
+    [
+      -30,
+      9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000022541"
+  ],
+  "description": "Neogotische kruisbasiliek van Cuypers (1857-1858) in Wyck met toren en naaldspits in de oostgevel, zijbeuken met luchtbogen en driezijdig gesloten koor; oorsprong in de viering op maaiveld, +X langs de as naar de toren (oost).",
+  "realWorld": {
+    "groundNapM": 47.75,
+    "naveRidgeNapM": 72.05,
+    "naveEavesNapM": 66.75,
+    "aisleEavesNapM": 58.35,
+    "towerGalleryNapM": 74.4,
+    "belfryTopNapM": 85.4,
+    "spireTopNapM": 112.75,
+    "lengthM": 52.4,
+    "widthTranseptM": 29.3
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sint-Martinuskerk_(Maastricht)",
+    "https://www.wikidata.org/wiki/Q2301723",
+    "https://www.openstreetmap.org/way/276399387",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Martinuskerk_(Maastricht)",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-martinuskerk-maastricht-1-1000.stl",
+    "sint-martinuskerk-maastricht-1-100.stl"
+  ]
+}
