@@ -1,0 +1,92 @@
+{
+  "name": "Johannes de Doperkerk Maastricht",
+  "file": "johannes-de-doperkerk-maastricht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177396.39,
+    319574.96
+  ],
+  "xAxis": [
+    0.98541,
+    0.17021
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -11,
+      10.8
+    ],
+    [
+      -3,
+      10.8
+    ],
+    [
+      3,
+      10.8
+    ],
+    [
+      -11,
+      -10.9
+    ],
+    [
+      -3,
+      -10.9
+    ],
+    [
+      3,
+      -10.9
+    ],
+    [
+      -19,
+      0
+    ],
+    [
+      -14.8,
+      7.9
+    ],
+    [
+      21.1,
+      0
+    ],
+    [
+      9,
+      10.8
+    ],
+    [
+      9,
+      -10.9
+    ],
+    [
+      17.1,
+      -9.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0935100000103191"
+  ],
+  "description": "Neogotische kruisbasiliek in Limmel (Weber 1864, vergroot door Taurel 1913) met westtoren en ingesnoerde spits; oorsprong midden schip op maaiveld, +X langs de as naar het koor (oost).",
+  "realWorld": {
+    "groundNapM": 46.2,
+    "naveRidgeNapM": 62,
+    "choirRidgeNapM": 60.9,
+    "transeptRidgeNapM": 56.9,
+    "aisleEavesNapM": 51.4,
+    "towerCorniceNapM": 68.2,
+    "spireTopNapM": 76.6,
+    "lengthM": 38.5,
+    "widthM": 20.1
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Johannes_de_Doperkerk_(Limmel)",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Jan-de-Doperkerk_(Limmel,_Maastricht)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0935100000103191",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "johannes-de-doperkerk-maastricht-1-1000.stl",
+    "johannes-de-doperkerk-maastricht-1-100.stl"
+  ]
+}
