@@ -1,0 +1,102 @@
+{
+  "name": "Jacobuskerk Zeerijp",
+  "file": "jacobskerk-zeerijp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    246230.495,
+    596395.072
+  ],
+  "xAxis": [
+    0.985996,
+    0.166769
+  ],
+  "groundOffsetMetres": -0.3,
+  "groundSamplePoints": [
+    [
+      -22.43,
+      6.14
+    ],
+    [
+      -14.43,
+      6.14
+    ],
+    [
+      7.57,
+      6.14
+    ],
+    [
+      -22.43,
+      -6.16
+    ],
+    [
+      -14.43,
+      -6.16
+    ],
+    [
+      7.57,
+      -6.16
+    ],
+    [
+      -0.03,
+      10.35
+    ],
+    [
+      -0.03,
+      -10.3
+    ],
+    [
+      16.37,
+      0
+    ],
+    [
+      -26.23,
+      4.64
+    ],
+    [
+      -26.23,
+      -4.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0024100000148672",
+    "NL.IMBAG.Pand.0024100000148726"
+  ],
+  "description": "Romanogotische kruiskerk met vijfzijdige koorsluiting, versneden steunberen, versierde topgevels, westelijke aanbouw met lessenaarsdak en een overhoekse vrijstaande toren met tentdak en klokkoepeltje; oorsprong in het midden van de viering op maaiveld (NAP +2,5), X langs de nok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 2.5,
+    "ridgeNapM": 22.9,
+    "transeptRidgeNapM": 22.45,
+    "eaveNapM": 16.3,
+    "roofSlopeDeg": 50.7,
+    "lengthM": 45.3,
+    "transeptM": [
+      10.2,
+      19.2
+    ],
+    "annexRoofNapM": [
+      9.2,
+      13.85
+    ],
+    "towerSquareM": 8.97,
+    "towerEaveNapM": 26.3,
+    "towerRoofNapM": 34.4,
+    "towerVaneNapM": 36.8,
+    "built": "eind 13e eeuw tot circa 1350, toren 15e/16e eeuw, tentdak 1834"
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Jacobuskerk_(Zeerijp)",
+    "https://www.openstreetmap.org/way/50985959",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0024100000148672",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0024100000148726",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://commons.wikimedia.org/wiki/File:Jacobuskerk_vanuit_westen.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_zuidgevel_met_zicht_op_het_kerkhof_-_Zeerijp_-_20374168_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "jacobskerk-zeerijp-1-1000.stl",
+    "jacobskerk-zeerijp-1-100.stl"
+  ]
+}
