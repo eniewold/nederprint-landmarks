@@ -1,0 +1,100 @@
+{
+  "name": "Sluishuis",
+  "file": "sluishuis-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127362.9,
+    486349.53
+  ],
+  "xAxis": [
+    0.83215,
+    0.55455
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -35.1,
+      35
+    ],
+    [
+      -19.1,
+      35
+    ],
+    [
+      -35.1,
+      -1
+    ],
+    [
+      -35.1,
+      -37
+    ],
+    [
+      0.9,
+      -33
+    ],
+    [
+      32.9,
+      -33
+    ],
+    [
+      32.9,
+      -17
+    ]
+  ],
+  "groundHeight": 45.1,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252462"
+  ],
+  "description": "Oorsprong midden in het bouwblok op het dek (NAP +2,2 m), +X op 33,68 graden in RD langs de noordwestgevel naar de noordhoek, +Y naar het noordwesten; gesloten blok van 86,2 x 85,9 m rond een binnenhof, dak op NAP +39,2 m met zonnepaneelvelden op +40,1; op de noordhoek (+X, +Y) kragen de noordwest- en de noordoostvleugel vanaf het water uit tot een poort met de top op +32,2 m, op de zuidhoek (-X, -Y) lopen de zuidwest- en de zuidoostvleugel in terrassen van 3,2 m per travee van 5,2 m af, elk met twee rijen daktuinen en een trap naar het dak; balkons in dambordpatroon op de buiten- en hofgevels. Voetafdruk uit de BAG, hoogtes, terrassen en trappen uit AHN5 (2023), poort en balkons uit foto's geschat.",
+  "realWorld": {
+    "groundNapM": 2.2,
+    "waterNapM": 0,
+    "roofNapM": 39.2,
+    "solarFieldNapM": 40.1,
+    "heightAboveDeckM": 37,
+    "footprintM": [
+      86.2,
+      85.9
+    ],
+    "axisDegrees": 33.68,
+    "storeyM": 3.2,
+    "bayM": 5.2,
+    "floorsNapM": [
+      6.6,
+      9.8,
+      13,
+      16.2,
+      19.4,
+      22.6,
+      25.8,
+      29,
+      32.2,
+      35.5
+    ],
+    "gateApexNapM": 32.2,
+    "gateRunM": 51.5,
+    "gateSlopeDegrees": 32,
+    "terraces": 39,
+    "balconies": 291,
+    "estimates": [
+      "poort: top op +32,2 (twee woonlagen onder het dak) en voet bij de rand van het binnenbassin, uit foto's en het PDOK-terrein; het AHN ziet de onderkant niet",
+      "balkons: dambordpatroon per travee van 5,2 m, 2,0 m diep en 5,0 m breed, naar foto's en niet per balkon gemeten; de onderkant loopt onder 45 graden terug (in het echt circa 30 graden) en de glazen balustrade is massa",
+      "vensters als blinde nissen van 3,4 x 2,4 m in de traveeën zonder balkon en de pui op de begane grond, naar foto's",
+      "plantenbakken van 1,5 x 0,9 m langs de open terrasranden (AHN5: 0,9 tot 1,0 m hoog, 1,2 tot 1,7 m breed)",
+      "traptreden van 1,3 x 0,8 m in plaats van de werkelijke treden",
+      "binnengevels en de terugliggende bovenste woonlaag aan de hof uit AHN5 en de BAG-binnenring"
+    ]
+  },
+  "sources": [
+    "PDOK BAG pand 0363100012252462 (2022), Locatieserver, Actueel_orthoHR en het PDOK-terrein; 2026-11-26",
+    "AHN5 DSM 0,5 m (opname 2023), ahn.arcgisonline.nl Hoogtebestand/AHN5_DSM_50cm",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252462 (3D BAG, TU Delft/3D geoinformatie, CC BY 4.0): niveaus ter controle",
+    "https://nl.wikipedia.org/wiki/Sluishuis_(Amsterdam) (BIG en Barcode Architects, geopend 13 juli 2022)",
+    "Wikimedia Commons, foto's van Hay Kranen (CC BY 4.0) en IchbincoolXD (CC BY-SA 4.0) als visuele referentie voor de poort, de onderkant, de terrassen en de balkons; zie de README"
+  ],
+  "printFiles": [
+    "sluishuis-amsterdam-1-1000.stl"
+  ]
+}
