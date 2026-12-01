@@ -1,0 +1,70 @@
+{
+  "name": "Sint-Odulphuskapel Best",
+  "file": "sint-odulphuskapel-best.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    155367,
+    391337
+  ],
+  "xAxis": [
+    0.5689925063453479,
+    -0.8223427069797842
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -25.81,
+      -2.25
+    ],
+    [
+      -25.92,
+      12.5
+    ],
+    [
+      -16.6,
+      -2.55
+    ],
+    [
+      -10,
+      -2.8
+    ],
+    [
+      -18.5,
+      12.4
+    ],
+    [
+      -9,
+      12.8
+    ],
+    [
+      5.7,
+      -24.6
+    ],
+    [
+      18.1,
+      -13.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0753100000002075"
+  ],
+  "description": "Nazarethkapel uit 1922 met rondbogige glazen voorpui, bakstenen portaal, kleine klokgevel en ronde koorsluiting. Sinds 2021 gezondheidscentrum aan het Kapelplein.",
+  "realWorld": {
+    "groundNapM": 16.22,
+    "ridgeNapM": 34.73,
+    "bellGableTopNapM": 37.83
+  },
+  "sources": [
+    "https://www.dyevanbest.nl/best/monumenten-in-best/kapelplein-8",
+    "https://architectenweb.nl/projecten/project.aspx?id=48904",
+    "https://www.odulphusvanbrabant.nl/sint-odulphus/cultuur-historie/sint-odulphuskapel/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0753100000002075",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-odulphuskapel-best-1-100.stl",
+    "sint-odulphuskapel-best-1-1000.stl"
+  ]
+}
