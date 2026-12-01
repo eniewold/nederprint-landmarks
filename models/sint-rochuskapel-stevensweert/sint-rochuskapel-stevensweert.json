@@ -1,0 +1,65 @@
+{
+  "name": "Sint-Rochuskapel Stevensweert",
+  "file": "sint-rochuskapel-stevensweert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187874,
+    349220
+  ],
+  "xAxis": [
+    0.9679287739899732,
+    0.2512247768080756
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -5.7,
+      0
+    ],
+    [
+      -5.6,
+      -2
+    ],
+    [
+      4.8,
+      0
+    ],
+    [
+      4.8,
+      -1.7
+    ],
+    [
+      -1,
+      3
+    ],
+    [
+      3.5,
+      -3.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1641100001090270"
+  ],
+  "description": "Neoromaanse wegkapel op Eiland met rondboogportaal, oculus, heiligennis, driezijdig koor, tien gemetselde steunberen en kleine klokkenruiter.",
+  "realWorld": {
+    "groundNapM": 24.37,
+    "ridgeNapM": 30.91,
+    "gableTopNapM": 31.79,
+    "roofTurretTopNapM": 33.3
+  },
+  "sources": [
+    "https://www.gemeentemaasgouw.nl/monumenten-in-maasgouw",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/stevensweert/rochuskapel",
+    "https://www.kruisenenkapellenlimburg.nl/files/3873/k%26k-nummer%2B56.pdf#page=24",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Rochuskapel_(Stevensweert)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1641100001090270",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items"
+  ],
+  "printFiles": [
+    "sint-rochuskapel-stevensweert-1-100.stl",
+    "sint-rochuskapel-stevensweert-1-1000.stl"
+  ]
+}
