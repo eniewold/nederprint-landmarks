@@ -1,0 +1,64 @@
+{
+  "name": "Sint-Lambertuskerk",
+  "file": "sint-lambertuskerk-reuver.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    203188,
+    366386
+  ],
+  "xAxis": [
+    0.6759761525004079,
+    0.7369234975563916
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -20,
+      0
+    ],
+    [
+      -19.8,
+      -10
+    ],
+    [
+      18.7,
+      0.5
+    ],
+    [
+      18.7,
+      8
+    ],
+    [
+      -4,
+      15.2
+    ],
+    [
+      5,
+      -20.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0889100000259143"
+  ],
+  "description": "Driebeukige bakstenen kruisbasiliek met drie parallelle zadeldaken, rechte koorsluitingen, trapgevels, een roosvenster en een zijdelingse toren met ingesnoerde naaldspits.",
+  "realWorld": {
+    "groundNapM": 25.2,
+    "ridgeNapM": 49.5,
+    "towerCorniceNapM": 55.49,
+    "spireRoofTipNapM": 71.2,
+    "ahnTowerPeakNapM": 72.93
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8884",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/reuver/lambertus",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Lambertuskerk_(Reuver)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0889100000259143",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-lambertuskerk-reuver-1-1000.stl"
+  ]
+}
