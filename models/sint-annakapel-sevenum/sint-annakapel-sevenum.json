@@ -1,0 +1,51 @@
+{
+  "name": "Sint-Annakapel",
+  "file": "sint-annakapel-sevenum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    202269.6,
+    381268.8
+  ],
+  "xAxis": [
+    0.9991373865891984,
+    -0.0415268915247301
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      2,
+      0
+    ],
+    [
+      2.5,
+      1
+    ],
+    [
+      -2.8,
+      1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1507100000022083"
+  ],
+  "description": "Bakstenen Sint-Annakapel uit 1911 aan de Grubbenvorsterweg in Sevenum, met een verhoogde schoudergevel, spitsboogdeur, lancetten en een leien schild boven het vijfzijdige koor.",
+  "realWorld": {
+    "groundNapM": 25.25,
+    "ridgeNapM": 29.23,
+    "frontGableTopNapM": 29.38
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/sevenum/annakapel-dijkerheide",
+    "https://www.kruisenenkapellen.nl/www.kruisenenkapellen.nl/Kapellen.html",
+    "https://www.openstreetmap.org/way/274563153",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1507100000022083",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-annakapel-sevenum-1-100.stl",
+    "sint-annakapel-sevenum-1-1000.stl"
+  ]
+}
