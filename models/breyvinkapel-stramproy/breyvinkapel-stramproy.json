@@ -1,0 +1,61 @@
+{
+  "name": "Breyvinkapel",
+  "file": "breyvinkapel-stramproy.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    178072,
+    355473
+  ],
+  "xAxis": [
+    0.8186574740103064,
+    -0.5742821085904248
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      1.63,
+      0.442
+    ],
+    [
+      -1.32,
+      0.44
+    ],
+    [
+      0.15,
+      -0.83
+    ],
+    [
+      0.16,
+      1.76
+    ],
+    [
+      -1.08747,
+      1.98555
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0988100000296327"
+  ],
+  "description": "Wegkapel bij Stramproy-Hey met diepe spitsboog, doorlopende tandlijsten en twee verhoogde topgevels boven het shingledak.",
+  "realWorld": {
+    "groundNapM": 31.376,
+    "eaveNapM": 33.48,
+    "ridgeNapM": 34.48,
+    "frontGableTipNapM": 34.635,
+    "rearGableCapNapM": 34.86
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/stramproy-hey/breyvinkapel-stramproy-hey",
+    "https://gemeenteraad.weert.nl/Organisatie/collegeadviescommissies/Monumentenbeleidsplan-Weert-2014-aangepast-op-17-april-2019.pdf#page=83",
+    "https://home.solcon.nl/mndenharder/Grenslandpad/Grenslandpad68.htm",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0988100000296327",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0988100000296327",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "breyvinkapel-stramproy-1-100.stl",
+    "breyvinkapel-stramproy-1-1000.stl"
+  ]
+}
