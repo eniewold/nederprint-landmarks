@@ -1,0 +1,19 @@
+# St. Annakapel (Spaubeek)
+
+De neogotische Sint-Annakapel aan Oude Kerk 8 is rijksmonument 8785. De familie Adriaans liet de kapel in 1865 bouwen op het terrein van de in 1837 gesloopte parochiekerk. Een gedenksteen links van de ingang herinnert aan de restauratie in 1989. Het kerkhof heeft een grafkruis uit 1733. [Rijksmonumentenregister](https://monumentenregister.cultureelerfgoed.nl/monumenten/8785) · [Visit Zuid-Limburg, bouwgeschiedenis](https://www.visitzuidlimburg.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/sint-annakapel-1865/429841/) · [Monumenten in Nederland](https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0151.php)
+
+## Plaats en model
+
+De RD-oorsprong ligt op (187839, 328413). De lokale X-as loopt vanaf de ingang naar het driezijdige koor, onder +22,064° vanaf RD-oost. Het landmarkmodel vervangt alleen BAG-pand `NL.IMBAG.Pand.0888100000001840` van 30,72 m². De oorspronkelijke kaartgeometrie mist de slanke dakruiter en de steunberen. Het oude kerkhof, de geologische tuin en de vrijstaande kruisen vallen buiten het model. [PDOK BAG](https://service.pdok.nl/lv/bag/wfs/v2_0) · [3D BAG](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0888100000001840)
+
+## Maatvoering en modelopbouw
+
+Het maaiveldanker ligt op +64,03 m NAP. De AHN-DTM geeft bij de gebruikte referentie +64,031 m en het minimum van het PDOK-terrein onder de BAG-contour komt omgerekend uit op +64,035 m NAP. Het model dekt de volledige BAG-contour en blijft 15,38 m van het dichtstbijzijnde gebouw. De onderkant ligt 0,50 m beneden het maaiveld.
+
+Het zadeldak en de koorschilden zijn als schuine vlakken opgetrokken op BAG-grondslag. De gemeten hoofdnok ligt rond +71,31 tot +71,45 m NAP en de dakgoten rond +69,40 tot +69,62 m NAP. De getrapte voorgevel, steunberen, het portaal en de octagonale dakruiter zijn afzonderlijke bouwdelen die één gesloten geheel vormen. De spitstop ligt op geschat +75,84 m NAP. De hoogste AHN-cel ligt op +75,048 m NAP tegen de zijkant van de spits. Op vier AHN-cellen rond de spits ligt het landmark driemaal binnen 1 m en viermaal binnen 2 m. Voor PDOK is dat nul- en eenmaal. [AHN](https://service.pdok.nl/rws/ahn/wcs/v1_0) · [Kerkgebouwen in Limburg, gevel- en koorfoto’s](https://www.kerkgebouwen-in-limburg.nl/kerken/spaubeek/annakapel-spaubeek)
+
+In de vergelijking vanuit westzuidwest, zuid, oost en noordwest blijven het portaal onder een spitsboog, het trapreliëf, het driezijdige koor met blinde eindwand en de dakruiter herkenbaar. De diepte van de vensternissen, de galmsleuven, het maaswerk en het trapreliëf is uit foto’s geschat. De leien spits heeft een eindvlak van ongeveer 0,46 mm op 1:1000. De fijne metalen bekroning blijft buiten het model. [Voorgevel](https://commons.wikimedia.org/wiki/File:Spaubeek_-_Oude_Kerk_-_Sint-Annakapel_7.jpg) · [Zuidgevel](https://commons.wikimedia.org/wiki/File:Spaubeek_-_Oude_Kerk_-_Sint-Annakapel_6.jpg) · [Noordwestgevel](https://commons.wikimedia.org/wiki/File:Spaubeek-Sint-Annakapel_%281%29.JPG) · [RCE-achteraanzicht](https://commons.wikimedia.org/wiki/File:Sint_Annakapel%2C_exterieur_met_omgeving_-_Spaubeek_-_20203132_-_RCE.jpg)
+
+## Print en kaart
+
+De GLB bevat één gesloten onderdeel met 2.152 driehoeken. De STL meet 8,34 × 5,40 × 12,31 mm op 1:1000. De 45°-toets slaagt voor de GLB en beide STL’s. V2 en V3 berekenen op beide schalen 0,0 mm³ steun. Bambu Studio met een nozzle van 0,4 mm en lagen van 0,2 mm geeft op 1:1000 62 lagen zonder steun en zonder waarschuwingen. De standaard V3-proefexport van 100 × 100 mm op 1:1000 bevat precies één kapelobject zonder steunobject, volledig binnen de uitsnede. De dakruiter en steunberen zijn op de 3D-kaart zichtbaar wanneer het landmark is ingeschakeld. [Controlekaart](http://127.0.0.1:3000/kaart/rd/187839.63/328412.94/1:380/1x1/0.37)

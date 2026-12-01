@@ -1,0 +1,60 @@
+{
+  "name": "St. Annakapel Spaubeek",
+  "file": "st-annakapel-spaubeek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187839,
+    328413
+  ],
+  "xAxis": [
+    0.9267648366431047,
+    0.3756420338059619
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      3.768,
+      1.978
+    ],
+    [
+      -3.4,
+      -0.3
+    ],
+    [
+      0,
+      2.4
+    ],
+    [
+      4.3,
+      -0.24
+    ],
+    [
+      0,
+      -3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0888100000001840"
+  ],
+  "description": "Neogotische bakstenen kapel uit 1865, met spitsboogportaal, getrapt gevelreliëf, driezijdig koor, hoeksteunberen en leien dakruiter.",
+  "realWorld": {
+    "groundNapM": 64.0314,
+    "ridgeNapM": 71.45,
+    "roofTurretTipNapM": 75.84
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8785",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/spaubeek/annakapel-spaubeek",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0151.php",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Annakapel_(Spaubeek)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0888100000001840",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "st-annakapel-spaubeek-1-100.stl",
+    "st-annakapel-spaubeek-1-1000.stl"
+  ]
+}
