@@ -1,0 +1,56 @@
+{
+  "name": "Sint-Dionysiuskerk Asselt",
+  "file": "sint-dionysiuskerk-swalmen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198614,
+    359676
+  ],
+  "xAxis": [
+    0.9861411947985772,
+    0.16590823946156075
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      0,
+      -4.5
+    ],
+    [
+      0,
+      5.9
+    ],
+    [
+      7,
+      4.7
+    ],
+    [
+      14.6,
+      1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0957100000241062"
+  ],
+  "description": "Het Rozenkerkje in Asselt met het romaanse schip, de lagere oostpartij, de laatgotische toren met ingesnoerde spits en de Cuypers-uitbreiding aan de westzijde.",
+  "realWorld": {
+    "groundNapM": 21.45,
+    "naveRidgeNapM": 34.03,
+    "choirRidgeNapM": 31.13,
+    "towerTopNapM": 37.73
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34972",
+    "https://www.museumasselt.nl/dionysiuskerkje/",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/asselt/dionysius",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0957100000241062",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-dionysiuskerk-swalmen-1-100.stl",
+    "sint-dionysiuskerk-swalmen-1-1000.stl"
+  ]
+}
