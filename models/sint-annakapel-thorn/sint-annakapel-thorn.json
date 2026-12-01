@@ -1,0 +1,70 @@
+{
+  "name": "Sint-Annakapel Thorn",
+  "file": "sint-annakapel-thorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    186750.05,
+    353254.25
+  ],
+  "xAxis": [
+    0.0880250533245034,
+    0.9961182610449516
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -2.25,
+      -1.05
+    ],
+    [
+      -2.23,
+      0.9
+    ],
+    [
+      -0.65,
+      -2.14
+    ],
+    [
+      -0.56,
+      2.14
+    ],
+    [
+      0.52,
+      -2.12
+    ],
+    [
+      0.59,
+      2.11
+    ],
+    [
+      2.57,
+      -0.61
+    ],
+    [
+      2.57,
+      0.69
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1641100001092478"
+  ],
+  "description": "Witgeschilderde zeventiende-eeuwse kapel met rondboogportaal en driezijdige koorsluiting aan het Sint-Annapad.",
+  "realWorld": {
+    "groundNapM": 30.4,
+    "modelRidgeNapM": 34.85,
+    "style": "zadeldak met drie schildvlakken bij het koor"
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/thorn/annakapel-thorn",
+    "https://zoek.officielebekendmakingen.nl/gmb-2026-502651.html",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1641100001092478",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items"
+  ],
+  "printFiles": [
+    "sint-annakapel-thorn-1-100.stl",
+    "sint-annakapel-thorn-1-1000.stl"
+  ]
+}
