@@ -1,0 +1,97 @@
+{
+  "name": "Bethelkerk",
+  "file": "bethelkerk-weert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177639,
+    362494
+  ],
+  "xAxis": [
+    -0.4008607635869548,
+    -0.9161389895733526
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -19.1,
+      0.2
+    ],
+    [
+      -17,
+      -4.7
+    ],
+    [
+      -17,
+      5.2
+    ],
+    [
+      -12.6,
+      5.2
+    ],
+    [
+      -12.6,
+      -4.8
+    ],
+    [
+      -7.6,
+      6.1
+    ],
+    [
+      -6.3,
+      -5.7
+    ],
+    [
+      -1.2,
+      6.1
+    ],
+    [
+      -1,
+      -5.8
+    ],
+    [
+      5,
+      -5.8
+    ],
+    [
+      10.75,
+      4
+    ],
+    [
+      10.75,
+      -5.8
+    ],
+    [
+      16.4,
+      4
+    ],
+    [
+      16.4,
+      -5.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0988100000015879"
+  ],
+  "description": "Achtkante bakstenen zaalkerk met afgeschuinde voorhoeken, een open vierkante klokruiter en een uitbreiding aan de achterzijde.",
+  "realWorld": {
+    "groundNapM": 33.15,
+    "ridgeNapM": 44.11,
+    "roofLanternNapM": 45.75,
+    "annexRoofNapM": 36.655
+  },
+  "sources": [
+    "https://www.bethelkerk-weert.nl/over-ons/ons-gebouw/",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/weert/protestantse-kerk-bethelkerk",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0180.php",
+    "https://www.weert.nl/downloads/Herijking%20monumentenlijst%20Weert.pdf#page=41",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0988100000015879",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0988100000015879",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "bethelkerk-weert-1-100.stl",
+    "bethelkerk-weert-1-1000.stl"
+  ]
+}
