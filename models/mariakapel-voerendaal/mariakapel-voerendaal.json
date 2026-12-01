@@ -1,0 +1,55 @@
+{
+  "name": "Mariakapel (Ubachsberg)",
+  "file": "mariakapel-voerendaal.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    194198.584282,
+    318526.660574
+  ],
+  "xAxis": [
+    -0.9811161821859316,
+    0.19341932957411961
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -1.65,
+      0
+    ],
+    [
+      -1.85,
+      0.61
+    ],
+    [
+      -1.85,
+      -0.61
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0986100000495178"
+  ],
+  "description": "Wegkapel uit 1919 in Kunradersteen aan de Oude Schoolstraat in Ubachsberg, met rondboogportaal, overhoekse steunberen en een verzonken zinken zadeldak.",
+  "realWorld": {
+    "groundNapM": 182.5782,
+    "eavesNapM": [
+      184.65,
+      184.54
+    ],
+    "ridgeNapM": 185.84,
+    "estimatedGableTopNapM": 186
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/ubachsberg/mariakapel-ubachsberg-oude-schoolstraat",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0166.php",
+    "https://commons.wikimedia.org/wiki/Category:Mariakapel_(Ubachsberg)",
+    "https://bagviewer.kadaster.nl/lvbag/bag-viewer/index.html#?searchQuery=0986100000495178",
+    "https://3dbag.nl/en/viewer?rdx=194198.58&rdy=318526.66",
+    "https://www.ahn.nl/dataroom"
+  ],
+  "printFiles": [
+    "mariakapel-voerendaal-1-1000.stl",
+    "mariakapel-voerendaal-1-100.stl"
+  ]
+}
