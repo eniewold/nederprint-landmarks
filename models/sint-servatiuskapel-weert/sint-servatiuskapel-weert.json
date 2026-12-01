@@ -1,0 +1,62 @@
+{
+  "name": "Sint-Servatiuskapel Swartbroek",
+  "file": "sint-servatiuskapel-weert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    181772,
+    360267
+  ],
+  "xAxis": [
+    0.8093843340216856,
+    -0.5872793201197131
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -2.2,
+      -0.4
+    ],
+    [
+      -1.5,
+      1.71
+    ],
+    [
+      0.75,
+      1.61
+    ],
+    [
+      2,
+      1.25
+    ],
+    [
+      2.25,
+      -1.6
+    ],
+    [
+      -0.9,
+      -2.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0988100000001601"
+  ],
+  "description": "Herbouwde witgepleisterde wegkapel met twee verhoogde tuitgevels, dubbele boogdeur en gelede hoeksteunen.",
+  "realWorld": {
+    "groundNapM": 29.52,
+    "ridgeNapM": 32.94,
+    "gableTopNapM": 33.18
+  },
+  "sources": [
+    "https://www.dorpsraad-swartbroek.nl/bezienswaardigheden/",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/swartbroek/servatiuskapel-swartbroek",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0180.php",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0988100000001601",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-servatiuskapel-weert-1-100.stl",
+    "sint-servatiuskapel-weert-1-1000.stl"
+  ]
+}
