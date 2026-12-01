@@ -1,0 +1,58 @@
+{
+  "name": "Mariakapel Donkstraat, Swolgen",
+  "file": "mariakapel-swolgen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    205475.22,
+    389772.64
+  ],
+  "xAxis": [
+    -0.9998884782101064,
+    0.014934227220632798
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -3.0131,
+      -1.1551
+    ],
+    [
+      0.009,
+      -2.6102
+    ],
+    [
+      0.9342,
+      2.4042
+    ],
+    [
+      2.9489,
+      1.4342
+    ],
+    [
+      -2.0655,
+      2.3594
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1507100000240222"
+  ],
+  "description": "Open bakstenen Mariakapel uit 1834 aan de Donkstraat met verdiept korfboogportaal en pannenzadeldak tussen twee verhoogde tuitgevels.",
+  "realWorld": {
+    "groundNapM": 18.3126,
+    "ridgeNapM": 21.3,
+    "frontGableNapM": 21.68,
+    "rearGableNapM": 21.66
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/swolgen/mariakapel-swolgen",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1507100000240222",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items"
+  ],
+  "printFiles": [
+    "mariakapel-swolgen-1-100.stl",
+    "mariakapel-swolgen-1-1000.stl"
+  ]
+}
