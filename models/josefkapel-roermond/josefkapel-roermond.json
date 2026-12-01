@@ -1,0 +1,52 @@
+{
+  "name": "Josefkapel",
+  "file": "josefkapel-roermond.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198011,
+    355307
+  ],
+  "xAxis": [
+    -0.09758289975914933,
+    0.9952273999818312
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      0,
+      -3
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      -4,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0957100000210873"
+  ],
+  "description": "Neogotische Josefkapel aan 't Gebroek met zadeldak, twee verhoogde kopgevels met ezelsruggen, overhoekse steunberen en een verdiept spitsboogportaal.",
+  "realWorld": {
+    "groundNapM": 22.84,
+    "ridgeNapM": 26.93,
+    "frontGableNapM": 27.3,
+    "rearGableNapM": 27.19
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/maasniel/jozefkapel-maasniel",
+    "https://stichtingruimteroermond.nl/wp-content/uploads/2013/06/Ruimtelijk-12-2-JUNI-2007.pdf#page=11",
+    "https://commons.wikimedia.org/wiki/File:Gebroek-kapelletje.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0957100000210873",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "josefkapel-roermond-1-100.stl",
+    "josefkapel-roermond-1-1000.stl"
+  ]
+}
