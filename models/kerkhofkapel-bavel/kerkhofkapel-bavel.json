@@ -1,0 +1,64 @@
+{
+  "name": "Kerkhofkapel (Bavel)",
+  "file": "kerkhofkapel-bavel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    116293,
+    397584
+  ],
+  "xAxis": [
+    -0.9908658973868824,
+    -0.13485093027372247
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      2.6,
+      0.28
+    ],
+    [
+      0.28,
+      3.52
+    ],
+    [
+      0,
+      -3.3
+    ],
+    [
+      2.6,
+      -2.2
+    ],
+    [
+      -2.9,
+      3.8
+    ],
+    [
+      2.44,
+      2.95
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0758100000106333"
+  ],
+  "description": "Neogotische kerkhofkapel annex baarhuisje uit 1898, met een brede open spitsboog, ezelsrug, leien zadeldak en aangehechte grafplaten.",
+  "realWorld": {
+    "groundNapM": 7.117804,
+    "ridgeNapM": 14.2,
+    "frontGableNapM": 14.36
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/519045",
+    "https://www.kerkhofbavel.nl/index.php/noemenswaardigheden/",
+    "https://www.kerkhofbavel.nl/tour/index.html",
+    "https://commons.wikimedia.org/wiki/Category:Kerkhofkapel,_Kerkhof_Bavel",
+    "https://bagviewer.kadaster.nl/lvbag/bag-viewer/index.html#?searchQuery=0758100000106333",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0758100000106333",
+    "https://www.ahn.nl/dataroom"
+  ],
+  "printFiles": [
+    "kerkhofkapel-bavel-1-1000.stl",
+    "kerkhofkapel-bavel-1-100.stl"
+  ]
+}
