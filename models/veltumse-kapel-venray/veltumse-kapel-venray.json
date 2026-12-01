@@ -1,0 +1,71 @@
+{
+  "name": "Veltumse Kapel Venray",
+  "file": "veltumse-kapel-venray.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    195363,
+    392068
+  ],
+  "xAxis": [
+    0.9975017932586573,
+    0.07064115263614423
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -11.1,
+      2.5
+    ],
+    [
+      -10.9,
+      -2.9
+    ],
+    [
+      -6,
+      -4.3
+    ],
+    [
+      2,
+      -4.4
+    ],
+    [
+      7,
+      4.8
+    ],
+    [
+      9.8,
+      2.4
+    ],
+    [
+      10.2,
+      -1.1
+    ],
+    [
+      1.2,
+      5.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0984100000411500"
+  ],
+  "description": "Sint-Hubertus en Antonius Abtkapel met een hoger schip uit 1681, smalle dakruiter en driezijdig koor uit 1625.",
+  "realWorld": {
+    "groundNapM": 26.33,
+    "shipRidgeNapM": 37.85,
+    "choirRidgeNapM": 34.65,
+    "spireTopNapM": 43.24
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/37234",
+    "https://commons.wikimedia.org/wiki/Category:Hubertuskapel_(Venray)",
+    "https://www.dbnl.org/tekst/mial001noor01_01/mial001noor01_01_0019.php",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0984100000411500",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "veltumse-kapel-venray-1-100.stl",
+    "veltumse-kapel-venray-1-1000.stl"
+  ]
+}
