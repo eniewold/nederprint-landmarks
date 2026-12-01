@@ -1,0 +1,56 @@
+{
+  "name": "Jezuïetenkapel",
+  "file": "jezuietenkapel-sittard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188957,
+    334633
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      2.75,
+      0.25
+    ],
+    [
+      0,
+      -2.75
+    ],
+    [
+      -2.25,
+      1.75
+    ],
+    [
+      0.5,
+      2.75
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1883100000012716"
+  ],
+  "description": "Neogotische Jezuïetenkapel bij de Ursulinentuin met drie spitsboogprofielen, gemetselde hoekberen, een verhoogde topgevel met ronde bekroning en een driezijdig gesloten koor.",
+  "realWorld": {
+    "groundNapM": 44.06,
+    "eaveNapM": 47.05,
+    "ridgeNapM": 49.15,
+    "gableCopingNapM": 49.58,
+    "finialTopNapM": 49.98
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/sittard/jezuietenkapel",
+    "https://stichtingjacobkritzraedt.nl/download/SJK-fresco-Jezuietenkapel.pdf",
+    "https://veldkruus.nl/kruisVdMnd.php?dtm=2018-05-01",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "jezuietenkapel-sittard-1-100.stl",
+    "jezuietenkapel-sittard-1-1000.stl"
+  ]
+}
