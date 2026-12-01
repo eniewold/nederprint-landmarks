@@ -1,0 +1,59 @@
+{
+  "name": "Mariakapel",
+  "file": "mariakapel-stevensweert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188185,
+    349841
+  ],
+  "xAxis": [
+    0.8910013341531553,
+    0.4540006856132459
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      4.29,
+      -0.52
+    ],
+    [
+      0.08,
+      1.92
+    ],
+    [
+      -3.85,
+      -0.54
+    ],
+    [
+      -0.12,
+      -2.94
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1641100001088559"
+  ],
+  "description": "Neogotische Mariakapel aan de Brandt, met klokkenstoel, leien tentdak, bakstenen puntgevel, beeldnis en driezijdig koor.",
+  "realWorld": {
+    "groundNapM": 24.03,
+    "nominalEaveNapM": 27.71,
+    "ridgeNapM": 30.09,
+    "roofTurretTipNapM": 31.98
+  },
+  "sources": [
+    "https://www.gemeentemaasgouw.nl/monumenten-in-maasgouw",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0155.php",
+    "https://commons.wikimedia.org/wiki/File:Stevensweert_(Maasgouw)_Brandt,_kapel_OLV_van_Brandt_exterieur.JPG",
+    "https://www.kruisenenkapellenlimburg.nl/files/3847/k%26k-nummer%2B67.pdf#page=5",
+    "https://www.kruisenenkapellenlimburg.nl/files/3843/k%26k-nummer%2B69.pdf#page=20",
+    "https://www.kruisenenkapellenlimburg.nl/files/3820/k%26k-nummer%2B82.pdf#page=20",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/1641100001088559",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1641100001088559",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "mariakapel-stevensweert-1-100.stl",
+    "mariakapel-stevensweert-1-1000.stl"
+  ]
+}
