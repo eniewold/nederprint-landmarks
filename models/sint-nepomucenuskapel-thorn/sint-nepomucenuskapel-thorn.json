@@ -1,0 +1,70 @@
+{
+  "name": "Sint-Nepomucenuskapel Thorn",
+  "file": "sint-nepomucenuskapel-thorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    186510,
+    352969
+  ],
+  "xAxis": [
+    0.13609556729992908,
+    0.9906957134061449
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -3.1,
+      0.38
+    ],
+    [
+      -2.95,
+      -0.81
+    ],
+    [
+      3.32,
+      0.38
+    ],
+    [
+      3.22,
+      -1.24
+    ],
+    [
+      3.22,
+      2
+    ],
+    [
+      -0.6,
+      2.32
+    ],
+    [
+      -0.65,
+      -1.53
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1641100001088646"
+  ],
+  "description": "Witgeschilderde kapel aan het Lindepad met drie spitsbogen in het front, hoekberen, klokkentuit, stenen achterkruis en halfronde koornis.",
+  "realWorld": {
+    "groundNapM": 30.72,
+    "mainRidgeNapM": 35.09,
+    "frontSpireTipNapM": 36.87,
+    "rearCrossTipNapM": 36.19
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/thorn/nepomucenuskapel-thorn",
+    "https://www.kruisenenkapellenlimburg.nl/files/3892/k%26k-nummer%2B47.pdf#page=15",
+    "https://www.urbanplan.nl/series/thorn.htm",
+    "https://www.paulinewandelt.com/bezoek-aan-het-witte-stadje-thorn-lb-en-een-wandeling-langs-negen-kapelletjes/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1641100001088646",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items"
+  ],
+  "printFiles": [
+    "sint-nepomucenuskapel-thorn-1-100.stl",
+    "sint-nepomucenuskapel-thorn-1-1000.stl"
+  ]
+}
