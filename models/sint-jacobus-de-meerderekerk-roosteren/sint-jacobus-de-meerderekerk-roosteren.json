@@ -1,0 +1,62 @@
+{
+  "name": "Sint-Jacobus de Meerderekerk",
+  "file": "sint-jacobus-de-meerderekerk-roosteren.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    185082,
+    343848
+  ],
+  "xAxis": [
+    -0.29137010459641705,
+    0.9566104024875921
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -22,
+      0
+    ],
+    [
+      -14,
+      -12
+    ],
+    [
+      -12,
+      12
+    ],
+    [
+      0,
+      -14
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      14,
+      12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1711100000019015"
+  ],
+  "description": "Neoclassicistische kerk uit 1843 met één zadeldak, een rond koor, asymmetrische lage aanbouwen en een ingebouwde vierkante toren met ingesnoerde spits.",
+  "realWorld": {
+    "groundNapM": 28.67,
+    "ridgeNapM": 44.36,
+    "spireRoofTipNapM": 64.05,
+    "ahnTowerPeakNapM": 63.22
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/28656",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/roosteren/jacobus-de-meerdere",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1711100000019015",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-jacobus-de-meerderekerk-roosteren-1-1000.stl"
+  ]
+}
