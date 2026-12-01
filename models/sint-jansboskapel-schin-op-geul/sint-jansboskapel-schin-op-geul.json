@@ -1,0 +1,52 @@
+{
+  "name": "Sint-Jansboskapel",
+  "file": "sint-jansboskapel-schin-op-geul.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187682,
+    318292
+  ],
+  "xAxis": [
+    -0.8862035792312147,
+    -0.4632960351198616
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -2.7,
+      0.4
+    ],
+    [
+      -2.65,
+      -0.25
+    ],
+    [
+      -2.7,
+      1.15
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0994100002017653"
+  ],
+  "description": "Neogotische mergelstenen veldkapel bij Oud-Valkenburg met hoog spitsboogportaal, twee pinakels, een vierpas in de voorgevel en een pannenzadeldak tussen verhoogde kopgevels.",
+  "realWorld": {
+    "groundNapM": 79.63,
+    "ridgeNapM": 83.73,
+    "crossFootNapM": 84.095
+  },
+  "sources": [
+    "https://www.natuurmonumenten.nl/natuurgebieden/genhoes/monumenten/sint-jansboskapel",
+    "https://www.valkenburg.nl/data/downloadables/4/3/7/landgoed-genhoes-analyse-rapport.pdf#page=57",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/oud-valkenburg/st-jansboskapel",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Jansboskapel",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0994100002017653",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-jansboskapel-schin-op-geul-1-100.stl",
+    "sint-jansboskapel-schin-op-geul-1-1000.stl"
+  ]
+}
