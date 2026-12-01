@@ -1,0 +1,52 @@
+{
+  "name": "Heilig Hartkapel",
+  "file": "heilig-hartkapel-sevenum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    199097,
+    379631
+  ],
+  "xAxis": [
+    0.49394186658423106,
+    0.869494929505219
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      2.1,
+      -0.14
+    ],
+    [
+      1.85,
+      0.85
+    ],
+    [
+      1.88,
+      -0.98
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1507100000023401"
+  ],
+  "description": "Bakstenen Heilig Hartkapel aan De Steeg in Sevenum met een trapgevel, getoogde deur, hogere beeldnis, afgeschuinde achterkant en een half leien schilddak.",
+  "realWorld": {
+    "groundNapM": 29.003,
+    "ridgeNapM": 32.9,
+    "frontGableTopNapM": 33.05
+  },
+  "sources": [
+    "https://www.kruisenenkapellenlimburg.nl/nieuws/hartkapel-sevenum-opgeknapt?backId=277",
+    "https://www.kruisenenkapellen.nl/nieuws.html",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/sevenum/h-hartkapel-de-steeg",
+    "https://commons.wikimedia.org/wiki/File:Sevenum-steeg-208349.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1507100000023401",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "heilig-hartkapel-sevenum-1-100.stl",
+    "heilig-hartkapel-sevenum-1-1000.stl"
+  ]
+}
