@@ -1,0 +1,76 @@
+{
+  "name": "Kapel Landgoed Zelder",
+  "file": "kapel-landgoed-zelder-ven-zelderheide.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198379,
+    412500
+  ],
+  "xAxis": [
+    0.9828549916653012,
+    -0.1843802195426634
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -7.74,
+      0.01
+    ],
+    [
+      -6.3,
+      3.3
+    ],
+    [
+      -6,
+      -3.28
+    ],
+    [
+      -1,
+      3.4
+    ],
+    [
+      -1,
+      -3.3
+    ],
+    [
+      3.6,
+      3.35
+    ],
+    [
+      4.8,
+      -2.86
+    ],
+    [
+      6.36,
+      -0.9
+    ],
+    [
+      6.48,
+      1.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0907100000000671"
+  ],
+  "description": "Bakstenen landgoedkapel in Ven-Zelderheide met gezwenkte ingangstopgevel en driezijdig koor.",
+  "realWorld": {
+    "groundNapM": 14.38,
+    "ridgeNapM": 23.14,
+    "facadeCrownNapM": 23.54
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16099",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0172.php",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/ven-zelderheide/kapel-landgoed-zelder",
+    "https://commons.wikimedia.org/wiki/Category:Kapel_Zelder",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0907100000000671",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0907100000000671",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "kapel-landgoed-zelder-ven-zelderheide-1-100.stl",
+    "kapel-landgoed-zelder-ven-zelderheide-1-1000.stl"
+  ]
+}
