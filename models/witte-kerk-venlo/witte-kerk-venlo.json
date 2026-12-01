@@ -1,0 +1,77 @@
+{
+  "name": "Witte Kerk Venlo",
+  "file": "witte-kerk-venlo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    209713,
+    377384
+  ],
+  "xAxis": [
+    0.9813430324962745,
+    0.19226505811253336
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      21.1,
+      5.4
+    ],
+    [
+      21,
+      -4.5
+    ],
+    [
+      20.7,
+      -8.9
+    ],
+    [
+      14.7,
+      -11.1
+    ],
+    [
+      12.7,
+      -14.5
+    ],
+    [
+      -9.8,
+      -14.5
+    ],
+    [
+      -22.1,
+      -3.7
+    ],
+    [
+      -22.2,
+      4.4
+    ],
+    [
+      -14.5,
+      13.8
+    ],
+    [
+      5.5,
+      11.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0983100000017489"
+  ],
+  "description": "Voormalige noodkerk en parochiehuis uit 1949 van Jules Kayser met samengestelde pannenkappen, rijen dakkapellen en getoogd gevelreliëf.",
+  "realWorld": {
+    "groundNapM": 19.23,
+    "heightEastWingNapM": 37.6
+  },
+  "sources": [
+    "https://www.venlo.nl/welstand-venlo-noord",
+    "https://www.venlo.nl/de-witte-kerk",
+    "https://www.facilicom.nl/facilicom-solutions/nieuws/opdracht-inspectie-venloos-vastgoed",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0983100000017489",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "witte-kerk-venlo-1-100.stl",
+    "witte-kerk-venlo-1-1000.stl"
+  ]
+}
