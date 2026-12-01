@@ -1,0 +1,56 @@
+{
+  "name": "Kapel der Aartsengelen Steyl",
+  "file": "kapel-der-aartsengelen-steyl.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    206253,
+    371346
+  ],
+  "xAxis": [
+    -0.22835087011065577,
+    0.9735789028731603
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      3.2,
+      0.6
+    ],
+    [
+      -3.5,
+      -1.9
+    ],
+    [
+      0.7,
+      1.6
+    ],
+    [
+      -0.9,
+      1.65
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0983100000062237"
+  ],
+  "description": "Neogotische wegkapel van Alfred Russel uit 1898 met vierkante dakruiter, spitsboogportaal en afgeschuinde koorsluiting.",
+  "realWorld": {
+    "groundNapM": 23.12,
+    "eaveNapM": 26.35,
+    "ridgeNapM": 27.72,
+    "turretTopNapM": 30.12
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/steijl/kapel-der-aartsengelen",
+    "https://www.kruisenenkapellenlimburg.nl/files/3898/k%26k-nummer%2B44.pdf#page=8",
+    "https://kbosteyl.nl/wp-content/uploads/2023/09/2023-0926-Nieuwsbrief-KBO-Steyl-.pdf#page=3",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0983100000062237",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "kapel-der-aartsengelen-steyl-1-100.stl",
+    "kapel-der-aartsengelen-steyl-1-1000.stl"
+  ]
+}
