@@ -1,0 +1,21 @@
+# Hervormde Kerk (Sittard)
+
+Het Gruizenkerkje aan Gruizenstraat 3 is rijksmonument 33668. De huidige zaalkerk is in 1680–1681 gebouwd op de plaats van een schuilkerk uit 1636, die in 1677 afbrandde. De vierkante traptoren met koepelbekroning dateert uit 1684 en is in 1860 verhoogd. De ingang zit sinds omstreeks 1815 in de noordgevel en kreeg in 1840 een hardstenen omlijsting. De kerk en de naastgelegen vakwerkhuizen zijn in 2013 gerestaureerd en opnieuw in gebruik genomen. [Rijksmonumentenregister](https://monumentenregister.cultureelerfgoed.nl/monumenten/33668) · [Monumenten in Nederland](https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0149.php) · [Protestantse Gemeente Maas- en Beekdal, archief 2013](https://www.pgmbd.nl/uploads/klant587/files/PGSG_Archief_2013_2_0784c.pdf#page=174)
+
+## Plaats en model
+
+De RD-oorsprong ligt op (188845, 334310). De lengteas wijst 62,29° ten noorden van oost, van de zuidwestelijke sluiting naar de gevel bij de toren. Het model vervangt het kerkpand `NL.IMBAG.Pand.1883100000009611` van 127,37 m². De aangrenzende vakwerkhuizen en hun verbinding liggen in een afzonderlijk BAG-pand met nummer `NL.IMBAG.Pand.1883100000009665`. De twee BAG-panden delen een grens van 9,68 m. [BAG](https://service.pdok.nl/lv/bag/wfs/v2_0) · [3D BAG](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1883100000009611) · [Stichting Jacob Kritzraedt, verbouwing](https://stichtingjacobkritzraedt.nl/download/65-jaar-SJK.pdf#page=21)
+
+De rechte zaalkap en het dakschild achter de asymmetrische halve topgevel volgen de hellingen uit AHN en 3D BAG. Het maaiveldanker ligt op NAP +44,07 m, de nok op +54,94 m en de kroonlijst van de vierkante toren op +60,20 m. De samengestelde koepel loopt via een achtkantige lantaarn naar een leien naald op circa +67,00 m. De losse metalen bekroning is bij die schatting buiten beschouwing gelaten. Een retour op +68,465 m past bij dit metaal. [AHN](https://service.pdok.nl/rws/ahn/wcs/v1_0) · [Qwertzu111111, klokgevel en torenbekroning, 2025](https://commons.wikimedia.org/wiki/File:Hervormde_kerk_(Sittard),_2025_in_Sittard.jpg)
+
+De maten van de wijzerplaat, galmgaten, hardstenen portaal, lantaarnopeningen en raam- en luikreliëfs zijn afgeleid uit foto’s. Aan de west-noordwestgevel zitten vijf lage segmentbogen met luiken. De halve topgevel krijgt drie niveaus met vensters en luikreliëf. De lantaarnopeningen zijn blinde nissen en de spitspunt is voor 1:1000 verdikt. [Kerkgebouwen in Limburg](https://www.kerkgebouwen-in-limburg.nl/kerken/sittard/protestantse-kerk-sittard-gruizenkerkje) · [Qwertzu111111, halve topgevel, 2025](https://commons.wikimedia.org/wiki/File:Hervormde_kerk_(Sittard);_,_2025_in_Sittard.jpg) · [West-noordwestgevel, oktober 2023](https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=50.99745%2C5.86913&heading=185&pitch=18)
+
+## Controle
+
+Vier renders uit noordnoordoost, oostzuidoost, westnoordwest en zuidzuidwest zijn vergeleken met de echte PDOK-kaartmesh en schuine foto’s. De zuidwestelijke aansluiting ligt deels achter de vakwerkhuizen en is getoetst aan een foto uit 1971, de actuele luchtfoto en de BAG-grens. De kerk volgt die grens. Bij één korte knik steekt de PDOK-mesh van het buurgebouw circa 0,14 m² over de grens. [Loek Tangel, zuidwestzijde, 1971](https://commons.wikimedia.org/wiki/File:Achterzijde,_vanaf_Tempelplein_-_Sittard_-_20200327_-_RCE.jpg)
+
+Het model dekt 99,999% van de BAG-voetafdruk. Alle zes hoge AHN-cellen bij de lantaarn vallen binnen 2 m van het model. Bij PDOK is dat nul. De GLB bevat één gesloten volume van 2.998 driehoeken. Het losse model meet op 1:1000 15,07 × 9,62 × 23,43 mm. De geometrische 45°-controle en beide steunsimulaties geven op 1:1000 geen steun. Bambu Studio maakte op 1:1000 117 lagen van 0,2 mm zonder steun. Dezelfde printerconfiguratie maakte op 1:100 1.172 lagen zonder steun, terwijl de V3-kaartsimulatie voor die schaal circa 537 mm³ extra materiaal rond de dubbele torenbogen berekent, ongeveer 0,042% van het modelvolume.
+
+Na controle op de kaart met detailmodellen uit en aan is een proefexport gemaakt van 100 × 100 mm op 1:1000. De volledige kerk inclusief torennaald valt binnen de uitsnede. De vakwerkhuisjes en de glazen verbinding staan in de export onder hun eigen BAG-nummer.
+
+[Controlekaart](http://127.0.0.1:3000/kaart/rd/188845.17/334310.30/1:380/1x1/0.38)

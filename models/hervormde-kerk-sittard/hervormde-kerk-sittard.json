@@ -1,0 +1,59 @@
+{
+  "name": "Hervormde Kerk (Gruizenkerkje)",
+  "file": "hervormde-kerk-sittard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188845,
+    334310
+  ],
+  "xAxis": [
+    0.4650120205302382,
+    0.8853043661715361
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      8.9,
+      4.5
+    ],
+    [
+      7.8,
+      -3
+    ],
+    [
+      0,
+      -6.2
+    ],
+    [
+      -4.7,
+      5.25
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1883100000009611"
+  ],
+  "description": "Hervormde zaalkerk in Sittard, met een asymmetrische dwarskap en een vierkante traptoren die overgaat in een leien koepel en achtkantige lantaarn.",
+  "realWorld": {
+    "groundNapM": 44.07,
+    "ridgeNapM": 54.94,
+    "northEastGableTopNapM": 55.53,
+    "towerCorniceNapM": 60.2,
+    "cupolaTopNapM": 67,
+    "ahnTowerPeakNapM": 68.465
+  },
+  "sources": [
+    "https://www.monumenten.nl/monument/33668",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/sittard/protestantse-kerk-sittard-gruizenkerkje",
+    "https://www.historiesittard.nl/sittardintro/Nederlands%20Hervormde%20Kerk.html",
+    "https://www.joostpennings.nl/Monumenten/1036/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1883100000009611",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "hervormde-kerk-sittard-1-100.stl",
+    "hervormde-kerk-sittard-1-1000.stl"
+  ]
+}
