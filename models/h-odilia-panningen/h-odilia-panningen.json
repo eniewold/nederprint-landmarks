@@ -1,0 +1,61 @@
+{
+  "name": "Sint-Odiliakapel",
+  "file": "h-odilia-panningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    197163,
+    371589
+  ],
+  "xAxis": [
+    0.9059386379797358,
+    0.42340900346523225
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -2.85,
+      -0.1
+    ],
+    [
+      2.4,
+      -0.5
+    ],
+    [
+      0.1,
+      2.08
+    ],
+    [
+      0.4,
+      -2.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1894100000281186"
+  ],
+  "description": "Rechthoekige wegkapel met een zadeldak met donkere dakpannen, halfrond bovenlicht en een betonnen luifel bij de zuidwestelijke ingang.",
+  "printFiles": [
+    "h-odilia-panningen-1-100.stl",
+    "h-odilia-panningen-1-1000.stl"
+  ],
+  "realWorld": {
+    "lengthM": 3.47,
+    "widthM": 2.86,
+    "highestPointM": 4.49,
+    "groundNapM": 32.59,
+    "footprintLengthM": 3.145,
+    "footprintWidthM": 2.691,
+    "roofRidgeM": 4.49
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1894100000281186",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/panningen/odiliakapel-panningen",
+    "https://opgoeiegrond.nl/locaties",
+    "https://berrynales.blogspot.com/2026/09/nog-even-weg-voor-de-slachting-12-af-en.html",
+    "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.33204%2C5.99226&heading=195&pitch=7",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Odiliakapel_(Panningen)",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ]
+}
