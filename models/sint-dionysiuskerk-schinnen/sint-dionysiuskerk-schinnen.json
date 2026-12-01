@@ -1,0 +1,63 @@
+{
+  "name": "Sint-Dionysiuskerk",
+  "file": "sint-dionysiuskerk-schinnen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    190224,
+    328113
+  ],
+  "xAxis": [
+    0.9387939948933653,
+    0.3444790779599769
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      0,
+      -16
+    ],
+    [
+      -28,
+      0
+    ],
+    [
+      -12,
+      10
+    ],
+    [
+      23,
+      4
+    ],
+    [
+      35,
+      28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0962100000208197"
+  ],
+  "description": "Basilicale kruiskerk op de kerkheuvel van Schinnen met een westtoren, drie beuken, een driezijdig koor, een dakruiter en aangebouwde pastorie en dienstwoning die hetzelfde BAG-pand vormen.",
+  "realWorld": {
+    "groundNapM": 70.76,
+    "towerEaveNapM": 95.03,
+    "towerRoofTipNapM": 107.11,
+    "riderRoofTipNapM": 97.68,
+    "ahnRoofPeakNapM": 106.6
+  },
+  "sources": [
+    "https://www.monumenten.nl/monument/33329",
+    "https://www.monumenten.nl/monument/33331",
+    "https://beekdaelen.bestuurlijkeinformatie.nl/Document/View/bf1cc17b-307e-4428-9f55-bd51e5780ca7#page=39",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/schinnen/dionysius",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0141.php",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0962100000208197",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-dionysiuskerk-schinnen-1-100.stl",
+    "sint-dionysiuskerk-schinnen-1-1000.stl"
+  ]
+}
