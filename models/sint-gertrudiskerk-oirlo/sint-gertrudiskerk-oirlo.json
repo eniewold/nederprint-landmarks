@@ -1,0 +1,58 @@
+{
+  "name": "Sint-Gertrudiskerk",
+  "file": "sint-gertrudiskerk-oirlo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    200098,
+    391521
+  ],
+  "xAxis": [
+    0.9745268727865771,
+    0.2242707609493812
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      0,
+      -14
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      22,
+      3
+    ],
+    [
+      -23,
+      2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0984100000407908"
+  ],
+  "description": "Asymmetrische basiliek met laatgotisch koor, hoge noordelijke en lage zuidelijke zijbeuk, westtoren met naaldspits, doopkapel en sacristie.",
+  "printFiles": [
+    "sint-gertrudiskerk-oirlo-1-1000.stl"
+  ],
+  "realWorld": {
+    "lengthM": 39.97,
+    "widthM": 23.71,
+    "highestPointM": 40.2,
+    "groundNapM": 23.99,
+    "naveRidgeM": 19.69,
+    "choirRidgeM": 17.56
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/37225",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/oirlo/gertrudis",
+    "https://commons.wikimedia.org/wiki/Category:Gertrudiskerk_(Oirlo)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0984100000407908",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ]
+}
