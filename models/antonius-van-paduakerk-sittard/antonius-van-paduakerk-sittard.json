@@ -1,0 +1,71 @@
+{
+  "name": "Antonius van Paduakerk",
+  "file": "antonius-van-paduakerk-sittard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187959,
+    333537
+  ],
+  "xAxis": [
+    0.9597072623390667,
+    -0.281001727065251
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -31,
+      0
+    ],
+    [
+      -15,
+      12
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      24,
+      18
+    ],
+    [
+      31,
+      0
+    ],
+    [
+      20,
+      -19
+    ],
+    [
+      0,
+      -14
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1883100000003488"
+  ],
+  "description": "Eenbeukige voormalige Antonius van Paduakerk in Ophoven, Sittard, met spitsboogportaal, pseudotransept, vieringdakruiter en driezijdig koor met noordelijke uitbreiding.",
+  "realWorld": {
+    "groundNapM": 50.76,
+    "ridgeNapM": 71.78,
+    "choirRoofRidgeNapM": 67.5,
+    "northWingRidgeNapM": 62.71,
+    "roofTurretTipNapM": 80.68,
+    "ahnRoofTurretPeakNapM": 75.99
+  },
+  "sources": [
+    "https://www.rk-kerken-sittard.nl/?page_id=763",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/ophoven/antonius-van-padua",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0149.php",
+    "https://www.archimon.nl/limburg/sittard.html",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1883100000003488",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "antonius-van-paduakerk-sittard-1-100.stl",
+    "antonius-van-paduakerk-sittard-1-1000.stl"
+  ]
+}
