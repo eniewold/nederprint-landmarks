@@ -1,0 +1,70 @@
+{
+  "name": "Theuniskapel Weert",
+  "file": "theuniskapel-weert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    176016,
+    361173
+  ],
+  "xAxis": [
+    0.9661352684070283,
+    -0.2580361275869703
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -9.2,
+      0
+    ],
+    [
+      -8.7,
+      3.95
+    ],
+    [
+      -8.7,
+      -4.2
+    ],
+    [
+      -3,
+      -4.3
+    ],
+    [
+      2,
+      4.2
+    ],
+    [
+      6.9,
+      -4.55
+    ],
+    [
+      10.5,
+      1.5
+    ],
+    [
+      10.3,
+      -1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0988100000024223"
+  ],
+  "description": "Antoniuskapel uit 1723 met houten dakruiter, westelijke puntgevel en een eigen toegang in het driezijdige koor.",
+  "realWorld": {
+    "groundNapM": 34.93,
+    "ridgeNapM": 44.48,
+    "spireTopNapM": 49.77
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/38454",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/weert/theuniskapel-st-antoniuskapel",
+    "https://www.hartvanlimburg.nl/nl/locatie/sint-teuniskapel",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0988100000024223",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "theuniskapel-weert-1-100.stl",
+    "theuniskapel-weert-1-1000.stl"
+  ]
+}
