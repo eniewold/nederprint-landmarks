@@ -1,0 +1,55 @@
+{
+  "name": "Sint-Jozefkapel",
+  "file": "sint-jozefkapel-sevenum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198944.5,
+    380619.8
+  ],
+  "xAxis": [
+    0.9991228300988584,
+    -0.04187565372919962
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      0,
+      2
+    ],
+    [
+      -2.8,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      -2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1507100000246920"
+  ],
+  "description": "Wit gepleisterde Sint-Jozefkapel aan de Renkensstraat in Sevenum, met gezwenkte klokgevel, korfboogportaal, hoeklisenen en een leien dak boven de driezijdige sluiting.",
+  "realWorld": {
+    "groundNapM": 28.02,
+    "ridgeNapM": 32.04,
+    "frontGableTopNapM": 32.7
+  },
+  "sources": [
+    "https://www.monumenten.nl/monument/33581",
+    "https://www.horstaandemaas.nl/file/van-erfgoed-naar-omgevingswaarden-pdf#page=197",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/sevenum/jozefkapel-sevenum",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Josefkapel_(Sevenum)",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-jozefkapel-sevenum-1-100.stl",
+    "sint-jozefkapel-sevenum-1-1000.stl"
+  ]
+}
