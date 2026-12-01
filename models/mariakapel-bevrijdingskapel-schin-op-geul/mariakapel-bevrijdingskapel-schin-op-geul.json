@@ -1,0 +1,54 @@
+{
+  "name": "Mariakapel / Bevrijdingskapel",
+  "file": "mariakapel-bevrijdingskapel-schin-op-geul.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    189435,
+    318177
+  ],
+  "xAxis": [
+    -0.9225380894562464,
+    0.3859060423243185
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -2.6,
+      0.33
+    ],
+    [
+      -2.4,
+      0.33
+    ],
+    [
+      -1.5,
+      1.95
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0994100002017555"
+  ],
+  "description": "Natuurstenen Mariakapel in Schoonbron met een brede neogotische portaalboog, hoekberen met pinakels, ondiepe spitsboogvensters en een leien schilddak.",
+  "realWorld": {
+    "groundNapM": 79.82,
+    "rearTerrainNapM": 79.44,
+    "frontGableCopingNapM": 84.33,
+    "rearFinialNapM": 84.12,
+    "ahnRoofPeakNapM": 83.83
+  },
+  "sources": [
+    "https://www.valkenburg.nl/voor-inwoners-en-ondernemers/kerngegevens-gemeentelijke-monumenten",
+    "https://heemkundesjin.nl/periodieken-pdf/17-kapelletje_schoonbron.pdf",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/schoonbron/mariakapel-schoonbron-bevrijdingskapel",
+    "https://commons.wikimedia.org/wiki/Category:Mariakapel_(Schoonbron)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0994100002017555",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "mariakapel-bevrijdingskapel-schin-op-geul-1-100.stl",
+    "mariakapel-bevrijdingskapel-schin-op-geul-1-1000.stl"
+  ]
+}
