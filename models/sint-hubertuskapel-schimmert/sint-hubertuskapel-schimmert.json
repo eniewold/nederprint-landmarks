@@ -1,0 +1,52 @@
+{
+  "name": "Sint-Hubertuskapel",
+  "file": "sint-hubertuskapel-schimmert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    185348,
+    322421
+  ],
+  "xAxis": [
+    -0.7604059656000308,
+    -0.6494480483301838
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -2.4,
+      -0.17
+    ],
+    [
+      0,
+      1.8
+    ],
+    [
+      -0.7,
+      -2.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0951100000009634"
+  ],
+  "description": "Bakstenen Sint-Hubertuskapel in Groot Haasdal met een rondboogportaal en kruisnis, één rondboograam per zijde, driezijdig koor en achtkantige dakruiter.",
+  "realWorld": {
+    "groundNapM": 130.01,
+    "ridgeNapM": 134.82,
+    "riderRoofTipNapM": 136.78,
+    "ahnRoofPeakNapM": 136.2
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/groot-haasdal/hubertuskapel-groot-haasdal",
+    "https://veldkruus.nl/kruisVdMnd.php?dtm=2014-12-01",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Hubertuskapel_(Groot_Haasdal)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0951100000009634",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-hubertuskapel-schimmert-1-100.stl",
+    "sint-hubertuskapel-schimmert-1-1000.stl"
+  ]
+}
