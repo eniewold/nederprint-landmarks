@@ -1,0 +1,90 @@
+{
+  "name": "Sint-Catharinakerk",
+  "file": "sint-catharinakerk-ulestraten.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    182936,
+    324118
+  ],
+  "xAxis": [
+    0.849892692986864,
+    0.5269557954966776
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -20.8,
+      0.12
+    ],
+    [
+      -19.8,
+      5.1
+    ],
+    [
+      -13,
+      8.15
+    ],
+    [
+      -7,
+      8.95
+    ],
+    [
+      0,
+      9.2
+    ],
+    [
+      7,
+      8.45
+    ],
+    [
+      15,
+      10
+    ],
+    [
+      18.7,
+      3
+    ],
+    [
+      18.9,
+      -1
+    ],
+    [
+      16,
+      -8
+    ],
+    [
+      -5,
+      -9
+    ],
+    [
+      -17.5,
+      -4.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0938100000003557"
+  ],
+  "description": "Driebeukige Sint-Catharinakerk met ingesnoerde westtorenspits, doopkapel, traptoren en driezijdig koor.",
+  "realWorld": {
+    "groundNapM": 109.27,
+    "naveRidgeNapM": 127.51,
+    "towerCorniceNapM": 132.83,
+    "towerRoofTipNapM": 149.45
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/507230",
+    "https://federatie-edithstein.nl/ulestraten/het-kerkgebouw-st-catharina/",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/ulestraten/catharina",
+    "https://commons.wikimedia.org/wiki/File:INT._NOORD_EN_WESTGEVELS_1909%2C_C._FRANSSEN_-_Ulestraten_-_20308021_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Catharinakerk_(Ulestraten)",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0938100000003557",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0938100000003557",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-catharinakerk-ulestraten-1-100.stl",
+    "sint-catharinakerk-ulestraten-1-1000.stl"
+  ]
+}
