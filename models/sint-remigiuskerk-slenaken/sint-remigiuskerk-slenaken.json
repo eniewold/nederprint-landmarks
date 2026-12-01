@@ -1,0 +1,72 @@
+{
+  "name": "Sint-Remigiuskerk Slenaken",
+  "file": "sint-remigiuskerk-slenaken.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188534,
+    308789
+  ],
+  "xAxis": [
+    0.8555450335836207,
+    0.5177283993663101
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      10.509,
+      -10.158
+    ],
+    [
+      12.839,
+      -6.308
+    ],
+    [
+      -12.2,
+      0
+    ],
+    [
+      -11.375,
+      7.76
+    ],
+    [
+      4.316,
+      7.615
+    ],
+    [
+      -5.7,
+      -7.55
+    ],
+    [
+      7.762,
+      -10.834
+    ],
+    [
+      13,
+      -0.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1729100001031336"
+  ],
+  "description": "Driebeukige bakstenen hallenkerk met ingebouwde westtoren, ingesnoerde achtkante leien spits en driezijdig koor met noordelijke doopkapel en zuidelijke sacristie.",
+  "realWorld": {
+    "groundNapM": 144.1317,
+    "ridgeNapM": 157.02,
+    "towerCorniceNapM": 161.93,
+    "towerRoofTipNapM": 169.32
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39266",
+    "https://www.dbnl.org/tekst/agt_001zuid01_01/agt_001zuid01_01_0017.php",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/slenaken/remigius",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1729100001031336",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-remigiuskerk-slenaken-1-100.stl",
+    "sint-remigiuskerk-slenaken-1-1000.stl"
+  ]
+}
