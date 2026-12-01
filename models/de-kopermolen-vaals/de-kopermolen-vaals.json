@@ -1,0 +1,80 @@
+{
+  "name": "De Kopermolen",
+  "file": "de-kopermolen-vaals.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    199610,
+    309108
+  ],
+  "xAxis": [
+    0.9732991931310491,
+    -0.22954015041044298
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -6.5,
+      8.52
+    ],
+    [
+      -9.01,
+      0
+    ],
+    [
+      -8.97,
+      4
+    ],
+    [
+      0,
+      9.45
+    ],
+    [
+      8.95,
+      0
+    ],
+    [
+      8.9,
+      4
+    ],
+    [
+      8.9,
+      -4
+    ],
+    [
+      -3.4,
+      -8.6
+    ],
+    [
+      0,
+      -9.6
+    ],
+    [
+      4.3,
+      -8.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0981100000003552"
+  ],
+  "description": "Achtzijdige voormalige lutherse kerk met tentdak en vier getoogde dakkapellen in Vaals.",
+  "realWorld": {
+    "groundNapM": 200.91,
+    "eaveNapM": 211.26,
+    "slateRoofTopNapM": 218.85
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/36608",
+    "https://www.dbnl.org/tekst/agt_001zuid01_01/agt_001zuid01_01_0008.php",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/vaals/evangelisch-lutherse-kerk-voormalige",
+    "https://commons.wikimedia.org/wiki/Category:Lutherse_Kerk,_Vaals",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0981100000003552",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0981100000003552",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "de-kopermolen-vaals-1-100.stl",
+    "de-kopermolen-vaals-1-1000.stl"
+  ]
+}
