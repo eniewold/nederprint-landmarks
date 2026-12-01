@@ -1,0 +1,60 @@
+{
+  "name": "Sint-Barbarakerk",
+  "file": "sint-barbarakerk-scheulder.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187021,
+    315619
+  ],
+  "xAxis": [
+    -0.31780115399170517,
+    -0.9481573848900511
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -17.9,
+      -1.4
+    ],
+    [
+      -10,
+      -7
+    ],
+    [
+      0,
+      -7
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      15,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0936100000002243"
+  ],
+  "description": "Mergelstenen zaalkerk met blinde halfronde koorsluiting, sacristie, steunberen en een neogotische noordtoren met polygonaal traptorentje en dubbel trapbordes.",
+  "realWorld": {
+    "groundNapM": 157.12,
+    "ridgeNapM": 169.86,
+    "spireRoofTipNapM": 187.6,
+    "ahnTowerPeakNapM": 187.01
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18232",
+    "https://www.dbnl.org/tekst/schu211marg01_01/schu211marg01_01_0010.php",
+    "https://commons.wikimedia.org/wiki/File:Scheulder-Kerk_(2).JPG",
+    "https://commons.wikimedia.org/wiki/File:Scheulder-Kerk_(8).jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0936100000002243",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-barbarakerk-scheulder-1-1000.stl"
+  ]
+}
