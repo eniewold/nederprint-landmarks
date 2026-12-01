@@ -1,0 +1,32 @@
+# Trappistenklooster (Berkel-Enschot)
+
+De Abdij Onze Lieve Vrouw van Koningshoeven aan de Eindhovenseweg is rijksmonument 9339. Architect A.G. de Beer ontwierp het neogotische complex in 1891–1894. De abdijkerk vormt de noordzijde van de pandhof. De refter steekt aan de zuidkant uit, de kapittelzaal werd in 1929 aan de oostvleugel toegevoegd. De brouwerij ligt ten zuiden van het abdijgedeelte. [Rijksmonumentenregister](https://monumentenregister.cultureelerfgoed.nl/monumenten/9339) · [BHIC](https://www.bhic.nl/ontdekken/verhalen/abdij-koningshoeven-in-berkel-enschot)
+
+## Plaatsing
+
+- De RD-oorsprong ligt op 137191, 394978. De lokale X-as volgt de abdijkerk vanaf de twee westtorens naar het koor onder −17,82° ten opzichte van RD-oost. De hoofdassen zijn gemeten op de dakvlakken en buitenmuren. [BAG via PDOK](https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0855100000382076) · [3D BAG LoD2.2](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000382076)
+- Het model vervangt BAG-pand **0855100000382076**. Daaronder vallen de abdijkerk, kloostervleugels, refter, kapittelzaal en de lange dienstvleugel. De projectie dekt 6.705,35 van de 6.705,39 m² binnen de BAG-contour. De gemeten noordelijke processiegang volgt de luchtfoto, het restauratieplan, de app-reconstructie en het AHN ook waar de gang buiten de geregistreerde footprint steekt. Beide hoven blijven open. [Restauratiedossier en plattegrond, Archivolt](https://www.archivolt.eu/files/projects/031/berkel-enschot-abdij-olv-van-koningshoeven-a4_w.pdf)
+- Het brouwerijpand **0855100000644032** raakt de abdij over 11,99 m langs de zuidelijke kop van de dienstvleugel. De kroon en voet van het dak volgen daar de gemeten dakvlakken. Er is geen horizontale overlap met de BAG-contour of de app-mesh van de brouwerij. De brouwerij, het proeflokaal en de overige afzonderlijke gebouwen blijven via PDOK zichtbaar. [BAG-brouwerij](https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0855100000644032)
+- De modelreferentie is +12,71 m NAP. De laagste gekozen app-terreinwaarde ligt naast de kapittelzaal op +56,60 m ellipsoïdaal. De ijking op het schip geeft 43,90 m verschil tussen app-hoogte en NAP. De vlakke voet reikt 0,64 m onder de referentie. De gekozen ankerlocaties liggen langs de gevels en hoven. [AHN5 via PDOK](https://service.pdok.nl/rws/ahn/wcs/v1_0)
+
+## Dakvlakken en bouwdelen
+
+De eenbeukige abdijkerk heeft een leien zadeldak met een nok rond +40,45 m NAP. Het hoge koor heeft een driezijdige sluiting met schilden. Daaromheen liggen de lagere kooromgang en de negen afzonderlijke straalkapellen. De traveeën hebben hoge spitsboognissen, steunberen en kleine dakkapellen. De Angelusruiter heeft een achtzijdige kloklantaarn met verdiept uitgewerkte galmgaten, vier hoekspitsen en een slanke naald tot +55,06 m NAP. [Rijksmonumentenregister](https://monumentenregister.cultureelerfgoed.nl/monumenten/9339) · [Archivolt](https://www.archivolt.eu/nl/projecten/abdij-koningshoeven)
+
+Aan het dubbele westfront staan twee vierkante torenschachten met galmopeningen en octagonale leien naalden. Elke spits heeft vier hoekspitsen. De twee naalden eindigen op +60,68 m NAP, nabij de hoogste gemeten AHN-cellen op +60,40 en +60,48 m NAP. Het gevelveld ertussen heeft een verdiept roosvenster, een topgevel met lancetnissen en een groot spitsboogportaal. [Wikimedia Commons, RCE-fotoreeks](https://commons.wikimedia.org/wiki/Category:Onze_Lieve_Vrouw_van_Koningshoeven) · [Archivolt](https://www.archivolt.eu/nl/projecten/abdij-koningshoeven)
+
+De samengevoegde vleugels hebben afzonderlijk afgelezen dakvlakken, rijen dakkapellen en vensters. De lagere kloostergangen behouden de vier zijden van de grote pandhof. De gevel aan de westzijde heeft een risalerend portaal. De twee kleinere hoektorens, de refter, de kapittelzaal, het ronde uitbouwtje in de kleine hof, de lagere verbindingsgangen en de lange dienstvleugel zijn herkenbaar in de plattegrond en op de foto’s. [Restauratiefoto’s van Archivolt](https://www.archivolt.eu/nl/projecten/abdij-koningshoeven) · [Monumenten in Nederland](https://www.dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0021.php)
+
+De geledingen, hoekspitsen, venstertraveeën, galmgaten, lijsten, kleine dakkapellen en schoorstenen zijn uit foto’s en het AHN benaderd. De naalden hebben een kleine afgeplatte top om op 1:1000 te kunnen afdrukken. De galmgaten en vensters zijn blinde uitsparingen. Glasroeden, maaswerk, het dunne metaal op de spitsen en fijn metselreliëf zijn weggelaten. [Schuine referentiefoto’s, Rijksdienst voor het Cultureel Erfgoed](https://commons.wikimedia.org/wiki/Category:Onze_Lieve_Vrouw_van_Koningshoeven)
+
+## Controle
+
+De exacte productie-PDOK en het model zijn vanuit vijf bijpassende hoeken naast bronfoto’s gezet. Uit het westen toont het model de twee naalden, het roosvenster en het toegangsrisaliet. De schuine bovenaanzichten tonen de open hoven, de Angelusruiter, de afzonderlijke kappen van de straalkapellen en de lengte van de dienstvleugel. Aan de koorzijde blijven de kapittelzaal en het hoogteverschil tussen koor en omgang leesbaar.
+
+Van de 26.699 vergeleken AHN-DSM-cellen ligt 83,6% binnen 1 m en 88,9% binnen 2 m. Bij de bestaande PDOK-reconstructie is dat 88,0% en 91,6%. Hoofdafwijkingen zijn lokale randen, de lage gangen en de gedetailleerde koorsluiting. In de zone van de dubbele westspitsen ligt het model op 88,7% binnen 2 m. De bestaande PDOK-reconstructie heeft in die zone geen bruikbare spitsgeometrie en haalt 0%. De gemiddelde absolute afwijking daalt er van 25,56 naar 1,07 m.
+
+De GLB bevat één gesloten massa van 30.060 driehoeken met twee doorlopende hoven. De STL's meten 91,46 × 206,78 × 48,61 mm op 1:1000 en 914,63 × 2.067,85 × 486,10 mm op 1:100. Beide STL's en de GLB hebben buiten de vlakke bodem nul neerwaartse facetten steiler dan 45°. Steunmethoden V2 en V3 genereren op beide schalen nul steunonderdelen. Bambu Studio maakte daar 243 lagen zonder steun. De generator produceert beide STL's, de GLB en JSON byte-identiek bij herhaling.
+
+[Controlekaart](http://127.0.0.1:3000/kaart/rd/137190.53/394978.25/1:1300/1x1/359.8)
+
+Kaartlaag aan en uit vergeleken. De proefexport van 300 × 300 mm op 1:1000 omvat de volledige abdij, met gemeten lengte 221,31 mm in RD-richting, inclusief beide open hoven en de hoogste torenspits. V3 op 45° maakte geen steunobject voor de abdij. [Controlekaart](http://127.0.0.1:3000/kaart/rd/137190.53/394978.25/1:1300/1x1/359.8)
