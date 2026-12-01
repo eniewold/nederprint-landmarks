@@ -1,0 +1,60 @@
+{
+  "name": "Minderbroederskerk",
+  "file": "minderbroederskerk-roermond.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    196876,
+    355961
+  ],
+  "xAxis": [
+    0.9970259114907425,
+    -0.07706706051260896
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -24,
+      0
+    ],
+    [
+      0,
+      -14.8
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      26,
+      0
+    ],
+    [
+      14,
+      7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0957100000260675"
+  ],
+  "description": "Driebeukige gotische hallenkerk met natuurstenen westbouw, drie zadeldaken, zuidelijke muur, driezijdig koor en achtkantige dakruiter met leien naaldspits.",
+  "realWorld": {
+    "groundNapM": 24.88,
+    "ridgeNapM": 44.8,
+    "spireRoofTipNapM": 56.8
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/32579",
+    "https://pg-roermond.nl/historie-minderbroederskerk/",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/roermond/minderbroederskerk-voormaligeprotestantse-kerk",
+    "https://commons.wikimedia.org/wiki/File:NH_kerk_Roermond_1.jpg",
+    "https://commons.wikimedia.org/wiki/File:Roermond_Minderbroederskerk_5666.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0957100000260675",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "minderbroederskerk-roermond-1-1000.stl"
+  ]
+}
