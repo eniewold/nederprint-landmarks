@@ -1,0 +1,56 @@
+{
+  "name": "Koningin des Hemelskapel",
+  "file": "koningin-des-hemelskapel-sittard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188594.5195,
+    334282.707
+  ],
+  "xAxis": [
+    0.1616038211033613,
+    -0.9868557164068072
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      2.4,
+      0
+    ],
+    [
+      -2.4,
+      0
+    ],
+    [
+      0,
+      -1.92
+    ],
+    [
+      0,
+      2.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1883100000009675"
+  ],
+  "description": "Mariakapel aan de Wieër met een verbredende bakstenen fronttop, een rondboogportaal, ronde vensters en vier diagonale gemetselde hoekkolommen met hardstenen bollen.",
+  "realWorld": {
+    "groundNapM": 44.5567,
+    "ridgeNapM": 50.06,
+    "eaveNapM": 48.45,
+    "cornerFinialTopNapM": 46.32
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/sittard/kapel-koningin-des-hemels",
+    "https://www.charlesvos.nl/religieuze-werken/overig-religieus-werk/limburg-excl-maastricht/onze-lieve-vrouwe-van-de-vrede-kapel-de-wieer-sittard/",
+    "https://basilieksittard.com/wp-content/uploads/2022/04/marialint-sittard-noord-3.pdf#page=5",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1883100000009675",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "koningin-des-hemelskapel-sittard-1-100.stl",
+    "koningin-des-hemelskapel-sittard-1-1000.stl"
+  ]
+}
