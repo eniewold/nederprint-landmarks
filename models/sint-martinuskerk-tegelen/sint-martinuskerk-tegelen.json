@@ -1,0 +1,76 @@
+{
+  "name": "Sint-Martinuskerk",
+  "file": "sint-martinuskerk-tegelen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    207282,
+    372968
+  ],
+  "xAxis": [
+    0.9884938868086836,
+    0.1512608202472192
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -28.1598,
+      12.6551
+    ],
+    [
+      5.0954,
+      21.7293
+    ],
+    [
+      16.0849,
+      17.5185
+    ],
+    [
+      -33.02,
+      1.42
+    ],
+    [
+      -12.4,
+      -10.4
+    ],
+    [
+      2.5,
+      -15.4
+    ],
+    [
+      11.3,
+      -23.02
+    ],
+    [
+      27.0094,
+      -0.3394
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0983100000023272"
+  ],
+  "description": "Neogotische Sint-Martinuskerk met verhoogde laatgotische westtoren, langsbeuken, dwarsschip, dakruiter en vijfzijdig gesloten koor in Tegelen.",
+  "realWorld": {
+    "groundNapM": 19.36,
+    "naveRidgeNapM": 44.16,
+    "towerCorniceNapM": 60.27,
+    "towerRoofTipNapM": 86.35,
+    "roofTurretTipNapM": 56.15
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34982",
+    "https://archief.venlo.nl/sites/default/files/inline_files/Tegelenclopedie.pdf#page=63",
+    "https://lgog.nl/activititeiten/bezoek-sint-martinuskerk-tegelen",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/tegelen/martinus",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Martinuskerk_(Tegelen)",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0160.php",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0983100000023272",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0983100000023272",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-martinuskerk-tegelen-1-100.stl",
+    "sint-martinuskerk-tegelen-1-1000.stl"
+  ]
+}
