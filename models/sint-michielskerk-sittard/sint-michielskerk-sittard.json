@@ -1,0 +1,84 @@
+{
+  "name": "Sint-Michielskerk",
+  "file": "sint-michielskerk-sittard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188947,
+    334436
+  ],
+  "xAxis": [
+    0.551092567577745,
+    0.8344441155407404
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -23.2,
+      6.549
+    ],
+    [
+      -25.12,
+      0.1
+    ],
+    [
+      -25.12,
+      -6.8
+    ],
+    [
+      -10.785,
+      -8.621
+    ],
+    [
+      -3,
+      -8.7
+    ],
+    [
+      5,
+      -8.7
+    ],
+    [
+      13.2,
+      -8.7
+    ],
+    [
+      18.55,
+      -8.55
+    ],
+    [
+      24.4,
+      0
+    ],
+    [
+      24.365,
+      6.204
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1883100000010649"
+  ],
+  "description": "Eenbeukige Paterskerk in Sittard met barokke marktgevel, driezijdig koor, ingesnoerde dakruiter en tweelaagse sacristie.",
+  "realWorld": {
+    "groundNapM": 43.702,
+    "ridgeNapM": 64.31,
+    "facadePedimentTipNapM": 64.92,
+    "facadeCrossTopNapM": 66.31,
+    "roofTurretTopNapM": 74.03,
+    "ahnPeakNapM": 74.808
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/33702",
+    "https://www.rk-kerken-sittard.nl/?page_id=401",
+    "https://www.openmonumentendag.nl/monument/st-michielskerk-2/",
+    "https://www.christelijk-bouwen-door-de-eeuwen-heen.nl/barokarchitectuur-nederland/sint-michielskerk-sittard",
+    "https://www.historiesittard.nl/sittardintro/St.-Michielskerk.html",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1883100000010649",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-michielskerk-sittard-1-100.stl",
+    "sint-michielskerk-sittard-1-1000.stl"
+  ]
+}
