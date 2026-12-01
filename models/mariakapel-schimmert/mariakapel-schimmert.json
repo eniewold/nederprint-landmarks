@@ -1,0 +1,56 @@
+{
+  "name": "Mariakapel Kruis-Schimmert",
+  "file": "mariakapel-schimmert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    184982,
+    324101
+  ],
+  "xAxis": [
+    -0.37460659341591207,
+    -0.9271838545667874
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -1.85,
+      1.78
+    ],
+    [
+      -2,
+      -2.14
+    ],
+    [
+      0,
+      -3
+    ],
+    [
+      0,
+      2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0951100000009657"
+  ],
+  "description": "Neogotische bakstenen wegkapel op Kruis met spitsboogportaal, frontpinakels, driezijdig koor, een dakruitertje en een ronde gemetselde bordestrap.",
+  "realWorld": {
+    "groundNapM": 132.56,
+    "ridgeNapM": 136.61,
+    "riderRoofTipNapM": 137.34,
+    "ahnRoofPeakNapM": 136.92
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/kruis-schimmert/mariakapel-kruis-schimmert",
+    "https://020apps.nl/mip/beschrijvingen/Mijnstreek.pdf#page=138",
+    "https://commons.wikimedia.org/wiki/Category:Mariakapel_(Kruis)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0951100000009657",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "mariakapel-schimmert-1-100.stl",
+    "mariakapel-schimmert-1-1000.stl"
+  ]
+}
