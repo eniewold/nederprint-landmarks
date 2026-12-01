@@ -1,0 +1,81 @@
+{
+  "name": "Mariakapel Velden",
+  "file": "mariakapel-velden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    209872.8885,
+    381102.04025
+  ],
+  "xAxis": [
+    0.6047357310096209,
+    0.7964262022562162
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      1.74,
+      0
+    ],
+    [
+      1.72,
+      -0.7
+    ],
+    [
+      1.72,
+      0.7
+    ],
+    [
+      -1.73,
+      0
+    ],
+    [
+      -1.73,
+      -0.7
+    ],
+    [
+      0,
+      -1.49
+    ],
+    [
+      0,
+      1.49
+    ],
+    [
+      -0.75,
+      1.49
+    ],
+    [
+      0.75,
+      1.49
+    ],
+    [
+      -0.75,
+      -1.49
+    ],
+    [
+      0.75,
+      -1.49
+    ]
+  ],
+  "description": "Vrijstaande veldkapel op de Vilgert uit 1812 met gemetselde kopgevels, rondboogportaal en pannenzadeldak.",
+  "realWorld": {
+    "groundNapM": 19.159,
+    "ridgeNapM": 21.903,
+    "gableTopNapM": 21.999
+  },
+  "sources": [
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/overigbouwwerk/items/e9ec4b04-b175-5a91-a582-4357694e9364",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/velden/mariakapel-vilgert",
+    "https://archief.venlo.nl/sites/default/files/inline_files/Aangepast%20versie%20encyclopedie%20Arcen-Velden-Lomm.pdf#page=89",
+    "https://www.kruisenenkapellenlimburg.nl/files/3855/k%26k-nummer%2B63.pdf#page=7",
+    "https://www.visitnoordlimburg.nl/nl/mariakapel-vilgert-velden",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "mariakapel-velden-1-1000.stl",
+    "mariakapel-velden-1-100.stl"
+  ]
+}
