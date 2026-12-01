@@ -1,0 +1,75 @@
+{
+  "name": "Sint-Lambertuskerk",
+  "file": "sint-lambertuskerk-swalmen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    200305,
+    360376
+  ],
+  "xAxis": [
+    -0.13052619222005138,
+    0.9914448613738105
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -33.2203,
+      -1.4261
+    ],
+    [
+      -24.9625,
+      0.0083
+    ],
+    [
+      29.24,
+      -3.14
+    ],
+    [
+      13.74,
+      21.24
+    ],
+    [
+      3,
+      -9.6
+    ],
+    [
+      -37,
+      -22.87
+    ],
+    [
+      -31.67,
+      -4.56
+    ],
+    [
+      -38.8,
+      -19.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0957100000243322"
+  ],
+  "description": "Driebeukige Sint-Lambertuskerk met westtoren, koor, zijruimten, verbindingsgang, pastorie en voormalig tolhuis aan de Markt en Brugstraat in Swalmen.",
+  "realWorld": {
+    "groundNapM": 19.76,
+    "naveRidgeNapM": 47.45,
+    "towerCorniceNapM": 55.08,
+    "towerRoofTipNapM": 76.12,
+    "presbyteryRidgeNapM": 35.29
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34966",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/524395",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/swalmen/lambertus",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Lambertuskerk,_Swalmen",
+    "https://www.dbnl.org/tekst/sten009monu08_01/sten009monu08_01_0158.php",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0957100000243322",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0957100000243322",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-lambertuskerk-swalmen-1-100.stl",
+    "sint-lambertuskerk-swalmen-1-1000.stl"
+  ]
+}
