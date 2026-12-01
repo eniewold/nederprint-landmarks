@@ -1,0 +1,84 @@
+{
+  "name": "Moeselkapel",
+  "file": "moeselkapel-weert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    177985,
+    361422
+  ],
+  "xAxis": [
+    0.13457422306166056,
+    0.9909035162352339
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      10.4,
+      -0.085
+    ],
+    [
+      9.2,
+      2.1
+    ],
+    [
+      9.2,
+      -2.16
+    ],
+    [
+      7.9,
+      4.2
+    ],
+    [
+      7.9,
+      -4.3
+    ],
+    [
+      4,
+      4.8
+    ],
+    [
+      0.5,
+      4.82
+    ],
+    [
+      -3.4,
+      4.85
+    ],
+    [
+      -5.7,
+      3.2
+    ],
+    [
+      -5.7,
+      -3.3
+    ],
+    [
+      -8.5,
+      2.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0988100000032434"
+  ],
+  "description": "Neoromaanse bedevaartskapel met ronde apsis, blindnissen langs de zijwanden en een vierkante ingangs- en klokkentoren.",
+  "realWorld": {
+    "groundNapM": 31.89,
+    "ridgeNapM": 41.73,
+    "towerTopNapM": 45.23,
+    "apseRadiusM": 2.517
+  },
+  "sources": [
+    "https://bedevaart.meertens.knaw.nl/plaats/1346",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/weert/moeselkapel",
+    "https://www.elswonderewereld.nl/heden-wordt-verleden/heden-wordt-verleden-6",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/0988100000032434",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0988100000032434",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0"
+  ],
+  "printFiles": [
+    "moeselkapel-weert-1-100.stl",
+    "moeselkapel-weert-1-1000.stl"
+  ]
+}
