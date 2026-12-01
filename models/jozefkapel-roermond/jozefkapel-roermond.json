@@ -1,0 +1,54 @@
+{
+  "name": "Sint-Josephkapel De Weerd",
+  "file": "jozefkapel-roermond.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    195961,
+    357857
+  ],
+  "xAxis": [
+    0.7615383075367368,
+    0.6481199010631309
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -10,
+      0
+    ],
+    [
+      0,
+      -5
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      -5,
+      -4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0957100000239080"
+  ],
+  "description": "Eenbeukige bakstenen Sint-Josephkapel in De Weerd met spitsboogvensters, steunberen, schilddakportaal, klokkenmuur en driezijdige koorsluiting.",
+  "realWorld": {
+    "groundNapM": 18.68,
+    "ridgeNapM": 28.4,
+    "bellTopNapM": 30.72
+  },
+  "sources": [
+    "https://www.rura.nl/projecten/onroerende-zaken/sint-josephkapel/",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/roermond/jozefkapel-de-weerd",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0957100000239080",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "jozefkapel-roermond-1-100.stl",
+    "jozefkapel-roermond-1-1000.stl"
+  ]
+}
