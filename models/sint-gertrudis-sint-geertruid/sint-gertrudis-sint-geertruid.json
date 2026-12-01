@@ -1,0 +1,69 @@
+{
+  "name": "Sint-Gertrudiskerk",
+  "file": "sint-gertrudis-sint-geertruid.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    181601,
+    311806
+  ],
+  "xAxis": [
+    0.9770455744352636,
+    0.21303038627497659
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -13.2,
+      0
+    ],
+    [
+      -8,
+      8
+    ],
+    [
+      0,
+      -7.2
+    ],
+    [
+      10,
+      -9
+    ],
+    [
+      14.5,
+      0
+    ],
+    [
+      12.5,
+      12.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0936100000007457",
+    "NL.IMBAG.Pand.0936100000007460"
+  ],
+  "description": "Driebeukige Sint-Gertrudiskerk in Sint Geertruid met mergelen westtoren, gedeelde leien kap, driezijdig koor, doopkapel, grafkapel en noordelijke sacristie.",
+  "realWorld": {
+    "groundNapM": 134.544,
+    "ridgeNapM": 148.06,
+    "towerCorniceNapM": 150.62,
+    "towerRoofTipNapM": 164.31,
+    "ahnTowerPeakNapM": 164.41
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34688",
+    "https://www.heemkundestgeertruid.nl/historie/kerk",
+    "https://www.dbnl.org/tekst/agt_001zuid02_01/agt_001zuid02_01_0019.php",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/geertruid-st/gertrudis",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Gertrudiskerk_(Sint_Geertruid)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0936100000007457",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0936100000007460",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0"
+  ],
+  "printFiles": [
+    "sint-gertrudis-sint-geertruid-1-100.stl",
+    "sint-gertrudis-sint-geertruid-1-1000.stl"
+  ]
+}
