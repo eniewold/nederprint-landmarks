@@ -1,0 +1,78 @@
+{
+  "name": "Sint-Lambertuskerk Swolgen",
+  "file": "sint-lambertuskerk-swolgen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    205683,
+    389457
+  ],
+  "xAxis": [
+    0.9971851335251157,
+    -0.0749787268263277
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -14.476,
+      -10.866
+    ],
+    [
+      -1.014,
+      -9.8538
+    ],
+    [
+      13.2465,
+      -12.7928
+    ],
+    [
+      22.3448,
+      -7.0946
+    ],
+    [
+      21.6325,
+      2.3787
+    ],
+    [
+      15.5107,
+      10.4424
+    ],
+    [
+      1.4376,
+      10.8884
+    ],
+    [
+      -12.2868,
+      13.3664
+    ],
+    [
+      -18.8922,
+      7.8556
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1507100000005621"
+  ],
+  "description": "Laatgotisch driezijdig koor, herbouwde pseudobasiliek met westtransept, noordportaal, sacristie, vier dakkapellen, dakruiter en toren met ingesnoerde spits en uivormige bekroning.",
+  "realWorld": {
+    "groundNapM": 19.4803,
+    "mainRidgeNapM": 36.9,
+    "choirRidgeNapM": 34.64,
+    "bellTowerRoofNapM": 46.46,
+    "towerTipNapM": 54.59,
+    "riderTipNapM": 43.26
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/28443",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/swolgen/lambertus",
+    "https://commons.wikimedia.org/wiki/File:Swolgen_drone_panorama.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1507100000005621",
+    "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/wcs/v1_0",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items"
+  ],
+  "printFiles": [
+    "sint-lambertuskerk-swolgen-1-100.stl",
+    "sint-lambertuskerk-swolgen-1-1000.stl"
+  ]
+}
