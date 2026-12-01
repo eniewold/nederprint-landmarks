@@ -1,0 +1,60 @@
+{
+  "name": "Heilige-Maagdenkapel (Swartbroek)",
+  "file": "heilige-maagdenkapel-weert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    182332.90874,
+    360405.990286
+  ],
+  "xAxis": [
+    -0.9082527475652371,
+    -0.4184219718659593
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      3.65,
+      0
+    ],
+    [
+      3.5,
+      -1.5
+    ],
+    [
+      -3.62,
+      0
+    ],
+    [
+      0,
+      2.4
+    ],
+    [
+      -2.5,
+      2.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0988100000000921"
+  ],
+  "description": "De in 1875 gebouwde en in 1882 vergrote kapel van de Heilige Drie Gezusters in Swartbroek, met pannenzadeldak, drie rondboogvensters per zijgevel en gemetselde lisenen.",
+  "realWorld": {
+    "groundNapM": 29.3363,
+    "sourceRidgeNapM": 33.65,
+    "estimatedRidgeCoverNapM": 33.7194
+  },
+  "sources": [
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/swartbroek/bertilia-geneveva-en-eutropiakapel-swartbroek",
+    "https://www.dorpsraad-swartbroek.nl/bezienswaardigheid/het-kapelletje-van-de-h-drie-gezusters/",
+    "https://www.weert.nl/Downloads/Herijking%20monumentenlijst%20Weert.pdf#page=39",
+    "https://bedevaart.meertens.knaw.nl/plaats/744",
+    "https://bagviewer.kadaster.nl/lvbag/bag-viewer/index.html#?searchQuery=0988100000000921",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0988100000000921",
+    "https://www.ahn.nl/dataroom"
+  ],
+  "printFiles": [
+    "heilige-maagdenkapel-weert-1-1000.stl",
+    "heilige-maagdenkapel-weert-1-100.stl"
+  ]
+}
