@@ -1,0 +1,55 @@
+{
+  "name": "Mariakapel bij Californië, Venlo",
+  "file": "acgp-venlo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    205290.409039,
+    381302.223809
+  ],
+  "xAxis": [
+    0.8770037560615076,
+    0.48048351881621054
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -2,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      1.5,
+      1.3
+    ],
+    [
+      1.5,
+      -1.3
+    ]
+  ],
+  "description": "Bakstenen Mariakapel uit 1898 aan de Venrayseweg, met diepe spitsboog, ronde zijvensters en het gevelplaatje A.C.G.P.",
+  "realWorld": {
+    "groundNapM": 24.2401,
+    "eavesHeightM": 2.98,
+    "estimatedRidgeHeightM": 4.03
+  },
+  "sources": [
+    "https://www.commissiemer.nl/docs/mer/p20/p2030/2030-044achtergrondrapport.pdf#page=166",
+    "https://commons.wikimedia.org/wiki/File:Mariakapel_-_Horsterweg,_Grubbenvorst.jpg",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/overigbouwwerk/items/52314f29-db2c-54de-aae5-7f38888ce787",
+    "https://www.openstreetmap.org/way/523055105",
+    "https://www.ahn.nl/dataroom"
+  ],
+  "printFiles": [
+    "acgp-venlo-1-1000.stl",
+    "acgp-venlo-1-100.stl"
+  ]
+}
