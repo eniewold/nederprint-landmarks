@@ -1,0 +1,95 @@
+{
+  "name": "Dorpskerk",
+  "file": "dorpskerk-akersloot.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    110389,
+    508338
+  ],
+  "xAxis": [
+    0.978002212634641,
+    -0.20859451594360376
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -15,
+      -4
+    ],
+    [
+      -14,
+      0
+    ],
+    [
+      -13,
+      4
+    ],
+    [
+      -8,
+      -7
+    ],
+    [
+      -2,
+      -7
+    ],
+    [
+      4,
+      -7
+    ],
+    [
+      11,
+      -6
+    ],
+    [
+      15,
+      -4
+    ],
+    [
+      15,
+      3
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      -9,
+      6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0383100000003815",
+    "NL.IMBAG.Pand.0383100000041151"
+  ],
+  "description": "Waterstaatskerk uit 1836 met ronde gevelvensters, houten geveltoren en een lagere consistorie onder schilddak.",
+  "realWorld": {
+    "groundNapM": 2.08,
+    "naveRidgeNapM": 12.78,
+    "vestryRidgeNapM": 9.22,
+    "towerTipNapM": 25.44,
+    "towerCentreLocalMetres": [
+      -8.565,
+      0.535
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0383100000003815",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0383100000041151",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/7087",
+    "https://www.castricum.nl/fileadmin/Castricum/documenten-per-onderwerp/kerkenaanpak/Kerkenlandschap-Castricum.pdf#page=19",
+    "https://kerkfotografie.nl/dorpskerk-akersloot/",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Akersloot"
+  ],
+  "printFiles": [
+    "dorpskerk-akersloot-1-1000.stl"
+  ]
+}
