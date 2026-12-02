@@ -1,0 +1,78 @@
+{
+  "name": "Simon de Looier (Looiersgrachtkerk, Amsterdam)",
+  "file": "simon-de-looier-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120482,
+    486846
+  ],
+  "xAxis": [
+    0.4525903504515454,
+    -0.891718551269484
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      10.9,
+      -6.5
+    ],
+    [
+      10.9,
+      -3
+    ],
+    [
+      10.9,
+      0
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      -9.8,
+      2.5
+    ],
+    [
+      -9.8,
+      5
+    ],
+    [
+      -9.8,
+      7
+    ],
+    [
+      -6,
+      8.1
+    ],
+    [
+      -2,
+      8.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167890"
+  ],
+  "description": "Looiersgrachtkerk uit 1894 met geschouderde tuitgevel, vier pilasters en een hoge rondboognis boven het portaal. De lokale +X-as wijst naar de Looiersgracht.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 9.78,
+    "estimatedGableCrestMetresAboveNap": 13.4,
+    "referenceGroundMetresAboveNap": 0.5
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167890",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.amsterdamsebinnenstad.nl/binnenstad/298/jordaankerkjes.php",
+    "https://www.amsterdamopdekaart.nl/1850-1940/Looiersgracht/Looiersgrachtkerk",
+    "https://www.bijsimondelooier.nl/"
+  ],
+  "printFiles": [
+    "simon-de-looier-amsterdam-1-1000.stl"
+  ]
+}
