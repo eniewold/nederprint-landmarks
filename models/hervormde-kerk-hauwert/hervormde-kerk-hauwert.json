@@ -1,0 +1,115 @@
+{
+  "name": "Hervormde Kerk (Hauwert)",
+  "file": "hervormde-kerk-hauwert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    135569,
+    524528
+  ],
+  "xAxis": [
+    0.9888782501202174,
+    0.1487272888180807
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -15,
+      0
+    ],
+    [
+      -15,
+      -3
+    ],
+    [
+      -15,
+      3
+    ],
+    [
+      -12,
+      5
+    ],
+    [
+      -8,
+      5
+    ],
+    [
+      -5,
+      5
+    ],
+    [
+      -2,
+      6
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      14,
+      4
+    ],
+    [
+      14,
+      -1
+    ],
+    [
+      14,
+      -6
+    ],
+    [
+      9,
+      -6
+    ],
+    [
+      2,
+      -9
+    ],
+    [
+      -2,
+      -8
+    ],
+    [
+      -5,
+      -7
+    ],
+    [
+      -9,
+      -6
+    ],
+    [
+      -12,
+      -6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0420100000007870"
+  ],
+  "description": "Witte Nicolaaskerk in Hauwert, met rechtgesloten koor, asymmetrische dwarsarmen en een westtoren met leien naaldspits.",
+  "realWorld": {
+    "referenceGroundMetresAboveNap": -0.86,
+    "naveRidgeMetresAboveNap": 10.65,
+    "estimatedSpireMetresAboveNap": 22.83
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0420100000007870",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30659",
+    "https://www.monumenten.nl/monument/30660",
+    "https://commons.wikimedia.org/wiki/Category:Nicolaaskerk_(Hauwert)"
+  ],
+  "printFiles": [
+    "hervormde-kerk-hauwert-1-1000.stl"
+  ]
+}
