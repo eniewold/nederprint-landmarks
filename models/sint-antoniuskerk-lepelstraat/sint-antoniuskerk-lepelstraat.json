@@ -1,0 +1,99 @@
+{
+  "name": "Sint-Antoniuskerk",
+  "file": "sint-antoniuskerk-lepelstraat.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    77952,
+    396208
+  ],
+  "xAxis": [
+    -0.5082900828980425,
+    0.8611859216380056
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -27,
+      0
+    ],
+    [
+      -22,
+      13
+    ],
+    [
+      -12,
+      13
+    ],
+    [
+      -7,
+      16
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      22,
+      12
+    ],
+    [
+      27,
+      8
+    ],
+    [
+      30,
+      1
+    ],
+    [
+      27,
+      -7
+    ],
+    [
+      -1,
+      -13
+    ],
+    [
+      -7,
+      -18
+    ],
+    [
+      -18,
+      -13
+    ],
+    [
+      -24,
+      -12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0748100000000406"
+  ],
+  "description": "Driebeukige Sint-Antoniusbasiliek in Lepelstraat, met naoorlogse voorgevel, rond venster, drie portaalbogen en halfrond koor.",
+  "realWorld": {
+    "groundNapM": 5.5,
+    "naveRidgeNapM": 24.03,
+    "apseRidgeNapM": 19.19,
+    "entryRoofHighNapM": 13.12,
+    "sacristyRidgeNapM": 12.46
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0748100000000406",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://sint-christoffel.nl/parochiekern-lepelstraat",
+    "https://www.erfgoedroosendaal.nl/htmlpag/uitleg/lepelstraatkerkstraat053.pdf",
+    "https://www.openmonumentendag.nl/monument/lepelstraat-antonius-van-padua-kerk/",
+    "https://reliwiki.nl/index.php/Lepelstraat,_Kerkstraat_53_-_Antonius_van_Padua",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Antonius_van_Paduakerk_(Lepelstraat)"
+  ],
+  "printFiles": [
+    "sint-antoniuskerk-lepelstraat-1-1000.stl"
+  ]
+}
