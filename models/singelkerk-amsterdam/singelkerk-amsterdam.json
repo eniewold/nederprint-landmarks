@@ -1,0 +1,59 @@
+{
+  "name": "Singelkerk",
+  "file": "singelkerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121020,
+    486744
+  ],
+  "xAxis": [
+    0.7632324697825289,
+    0.6461239796429638
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -24,
+      -10
+    ],
+    [
+      -24,
+      -4
+    ],
+    [
+      -23,
+      0
+    ],
+    [
+      -5,
+      9
+    ],
+    [
+      35,
+      5.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171741"
+  ],
+  "description": "Amsterdamse doopsgezinde schuilkerk Het Lam achter de grachtenpanden, met verspringende kap, Herengrachtgevel en verbindingsgang naar het Singel.",
+  "realWorld": {
+    "heightMetres": 17,
+    "architect": "Martinus Gerardus Tétar van Elven (verbouwing)",
+    "construction": "1639; huidige kap en gevel 1839–1841"
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/5402",
+    "https://www.doopsgezindamsterdam.nl/historie/singelkerk-4/",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=10337",
+    "https://kerkfotografie.nl/doopsgezinde-singelkerk-amsterdam/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171741"
+  ],
+  "printFiles": [
+    "singelkerk-amsterdam-1-1000.stl"
+  ]
+}
