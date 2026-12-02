@@ -1,0 +1,78 @@
+{
+  "name": "Gereformeerde Kerk",
+  "file": "gereformeerde-kerk-klundert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    95790,
+    408750
+  ],
+  "xAxis": [
+    0.39906915898029527,
+    -0.9169208288346163
+  ],
+  "groundOffsetMetres": -0.2,
+  "groundSamplePoints": [
+    [
+      19,
+      0
+    ],
+    [
+      19,
+      12
+    ],
+    [
+      12,
+      -8
+    ],
+    [
+      9,
+      -19
+    ],
+    [
+      -6,
+      -19
+    ],
+    [
+      -16,
+      -12
+    ],
+    [
+      -18,
+      4
+    ],
+    [
+      -16,
+      17
+    ],
+    [
+      -1,
+      15
+    ],
+    [
+      11,
+      15
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1709100000020290"
+  ],
+  "description": "Gereformeerde zaalkerk in Klundert met schilddak, klokkenstoel en lage aanbouwen. Het model volgt de vorm na de verbouwing van 1955–1956. +X wijst naar de voorgevel aan het Von Kropffplein.",
+  "realWorld": {
+    "hallRidgeMetresAboveNap": 14.91,
+    "bellcoteRoofMetresAboveNap": 19.64,
+    "referenceGroundMetresAboveNap": 0.26
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1709100000020290",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://020apps.nl/mip/beschrijvingen/Klundert.pdf#page=14",
+    "https://gkklundert.nl/wp-content/uploads/2026/01/ANBI-transparantie-gegevens-Diaconie.pdf",
+    "https://www.breda-en-omgeving.nl/fotos-klundert-deel-1.htm"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-klundert-1-1000.stl"
+  ]
+}
