@@ -1,0 +1,84 @@
+{
+  "name": "Vredeskerk",
+  "file": "vredeskerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121120,
+    484777
+  ],
+  "xAxis": [
+    0.9975396398824137,
+    0.07010468503077771
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -31,
+      -10
+    ],
+    [
+      -29,
+      3
+    ],
+    [
+      -25,
+      12
+    ],
+    [
+      4,
+      -15
+    ],
+    [
+      13,
+      -21
+    ],
+    [
+      29,
+      2
+    ],
+    [
+      25,
+      24
+    ],
+    [
+      19,
+      45
+    ],
+    [
+      3,
+      34
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      -11,
+      18
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012107328"
+  ],
+  "description": "Amsterdamse Vredeskerk van Jos Bekkers met asymmetrische fronttoren, driebeukige kruiskerk en schuin aangebouwde pastorie.",
+  "realWorld": {
+    "heightMetres": 48.31,
+    "architect": "Jos Bekkers",
+    "construction": "1922–1924"
+  },
+  "sources": [
+    "https://amsterdamopdekaart.nl/1850-1940/Vredeskerkplein/Vredeskerk",
+    "https://allesover020.nl/monument/vredeskerk-amsterdam-gm200461/",
+    "https://bisdomhaarlem-amsterdam.nl/?id=6231&p=news",
+    "https://vredeskerk.nl/",
+    "https://commons.wikimedia.org/wiki/Category:Vredeskerk_(Amsterdam)",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012107328"
+  ],
+  "printFiles": [
+    "vredeskerk-amsterdam-1-1000.stl"
+  ]
+}
