@@ -1,0 +1,91 @@
+{
+  "name": "Heilig Hartkerk",
+  "file": "heilig-hartkerk-oss.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    163533,
+    419287
+  ],
+  "xAxis": [
+    0.3640641460306412,
+    0.9313738763649
+  ],
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      -33,
+      0
+    ],
+    [
+      -34,
+      -15
+    ],
+    [
+      -25,
+      -17
+    ],
+    [
+      -14,
+      -16
+    ],
+    [
+      -6,
+      -18
+    ],
+    [
+      5,
+      -24
+    ],
+    [
+      13,
+      -20
+    ],
+    [
+      23,
+      -17
+    ],
+    [
+      29,
+      -8
+    ],
+    [
+      30,
+      4
+    ],
+    [
+      25,
+      18
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      -3,
+      20
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0828100001454885"
+  ],
+  "description": "Laat-neogotische kruiskerk in Oss met slanke vieringruiter, veelzijdige koorsluiting, lage portieken en traptoren. +X loopt van de Kromstraat naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 31.1,
+    "stairsTowerMetresAboveNap": 33.1,
+    "crossingSpireMetresAboveNap": 42.4,
+    "referenceGroundMetresAboveNap": 6.94
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0828100001454885",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://parochiewillibrordus.nl/?ids=kerk_heilighart&p=kerkpagina",
+    "https://data.oss.nl/sites/default/files/open-data/17-rapport-toelichting-bij-chwk-oss-deel2.pdf#page=71",
+    "https://commons.wikimedia.org/wiki/Category:Heilig_Hartkerk_(Oss)"
+  ],
+  "printFiles": [
+    "heilig-hartkerk-oss-1-1000.stl"
+  ]
+}
