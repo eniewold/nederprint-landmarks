@@ -1,0 +1,85 @@
+{
+  "name": "Kerk van de Heilige Antonius van Padua",
+  "file": "kerk-van-de-heilige-antonius-van-padua-erp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    168728,
+    399936
+  ],
+  "xAxis": [
+    0.999895076364634,
+    0.014485726138606464
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -8.5,
+      8
+    ],
+    [
+      -8.5,
+      -5
+    ],
+    [
+      -10.8,
+      -15
+    ],
+    [
+      -5,
+      -20.3
+    ],
+    [
+      0,
+      -21
+    ],
+    [
+      6,
+      -20
+    ],
+    [
+      10.6,
+      -17
+    ],
+    [
+      10,
+      -7
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      -6,
+      14
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0860100001390929"
+  ],
+  "description": "Antonius van Paduakerk in Keldonk (Erp), met vier daktraveeën per zijbeuk, rond koor en toren met vier spitsgevels. +Y loopt van de Morgenstraat naar het koor.",
+  "realWorld": {
+    "groundNapM": 11.2,
+    "naveRidgeNapM": 26.26,
+    "aisleRidgeNapM": 18.59,
+    "choirRidgeNapM": 24.36,
+    "towerRoofTipNapM": 39.38
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0860100001390929",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://erfgoedbrabantverhalen.nl/religieuze-gebouwen/heilige-antonius-van-paduakerk-4/",
+    "https://commons.wikimedia.org/wiki/Category:Antonius_van_Padua_(Keldonk)",
+    "https://www.fundainbusiness.nl/religieus/erp/object-80045104-morgenstraat-55/"
+  ],
+  "printFiles": [
+    "kerk-van-de-heilige-antonius-van-padua-erp-1-1000.stl"
+  ]
+}
