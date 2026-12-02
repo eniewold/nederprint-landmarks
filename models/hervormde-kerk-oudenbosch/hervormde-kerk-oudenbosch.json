@@ -1,0 +1,73 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-oudenbosch.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    95347,
+    400424
+  ],
+  "xAxis": [
+    0.9285506286536003,
+    -0.3712057785474302
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -13,
+      0
+    ],
+    [
+      -13,
+      4
+    ],
+    [
+      -4,
+      7
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      13,
+      3
+    ],
+    [
+      -6,
+      -6
+    ],
+    [
+      -12,
+      -5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1655100000504185"
+  ],
+  "description": "Napoleonskerkje in Oudenbosch met tuitgevel, achtkante dakruiter, rondboogvensters en aangebouwde consistorie.",
+  "realWorld": {
+    "groundNapM": 3.3,
+    "naveRidgeNapM": 15.55,
+    "towerTipNapM": 22.6,
+    "towerCentreLocalMetres": [
+      -10.87,
+      0.69
+    ],
+    "vestryRoofNapM": 7.36
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1655100000504185",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.pkn-oudenbosch.nl/geschiedenis/kerkgebouw",
+    "https://www.pkn-oudenbosch.nl/images/Geschiedenis/Geschiedenis%201613-2013/Jubileumboek_totaal_2e_druk_digitaal_nov._2015__pdf___11-4-2016.pdf#page=54",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Oudenbosch)",
+    "https://reliwiki.nl/index.php/Oudenbosch,_Fenkelstraat_24_-_Protestantse_Kerk"
+  ],
+  "printFiles": [
+    "hervormde-kerk-oudenbosch-1-1000.stl"
+  ]
+}
