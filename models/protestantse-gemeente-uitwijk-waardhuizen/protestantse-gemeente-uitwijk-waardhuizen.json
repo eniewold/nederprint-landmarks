@@ -1,0 +1,87 @@
+{
+  "name": "Protestantse gemeente Uitwijk-Waardhuizen",
+  "file": "protestantse-gemeente-uitwijk-waardhuizen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128847,
+    421918
+  ],
+  "xAxis": [
+    0.9890673983243705,
+    0.14746417046815494
+  ],
+  "groundOffsetMetres": -0.27,
+  "groundSamplePoints": [
+    [
+      -17,
+      0
+    ],
+    [
+      -15,
+      -6
+    ],
+    [
+      -9,
+      -7
+    ],
+    [
+      5,
+      -7
+    ],
+    [
+      12,
+      -7
+    ],
+    [
+      18,
+      -4
+    ],
+    [
+      18,
+      6
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      -3,
+      7
+    ],
+    [
+      -10,
+      7
+    ],
+    [
+      -15,
+      5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0874100000001660"
+  ],
+  "description": "Middeleeuwse kerk op het Kerkplein in Uitwijk met zware westtoren, ingesnoerde spits en driezijdig gesloten koor. +X loopt van de westtoren naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 13.2,
+    "westSpireMetresAboveNap": 26.4,
+    "referenceGroundMetresAboveNap": 1.68
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0874100000001660",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39623",
+    "https://www.uw-kerk.nl/onze-kerk/uitwijk.html",
+    "https://open.gemeentealtena.nl/fileadmin/Altena_bestanden/woo/Actief_openbare_informatie/Onderzoeken/Altena_KerkenPaspoort_klein.pdf#page=53",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_Kerk,_Uitwijk"
+  ],
+  "printFiles": [
+    "protestantse-gemeente-uitwijk-waardhuizen-1-1000.stl"
+  ]
+}
