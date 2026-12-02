@@ -1,0 +1,81 @@
+{
+  "name": "Gerardus Majellakerk",
+  "file": "gerardus-majellakerk-eindhoven.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    162108,
+    381288
+  ],
+  "xAxis": [
+    0.992004949679715,
+    -0.12619896913582976
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -30,
+      -6
+    ],
+    [
+      -29,
+      3
+    ],
+    [
+      -28,
+      13
+    ],
+    [
+      -15,
+      -14
+    ],
+    [
+      4,
+      -19
+    ],
+    [
+      14,
+      -16
+    ],
+    [
+      11,
+      20
+    ],
+    [
+      23,
+      14
+    ],
+    [
+      30.4,
+      1
+    ],
+    [
+      -13,
+      15
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0772100000265491"
+  ],
+  "description": "Driebeukige Gerardus Majellakerk met zeven open portaalbogen, dwarskapellen, vijfzijdig koor, dakruiter en vierkante toren. +X loopt van het plein naar het koor.",
+  "realWorld": {
+    "groundNapM": 19.3,
+    "naveRidgeNapM": 40.23,
+    "choirRidgeNapM": 36.68,
+    "towerRoofTipNapM": 64.55
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0772100000265491",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.eindhoveninbeeld.com/bestandsbeheer/files/Speciale%20onderwerpen/gem%20monumenten/St.%20Gerardusplein%2025.pdf",
+    "https://www.gerarduskerk.nl/geschiedenis-van-de-gerarduskerk/",
+    "https://commons.wikimedia.org/wiki/Category:Gerardus_Majella,_Eindhoven",
+    "https://www.sportcity.nl/eindhoven/gerarduskerk"
+  ],
+  "printFiles": [
+    "gerardus-majellakerk-eindhoven-1-1000.stl"
+  ]
+}
