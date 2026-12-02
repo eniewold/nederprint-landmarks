@@ -1,0 +1,107 @@
+{
+  "name": "Maria Magdalenakerk",
+  "file": "maria-magdalenakerk-rijen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122542,
+    400347
+  ],
+  "xAxis": [
+    0.9969718655679232,
+    0.07776309707062137
+  ],
+  "groundOffsetMetres": -0.35,
+  "groundSamplePoints": [
+    [
+      -33,
+      0
+    ],
+    [
+      -30,
+      -12
+    ],
+    [
+      -21,
+      -13
+    ],
+    [
+      -12,
+      -13
+    ],
+    [
+      -4,
+      -15
+    ],
+    [
+      8,
+      -16
+    ],
+    [
+      19,
+      -16
+    ],
+    [
+      31,
+      -16
+    ],
+    [
+      35,
+      -4
+    ],
+    [
+      35,
+      8
+    ],
+    [
+      29,
+      14
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      -3,
+      17
+    ],
+    [
+      -12,
+      16
+    ],
+    [
+      -24,
+      16
+    ],
+    [
+      -31,
+      12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0784100000001612"
+  ],
+  "description": "Neogotische kruisbasiliek in Rijen met gelede westtoren, achtkantige spits, vieringruiter en zevenzijdige koorsluiting. +X loopt van Hoofdstraat naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 32.6,
+    "westSpireMetresAboveNap": 71.2,
+    "crossingSpireMetresAboveNap": 45.19,
+    "referenceGroundMetresAboveNap": 8.59
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0784100000001612",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.gilzerijen.nl/overzicht-gemeentelijke-monumenten-rijen",
+    "https://www.parochieheiligegeest.nl/wp-content/uploads/2014/01/Geschiedenis-MMKerk.pdf#page=2",
+    "https://commons.wikimedia.org/wiki/Category:Exterior_of_Maria_Magdalenakerk_(Rijen)"
+  ],
+  "printFiles": [
+    "maria-magdalenakerk-rijen-1-1000.stl"
+  ]
+}
