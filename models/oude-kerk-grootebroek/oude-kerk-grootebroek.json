@@ -1,0 +1,89 @@
+{
+  "name": "Oude Kerk (Grootebroek)",
+  "file": "oude-kerk-grootebroek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    143633,
+    523363
+  ],
+  "xAxis": [
+    0.9880496801972015,
+    -0.15413575011076344
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -20,
+      -2
+    ],
+    [
+      -20,
+      2
+    ],
+    [
+      -20,
+      6
+    ],
+    [
+      -16,
+      7
+    ],
+    [
+      -10,
+      7
+    ],
+    [
+      -4,
+      7
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      14,
+      7
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      19,
+      -5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0532100000000315"
+  ],
+  "description": "Neoclassicistische zaalkerk uit 1848 met hellende laatmiddeleeuwse westtoren en spits uit 1884.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 15.1,
+    "towerCorniceMetresAboveNap": 29.98,
+    "estimatedSpireMetresAboveNap": 51.45,
+    "referenceGroundMetresAboveNap": 0.24
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0532100000000315",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18783",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18784",
+    "https://deoudekerk8.weebly.com/geschiedenis.html",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_Kerk_(Grootebroek)"
+  ],
+  "printFiles": [
+    "oude-kerk-grootebroek-1-1000.stl"
+  ]
+}
