@@ -1,0 +1,100 @@
+{
+  "name": "De Herboren Toren (Burgerbrug)",
+  "file": "de-herboren-toren-burgerbrug.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    108791,
+    529093
+  ],
+  "xAxis": [
+    0.4500737744826576,
+    0.8929913759510413
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      11,
+      0
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      10,
+      -7
+    ],
+    [
+      5,
+      -7
+    ],
+    [
+      1,
+      -7
+    ],
+    [
+      -5,
+      -7
+    ],
+    [
+      -9,
+      -7
+    ],
+    [
+      -11,
+      -4
+    ],
+    [
+      -11,
+      0
+    ],
+    [
+      -11,
+      4
+    ],
+    [
+      -9,
+      7
+    ],
+    [
+      -5,
+      7
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      10,
+      7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0476100000008742"
+  ],
+  "description": "Voormalige hervormde zaalkerk in Burgerbrug met houten dakruiter, rondboogvensters en neoclassicistisch portaal.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 11.85,
+    "spireMetresAboveNap": 21.53,
+    "referenceGroundMetresAboveNap": -0.57
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0476100000008742",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.herborentoren.nl/over/",
+    "https://www.monumenten.nl/monument/41934",
+    "https://www.dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0043.php",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk_(Burgerbrug)"
+  ],
+  "printFiles": [
+    "de-herboren-toren-burgerbrug-1-1000.stl"
+  ]
+}
