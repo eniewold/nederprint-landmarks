@@ -1,0 +1,60 @@
+{
+  "name": "Onze Lieve Vrouw van Kempenkapel",
+  "file": "onze-lieve-vrouw-van-kempenkapel-eersel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    149497,
+    374573
+  ],
+  "xAxis": [
+    0.9984212179727765,
+    0.05617002315966764
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -8,
+      0
+    ],
+    [
+      -6,
+      -4.75
+    ],
+    [
+      2,
+      -4.8
+    ],
+    [
+      7.7,
+      0.1
+    ],
+    [
+      1,
+      4.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0770100000005113"
+  ],
+  "description": "Laatgotische Mariakapel op de Markt in Eersel, met een hoog westfront, driezijdig koor, steunberen en achthoekige dakruiter.",
+  "realWorld": {
+    "groundNapM": 31.3,
+    "naveRidgeNapM": 42.56,
+    "turretTipNapM": 45.58,
+    "bagFootprintM2": 96.65
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/14570",
+    "https://www.hskdeachtzaligheden.nl/hsk-monument/markt-1-5521-aj-eersel/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0770100000005113",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Kapel_van_Onze_Lieve_Vrouw_van_de_Kempen,_Eersel",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_vanuit_het_zuidoosten_-_Eersel_-_20323590_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "onze-lieve-vrouw-van-kempenkapel-eersel-1-1000.stl"
+  ]
+}
