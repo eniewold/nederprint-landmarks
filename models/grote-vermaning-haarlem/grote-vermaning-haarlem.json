@@ -1,0 +1,97 @@
+{
+  "name": "Grote Vermaning (Haarlem)",
+  "file": "grote-vermaning-haarlem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    103778,
+    488244
+  ],
+  "xAxis": [
+    0.5941210629020386,
+    -0.8043756352700844
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -10.86,
+      0.87
+    ],
+    [
+      -12.85,
+      -0.14
+    ],
+    [
+      -8.18,
+      -9.81
+    ],
+    [
+      -5.04,
+      12.11
+    ],
+    [
+      -3.75,
+      13.02
+    ],
+    [
+      0.66,
+      12.26
+    ],
+    [
+      4.86,
+      12.89
+    ],
+    [
+      10.05,
+      14.02
+    ],
+    [
+      13.84,
+      14.95
+    ],
+    [
+      -41.99,
+      5.84
+    ],
+    [
+      -42.31,
+      7.94
+    ],
+    [
+      -43.99,
+      4.83
+    ],
+    [
+      -43.92,
+      9.13
+    ],
+    [
+      -46.1,
+      7.01
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0392100000037997",
+    "NL.IMBAG.Pand.0392100000063901"
+  ],
+  "description": "Verscholen doopsgezinde kerkzaal uit 1683 met omlopend schilddak, binnenportaal en de in 1757 aangelegde gang naar Grote Houtstraat.",
+  "realWorld": {
+    "groundNapM": 2.69,
+    "hallRoofNapM": 19.44,
+    "bagFootprintM2": 609.4
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/19206",
+    "https://doopsgezindhaarlem.nl/external/files/Doopsgezinde_Historische_Tijdlijn.pdf#page=8",
+    "https://doopsgezindhaarlem.nl/actueel/detail/haarlemse-doopsgezinde-tijdlijn",
+    "https://commons.wikimedia.org/wiki/Category:Grote_Vermaning",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0392100000037997",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0392100000063901",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "grote-vermaning-haarlem-1-1000.stl"
+  ]
+}
