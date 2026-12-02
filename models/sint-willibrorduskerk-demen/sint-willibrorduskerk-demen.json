@@ -1,0 +1,61 @@
+{
+  "name": "Sint Willibrorduskerk",
+  "file": "sint-willibrorduskerk-demen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171815,
+    425307
+  ],
+  "xAxis": [
+    0.9998766324816606,
+    0.015707317311820675
+  ],
+  "groundOffsetMetres": -0.13,
+  "groundSamplePoints": [
+    [
+      -13,
+      -8
+    ],
+    [
+      -8,
+      -8
+    ],
+    [
+      0,
+      -8
+    ],
+    [
+      17,
+      -4
+    ],
+    [
+      18,
+      1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0828100001487852"
+  ],
+  "description": "Neogotische zaalkerk met 5/8-gesloten koor, slanke dakruiter en ommantelde middeleeuwse noordwesttoren aan de voet van de Maasdijk.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 26.46,
+    "towerEaveMetresAboveNap": 30.24,
+    "towerSpireMetresAboveNap": 50.18,
+    "ridgeTurretMetresAboveNap": 33.18
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/32378",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0828100001487852",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://commons.wikimedia.org/wiki/File:2025_Demen,_Sint-Willibrordtsjerke.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_westgevel_met_kerktoren_-_Demen_-_20348521_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_zuidwestgevel_met_kerktoren_-_Demen_-_20348522_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:WLM_-_23dingenvoormusea_-_kerk_in_Demen_(NB)_aan_de_Maas_(1).jpg"
+  ],
+  "printFiles": [
+    "sint-willibrorduskerk-demen-1-1000.stl"
+  ]
+}
