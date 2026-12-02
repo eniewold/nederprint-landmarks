@@ -1,0 +1,76 @@
+{
+  "name": "Sint-Antoniuskerk (Overlangel)",
+  "file": "sint-antoniuskerk-overlangel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    174738,
+    420792
+  ],
+  "xAxis": [
+    0.3369309356814868,
+    0.9415293646938463
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -18,
+      6
+    ],
+    [
+      -12,
+      -9
+    ],
+    [
+      -6,
+      12
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      3,
+      -9
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      15,
+      -9
+    ],
+    [
+      18,
+      9
+    ],
+    [
+      21,
+      3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0828100001484073"
+  ],
+  "description": "Vroegneogotische zaalkerk van Van Vogelpoel, met een achtkante lantaarn en het ranke profiel van de gietijzeren spits.",
+  "realWorld": {
+    "groundNapM": 7.85,
+    "naveRidgeNapM": 23.09,
+    "towerTipNapM": 35.52,
+    "bagFootprintM2": 347.58
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0828100001484073",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/32401",
+    "https://www.bhic.nl/ontdekken/verhalen/zeldzame-spits",
+    "https://heiligejohannesdedoper.nl/nieuws-algemeen/start-herbestemming-kerken-in-reek-overlangel-en-deursen/",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Anthonius_Kerk,_Overlangel"
+  ],
+  "printFiles": [
+    "sint-antoniuskerk-overlangel-1-1000.stl"
+  ]
+}
