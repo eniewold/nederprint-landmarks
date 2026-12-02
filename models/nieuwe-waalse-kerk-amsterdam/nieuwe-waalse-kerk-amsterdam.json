@@ -1,0 +1,93 @@
+{
+  "name": "Nieuwe Waalse Kerk",
+  "file": "nieuwe-waalse-kerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121390,
+    486272
+  ],
+  "xAxis": [
+    -0.22069743502150116,
+    -0.9753423205085127
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -21,
+      -6
+    ],
+    [
+      -21,
+      -2
+    ],
+    [
+      -21,
+      1
+    ],
+    [
+      -21,
+      4
+    ],
+    [
+      -19,
+      -7
+    ],
+    [
+      -19,
+      0
+    ],
+    [
+      -19,
+      3
+    ],
+    [
+      -19,
+      6
+    ],
+    [
+      17,
+      -3
+    ],
+    [
+      17,
+      0
+    ],
+    [
+      17,
+      3
+    ],
+    [
+      18,
+      5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179330"
+  ],
+  "description": "Voormalige zaalkerk aan de Keizersgracht, met zandstenen gevel, vijf bekroningen en een langgerekte lichtkap.",
+  "realWorld": {
+    "groundNapM": 0.76,
+    "hallRidgeNapM": 20.15,
+    "lightRoofRidgeNapM": 22.26,
+    "facadeCrestNapM": 23.96,
+    "facadeCrestLocalMetres": [
+      -13.9,
+      -0.04
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179330",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518336",
+    "https://commons.wikimedia.org/wiki/File:A.N._Godefroy_Nieuwe_Waalse_Kerk_front_elevation.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Nieuwe_Waalse_Kerk,_Amsterdam",
+    "https://museumofillusions.nl/contact/"
+  ],
+  "printFiles": [
+    "nieuwe-waalse-kerk-amsterdam-1-1000.stl"
+  ]
+}
