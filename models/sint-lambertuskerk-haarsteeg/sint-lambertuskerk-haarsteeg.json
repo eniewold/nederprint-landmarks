@@ -1,0 +1,63 @@
+{
+  "name": "Sint-Lambertuskerk (Haarsteeg)",
+  "file": "sint-lambertuskerk-haarsteeg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    141985,
+    413555
+  ],
+  "xAxis": [
+    -0.2263113118860858,
+    0.9740550241708108
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -26,
+      0
+    ],
+    [
+      -10,
+      -12
+    ],
+    [
+      5,
+      -13
+    ],
+    [
+      26,
+      0
+    ],
+    [
+      16,
+      14
+    ],
+    [
+      -10,
+      12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0797100000027650"
+  ],
+  "description": "Neogotische driebeukige kruiskerk met dakruiter, transept, voorportaal en meerhoekige koorsluiting.",
+  "realWorld": {
+    "groundNapM": 2.65,
+    "naveRidgeNapM": 24.06,
+    "turretTipNapM": 31.47,
+    "bagFootprintM2": 840.43
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0797100000027650",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://erfgoedbrabantverhalen.nl/religieuze-gebouwen/sint-lambertuskerk-27/",
+    "https://heusden.nieuws.nl/nieuws/monumenten-in-heusden-de-h-lambertuskerk-van-haarsteeg",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Lambertuskerk_(Haarsteeg)"
+  ],
+  "printFiles": [
+    "sint-lambertuskerk-haarsteeg-1-1000.stl"
+  ]
+}
