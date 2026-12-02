@@ -1,0 +1,105 @@
+{
+  "name": "Petruskerk",
+  "file": "petruskerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118192,
+    488899
+  ],
+  "xAxis": [
+    0.9997543513396826,
+    -0.0221638664806144
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -17,
+      -5
+    ],
+    [
+      -17,
+      2
+    ],
+    [
+      -17,
+      5
+    ],
+    [
+      -11,
+      9
+    ],
+    [
+      -6,
+      9
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      17,
+      -2
+    ],
+    [
+      17,
+      2
+    ],
+    [
+      17,
+      5
+    ],
+    [
+      6,
+      -8
+    ],
+    [
+      0,
+      -8
+    ],
+    [
+      -6,
+      -8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012163298",
+    "NL.IMBAG.Pand.0363100012220863",
+    "NL.IMBAG.Pand.0363100012220864",
+    "NL.IMBAG.Pand.0363100012220865"
+  ],
+  "description": "Oud-Sloterdijkse zaalkerk met afgeknotte kap, ingebouwde toren met houten klokkenkamer en aangebouwde graftombes.",
+  "realWorld": {
+    "groundNapM": 0.96,
+    "naveRoofNapM": 11.7,
+    "towerTipNapM": 23.69,
+    "towerCentreLocalMetres": [
+      -9.99,
+      0.23
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012163298",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012220863",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012220864",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012220865",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/6775",
+    "https://www.oudsloterdijk.nl/stichting",
+    "https://commons.wikimedia.org/wiki/Category:Petruskerk_(Sloterdijk)"
+  ],
+  "printFiles": [
+    "petruskerk-amsterdam-1-1000.stl"
+  ]
+}
