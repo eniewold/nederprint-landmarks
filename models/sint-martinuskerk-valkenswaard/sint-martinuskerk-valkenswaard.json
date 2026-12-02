@@ -1,0 +1,74 @@
+{
+  "name": "Sint-Martinuskerk (Valkenswaard)",
+  "file": "sint-martinuskerk-valkenswaard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    158385,
+    373339
+  ],
+  "xAxis": [
+    0.8156330034743637,
+    -0.5785696186660586
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -24,
+      -5.1
+    ],
+    [
+      -24,
+      -10
+    ],
+    [
+      4,
+      -16
+    ],
+    [
+      11,
+      -15
+    ],
+    [
+      17,
+      -12
+    ],
+    [
+      20,
+      -5
+    ],
+    [
+      19,
+      12
+    ],
+    [
+      -23,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0858100000001363"
+  ],
+  "description": "Sint-Martinuskerk in Dommelen, met een smalle leien spits op de ingebouwde westtoren, lagere dwarskappen en straalkapellen.",
+  "realWorld": {
+    "groundNapM": 23.88,
+    "naveRidgeNapM": 42.8,
+    "towerEaveNapM": 48.07,
+    "estimatedTowerTipNapM": 55.76,
+    "bagFootprintM2": 690.27
+  },
+  "sources": [
+    "https://www.valkenswaard.nl/_flysystem/media/register-beschermde-gemeentelijke-monumenten.pdf#page=123",
+    "https://www.bhic.nl/ontdekken/verhalen/de-h-martinuskerk-in-dommelen",
+    "https://www.willibrord-valkenswaard.nl/eerste-h-communie",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0858100000001363",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://commons.wikimedia.org/wiki/File:T.T_RK_Kerk_Dommelen_(2).JPG"
+  ],
+  "printFiles": [
+    "sint-martinuskerk-valkenswaard-1-1000.stl"
+  ]
+}
