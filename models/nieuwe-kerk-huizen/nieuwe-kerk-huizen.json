@@ -1,0 +1,123 @@
+{
+  "name": "Nieuwe Kerk (Huizen)",
+  "file": "nieuwe-kerk-huizen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    144622,
+    478330
+  ],
+  "xAxis": [
+    0.6494480483301835,
+    -0.760405965600031
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -22,
+      -7
+    ],
+    [
+      -22,
+      -1
+    ],
+    [
+      -22,
+      6
+    ],
+    [
+      -18,
+      9
+    ],
+    [
+      -14,
+      12
+    ],
+    [
+      -8,
+      12
+    ],
+    [
+      -4,
+      12
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      17,
+      15
+    ],
+    [
+      23,
+      14
+    ],
+    [
+      23,
+      5
+    ],
+    [
+      17,
+      3
+    ],
+    [
+      15,
+      -4
+    ],
+    [
+      10,
+      -12
+    ],
+    [
+      4,
+      -16
+    ],
+    [
+      -2,
+      -16
+    ],
+    [
+      -9,
+      -15
+    ],
+    [
+      -14,
+      -15
+    ],
+    [
+      -18,
+      -12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0406100000006677"
+  ],
+  "description": "Hervormde Nieuwe Kerk met elkaar kruisende kappen, vijfdelige gevelvensters en een hoekgeplaatste toren met leien tentdak.",
+  "realWorld": {
+    "construction": "1924",
+    "groundNapM": 7.34,
+    "naveRidgeNapM": 24.68,
+    "towerTopNapM": 41.08,
+    "bagFootprintM2": 721.28
+  },
+  "sources": [
+    "https://www.huizen.nl/_flysystem/media/gebedshuis-in-beeld-huizen-gecomprimeerd.pdf#page=20",
+    "https://www.tgooi.info/huizen/nieuwekerk.php",
+    "https://kerkdienstgemist.nl/stations/1603-Nieuwe-Kerk-Huizen/events/live",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0406100000006677",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "nieuwe-kerk-huizen-1-1000.stl"
+  ]
+}
