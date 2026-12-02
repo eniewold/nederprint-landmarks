@@ -1,0 +1,152 @@
+{
+  "name": "Grote Kerk (Edam)",
+  "file": "grote-kerk-edam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    131961,
+    503144
+  ],
+  "xAxis": [
+    0.9984909228570087,
+    0.05491700075713548
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -50,
+      -6
+    ],
+    [
+      -50,
+      -1
+    ],
+    [
+      -50,
+      4
+    ],
+    [
+      -48,
+      16
+    ],
+    [
+      -40,
+      16.9
+    ],
+    [
+      -20,
+      16.5
+    ],
+    [
+      -12,
+      16
+    ],
+    [
+      -4,
+      15
+    ],
+    [
+      4,
+      17
+    ],
+    [
+      12,
+      22
+    ],
+    [
+      19,
+      17
+    ],
+    [
+      26,
+      16.8
+    ],
+    [
+      34,
+      16.5
+    ],
+    [
+      35,
+      7
+    ],
+    [
+      41,
+      0
+    ],
+    [
+      35,
+      -8
+    ],
+    [
+      35,
+      -18.5
+    ],
+    [
+      23,
+      -26
+    ],
+    [
+      15,
+      -26
+    ],
+    [
+      10,
+      -19
+    ],
+    [
+      -1,
+      -18.7
+    ],
+    [
+      -10,
+      -19.2
+    ],
+    [
+      -19,
+      -18.7
+    ],
+    [
+      -25,
+      -24.3
+    ],
+    [
+      -31,
+      -19.4
+    ],
+    [
+      -40,
+      -20.4
+    ],
+    [
+      -43,
+      -9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0385100000013940"
+  ],
+  "description": "Laatgotische driebeukige hallenkerk met dwarse kap, vijfzijdig middenkoor, librije en westtoren.",
+  "realWorld": {
+    "hallRidgesMetresAboveNap": [
+      21.64,
+      21.64,
+      21.68
+    ],
+    "towerCorniceMetresAboveNap": 29.78,
+    "estimatedSpireMetresAboveNap": 39.96,
+    "referenceGroundMetresAboveNap": 0.45
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0385100000013940",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/14320",
+    "https://www.grotekerkedam.nl/over-de-kerk/",
+    "https://commons.wikimedia.org/wiki/Category:Grote_of_Sint-Nicolaaskerk,_Edam"
+  ],
+  "printFiles": [
+    "grote-kerk-edam-1-1000.stl"
+  ]
+}
