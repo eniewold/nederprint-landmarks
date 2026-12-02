@@ -1,0 +1,97 @@
+{
+  "name": "Heilig Hartkerk",
+  "file": "heilig-hartkerk-vught.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    148057,
+    407231
+  ],
+  "xAxis": [
+    0.5656868355724521,
+    -0.8246201574422163
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -34,
+      -7
+    ],
+    [
+      -34,
+      10
+    ],
+    [
+      0,
+      -14
+    ],
+    [
+      10,
+      -17
+    ],
+    [
+      20,
+      -16
+    ],
+    [
+      26,
+      -13
+    ],
+    [
+      27,
+      0
+    ],
+    [
+      27,
+      11
+    ],
+    [
+      22,
+      15
+    ],
+    [
+      15,
+      18
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      -13,
+      17
+    ],
+    [
+      -24,
+      16
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0865100000003209"
+  ],
+  "description": "Vughtse driebeukige basiliek met verhoogd koor en de brede fronttoren met vijf galmbogen en een laag schilddak.",
+  "realWorld": {
+    "groundNapM": 6.94,
+    "naveRidgeNapM": 27.18,
+    "choirRidgeNapM": 28.51,
+    "towerRidgeNapM": 41.66,
+    "towerCentreLocalMetres": [
+      -28.25,
+      1.64
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0865100000003209",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.vughtsmuseum.nl/2024/11/07/depotschatje-10-honderd-jaar-heilig-hartkerk/",
+    "https://www.bhic.nl/ontdekken/verhalen/de-h-hartkerk-in-vught",
+    "https://sites.google.com/view/parochieheiligeedithstein001/parochiekerken/h-hartkerk",
+    "https://www.breda-en-omgeving.nl/fotos-vught-deel-1.htm"
+  ],
+  "printFiles": [
+    "heilig-hartkerk-vught-1-1000.stl"
+  ]
+}
