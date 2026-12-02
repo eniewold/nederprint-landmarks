@@ -1,0 +1,72 @@
+{
+  "name": "Adolphinekapel (Ossendrecht)",
+  "file": "adolphinekapel-ossendrecht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    81389,
+    379015
+  ],
+  "xAxis": [
+    0.9171296552585672,
+    0.39858900567539707
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -10,
+      -4
+    ],
+    [
+      -8,
+      -6
+    ],
+    [
+      -8,
+      6
+    ],
+    [
+      -4,
+      6
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      8,
+      -6
+    ],
+    [
+      10,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0873100000418906"
+  ],
+  "description": "Herbouwde kapel van zuster Marie-Adolphine met een dwarskap en gemetselde klokkenstoel aan het Adolphineplein.",
+  "realWorld": {
+    "groundNapM": 9.9,
+    "naveRidgeNapM": 17.1,
+    "bellGableTopNapM": 18.58,
+    "bagFootprintM2": 95.55
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0873100000418906",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://www.woensdrecht.nl/kapel-heilige-zuster-marie-adolphine-ossendrecht",
+    "https://zustermarieadolphine.nl/kapel?page=kapel",
+    "https://www.hkk-zuidkwartier.nl/files_static/tijding/2018-2.pdf#page=15",
+    "https://www.bndestem.nl/woensdrecht/processie-marie-adolphine-trok-weer-door-ossendrecht-het-geeft-me-houvast-en-troost~a2cbe857/"
+  ],
+  "printFiles": [
+    "adolphinekapel-ossendrecht-1-1000.stl"
+  ]
+}
