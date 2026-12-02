@@ -1,0 +1,103 @@
+{
+  "name": "Waalse Kerk (Amsterdam)",
+  "file": "waalse-kerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121641,
+    487132
+  ],
+  "xAxis": [
+    0.9194787684000263,
+    -0.39313966279373386
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -25,
+      -2
+    ],
+    [
+      -24,
+      -2
+    ],
+    [
+      -24,
+      -4
+    ],
+    [
+      -23,
+      -5
+    ],
+    [
+      -25,
+      0
+    ],
+    [
+      13,
+      28.5
+    ],
+    [
+      18,
+      6
+    ],
+    [
+      22,
+      4
+    ],
+    [
+      25,
+      -3
+    ],
+    [
+      18,
+      -8
+    ],
+    [
+      16,
+      -11
+    ],
+    [
+      13,
+      -16
+    ],
+    [
+      9,
+      -16
+    ],
+    [
+      -3,
+      -16
+    ],
+    [
+      -20,
+      -14
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171206"
+  ],
+  "description": "Middeleeuwse kloosterkerk aan het Walenpleintje met drie beuken, classicistisch portaal en laatnegentiende-eeuwse topgevel.",
+  "realWorld": {
+    "groundNapM": 0.85,
+    "naveRidgeNapM": 20.67,
+    "southAisleRidgeNapM": 14.23,
+    "northAisleRidgeNapM": 14.95,
+    "facadeCrestNapM": 21.39,
+    "bagFootprintM2": 999.41
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/50",
+    "https://dewaalsekerk.nl/over-ons/geschiedenis",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=3134",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171206",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Waalse_Kerk,_Amsterdam"
+  ],
+  "printFiles": [
+    "waalse-kerk-amsterdam-1-1000.stl"
+  ]
+}
