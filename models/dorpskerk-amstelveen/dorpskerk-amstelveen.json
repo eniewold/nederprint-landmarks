@@ -1,0 +1,121 @@
+{
+  "name": "Dorpskerk (Amstelveen)",
+  "file": "dorpskerk-amstelveen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118168,
+    479525
+  ],
+  "xAxis": [
+    0.995232314286629,
+    -0.09753276680008964
+  ],
+  "groundOffsetMetres": -0.31,
+  "groundSamplePoints": [
+    [
+      -20,
+      1
+    ],
+    [
+      -18,
+      6
+    ],
+    [
+      -16,
+      8
+    ],
+    [
+      -11,
+      8
+    ],
+    [
+      -6,
+      8
+    ],
+    [
+      -2,
+      8
+    ],
+    [
+      -2,
+      11
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      14,
+      9
+    ],
+    [
+      17,
+      5
+    ],
+    [
+      18,
+      1
+    ],
+    [
+      17,
+      -3
+    ],
+    [
+      14,
+      -7
+    ],
+    [
+      10,
+      -12
+    ],
+    [
+      5,
+      -12
+    ],
+    [
+      0,
+      -11
+    ],
+    [
+      -3,
+      -8
+    ],
+    [
+      -8,
+      -7
+    ],
+    [
+      -13,
+      -7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0362100001056666"
+  ],
+  "description": "Dorpskerk aan Dorpsstraat 36. Eenbeukig schip, dwarskap, lager driezijdig koor en aangebouwde ongelede westtoren met steile leien tentkap. De lokale +X-as wijst van de toren naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 12.92,
+    "transeptRidgeMetresAboveNap": 12.88,
+    "towerRoofMetresAboveNap": 27.35,
+    "referenceGroundMetresAboveNap": -0.12
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0362100001056666",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://amstelveen.bestuurlijkeinformatie.nl/Document/View/eeca060e-a4fb-4706-8fab-73abf781e70d#page=5",
+    "https://www.urbanusparochienes.nl/pdf/Kerkenvisie-Amstelveen.pdf#page=41",
+    "https://www.amstelveenweb.com/fotodisp&fotodisp=4104",
+    "https://commons.wikimedia.org/wiki/File:Dorpskerk_Nieuwer_Amstel.JPG"
+  ],
+  "printFiles": [
+    "dorpskerk-amstelveen-1-1000.stl"
+  ]
+}
