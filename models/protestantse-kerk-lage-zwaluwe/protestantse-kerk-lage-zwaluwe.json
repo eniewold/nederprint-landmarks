@@ -1,0 +1,79 @@
+{
+  "name": "Protestantse Kerk",
+  "file": "protestantse-kerk-lage-zwaluwe.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    107664,
+    413827
+  ],
+  "xAxis": [
+    0.8358073613682703,
+    -0.5490228179981317
+  ],
+  "groundOffsetMetres": -0.7,
+  "groundSamplePoints": [
+    [
+      0,
+      12.5
+    ],
+    [
+      -10,
+      12.5
+    ],
+    [
+      6,
+      -17
+    ],
+    [
+      -1,
+      -18
+    ],
+    [
+      -7,
+      -13
+    ],
+    [
+      -9,
+      -6
+    ],
+    [
+      -14,
+      1
+    ],
+    [
+      -13,
+      5
+    ],
+    [
+      -13,
+      9
+    ],
+    [
+      7,
+      13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1719100000020437"
+  ],
+  "description": "Protestantse zaalkerk in Lage Zwaluwe met galerij, lage aanbouwen en een vierkante klokkenlantaarn. +X loopt langs de zaal naar het zuidoosten.",
+  "realWorld": {
+    "hallRidgeMetresAboveNap": 12.22,
+    "lanternRoofMetresAboveNap": 18.8,
+    "referenceGroundMetresAboveNap": 1.55
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1719100000020437",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://pkn-terheijdenwagenberg.nl/contact",
+    "https://www.dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0098.php",
+    "https://breda-en-omgeving.nl/fotos-lage-zwaluwe.htm",
+    "https://commons.wikimedia.org/wiki/Category:Protestantse_Kerk,_Lage_Zwaluwe"
+  ],
+  "printFiles": [
+    "protestantse-kerk-lage-zwaluwe-1-1000.stl"
+  ]
+}
