@@ -1,0 +1,101 @@
+{
+  "name": "Elisabeth en Barbara (Haarlem)",
+  "file": "elisabeth-en-barbara-haarlem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    104337,
+    489703
+  ],
+  "xAxis": [
+    0.2791423629542126,
+    0.9602497285624916
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -28,
+      0
+    ],
+    [
+      -28,
+      5
+    ],
+    [
+      -25,
+      9
+    ],
+    [
+      -23,
+      11
+    ],
+    [
+      -18,
+      13.2
+    ],
+    [
+      -10,
+      13.2
+    ],
+    [
+      -3,
+      13.2
+    ],
+    [
+      4,
+      13.3
+    ],
+    [
+      12,
+      13.3
+    ],
+    [
+      20,
+      13.3
+    ],
+    [
+      27,
+      13.3
+    ],
+    [
+      29,
+      -4.5
+    ],
+    [
+      27.5,
+      -8
+    ],
+    [
+      20,
+      -12
+    ],
+    [
+      -25,
+      -8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0392100000048014"
+  ],
+  "description": "Voormalige Elbakerk in Haarlem, met kruisende kappen, achtzijdige traptoren en dakterrassen van de woonverbouwing.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 23,
+    "towerCorniceMetresAboveNap": 19.95,
+    "estimatedSpireMetresAboveNap": 30.15,
+    "referenceGroundMetresAboveNap": 0.62
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0392100000048014",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0071.php",
+    "https://www.funda.nl/detail/koop/haarlem/appartement-paul-krugerstraat-41-r/43212029/",
+    "https://www.funda.nl/en/detail/koop/haarlem/appartement-paul-krugerstraat-41-j/43373801/",
+    "https://www.fundainbusiness.nl/kantoor/haarlem/object-43171239-paul-krugerstraat-41/"
+  ],
+  "printFiles": [
+    "elisabeth-en-barbara-haarlem-1-1000.stl"
+  ]
+}
