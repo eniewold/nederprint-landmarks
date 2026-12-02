@@ -1,0 +1,67 @@
+{
+  "name": "Gereformeerde Kerk",
+  "file": "gereformeerde-kerk-genderen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    134005,
+    416550
+  ],
+  "xAxis": [
+    -0.46221298770450675,
+    0.8867689405912194
+  ],
+  "groundOffsetMetres": -0.16,
+  "groundSamplePoints": [
+    [
+      -20,
+      4
+    ],
+    [
+      -20,
+      -1
+    ],
+    [
+      -19.5,
+      -6
+    ],
+    [
+      -12.5,
+      -14
+    ],
+    [
+      17,
+      -9
+    ],
+    [
+      21,
+      7
+    ],
+    [
+      -2,
+      13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0738100000007787"
+  ],
+  "description": "Gereformeerde wederopbouwkerk in Genderen uit 1950, met gemetselde trapgevel, zijdelingse klokkenwand, afgeschild transeptdak en latere aanbouwen. +X wijst naar de achterzijde.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 14.56,
+    "frontGableMetresAboveNap": 17.05,
+    "bellWallMetresAboveNap": 11.69,
+    "referenceGroundMetresAboveNap": 1.5
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0738100000007787",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://open.gemeentealtena.nl/fileadmin/Altena_bestanden/woo/Actief_openbare_informatie/Onderzoeken/Altena_KerkenPaspoort_klein.pdf#page=25",
+    "https://www.gereformeerdekerkgenderen.nl/contact/",
+    "https://www.breda-en-omgeving.nl/fotos-genderen.htm"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-genderen-1-1000.stl"
+  ]
+}
