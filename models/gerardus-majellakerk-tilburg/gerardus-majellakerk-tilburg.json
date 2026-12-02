@@ -1,0 +1,86 @@
+{
+  "name": "Gerardus Majellakerk",
+  "file": "gerardus-majellakerk-tilburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    133649,
+    395634
+  ],
+  "xAxis": [
+    0.9997658192683413,
+    -0.021640393312097737
+  ],
+  "groundOffsetMetres": -0.18,
+  "groundSamplePoints": [
+    [
+      -23,
+      0
+    ],
+    [
+      -20,
+      14
+    ],
+    [
+      -9,
+      17
+    ],
+    [
+      2,
+      17
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      24,
+      17
+    ],
+    [
+      30,
+      7
+    ],
+    [
+      29,
+      -16
+    ],
+    [
+      18,
+      -17
+    ],
+    [
+      8,
+      -17
+    ],
+    [
+      -2,
+      -20
+    ],
+    [
+      -20,
+      -21
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0855100000196040"
+  ],
+  "description": "Driebeukige bakstenen kerk van Jos en Pierre Cuypers jr. in Tilburg, met hoog westportaal, klokkentoren aan het koor en aansluitende voormalige pastorie. +X loopt langs de nok naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 32.23,
+    "bellTowerMetresAboveNap": 33.1,
+    "referenceGroundMetresAboveNap": 13.65
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000196040",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://parochiedegoedeherder.nl/over-ons/locaties/h-gerardus-majella-trouwlaan/",
+    "https://www.monumententilburg.nl/monumenten/kerk-wassenaerlaan/",
+    "https://commons.wikimedia.org/wiki/Category:Gerardus_Majellakerk_(Tilburg)"
+  ],
+  "printFiles": [
+    "gerardus-majellakerk-tilburg-1-1000.stl"
+  ]
+}
