@@ -1,0 +1,91 @@
+{
+  "name": "Celebration Church Netherlands (Zuiderkerk)",
+  "file": "celebration-church-netherlands-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140224,
+    469740
+  ],
+  "xAxis": [
+    0.9957729268170739,
+    0.09184921457562123
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -18,
+      0
+    ],
+    [
+      -18,
+      9
+    ],
+    [
+      -17,
+      -10
+    ],
+    [
+      5,
+      -16
+    ],
+    [
+      11,
+      -17
+    ],
+    [
+      19,
+      -9
+    ],
+    [
+      28,
+      -7
+    ],
+    [
+      30,
+      0
+    ],
+    [
+      28,
+      7
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      -4,
+      13
+    ],
+    [
+      -12,
+      14
+    ],
+    [
+      -18,
+      14
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001491335"
+  ],
+  "description": "Hilversumse Zuiderkerk met een brede kruisplattegrond, veelhoekige dwarsarmen, westelijke vleugels en hoge vierzijdige torenspits.",
+  "realWorld": {
+    "heightMetres": 34.44,
+    "architect": "Andries de Maaker",
+    "construction": "1922–1923"
+  },
+  "sources": [
+    "https://dudokarchitectuurcentrum.nl/andere-werken/zuiderkerk/",
+    "https://www.gooienvechtstreek.info/kerken/zuiderkerk.php",
+    "https://www.celebrationchurch.nl/nl/hilversum/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0402100001491335"
+  ],
+  "printFiles": [
+    "celebration-church-netherlands-hilversum-1-1000.stl"
+  ]
+}
