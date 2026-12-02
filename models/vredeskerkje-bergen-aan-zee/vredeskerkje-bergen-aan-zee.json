@@ -1,0 +1,108 @@
+{
+  "name": "Vredeskerkje (Bergen aan Zee)",
+  "file": "vredeskerkje-bergen-aan-zee.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    104060,
+    519604
+  ],
+  "xAxis": [
+    0.9906051762440649,
+    0.1367530065426908
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -9.2,
+      -4
+    ],
+    [
+      -9.5,
+      -0.7
+    ],
+    [
+      -7,
+      5.2
+    ],
+    [
+      -5,
+      5.1
+    ],
+    [
+      -2.2,
+      5.1
+    ],
+    [
+      1.8,
+      5.1
+    ],
+    [
+      5,
+      5.1
+    ],
+    [
+      8.2,
+      4.5
+    ],
+    [
+      8.2,
+      2.4
+    ],
+    [
+      8.2,
+      -0.7
+    ],
+    [
+      8.2,
+      -3.6
+    ],
+    [
+      8.2,
+      -5.7
+    ],
+    [
+      5,
+      -6.8
+    ],
+    [
+      2,
+      -6.7
+    ],
+    [
+      -1,
+      -6.7
+    ],
+    [
+      -5,
+      -6.7
+    ],
+    [
+      -7.6,
+      -6.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0373100000013111"
+  ],
+  "description": "Vrijstaand kerkje met rieten zadeldak, bakstenen steunberen en een half-ingebouwde ingangstoren met rieten tentdak.",
+  "realWorld": {
+    "groundNapM": 6.04,
+    "naveRidgeNapM": 15.74,
+    "towerTipNapM": 21.23,
+    "bagFootprintM2": 131.09
+  },
+  "sources": [
+    "https://vredeskerkje.nl/geschiedenis/",
+    "https://www.bergen-nh.nl/fileadmin/Bergen/documenten-per-onderwerp/monumenten/Monumentenlijst-Bergen-NH-2024.pdf#page=2",
+    "https://commons.wikimedia.org/wiki/Category:Vredeskerkje_(Bergen_aan_Zee)",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0373100000013111",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "vredeskerkje-bergen-aan-zee-1-1000.stl"
+  ]
+}
