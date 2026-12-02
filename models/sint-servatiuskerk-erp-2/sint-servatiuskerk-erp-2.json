@@ -1,0 +1,63 @@
+{
+  "name": "Sint-Servatiuskerk (Boerdonk)",
+  "file": "sint-servatiuskerk-erp-2.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    171584,
+    396900
+  ],
+  "xAxis": [
+    -0.143838066745032,
+    0.9896012381535564
+  ],
+  "groundOffsetMetres": -0.06,
+  "groundSamplePoints": [
+    [
+      -17,
+      0
+    ],
+    [
+      0,
+      -9
+    ],
+    [
+      10,
+      -9
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      -10,
+      9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0860100001200498"
+  ],
+  "description": "Neogotische dorpskerk in Boerdonk met een kleine ingebouwde zuidtoren, spitsboogvensters, steunberen en een driezijdig gesloten koor met dienstruimten.",
+  "realWorld": {
+    "groundNapM": 13.75,
+    "naveRidgeNapM": 29.81,
+    "towerTipNapM": 40.09,
+    "bagFootprintM2": 346.68
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0860100001200498",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://franciscusparochiemeierijstad.nl/algemeen/geschiedenis/st-servatius-boerdonk/",
+    "https://meierijstad.bestuurlijkeinformatie.nl/Document/View/758dc4b0-5a91-4f0b-b004-c325b89238be#page=4",
+    "https://commons.wikimedia.org/wiki/File:Sint_Servatiuskerk_-Boeronk_-_Pastoor_van_Schijndelstraat_35.jpg"
+  ],
+  "printFiles": [
+    "sint-servatiuskerk-erp-2-1-1000.stl"
+  ]
+}
