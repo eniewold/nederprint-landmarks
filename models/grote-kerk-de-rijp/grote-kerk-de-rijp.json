@@ -1,0 +1,97 @@
+{
+  "name": "Grote Kerk (De Rijp)",
+  "file": "grote-kerk-de-rijp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118563,
+    508109
+  ],
+  "xAxis": [
+    0.9908783423839451,
+    -0.13475945456421656
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -26,
+      -3
+    ],
+    [
+      -26,
+      0
+    ],
+    [
+      -26,
+      3
+    ],
+    [
+      -15,
+      6.6
+    ],
+    [
+      -10,
+      6.6
+    ],
+    [
+      -7,
+      6.8
+    ],
+    [
+      -7,
+      11
+    ],
+    [
+      10,
+      9.3
+    ],
+    [
+      16,
+      9.8
+    ],
+    [
+      23,
+      1
+    ],
+    [
+      23,
+      -3
+    ],
+    [
+      20,
+      -7.2
+    ],
+    [
+      15,
+      -8.4
+    ],
+    [
+      4,
+      -14.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0365100000000170"
+  ],
+  "description": "Laatgotische kruiskerk in De Rijp met vijfzijdig koor, twee aanbouwen en een westtoren met uurwerkkast en leien spits.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 16.9,
+    "towerCorniceMetresAboveNap": 26.38,
+    "estimatedSpireMetresAboveNap": 36.75,
+    "referenceGroundMetresAboveNap": 0.08
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0365100000000170",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/17081",
+    "https://www.erfgoedalkmaar.nl/monumentenkaart/grote-kerk-de-rijp-2/",
+    "https://www.laagholland.com/nl/locaties/3205806485/de-nederlands-hervormde-grote-kerk",
+    "https://commons.wikimedia.org/wiki/Category:Grote_Kerk,_De_Rijp"
+  ],
+  "printFiles": [
+    "grote-kerk-de-rijp-1-1000.stl"
+  ]
+}
