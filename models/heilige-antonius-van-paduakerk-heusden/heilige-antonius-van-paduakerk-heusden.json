@@ -1,0 +1,86 @@
+{
+  "name": "Heilige Antonius van Paduakerk",
+  "file": "heilige-antonius-van-paduakerk-heusden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    181199,
+    377238
+  ],
+  "xAxis": [
+    0.9886779489912628,
+    -0.15005303455255392
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -20,
+      2
+    ],
+    [
+      -21,
+      9
+    ],
+    [
+      -10,
+      11
+    ],
+    [
+      -3,
+      11
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      18,
+      7
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      16,
+      -7
+    ],
+    [
+      -4,
+      -14
+    ],
+    [
+      -16,
+      -5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0743100000002037"
+  ],
+  "description": "Neogotische kruiskerk in Heusden bij Asten, met centrale achtkante dakruiter, oostelijk portaal tussen twee kleine kapellen en lage achteraanbouwen.",
+  "realWorld": {
+    "groundNapM": 26.64,
+    "naveRidgeNapM": 40.62,
+    "crossingRoofNapM": 42.5,
+    "transeptRidgeNapM": 39.05,
+    "riderTipNapM": 54.1
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0743100000002037",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://erfgoedbrabantverhalen.nl/religieuze-gebouwen/heilige-antonius-van-paduakerk-5/",
+    "https://commons.wikimedia.org/wiki/Category:Heilige_Antonius_van_Padua_kerk_(Heusden)",
+    "https://www.openmonumentendag.nl/monument/rk-kerk-h-antonius-van-padua-3/",
+    "https://www.rkfranciscus.nl/?ids=geschiedenis&p=info"
+  ],
+  "printFiles": [
+    "heilige-antonius-van-paduakerk-heusden-1-1000.stl"
+  ]
+}
