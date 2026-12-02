@@ -1,0 +1,84 @@
+{
+  "name": "Sint-Willibrorduskerk",
+  "file": "sint-willibrorduskerk-waalre.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    158939,
+    377503
+  ],
+  "xAxis": [
+    -0.19834165053802316,
+    0.980132944891586
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -26,
+      1
+    ],
+    [
+      -26,
+      13
+    ],
+    [
+      0,
+      -19
+    ],
+    [
+      19,
+      -16
+    ],
+    [
+      24,
+      -9
+    ],
+    [
+      25,
+      0
+    ],
+    [
+      24,
+      8
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      -1,
+      17
+    ],
+    [
+      -12,
+      16
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0866100000005821"
+  ],
+  "description": "Neoromaanse kruisbasiliek met een hoge vierkante torenspits, open voorhal en halfronde kooromloop.",
+  "realWorld": {
+    "groundNapM": 22.16,
+    "naveRidgeNapM": 40.48,
+    "crossingRidgeNapM": 40.45,
+    "towerTipNapM": 60.6,
+    "towerCentreLocalMetres": [
+      -6.71,
+      9.98
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0866100000005821",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/513711",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Willibrorduskerk_(Waalre)",
+    "https://www.bhic.nl/ontdekken/verhalen/de-h-willibrorduskerk-in-waalre"
+  ],
+  "printFiles": [
+    "sint-willibrorduskerk-waalre-1-1000.stl"
+  ]
+}
