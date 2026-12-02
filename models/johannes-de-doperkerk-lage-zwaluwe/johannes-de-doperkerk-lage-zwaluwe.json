@@ -1,0 +1,74 @@
+{
+  "name": "Johannes de Doperkerk (Lage Zwaluwe)",
+  "file": "johannes-de-doperkerk-lage-zwaluwe.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    108163,
+    413132
+  ],
+  "xAxis": [
+    -0.9927782946426861,
+    -0.11996356816283811
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -27,
+      0
+    ],
+    [
+      -19,
+      -13
+    ],
+    [
+      -8,
+      -18
+    ],
+    [
+      0,
+      -19
+    ],
+    [
+      8,
+      -16
+    ],
+    [
+      27,
+      0
+    ],
+    [
+      17,
+      13
+    ],
+    [
+      0,
+      20
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1719100000018287"
+  ],
+  "description": "Kruiskerk van H.W. Valk uit 1951–1952 met vierkante westtoren, getuite topgevels en lage aanbouwen bij het koor.",
+  "realWorld": {
+    "groundNapM": 0.55,
+    "choirRidgeNapM": 14.67,
+    "towerTipNapM": 33.48,
+    "bagFootprintM2": 984.38
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1719100000018287",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.monumenten.nl/monument/g-1001701300",
+    "https://www.immanuel-parochie.eu/immanuelparochie/cluster-oost/historie/historie-lage-zwaluwe/",
+    "https://www.immanuel-parochie.eu/kerkgebouw-lage-zwaluwe-verkocht/",
+    "https://cultuureducatieamerstreek.nl/1719/expositie-relicsbuilding-rituals",
+    "https://commons.wikimedia.org/wiki/Category:Johannes_de_Doperkerk_(Lage_Zwaluwe)",
+    "https://kerk-en-orgel.nl/record.php?action=display&id=4203"
+  ],
+  "printFiles": [
+    "johannes-de-doperkerk-lage-zwaluwe-1-1000.stl"
+  ]
+}
