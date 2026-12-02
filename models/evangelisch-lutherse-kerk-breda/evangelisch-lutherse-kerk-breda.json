@@ -1,0 +1,52 @@
+{
+  "name": "Evangelisch Lutherse Kerk",
+  "file": "evangelisch-lutherse-kerk-breda.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    112725,
+    400139
+  ],
+  "xAxis": [
+    0.981022896163595,
+    0.19389192144798736
+  ],
+  "groundOffsetMetres": -0.16,
+  "groundSamplePoints": [
+    [
+      -1.6,
+      -9.2
+    ],
+    [
+      1.2,
+      -9.7
+    ],
+    [
+      4.5,
+      -9.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0758100000058186"
+  ],
+  "description": "Schuilkerk in Breda met schilddak, steunberen, spitsboogvensters en een laag zuidportaal. +X volgt de nok naar het oosten.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 18.68,
+    "southPortalRidgeMetresAboveNap": 8.33,
+    "chimneyTopMetresAboveNap": 16.7
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/10309",
+    "https://erfgoed.breda.nl/upload/downloads/veemarktstraat_11_lutherse_kerk_2013.pdf",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0758100000058186",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_zijgevel_Veemarktstr._-_Breda_-_20040508_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zijgevel_-_Breda_-_20040497_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:10309_Lutherse_schuilkerk_aan_de_veemarktstraat_te_Breda_2.jpg"
+  ],
+  "printFiles": [
+    "evangelisch-lutherse-kerk-breda-1-1000.stl"
+  ]
+}
