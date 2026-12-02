@@ -1,0 +1,72 @@
+{
+  "name": "Sint-Jacobus de Meerderekerk",
+  "file": "sint-jacobus-de-meerderekerk-den-dungen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    153705,
+    408397
+  ],
+  "xAxis": [
+    0.9986748262365419,
+    -0.051464467756044054
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -32.4,
+      1
+    ],
+    [
+      -28,
+      -5.7
+    ],
+    [
+      -13,
+      -10.7
+    ],
+    [
+      1,
+      -16.3
+    ],
+    [
+      1,
+      17.1
+    ],
+    [
+      12,
+      15.2
+    ],
+    [
+      22,
+      6.1
+    ],
+    [
+      36.4,
+      1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0845100000004607"
+  ],
+  "description": "Laatgotisch schip, lage transeptarmen en koorkapellen met neogotische westtoren. +X loopt van het westportaal naar de oostelijke sacristie.",
+  "realWorld": {
+    "groundNapM": 5.56,
+    "naveRidgeNapM": 28.02,
+    "choirRidgeNapM": 23.4,
+    "spireTipNapM": 62
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0845100000004607",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/14191",
+    "https://www.heiligemichael.nl/algemene-informatie/geschiedenis/",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Jacobus_de_Meerderekerk_(Den_Dungen)"
+  ],
+  "printFiles": [
+    "sint-jacobus-de-meerderekerk-den-dungen-1-1000.stl"
+  ]
+}
