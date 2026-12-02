@@ -1,0 +1,64 @@
+{
+  "name": "Gereformeerde Kerk (Nieuwendijk)",
+  "file": "gereformeerde-kerk-nieuwendijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122854,
+    420298
+  ],
+  "xAxis": [
+    0.6892402737214693,
+    0.7245328461017858
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -25,
+      -12
+    ],
+    [
+      -25,
+      -8
+    ],
+    [
+      -25,
+      -4
+    ],
+    [
+      -25,
+      0
+    ],
+    [
+      -25,
+      4
+    ],
+    [
+      -25,
+      8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0870100000133251"
+  ],
+  "description": "Kruiskerk met de vernieuwde dijkgevel van 1964, gerestaureerde metalen torenbekroning en lage zalen van De Hoeksteen.",
+  "realWorld": {
+    "groundNapM": 0.1,
+    "naveRidgeNapM": 17.69,
+    "towerTopNapM": 27.33,
+    "bagFootprintM2": 972.88
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0870100000133251",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://open.gemeentealtena.nl/fileadmin/Altena_bestanden/woo/Actief_openbare_informatie/Onderzoeken/Altena_KerkenPaspoort_klein.pdf#page=13",
+    "https://gknieuwendijk.nl/wp-content/uploads/2025/11/Nieuwsbrief-30-november-2025-WV.pdf#page=2",
+    "https://www.hetkontakt.nl/altena/nieuws/447085/kerkelijke-gemeente-in-nieuwendijk-viert-terugplaatsing-torenspits-het-zijn-maar-stenen-maar-de-symboliek-is-belangrijk",
+    "https://breda-en-omgeving.nl/fotos-nieuwendijk.htm"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-nieuwendijk-1-1000.stl"
+  ]
+}
