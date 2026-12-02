@@ -1,0 +1,84 @@
+{
+  "name": "Ontmoetingskerk",
+  "file": "ontmoetingskerk-tilburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    133511,
+    398190
+  ],
+  "xAxis": [
+    0.7413905009317421,
+    0.671073859666863
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -17,
+      5
+    ],
+    [
+      -16,
+      -6
+    ],
+    [
+      -8,
+      10
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      15,
+      6
+    ],
+    [
+      17,
+      -3
+    ],
+    [
+      10,
+      -7
+    ],
+    [
+      0,
+      -8
+    ],
+    [
+      -9,
+      -8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0855100000019077"
+  ],
+  "description": "Tilburgse kerk in een voormalig Enneking-fabrieksgebouw met platte daken, brede omlijste ramen en ronde bovenlichten.",
+  "realWorld": {
+    "groundNapM": 13.5,
+    "mainRoofNapM": 20.63,
+    "annexRoofNapM": 16.17,
+    "roofBoxNapM": 21.46,
+    "mainEntranceLocalMetres": [
+      -10.12,
+      -3.8100560000000003
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000019077",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.ontmoetingskerktilburg.nl/over-ons",
+    "https://ngk.nl/kerken/ngk-tilburg-ontmoetingskerk/",
+    "https://www.yumpu.com/nl/document/view/19188258/gemeente-tilburg-ruimtelijkeplannennl/14"
+  ],
+  "printFiles": [
+    "ontmoetingskerk-tilburg-1-1000.stl"
+  ]
+}
