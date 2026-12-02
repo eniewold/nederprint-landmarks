@@ -1,0 +1,82 @@
+{
+  "name": "Posthoornkerk (Amsterdam)",
+  "file": "posthoornkerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121187,
+    488273
+  ],
+  "xAxis": [
+    0.6711755868170319,
+    0.7412984093203039
+  ],
+  "groundOffsetMetres": -0.11,
+  "groundSamplePoints": [
+    [
+      -28,
+      0
+    ],
+    [
+      -27,
+      -3
+    ],
+    [
+      -27,
+      4
+    ],
+    [
+      -26,
+      7
+    ],
+    [
+      1,
+      -14
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      11,
+      -14
+    ],
+    [
+      27,
+      1
+    ],
+    [
+      28,
+      -1
+    ],
+    [
+      27,
+      -6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167529"
+  ],
+  "description": "Posthoornkerk van Pierre Cuypers met een dubbel torenfront aan de Haarlemmerstraat en een klaverbladvormige achterpartij onder een achtzijdige vieringtoren.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 28.7,
+    "estimatedFrontSpiresMetresAboveNap": 66.9,
+    "estimatedCrossingSpireMetresAboveNap": 56,
+    "referenceGroundMetresAboveNap": 2.25
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167529",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items/31822cd6-7de7-5eea-8252-b44069b0bd1d",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/1289",
+    "https://stadsherstel.nl/monumenten/de-posthoornkerk/",
+    "https://stadsherstel.nl/wp-content/uploads/2020/04/Posthoornkerk-Plattegrond-maten-en-namen.pdf",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=4006",
+    "https://amsterdamopdekaart.nl/1850-1940/Haarlemmerstraat/Posthoornkerk"
+  ],
+  "printFiles": [
+    "posthoornkerk-amsterdam-1-1000.stl"
+  ]
+}
