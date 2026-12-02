@@ -1,0 +1,73 @@
+{
+  "name": "Sint-Martinuskerk",
+  "file": "sint-martinuskerk-schijf.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    97502,
+    390169
+  ],
+  "xAxis": [
+    -0.010820830182076812,
+    0.9999414531032158
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -19,
+      4
+    ],
+    [
+      -19,
+      -5
+    ],
+    [
+      -10,
+      11
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      20,
+      -5
+    ],
+    [
+      -9,
+      -28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0840100000276795"
+  ],
+  "description": "Bakstenen dorpskerk in Schijf met vierkante fronttoren, achtkante naaldspits, halfronde absis en lagere aanbouwen.",
+  "realWorld": {
+    "groundNapM": 13.42,
+    "naveRidgeNapM": 27.36,
+    "towerTipNapM": 48.01,
+    "towerCentreLocalMetres": [
+      -13.48,
+      0.46
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0840100000276795",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.bhic.nl/ontdekken/verhalen/de-martinuskerk-in-schijf",
+    "https://www.erfgoedroosendaal.nl/htmlpag/glaskunst/diversenfranciscusparochie5kerken.pdf#page=34",
+    "https://www.parochieschijf.nl/uploads/dokumenten/IPV%20info/Gebouwenplan%20IPV%20Regio%20Rucphen.pdf#page=3",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Martinuskerk_(Schijf)",
+    "https://burgerinitiatiefschijf.nl/"
+  ],
+  "printFiles": [
+    "sint-martinuskerk-schijf-1-1000.stl"
+  ]
+}
