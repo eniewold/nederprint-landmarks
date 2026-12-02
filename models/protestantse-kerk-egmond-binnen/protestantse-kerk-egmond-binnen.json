@@ -1,0 +1,86 @@
+{
+  "name": "Protestantse Kerk / Buurkerk (Egmond-Binnen)",
+  "file": "protestantse-kerk-egmond-binnen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    105748,
+    512313
+  ],
+  "xAxis": [
+    0.9992629164106211,
+    -0.038387809087519945
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -11,
+      -2
+    ],
+    [
+      -11,
+      1
+    ],
+    [
+      -9,
+      6
+    ],
+    [
+      -4,
+      7
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      11,
+      -3
+    ],
+    [
+      6,
+      -5
+    ],
+    [
+      1,
+      -5
+    ],
+    [
+      -5,
+      -5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0373100000014345"
+  ],
+  "description": "Negentiende-eeuwse zaalkerk met westelijke toren en ingesnoerde spits, drie rondboogvensters per lange zijde en een lagere achteraanbouw.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 12.81,
+    "spireMetresAboveNap": 19.31,
+    "referenceGroundMetresAboveNap": 2.99
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0373100000014345",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.abdijvanegmond.nl/homepage/over-de-abdij/buurkerk/",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/14591",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Egmond-Binnen"
+  ],
+  "printFiles": [
+    "protestantse-kerk-egmond-binnen-1-1000.stl"
+  ]
+}
