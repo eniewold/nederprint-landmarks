@@ -1,0 +1,59 @@
+{
+  "name": "Kapel van Gageldonk",
+  "file": "kapel-van-gageldonk-kapel-van-maria-en-st-dymphna-breda.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    110375.9,
+    401809.27
+  ],
+  "xAxis": [
+    0.9994376088040602,
+    0.03353305992632198
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -5.5,
+      0
+    ],
+    [
+      -3.34,
+      -3.12
+    ],
+    [
+      -1.7,
+      -3.11
+    ],
+    [
+      4.76,
+      0.04
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0758100000033051"
+  ],
+  "description": "De slotkapel van Gageldonk met westportaal, steil rieten dak, tien steunberen en driezijdig koor. +X loopt van het portaal naar het koor.",
+  "realWorld": {
+    "groundNapM": 2.67,
+    "ridgeNapM": 12.78,
+    "bagFootprintM2": 48.72
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0758100000033051",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/10432",
+    "https://www.hendrickdekeyser.nl/de-huizen/kapel-van-gageldonk",
+    "https://commons.wikimedia.org/wiki/File:10432_Kapel_van_Gageldonk.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zicht_op_de_kapel_vanuit_het_zuidwesten_-_Gageldonk_-_20074887_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kapel_van_Gageldonk_DSCF7360.jpg",
+    "https://www.princenhage.net/index.php?action=view&id=2942&item=news"
+  ],
+  "printFiles": [
+    "kapel-van-gageldonk-kapel-van-maria-en-st-dymphna-breda-1-100.stl",
+    "kapel-van-gageldonk-kapel-van-maria-en-st-dymphna-breda-1-1000.stl"
+  ]
+}
