@@ -1,0 +1,87 @@
+{
+  "name": "Spoorbuurtkerk (Onze Lieve Vrouw Praesentatie)",
+  "file": "spoorbuurtkerk-anna-paulowna.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    116435,
+    542331
+  ],
+  "xAxis": [
+    0.8607420270039436,
+    -0.5090414157503713
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -23,
+      -2
+    ],
+    [
+      -23,
+      3.8
+    ],
+    [
+      -23,
+      10
+    ],
+    [
+      -12,
+      -3
+    ],
+    [
+      -12,
+      10.1
+    ],
+    [
+      -5,
+      10.1
+    ],
+    [
+      7,
+      13.4
+    ],
+    [
+      15,
+      11.4
+    ],
+    [
+      18,
+      6
+    ],
+    [
+      18,
+      -6
+    ],
+    [
+      5,
+      -19
+    ],
+    [
+      -6,
+      -15
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0366100000006436"
+  ],
+  "description": "Kerk aan de Nieuweweg met gevelspits en lage pastorie, met de uitbreiding rond het dwarsschip. De lokale +X-as wijst van de voorgevel naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 11.29,
+    "estimatedSpireMetresAboveNap": 19.87,
+    "referenceGroundMetresAboveNap": -0.93
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0366100000006436",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.hollandskroon.nl/wp-content/uploads/2023/07/Kerkenvisie-Hollands-Kroon_maart-2022.pdf#page=62",
+    "https://www.arsacal.nl/?id=2171&p=contentitem",
+    "https://www.brantjes.nl/woning/nieuweweg-13-anna-paulowna/",
+    "https://commons.wikimedia.org/wiki/File:Spoorbuurtkerk_(Anna_Paulowna)-1.jpg"
+  ],
+  "printFiles": [
+    "spoorbuurtkerk-anna-paulowna-1-1000.stl"
+  ]
+}
