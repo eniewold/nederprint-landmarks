@@ -1,0 +1,95 @@
+{
+  "name": "Sint-Willibrorduskerk (Vlierden)",
+  "file": "sint-willibrorduskerk-vlierden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    180786,
+    384039
+  ],
+  "xAxis": [
+    0.46252250029294983,
+    0.8866075437998248
+  ],
+  "groundOffsetMetres": -0.24,
+  "groundSamplePoints": [
+    [
+      -20,
+      -1
+    ],
+    [
+      -20,
+      5
+    ],
+    [
+      -19,
+      -10
+    ],
+    [
+      -14,
+      -9.6
+    ],
+    [
+      -8,
+      -8.6
+    ],
+    [
+      -3,
+      -8.5
+    ],
+    [
+      15,
+      -8.5
+    ],
+    [
+      21,
+      -4
+    ],
+    [
+      21,
+      0
+    ],
+    [
+      20,
+      5
+    ],
+    [
+      1,
+      7.1
+    ],
+    [
+      -7,
+      7
+    ],
+    [
+      -19,
+      7.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0762100000023432"
+  ],
+  "description": "Vlierdense Waterstaatskerk met naoorlogs rechthoekig front, open betonnen klokkenstoel en twee lage kooruitbouwen.",
+  "realWorld": {
+    "groundNapM": 23.72,
+    "naveRidgeNapM": 38.42,
+    "frontScreenNapM": 40.42,
+    "belfryTopNapM": 44.06,
+    "bagFootprintM2": 436.63
+  },
+  "sources": [
+    "https://www.deurne.nl/overzicht-gemeentelijke-monumenten",
+    "https://www.heiligewillibrorddeurne.nl/parochie/geschiedenis/",
+    "https://www.heiligewillibrorddeurne.nl/agenda/vieringen/",
+    "https://www.dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0183.php",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0762100000023432",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Willibrorduskerk_(Vlierden)"
+  ],
+  "printFiles": [
+    "sint-willibrorduskerk-vlierden-1-1000.stl"
+  ]
+}
