@@ -1,0 +1,98 @@
+{
+  "name": "Sint Servatiuskerk (Valkenswaard)",
+  "file": "sint-servatiuskerk-valkenswaard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    159058,
+    367703
+  ],
+  "xAxis": [
+    0.9465367104958504,
+    0.3225961185192635
+  ],
+  "groundOffsetMetres": -0.075,
+  "groundSamplePoints": [
+    [
+      -24,
+      -5.1
+    ],
+    [
+      -24,
+      -10
+    ],
+    [
+      -18,
+      -14
+    ],
+    [
+      -4,
+      -14
+    ],
+    [
+      4,
+      -16
+    ],
+    [
+      11,
+      -15
+    ],
+    [
+      20,
+      -5
+    ],
+    [
+      19,
+      12
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      -2,
+      5
+    ],
+    [
+      -10,
+      4
+    ],
+    [
+      -18,
+      4
+    ],
+    [
+      -23,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0858100000000107"
+  ],
+  "description": "Sint-Servatiuskerk in Borkel en Schaft met ingesnoerde achtzijdige torenspits, Angelusruiter, dwarskapellen en een lage verbinding naar de pastorie.",
+  "realWorld": {
+    "groundNapM": 29.35,
+    "naveRidgeNapM": 42.36,
+    "towerTipNapM": 55.62,
+    "estimatedRiderTipNapM": 47.6,
+    "bagFootprintM2": 541.47
+  },
+  "sources": [
+    "https://www.valkenswaard.nl/_flysystem/media/register-beschermde-gemeentelijke-monumenten.pdf#page=131",
+    "https://www.valkenswaard.nl/geschiedenis-van-borkel-en-schaft",
+    "https://www.willibrord-valkenswaard.nl/doopsel",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0858100000000107",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Servatiuskerk_(Borkel_en_Schaft)"
+  ],
+  "printFiles": [
+    "sint-servatiuskerk-valkenswaard-1-1000.stl"
+  ]
+}
