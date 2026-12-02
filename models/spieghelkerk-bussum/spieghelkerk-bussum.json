@@ -1,0 +1,91 @@
+{
+  "name": "Spieghelkerk (Bussum)",
+  "file": "spieghelkerk-bussum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    139068,
+    476385
+  ],
+  "xAxis": [
+    0.9268700437521958,
+    0.37538236771963934
+  ],
+  "groundOffsetMetres": -0.15,
+  "groundSamplePoints": [
+    [
+      14,
+      -12
+    ],
+    [
+      14,
+      -1
+    ],
+    [
+      12,
+      7
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      -4,
+      11.8
+    ],
+    [
+      -11,
+      11.8
+    ],
+    [
+      -12,
+      -7
+    ],
+    [
+      -10,
+      -9.6
+    ],
+    [
+      -8,
+      -13.7
+    ],
+    [
+      -2,
+      -14.5
+    ],
+    [
+      4,
+      -14.5
+    ],
+    [
+      10,
+      -14.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0381100000114118"
+  ],
+  "description": "Expressionistische kruiskerk uit 1924–1925 met gelede toren en het in 2017 aangebouwde Spieghelhuis.",
+  "realWorld": {
+    "crossRidgeMetresAboveNap": 16.2,
+    "spireMetresAboveNap": 28.25,
+    "referenceGroundMetresAboveNap": 2.57
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0381100000114118",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/513251",
+    "https://www.spieghelkerk.nl/geschiedenis/",
+    "https://www.vocus.nl/projecten/42/uitbreiding-spieghelkerk-bussum/"
+  ],
+  "printFiles": [
+    "spieghelkerk-bussum-1-1000.stl"
+  ]
+}
