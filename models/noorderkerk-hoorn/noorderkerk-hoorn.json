@@ -1,0 +1,110 @@
+{
+  "name": "Noorderkerk (Hoorn)",
+  "file": "noorderkerk-hoorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    132423,
+    517367
+  ],
+  "xAxis": [
+    0.9242756052925422,
+    0.3817258249858199
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -27,
+      16
+    ],
+    [
+      -20,
+      17
+    ],
+    [
+      -15,
+      17
+    ],
+    [
+      -10,
+      17
+    ],
+    [
+      -5,
+      17
+    ],
+    [
+      0,
+      17
+    ],
+    [
+      5,
+      17
+    ],
+    [
+      18,
+      8
+    ],
+    [
+      21,
+      7
+    ],
+    [
+      26,
+      7
+    ],
+    [
+      31,
+      3
+    ],
+    [
+      31,
+      0
+    ],
+    [
+      31,
+      -5
+    ],
+    [
+      26,
+      -6
+    ],
+    [
+      20,
+      -6
+    ],
+    [
+      -16,
+      -16
+    ],
+    [
+      -23,
+      -6
+    ],
+    [
+      -25,
+      7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0405100000538083"
+  ],
+  "description": "Gotische driebeukige hallenkerk met drie scheve westtopgevels, uithangende klok, achthoekige dakruiter en vijfzijdig koor.",
+  "realWorld": {
+    "referenceGroundMetresAboveNap": 1.22,
+    "estimatedSpireMetresAboveNap": 29.93
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0405100000538083",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22452",
+    "https://www.openmonumentendag.nl/monument/noorder-of-olv-kerk/",
+    "https://commons.wikimedia.org/wiki/Category:Noorderkerk,_Hoorn"
+  ],
+  "printFiles": [
+    "noorderkerk-hoorn-1-1000.stl"
+  ]
+}
