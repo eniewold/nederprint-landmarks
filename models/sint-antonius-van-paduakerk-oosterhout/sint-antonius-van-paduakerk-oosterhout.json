@@ -1,0 +1,78 @@
+{
+  "name": "Sint-Antonius van Paduakerk (Oosterhout)",
+  "file": "sint-antonius-van-paduakerk-oosterhout.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119136,
+    405935
+  ],
+  "xAxis": [
+    0.6454576877239506,
+    0.7637960286346421
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -32,
+      -4
+    ],
+    [
+      -28,
+      -12
+    ],
+    [
+      -16,
+      -12
+    ],
+    [
+      -4,
+      16
+    ],
+    [
+      8,
+      20
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      28,
+      8
+    ],
+    [
+      32,
+      -4
+    ],
+    [
+      20,
+      -12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0826100000003557"
+  ],
+  "description": "Kruiskerk van Pierre Cuypers met een vierzijdige westtoren, polygonale koorsluiting en slanke vieringsruiter. Sinds 2025 huisvest de kerk MOYA.",
+  "realWorld": {
+    "groundNapM": 5.85,
+    "naveRidgeNapM": 26.34,
+    "towerRidgeNapM": 35.2,
+    "crossingSpireTipNapM": 43.08,
+    "bagFootprintM2": 1247.89
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0826100000003557",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://www.oosterhout.nl/fileadmin/user_upload/Kerkenvisie_Oosterhout_2024_definitief.pdf#page=14",
+    "https://lokaleregelgeving.overheid.nl/CVDR744872",
+    "https://www.moya.museum/contact/",
+    "https://www.bhic.nl/ontdekken/verhalen/rk-kerken-in-oosterhout",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Antoniuskerk_(Oosterhout)"
+  ],
+  "printFiles": [
+    "sint-antonius-van-paduakerk-oosterhout-1-1000.stl"
+  ]
+}
