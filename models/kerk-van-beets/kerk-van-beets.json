@@ -1,0 +1,98 @@
+{
+  "name": "Kerk van Beets (Beets)",
+  "file": "kerk-van-beets.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127326,
+    511348
+  ],
+  "xAxis": [
+    0.999240366442229,
+    -0.03897037429124693
+  ],
+  "groundOffsetMetres": -0.12,
+  "groundSamplePoints": [
+    [
+      -14,
+      -7
+    ],
+    [
+      -11,
+      -7
+    ],
+    [
+      -6,
+      -7
+    ],
+    [
+      -5,
+      9
+    ],
+    [
+      -14,
+      9
+    ],
+    [
+      -2,
+      -8
+    ],
+    [
+      3,
+      -8
+    ],
+    [
+      6,
+      -6
+    ],
+    [
+      10,
+      -6
+    ],
+    [
+      14,
+      -6
+    ],
+    [
+      19,
+      -2
+    ],
+    [
+      19,
+      1
+    ],
+    [
+      18,
+      4
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0478100000004054"
+  ],
+  "description": "Laatgotische kruiskerk aan Beets 51 met ondiep transept, driezijdig gesloten koor en westelijke houten dakruiter.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 13.22,
+    "choirRidgeMetresAboveNap": 13.15,
+    "estimatedSpireMetresAboveNap": 22.15,
+    "referenceGroundMetresAboveNap": -0.3
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0478100000004054",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/40325",
+    "https://www.monumenten.nl/monument/40326",
+    "https://kerkbeets.nl/over-de-kerk-van-beets/",
+    "https://commons.wikimedia.org/wiki/File:Beets_51,_Beets_(Noord-Holland).JPG",
+    "https://commons.wikimedia.org/wiki/File:Toren_hervormde_kerk,_Beets.JPG"
+  ],
+  "printFiles": [
+    "kerk-van-beets-1-1000.stl"
+  ]
+}
