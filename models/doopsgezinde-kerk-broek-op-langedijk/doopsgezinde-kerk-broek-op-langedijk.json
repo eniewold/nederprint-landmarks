@@ -1,0 +1,85 @@
+{
+  "name": "Doopsgezinde Kerk (Broek op Langedijk)",
+  "file": "doopsgezinde-kerk-broek-op-langedijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115876,
+    521950
+  ],
+  "xAxis": [
+    0.9999862922474267,
+    -0.00523596383141958
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -10,
+      -2
+    ],
+    [
+      -10,
+      1
+    ],
+    [
+      -6,
+      -6
+    ],
+    [
+      -2,
+      -6
+    ],
+    [
+      2,
+      -6
+    ],
+    [
+      6,
+      -6
+    ],
+    [
+      10,
+      -5
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      -3,
+      5
+    ],
+    [
+      -7,
+      5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0416100000201509"
+  ],
+  "description": "Vermaning aan de Dorpsstraat met drie lange vensters in de westelijke bakstenen topgevel en rondboogvensters opzij.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 7.04,
+    "referenceGroundMetresAboveNap": -0.15
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0416100000201509",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.openmonumentendag.nl/monument/doopsgezinde-kerk-gemeente-te-broek-op-langedijk-2/",
+    "https://www.openmonumentendag.nl/monument/doopsgezinde-kerk-gemeente-te-broek-op-langedijk/",
+    "https://dijkenwaard.bestuurlijkeinformatie.nl/Document/View/290b3ab3-8e35-4d88-af79-ff36ef3a9a2a"
+  ],
+  "printFiles": [
+    "doopsgezinde-kerk-broek-op-langedijk-1-1000.stl"
+  ]
+}
