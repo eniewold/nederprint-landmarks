@@ -1,0 +1,94 @@
+{
+  "name": "De Kleine Kerk (Duivendrecht)",
+  "file": "de-kleine-kerk-duivendrecht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124560,
+    482604
+  ],
+  "xAxis": [
+    0.9989705697907147,
+    -0.04536298812925378
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -12,
+      -2
+    ],
+    [
+      -12,
+      2
+    ],
+    [
+      -8,
+      8
+    ],
+    [
+      -4,
+      8
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      15,
+      5
+    ],
+    [
+      15,
+      -3
+    ],
+    [
+      10,
+      -7
+    ],
+    [
+      6,
+      -7
+    ],
+    [
+      1,
+      -7
+    ],
+    [
+      -4,
+      -7
+    ],
+    [
+      -9,
+      -7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0437100000004199"
+  ],
+  "description": "Bakstenen zaalkerk met ruitvenster, inspringende zijvensters, steunberen en dakruiter boven het westelijke puntportaal.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 12.5,
+    "turretMetresAboveNap": 14.03,
+    "referenceGroundMetresAboveNap": -1.41
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0437100000004199",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://kerkenco.nl/wp-content/uploads/2022/02/Kerkenvisie-2022.pdf#page=13",
+    "https://stichting-oud-duivendrecht.nl/2023/06/gemeentelijk-monument-de-kleine-kerk/",
+    "https://www.historischamstelland.nl/ontdekken/monumenten-ouder-amstel/kerken-en-begraafplaatsen/de-kleine-kerk"
+  ],
+  "printFiles": [
+    "de-kleine-kerk-duivendrecht-1-1000.stl"
+  ]
+}
