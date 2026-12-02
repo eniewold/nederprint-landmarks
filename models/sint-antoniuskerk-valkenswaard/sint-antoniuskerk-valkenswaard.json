@@ -1,0 +1,110 @@
+{
+  "name": "Sint-Antoniuskerk",
+  "file": "sint-antoniuskerk-valkenswaard.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    160060,
+    373958
+  ],
+  "xAxis": [
+    0.9762203959642148,
+    -0.21678039234089325
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -24,
+      -6
+    ],
+    [
+      -24,
+      0
+    ],
+    [
+      -24,
+      11
+    ],
+    [
+      -20,
+      20
+    ],
+    [
+      -13,
+      21
+    ],
+    [
+      -2,
+      21
+    ],
+    [
+      8,
+      20
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      16,
+      13
+    ],
+    [
+      22,
+      9
+    ],
+    [
+      22,
+      3
+    ],
+    [
+      21,
+      -4
+    ],
+    [
+      15,
+      -8
+    ],
+    [
+      4,
+      -17
+    ],
+    [
+      -13,
+      -14
+    ],
+    [
+      -22,
+      -13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0858100000002960"
+  ],
+  "description": "Valkenswaardse voormalige kerk met behouden voorgevel en kapel, een gemetselde kloknis en de in 2023 gerealiseerde woonterrassen.",
+  "realWorld": {
+    "groundNapM": 25.03,
+    "naveRidgeNapM": 43.93,
+    "highestGableNapM": 44.57,
+    "porchRidgeNapM": 35.05,
+    "porchCentreLocalMetres": [
+      19.88,
+      3.47
+    ],
+    "topTerraceNapM": 37.96
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0858100000002960",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.valkenswaard.nl/_flysystem/media/register-beschermde-gemeentelijke-monumenten.pdf#page=265",
+    "https://www.bhic.nl/ontdekken/verhalen/antonius-van-paduakerk-in-valkenswaard",
+    "https://cravastgoed.nl/projecten/transformatie-antonius-van-paduakerk-valkenswaard",
+    "https://huybregts-relou.nl/projecten/transformatie-de-antonius-valkenswaard"
+  ],
+  "printFiles": [
+    "sint-antoniuskerk-valkenswaard-1-1000.stl"
+  ]
+}
