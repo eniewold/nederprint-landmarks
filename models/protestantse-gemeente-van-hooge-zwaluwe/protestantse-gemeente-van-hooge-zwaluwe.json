@@ -1,0 +1,68 @@
+{
+  "name": "Protestantse Gemeente van Hooge Zwaluwe",
+  "file": "protestantse-gemeente-van-hooge-zwaluwe.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    110438.5,
+    411250
+  ],
+  "xAxis": [
+    0.41786707380107685,
+    0.9085081775267217
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -13,
+      0
+    ],
+    [
+      -10,
+      -8
+    ],
+    [
+      -5,
+      -12
+    ],
+    [
+      0,
+      -13
+    ],
+    [
+      13,
+      0
+    ],
+    [
+      12,
+      8
+    ],
+    [
+      0,
+      13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1719100000016806"
+  ],
+  "description": "Protestantse kruiskerk op de dijk in Hooge Zwaluwe met een vierkante klokkenlantaarn en vier korte armen onder lessenaarsdaken.",
+  "realWorld": {
+    "groundNapM": 2.05,
+    "centralRoofRimNapM": 24.51,
+    "bellRoofTopNapM": 34.26,
+    "bagFootprintM2": 366.62
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1719100000016806",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22205",
+    "https://www.protestants-hooge-zwaluwe.nl/historie/kerkgebouw.php",
+    "https://www.openmonumentendag.nl/monument/nh-kerk-74/",
+    "https://www.bhic.nl/ontdekken/verhalen/de-middenstand-verdween-in-hoog-tempo-uit-hooge-zwaluwe"
+  ],
+  "printFiles": [
+    "protestantse-gemeente-van-hooge-zwaluwe-1-1000.stl"
+  ]
+}
