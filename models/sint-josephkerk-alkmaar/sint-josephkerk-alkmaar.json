@@ -1,0 +1,84 @@
+{
+  "name": "Sint-Josephkerk",
+  "file": "sint-josephkerk-alkmaar.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    111198,
+    516174
+  ],
+  "xAxis": [
+    -0.6665324702494527,
+    0.7454759996828619
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -32,
+      -4
+    ],
+    [
+      -30,
+      4
+    ],
+    [
+      -8,
+      -14
+    ],
+    [
+      19,
+      -10
+    ],
+    [
+      24,
+      3
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      -1,
+      20
+    ],
+    [
+      -8,
+      16
+    ],
+    [
+      -24,
+      11
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0361100000100424"
+  ],
+  "description": "Neogotische kruisbasiliek met houten achtzijdige vieringtoren en twee ronde traptorens, bewaard bij woningverbouwing.",
+  "realWorld": {
+    "groundNapM": 0.84,
+    "naveRidgeNapM": 19.73,
+    "crossingTipNapM": 31.72,
+    "crossingCentreLocalMetres": [
+      0.2,
+      -0.59
+    ],
+    "stairTowerTipsNapM": [
+      24.82,
+      24.34
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0361100000100424",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.monumenten.nl/monument/524889",
+    "https://www.erfgoedalkmaar.nl/monumentenkaart/sint-josephkerk/",
+    "https://www.dvua.nl/projecten/restauratie-en-herbestemming-st-josephkerk-alkmaar/",
+    "https://www.vinkbouw.nl/projecten/joseph"
+  ],
+  "printFiles": [
+    "sint-josephkerk-alkmaar-1-1000.stl"
+  ]
+}
