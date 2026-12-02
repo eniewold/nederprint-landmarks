@@ -1,0 +1,98 @@
+{
+  "name": "Jopenkerk (Haarlem)",
+  "file": "jopenkerk-haarlem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    103432,
+    488419
+  ],
+  "xAxis": [
+    0.9495155599628665,
+    -0.3137199410117311
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -5,
+      8
+    ],
+    [
+      -2,
+      8
+    ],
+    [
+      2,
+      9.7
+    ],
+    [
+      6,
+      10.2
+    ],
+    [
+      9,
+      10.2
+    ],
+    [
+      13,
+      8
+    ],
+    [
+      13,
+      -1
+    ],
+    [
+      13,
+      -4
+    ],
+    [
+      13,
+      -8
+    ],
+    [
+      9,
+      -8
+    ],
+    [
+      5,
+      -8
+    ],
+    [
+      2,
+      -8
+    ],
+    [
+      -2,
+      -8
+    ],
+    [
+      -9,
+      -8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0392100000063573"
+  ],
+  "description": "Voormalige Vestekerk, later Jacobskerk, met ronde vensters, gemetselde fronten en een kleine dakruiter. Sinds 2010 brouwerij en horeca.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 15.92,
+    "estimatedSpireMetresAboveNap": 22.26,
+    "referenceGroundMetresAboveNap": 0.77
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0392100000063573",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.jopenkerk.nl/",
+    "https://www.architectuurhaarlem.nl/activiteit/dag-van-de-architectuur-zelf-verzonnen-zelf-bedacht",
+    "https://commons.wikimedia.org/wiki/File:2015_0512_Jopenkerk.jpg",
+    "https://commons.wikimedia.org/wiki/File:Raakskerk_flickr.jpg",
+    "https://isoglas.nl/portfolio/jopenkerk/",
+    "https://www.tastytales.tv/breweries/jopen-bier/"
+  ],
+  "printFiles": [
+    "jopenkerk-haarlem-1-1000.stl"
+  ]
+}
