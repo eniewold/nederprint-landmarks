@@ -1,0 +1,69 @@
+{
+  "name": "Clarissenklooster (Tilburg)",
+  "file": "clarissenklooster-tilburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    133818,
+    397204
+  ],
+  "xAxis": [
+    0.9927992171141706,
+    -0.1197902938367295
+  ],
+  "groundOffsetMetres": -0.05,
+  "groundSamplePoints": [
+    [
+      0,
+      -30
+    ],
+    [
+      17,
+      -29
+    ],
+    [
+      -16,
+      32
+    ],
+    [
+      -22,
+      16
+    ],
+    [
+      -24,
+      4
+    ],
+    [
+      -4,
+      29
+    ],
+    [
+      3,
+      29
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0855100000393740"
+  ],
+  "description": "Neogotisch Clarissenklooster met twee open binnenhoven en een dubbelkapel met hoge ingesnoerde spits.",
+  "realWorld": {
+    "groundNapM": 13.82,
+    "chapelRidgeNapM": 28.45,
+    "towerEaveNapM": 35.55,
+    "estimatedTowerTipNapM": 45.03,
+    "bagFootprintM2": 1335.96
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/print/pdf/node/571300",
+    "https://www.monumententilburg.nl/monumenten/clarissenklooster-en-kapel/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000393740",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Clarissenklooster_(Tilburg)"
+  ],
+  "printFiles": [
+    "clarissenklooster-tilburg-1-1000.stl"
+  ]
+}
