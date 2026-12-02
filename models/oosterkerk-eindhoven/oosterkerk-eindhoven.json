@@ -1,0 +1,77 @@
+{
+  "name": "Oosterkerk",
+  "file": "oosterkerk-eindhoven.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    162155,
+    383458
+  ],
+  "xAxis": [
+    0.9932720857793921,
+    0.11580398789098709
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -7,
+      1
+    ],
+    [
+      -6,
+      -7
+    ],
+    [
+      -2,
+      -12
+    ],
+    [
+      10,
+      -5
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      1,
+      15.8
+    ],
+    [
+      -5,
+      15.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0772100000290138"
+  ],
+  "description": "Voormalige Oosterkerk aan de Fazantlaan met ingebouwde zadeldaktoren, oostelijke dwarsgevels en een driezijdig dakschild. +X loopt langs de voorgevel naar het oosten.",
+  "realWorld": {
+    "groundNapM": 16.4,
+    "naveRidgeNapM": 29.04,
+    "towerRoofRidgeNapM": 34.08,
+    "rearAnnexRoofNapM": 24.05,
+    "lowAnnexRoofNapM": 19.46
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0772100000290138",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://zoek.officielebekendmakingen.nl/gmb-2025-514694.html",
+    "https://www.eindhoveninbeeld.com/photodetail.php?id=55198",
+    "https://www.eindhoveninbeeld.com/photodetail.php?id=27380",
+    "https://www.eindhoveninbeeld.com/photodetail.php?id=15380",
+    "https://commons.wikimedia.org/wiki/File:Eindhoven_-_Fazantlaan_17_-_Oosterkerk.jpg",
+    "https://bhic.nl/ontdekken/verhalen/de-h-antonius-van-paduakerk-in-eindhoven",
+    "https://www.thisiseindhoven.com/nl/locaties/trifecta-sport"
+  ],
+  "printFiles": [
+    "oosterkerk-eindhoven-1-1000.stl"
+  ]
+}
