@@ -1,0 +1,110 @@
+{
+  "name": "Sint-Lambertuskerk (Vught)",
+  "file": "sint-lambertuskerk-vught.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    148850,
+    407980
+  ],
+  "xAxis": [
+    0.9993880621605321,
+    0.034978582175618625
+  ],
+  "groundOffsetMetres": -0.43,
+  "groundSamplePoints": [
+    [
+      -24,
+      0
+    ],
+    [
+      -23,
+      -8
+    ],
+    [
+      -14,
+      -9
+    ],
+    [
+      -7,
+      -6
+    ],
+    [
+      -7,
+      1
+    ],
+    [
+      -9,
+      8
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      -12
+    ],
+    [
+      6,
+      -14
+    ],
+    [
+      13,
+      -14
+    ],
+    [
+      22,
+      -8
+    ],
+    [
+      29,
+      -4
+    ],
+    [
+      30,
+      1
+    ],
+    [
+      24,
+      8
+    ],
+    [
+      14,
+      13
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      1,
+      9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0865100000004147",
+    "NL.IMBAG.Pand.0865100000016732"
+  ],
+  "description": "Laatgotisch koor met verlaagde dwarsarmen aan Helvoirtseweg 5 en de in de negentiende eeuw vrijgekomen Lambertustoren aan Helvoirtseweg 7. De lokale +X-as volgt de kerknok naar het koor.",
+  "realWorld": {
+    "choirRidgeMetresAboveNap": 25.49,
+    "towerRoofMetresAboveNap": 44.89,
+    "referenceGroundMetresAboveNap": 5.57
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0865100000004147",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0865100000016732",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/38158",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/38159",
+    "https://lambertuskerkvught.nl/monumentaal-gebouw/bouw",
+    "https://www.visitvught.nl/locaties/505056507/sint-lambertustoren-vughtse-toren",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Lambertuskerk,_Vught"
+  ],
+  "printFiles": [
+    "sint-lambertuskerk-vught-1-1000.stl"
+  ]
+}
