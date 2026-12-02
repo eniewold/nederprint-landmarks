@@ -1,0 +1,68 @@
+{
+  "name": "Gereformeerde kerk",
+  "file": "gereformeerde-kerk-heusden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    137881,
+    416187
+  ],
+  "xAxis": [
+    0.5855237617539941,
+    0.8106552438746399
+  ],
+  "groundOffsetMetres": -0.16,
+  "groundSamplePoints": [
+    [
+      10.5,
+      1.2
+    ],
+    [
+      11.3,
+      -1.8
+    ],
+    [
+      11.2,
+      4
+    ],
+    [
+      -8.75,
+      4.75
+    ],
+    [
+      -0.2,
+      -4.24
+    ],
+    [
+      4,
+      -4.4
+    ],
+    [
+      2,
+      7.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0797100000000529"
+  ],
+  "description": "Voormalige gereformeerde zaalkerk in de vesting Heusden, met ingezwenkte lijstgevel uit 1865, schilddak en lage achterbouw. Het pand heeft tegenwoordig een woonfunctie. +X wijst naar de Gasthuisstraat.",
+  "realWorld": {
+    "hallRidgeMetresAboveNap": 13.06,
+    "facadeCorniceMetresAboveNap": 11.18,
+    "rearRoofMetresAboveNap": 5.96
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0797100000000529",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://zoek.officielebekendmakingen.nl/gmb-2024-12816",
+    "https://020apps.nl/mip/beschrijvingen/Heusden.pdf#page=20",
+    "https://breda-en-omgeving.nl/fotos-heusden-vesting-6.htm",
+    "https://heusden.nieuws.nl/nieuws/monumenten-in-heusden-het-kerkgebouw-van-de-gereformeerde-gemeente-heusden",
+    "https://commons.wikimedia.org/wiki/File:Heusden_-_Gasthuisstraat_3_Gereformeerde_kerk.jpg"
+  ],
+  "printFiles": [
+    "gereformeerde-kerk-heusden-1-1000.stl"
+  ]
+}
