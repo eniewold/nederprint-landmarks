@@ -1,0 +1,99 @@
+{
+  "name": "Oude Kerk (Wijk en Aalburg)",
+  "file": "oude-kerk-wijk-en-aalburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    137630,
+    418201
+  ],
+  "xAxis": [
+    0.916661523191439,
+    0.3996644241114674
+  ],
+  "groundOffsetMetres": -0.47,
+  "groundSamplePoints": [
+    [
+      -18,
+      -1
+    ],
+    [
+      -16,
+      4
+    ],
+    [
+      -12,
+      6
+    ],
+    [
+      -7,
+      6
+    ],
+    [
+      -4,
+      7
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      12,
+      -1
+    ],
+    [
+      10,
+      -5
+    ],
+    [
+      6,
+      -8
+    ],
+    [
+      -11,
+      -8
+    ],
+    [
+      -15,
+      -7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0738100000002958",
+    "NL.IMBAG.Pand.0738100000003699"
+  ],
+  "description": "Oude Kerk Aalburg aan de Maasdijk met zaalkap, veelhoekig koor, noordelijke zijaanbouw en westtoren met ingesnoerde naaldspits. De lokale +X-as wijst langs het schip naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 15.84,
+    "northAnnexRidgeMetresAboveNap": 11.18,
+    "towerEavesMetresAboveNap": 19.64,
+    "estimatedSpireMetresAboveNap": 32.7,
+    "referenceGroundMetresAboveNap": 3.55
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0738100000002958",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0738100000003699",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/6805",
+    "https://open.gemeentealtena.nl/fileadmin/Altena_bestanden/woo/Actief_openbare_informatie/Onderzoeken/Altena_KerkenPaspoort_klein.pdf#page=15",
+    "https://www.oudekerkaalburg.nl/",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Aalburg)"
+  ],
+  "printFiles": [
+    "oude-kerk-wijk-en-aalburg-1-1000.stl"
+  ]
+}
