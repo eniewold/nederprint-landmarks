@@ -1,0 +1,96 @@
+{
+  "name": "Bethelkerk (Haarlem)",
+  "file": "bethelkerk-haarlem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    104655,
+    490350
+  ],
+  "xAxis": [
+    0.4461978131098087,
+    0.8949343616020251
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -12,
+      0
+    ],
+    [
+      -12,
+      3
+    ],
+    [
+      -12,
+      6
+    ],
+    [
+      -8,
+      -9
+    ],
+    [
+      -4,
+      -9
+    ],
+    [
+      0,
+      -9
+    ],
+    [
+      4,
+      -9
+    ],
+    [
+      8,
+      -9
+    ],
+    [
+      12,
+      -9
+    ],
+    [
+      12,
+      9
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      -8,
+      9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0392100000045102"
+  ],
+  "description": "Expressionistische voormalige zaalkerk uit 1924, met asymmetrische voorgevel, gemetselde hoektoren en steile daken. Tegenwoordig woonhuis.",
+  "realWorld": {
+    "groundNapM": 0.36,
+    "naveRidgeNapM": 16.24,
+    "towerTipNapM": 21.98,
+    "bagFootprintM2": 321.27,
+    "bagUseAreaM2": 727
+  },
+  "sources": [
+    "https://mooijekindvleut.nl/woningen/haarlem-floresstraat-47/",
+    "https://archimon.nl/noordholland/haarlem.html",
+    "https://www.dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0071.php",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0392100000045102",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "bethelkerk-haarlem-1-1000.stl"
+  ]
+}
