@@ -1,0 +1,61 @@
+{
+  "name": "Gereformeerde Gemeente in Nederland (buiten verband)",
+  "file": "gereformeerde-gemeenten-in-nederland-dinteloord.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    84497,
+    405993
+  ],
+  "xAxis": [
+    0.61809288236464,
+    0.7861050748915004
+  ],
+  "groundOffsetMetres": -0.13,
+  "groundSamplePoints": [
+    [
+      -10.1,
+      0.8
+    ],
+    [
+      -9.9,
+      -3.2
+    ],
+    [
+      -9.8,
+      4.7
+    ],
+    [
+      -6.2,
+      7.9
+    ],
+    [
+      10.4,
+      -5.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0851100000007836"
+  ],
+  "description": "Zaalkerk aan de Wilhelminastraat in Dinteloord met een steil zadeldak, dakruiter en twee lage platte bouwdelen. +X volgt de nok vanaf de straat.",
+  "realWorld": {
+    "openingYear": 1930,
+    "ridgeMetresAboveNap": 11.78,
+    "bellcoteTipMetresAboveNap": 17.4,
+    "rearHallRoofMetresAboveNap": 3.81
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0851100000007836",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://gergeminnedbv.nl/",
+    "https://zoek.officielebekendmakingen.nl/gmb-2020-171059.html",
+    "https://www.digibron.nl/viewer/collectie/Digibron/id/tag%3Ade-saambinder%2C20230209%3Anewsml_e3b8beff31fd9ac90e1595c225fb52c7",
+    "https://reliwiki.nl/index.php?title=Dinteloord,_Wilhelminastraat_20_-_Geref._Gem._in_Ned._Buiten_Verband",
+    "https://breda-en-omgeving.nl/fotos-dinteloord-deel-1.htm"
+  ],
+  "printFiles": [
+    "gereformeerde-gemeenten-in-nederland-dinteloord-1-1000.stl"
+  ]
+}
