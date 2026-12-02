@@ -1,0 +1,103 @@
+{
+  "name": "Sint-Georgiuskerk",
+  "file": "sint-georgiuskerk-kruisland.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    87000,
+    398279
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -24,
+      4
+    ],
+    [
+      -20,
+      10
+    ],
+    [
+      -14,
+      13
+    ],
+    [
+      -3,
+      14
+    ],
+    [
+      1,
+      19
+    ],
+    [
+      7,
+      20
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      17,
+      11
+    ],
+    [
+      22,
+      4
+    ],
+    [
+      24,
+      -9
+    ],
+    [
+      5,
+      -14
+    ],
+    [
+      -7,
+      -13
+    ],
+    [
+      -17,
+      -8
+    ],
+    [
+      -22,
+      -3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0851100000005602"
+  ],
+  "description": "Neogotische kruisbasiliek in Kruisland met vierkante westtoren, naaldspits, lage zijbeuken, veelhoekig koor en sacristie.",
+  "realWorld": {
+    "groundNapM": 0.85,
+    "naveRidgeNapM": 19.3,
+    "transeptRidgeNapM": 19.33,
+    "towerCorniceNapM": 27.48,
+    "towerTipNapM": 43.94,
+    "towerCentreLocalMetres": [
+      -18.39,
+      3.34
+    ]
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0851100000005602",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://sintannaparochie.com/h-georgius/",
+    "https://reliwiki.nl/index.php/Kruisland,_Langeweg_2_-_Georgius",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Gregoriuskerk_(Kruisland)",
+    "https://www.breda-en-omgeving.nl/fotos-kruisland-deel-1.htm",
+    "https://www.breda-en-omgeving.nl/fotos-kruisland-deel-2.htm"
+  ],
+  "printFiles": [
+    "sint-georgiuskerk-kruisland-1-1000.stl"
+  ]
+}
