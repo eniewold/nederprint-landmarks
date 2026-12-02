@@ -1,0 +1,81 @@
+{
+  "name": "Hersteld Hervormde kerk",
+  "file": "hersteld-hervormde-kerk-heesbeen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    136523,
+    415701
+  ],
+  "xAxis": [
+    0.9591660094050254,
+    0.2828437137396529
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -16,
+      -3
+    ],
+    [
+      -13,
+      -7
+    ],
+    [
+      -8,
+      -5
+    ],
+    [
+      -3,
+      -5
+    ],
+    [
+      4,
+      -5
+    ],
+    [
+      10,
+      -5
+    ],
+    [
+      14,
+      -3
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      -8,
+      6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0797100000001295"
+  ],
+  "description": "Dorpskerk aan de Grotestraat in Heesbeen, met een naar het schip hellende middeleeuwse westtoren, achtkantige spits, rondboogvensters en platte oostaanbouw. +X loopt langs de kerknok naar het oosten.",
+  "realWorld": {
+    "groundNapM": 3.43,
+    "naveRidgeNapM": 13.75,
+    "annexRoofNapM": 6.56,
+    "towerRoofTipNapM": 23.18
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0797100000001295",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22118",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_hervormde_kerk,_Heesbeen",
+    "https://breda-en-omgeving.nl/fotos-oudheusden-heesbeen-doeveren.htm",
+    "https://heusden.nieuws.nl/historisch-heusden/historisch-heusden-de-hersteld-hervormde-kerk-van-heesbeen"
+  ],
+  "printFiles": [
+    "hersteld-hervormde-kerk-heesbeen-1-1000.stl"
+  ]
+}
