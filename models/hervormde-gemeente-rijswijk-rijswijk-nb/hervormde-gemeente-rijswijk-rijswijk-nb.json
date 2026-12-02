@@ -1,0 +1,92 @@
+{
+  "name": "Hervormde Gemeente Rijswijk",
+  "file": "hervormde-gemeente-rijswijk-rijswijk-nb.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    130088,
+    423479
+  ],
+  "xAxis": [
+    0.8775649037187093,
+    0.4794578602559066
+  ],
+  "groundOffsetMetres": -3.15,
+  "groundSamplePoints": [
+    [
+      -15,
+      -8
+    ],
+    [
+      -15,
+      -3
+    ],
+    [
+      -13,
+      0
+    ],
+    [
+      -13,
+      6
+    ],
+    [
+      -10,
+      11
+    ],
+    [
+      -3,
+      14
+    ],
+    [
+      5,
+      15
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      15,
+      5
+    ],
+    [
+      14,
+      -3
+    ],
+    [
+      13,
+      -10
+    ],
+    [
+      2,
+      -14
+    ],
+    [
+      -7,
+      -14
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0874100000009255"
+  ],
+  "description": "Neoclassicistische zaalkerk op de Maasdijk in Rijswijk met voorgeveltoren en moderne kerkzaal onder een koperen tonkap. +X loopt langs de historische kerk naar het noordoosten.",
+  "realWorld": {
+    "hallRidgeMetresAboveNap": 15.17,
+    "bellcoteMetresAboveNap": 24.42,
+    "barrelVaultMetresAboveNap": 12.91,
+    "referenceGroundMetresAboveNap": 1.9
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0874100000009255",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://open.gemeentealtena.nl/fileadmin/Altena_bestanden/woo/Actief_openbare_informatie/Onderzoeken/Altena_KerkenPaspoort_klein.pdf#page=45",
+    "https://www.hervormdrijswijknb.nl/wie-zijn-wij/kerkgebouw/meer-informatie",
+    "https://duizer.nl/portfolio/hervormde-kerk-rijswijk/",
+    "https://commons.wikimedia.org/wiki/File:Rijswijk_GM_Maasdijk_27_Hervormde_kerk_03062024.jpg"
+  ],
+  "printFiles": [
+    "hervormde-gemeente-rijswijk-rijswijk-nb-1-1000.stl"
+  ]
+}
