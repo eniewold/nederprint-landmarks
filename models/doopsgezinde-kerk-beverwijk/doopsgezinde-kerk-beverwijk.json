@@ -1,0 +1,74 @@
+{
+  "name": "Doopsgezinde Kerk (Vermaning, Beverwijk)",
+  "file": "doopsgezinde-kerk-beverwijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    105414,
+    499428
+  ],
+  "xAxis": [
+    0.6333808726275502,
+    -0.7738402097265062
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      13,
+      -7
+    ],
+    [
+      13,
+      -4
+    ],
+    [
+      13,
+      0
+    ],
+    [
+      13,
+      4
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      15,
+      0
+    ],
+    [
+      -1,
+      -6.5
+    ],
+    [
+      1,
+      6.55
+    ],
+    [
+      -10,
+      6.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0375100000013087"
+  ],
+  "description": "Vermaning uit 1912 aan Meerstraat 62 met vooruitgeschoven portaal, boogvensters en achtzijdige dakruiter. De lokale +X-as wijst naar de Meerstraat.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 14.48,
+    "estimatedSpireMetresAboveNap": 18.75,
+    "referenceGroundMetresAboveNap": 1.7
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0375100000013087",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.openmonumentendag.nl/wp-content/uploads/2019/01/OMD2021-2023.pdf#page=16",
+    "https://commons.wikimedia.org/wiki/File:Meerstraat_62,_Beverwijk.jpg",
+    "https://fotos.serc.nl/noord-holland/beverwijk/beverwijk-26509/"
+  ],
+  "printFiles": [
+    "doopsgezinde-kerk-beverwijk-1-1000.stl"
+  ]
+}
