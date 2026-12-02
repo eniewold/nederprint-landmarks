@@ -1,0 +1,79 @@
+{
+  "name": "Hersteld Hervormde kerk",
+  "file": "hersteld-hervormde-kerk-kaatsheuvel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129134,
+    409163
+  ],
+  "xAxis": [
+    0.9967226461403932,
+    -0.08089478766207663
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -13,
+      3
+    ],
+    [
+      -10,
+      7
+    ],
+    [
+      -5,
+      7
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      12,
+      -7
+    ],
+    [
+      -1,
+      -7
+    ],
+    [
+      -8,
+      -9
+    ],
+    [
+      -13,
+      -7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0809100000001618"
+  ],
+  "description": "Zaalkerk aan de Zuidhollandsedijk in Kaatsheuvel met gemetselde kopgevels, rondboogvensters, centrale houten dakruiter en drie lage aanbouwen. +X loopt langs de nok vanaf de westelijke voorgevel.",
+  "realWorld": {
+    "groundNapM": 2.62,
+    "naveRidgeNapM": 14.17,
+    "riderTipNapM": 20.2
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0809100000001618",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.loonopzand.nl/fileadmin/redacteuren/internet/Verhuizen-Wonen-Belastingen/Projecten/Kerkenvisie/16.a._Bijlage_1._Vast_te_stellen_Kerkenvisie_Loon_op_Zand.pdf#page=39",
+    "https://breda-en-omgeving.nl/fotos-kaatsheuvel-deel-1.htm",
+    "https://www.hersteldhervormdekerk.nl/hhk/gemeenten/hersteld-hervormde-gemeente-loon-op-zand"
+  ],
+  "printFiles": [
+    "hersteld-hervormde-kerk-kaatsheuvel-1-1000.stl"
+  ]
+}
