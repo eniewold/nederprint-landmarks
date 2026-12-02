@@ -1,0 +1,114 @@
+{
+  "name": "St.-Jans Geboortekerk (Hoogwoud)",
+  "file": "st-jans-geboortekerk-hoogwoud.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124929,
+    525117
+  ],
+  "xAxis": [
+    0.9304208915710437,
+    0.3664927891898341
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -26,
+      0
+    ],
+    [
+      -24,
+      -4
+    ],
+    [
+      -22,
+      8
+    ],
+    [
+      -17,
+      11
+    ],
+    [
+      -5,
+      14
+    ],
+    [
+      3,
+      15
+    ],
+    [
+      8,
+      15
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      18,
+      13
+    ],
+    [
+      22,
+      9
+    ],
+    [
+      26,
+      4
+    ],
+    [
+      27,
+      0
+    ],
+    [
+      24,
+      -4
+    ],
+    [
+      19,
+      -7
+    ],
+    [
+      12,
+      -14
+    ],
+    [
+      -10,
+      -19
+    ],
+    [
+      -17,
+      -21
+    ],
+    [
+      -23,
+      -10
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0432100000004317",
+    "NL.IMBAG.Pand.0432100000004275"
+  ],
+  "description": "Driebeukige Sint-Jans Geboortekerk met vijfzijdig koor, een achtzijdige lantaarn op de voorstaande toren en een kleine vieringtoren.",
+  "realWorld": {
+    "referenceGroundMetresAboveNap": 0.36,
+    "naveRidgeMetresAboveNap": 16.9,
+    "estimatedSpireMetresAboveNap": 41.19,
+    "crossingSpireMetresAboveNap": 24.29
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0432100000004317",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0432100000004275",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://cuatro.sim-cdn.nl/opmeer/uploads/kerkenvisie_2025.pdf?cb=B7rJJgyO#page=58",
+    "https://www.openmonumentendag.nl/monument/sint-jans-geboorte-kerk/",
+    "https://www.dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0085.php"
+  ],
+  "printFiles": [
+    "st-jans-geboortekerk-hoogwoud-1-1000.stl"
+  ]
+}
