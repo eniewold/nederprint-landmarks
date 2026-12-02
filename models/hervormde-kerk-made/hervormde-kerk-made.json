@@ -1,0 +1,83 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-made.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114257,
+    410223
+  ],
+  "xAxis": [
+    0.9859377637269816,
+    -0.1671129140941497
+  ],
+  "groundOffsetMetres": -0.05,
+  "groundSamplePoints": [
+    [
+      -13,
+      0
+    ],
+    [
+      -13,
+      -7
+    ],
+    [
+      -7,
+      -8
+    ],
+    [
+      -1,
+      -10
+    ],
+    [
+      3,
+      -8
+    ],
+    [
+      11,
+      -6
+    ],
+    [
+      14,
+      0
+    ],
+    [
+      11,
+      7
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      -6,
+      7
+    ],
+    [
+      -2,
+      11
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1719100000013826"
+  ],
+  "description": "Laatgotische zaalkerk in Made met driezijdig koor, steunberen en een slanke dakruiter. +X loopt van het westelijke schilddak naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 16.34,
+    "spireMetresAboveNap": 23.8,
+    "referenceGroundMetresAboveNap": 2.91
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1719100000013826",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.monumenten.nl/monument/28088",
+    "https://protestantsekerkmadedrimmelen.nl/41/geschiedenis-kerk-made",
+    "https://www.bhic.nl/ontdekken/verhalen/over-het-lui-deurtje-in-de-hervormde-kerk-van-made",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Made"
+  ],
+  "printFiles": [
+    "hervormde-kerk-made-1-1000.stl"
+  ]
+}
