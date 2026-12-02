@@ -1,0 +1,60 @@
+{
+  "name": "Lutherse Kerk (Heusden)",
+  "file": "lutherse-kerk-heusden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    137888,
+    416104
+  ],
+  "xAxis": [
+    -0.8289399623553794,
+    0.5593375893056556
+  ],
+  "groundOffsetMetres": -0.05,
+  "groundSamplePoints": [
+    [
+      -5,
+      5
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      -8,
+      -5
+    ],
+    [
+      -3,
+      -5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0797100000000378"
+  ],
+  "description": "Kleine wederopbouwkerk op de hoek van de Putterstraat en Lombardstraat met drie rondboogvensters en een gemetselde klokkenstoel.",
+  "realWorld": {
+    "groundNapM": 2.95,
+    "naveRidgeNapM": 12.81,
+    "bellGableTopNapM": 14.52,
+    "bagFootprintM2": 76.31
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0797100000000378",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/408720",
+    "https://heusden.nieuws.nl/historisch-heusden/historisch-heusden-evangelisch-lutherse-gemeente-heusden",
+    "https://www.lutherszuidnederland.nl/elg-znl/heusden/vieringen-heusden/",
+    "https://www.svenskakyrkan.se/platser/7360-svenska-kyrkan-nederlanderna-lutherse-kerk-heusden"
+  ],
+  "printFiles": [
+    "lutherse-kerk-heusden-1-1000.stl"
+  ]
+}
