@@ -1,0 +1,90 @@
+{
+  "name": "Eben Haëzer",
+  "file": "eben-haezer-den-burg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115748.5,
+    563174
+  ],
+  "xAxis": [
+    0.3475903369710372,
+    -0.9376464992972355
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -12,
+      -1
+    ],
+    [
+      -12,
+      3
+    ],
+    [
+      -12,
+      8
+    ],
+    [
+      -8,
+      10
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      12,
+      8
+    ],
+    [
+      12,
+      5
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      10,
+      -4
+    ],
+    [
+      9,
+      -7
+    ],
+    [
+      6,
+      -8
+    ],
+    [
+      3,
+      -12
+    ],
+    [
+      -3,
+      -12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0448100000004381"
+  ],
+  "description": "Baptistenkerk in Den Burg met zadeldak, bakstenen topgevel en platte aanbouwen aan de Julianastraat.",
+  "realWorld": {
+    "heightMetres": 7.85,
+    "construction": "1910"
+  },
+  "sources": [
+    "https://www.texel.nl/wp-content/uploads/2023/12/Kerkpaspoorten-Gemeente-Texel.pdf#page=4",
+    "https://www.kerkpleintexel.nl/baptisten-gemeente/den-burg",
+    "https://www.dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0051.php",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0448100000004381"
+  ],
+  "printFiles": [
+    "eben-haezer-den-burg-1-1000.stl"
+  ]
+}
