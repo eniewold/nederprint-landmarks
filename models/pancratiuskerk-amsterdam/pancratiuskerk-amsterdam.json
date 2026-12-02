@@ -1,0 +1,118 @@
+{
+  "name": "Pancratiuskerk (Amsterdam-Sloten)",
+  "file": "pancratiuskerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114980,
+    483921
+  ],
+  "xAxis": [
+    0.7199470691333986,
+    0.6940289746445961
+  ],
+  "groundOffsetMetres": -0.75,
+  "groundSamplePoints": [
+    [
+      -21,
+      0
+    ],
+    [
+      -20,
+      5
+    ],
+    [
+      -18,
+      10
+    ],
+    [
+      -13,
+      10
+    ],
+    [
+      -8,
+      10
+    ],
+    [
+      -2,
+      10
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      17,
+      10
+    ],
+    [
+      23,
+      3
+    ],
+    [
+      23,
+      -1
+    ],
+    [
+      22,
+      -5
+    ],
+    [
+      16,
+      -9
+    ],
+    [
+      6,
+      -9
+    ],
+    [
+      -4,
+      -10
+    ],
+    [
+      -10,
+      -10
+    ],
+    [
+      -16,
+      -9
+    ],
+    [
+      -21,
+      -5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165936",
+    "NL.IMBAG.Pand.0363100012186706",
+    "NL.IMBAG.Pand.0363100012186705"
+  ],
+  "description": "Sint-Pancratiuskerk te Sloten, basiliek van Jan Stuyt uit 1899–1901 met hoge lichtbeuk, ronde zijbeukvensters, lager koor en achtzijdige torenspits. Lokale +X-as wijst van de toren naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 16.59,
+    "choirRidgeMetresAboveNap": 14.36,
+    "stairSpireMetresAboveNap": 14.88,
+    "estimatedSpireMetresAboveNap": 35.76,
+    "referenceGroundMetresAboveNap": -1.6
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165936",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012186706",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012186705",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/526706",
+    "https://slotenoudosdorp.nl/de-sint-pancratiuskerk-in-het-dorp-sloten/",
+    "https://slotenoudosdorp.nl/toren-slotense-pancratiuskerk-prachtig-hersteld/",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Pancratiuskerk_(Sloten)"
+  ],
+  "printFiles": [
+    "pancratiuskerk-amsterdam-1-1000.stl"
+  ]
+}
