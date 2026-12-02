@@ -1,0 +1,103 @@
+{
+  "name": "Sint-Gertrudiskerk",
+  "file": "sint-gertrudiskerk-ossendrecht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    80908,
+    378869
+  ],
+  "xAxis": [
+    0.9153114791194471,
+    -0.40274668985873724
+  ],
+  "groundOffsetMetres": -0.58,
+  "groundSamplePoints": [
+    [
+      -27,
+      3
+    ],
+    [
+      -25,
+      -5
+    ],
+    [
+      -19,
+      -10
+    ],
+    [
+      -13,
+      -11
+    ],
+    [
+      -6,
+      -12
+    ],
+    [
+      4,
+      -15
+    ],
+    [
+      12,
+      -16
+    ],
+    [
+      20,
+      -14
+    ],
+    [
+      26,
+      -7
+    ],
+    [
+      30,
+      3
+    ],
+    [
+      25,
+      12
+    ],
+    [
+      22,
+      21
+    ],
+    [
+      14,
+      20
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      -15,
+      14
+    ],
+    [
+      -24,
+      9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0873100000427782"
+  ],
+  "description": "Neogotische driebeukige kruisbasiliek in Ossendrecht met achtkantige westspits, vieringruiter en veelzijdig koor. +X loopt van Dorpsstraat naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 31.42,
+    "westSpireMetresAboveNap": 66.6,
+    "crossingSpireMetresAboveNap": 42.45,
+    "referenceGroundMetresAboveNap": 11.13
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0873100000427782",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.woensdrecht.nl/rk-parochiekerk-st-gertrudis-ossendrecht",
+    "https://www.hkk-zuidkwartier.nl/files_static/tijding/1997-1.pdf#page=23",
+    "https://commons.wikimedia.org/wiki/Category:Exterior_of_Sint_Gertrudiskerk,_Ossendrecht"
+  ],
+  "printFiles": [
+    "sint-gertrudiskerk-ossendrecht-1-1000.stl"
+  ]
+}
