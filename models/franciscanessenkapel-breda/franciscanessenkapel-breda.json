@@ -1,0 +1,62 @@
+{
+  "name": "Franciscanessenkapel",
+  "file": "franciscanessenkapel-breda.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    112457,
+    399961
+  ],
+  "xAxis": [
+    0.7071067811865476,
+    -0.7071067811865476
+  ],
+  "groundOffsetMetres": -0.16,
+  "groundSamplePoints": [
+    [
+      -25,
+      -2
+    ],
+    [
+      -24,
+      -4.4
+    ],
+    [
+      -17,
+      -13.6
+    ],
+    [
+      -8,
+      -13.8
+    ],
+    [
+      0,
+      -13.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0758100000105588"
+  ],
+  "description": "Neogotische kloosterkapel aan het Franciscanessenplein, met lager koor, driezijdige absis, westelijke topgevel en de aanbouwen binnen hetzelfde BAG-pand.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 26.65,
+    "choirRidgeMetresAboveNap": 21.6,
+    "transverseGableMetresAboveNap": 23.16,
+    "restaurantRoofMetresAboveNap": 7.57
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518933",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518932",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0758100000105588",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_kapel,_noordgevel_-_Breda_-_20347443_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_kapel,_noordoostgevel_-_Breda_-_20347442_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tuinmuur_met_zicht_op_kapel_-_Breda_-_20347441_-_RCE.jpg",
+    "https://commons.wikimedia.org/wiki/File:Franciscanessenplein_Breda_P1340011copy.jpg"
+  ],
+  "printFiles": [
+    "franciscanessenkapel-breda-1-1000.stl"
+  ]
+}
