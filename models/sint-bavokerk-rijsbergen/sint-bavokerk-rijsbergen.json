@@ -1,0 +1,82 @@
+{
+  "name": "Sint-Bavokerk",
+  "file": "sint-bavokerk-rijsbergen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    107288,
+    391972
+  ],
+  "xAxis": [
+    -0.5630934276548825,
+    0.8263932427917569
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      26,
+      0
+    ],
+    [
+      26,
+      8
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      0,
+      20
+    ],
+    [
+      -7,
+      23
+    ],
+    [
+      -14,
+      -18
+    ],
+    [
+      0,
+      -19
+    ],
+    [
+      14,
+      -18
+    ],
+    [
+      25,
+      -9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0879100000002668"
+  ],
+  "description": "Neogotische kruisvormige kerk in Rijsbergen met asymmetrische fronttorens, gekoppelde traveekappen en een veelhoekig koor.",
+  "realWorld": {
+    "groundNapM": 7.82,
+    "naveRidgeNapM": 30.57,
+    "towerTipNapM": 62.4,
+    "towerCentreLocalMetres": [
+      19.9,
+      10.82
+    ],
+    "belfryWidthMetres": 7.08,
+    "stairTowerTipNapM": 31.14
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0879100000002668",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://christuskoningzundert.nl/ontstaan-van/",
+    "https://www.zundert.nl/fileadmin/Zundert/Documenten/Monumenten/Monumentenlijst_Zundert_2023.pdf",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Bavo_(Rijsbergen)",
+    "https://rijsbergendigitaal.nl/events/behoud-bavokerk-rijsbergen/"
+  ],
+  "printFiles": [
+    "sint-bavokerk-rijsbergen-1-1000.stl"
+  ]
+}
