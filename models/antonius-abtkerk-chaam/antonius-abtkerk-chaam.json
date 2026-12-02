@@ -1,0 +1,57 @@
+{
+  "name": "Antonius Abtkerk",
+  "file": "antonius-abtkerk-chaam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118556,
+    390839
+  ],
+  "xAxis": [
+    0.49697396102755526,
+    0.8677654533689285
+  ],
+  "groundOffsetMetres": -0.2,
+  "groundSamplePoints": [
+    [
+      -32.9,
+      -2.8
+    ],
+    [
+      -30.3,
+      6.8
+    ],
+    [
+      -7.2,
+      -17.9
+    ],
+    [
+      25.9,
+      8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1723100000009444"
+  ],
+  "description": "Neogotische kruiskerk in Chaam met Mariakapel en de in 1948 herbouwde toren. +X volgt de nok van de toren naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 34.93,
+    "towerDeckMetresAboveNap": 43.55,
+    "towerCrownMetresAboveNap": 59.46,
+    "bellcoteTipMetresAboveNap": 43
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1723100000009444",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://beta.bhic.nl/verhalen/de-antonius-abtkerk-in-chaam",
+    "https://alphenserfgoed.nl/rkkerkchaam/",
+    "https://commons.wikimedia.org/wiki/File:Antonius_Abtkerk_(Chaam)_P1120191.jpg",
+    "https://commons.wikimedia.org/wiki/File:Chaam_church.jpg",
+    "https://breda-en-omgeving.nl/fotos-chaam-1.htm"
+  ],
+  "printFiles": [
+    "antonius-abtkerk-chaam-1-1000.stl"
+  ]
+}
