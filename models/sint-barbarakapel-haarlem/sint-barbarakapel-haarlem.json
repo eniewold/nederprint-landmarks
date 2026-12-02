@@ -1,0 +1,112 @@
+{
+  "name": "Sint Barbarakapel (Haarlem)",
+  "file": "sint-barbarakapel-haarlem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    104352,
+    490389
+  ],
+  "xAxis": [
+    0.9242756052925422,
+    -0.3817258249858199
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -14,
+      -1
+    ],
+    [
+      -12,
+      5
+    ],
+    [
+      -8,
+      7
+    ],
+    [
+      -5,
+      7
+    ],
+    [
+      -2,
+      7
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      13,
+      6
+    ],
+    [
+      13,
+      -1
+    ],
+    [
+      13,
+      -4
+    ],
+    [
+      13,
+      -7
+    ],
+    [
+      9,
+      -8
+    ],
+    [
+      5,
+      -9
+    ],
+    [
+      2,
+      -8
+    ],
+    [
+      -2,
+      -8
+    ],
+    [
+      -5,
+      -8
+    ],
+    [
+      -9,
+      -8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0392100000040762"
+  ],
+  "description": "Neogotische begraafplaatskapel uit 1892 met een veelhoekige koorsluiting, houten portiek en hoge naaldspits.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 16.77,
+    "spireMetresAboveNap": 31.52,
+    "referenceGroundMetresAboveNap": 1.86
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0392100000040762",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.st-barbara-haarlem.nl/kapel",
+    "https://www.openmonumentendag.nl/monument/st-barbara-rk-begraafplaats-en-kapel/",
+    "https://historischschoten.nl/blijvende-zorgen-om-begraafplaats-sint-barbara-het-onderhoud-en-de-kapeltoren/",
+    "https://www.nhnieuws.nl/nieuws/354585/haarlemse-kapeltoren-in-slechte-staat-bang-dat-stukken-afbreken-tijdens-een-begrafenis"
+  ],
+  "printFiles": [
+    "sint-barbarakapel-haarlem-1-1000.stl"
+  ]
+}
