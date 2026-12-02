@@ -1,0 +1,64 @@
+{
+  "name": "H. Catharina (Herpt)",
+  "file": "h-catharina-herpt.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    139044,
+    415870
+  ],
+  "xAxis": [
+    -0.7999989281485083,
+    -0.600001429132663
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -17,
+      0
+    ],
+    [
+      -8,
+      -11
+    ],
+    [
+      11,
+      -13
+    ],
+    [
+      16,
+      0
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      -10,
+      12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0797100000000988"
+  ],
+  "description": "Voormalige Sint-Catharinakerk met zadeldaken, veelhoekige apsis en vierkante toren naast het voorportaal.",
+  "realWorld": {
+    "groundNapM": 2.65,
+    "naveRidgeNapM": 16,
+    "towerTipNapM": 25.4,
+    "bagFootprintM2": 427.01
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0797100000000988",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.bhic.nl/ontdekken/verhalen/de-h-catharinakerk-in-herpt",
+    "https://digikrant.emdejong.nl/bouwen--wonen/monumenten-en-heusdens-erfgoed--312--kerk-heilige-catharina-van-alexandri-torenstraat-herpt-6.115.708963.9d46799e7a",
+    "https://commons.wikimedia.org/wiki/File:Herpt_GM_H_Catharinakerk_4_28022024.jpg",
+    "https://www.heusden.nl/nieuws/wijkbezoek-herpt-klein-dorp-grote-betrokkenheid"
+  ],
+  "printFiles": [
+    "h-catharina-herpt-1-1000.stl"
+  ]
+}
