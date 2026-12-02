@@ -1,0 +1,94 @@
+{
+  "name": "Majellakapel (Bussum)",
+  "file": "majellakapel-bussum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    139385,
+    475876
+  ],
+  "xAxis": [
+    0.5688489718016595,
+    0.8224420023808334
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -15,
+      -5
+    ],
+    [
+      -15,
+      0
+    ],
+    [
+      -15,
+      6
+    ],
+    [
+      -8,
+      10
+    ],
+    [
+      -3,
+      8
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      16,
+      5
+    ],
+    [
+      17,
+      1
+    ],
+    [
+      16,
+      -4
+    ],
+    [
+      10,
+      -6
+    ],
+    [
+      5,
+      -6
+    ],
+    [
+      -1,
+      -6
+    ],
+    [
+      -9,
+      -8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0381100000118720"
+  ],
+  "description": "Voormalige NPB-kerk met een noordoostelijk puntportaal, dwarse zijgevels, achterlokaal en een traptoren aan de noordhoek.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 14.27,
+    "towerRidgeMetresAboveNap": 16.33,
+    "referenceGroundMetresAboveNap": 3.09
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0381100000118720",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://majellakapel.nl/kerkgebouw/",
+    "https://www.historischekringbussum.nl/bussums-historisch-tijdschrift/2024-bht-9-2-pag-44-48",
+    "https://www.historischekringbussum.nl/images/Krant/08062022_BUS_017.pdf#page=1"
+  ],
+  "printFiles": [
+    "majellakapel-bussum-1-1000.stl"
+  ]
+}
