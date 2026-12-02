@@ -1,0 +1,74 @@
+{
+  "name": "Dorpskerk (Grootschermer)",
+  "file": "dorpskerk-grootschermer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118660,
+    510686
+  ],
+  "xAxis": [
+    0.9986748262365419,
+    -0.051464467756044054
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -9,
+      -7
+    ],
+    [
+      -5,
+      -7
+    ],
+    [
+      0,
+      -7
+    ],
+    [
+      5,
+      -7
+    ],
+    [
+      -8,
+      -5.75
+    ],
+    [
+      -4,
+      -5.75
+    ],
+    [
+      1,
+      -5.75
+    ],
+    [
+      -12,
+      -3
+    ],
+    [
+      -12,
+      4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0458100000002139"
+  ],
+  "description": "Rechtgesloten achttiende-eeuwse zaalkerk, met gemetselde westgevel, houten toren, leien naald en vijf rondboogvensters opzij.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 14.07,
+    "spireMetresAboveNap": 26.87,
+    "referenceGroundMetresAboveNap": 0.46
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0458100000002139",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.dorpskerkgrootschermer.nl/historie/",
+    "https://www.erfgoedalkmaar.nl/monumenten/fotogalerij-dorpskerk-grootschermer/",
+    "https://www.erfgoedalkmaar.nl/monumentenkaart/dorpskerk/"
+  ],
+  "printFiles": [
+    "dorpskerk-grootschermer-1-1000.stl"
+  ]
+}
