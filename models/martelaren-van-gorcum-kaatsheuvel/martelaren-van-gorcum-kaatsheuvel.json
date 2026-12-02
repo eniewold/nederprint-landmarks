@@ -1,0 +1,69 @@
+{
+  "name": "Martelaren van Gorcum (Kaatsheuvel)",
+  "file": "martelaren-van-gorcum-kaatsheuvel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129275,
+    407594
+  ],
+  "xAxis": [
+    0.9996885600862851,
+    0.024955617255638815
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -24,
+      0
+    ],
+    [
+      -19,
+      -11
+    ],
+    [
+      -7,
+      -12
+    ],
+    [
+      6,
+      -12
+    ],
+    [
+      16,
+      -11
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      0,
+      12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0809100000003835"
+  ],
+  "description": "Neoromaanse kruiskoepelkerk met een dubbeltorenfront, een achtzijdige middenkap en vier halfronde absiden.",
+  "realWorld": {
+    "groundNapM": 4.3,
+    "naveRidgeNapM": 20.53,
+    "centralRoofNapM": 20.81,
+    "towerTipsNapM": 33.1,
+    "bagFootprintM2": 727.03
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0809100000003835",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/524400",
+    "https://parochiewillibrord.nl/hh-martelaren-van-gorcum/",
+    "https://zoek.officielebekendmakingen.nl/gmb-2026-337488.html",
+    "https://commons.wikimedia.org/wiki/Category:H.H._Martelaren_van_Gorkumkerk_(Kaatsheuvel)"
+  ],
+  "printFiles": [
+    "martelaren-van-gorcum-kaatsheuvel-1-1000.stl"
+  ]
+}
