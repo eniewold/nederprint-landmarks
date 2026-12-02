@@ -1,0 +1,75 @@
+{
+  "name": "Sint-Jozefkerk",
+  "file": "sint-jozefkerk-noordhoek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    95850,
+    406248
+  ],
+  "xAxis": [
+    0.9678849122526186,
+    -0.25139370842115494
+  ],
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      -22,
+      0
+    ],
+    [
+      -13,
+      14
+    ],
+    [
+      -4,
+      12
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      14,
+      12
+    ],
+    [
+      23,
+      1
+    ],
+    [
+      24,
+      -12
+    ],
+    [
+      10,
+      -15
+    ],
+    [
+      -3,
+      -12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1709100000013591"
+  ],
+  "description": "Expressionistische pseudobasiliek van Dom Paul Bellot met paraboolboog, geveltoren en zes dakkapellen. +X loopt van de westgevel naar het koor.",
+  "realWorld": {
+    "naveRidgeMetresAboveNap": 18.58,
+    "facadeTowerMetresAboveNap": 22.18,
+    "referenceGroundMetresAboveNap": 0.88
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1709100000013591",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.monumenten.nl/monument/521700",
+    "https://www.moerdijk.nl/app/uploads/2025/01/Toelichting_Cultuurhistoriekaart.pdf#page=71",
+    "https://www.visitmoerdijk.nl/nl/locaties/3169671233/h-joseph-kerk",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Josefkerk,_Noordhoek_(Moerdijk)"
+  ],
+  "printFiles": [
+    "sint-jozefkerk-noordhoek-1-1000.stl"
+  ]
+}
