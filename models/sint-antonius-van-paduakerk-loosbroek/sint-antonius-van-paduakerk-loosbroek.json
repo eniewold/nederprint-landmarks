@@ -1,0 +1,67 @@
+{
+  "name": "Sint-Antonius van Paduakerk (Loosbroek)",
+  "file": "sint-antonius-van-paduakerk-loosbroek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    163425,
+    410110
+  ],
+  "xAxis": [
+    0.9166420025785162,
+    -0.3997091931752976
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -15,
+      -12
+    ],
+    [
+      7,
+      -13
+    ],
+    [
+      18,
+      -8
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      14,
+      10
+    ],
+    [
+      0,
+      11
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1721100000006734"
+  ],
+  "description": "Neoromaanse zaalkerk van Jos Margry met rond koor en achtkantige spits tussen vier topgevels.",
+  "realWorld": {
+    "groundNapM": 7.4,
+    "naveRidgeNapM": 22.22,
+    "choirRidgeNapM": 19.9,
+    "towerTipNapM": 35.87,
+    "bagFootprintM2": 431.93
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1721100000006734",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://api1.ibabs.eu/publicdownload.aspx?id=a102737c-ab90-46a6-976f-859664572364&site=bernheze",
+    "https://erfgoedbrabantverhalen.nl/religieuze-gebouwen/sint-antonius-van-paduakerk-11/",
+    "https://www.bhic.nl/ontdekken/verhalen/de-antoniuskerk-in-loosbroek",
+    "https://commons.wikimedia.org/wiki/File:Loosbroek,_kerk_foto3_2010-04-10_14.36.JPG",
+    "https://www.bd.nl/bernheze/rommel-en-antiekmarkt-in-loosbroek-om-onderhoud-kerk-te-kunnen-betalen~a5bdad6f/",
+    "https://parochieheiligeaugustinus.nl/locaties/loosbroek/"
+  ],
+  "printFiles": [
+    "sint-antonius-van-paduakerk-loosbroek-1-1000.stl"
+  ]
+}
