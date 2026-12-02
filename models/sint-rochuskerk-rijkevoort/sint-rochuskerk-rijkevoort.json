@@ -1,0 +1,78 @@
+{
+  "name": "Sint-Rochuskerk (Rijkevoort)",
+  "file": "sint-rochuskerk-rijkevoort.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    189576,
+    407712
+  ],
+  "xAxis": [
+    0.9980811434661735,
+    -0.06191955310930175
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -27,
+      0
+    ],
+    [
+      -21,
+      -6
+    ],
+    [
+      -12,
+      -15
+    ],
+    [
+      -3,
+      12
+    ],
+    [
+      0,
+      -15
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      9,
+      -12
+    ],
+    [
+      21,
+      9
+    ],
+    [
+      24,
+      -9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0756100000000523"
+  ],
+  "description": "Neogotische kerk van J. Kayser met een ranke westtoren, dubbele dwarskappen en veelhoekig koor.",
+  "realWorld": {
+    "groundNapM": 13,
+    "naveRidgeNapM": 30.9,
+    "towerTipNapM": 57.98,
+    "bagFootprintM2": 808.07
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0756100000000523",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://www.gemeentelandvancuijk.nl/beschermd-erfgoed-gemeente-land-van-cuijk",
+    "https://beta.bhic.nl/verhalen/de-h-rochuskerk-in-rijkevoort",
+    "https://erfgoedbrabantverhalen.nl/religieuze-gebouwen/heilige-rochuskerk/",
+    "https://www.dbnl.org/tekst/sten009monu02_01/sten009monu02_01.pdf#page=542",
+    "https://www.archimon.nl/noordbrabant/landvancuijk.html"
+  ],
+  "printFiles": [
+    "sint-rochuskerk-rijkevoort-1-1000.stl"
+  ]
+}
