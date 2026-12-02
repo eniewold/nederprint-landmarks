@@ -1,0 +1,82 @@
+{
+  "name": "Sint-Josephkerk (Roosendaal)",
+  "file": "sint-josephkerk-roosendaal.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    91302,
+    393780
+  ],
+  "xAxis": [
+    0.9055687990111396,
+    -0.4241994227453902
+  ],
+  "groundOffsetMetres": -0.08,
+  "groundSamplePoints": [
+    [
+      -28,
+      0
+    ],
+    [
+      -24,
+      -16
+    ],
+    [
+      -12,
+      -16
+    ],
+    [
+      0,
+      -24
+    ],
+    [
+      16,
+      -24
+    ],
+    [
+      24,
+      -12
+    ],
+    [
+      28,
+      8
+    ],
+    [
+      24,
+      16
+    ],
+    [
+      16,
+      20
+    ],
+    [
+      -20,
+      20
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1674100001012423"
+  ],
+  "description": "Baksteenexpressionistische kruiskerk met asymmetrisch torenfront, brede afgeschuinde transeptkappen en lagere ronde koorkapellen.",
+  "realWorld": {
+    "groundNapM": 4.6,
+    "naveRidgeNapM": 32.38,
+    "mainTowerTipNapM": 51.82,
+    "stairTowerTipNapM": 31.47,
+    "bagFootprintM2": 1662.2
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1674100001012423",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/517266",
+    "https://www.roosendaal.nl/app/uploads/2025/11/kerken-in-beeld.pdf#page=14",
+    "https://www.sint-norbertusparochie.nl/vieringen",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Josephkerk_(Roosendaal)"
+  ],
+  "printFiles": [
+    "sint-josephkerk-roosendaal-1-1000.stl"
+  ]
+}
