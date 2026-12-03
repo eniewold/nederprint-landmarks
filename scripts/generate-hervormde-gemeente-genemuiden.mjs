@@ -91,7 +91,7 @@ const landmark=union([westNave,eastNave,crossNave,entranceWest,annexEast,annexNo
 console.log('Overhang',downFaces(landmark,base));
 if(landmark.decompose().length!==1)throw new Error('Meer dan één verbonden kerkvolume');
 await writeLandmark({slug,base,nodes:[['building:kerk',landmark]],catalog:{
-  name:'Hervormde Gemeente (Genemuiden)',origin,xAxis,groundHeight:groundNap,groundOffsetMetres:0,
+  name:'Hervormde Gemeente (Genemuiden)',origin,xAxis,groundHeight:44.82,groundOffsetMetres:0,
   groundSamplePoints:[[-18.35,0],[-18.35,5],[-16,9],[-11,12.45],[-7,12.32],[-3,18.34],[3.5,18.17],
     [7.6,16.3],[11.3,15.61],[18.9,11.28],[21.4,1.8],[20.7,-2.8],[16,-6.94],[14.3,-13.1],
     [7,-17.35],[-2,-17.2],[-12.4,-15.7],[-15,-8.8]],
