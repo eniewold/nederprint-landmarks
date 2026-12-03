@@ -1,0 +1,101 @@
+{
+  "name": "Ned. Herv. Kerk (Hagestein)",
+  "file": "ned-herv-kerk-hagestein.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    136695,
+    443605
+  ],
+  "xAxis": [
+    0.8820356951275607,
+    0.4711825893651428
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -16,
+      -7
+    ],
+    [
+      -16,
+      1
+    ],
+    [
+      -12,
+      3
+    ],
+    [
+      -8,
+      6
+    ],
+    [
+      -4,
+      6
+    ],
+    [
+      -0.4,
+      6.3
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      10,
+      4.2
+    ],
+    [
+      15,
+      0.2
+    ],
+    [
+      14,
+      -8
+    ],
+    [
+      13,
+      -13
+    ],
+    [
+      7,
+      -14
+    ],
+    [
+      4,
+      -10
+    ],
+    [
+      -3,
+      -10
+    ],
+    [
+      -9,
+      -10
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0620100000000384"
+  ],
+  "description": "Negentiende-eeuwse zaalkerk met driezijdige sluiting en middeleeuwse westtoren met een lage piramidekap.",
+  "realWorld": {
+    "schipnokM": 14.47,
+    "torenkapM": 26.3,
+    "maaiveldNAP": 4.46,
+    "lidarBekroningNAP": 32.908
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0620100000000384",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/19983",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/19984",
+    "https://www.vijfheerenlanden.nl/projecten/dorpswoonvisie-hagestein",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk,_Hagestein"
+  ],
+  "printFiles": [
+    "ned-herv-kerk-hagestein-1-1000.stl"
+  ]
+}
