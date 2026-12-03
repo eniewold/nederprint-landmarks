@@ -215,7 +215,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Oostzijderkerk (Zaandam)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 43.83, groundOffsetMetres: 0,
     groundSamplePoints: [[26, 1], [9, 13], [15, 13], [-11, 13], [-1, 17], [2, -12], [10, -12], [-4, -15]],
     replacesBuildings: ["NL.IMBAG.Pand.0479100000000653"],
     description: "Tweebeukige hallenkerk met evenwijdige kappen, vijfzijdige oostsluiting en hoge noordtoren met zeszijdige naaldspits.",
