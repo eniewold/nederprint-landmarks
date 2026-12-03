@@ -1,0 +1,83 @@
+{
+  "name": "Sint-Nicolaaskerk (Denekamp)",
+  "file": "sint-nicolaaskerk-denekamp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    265223.04,
+    488667.73
+  ],
+  "xAxis": [
+    0.9990859062640476,
+    0.042747536824322245
+  ],
+  "groundHeight": 25.83,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -37,
+      0
+    ],
+    [
+      -35,
+      8
+    ],
+    [
+      -29,
+      -6
+    ],
+    [
+      -20,
+      8
+    ],
+    [
+      -15,
+      -6
+    ],
+    [
+      16,
+      -20
+    ],
+    [
+      21,
+      -16
+    ],
+    [
+      25,
+      1
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      -3,
+      18.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1774100000251343"
+  ],
+  "description": "Middeleeuws schip en westtoren met een oostelijke centraalbouw, achtkante tamboer, vier hoektorentjes en een driedelig koor.",
+  "realWorld": {
+    "schipnokM": 15.649999999999999,
+    "torenspitsM": 39.42,
+    "vieringkapM": 23.800000000000004,
+    "koorruiterM": 20.6,
+    "ahnMaaiveldNAP": 25.83,
+    "lidarBekroningNAP": 66.35
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1774100000251343",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/508941",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/12330",
+    "https://commons.wikimedia.org/wiki/Category:Saint_Nicholas_Church_(Denekamp)"
+  ],
+  "printFiles": [
+    "sint-nicolaaskerk-denekamp-1-1000.stl"
+  ]
+}
