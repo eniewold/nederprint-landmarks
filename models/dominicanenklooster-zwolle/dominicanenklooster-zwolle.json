@@ -1,0 +1,119 @@
+{
+  "name": "Dominicanenklooster (Zwolle)",
+  "file": "dominicanenklooster-zwolle.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    203419,
+    502472
+  ],
+  "xAxis": [
+    0.8186956525361281,
+    0.5742276800350568
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -37,
+      34
+    ],
+    [
+      -38,
+      23
+    ],
+    [
+      -36,
+      9
+    ],
+    [
+      -35,
+      -7
+    ],
+    [
+      -34,
+      -26
+    ],
+    [
+      -23,
+      -37
+    ],
+    [
+      -12,
+      -38
+    ],
+    [
+      6,
+      -37
+    ],
+    [
+      24,
+      -37
+    ],
+    [
+      37,
+      -37
+    ],
+    [
+      43,
+      -23
+    ],
+    [
+      33,
+      -15
+    ],
+    [
+      30,
+      -1
+    ],
+    [
+      34,
+      10
+    ],
+    [
+      36,
+      25
+    ],
+    [
+      28,
+      38
+    ],
+    [
+      17,
+      43
+    ],
+    [
+      0,
+      46
+    ],
+    [
+      -14,
+      44
+    ],
+    [
+      -27,
+      44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0193100000000020"
+  ],
+  "description": "Neogotische kruiskerk met zeskantige dakruiter, westfront met spitsen en drie kloostervleugels rond een open hof.",
+  "realWorld": {
+    "kapnokM": 31.52,
+    "dakruiterM": 55.67,
+    "ahnMaaiveldNAP": 1.88,
+    "lidarBekroningNAP": 57.99
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0193100000000020",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/41547",
+    "https://commons.wikimedia.org/wiki/Category:Dominicanenkerk,_Zwolle"
+  ],
+  "printFiles": [
+    "dominicanenklooster-zwolle-1-1000.stl"
+  ]
+}
