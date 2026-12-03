@@ -1,0 +1,92 @@
+{
+  "name": "Nicolaaskerk (Wijhe)",
+  "file": "nicolaaskerk-wijhe.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    205919,
+    489159
+  ],
+  "xAxis": [
+    0.9997555104665756,
+    -0.02211151943483051
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -20,
+      1
+    ],
+    [
+      -20,
+      -7
+    ],
+    [
+      -13,
+      -11.5
+    ],
+    [
+      -5,
+      -14
+    ],
+    [
+      4,
+      -14
+    ],
+    [
+      12,
+      -14
+    ],
+    [
+      19,
+      -7
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      16,
+      8
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      -6,
+      10.7
+    ],
+    [
+      -14,
+      10.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1773100000006211"
+  ],
+  "description": "Driebeukige middeleeuwse kerk met drie veelhoekige sluitingen en een westtoren met lange achtzijdige spits.",
+  "realWorld": {
+    "kapnokM": 15.8,
+    "torenspitsM": 51.48,
+    "ahnMaaiveldNAP": 6.72,
+    "lidarBekroningNAP": 58.63
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1773100000006211",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.olst-wijhe.nl/samenleven/kunst-en-cultuur/rijksmonumentenlijst-olst-wijhe",
+    "https://www.vriendennicolaas.nl/nicolaaskerk",
+    "https://commons.wikimedia.org/wiki/Category:Nicolaaskerk_(Wijhe)"
+  ],
+  "printFiles": [
+    "nicolaaskerk-wijhe-1-1000.stl"
+  ]
+}
