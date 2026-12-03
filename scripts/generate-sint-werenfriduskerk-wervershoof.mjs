@@ -280,7 +280,7 @@ await writeLandmark({
   slug, base, nodes: [['building:kerk', church]],
   catalog: {
     name: 'Sint Werenfriduskerk (Wervershoof)', origin, xAxis, groundOffsetMetres: -.06,
-    groundHeight: groundNap,
+    groundHeight: 41.28,
     groundSamplePoints: [[-27,-3],[-27,1],[-23,4],[-21,-12],[-4,14.4],[0,14.8],[4,14.55],
       [24,11.8],[24,5.6],[28,0],[28,-5],[16,-12.5],[10,-14],[6,-15.5],[-4,-13],[-10,-13],[-16,-13]],
     replacesBuildings: ['NL.IMBAG.Pand.0459100000005074'],
