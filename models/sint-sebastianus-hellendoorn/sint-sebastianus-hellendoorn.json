@@ -1,0 +1,79 @@
+{
+  "name": "Sint Sebastianus (Hellendoorn)",
+  "file": "sint-sebastianus-hellendoorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    227472,
+    489864
+  ],
+  "xAxis": [
+    0.9979604271326616,
+    0.0638356160555814
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -25,
+      -7
+    ],
+    [
+      -22.7,
+      -11.2
+    ],
+    [
+      -12,
+      -16
+    ],
+    [
+      0,
+      -16
+    ],
+    [
+      4,
+      -19
+    ],
+    [
+      14,
+      -19
+    ],
+    [
+      25,
+      -7
+    ],
+    [
+      24,
+      -3
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0163100000522910"
+  ],
+  "description": "Neogotische kruiskerk met vierkante westtoren, ingesnoerde spits, dakruiter en driezijdig gesloten koor.",
+  "realWorld": {
+    "kapnokM": 17.689999999999998,
+    "dwarsschipnokM": 17.159999999999997,
+    "torenspitsM": 38.699999999999996,
+    "dakruiterM": 19.869999999999997,
+    "ahnMaaiveldNAP": 11.31,
+    "lidarBekroningNAP": 51.44
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0163100000522910",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://sintmarcellinus.nl/hellendoorn/over-de-geloofsgemeenschap/geschiedenis/",
+    "https://www.hellendoorn.nl/direct-regelen/sport-cultuur-en-onderwijs/cultuur/monumenten/",
+    "https://www.dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0050.php",
+    "https://reliwiki.nl/index.php/Hellendoorn,_Bibenstraat_36_-_Sebastianus"
+  ],
+  "printFiles": [
+    "sint-sebastianus-hellendoorn-1-1000.stl"
+  ]
+}
