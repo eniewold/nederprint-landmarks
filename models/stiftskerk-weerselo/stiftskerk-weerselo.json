@@ -1,0 +1,87 @@
+{
+  "name": "Stiftskerk (Weerselo)",
+  "file": "stiftskerk-weerselo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    254176,
+    486309
+  ],
+  "xAxis": [
+    0.999914327574007,
+    -0.01308959557134444
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -14,
+      0
+    ],
+    [
+      -13,
+      -7
+    ],
+    [
+      -6,
+      -7.6
+    ],
+    [
+      0,
+      -7.6
+    ],
+    [
+      7,
+      -7.6
+    ],
+    [
+      14,
+      -6
+    ],
+    [
+      14,
+      0
+    ],
+    [
+      14,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      -6,
+      8
+    ],
+    [
+      -13,
+      7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1774100000241476"
+  ],
+  "description": "Eenbeukige kerk van Bentheimersteen met vier traveeën, rechte oostsluiting en een achtzijdige dakruiter.",
+  "realWorld": {
+    "kapnokM": 13.69,
+    "dakruiterM": 20.48,
+    "ahnMaaiveldNAP": 17.24,
+    "lidarDakruiterNAP": 37.59
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1774100000241476",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/38415",
+    "https://commons.wikimedia.org/wiki/Category:Stiftskerk,_Weerselo"
+  ],
+  "printFiles": [
+    "stiftskerk-weerselo-1-1000.stl"
+  ]
+}
