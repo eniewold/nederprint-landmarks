@@ -95,7 +95,7 @@ await writeLandmark({
     name:'Zwarte Kerkje (Zuidschermer)',
     origin:[113846,510912],
     xAxis:[Math.cos(angle),Math.sin(angle)],
-    groundHeight:groundNap,
+    groundHeight:39.17,
     groundOffsetMetres:0,
     groundSamplePoints:[[-11.3,-4.8],[-11.2,5.8],[-6.3,-6.8],[-6.8,8.09],[-.37,-8.31],
       [-.51,8.42],[6.83,-8.30],[7.87,8.06],[10.98,-6.0],[10.9,6.1]],
