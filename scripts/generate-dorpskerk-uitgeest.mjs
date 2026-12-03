@@ -178,7 +178,7 @@ await writeLandmark({
   slug, base, nodes: [['building:kerk', church]],
   catalog: {
     name: 'Dorpskerk (Uitgeest)', origin, xAxis, groundOffsetMetres: -.08,
-    groundHeight: groundNap,
+    groundHeight: 44.45,
     groundSamplePoints: [[-23,-3.3],[-15,-8],[-9,-7.2],[-2,-7],[-1,-10],[6,-6.8],[8,-5.7],
       [14,-5.2],[21,-6],[24,1],[21,7],[15,7.8],[7,8.5],[2,9.3],[-5,9.4],[-10,9.3],[-17,10.3]],
     replacesBuildings: ['NL.IMBAG.Pand.0450100000000564'],
