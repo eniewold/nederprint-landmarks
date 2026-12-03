@@ -1,0 +1,77 @@
+{
+  "name": "Sint Nicolaas (Lierderholthuis)",
+  "file": "sint-nicolaas-lierderholthuis.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    209720,
+    494567
+  ],
+  "xAxis": [
+    0.7656179617843479,
+    -0.6432955281930542
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -23.1,
+      0.52
+    ],
+    [
+      -19,
+      -7
+    ],
+    [
+      -9.1,
+      -8.7
+    ],
+    [
+      4.6,
+      -12.1
+    ],
+    [
+      15,
+      -12.4
+    ],
+    [
+      23,
+      0.5
+    ],
+    [
+      15.2,
+      9.4
+    ],
+    [
+      4,
+      9.2
+    ],
+    [
+      -9.2,
+      8.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0177100000198399"
+  ],
+  "description": "Neogotische zaalkerk met veelhoekig koor, lage zuidelijke sacristie en vierkante toren met ingesnoerde spits.",
+  "realWorld": {
+    "kapnokM": 19.6,
+    "torenspitsM": 38.72,
+    "ahnMaaiveldNAP": 2.26,
+    "lidarBekroningNAP": 41.78
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0177100000198399",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.raalte.nl/lierderholthuis",
+    "https://www.dorpsarchiefheino.nl/archief/dorpsarchiefheino/documentarchief/17665344004445013.pdf#page=44",
+    "https://reliwiki.nl/index.php/Lierderholthuis,_Kerkslagen_1_-_Nicolaas",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_zuidwestgevel_met_kerktoren_-_Lierderholthuis_-_20350771_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "sint-nicolaas-lierderholthuis-1-1000.stl"
+  ]
+}
