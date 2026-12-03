@@ -144,7 +144,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Nieuwe Kerk (Wormer)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 43.32, groundOffsetMetres: 0,
     groundSamplePoints: [[-10.11, -3.9], [-8.09, -8.13], [1.32, -8.19], [12.49, -2.41], [3.77, 4.03], [-5.25, 10.45]],
     replacesBuildings: ["NL.IMBAG.Pand.0880100000009273"],
     description: "Hervormde zaalkerk met westelijke houten geveltoren, oostelijk dakschild en twee noordelijke aanbouwen.",
