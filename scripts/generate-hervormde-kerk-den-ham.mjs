@@ -93,7 +93,7 @@ const landmark = union([nave,southWing,southAnnex,eastAnnex,tower,stairProjectio
 console.log('Overhang',downFaces(landmark,base));
 if(landmark.decompose().length!==1)throw new Error('Meer dan één verbonden kerkvolume');
 await writeLandmark({slug,base,nodes:[['building:kerk',landmark]],catalog:{
-  name:'Hervormde Kerk (Den Ham)',origin,xAxis,groundHeight:groundNap,groundOffsetMetres:0,
+  name:'Hervormde Kerk (Den Ham)',origin,xAxis,groundHeight:50.15,groundOffsetMetres:0,
   groundSamplePoints:[[-22,2],[-22,7],[-13.7,11.5],[-10,18.8],[-1,18.8],[8,18.8],[14,18.8],
     [17.6,13],[18.8,7.8],[17,0],[10.8,-8],[11,-17],[-9,-10],[-6,-22],[0,-29.4]],
   replacesBuildings:['NL.IMBAG.Pand.1700100000011071'],
