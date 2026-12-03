@@ -161,7 +161,7 @@ await writeLandmark({
     name: 'Cultureel Centrum Bullekerk (Zaandam)',
     origin: [116356, 495349],
     xAxis: [Math.cos(angle), Math.sin(angle)],
-    groundHeight: groundNap,
+    groundHeight: 43.08,
     groundOffsetMetres: 0,
     groundSamplePoints: [[-27.0,-2.8],[-26.8,2.9],[-21.1,-11.9],[-10.8,-12.29],
       [4.1,-13.1],[12.5,-8.7],[22.8,-8.4],[29.1,1.22],[22.94,8.18],
