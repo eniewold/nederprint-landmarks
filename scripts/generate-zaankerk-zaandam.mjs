@@ -153,7 +153,7 @@ await writeLandmark({
   slug, base, nodes:[['building:kerk',church]],
   catalog:{
     name:'Zaankerk (Zaandam)', origin, xAxis, groundOffsetMetres:-.05,
-    groundHeight:groundNap,
+    groundHeight:42.71,
     groundSamplePoints:[[-14.3,-11.8],[-14.5,-8.5],[-14.67,-4.5],[-14.7,0],
       [-14.45,3.5],[-14.2,6.5],[-10,7.2],[-7,7.3],[-4,7.2],[-1,7.3],[2.5,7.4],
       [6,7.0],[9.6,7.2],[11,5.4],[11,2],[11,-1],[10.5,-4],[8,-6.2],
