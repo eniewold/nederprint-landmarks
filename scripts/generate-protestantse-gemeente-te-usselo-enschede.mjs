@@ -138,7 +138,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Protestantse Gemeente te Usselo (Enschede)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 73.99, groundOffsetMetres: 0,
     groundSamplePoints: [[-16.2, 0], [-13, 8.3], [-13, -8.4], [-5, 8.7], [-5, -8.4], [5, 8.4], [5, -8.5], [14, -7], [17, 0], [12, 7.15]],
     replacesBuildings: ["NL.IMBAG.Pand.0153100000257034"],
     description: "Zaalkerk met westelijk portaal, zeshoekig gevelraam, houten dakruiter en een lage oostelijke aanbouw.",
