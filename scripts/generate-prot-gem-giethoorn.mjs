@@ -167,7 +167,7 @@ await writeLandmark({
   slug, base, nodes,
   catalog: {
     name: "Prot. Gem. Giethoorn (Giethoorn)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 43.24, groundOffsetMetres: 0,
     groundSamplePoints: [[-8.8, -5.7], [-7, 6], [-4, -6], [2, -6], [6, -6], [10.6, 0], [6, 5.7], [0, 5.9], [-18, 4], [-14, -3]],
     replacesBuildings: ["NL.IMBAG.Pand.1708100000029833", "NL.IMBAG.Pand.1708100000029834"],
     description: "Eenbeukige zaalkerk met driezijdig koor en vrijstaande open houten klokkenstoel aan het westen.",
