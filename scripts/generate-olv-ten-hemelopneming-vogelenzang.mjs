@@ -242,7 +242,7 @@ await writeLandmark({
   slug, base, nodes: [['building:kerk', church]],
   catalog: {
     name: 'OLV ten Hemelopneming (Vogelenzang)', origin, xAxis, groundOffsetMetres: -.08,
-    groundHeight: groundNap,
+    groundHeight: 45.16,
     groundSamplePoints: [[-29,-4],[-29,0],[-20,5],[-15,4.7],[-10,5],[-6,9],[-2,9.3],
       [-1,-9.6],[3,-14.5],[5,-17.5],[7,-17.5],[10,-14.6],[15,-13.7],[24,1],[21,4.5],[20,13],[11,17],[5,17],[2,12]],
     replacesBuildings: ['NL.IMBAG.Pand.0377100000012050'],
