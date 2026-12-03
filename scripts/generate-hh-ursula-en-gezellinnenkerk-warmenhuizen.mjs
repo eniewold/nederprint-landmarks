@@ -267,7 +267,7 @@ await writeLandmark({
   slug, base, nodes: [['building:kerk', church]],
   catalog: {
     name: 'HH. Ursula en Gezellinnenkerk (Warmenhuizen)', origin, xAxis, groundOffsetMetres: -.06,
-    groundHeight: groundNap,
+    groundHeight: 42.62,
     groundSamplePoints: [[-20,-2],[-20,1],[-16,8.7],[-10,8.5],[-4,8.5],[2,8.5],[8,8.5],
       [16,8.5],[21,0],[21,-3],[18,-10],[14,-13],[14,-18],[16,-20],[18,-25],
       [-3,-29],[-4,-24],[-4,-19],[-3,-16],[0,-13],[-4,-10],[-9,-10],[-17,-9]],
