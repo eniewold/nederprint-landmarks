@@ -1,0 +1,102 @@
+{
+  "name": "Nicolaas (Benschop)",
+  "file": "nicolaas-benschop.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    126926,
+    446865
+  ],
+  "xAxis": [
+    0.9913440903597343,
+    0.13128935413365017
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -20,
+      -6
+    ],
+    [
+      -20,
+      2
+    ],
+    [
+      -16,
+      9
+    ],
+    [
+      -6,
+      9
+    ],
+    [
+      -5,
+      -10
+    ],
+    [
+      -3,
+      -13
+    ],
+    [
+      3,
+      -15
+    ],
+    [
+      9,
+      -14
+    ],
+    [
+      14,
+      -12
+    ],
+    [
+      17,
+      -7
+    ],
+    [
+      20,
+      -2
+    ],
+    [
+      18,
+      4
+    ],
+    [
+      17,
+      9
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      0,
+      13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0331100000251904"
+  ],
+  "description": "Eenbeukige gotische kruiskerk met vierkante westtoren, achtzijdige spits, lager koor en aangebouwde zijvolumes.",
+  "realWorld": {
+    "schipnokM": 17.3,
+    "transeptnokM": 14.83,
+    "koornokM": 14.83,
+    "torenspitsM": 37.98,
+    "ahnMaaiveldNAP": 1.1,
+    "lidarBekroningNAP": 38.861
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0331100000251904",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8952",
+    "https://rhcrijnstreek.nl/bronnen/lokale-historie/lopik/benschop/nederlands-hervormde-kerk/",
+    "https://commons.wikimedia.org/wiki/Category:Grote_of_Sint-Nicolaaskerk_(Benschop)"
+  ],
+  "printFiles": [
+    "nicolaas-benschop-1-1000.stl"
+  ]
+}
