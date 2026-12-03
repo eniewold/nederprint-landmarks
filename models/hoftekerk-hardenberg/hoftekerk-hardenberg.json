@@ -1,0 +1,66 @@
+{
+  "name": "Höftekerk (Hardenberg)",
+  "file": "hoftekerk-hardenberg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    238436.05,
+    510428.55
+  ],
+  "xAxis": [
+    0.042573162788379595,
+    0.9990933518997082
+  ],
+  "groundHeight": 51.43,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -17,
+      0
+    ],
+    [
+      -16,
+      -9
+    ],
+    [
+      -8,
+      -10.7
+    ],
+    [
+      4,
+      -12
+    ],
+    [
+      13,
+      -7
+    ],
+    [
+      17,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0160100001403554"
+  ],
+  "description": "Achtkante centraalbouw met vier topgevels, ingesnoerde naaldspits en expressionistisch voorgebouw met roosvenster.",
+  "realWorld": {
+    "kapnokM": 18.25,
+    "torenspitsM": 29.32,
+    "ahnMaaiveldNAP": 9.28,
+    "lidarBekroningNAP": 39.578
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0160100001403554",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.pknhardenbergheemse.nl/uploads/klant229/files/Historie/Gebouwen/0%20H%C3%B6ftekerk.pdf",
+    "https://historischeprojecten.nl/geheugenvanhardenberg/toen-op-21-september-1923-ingebruikname-verbouwde-hoftekerk/",
+    "https://www.dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0046.php",
+    "https://commons.wikimedia.org/wiki/File:H%C3%B6ftekerk_-_Hardenberg_-_20350802_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "hoftekerk-hardenberg-1-1000.stl"
+  ]
+}
