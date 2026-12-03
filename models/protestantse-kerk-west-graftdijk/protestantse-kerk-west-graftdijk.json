@@ -1,0 +1,82 @@
+{
+  "name": "Protestantse Kerk (West-Graftdijk)",
+  "file": "protestantse-kerk-west-graftdijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114909,
+    507650
+  ],
+  "xAxis": [
+    0.9998617330992912,
+    0.01662873066959483
+  ],
+  "groundHeight": 0.18,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -11.3,
+      -2.7
+    ],
+    [
+      -11.4,
+      1.46
+    ],
+    [
+      -8,
+      -7.7
+    ],
+    [
+      -4.5,
+      -7.75
+    ],
+    [
+      -1.2,
+      -7.77
+    ],
+    [
+      2.4,
+      -7.92
+    ],
+    [
+      5.1,
+      -7.98
+    ],
+    [
+      7.6,
+      -7.26
+    ],
+    [
+      -7.6,
+      6.75
+    ],
+    [
+      2.6,
+      6.88
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0365100000000128"
+  ],
+  "description": "Gotische zaalkerk op een terp met gotische vensters, vijfzijdig koor, steunberen en een houten geveltoren met lange spits.",
+  "realWorld": {
+    "construction": 1651,
+    "majorRebuilding": 1792,
+    "bagFootprintM2": 243.04,
+    "southGroundNapM": 0.18,
+    "mainRidgeNapM": 16.04,
+    "highestAhnReturnNapM": 29.65,
+    "modelledSpireTipNapM": 29.2
+  },
+  "sources": [
+    "https://www.erfgoedalkmaar.nl/monumentenkaart/protestantse-kerk-west-graftdijk/",
+    "https://www.erfgoedalkmaar.nl/monumenten/fotogalerij-dorpskerk-west-graftdijk/",
+    "https://www.openmonumentendag.nl/monument/nederlandse-hervormde-kerk-3/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0365100000000128",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "protestantse-kerk-west-graftdijk-1-1000.stl"
+  ]
+}
