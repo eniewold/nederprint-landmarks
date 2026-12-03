@@ -218,7 +218,7 @@ await writeLandmark({
   slug,base,nodes:[['building:kerk',church]],
   catalog:{
     name:'Sint Odulfuskerk (Wijk aan Zee)',origin,xAxis,groundOffsetMetres:-.05,
-    groundHeight:groundNap,
+    groundHeight:50.34,
     groundSamplePoints:[[-19.1,0],[-19.1,-3.5],[-15.3,-5.7],[8.2,-7.2],[12,-8.2],[16,-8],
       [20,-8],[20,-4],[18,3],[18,6],[15,11],[.3,16],[-4,14],[-5,7.4],[-9,7.03],[-12,6.42],[-15,5.7]],
     replacesBuildings:['NL.IMBAG.Pand.0375100000020072'],
