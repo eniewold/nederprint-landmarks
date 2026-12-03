@@ -224,7 +224,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Sint Jozefkerk (Velsen-Noord)",
-    origin, xAxis, groundOffsetMetres: 0, groundHeight: groundNap,
+    origin, xAxis, groundOffsetMetres: 0, groundHeight: 44.92,
     groundSamplePoints: [[-27.8, -3.1], [-20.2, -13.8], [-15.0, 6.0], [-4.3, -12.6], [8.6, -14.6], [20.8, -13.7], [25.0, 1.2]],
     replacesBuildings: ["NL.IMBAG.Pand.0453100000000961"],
     description: "Driebeukige basiliek met westportaal en hoektoren aan de Wijkerstraatweg, en drie oostelijke absiden richting de Grote Hout- of Koningsweg.",
