@@ -181,7 +181,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Hervormde Kerk (Westwoud)",
-    origin, xAxis, groundOffsetMetres: 0, groundHeight: groundNap,
+    origin, xAxis, groundOffsetMetres: 0, groundHeight: 41.95,
     groundSamplePoints: [[-16.2, 0.48], [-9.1, -5.3], [0, -5.25], [2.9, 6.28], [-9.3, 6.2], [14.2, 0.3]],
     replacesBuildings: ["NL.IMBAG.Pand.0498100000000362"],
     description: "Eenbeukige zaal met noordwestelijke fronttoren, achtkantige lantaarn en lage consistorie tegen de zuidoostelijke achtergevel.",
