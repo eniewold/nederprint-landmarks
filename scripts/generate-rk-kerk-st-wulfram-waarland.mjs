@@ -169,7 +169,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk-en-pastorie", solid]],
   catalog: {
     name: "Sint-Wulframkerk (Waarland)",
-    origin, xAxis, groundOffsetMetres: 0, groundHeight: groundNap,
+    origin, xAxis, groundOffsetMetres: 0, groundHeight: 41.41,
     groundSamplePoints: [[-16.4, -11], [-16.6, -2], [-16.5, 8], [-11.4, 20.2], [-5.9, 20.3], [0.5, 19], [21.7, 1], [-3.2, -16.4]],
     replacesBuildings: ["NL.IMBAG.Pand.0395100000011903"],
     description: "Driebeukige basiliek met dakruiter en voorportaal aan de Kerkstraat, een lager koor aan de kerkhofzijde en aangrenzende voormalige pastorie.",
