@@ -1,0 +1,117 @@
+{
+  "name": "Martinuskerk (Markelo)",
+  "file": "martinuskerk-markelo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    230585,
+    472449
+  ],
+  "xAxis": [
+    0.9348256763960144,
+    0.35510696240813705
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -21.45,
+      0
+    ],
+    [
+      -21.38,
+      4
+    ],
+    [
+      -20.4,
+      6.83
+    ],
+    [
+      -16,
+      7.15
+    ],
+    [
+      -11,
+      10.33
+    ],
+    [
+      -6,
+      10.34
+    ],
+    [
+      0,
+      10.58
+    ],
+    [
+      6,
+      10.45
+    ],
+    [
+      12,
+      10.56
+    ],
+    [
+      17,
+      10.32
+    ],
+    [
+      19.17,
+      7.46
+    ],
+    [
+      19.13,
+      1.74
+    ],
+    [
+      19.21,
+      -4.16
+    ],
+    [
+      16,
+      -6.84
+    ],
+    [
+      10,
+      -6.84
+    ],
+    [
+      4,
+      -6.86
+    ],
+    [
+      -3,
+      -6.84
+    ],
+    [
+      -10,
+      -7.16
+    ],
+    [
+      -12.7,
+      -10.51
+    ],
+    [
+      -18.5,
+      -10.64
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1735100000017248"
+  ],
+  "description": "Markelose zaalkerk met hoog schilddak, brede gemetselde westtoren met tentkap en een lagere zuidwestelijke aanbouw.",
+  "realWorld": {
+    "groundNapM": 17.33,
+    "naveRidgeNapM": 32.11,
+    "highestAhnReturnNapM": 44.68,
+    "modelTowerRoofTipNapM": 44.87
+  },
+  "sources": [
+    "https://www.pkn-markelo.nl/",
+    "https://kerkdienstgemist.nl/stations/181-Protestantse-Gemeente-Markelo",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1735100000017248",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "martinuskerk-markelo-1-1000.stl"
+  ]
+}
