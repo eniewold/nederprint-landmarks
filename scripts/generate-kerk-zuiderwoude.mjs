@@ -150,7 +150,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Kerk Zuiderwoude (Zuiderwoude)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 42.96, groundOffsetMetres: 0,
     groundSamplePoints: [[-11.45, 0], [-8, 6.04], [-3, 5.9], [3, 5.9], [8, 6], [11.3, -1.7], [8, -6], [2, -6.12], [-4, -6.12], [-8, -6.12]],
     replacesBuildings: ["NL.IMBAG.Pand.0852100000008923"],
     description: "Neogotische zaalkerk met houten geveltoren boven de oostgevel, vijf venstertraveeën en een afgewolfd westelijk dakeinde.",
