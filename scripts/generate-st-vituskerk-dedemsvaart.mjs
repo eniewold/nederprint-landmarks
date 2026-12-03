@@ -210,7 +210,7 @@ await writeLandmark({
   slug,base,nodes:[['building:kerk',church]],
   catalog:{
     name:'St. Vituskerk (Dedemsvaart)',origin,xAxis,groundOffsetMetres:-.05,
-    groundHeight:groundNap,
+    groundHeight:49.34,
     groundSamplePoints:[[-29.2,-4],[-29.1,1.8],[-26.7,3.1],[-25.2,6.3],[-21.5,6.8],
       [-18,6.9],[-14,6.8],[-10,6.9],[-6,7.8],[-3,7.8],[-.6,8.0],[.2,13],[1.3,18.5],
       [3,22.0],[5.5,26.2],[11,26.3],[16,26.6],[22,26.4],[25.4,22.8],[25.5,17.5],
