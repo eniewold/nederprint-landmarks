@@ -258,7 +258,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk-en-aanbouwen", solid]],
   catalog: {
     name: "Van Houtenkerk (Weesp)",
-    origin, xAxis, groundOffsetMetres: 0, groundHeight: groundNap,
+    origin, xAxis, groundOffsetMetres: 0, groundHeight: 43.61,
     groundSamplePoints: [[0, 18], [3.1, 17.1], [7.9, 12], [-7.3, 1], [-7.3, 12]],
     replacesBuildings: ["NL.IMBAG.Pand.0457100000059177"],
     description: "Eenbeukige zaal met het torenportaal aan de Oudegracht, tien grote dakkapellen, twee noklantaarns en de achterbouw aan de Nieuwstraat.",
