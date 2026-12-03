@@ -1,0 +1,96 @@
+{
+  "name": "Katholiek Apostolische Gemeente (Amersfoort)",
+  "file": "katholiek-apostolische-gemeente-amersfoort.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    155357,
+    462674
+  ],
+  "xAxis": [
+    0.2970746779750203,
+    -0.9548542484096921
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -12.65,
+      -7.65
+    ],
+    [
+      -12.25,
+      -3.01
+    ],
+    [
+      -12.19,
+      2
+    ],
+    [
+      -10.16,
+      5.85
+    ],
+    [
+      -6.5,
+      9.42
+    ],
+    [
+      0,
+      9.62
+    ],
+    [
+      6.26,
+      9.4
+    ],
+    [
+      12.15,
+      8.52
+    ],
+    [
+      12.88,
+      2.66
+    ],
+    [
+      13.17,
+      -2.99
+    ],
+    [
+      13.32,
+      -8.7
+    ],
+    [
+      7.15,
+      -9.24
+    ],
+    [
+      0.2,
+      -9.21
+    ],
+    [
+      -7.39,
+      -9.22
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0307100000356963"
+  ],
+  "description": "Eenbeukige zaalkerk met gepaarde spitsboogvensters, rond kopgevelvenster, schilddakportaal en lage platte aanbouw.",
+  "realWorld": {
+    "kapnokM": 11.18,
+    "geveltopM": 11.73,
+    "ahnMaaiveldNAP": 2.64,
+    "lidarKruisNAP": 15.23
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0307100000356963",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://cgkamersfoort.nl/de-geschiedenis-van-de-ichthusgemeente/",
+    "https://www.allsaintsamersfoort.nl/our-new-home/",
+    "https://reliwiki.nl/index.php/Amersfoort,_Willem_van_Mechelenstraat_8_-_Katholiek_Apostolische_Kerk"
+  ],
+  "printFiles": [
+    "katholiek-apostolische-gemeente-amersfoort-1-1000.stl"
+  ]
+}
