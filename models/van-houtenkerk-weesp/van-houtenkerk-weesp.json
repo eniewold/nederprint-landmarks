@@ -1,0 +1,62 @@
+{
+  "name": "Van Houtenkerk (Weesp)",
+  "file": "van-houtenkerk-weesp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    131559.02,
+    479843.33
+  ],
+  "xAxis": [
+    -0.7725875321226278,
+    0.6349082651916477
+  ],
+  "groundOffsetMetres": 0,
+  "groundHeight": 0.62,
+  "groundSamplePoints": [
+    [
+      0,
+      18
+    ],
+    [
+      3.1,
+      17.1
+    ],
+    [
+      7.9,
+      12
+    ],
+    [
+      -7.3,
+      1
+    ],
+    [
+      -7.3,
+      12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0457100000059177"
+  ],
+  "description": "Eenbeukige zaal met het torenportaal aan de Oudegracht, tien grote dakkapellen, twee noklantaarns en de achterbouw aan de Nieuwstraat.",
+  "realWorld": {
+    "schipnokM": 15.42,
+    "torenspitsM": 26.4,
+    "ahnMaaiveldNAP": 0.62,
+    "lidarSpitspuntNAP": 26.932
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0457100000059177",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/512906",
+    "https://stadsherstel.nl/monumenten/de-van-houtenkerk/",
+    "https://stadsherstel.nl/monumenten/consistorie-van-houtenkerk/",
+    "https://amsterdamopdekaart.nl/1850-1940/Oudegracht_Weesp/Van_Houtenkerk"
+  ],
+  "printFiles": [
+    "van-houtenkerk-weesp-1-1000.stl"
+  ]
+}
