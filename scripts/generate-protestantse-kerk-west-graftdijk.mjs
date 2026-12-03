@@ -119,7 +119,7 @@ await writeLandmark({
     name: 'Protestantse Kerk (West-Graftdijk)',
     origin: [114909, 507650],
     xAxis: [Math.cos(angle), Math.sin(angle)],
-    groundHeight: groundNap,
+    groundHeight: 42.27,
     groundOffsetMetres: 0,
     groundSamplePoints: [[-11.3,-2.70], [-11.4,1.46], [-8.0,-7.7], [-4.5,-7.75],
       [-1.2,-7.77], [2.4,-7.92], [5.1,-7.98], [7.6,-7.26], [-7.6,6.75], [2.6,6.88]],
