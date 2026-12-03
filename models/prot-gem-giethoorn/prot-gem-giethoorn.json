@@ -1,0 +1,83 @@
+{
+  "name": "Prot. Gem. Giethoorn (Giethoorn)",
+  "file": "prot-gem-giethoorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    201533.71,
+    528257.01
+  ],
+  "xAxis": [
+    0.9969718655679232,
+    0.07776309707062137
+  ],
+  "groundHeight": 1.06,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -8.8,
+      -5.7
+    ],
+    [
+      -7,
+      6
+    ],
+    [
+      -4,
+      -6
+    ],
+    [
+      2,
+      -6
+    ],
+    [
+      6,
+      -6
+    ],
+    [
+      10.6,
+      0
+    ],
+    [
+      6,
+      5.7
+    ],
+    [
+      0,
+      5.9
+    ],
+    [
+      -18,
+      4
+    ],
+    [
+      -14,
+      -3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1708100000029833",
+    "NL.IMBAG.Pand.1708100000029834"
+  ],
+  "description": "Eenbeukige zaalkerk met driezijdig koor en vrijstaande open houten klokkenstoel aan het westen.",
+  "realWorld": {
+    "schipnokM": 11.45,
+    "schoorsteenM": 11.95,
+    "klokkenstoelnokM": 10.139999999999999,
+    "ahnMaaiveldNAP": 1.06
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1708100000029833",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1708100000029834",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/10493",
+    "https://giethoorn.protestantsekerk.net/default.aspx?lIntNavId=9722",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_kerk_(Giethoorn)"
+  ],
+  "printFiles": [
+    "prot-gem-giethoorn-1-1000.stl"
+  ]
+}
