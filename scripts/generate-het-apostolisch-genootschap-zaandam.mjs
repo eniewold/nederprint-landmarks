@@ -202,7 +202,7 @@ await writeLandmark({
   slug,base,nodes:[['building:kerk',church]],
   catalog:{
     name:'Het Apostolisch Genootschap (Zaandam)',origin,xAxis,groundOffsetMetres:-.05,
-    groundHeight:groundNap,
+    groundHeight:43.03,
     groundSamplePoints:[[-17,0],[-15,-5],[-12,-6],[-9,-7],[-8,-9],[-5,-12.5],[0,-12.7],[5,-12.4],
       [8,-9],[11,-6],[15,-13],[19,-13],[20,13],[15,12],[12,5],[11,6],[8,9],[5,12.5],[0,12.7],[-5,12.4],[-11,6],[-13,5]],
     replacesBuildings:['NL.IMBAG.Pand.0479100000001269','NL.IMBAG.Pand.0479100000046679'],
