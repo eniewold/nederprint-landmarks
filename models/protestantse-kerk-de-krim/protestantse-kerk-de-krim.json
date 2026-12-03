@@ -1,0 +1,73 @@
+{
+  "name": "Protestantse Kerk (De Krim)",
+  "file": "protestantse-kerk-de-krim.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    238765.95,
+    519039.17
+  ],
+  "xAxis": [
+    -0.1294878822098468,
+    0.9915810044372617
+  ],
+  "groundHeight": 10.37,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -26,
+      1
+    ],
+    [
+      -24,
+      9
+    ],
+    [
+      -24,
+      -7
+    ],
+    [
+      -14,
+      -7
+    ],
+    [
+      -8,
+      9.73
+    ],
+    [
+      1,
+      -7.2
+    ],
+    [
+      11,
+      9.5
+    ],
+    [
+      14,
+      -14.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0160100001377234"
+  ],
+  "description": "Zaalkerk Eben Haëzer met zes dakkapellen, houten geveltoren met vier frontons en een plat verenigingsgebouw.",
+  "realWorld": {
+    "schipnokM": 13.99,
+    "torenspitsM": 24.060000000000002,
+    "ahnMaaiveldNAP": 10.37,
+    "lidarBekroningNAP": 34.929
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0160100001377234",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://historischeprojecten.nl/geheugenvanhardenberg/archieven/oude-huisplaatsen/huisplaatsen-te-de-krim/parallelweg-39/",
+    "https://www.dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0024.php",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_noordwestgevel_met_buurpand_-_De_Krim_-_20350827_-_RCE.jpg"
+  ],
+  "printFiles": [
+    "protestantse-kerk-de-krim-1-1000.stl"
+  ]
+}
