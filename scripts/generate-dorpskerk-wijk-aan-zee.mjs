@@ -107,7 +107,7 @@ await writeLandmark({
     name: 'Dorpskerk (Wijk aan Zee)',
     origin: [100976, 500779],
     xAxis: [Math.cos(angle), Math.sin(angle)],
-    groundHeight: groundNap,
+    groundHeight: 49.15,
     groundOffsetMetres: 0,
     groundSamplePoints: [[-15.56,-2.16], [-15.64,2.24], [-8.45,-8.32], [-8.01,8.48],
       [-3.41,-8.41], [-2.7,8.7], [5.5,-8.47], [4.6,8.91], [14.5,-5.7], [14.49,5.62]],
