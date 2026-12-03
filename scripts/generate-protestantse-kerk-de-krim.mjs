@@ -179,7 +179,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Protestantse Kerk (De Krim)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 52.6, groundOffsetMetres: 0,
     groundSamplePoints: [[-26, 1], [-24, 9], [-24, -7], [-14, -7], [-8, 9.73], [1, -7.2], [11, 9.5], [14, -14.5]],
     replacesBuildings: ["NL.IMBAG.Pand.0160100001377234"],
     description: "Zaalkerk Eben Haëzer met zes dakkapellen, houten geveltoren met vier frontons en een plat verenigingsgebouw.",
