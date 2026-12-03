@@ -1,0 +1,115 @@
+{
+  "name": "Hervormde Gemeente (Genemuiden)",
+  "file": "hervormde-gemeente-genemuiden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    199132.1,
+    515348.1
+  ],
+  "xAxis": [
+    0.9342044743210295,
+    0.3567379993196252
+  ],
+  "groundHeight": 2.53,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -18.35,
+      0
+    ],
+    [
+      -18.35,
+      5
+    ],
+    [
+      -16,
+      9
+    ],
+    [
+      -11,
+      12.45
+    ],
+    [
+      -7,
+      12.32
+    ],
+    [
+      -3,
+      18.34
+    ],
+    [
+      3.5,
+      18.17
+    ],
+    [
+      7.6,
+      16.3
+    ],
+    [
+      11.3,
+      15.61
+    ],
+    [
+      18.9,
+      11.28
+    ],
+    [
+      21.4,
+      1.8
+    ],
+    [
+      20.7,
+      -2.8
+    ],
+    [
+      16,
+      -6.94
+    ],
+    [
+      14.3,
+      -13.1
+    ],
+    [
+      7,
+      -17.35
+    ],
+    [
+      -2,
+      -17.2
+    ],
+    [
+      -12.4,
+      -15.7
+    ],
+    [
+      -15,
+      -8.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1896100000005113",
+    "NL.IMBAG.Pand.1896100000007250"
+  ],
+  "description": "Driebeukige kruiskerk met oosttoren, ingesnoerde spits en de lagere aansluitende Kerkplein-volumes.",
+  "realWorld": {
+    "churchConstruction": 1883,
+    "crossWingExpansion": 1907,
+    "churchBagM2": 818.11,
+    "towerBagM2": 35.03,
+    "groundNapM": 2.53,
+    "naveRidgeNapM": 22.61,
+    "highestAHN6ReturnNapM": 44.32,
+    "modelSpireNapM": 44.44
+  },
+  "sources": [
+    "https://www.zwartewaterland.nl/gemeentelijke-monumentenlijst",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1896100000005113",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1896100000007250",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "hervormde-gemeente-genemuiden-1-1000.stl"
+  ]
+}
