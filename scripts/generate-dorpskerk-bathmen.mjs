@@ -189,7 +189,7 @@ await writeLandmark({
   slug,base,nodes:[['building:kerk',kerk]],
   catalog:{
     name:'Dorpskerk (Bathmen)',origin,xAxis,groundOffsetMetres:-.05,
-    groundHeight:groundNap,
+    groundHeight:53.68,
     groundSamplePoints:[[-18,9],[-18,5],[-18,1],[-18,-3],[-18,-7],[-13,-9.6],
       [-9,-11.4],[-6,-11.5],[-2,-11.4],[2,-11.5],[5,-11.4],[8,-6.0],[11,-5.7],
       [14,-5.6],[17.5,-5.2],[21.4,-2.4],[21.2,.4],[21.2,3.7],[20.7,6.2],
