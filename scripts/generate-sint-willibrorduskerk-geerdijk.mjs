@@ -165,7 +165,7 @@ await writeLandmark({
   slug,base,nodes:[['building:kerk',church]],
   catalog:{
     name:'Sint-Willibrorduskerk (Geerdijk)',origin,xAxis,groundOffsetMetres:-.05,
-    groundHeight:groundNap,
+    groundHeight:51.96,
     groundSamplePoints:[[-16.5,-6.2],[-16.4,-3.4],[-16.7,0],[-16.5,3.5],[-14.8,6.8],
       [-12,7.53],[-9,7.7],[-5,7.7],[-1,7.55],[3,7.62],[6.4,8.4],[9.4,8.5],[13.2,8.5],
       [15.9,6.0],[15.9,2.8],[16.0,-1.0],[15.8,-4.7],[-2.2,-9.6],[-5.0,-9.2],
