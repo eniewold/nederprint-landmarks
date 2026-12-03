@@ -1,0 +1,70 @@
+{
+  "name": "Sint Jozefkerk (Velsen-Noord)",
+  "file": "sint-jozefkerk-velsen-noord.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    104476.43,
+    498138.85
+  ],
+  "xAxis": [
+    0.9844287157731509,
+    0.17578425288183483
+  ],
+  "groundOffsetMetres": 0,
+  "groundHeight": 2.08,
+  "groundSamplePoints": [
+    [
+      -27.8,
+      -3.1
+    ],
+    [
+      -20.2,
+      -13.8
+    ],
+    [
+      -15,
+      6
+    ],
+    [
+      -4.3,
+      -12.6
+    ],
+    [
+      8.6,
+      -14.6
+    ],
+    [
+      20.8,
+      -13.7
+    ],
+    [
+      25,
+      1.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0453100000000961"
+  ],
+  "description": "Driebeukige basiliek met westportaal en hoektoren aan de Wijkerstraatweg, en drie oostelijke absiden richting de Grote Hout- of Koningsweg.",
+  "realWorld": {
+    "torenDakTopM": 30.520000000000003,
+    "schipNokM": 18.240000000000002,
+    "transeptNokM": 14.22,
+    "ahnMaaiveldNAP": 2.08
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0453100000000961",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/520714",
+    "https://www.openmonumentendag.nl/wp-content/uploads/2019/01/Brochure-OMD-2021-klein.pdf#page=5",
+    "https://home.solcon.nl/mndenharder/HollandsKustpad/HollandsKustpad34.htm",
+    "https://www.vanderkrogt.net/standbeelden/object.php?record=NH50ay",
+    "https://www.vanderkrogt.net/standbeelden/object.php?record=NH50az"
+  ],
+  "printFiles": [
+    "sint-jozefkerk-velsen-noord-1-1000.stl"
+  ]
+}
