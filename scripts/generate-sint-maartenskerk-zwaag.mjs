@@ -185,7 +185,7 @@ await writeLandmark({
   slug, base, nodes:[['building:kerk',church]],
   catalog:{
     name:'Sint Maartenskerk (Zwaag)', origin, xAxis, groundOffsetMetres:-.05,
-    groundHeight:groundNap,
+    groundHeight:42.69,
     groundSamplePoints:[[-20.6,0],[-19.8,4.4],[-16.4,4.5],[-13,7.7],[-10,7.7],
       [-7,7.6],[-4,7.8],[-1,7.7],[2.5,7.8],[5.3,7.8],[8,6.3],[11,6.8],[14,6.8],
       [17,5.9],[19.9,3.4],[19.7,.2],[19.9,-2.8],[16.4,-5.4],[12,-6.0],[8,-6.8],
