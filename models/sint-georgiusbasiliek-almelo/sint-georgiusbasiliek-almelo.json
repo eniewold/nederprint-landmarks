@@ -1,0 +1,71 @@
+{
+  "name": "Sint Georgiusbasiliek (Almelo)",
+  "file": "sint-georgiusbasiliek-almelo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    242032.71,
+    486564.9
+  ],
+  "xAxis": [
+    0.1409012319375828,
+    0.9900236577165575
+  ],
+  "groundHeight": 11.88,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -31,
+      -7
+    ],
+    [
+      -14,
+      -13
+    ],
+    [
+      -5,
+      12
+    ],
+    [
+      0,
+      -16
+    ],
+    [
+      22,
+      -12
+    ],
+    [
+      21,
+      19
+    ],
+    [
+      30,
+      0
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0141100000019992"
+  ],
+  "description": "Driebeukige neogotische kruisbasiliek met zuidelijke fronttoren, hoge vieringruiter en veelhoekige koorsluiting.",
+  "realWorld": {
+    "schipnokM": 25.879999999999995,
+    "torenspitsM": 69.32000000000001,
+    "vieringruiterM": 39.36,
+    "ahnMaaiveldNAP": 11.88,
+    "lidarBekroningNAP": 83.874
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0141100000019992",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/507692",
+    "https://stjorisparochie.nl/pg08_basiliekbouwkundig/",
+    "https://www.aartsbisdom.nl/st-georgiuskerk-almelo-verheven-tot-basiliek/",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Georgiusbasiliek,_Almelo"
+  ],
+  "printFiles": [
+    "sint-georgiusbasiliek-almelo-1-1000.stl"
+  ]
+}
