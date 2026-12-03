@@ -245,7 +245,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Sint-Nicolaaskerk (Denekamp)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 68.93, groundOffsetMetres: 0,
     groundSamplePoints: [[-37, 0], [-35, 8], [-29, -6], [-20, 8], [-15, -6], [16, -20], [21, -16], [25, 1], [9, 18], [-3, 18.5]],
     replacesBuildings: ["NL.IMBAG.Pand.1774100000251343"],
     description: "Middeleeuws schip en westtoren met een oostelijke centraalbouw, achtkante tamboer, vier hoektorentjes en een driedelig koor.",
