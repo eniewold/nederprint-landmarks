@@ -171,7 +171,7 @@ await writeLandmark({
     name:'Sint-Bonifatiuskerk (Zaandam)',
     origin:[116891,495007],
     xAxis:[Math.cos(angle),Math.sin(angle)],
-    groundHeight:groundNap,
+    groundHeight:42.61,
     groundOffsetMetres:0,
     groundSamplePoints:[[-30.4,2.1],[-29.49,9.1],[-15.1,16.4],[-6.3,16.4],[8.2,16.6],[18.6,16.6],
       [34.5,16.1],[42.15,10.6],[30.65,-10.1],[13.07,-10.1],[-6.69,-10.0],[-34.34,-15.3]],
