@@ -91,7 +91,7 @@ const landmark = union([nave,choir,sacristySouth,sacristyNorth,northAisle,northC
 
 console.log('Overhang',downFaces(landmark,base));
 await writeLandmark({slug,base,nodes:[['building:kerk',landmark]],catalog:{
-  name:'Sint-Stephanuskerk (Bornerbroek)', origin,xAxis,groundHeight:groundNap,groundOffsetMetres:0,
+  name:'Sint-Stephanuskerk (Bornerbroek)', origin,xAxis,groundHeight:54.36,groundOffsetMetres:0,
   groundSamplePoints:[[-28,2],[-28,12],[-19.5,-4.6],[-8,-5.7],[.3,-4.8],[5.7,-4.7],
     [-17.2,14.1],[-4.2,15.6],[2.9,19.1],[10.5,16.4],[16.8,11.2],[28.8,-22.2],[18.3,-28.5]],
   replacesBuildings:['NL.IMBAG.Pand.0141100000027474'],
