@@ -1,0 +1,84 @@
+{
+  "name": "Zwarte Kerkje (Zuidschermer)",
+  "file": "zwarte-kerkje-zuidschermer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    113846,
+    510912
+  ],
+  "xAxis": [
+    0.3260631821748468,
+    0.9453479789104183
+  ],
+  "groundHeight": -3.02,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -11.3,
+      -4.8
+    ],
+    [
+      -11.2,
+      5.8
+    ],
+    [
+      -6.3,
+      -6.8
+    ],
+    [
+      -6.8,
+      8.09
+    ],
+    [
+      -0.37,
+      -8.31
+    ],
+    [
+      -0.51,
+      8.42
+    ],
+    [
+      6.83,
+      -8.3
+    ],
+    [
+      7.87,
+      8.06
+    ],
+    [
+      10.98,
+      -6
+    ],
+    [
+      10.9,
+      6.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0458100000002020"
+  ],
+  "description": "Stolpkerk met vierzijdige kap, houten dakruiter en verbonden achttiende-eeuws schoolgebouw met twee tuitgevels.",
+  "realWorld": {
+    "originalChurchCirca": 1665,
+    "schoolConstruction": 1790,
+    "masonryRebuilding": 1834,
+    "schoolNationalMonument": 389142,
+    "bagFootprintM2": 284.97,
+    "groundNapM": -3.02,
+    "mainRoofNapM": 9.47,
+    "highestAhnReturnNapM": 14.137,
+    "modelledSpireTipNapM": 14.32
+  },
+  "sources": [
+    "https://www.erfgoedalkmaar.nl/monumentenkaart/zwarte-kerkje/",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/7090",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/389142",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0458100000002020",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "zwarte-kerkje-zuidschermer-1-1000.stl"
+  ]
+}
