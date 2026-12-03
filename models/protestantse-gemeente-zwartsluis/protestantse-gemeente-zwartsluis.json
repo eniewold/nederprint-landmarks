@@ -1,0 +1,97 @@
+{
+  "name": "Protestantse Gemeente Zwartsluis (Zwartsluis)",
+  "file": "protestantse-gemeente-zwartsluis.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    201366,
+    517230
+  ],
+  "xAxis": [
+    -0.9614150823478776,
+    -0.27510187101149214
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -17,
+      -2
+    ],
+    [
+      -16,
+      6.8
+    ],
+    [
+      -11,
+      9.1
+    ],
+    [
+      -5,
+      10
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      4,
+      12.6
+    ],
+    [
+      7,
+      10.5
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      16.8,
+      -7.5
+    ],
+    [
+      16.5,
+      -14.5
+    ],
+    [
+      7,
+      -14.7
+    ],
+    [
+      0,
+      -15
+    ],
+    [
+      -7,
+      -11.2
+    ],
+    [
+      -13,
+      -11.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1896100000010412"
+  ],
+  "description": "Hervormde zaalkerk aan de Kerkstraat met driezijdige sluiting, mansardekap en vierkante toren uit 1934.",
+  "realWorld": {
+    "kapnokM": 14.06,
+    "torenspitsM": 31.67,
+    "ahnMaaiveldNAP": 1.71,
+    "lidarBekroningNAP": 33.5
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1896100000010412",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/454880",
+    "https://www.hervormdzwartsluis.nl/kerkelijke-gebouwen-wetenswaardigheden-verhuur/kerk",
+    "https://www.hervormdzwartsluis.nl/kerkelijke-gebouwen-wetenswaardigheden-verhuur/toren",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk_(Zwartsluis)"
+  ],
+  "printFiles": [
+    "protestantse-gemeente-zwartsluis-1-1000.stl"
+  ]
+}
