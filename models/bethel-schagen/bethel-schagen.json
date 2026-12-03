@@ -1,0 +1,92 @@
+{
+  "name": "Bethel (Schagen)",
+  "file": "bethel-schagen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115615,
+    533303
+  ],
+  "xAxis": [
+    0.03489949670250108,
+    0.9993908270190958
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -7.8,
+      -4.75
+    ],
+    [
+      -5.6,
+      -4.77
+    ],
+    [
+      -1.2,
+      -4.71
+    ],
+    [
+      2.65,
+      -4.62
+    ],
+    [
+      6.36,
+      -4.58
+    ],
+    [
+      19.38,
+      -3.39
+    ],
+    [
+      20.33,
+      -1.25
+    ],
+    [
+      20.36,
+      0
+    ],
+    [
+      19.59,
+      2.11
+    ],
+    [
+      18.83,
+      3.33
+    ],
+    [
+      8.2,
+      3.4
+    ],
+    [
+      3.32,
+      3.4
+    ],
+    [
+      -2.49,
+      3.39
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0441100000011056",
+    "NL.IMBAG.Pand.0441100000011798"
+  ],
+  "description": "Voormalige Schager Bioscoop en huidige Bethelkerk. De geprofileerde straatgevel met twee dakkapellen sluit op de lange, lage achterzaal aan.",
+  "realWorld": {
+    "construction": "1913; in 1923 als evangelisatiegebouw in gebruik",
+    "groundNapM": 0.146,
+    "streetRoofNapM": 8.96,
+    "rearHallRoofNapM": 6.19
+  },
+  "sources": [
+    "https://bethelkerkschagen.nl/over-ons/geschiedenis/",
+    "https://monumentenschagen.nl/route/monumenten-2026/",
+    "https://gereformeerdekerken.info/2019/09/26/de-gereformeerde-kerk-te-schagen-2/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0441100000011056",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0441100000011798",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "bethel-schagen-1-1000.stl"
+  ]
+}
