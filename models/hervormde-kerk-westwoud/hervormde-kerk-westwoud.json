@@ -1,0 +1,66 @@
+{
+  "name": "Hervormde Kerk (Westwoud)",
+  "file": "hervormde-kerk-westwoud.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    138047.77,
+    521983.24
+  ],
+  "xAxis": [
+    0.46270315221746966,
+    -0.8865132784837557
+  ],
+  "groundOffsetMetres": 0,
+  "groundHeight": -0.46,
+  "groundSamplePoints": [
+    [
+      -16.2,
+      0.48
+    ],
+    [
+      -9.1,
+      -5.3
+    ],
+    [
+      0,
+      -5.25
+    ],
+    [
+      2.9,
+      6.28
+    ],
+    [
+      -9.3,
+      6.2
+    ],
+    [
+      14.2,
+      0.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0498100000000362"
+  ],
+  "description": "Eenbeukige zaal met noordwestelijke fronttoren, achtkantige lantaarn en lage consistorie tegen de zuidoostelijke achtergevel.",
+  "realWorld": {
+    "schipnokM": 12.81,
+    "torenspitsM": 30.18,
+    "ahnMaaiveldNAP": -0.46,
+    "lidarBekroningNAP": 30.081
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0498100000000362",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/495653",
+    "https://nwfcantorij.weebly.com/",
+    "https://pknwestwoud.nl/geschiedenis",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk_(Westwoud)"
+  ],
+  "printFiles": [
+    "hervormde-kerk-westwoud-1-1000.stl"
+  ]
+}
