@@ -1,0 +1,81 @@
+{
+  "name": "Heilige Cornelius (Luttenberg)",
+  "file": "heilige-cornelius-luttenberg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    221729.25,
+    491135.1
+  ],
+  "xAxis": [
+    -0.845224526330584,
+    -0.5344113584957191
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -23,
+      -0.1
+    ],
+    [
+      -22.3,
+      -7.5
+    ],
+    [
+      -22.1,
+      7.4
+    ],
+    [
+      -14,
+      11.4
+    ],
+    [
+      -5.6,
+      11.5
+    ],
+    [
+      -13.4,
+      -11.8
+    ],
+    [
+      -7.3,
+      -12.3
+    ],
+    [
+      4.1,
+      -11.5
+    ],
+    [
+      12.6,
+      -0.4
+    ],
+    [
+      19.9,
+      28.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0177100000207402"
+  ],
+  "description": "Driebeukige neogotische hallenkerk met achtkantig klokkenhuis, slanke spits en aangebouwde pastorie.",
+  "realWorld": {
+    "kapnokM": 12.39,
+    "torenspitsM": 29.09,
+    "ahnMaaiveldNAP": 9.67,
+    "lidarBekroningNAP": 39.87
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0177100000207402",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://reliwiki.nl/index.php/Luttenberg,_Butzelaarstraat_22_-_Cornelius",
+    "https://www.dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0085.php",
+    "https://parelenkerk.nl/wp-content/uploads/2024/10/20240515_Procesverslag.pdf#page=5",
+    "https://commons.wikimedia.org/wiki/File:Luttenberg-butzelaarstraat-254437.jpg"
+  ],
+  "printFiles": [
+    "heilige-cornelius-luttenberg-1-1000.stl"
+  ]
+}
