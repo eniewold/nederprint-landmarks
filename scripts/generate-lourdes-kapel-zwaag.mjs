@@ -152,7 +152,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kapel", solid]],
   catalog: {
     name: "Lourdeskapel (Zwaag)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 41.88, groundOffsetMetres: 0,
     groundSamplePoints: [[-9.5, 2], [-3.4, 6.94], [0, 6.9], [5, 1.9], [9.2, -4.7], [5, -7], [-2, -5.1], [-5.7, -3.3]],
     replacesBuildings: ["NL.IMBAG.Pand.0405100000551765"],
     description: "Zeshoekige Lourdeskapel met hoge dakruiter en spits, vooruitstekend ingangsportaal met Mariabeeld en lage aanbouw.",
