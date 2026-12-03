@@ -1,0 +1,114 @@
+{
+  "name": "Kapel (Zwolle)",
+  "file": "kapel-zwolle.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    203792,
+    503703
+  ],
+  "xAxis": [
+    0.9770455744352636,
+    0.21303038627497659
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -11,
+      -3.8
+    ],
+    [
+      -11,
+      0
+    ],
+    [
+      -11,
+      4.6
+    ],
+    [
+      -8.26,
+      6.24
+    ],
+    [
+      -4.26,
+      6.24
+    ],
+    [
+      -0.27,
+      6.24
+    ],
+    [
+      3.3,
+      6.24
+    ],
+    [
+      5.54,
+      6.44
+    ],
+    [
+      8.37,
+      4.86
+    ],
+    [
+      10.45,
+      3.48
+    ],
+    [
+      11.3,
+      0.33
+    ],
+    [
+      10.69,
+      -2.33
+    ],
+    [
+      9.65,
+      -5.34
+    ],
+    [
+      7.48,
+      -6.88
+    ],
+    [
+      4.02,
+      -6.88
+    ],
+    [
+      0.11,
+      -5.7
+    ],
+    [
+      -4.1,
+      -5.79
+    ],
+    [
+      -8.4,
+      -5.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0193100000063308"
+  ],
+  "description": "Neogotische begraafplaatskapel met hoge dakruiter, driezijdig koor, achtzijdige traptoren en lage zuidelijke aanbouw.",
+  "realWorld": {
+    "built": 1883,
+    "monument": 509823,
+    "bagFootprintM2": 157.77,
+    "groundNapM": 2.725,
+    "naveRidgeNapM": 17.13,
+    "highestAhnReturnNapM": 21.222,
+    "estimatedSpireTipNapM": 25.93
+  },
+  "sources": [
+    "https://www.zwolle.nl/erfgoed/rk-begraafplaats",
+    "https://kennis.cultureelerfgoed.nl/index.php/Complexen/509820",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/509823",
+    "https://rkkerkhofzwolle.nl/rondleidingpage.php?sub=rondleiding",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0193100000063308",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "kapel-zwolle-1-1000.stl"
+  ]
+}
