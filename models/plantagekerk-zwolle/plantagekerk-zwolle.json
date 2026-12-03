@@ -1,0 +1,108 @@
+{
+  "name": "Plantagekerk (Zwolle)",
+  "file": "plantagekerk-zwolle.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    203260,
+    502984
+  ],
+  "xAxis": [
+    -0.8102860152754632,
+    -0.5860346179612702
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -23.4,
+      -5.5
+    ],
+    [
+      -24,
+      4.1
+    ],
+    [
+      -22,
+      11
+    ],
+    [
+      -16,
+      12
+    ],
+    [
+      -12.6,
+      17.4
+    ],
+    [
+      -5,
+      18.3
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      13.2,
+      12.5
+    ],
+    [
+      18,
+      10.5
+    ],
+    [
+      18,
+      2.5
+    ],
+    [
+      16.6,
+      -7.6
+    ],
+    [
+      12,
+      -15
+    ],
+    [
+      6,
+      -8.55
+    ],
+    [
+      -2,
+      -8.63
+    ],
+    [
+      -10,
+      -8.72
+    ],
+    [
+      -17,
+      -8.75
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0193100000005916"
+  ],
+  "description": "Eclectische T-vormige zaalkerk met neorenaissance gevelbekroning en aangesloten voormalige kosterswoning.",
+  "realWorld": {
+    "kapnokM": 18.09,
+    "gevelbekroningM": 24.03,
+    "ahnMaaiveldNAP": 2.69,
+    "lidarBekroningNAP": 26.74
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0193100000005916",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/401775",
+    "https://www.tijdbeeld.com/projecten/84/zwolle",
+    "https://commons.wikimedia.org/wiki/Category:Plantagekerk,_Zwolle"
+  ],
+  "printFiles": [
+    "plantagekerk-zwolle-1-1000.stl"
+  ]
+}
