@@ -120,7 +120,7 @@ console.log('Overhang',downFaces(landmark,base));
 if(landmark.decompose().length!==1)throw new Error('Meer dan één verbonden kerkvolume');
 
 await writeLandmark({slug,base,nodes:[['building:kerk',landmark]],catalog:{
-  name:'Heilige Hartkerk (Deventer)',origin,xAxis,groundHeight:groundNap,groundOffsetMetres:0,
+  name:'Heilige Hartkerk (Deventer)',origin,xAxis,groundHeight:49.66,groundOffsetMetres:0,
   groundSamplePoints:[[-25,3.5],[-25,10],[-24,16],[-13,19],[-5,19],[15,20],
     [25.9,8],[24.9,13],[25,-4],[17,-10.5],[7,-14],[-10,-19.7],[-19,-21],[-25,-15]],
   replacesBuildings:['NL.IMBAG.Pand.0150100000003300'],
