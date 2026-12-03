@@ -1,0 +1,74 @@
+{
+  "name": "Oostzijderkerk (Zaandam)",
+  "file": "oostzijderkerk-zaandam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    116868.08,
+    494836.81
+  ],
+  "xAxis": [
+    0.8703556959398997,
+    0.49242356010346705
+  ],
+  "groundHeight": 1.24,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      26,
+      1
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      15,
+      13
+    ],
+    [
+      -11,
+      13
+    ],
+    [
+      -1,
+      17
+    ],
+    [
+      2,
+      -12
+    ],
+    [
+      10,
+      -12
+    ],
+    [
+      -4,
+      -15
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0479100000000653"
+  ],
+  "description": "Tweebeukige hallenkerk met evenwijdige kappen, vijfzijdige oostsluiting en hoge noordtoren met zeszijdige naaldspits.",
+  "realWorld": {
+    "schipnokM": 16.290000000000003,
+    "torenspitsM": 45.559999999999995,
+    "ahnMaaiveldNAP": 1.24,
+    "lidarBekroningNAP": 47.73
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0479100000000653",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/40087",
+    "https://commons.wikimedia.org/wiki/Category:Oostzijderkerk,_Zaandam",
+    "https://zaanserfgoed.nl/wp-content/uploads/2024/01/ZE-053-2015.pdf#page=34",
+    "https://www.dbnl.org/tekst/sten009monu11_01/sten009monu11_01_0190.php"
+  ],
+  "printFiles": [
+    "oostzijderkerk-zaandam-1-1000.stl"
+  ]
+}
