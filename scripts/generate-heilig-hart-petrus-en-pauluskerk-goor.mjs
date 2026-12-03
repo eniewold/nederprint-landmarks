@@ -95,7 +95,7 @@ console.log('Overhang',downFaces(landmark,base));
 if(landmark.decompose().length!==1)throw new Error('Meer dan één verbonden kerkvolume');
 
 await writeLandmark({slug,base,nodes:[['building:kerk',landmark]],catalog:{
-  name:'Heilig Hart Petrus en Pauluskerk (Goor)',origin,xAxis,groundHeight:groundNap,groundOffsetMetres:0,
+  name:'Heilig Hart Petrus en Pauluskerk (Goor)',origin,xAxis,groundHeight:55.2,groundOffsetMetres:0,
   groundSamplePoints:[[-28,6],[-27,13],[-20,17.5],[-10,18],[-2,17.8],[5,18.6],[12,18],
     [20,15.4],[23.5,8],[23.3,1],[19.4,-5.7],[21.5,-18.5],[17,-24.3],[6,-25.5],[-3,-23],[-22,-11],[-25,-5]],
   replacesBuildings:['NL.IMBAG.Pand.1735100000014681'],
