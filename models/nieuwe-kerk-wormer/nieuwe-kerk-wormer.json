@@ -1,0 +1,66 @@
+{
+  "name": "Nieuwe Kerk (Wormer)",
+  "file": "nieuwe-kerk-wormer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    117636.25,
+    501730.48
+  ],
+  "xAxis": [
+    0.9922454059580544,
+    0.12429422494684018
+  ],
+  "groundHeight": 0.74,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -10.11,
+      -3.9
+    ],
+    [
+      -8.09,
+      -8.13
+    ],
+    [
+      1.32,
+      -8.19
+    ],
+    [
+      12.49,
+      -2.41
+    ],
+    [
+      3.77,
+      4.03
+    ],
+    [
+      -5.25,
+      10.45
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0880100000009273"
+  ],
+  "description": "Hervormde zaalkerk met westelijke houten geveltoren, oostelijk dakschild en twee noordelijke aanbouwen.",
+  "realWorld": {
+    "schipnokM": 11.61,
+    "torenspitsM": 23.96,
+    "ahnMaaiveldNAP": 0.74,
+    "lidarBekroningNAP": 25.722
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0880100000009273",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39524",
+    "https://www.pknwormer.nl/",
+    "https://www.pknwormer.nl/uploads/klant73/files/Profielschets%20PKN%20Wormer.pdf#page=2",
+    "https://genootschapwormer.nl/wp-content/uploads/2018/05/Torenklanken_2_2006.pdf#page=3"
+  ],
+  "printFiles": [
+    "nieuwe-kerk-wormer-1-1000.stl"
+  ]
+}
