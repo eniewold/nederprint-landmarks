@@ -263,7 +263,7 @@ await writeLandmark({
   slug, base, nodes: [["building:kerk", solid]],
   catalog: {
     name: "Sint Georgiusbasiliek (Almelo)",
-    origin, xAxis, groundHeight: groundNap, groundOffsetMetres: 0,
+    origin, xAxis, groundHeight: 54.99, groundOffsetMetres: 0,
     groundSamplePoints: [[-31, -7], [-14, -13], [-5, 12], [0, -16], [22, -12], [21, 19], [30, 0]],
     replacesBuildings: ["NL.IMBAG.Pand.0141100000019992"],
     description: "Driebeukige neogotische kruisbasiliek met zuidelijke fronttoren, hoge vieringruiter en veelhoekige koorsluiting.",
