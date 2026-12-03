@@ -1,0 +1,72 @@
+{
+  "name": "Lourdeskapel (Zwaag)",
+  "file": "lourdes-kapel-zwaag.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    133959.46,
+    520074.19
+  ],
+  "xAxis": [
+    0.79122353296749,
+    -0.6115270401858311
+  ],
+  "groundHeight": -0.46,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -9.5,
+      2
+    ],
+    [
+      -3.4,
+      6.94
+    ],
+    [
+      0,
+      6.9
+    ],
+    [
+      5,
+      1.9
+    ],
+    [
+      9.2,
+      -4.7
+    ],
+    [
+      5,
+      -7
+    ],
+    [
+      -2,
+      -5.1
+    ],
+    [
+      -5.7,
+      -3.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0405100000551765"
+  ],
+  "description": "Zeshoekige Lourdeskapel met hoge dakruiter en spits, vooruitstekend ingangsportaal met Mariabeeld en lage aanbouw.",
+  "realWorld": {
+    "kapnokM": 10.14,
+    "torenspitsM": 17.14,
+    "ahnMaaiveldNAP": -0.46,
+    "lidarBekroningNAP": 17.647
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0405100000551765",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mooinoord-holland.nl/wp-content/uploads/2025/01/KV_boekje_2021_A5_defdef_mail.pdf#page=28",
+    "https://commons.wikimedia.org/wiki/Category:Lourdeskapel_(Zwaag)"
+  ],
+  "printFiles": [
+    "lourdes-kapel-zwaag-1-1000.stl"
+  ]
+}
