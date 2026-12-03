@@ -1,0 +1,65 @@
+{
+  "name": "Evangelisch-Lutherse Kerk (Kampen)",
+  "file": "evangelisch-lutherse-kerk-kampen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    190736,
+    508069
+  ],
+  "xAxis": [
+    0.9656737593749012,
+    0.2597579458933747
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -14.4,
+      -5
+    ],
+    [
+      -14.4,
+      0
+    ],
+    [
+      -14.4,
+      5
+    ],
+    [
+      -12,
+      9
+    ],
+    [
+      6.8,
+      7.1
+    ],
+    [
+      6.8,
+      8.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0166100000013466"
+  ],
+  "description": "Neoclassicistische zaalkerk aan de Burgwal met twee Dorische zuilen, driehoekig fronton en koepeltorentje met zwaan.",
+  "realWorld": {
+    "kapnokM": 14.06,
+    "koepelM": 18.77,
+    "zwaanM": 20.23,
+    "ahnMaaiveldNAP": 2.05
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0166100000013466",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/23024",
+    "https://www.lutherinkampen.nl/ons-gebouw/",
+    "https://www.openmonumentendag.nl/monument/evangelisch-lutherse-kerk-10/",
+    "https://commons.wikimedia.org/wiki/Category:Lutherse_Kerk,_Kampen"
+  ],
+  "printFiles": [
+    "evangelisch-lutherse-kerk-kampen-1-1000.stl"
+  ]
+}
