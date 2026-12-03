@@ -1,0 +1,78 @@
+{
+  "name": "Schildkerk (Rijssen)",
+  "file": "schildkerk-rijssen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    232400,
+    480580
+  ],
+  "xAxis": [
+    0.9964061641588492,
+    0.08470393158672374
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -18.7,
+      2.4
+    ],
+    [
+      -18.4,
+      -6.4
+    ],
+    [
+      -18.3,
+      10.1
+    ],
+    [
+      -7.3,
+      -17.3
+    ],
+    [
+      3.1,
+      -17.3
+    ],
+    [
+      11.6,
+      -10.9
+    ],
+    [
+      19,
+      5.8
+    ],
+    [
+      12.4,
+      17.4
+    ],
+    [
+      0.2,
+      18.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1742100000000141"
+  ],
+  "description": "Driebeukige hallenkerk met twee driezijdige koren, drie steekkappen en neoclassicistisch westfront met klokkentoren.",
+  "realWorld": {
+    "kapnokM": 18.36,
+    "torenspitsM": 27.61,
+    "ahnMaaiveldNAP": 14.47,
+    "lidarBekroningNAP": 42.68
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1742100000000141",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/33026",
+    "https://www.hervormdrijssen.nl/gebouwen/3/schildkerk",
+    "https://www.dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0087.php",
+    "https://commons.wikimedia.org/wiki/Category:Schildkerk",
+    "https://www.openmonumentendag.nl/monument/schildkerk-2/"
+  ],
+  "printFiles": [
+    "schildkerk-rijssen-1-1000.stl"
+  ]
+}
