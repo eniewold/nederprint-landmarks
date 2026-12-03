@@ -1,0 +1,81 @@
+{
+  "name": "Protestantse Gemeente te Usselo (Enschede)",
+  "file": "protestantse-gemeente-te-usselo-enschede.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    253827.41,
+    469199.82
+  ],
+  "xAxis": [
+    0.9999677716500991,
+    -0.008028428310396471
+  ],
+  "groundHeight": 30.44,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -16.2,
+      0
+    ],
+    [
+      -13,
+      8.3
+    ],
+    [
+      -13,
+      -8.4
+    ],
+    [
+      -5,
+      8.7
+    ],
+    [
+      -5,
+      -8.4
+    ],
+    [
+      5,
+      8.4
+    ],
+    [
+      5,
+      -8.5
+    ],
+    [
+      14,
+      -7
+    ],
+    [
+      17,
+      0
+    ],
+    [
+      12,
+      7.15
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0153100000257034"
+  ],
+  "description": "Zaalkerk met westelijk portaal, zeshoekig gevelraam, houten dakruiter en een lage oostelijke aanbouw.",
+  "realWorld": {
+    "schipnokM": 13.859999999999996,
+    "torenspitsM": 22.279999999999998,
+    "ahnMaaiveldNAP": 30.44,
+    "lidarBekroningNAP": 53.743
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0153100000257034",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://usselo.protestantsekerk.net/historie",
+    "https://www.protestantsegemeente-usselo.nl/",
+    "https://commons.wikimedia.org/wiki/File:Nederlands_Hervormde_Kerk_Usselo.jpg"
+  ],
+  "printFiles": [
+    "protestantse-gemeente-te-usselo-enschede-1-1000.stl"
+  ]
+}
