@@ -224,7 +224,7 @@ await writeLandmark({
   slug,base,nodes:[['building:kerk',church]],
   catalog:{
     name:'Plechelmuskerk (Deurningen)',origin,xAxis,groundOffsetMetres:-.05,
-    groundHeight:groundNap,
+    groundHeight:63.96,
     groundSamplePoints:[[-24,-2],[-24,2],[-24,6],[-23.8,10.3],[-21,12.0],
       [-18,12.7],[-13,12.8],[-8,13.2],[-6,16.3],[-1,16.6],[4,16.6],[7,15.2],
       [10.5,13.2],[15.2,12.5],[19.2,10.6],[22.7,7.3],[23.6,4],[23.6,.4],[23,-3.8],
