@@ -181,7 +181,7 @@ await writeLandmark({
   slug, base, nodes: [["building:theaterkerk", churchSolid]],
   catalog: {
     name: "Theaterkerk Hemels (Twisk)",
-    origin, xAxis, groundOffsetMetres: 0, groundHeight: groundNap,
+    origin, xAxis, groundOffsetMetres: 0, groundHeight: 42.91,
     groundSamplePoints: [[-23, -3.3], [-20.5, 3.8], [-10, 5.75], [-10, -5.7], [1, -5.9], [1, 6.45]],
     replacesBuildings: ["NL.IMBAG.Pand.0420100000001077", "NL.IMBAG.Pand.0420100000015411"],
     description: "De lokale +X-as volgt de nok richting het vijfzijdige koor, met de gemetselde torenspits aan de westzijde en het koorportaal aan de Dorpsweg.",

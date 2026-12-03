@@ -10,7 +10,7 @@ Vereenvoudigd model van de voormalige hervormde kerk aan de Dorpsweg 121 en haar
 | `theaterkerk-hemels-twisk.json` | Plaatsing in RD en de twee te vervangen BAG-panden. |
 | `theaterkerk-hemels-twisk-1-1000.stl` | Gesloten printmodel in millimeters, circa 43,54 × 11,95 × 38,70 mm. |
 
-De oorsprong ligt bij het midden van het schip op RD (132913, 528528). De lokale +X-as volgt de nok 7,77° linksom vanaf RD-oost, richting het koor. De toren staat aan de −X-zijde. Voor de hoogte gebruikt de kaart meetpunten op het kerkterrein. Het AHN bij de toren geeft circa NAP +0,66 m als terugvalhoogte.
+De oorsprong ligt bij het midden van het schip op RD (132913, 528528). De lokale +X-as volgt de nok 7,77° linksom vanaf RD-oost, richting het koor. De toren staat aan de −X-zijde. Voor de hoogte gebruikt de kaart meetpunten op het kerkterrein. Het AHN bij de toren geeft circa NAP +0,66 m. Voor de export gebruikt het model een terugvalhoogte van 42,91 m ten opzichte van de WGS84-ellipsoïde, gemeten in het PDOK-terrein.
 
 ## Bouwvorm en schattingen
 
