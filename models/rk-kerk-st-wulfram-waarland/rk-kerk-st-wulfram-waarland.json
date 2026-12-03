@@ -1,0 +1,73 @@
+{
+  "name": "Sint-Wulframkerk (Waarland)",
+  "file": "rk-kerk-st-wulfram-waarland.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    117147.31,
+    526728.38
+  ],
+  "xAxis": [
+    0.9648101271013144,
+    0.2629475587312904
+  ],
+  "groundOffsetMetres": 0,
+  "groundHeight": -0.82,
+  "groundSamplePoints": [
+    [
+      -16.4,
+      -11
+    ],
+    [
+      -16.6,
+      -2
+    ],
+    [
+      -16.5,
+      8
+    ],
+    [
+      -11.4,
+      20.2
+    ],
+    [
+      -5.9,
+      20.3
+    ],
+    [
+      0.5,
+      19
+    ],
+    [
+      21.7,
+      1
+    ],
+    [
+      -3.2,
+      -16.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0395100000011903"
+  ],
+  "description": "Driebeukige basiliek met dakruiter en voorportaal aan de Kerkstraat, een lager koor aan de kerkhofzijde en aangrenzende voormalige pastorie.",
+  "realWorld": {
+    "schipnokM": 17.39,
+    "koornokM": 10.77,
+    "spitspuntM": 24.68,
+    "ahnMaaiveldNAP": -0.82
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0395100000011903",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenschagen.nl/route/fietsroute-harenkarspel-2025/",
+    "https://www.bisdomhaarlem-amsterdam.nl/pdf/sk201802.pdf#page=15",
+    "https://storymaps.arcgis.com/stories/7e9c221af9a3490188fef0d3b24d7417",
+    "https://arsacal.nl/?id=2943&p=contentitem"
+  ],
+  "printFiles": [
+    "rk-kerk-st-wulfram-waarland-1-1000.stl"
+  ]
+}
