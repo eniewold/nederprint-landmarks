@@ -1,0 +1,72 @@
+{
+  "name": "Nicolaaskerk (Heino)",
+  "file": "nicolaaskerk-heino.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    212565,
+    494542
+  ],
+  "xAxis": [
+    0.9958049275746618,
+    0.09150161866340238
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -16.5,
+      0
+    ],
+    [
+      -11,
+      -9.7
+    ],
+    [
+      -5,
+      -10.3
+    ],
+    [
+      9,
+      -10.3
+    ],
+    [
+      16.4,
+      -5
+    ],
+    [
+      16.4,
+      5
+    ],
+    [
+      9,
+      10.3
+    ],
+    [
+      -5,
+      10.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0177100000205055"
+  ],
+  "description": "Waterstaatszaalkerk met steunberen, twee portalen en een oudere vierkante westtoren met tentkap.",
+  "realWorld": {
+    "kapnokM": 16.46,
+    "torenspitsM": 25.57,
+    "ahnMaaiveldNAP": 4.04
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0177100000205055",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://viewer.pointclouds.nl/",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/513199",
+    "https://www.protestantsegemeenteheino.nl/de_nicolaaskerk_in_heino/",
+    "https://www.dorpsarchiefheino.nl/lemma/nicolaaskerk-63127",
+    "https://reliwiki.nl/index.php/Heino,_Dorpsstraat_2_-_Nicolaaskerk"
+  ],
+  "printFiles": [
+    "nicolaaskerk-heino-1-1000.stl"
+  ]
+}
