@@ -9,64 +9,104 @@
     437704.44
   ],
   "xAxis": [
-    1,
-    0
+    0.7930344848157802,
+    0.6091767443796341
   ],
   "groundOffsetMetres": 0,
   "groundSamplePoints": [
     [
-      75,
-      -60
-    ],
-    [
-      60,
-      -30
+      12,
+      -80
     ],
     [
       20,
-      0
+      12
+    ],
+    [
+      -20,
+      70
+    ],
+    [
+      0,
+      116
+    ],
+    [
+      -20,
+      -127
+    ],
+    [
+      45,
+      -30
+    ],
+    [
+      66.5,
+      5
+    ],
+    [
+      20,
+      -100
+    ],
+    [
+      -120,
+      16
+    ],
+    [
+      66.5,
+      110
+    ],
+    [
+      20,
+      122
     ]
   ],
+  "groundHeight": 43.63,
   "replacesBuildings": [
     "NL.IMBAG.Pand.0599100000763317",
     "NL.IMBAG.Pand.0599100000763318",
     "NL.IMBAG.Pand.0599100000763319",
-    "NL.IMBAG.Pand.0599100000763320"
+    "NL.IMBAG.Pand.0599100000763320",
+    "NL.IMBAG.Pand.0599100000763321",
+    "NL.IMBAG.Pand.0599100000763322"
   ],
-  "description": "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (89323,24, 437704,44), tussen de fabriek en het expeditiegebouw, op het maaiveld (NAP 0 m), +X naar het oosten en +Y naar het noorden. Eén node building:fabriek: de fabriek met de tabaksfabriek (NAP +31 m), de koffie- en theefabriek en de lage hallen, het expeditiegebouw, het gebogen kantoorgebouw en het ketelhuis als 18 blokken met een vaste dakhoogte (uit het AHN-DSM) op hun BAG-contouren, met de verdiepingen als groeven van 0,35 m in de lange gevels van de fabriek; de theekoepel op de tabaksfabriek (cilinder van 5,6 m straal tot +36,5 m met een dakrand onder 45 graden tot +37,2 m en de trapopbouw tot +40 m) en de drie loopbruggen naar het expeditiegebouw als kokers met een kiel van 50 graden. Onderkant op NAP -0,5 m; alleen de bovenkant van de groeven is vlak, de bruggen hangen tussen de gebouwen. Vervangt de PDOK-reconstructie van de vier BAG-panden. Nodenaam klasse:label bepaalt de materiaalklasse.",
-  "printFiles": [
-    "van-nellefabriek-1-1000.stl",
-    "van-nellefabriek-grondplaat-1-1000.stl"
-  ],
+  "description": "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (89323,24, 437704,44), tussen de fabriek en het expeditiegebouw, op het maaiveld (NAP 0 m). +X wijst 37,53 graden noord van oost, dwars op de fabrieksstrook naar de Schie, +Y langs de strook naar het noordwesten. Eén node building:fabriek: de strook met de tabaksfabriek (NAP +31,09 m), de koffiefabriek (+23,75 m, met het diagonale sheddak tot +25,30 m en het terras op +19,92 m) en de theefabriek (+12,75 m), de trappenhuizen met liftopbouwen, de theekoepel (+37,20 m), de hallen met het zaagtanddak, het expeditiegebouw met drie transportbruggen, het gebogen kantoor met de loopbrug en het ketelhuis met tongewelven, tank en achtkante schoorsteen (+45,2 m), en de twee loodsen langs de Schie (de lange met twaalf schaaldaken tot +6,5 m). De glasgevels zijn banden van 0,3 m diep per bouwlaag. Onderkant op NAP -0,5 m; de bruggen en de luifel van het expeditiegebouw hangen vrij. Vervangt de PDOK-reconstructie van de zes BAG-panden. Nodenaam klasse:label bepaalt de materiaalklasse.",
   "realWorld": {
-    "lengthM": 266.68,
-    "widthM": 240,
-    "highestPointNapM": 40,
-    "blockCount": 20,
-    "rotationDeg": 37.5,
-    "tobaccoFactoryRoofNapM": 31,
+    "lengthM": 277.13,
+    "widthM": 337.59,
+    "highestPointNapM": 45.2,
+    "rotationDeg": 37.53,
+    "roofsNapM": {
+      "tobacco": 31.09,
+      "coffee": 23.75,
+      "terrace": 19.92,
+      "tea": 12.75
+    },
+    "floorHeightM": 3.69,
+    "groundFloorNapM": 5.3,
+    "coffeeShedPitchM": 4.04,
+    "coffeeShedRidgeNapM": 25.3,
     "teaRoomTopNapM": 37.2,
-    "teaRoomRadiusM": 5.6,
+    "teaRoomRoofRadiusM": 5.2,
+    "chimneyTopNapM": 45.2,
     "bridges": [
       {
         "name": "koffiefabriek noord",
         "topNapM": [
-          10.5,
-          10.5
+          7.2,
+          10.93
         ]
       },
       {
         "name": "koffiefabriek zuid",
         "topNapM": [
-          10.5,
-          10.5
+          7.2,
+          10.93
         ]
       },
       {
         "name": "tabaksfabriek",
         "topNapM": [
-          22,
-          14
+          22.83,
+          12.02
         ]
       }
     ],
@@ -75,8 +115,13 @@
   },
   "sources": [
     "https://nl.wikipedia.org/wiki/Van_Nellefabriek",
-    "PDOK BAG panden 0599100000763318 (fabriek en hallen), 0599100000763320 (expeditiegebouw), 0599100000763317 (kantoor), 0599100000763319 (ketelhuis), EPSG:28992",
-    "PDOK AHN DSM/DTM 0,5 m via WCS: de dakhoogtes en blokgrenzen, de theekoepel, de loopbruggen en het maaiveld",
+    "https://commons.wikimedia.org/wiki/Category:Van_Nelle_Factory,_Rotterdam",
+    "PDOK BAG panden 0599100000763318 (fabriek en hallen), 0599100000763320 (expeditiegebouw), 0599100000763317 (kantoor), 0599100000763319 (ketelhuis), 0599100000763322 en 0599100000763321 (loodsen langs de Schie), EPSG:28992",
+    "PDOK AHN DSM/DTM 0,5 m via WCS: dakranden en dakhoogtes, sheddaken, theekoepel, bruggen, schoorsteen en maaiveld",
     "PDOK luchtfoto (Actueel_orthoHR)"
+  ],
+  "printFiles": [
+    "van-nellefabriek-1-1000.stl",
+    "van-nellefabriek-grondplaat-1-1000.stl"
   ]
 }
