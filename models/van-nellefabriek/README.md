@@ -49,9 +49,13 @@ Opbouw (hoogtes in NAP):
   rondom en de luifel boven het laadperron (bovenkant +4,07 m).
 - **Transportbruggen** als kokers van 2,8 m hoog: twee van de koffiefabriek
   omhoog naar het expeditiegebouw (bovenkant +7,2 naar +10,93 m, 1,6 m breed)
-  en de lange brug van de tabaksfabriek omlaag (+22,83 naar +12,02 m, 1,8 m
-  breed), die op 0,25 m langs het trappenhuis scheert. De loopbrug van het
-  kantoor naar de kop van de fabriek ligt op +7,1 m.
+  en twee lange recht boven elkaar van de tabaksfabriek omlaag (1,8 m breed),
+  die op 0,25 m langs het trappenhuis scheren. De bovenste loopt van de zesde
+  bouwlaag naar de bovenste laag van het expeditiegebouw (bovenkant +22,83
+  naar +12,02 m, uit het AHN-DSM). De onderste is in het DSM onzichtbaar omdat
+  ze eronder ligt; ze vertrekt drie lagen lager en komt één laag lager aan
+  (vloer +8,99 naar +5,30 m, afgelezen van een foto van de RCE). De loopbrug
+  van het kantoor naar de kop van de fabriek ligt op +7,1 m.
 - **Kantoor**: de rechte vleugel (+18,08 m) met het trappenhuis (+20,53 m), de
   gebogen vleugel (+13,21 m) op de BAG-boog met glasbanden per recht stuk, de
   laagbouw ertussen (+8,63 m) en de portiersloge aan het eind (+5,31 m).
@@ -82,7 +86,8 @@ zonder printbare delen die ongedragen blijven. De dunste delen zijn de
 bruggen (1,6 m breed), de schoorsteen (2,0 m onder de kraag) en de stomp van
 de rookpijpen (1,2 m).
 
-Geschat: de hoogte van de brugkokers, de tapsheid en de kraag van de
+Geschat: de hoogte van de brugkokers, de peilen van de onderste lange brug
+(van een foto), de tapsheid en de kraag van de
 schoorsteen (van een foto), de straal van de trommel van de theekoepel, de dikte van de
 luifel en de vloerpeilen van het kantoor. Weggelaten: de dakletters VAN NELLE
 (staven dunner dan 0,9 m), het hekwerk op de schoorsteen, de vakwerken en het glas van de bruggen, de

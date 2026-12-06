@@ -229,11 +229,17 @@ const BRIDGES = {
   // Twee bruggen van de koffiefabriek omhoog naar het expeditiegebouw.
   "koffiefabriek noord": [[7.0, 24.35, 7.2], [14, 24.35, 8.9], [30, 24.35, 10.93], [35.5, 24.35, 10.93]],
   "koffiefabriek zuid": [[7.0, 3.05, 7.2], [14, 3.05, 8.9], [30, 3.05, 10.93], [35.5, 3.05, 10.93]],
-  // De lange brug van de zesde laag van de tabaksfabriek omlaag naar het expeditiegebouw.
-  tabaksfabriek: [[7.0, -55.53, 22.83], [35.5, -10.5, 12.02]],
+  // Twee lange bruggen recht boven elkaar van de tabaksfabriek omlaag naar het
+  // expeditiegebouw. De bovenste (in het AHN-DSM te zien) loopt van de zesde
+  // bouwlaag naar de bovenste laag van het expeditiegebouw. De onderste ligt
+  // voor het DSM onder de bovenste verborgen: volgens de foto (RCE 20535959)
+  // vertrekt ze drie lagen lager, met haar vloer op het peil van +8,99 m, en
+  // komt ze één laag onder de bovenste aan, op +5,30 m.
+  "tabaksfabriek boven": [[7.0, -55.53, 22.83], [35.5, -10.5, 12.02]],
+  "tabaksfabriek onder": [[7.0, -55.53, 11.83], [35.5, -10.5, 8.04]],
 };
-// De lange brug scheert op 0,25 m langs de hoek van het trappenhuis.
-const bridges = Object.entries(BRIDGES).map(([name, pts]) => tube(pts, name === "tabaksfabriek" ? 1.8 : 1.6));
+// De lange bruggen scheren op 0,25 m langs de hoek van het trappenhuis.
+const bridges = Object.entries(BRIDGES).map(([name, pts]) => tube(pts, name.startsWith("tabaksfabriek") ? 1.8 : 1.6));
 // Loopbrug van het kantoor naar de kop van de fabriek.
 const officeBridge = tube([[7.8, -116.0, 7.1], [7.8, -134.0, 7.1]], 1.6);
 
@@ -367,7 +373,7 @@ await writeLandmark({
     groundHeight: 43.63,
     replacesBuildings: ["0599100000763317", "0599100000763318", "0599100000763319", "0599100000763320", "0599100000763321", "0599100000763322"].map((id) => `NL.IMBAG.Pand.${id}`),
     description:
-      "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (89323,24, 437704,44), tussen de fabriek en het expeditiegebouw, op het maaiveld (NAP 0 m). +X wijst 37,53 graden noord van oost, dwars op de fabrieksstrook naar de Schie, +Y langs de strook naar het noordwesten. Eén node building:fabriek: de strook met de tabaksfabriek (NAP +31,09 m), de koffiefabriek (+23,75 m, met het diagonale sheddak tot +25,30 m en het terras op +19,92 m) en de theefabriek (+12,75 m), de trappenhuizen met liftopbouwen, de theekoepel (+37,20 m), de hallen met het zaagtanddak, het expeditiegebouw met drie transportbruggen, het gebogen kantoor met de loopbrug en het ketelhuis met tongewelven, tank en achtkante schoorsteen (+45,2 m), en de twee loodsen langs de Schie (de lange met twaalf schaaldaken tot +6,5 m). De glasgevels zijn banden van 0,3 m diep per bouwlaag. Onderkant op NAP -0,5 m; de bruggen en de luifel van het expeditiegebouw hangen vrij. Vervangt de PDOK-reconstructie van de zes BAG-panden. Nodenaam klasse:label bepaalt de materiaalklasse.",
+      "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (89323,24, 437704,44), tussen de fabriek en het expeditiegebouw, op het maaiveld (NAP 0 m). +X wijst 37,53 graden noord van oost, dwars op de fabrieksstrook naar de Schie, +Y langs de strook naar het noordwesten. Eén node building:fabriek: de strook met de tabaksfabriek (NAP +31,09 m), de koffiefabriek (+23,75 m, met het diagonale sheddak tot +25,30 m en het terras op +19,92 m) en de theefabriek (+12,75 m), de trappenhuizen met liftopbouwen, de theekoepel (+37,20 m), de hallen met het zaagtanddak, het expeditiegebouw met vier transportbruggen (twee lange boven elkaar vanaf de tabaksfabriek), het gebogen kantoor met de loopbrug en het ketelhuis met tongewelven, tank en achtkante schoorsteen (+45,2 m), en de twee loodsen langs de Schie (de lange met twaalf schaaldaken tot +6,5 m). De glasgevels zijn banden van 0,3 m diep per bouwlaag. Onderkant op NAP -0,5 m; de bruggen en de luifel van het expeditiegebouw hangen vrij. Vervangt de PDOK-reconstructie van de zes BAG-panden. Nodenaam klasse:label bepaalt de materiaalklasse.",
     realWorld: {
       lengthM: +(box3.max[0] - box3.min[0]).toFixed(2),
       widthM: +(box3.max[1] - box3.min[1]).toFixed(2),
