@@ -226,9 +226,13 @@ const tube = (pts, width, height = 2.8) =>
     ]));
   }));
 const BRIDGES = {
-  // Twee bruggen van de koffiefabriek omhoog naar het expeditiegebouw.
-  "koffiefabriek noord": [[7.0, 24.35, 7.2], [14, 24.35, 8.9], [30, 24.35, 10.93], [35.5, 24.35, 10.93]],
-  "koffiefabriek zuid": [[7.0, 3.05, 7.2], [14, 3.05, 8.9], [30, 3.05, 10.93], [35.5, 3.05, 10.93]],
+  // Twee bruggen van de koffiefabriek naar het expeditiegebouw, met aan beide
+  // einden een steil stuk (AHN-DSM per 0,5 m langs de brug, beide bruggen
+  // gelijk): bij de fabriek onder 35 graden omhoog tot de knik op 3,3 m van de
+  // gevel, dan flauw oplopend, en vanaf de knik op 4,3 m voor het
+  // expeditiegebouw onder 22 graden weer omlaag.
+  "koffiefabriek noord": [[7.0, 24.35, 6.0], [10.6, 24.35, 8.5], [30.75, 24.35, 11.1], [35.5, 24.35, 9.2]],
+  "koffiefabriek zuid": [[7.0, 3.05, 6.0], [10.6, 3.05, 8.5], [30.75, 3.05, 11.1], [35.5, 3.05, 9.2]],
   // Twee lange bruggen recht boven elkaar van de tabaksfabriek omlaag naar het
   // expeditiegebouw. De bovenste (in het AHN-DSM te zien) loopt van de zesde
   // bouwlaag naar de bovenste laag van het expeditiegebouw. De onderste ligt
@@ -387,7 +391,7 @@ await writeLandmark({
       teaRoomTopNapM: TEA.top,
       teaRoomRoofRadiusM: TEA.roof,
       chimneyTopNapM: CHIMNEY.top,
-      bridges: Object.entries(BRIDGES).map(([name, pts]) => ({ name, topNapM: [pts[0][2], pts[pts.length - 1][2]] })),
+      bridges: Object.entries(BRIDGES).map(([name, pts]) => ({ name, topNapM: pts.map((p) => p[2]) })),
       groundNapM: GROUND_NAP,
       baseNapM: -0.5,
     },

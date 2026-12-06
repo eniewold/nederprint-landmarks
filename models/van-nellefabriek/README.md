@@ -48,8 +48,11 @@ Opbouw (hoogtes in NAP):
 - **Expeditiegebouw** (+12,70 m) met twee dakopbouwen (+15,32 m), glasbanden
   rondom en de luifel boven het laadperron (bovenkant +4,07 m).
 - **Transportbruggen** als kokers van 2,8 m hoog: twee van de koffiefabriek
-  omhoog naar het expeditiegebouw (bovenkant +7,2 naar +10,93 m, 1,6 m breed)
-  en twee lange recht boven elkaar van de tabaksfabriek omlaag (1,8 m breed),
+  naar het expeditiegebouw (1,6 m breed), met aan beide einden een steil stuk:
+  de bovenkant loopt van +6,1 m aan de fabrieksgevel onder 35 graden naar de
+  knik op +8,5 m, dan flauw op naar +11,1 m en vanaf de tweede knik onder 22
+  graden omlaag naar +9,4 m aan het expeditiegebouw (AHN-DSM per 0,5 m, beide
+  bruggen gelijk); en twee lange recht boven elkaar van de tabaksfabriek omlaag (1,8 m breed),
   die op 0,25 m langs het trappenhuis scheren. De bovenste loopt van de zesde
   bouwlaag naar de bovenste laag van het expeditiegebouw (bovenkant +22,83
   naar +12,02 m, uit het AHN-DSM). De onderste is in het DSM onzichtbaar omdat
