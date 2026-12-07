@@ -1,0 +1,97 @@
+{
+  "name": "RVU-gebouw",
+  "file": "rvu-gebouw-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140064.59,
+    471823.51
+  ],
+  "xAxis": [
+    0.28016,
+    0.95995
+  ],
+  "groundOffsetMetres": 0.1,
+  "groundSamplePoints": [
+    [
+      21.95,
+      4
+    ],
+    [
+      21.95,
+      -4
+    ],
+    [
+      29.95,
+      4
+    ],
+    [
+      29.95,
+      -4
+    ],
+    [
+      36.95,
+      0
+    ]
+  ],
+  "groundHeight": 57.55,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001617926"
+  ],
+  "description": "Oorsprong midden in de voetafdruk, z = 0 op het lavaveld onder het zwevende kopeind (NAP +14,40 m), +X op 73,73 graden in RD langs de as naar het noordnoordoosten (het kopeind), +Y naar het westnoordwesten; cortenstalen doos van 80,1 x 15,8 m met één hellend grasdak van NAP +20,13 m aan het zuideinde (gelijk met de heuvelkruin) tot +22,37 m aan het kopeind; tot 49,5 m (west) en 52,5 m (oost) staat de doos in de helling, daarna zweeft ze met de onderkant op +16,6 m op negen kolommen boven het lavaveld, met een glazen kopgevel; op de as een betonnen pad over het dak en vanaf 34,2 m een sleuf van 2 m met de trap naar het bordes (+17,1 m) en verder naar onder het gebouw. Drie nodes: building (de doos), vegetation (het gras, de bovenste 0,5 m van het dak binnen een cortenrand) en road (het pad, met de attributen van het aansluitende BGT-voetpad). Voetafdruk uit de BAG, as, dakvlak, sleuf en trap uit het AHN, pad en lichtkoepels uit de luchtfoto; onderkant, kolommen en vensters geschat.",
+  "printFiles": [
+    "rvu-gebouw-hilversum-1-1000.stl"
+  ],
+  "realWorld": {
+    "groundNapM": 14.4,
+    "roofNapM": [
+      20.133,
+      22.37
+    ],
+    "roofSlopeDegrees": 1.6,
+    "footprintM": [
+      80.1,
+      15.8
+    ],
+    "axisDegrees": 73.73,
+    "floorNapM": 17.1,
+    "soffitNapM": 16.6,
+    "hoverFromM": [
+      49.5,
+      52.5
+    ],
+    "heightAboveLavaFieldM": 7.97,
+    "stairSlotM": {
+      "width": 2,
+      "from": 34.2,
+      "to": 54.7,
+      "landing": [
+        44.6,
+        48.1
+      ]
+    },
+    "columns": 9,
+    "roofDomes": 10,
+    "grassAreaM2": 1027,
+    "estimates": [
+      "onderkant van het zwevende deel op NAP +16,6 m (vloer +17,1 op het bordes min 0,5 m); het AHN ziet de onderkant niet",
+      "begin van het zwevende deel op 49,5 m (west) tot 52,5 m (oost), waar het PDOK-terrein onder de onderkant zakt",
+      "kolommen: negen stuks van 1,2 m in plaats van circa 0,25 m, voorste rij naar een foto, de rest als paren om de 6,5 m",
+      "vensters: zestien nissen van 1,4 x 1,9 m per lange gevel om de 4,2 m en één hoog venster bij het kopeind, naar foto's en niet per venster gemeten",
+      "glazen kopgevel als nissen van 0,4 m diep binnen een cortenrand van 0,5 m: zes velden en drie stroken in plaats van de werkelijke fijnere verdeling",
+      "traptreden van circa 2,1 x 0,8 m in plaats van de werkelijke treden; de laatste treden als blok tot de voet",
+      "lichtkoepels 1,3 en 0,9 m in plaats van 1,1 en 0,8 m, 0,4 en 0,3 m hoog; de rij van vier kleine 0,25 m verder van het pad dan gemeten",
+      "daklicht bij het kopeind: opstand 0,8 m (AHN 0,5 tot 1,0), glas 0,3 m verdiept",
+      "gras- en padlaag 0,5 m dik, cortenrand 0,5 m"
+    ]
+  },
+  "sources": [
+    "PDOK BAG pand 0402100001617926 (1997), BGT (pand G0402.6101dec606f945afb4ffb21e299a141f, voetpad G0402.ccb242c5b9c14aed8013568729caf5cd), Actueel_orthoHR en het PDOK-terrein; 2026-12-06",
+    "AHN DSM en DTM 0,5 m via de PDOK-WCS (service.pdok.nl/rws/ahn/wcs/v1_0, dsm_05m en dtm_05m)",
+    "https://www.wikidata.org/wiki/Q125679019",
+    "https://www.architectuur.org/bouwwerk/362/RVU_gebouw.html (MVRDV 1994-1997, cortenstaal, 76,15 x 15,8 m, pad door het gebouw, lavatuin eronder)",
+    "https://www.archiweb.cz/en/b/sidlo-ntr-drive-rvu (beschrijving: één bouwlaag, zwevend boven het lavaveld, entree halverwege de trap)",
+    "https://stephenvaradyarchitraveller.com/2016/06/10/hilversum-rvu-tv-offices-netherlands/ (foto's, alleen als visuele referentie voor kolommen, onderkant, kopgevel en vensters)"
+  ]
+}
