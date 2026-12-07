@@ -1,0 +1,112 @@
+{
+  "name": "RTL-gebouw",
+  "file": "rtl-gebouw-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140216.56,
+    472551.9
+  ],
+  "xAxis": [
+    0.96419,
+    0.26522
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -59,
+      -20
+    ],
+    [
+      -59,
+      0
+    ],
+    [
+      -59,
+      10
+    ],
+    [
+      -59,
+      20
+    ]
+  ],
+  "groundHeight": 48,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001617965"
+  ],
+  "description": "Hoofdkantoor van RTL Nederland (sinds 1 juli 2025 een dochter van DPG Media) op het Media Park, Barend en Van Dorpweg 2, bouwjaar 2000. Oorsprong in het hart van de vierkante middenopbouw op het maaiveld aan de westkant (NAP +4,9 m; aan de oost-, noord- en zuidkant ligt het maaiveld op +8,3), +X op 15,38 graden in RD naar de Mies Bouwmanboulevard, +Y naar het noorden. Westvleugel van zeven lagen (+30,03) om een verdiept hof, met lage hoekstukken (+15,65) en een rand op +19,24; twee dwarsvleugels van drie lagen (+19,35) met een lichtstraat boven de entreetravee in de noord- en de zuidgevel; daartussen de middenopbouw (+23,34), een muur tussen de hoven (+11,6) en twee open hoven met elk een paviljoen van een laag (+11,6): een band op 19,3 graden met een cirkelboog van 20 m straal en een schuine pui van 70 graden; de oostvleugel van vijf lagen (+27,44) met glazen dakstroken (+27,17), een arcade met drie kolommen aan de boulevard, een uitbouw aan de noordkop en aan de zuidkant een brug over de Barend en Van Dorpweg tot op Studio 22; drie schotelantennes en de installaties op de daken. Voetafdruk uit BAG en BGT, alle dakhoogtes, dakranden en de paviljoens uit het AHN (gecontroleerd met de 3D BAG); de onderkant van de brug (+15,65), van de arcade (+11,6) en van de uitbouw (+22,3) zijn geschat.",
+  "realWorld": {
+    "groundNapM": 4.9,
+    "upperGroundNapM": 8.3,
+    "baseNapM": 4,
+    "axisDegrees": 15.38,
+    "westWingNapM": 30.03,
+    "westWingCornerBlocksNapM": 15.65,
+    "courtRimNapM": 19.24,
+    "westCourtFloorNapM": 4.94,
+    "crossWingsNapM": 19.35,
+    "rooflightNapM": 18.2,
+    "courtWallNapM": 11.6,
+    "centreBlockNapM": 23.34,
+    "centreBlockSizeM": [
+      15,
+      15.12
+    ],
+    "pavilionRoofNapM": 11.6,
+    "pavilionCourtFloorNapM": 8.34,
+    "pavilionAxisDegrees": 19.6,
+    "pavilionArcRadiusM": [
+      20.12,
+      19.75
+    ],
+    "pavilionFrontDegrees": 70.6,
+    "eastWingNapM": 27.44,
+    "eastWingGlassRoofNapM": 27.17,
+    "bridgeUndersideNapM": 15.65,
+    "bridgeSpanM": 14.47,
+    "arcadeUndersideNapM": 11.6,
+    "arcadeDepthM": 3.71,
+    "northBoxNapM": [
+      22.3,
+      26.29
+    ],
+    "roofPlantNapM": [
+      31.6,
+      28.4,
+      28.95,
+      28.9,
+      28.9,
+      28.8,
+      28.4
+    ],
+    "dishes": 3,
+    "dishDiameterM": 3.7,
+    "highestPointNapM": 31.6,
+    "sizeM": [
+      100.72,
+      75.92
+    ],
+    "estimates": [
+      "onderkant van de brug over de Barend en Van Dorpweg +15,65 (twee bouwlagen boven de weg): de brug zelf volgt uit de BGT (rijbaan onder het BAG-pand) en het AHN, van de hoogte van de doorgang is geen open bron gevonden",
+      "arcade aan de boulevard: gevellijn, kolommen en entree uit de BGT, onderkant +11,6 (een bouwlaag) geschat; kolommen 1,5 m (BGT 0,9 tot 1,1 m)",
+      "uitbouw aan de noordkop: plaats en bovenkant (+26,29) uit het AHN, buiten de BAG- en de BGT-contour; als uitkragende doos met de onderkant op +22,3",
+      "schuine pui van de paviljoens: in het AHN 1,15 m uitloop over 3,26 m hoogte (70 graden); het dak is in het AHN 0,1 m gebold en hier vlak",
+      "entreetravee in de noord- en de zuidgevel als blinde nis van 0,4 m; het glas zelf is niet te meten",
+      "leidingstraat langs de noordrand van het westelijke hof (AHN 5 tot 19 door elkaar) als dichte rand op +19,24",
+      "schotels 3,7 m doorsnee uit de luchtfoto, de bovenrand in het AHN gecontroleerd (zuidvleugel +24,4); voet en schijf als een massieve vorm",
+      "westgevel op de AHN-dakrand u = -57,5; de BAG- en de BGT-lijn liggen 2,8 m verder naar binnen"
+    ]
+  },
+  "sources": [
+    "PDOK BAG pand 0402100001617965 (bouwjaar 2000; verblijfsobject 0402010001624176, Barend en Van Dorpweg 2, 13.346 m2 kantoor, en 0402010001624157, Jos Brinklaan 3, 36 m2), BGT pand, wegdeel en onbegroeid terreindeel; 2026-12-07",
+    "PDOK luchtfoto's 2016 tot en met 2025 (service.pdok.nl/hwh/luchtfotorgb/wms/v1_0, lagen <jaar>_ortho25, <jaar>_orthoHR en Actueel_orthoHR): paviljoens, glazen dakstroken, lichtstraten, schotels en dakinstallaties",
+    "AHN DSM en DTM 0,5 m via de PDOK WCS (service.pdok.nl/rws/ahn/wcs/v1_0), uitgelezen in het gebouwstelsel: dakniveaus, dakranden, paviljoens, hofvloeren en maaiveld",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0402100001617965 (3D BAG, LoD2.2 op AHN5 2023, TU Delft/3D geoinformatie, CC BY 4.0): dakniveaus ter controle",
+    "OpenStreetMap (ODbL): node 2877924229 'RTL Nederland' (office=broadcaster, Barend en Van Dorpweg 2), alleen voor de naam van de gebruiker",
+    "https://nl.wikipedia.org/wiki/RTL_(Nederland) en https://nl.wikipedia.org/wiki/Media_Park (CC BY-SA): RTL Nederland is sinds 1 juli 2025 een dochter van DPG Media en zit sinds 2003 in dit deel van het Media Park, in het voormalige pand van John de Mol Produkties; geraadpleegd 2026-12-07"
+  ],
+  "printFiles": [
+    "rtl-gebouw-hilversum-1-1000.stl"
+  ]
+}
