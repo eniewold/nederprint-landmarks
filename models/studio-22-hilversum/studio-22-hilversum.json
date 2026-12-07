@@ -1,0 +1,117 @@
+{
+  "name": "Studio 22",
+  "file": "studio-22-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140220,
+    472472
+  ],
+  "xAxis": [
+    0.96402,
+    0.26584
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -22,
+      44.5
+    ],
+    [
+      -8,
+      44.5
+    ],
+    [
+      6,
+      44.5
+    ]
+  ],
+  "groundHeight": 47.9,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001617966"
+  ],
+  "description": "Studio 22 op het Media Park in Hilversum (1990), de grootste televisiestudio van het park. GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (140220, 472472), in de studiohal, op het expeditiehof aan de noord- en westkant (NAP +4,8 m). +X wijst 15,417 graden noord van oost naar de Willem Ruisweg, +Y naar het RTL-gebouw. Node building:studio-22: de studiohal (57,25 x 52,8 m) met een flauw zadeldak (nok +23,18 m op y = 2,0, dakranden +22,64 m) en de borstwering aan de noordrand (+23,46 m); de techniekstrook aan het expeditiehof (+15,45 m) met vier luchtbehandelingskasten (+16,8 tot +17,75 m); de zuidstrook in de verdiepte hof met de aanbouw (+13,62 m), het blok tegen het Studiocentrum (+13,8 m), het entreeblok (+8,37 m), twee kleine blokken, de oplopende luifel van de overdekte gang (+6,5 tot +7,2 m) en twee open patio's; de lage oostbouw (+12,6 m) en het zuidoostblok (+13,25 m) met twee lange luchtkanalen, het stijgstuk langs de hal en de kast op het dak; de luifel boven de doorgang naar de hal (+12,8 m, eronder open); het kantoorblok aan de Willem Ruisweg (+18,92 m) met de oostkop (+15,45 m), de strook naar het noorden (+19,0 m) met het verhoogde middendeel (+21,95 m) en de luifel boven de entree (+11,45 m, eronder open). Node building:trappentoren: de trappentoren op de noordoosthoek (+27,1 m, opbouw +28,3 m) met het blok (+19,0 m), de verbinding (+26,3 m) en de glazen gevelstrook langs de RTL-schijf (+27,17 m). Node building:gevelstrook-oost: de glazen gevelstrook aan de oostkant van de schijf (+27,17 m) en het lage deel ernaast (+15,5 m). De kop van de RTL-schijf zelf (x 42,43 tot 57,46, y 26,79 tot 41,36) ligt ook in de contour van het RTL-pand en hoort bij dat model; met --rtl-kop mee bouwt de generator hem hier. Onderkant op NAP +4,3 m; aan de oost- en zuidkant ligt het maaiveld op +8,2 tot +8,3 m. Vervangt de PDOK-reconstructie van het BAG-pand. Nodenaam klasse:label bepaalt de materiaalklasse.",
+  "realWorld": {
+    "lengthM": 114.01,
+    "widthM": 77.99,
+    "highestPointNapM": 28.3,
+    "rotationDeg": 15.417,
+    "groundNapM": 4.8,
+    "eastGroundNapM": 8.25,
+    "baseNapM": 4.3,
+    "hall": {
+      "lengthM": 57.25,
+      "depthM": 52.8,
+      "ridgeNapM": 23.18,
+      "ridgeY": 2,
+      "slopeMPerM": 0.0208,
+      "parapetNorthNapM": 23.46
+    },
+    "northStripRoofNapM": 15.45,
+    "northPlantTopsNapM": [
+      16.9,
+      17.75,
+      17,
+      17,
+      16.8,
+      16.95,
+      17.75,
+      17.5
+    ],
+    "southStripNapM": {
+      "annex": 13.62,
+      "east": 13.8,
+      "entrance": 8.37,
+      "canopyAtX": [
+        -10,
+        6.5
+      ],
+      "canopySlopeMPerM": -0.0175
+    },
+    "lowEastRoofNapM": 12.6,
+    "southEastBlockRoofNapM": 13.25,
+    "passageCanopy": {
+      "topNapM": 12.8,
+      "thicknessM": 0.9
+    },
+    "office": {
+      "blockNapM": 18.92,
+      "eastEndNapM": 15.45,
+      "stripNapM": 19,
+      "raisedNapM": 21.95,
+      "entranceCanopyTopNapM": 11.45
+    },
+    "northEast": {
+      "towerNapM": 27.1,
+      "towerTopNapM": 28.3,
+      "blockNapM": 19,
+      "linkNapM": 26.3,
+      "screenWestNapM": 27.17,
+      "screenEastNapM": 27.17,
+      "eastLowNapM": 15.5
+    },
+    "rtlHead": {
+      "x": [
+        42.43,
+        57.46
+      ],
+      "y": [
+        26.79,
+        41.36
+      ],
+      "roofNapM": 27.44,
+      "inModel": false
+    }
+  },
+  "sources": [
+    "PDOK BAG pand 0402100001617966 (bouwjaar 1990), EPSG:28992: contour en richting van de gevels; pand 0402100001617965 (RTL) voor de overlap",
+    "PDOK AHN DSM/DTM 0,5 m via WCS: dakranden, dakhoogtes, het zadeldak van de hal, kasten, kanalen en maaiveld",
+    "3D BAG (LoD2.2) van het pand: ter controle, en de hoogte van de luifel boven de entree",
+    "PDOK BGT: gebouwinstallatie (luifel) boven de doorgang en boven de entree aan de Willem Ruisweg",
+    "PDOK luchtfoto (Actueel_orthoHR en de jaargangen 2018 tot en met 2025): kasten, kanalen, luifels"
+  ],
+  "printFiles": [
+    "studio-22-hilversum-1-1000.stl"
+  ]
+}
