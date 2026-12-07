@@ -1,0 +1,75 @@
+{
+  "name": "NOS-gebouw",
+  "file": "nos-gebouw-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140080,
+    472415
+  ],
+  "xAxis": [
+    0.96402,
+    0.26584
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -48.5,
+      6
+    ],
+    [
+      -34,
+      -22
+    ],
+    [
+      -6,
+      -53
+    ],
+    [
+      30,
+      -4
+    ],
+    [
+      40.5,
+      -37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001618024"
+  ],
+  "description": "NOS-gebouw op het Media Park (Journaalplein 1), in 1980 gebouwd als Videocentrum. GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (140080, 472415), midden in het hoofdblok, op het maaiveld aan de west-, zuid- en oostkant (NAP +4,4 m). +X wijst 15,417 graden noord van oost langs de zuidgevel, +Y naar het Journaalplein. Eén node building:nos-gebouw: het hoofdblok van vijf bouwlagen (dakrand +24,65 m) met de techniekverdieping (+27,94 m), de dakblokken (+28,94 tot +29,16 m), luchtbehandelingskasten en koelers; de westvleugel van vier bouwlagen (+20,86 m); de lage strook met de entree en de luifel aan het plein (+12,73 m) en het pleindek ervoor (+8,25 m); het oostblok (+16,93 m), de strook langs de straat (+20,85 m) en de plint (+8,41 m); de glazen verbinding naar het NPO-gebouw tot de pandgrens (+15,65 naar +14,8 m); twaalf schotelantennes van 2,7 tot 4,8 m op de terrassen aan de west- en zuidkant (+24,69 m). Vensterbanden liggen 0,6 m terug tussen de borstweringsbanden; aan de zuidgevels ligt de bovenste bouwlaag 0,7 tot 0,8 m terug. Onderkant 1 m onder het maaiveld. Vervangt de PDOK-reconstructie van het BAG-pand. Nodenaam klasse:label bepaalt de materiaalklasse.",
+  "realWorld": {
+    "lengthM": 111.32,
+    "widthM": 84.85,
+    "highestPointNapM": 29.6,
+    "rotationDeg": 15.417,
+    "groundNapM": 4.4,
+    "plazaNapM": 8.25,
+    "mainRoofNapM": 24.65,
+    "wingRoofNapM": 20.86,
+    "entranceStripRoofNapM": 12.73,
+    "eastBlockRoofNapM": 16.93,
+    "plantFloorTopNapM": 27.94,
+    "roofBlocksTopNapM": {
+      "north": 28.94,
+      "centre": 28.95,
+      "south": 28.95,
+      "east": 29.16
+    },
+    "floorHeightM": 4.05,
+    "dishes": 12,
+    "largestDishDiameterM": 4.8,
+    "baseNapM": 3.4
+  },
+  "sources": [
+    "PDOK BAG pand 0402100001618024 (bouwjaar 1980), EPSG:28992: contour en richting van de gevels",
+    "PDOK AHN DSM/DTM 0,5 m via WCS: dakranden, dakhoogtes, dakopbouwen, schotels en maaiveld",
+    "3D BAG (LoD2.2) van het pand: ter controle",
+    "PDOK luchtfoto (Actueel_orthoHR): schotels, verbinding, dakopbouwen",
+    "https://commons.wikimedia.org/wiki/Category:NOS_(Netherlands)"
+  ],
+  "printFiles": [
+    "nos-gebouw-hilversum-1-1000.stl"
+  ]
+}
