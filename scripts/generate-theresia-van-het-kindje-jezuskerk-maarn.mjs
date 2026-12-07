@@ -1,4 +1,4 @@
-import { box, dome, downFaces, hull, prism, rect, ring3, union, writeLandmark } from './efteling-kit.mjs';
+import { Manifold, box, dome, downFaces, hull, prism, rect, ring3, union, writeLandmark } from './efteling-kit.mjs';
 
 const slug = 'theresia-van-het-kindje-jezuskerk-maarn';
 const origin = [152997, 453208];
@@ -93,9 +93,11 @@ for (const y of [-7.56,-10.16,-14.96]) {
 }
 const steps = box(-14.75,2.45,base,-13.96,5.10,z(9.81));
 
-const church = union([nave,churchLink,vestry,parishHall,hallForecourtAnnex,rectory,gardenAnnex,eastAnnex,
+const detailedChurch = union([nave,churchLink,vestry,parishHall,hallForecourtAnnex,rectory,gardenAnnex,eastAnnex,
   rectoryDormer,turret,steps,...buttresses]).subtract(union(cuts));
-const unsupported = downFaces(church,base);
+// Controleer de afgeronde geometrie die GLB en STL werkelijk bevatten.
+const church = new Manifold(detailedChurch.getMesh());
+const unsupported = downFaces(church, base);
 console.log('Overhang',JSON.stringify(unsupported));
 console.log('Samenhang',JSON.stringify(church.decompose().map(part=>[part.volume(),part.boundingBox()])));
 if (church.decompose().length !== 1 || church.genus() !== 0 || unsupported.length) {
@@ -109,6 +111,7 @@ await writeLandmark({slug,base,nodes:[['building:kerk',church]],catalog:{
     [.7,20.23],[4.09,19.18],[8.65,17.65],[13.31,16.6],[15.27,13.16],[15.79,9.1],[15.8,4.7],
     [13.20,2.50],[13.19,-2.42],[10.49,-4.09],[7.67,-7.95],[3.91,-8.06],[-1.9,-8.86],
     [1.71,-11.91],[1.72,-15.08],[-2.53,-16.49],[-5.27,-18.54],[-8.75,-21.03],[-13.51,-21.11]],
+  printVerification:{watertight:true,triangles:church.numTri(),supportRequired:false},
   replacesBuildings:['NL.IMBAG.Pand.1581100000029291'],
   description:'Zaalkerk met steil zadeldak, ronde dakruiter en aangebouwde pastorie met schilddak en lage parochieaanbouwen.',
   realWorld:{address:'Amersfoortseweg 48-50, Maarn',construction:'Kerk 1926, pastorie 1927',

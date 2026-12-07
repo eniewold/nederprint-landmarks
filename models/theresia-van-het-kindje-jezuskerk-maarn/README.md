@@ -30,3 +30,5 @@ De punt van de dakruiter is in de laatste 0,18 m aangevuld op basis van foto's. 
 ## Kaart en export
 
 Het hele kerkmodel staat in de lokale kaart en de preview-export van 100 × 100 mm op 1:1000. Automatische steun verandert de kerkgeometrie niet.
+
+De binaire STL is opnieuw gecontroleerd. Elke rand wordt door precies twee driehoeken gedeeld.
