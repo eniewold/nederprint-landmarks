@@ -11,7 +11,7 @@ De kerk aan Kerkstraat 3 is rijksmonument 28422. Het vijfzijdig gesloten koor is
 
 ## Controle
 
-Vier aanzichten vergeleken met de PDOK-reconstructie en met schuine gevelbeelden. Het model toont de spits, het koorreliëf en het ritme van de daklichten. De STL meet 45,6 × 19,4 × 30,2 mm op 1:1000, vormt één gesloten lichaam met genus 0 en bevat 1342 driehoeken. De geometrische 45°-overhangcontrole gaf nul probleemvlakken.
+Vier aanzichten vergeleken met de PDOK-reconstructie en met schuine gevelbeelden. Het model toont de spits, het koorreliëf en het ritme van de daklichten. De STL meet 45,6 × 19,4 × 30,2 mm op 1:1000, vormt één gesloten lichaam met genus 0 en bevat 1298 driehoeken. De geometrische 45°-overhangcontrole gaf nul probleemvlakken.
 
 [Kaartcontrole](http://localhost:3000/kaart/51.92146/4.99749/200/1x1/0)
 
@@ -26,3 +26,5 @@ Vier aanzichten vergeleken met de PDOK-reconstructie en met schuine gevelbeelden
 ## Kaart en export
 
 Het hele kerkmodel staat in de lokale kaart en de preview-export van 100 × 100 mm op 1:1000. Automatische steun verandert de kerkgeometrie niet.
+
+De binaire STL is opnieuw gecontroleerd. Elke rand wordt door precies twee driehoeken gedeeld.

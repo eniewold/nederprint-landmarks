@@ -1,4 +1,4 @@
-import { box, dome, downFaces, hull, prism, rect, ring3, union, writeLandmark } from './efteling-kit.mjs';
+import { Manifold, box, dome, downFaces, hull, prism, rect, ring3, union, writeLandmark } from './efteling-kit.mjs';
 
 const slug = 'hervormde-kerk-meerkerk';
 const origin = [128191, 437069];
@@ -92,9 +92,11 @@ for(const [x,y,along,inward] of [
 ]){
   recesses.push(opening(x,y,along,inward,1.08,14.22,16.78,.41));
 }
-const church=union([northTransept,southTransept,nave,choir,sidePorch,extension,upperRoom,tower,steps,...roofLights,...buttresses])
+const detailedChurch = union([northTransept,southTransept,nave,choir,sidePorch,extension,upperRoom,tower,steps,...roofLights,...buttresses])
   .subtract(union(recesses));
-const unsupported=downFaces(church,base);
+// Controleer de afgeronde geometrie die GLB en STL werkelijk bevatten.
+const church = new Manifold(detailedChurch.getMesh());
+const unsupported = downFaces(church, base);
 if(unsupported.length) throw new Error(JSON.stringify(unsupported));
 if(church.decompose().length!==1 || church.genus()!==0) throw new Error('Meer dan één kerkvolume of een ongewenste holte');
 
@@ -105,6 +107,7 @@ await writeLandmark({slug,base,nodes:[['building:kerk',church]],catalog:{
     [13.1,7.51],[16.91,7.47],[20.78,6.24],[23.43,4.11],[24.34,1.23],[23.5,-2.44],[21.93,-5.55],
     [17.5,-7.16],[13.21,-7.2],[11.3,-7.82],[9.73,-9.51],[6.51,-10.03],[1.55,-10.07],[-5.48,-9.55],
     [-10.68,-9.43],[-16.15,-9.46],[-20.91,-9.45]],
+  printVerification:{watertight:true,triangles:church.numTri(),supportRequired:false},
   replacesBuildings:['NL.IMBAG.Pand.0707100000373536'],
   description:'Hervormde Kerk met laatgotisch vijfzijdig koor, dwars geplaatst schip, ingesnoerde spits en huidige westelijke uitbreiding.',
   realWorld:{address:'Kerkstraat 3, Meerkerk',monument:28422,construction:'Laatmiddeleeuws koor; schip en toren omstreeks 1832',
