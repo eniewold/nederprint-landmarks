@@ -1,0 +1,95 @@
+{
+  "name": "Villa VPRO",
+  "file": "villa-vpro-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140116.86,
+    471931.16
+  ],
+  "xAxis": [
+    0.98382,
+    0.17915
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -22.9,
+      29.6
+    ],
+    [
+      -12.9,
+      29.6
+    ],
+    [
+      -2.9,
+      29.6
+    ],
+    [
+      7.1,
+      29.6
+    ],
+    [
+      17.1,
+      29.6
+    ]
+  ],
+  "groundHeight": 51.11,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001618020"
+  ],
+  "description": "Oorsprong midden in de villa op het maaiveld aan de noordkant (NAP +7,9 m), +X op 10,32 graden in RD langs de zuidgevel naar het oosten, +Y naar het noorden; vierkant kantoor van 53,8 x 53,8 m met de daktuin op NAP +25,85 m, patio's tot +12,6, +15,65, +19,05 en +22,5, drie hellende dakvlakken (de dakhelling tot +29,2, de grashelling naar de noordwestpatio en de trechter naar de middenpatio) en de opgetilde noordoosthoek waar het dek op +12,75 onder de krullende vloer doorloopt; aan de oostkant (+X) het entreegebouw uit hetzelfde BAG-pand: dek op +12,75, expeditiepatio op +6,8 en de wig met de entree tot +18,56. Voetafdruk uit BAG en BGT, hoogtes en hellingen uit het AHN (gecontroleerd met de 3D BAG), de opgetilde hoek en de krul uit foto's geschat.",
+  "realWorld": {
+    "groundNapM": 7.9,
+    "baseNapM": 2.8,
+    "roofGardenNapM": 25.85,
+    "floorsNapM": [
+      12.6,
+      15.65,
+      19.05,
+      22.5
+    ],
+    "villaSideM": 53.8,
+    "axisDegrees": 10.32,
+    "roofRampTopNapM": 29.2,
+    "roofRampSlopeDegrees": 5.1,
+    "northWestSlopeDegrees": 19.2,
+    "funnelSlopeDegrees": 15.8,
+    "liftedCornerM": [
+      16.8,
+      24
+    ],
+    "liftedCornerFloorNapM": 12.75,
+    "liftedCornerSoffitNapM": [
+      14.950000000000001,
+      18.35
+    ],
+    "deckNapM": 12.75,
+    "yardNapM": 6.8,
+    "wedgeTopNapM": 18.56,
+    "wedgeSlopeDegrees": 11.1,
+    "estimates": [
+      "opgetilde hoek: diepte (twee traveeën van 7,2 m plus de uitkraging), de lengte langs de oostgevel (ruim drie traveeën) en de open noordzijde uit twee foto's; het AHN ziet de onderkant niet",
+      "krul: van de onderkant van de eerste naar die van de tweede verdieping over 13 m, vloeiend profiel naar de foto van de oostgevel",
+      "kolommen onder de hoek 1,5 m in plaats van circa 0,5 m, op het stramien van 7,2 m",
+      "vloerniveaus uit de patiovloeren in het AHN; vloerdikte 0,7 m uit de beschrijving; de gevelbanden zijn blinde nissen van 0,35 m",
+      "trap in de zuidwestpatio als één hellend vlak van 1,2 m breed",
+      "entreepui van de wig als blinde nis van 0,4 m",
+      "loopbrug aan de westgevel: bovenkant +11,6, 0,6 m dik en 1,8 m breed (luchtfoto 1,5 m), uit het AHN en de luchtfoto",
+      "twee dakwanden op het westdak 1,2 m dik in plaats van circa 0,6 m"
+    ]
+  },
+  "sources": [
+    "PDOK BAG pand 0402100001618020 (bouwjaar 1995; verblijfsobjecten Wim T. Schippersplein 1 en 3A), BGT pand, Actueel_orthoHR en het PDOK-terrein; 2026-12-06",
+    "AHN DSM en DTM 0,5 m via de PDOK WCS (service.pdok.nl/rws/ahn/wcs/v1_0), uitgelezen in het gebouwstelsel",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0402100001618020 (3D BAG, LoD2.2 op AHN5 2023, TU Delft/3D geoinformatie, CC BY 4.0): hellingen en niveaus ter controle",
+    "https://nl.wikipedia.org/wiki/Villa_VPRO_(gebouw) (MVRDV, opgeleverd 1997; stramien 7,2 m, vijf bouwlagen en een daktuin)",
+    "https://www.architectuur.org/bouwwerk/361/Villa_VPRO.html (zijde 53 m, entree op de eerste verdieping, vloeropbouw 70 cm)",
+    "https://archis.org/?p=1928 (recensie in Archis: de entree onder een vloer die naar de volgende verdieping omkrult, het parkeren op de helft van de entreelaag)",
+    "Wikimedia Commons, als visuele referentie: 'NTR gebouw.jpg' (Jeroen Mirck, CC BY 2.0), 'VPRO VARA RVU NPS gebouw 1.JPG' (Itsr, CC BY-SA 3.0) en 'Mediapark, Net3, VPRO (211893339).jpg' (CC BY 2.0); zie de README"
+  ],
+  "printFiles": [
+    "villa-vpro-hilversum-1-1000.stl"
+  ]
+}
