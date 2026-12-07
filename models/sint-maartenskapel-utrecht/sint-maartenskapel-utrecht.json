@@ -1,0 +1,70 @@
+{
+  "name": "Sint Maartenskapel (Utrecht)",
+  "file": "sint-maartenskapel-utrecht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    137136,
+    455725
+  ],
+  "xAxis": [
+    0.8598522715968735,
+    0.5105429179116057
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -10,
+      19.1
+    ],
+    [
+      -8,
+      19.1
+    ],
+    [
+      -6,
+      19.1
+    ],
+    [
+      -4,
+      19.1
+    ],
+    [
+      -2,
+      19.1
+    ],
+    [
+      0,
+      19.1
+    ],
+    [
+      2,
+      19.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0344100000014792"
+  ],
+  "description": "Kapel in een vroegzeventiende-eeuws huis aan de Herenstraat, met gepleisterde pilastergevel, poort van het voormalige Herenhofje en achterbouwen binnen hetzelfde BAG-pand.",
+  "realWorld": {
+    "address": "Herenstraat 27, Utrecht",
+    "monument": 36129,
+    "construction": "omstreeks 1625",
+    "bagFootprintM2": 593.78,
+    "groundNapM": 2.91,
+    "mainRidgeNapM": 16.1,
+    "highestChimneyNapM": 17.57
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/36129",
+    "https://www.openmonumentendag.nl/monument/vrij-katholieke-kerk/",
+    "https://www.dbnl.org/tekst/dolf001utre02_01/dolf001utre02_01_0012.php",
+    "https://commons.wikimedia.org/wiki/Category:Herenstraat_27,_Utrecht",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0344100000014792",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "printFiles": [
+    "sint-maartenskapel-utrecht-1-1000.stl"
+  ]
+}
