@@ -1,0 +1,97 @@
+{
+  "name": "MBO College Hilversum (Gateway B, C en D)",
+  "file": "mbo-college-media-park-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140150,
+    472597
+  ],
+  "xAxis": [
+    0.9641,
+    0.26556
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -50,
+      -12
+    ],
+    [
+      -50,
+      -16
+    ],
+    [
+      12,
+      -27.5
+    ],
+    [
+      20,
+      -27.5
+    ],
+    [
+      41,
+      -21.5
+    ]
+  ],
+  "groundHeight": 51.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001618019"
+  ],
+  "description": "Oorsprong midden in de hal op het maaiveld (NAP +8,15 m), +X op 15,40 graden in RD langs de lange gevels naar Gateway A, +Y naar de Koos Postemalaan; twee kantoortorens van vijf lagen (dak +27,83): Gateway C in het westen (22,6 x 40,45 m) met een verhoogd dak boven de zuidelijke helft (+29,77), een installatie-opbouw (+32,32), een inham met balkons in de zuidgevel en een glazen noordwesthoek, en Gateway B in het oosten (15,6 x 40,45 m) met een opbouw (+32,3) en een rij koelers erop (+35,28); daartussen de hal Gateway D met lage daken (+13,8), twee hoge dakstroken (+16,12), drie ruimtelijke vakwerken van gevel tot gevel (+16,8) en het entreeblok aan de zuidkant (+12,93). Voetafdruk uit de BAG, alle hoogtes uit het AHN (gecontroleerd met de 3D BAG); vloerniveaus, vensters en de dikte van de vakwerkstaven zijn geschat.",
+  "realWorld": {
+    "groundNapM": 8.15,
+    "baseNapM": 2.4,
+    "axisDegrees": 15.4,
+    "towerRoofNapM": 27.83,
+    "towerCSizeM": [
+      22.7,
+      40.45
+    ],
+    "towerBSizeM": [
+      15.7,
+      40.45
+    ],
+    "towerCRaisedRoofNapM": 29.77,
+    "roofStructuresNapM": [
+      32.32,
+      32.3
+    ],
+    "highestPointNapM": 35.28,
+    "hallLowRoofNapM": [
+      13.8,
+      13.92,
+      13.8
+    ],
+    "hallHighRoofNapM": 16.12,
+    "hallHighRoofFlankDegrees": 56.3,
+    "trussTopNapM": 16.8,
+    "trussNodePitchM": 4.9,
+    "entranceNapM": 12.93,
+    "storeyM": 3.9,
+    "sizeM": [
+      86.75,
+      48.62
+    ],
+    "estimates": [
+      "vloerniveaus: vijf lagen van 3,9 m (19,5 m tot het dak; vijf vensterrijen op de foto's van toren C); vensters als blinde nissen van 0,35 m, 2,4 m breed en 1,8 m hoog in traveeën van circa 4,05 m",
+      "gevels: alleen de west- en zuidgevel van toren C zijn van foto's afgelezen (vensters, doorlopende band op de derde laag, glazen noordwesthoek, inham met balkons); de andere gevels van beide torens en de vensterband in de halgevels zijn naar analogie geschat",
+      "vakwerken: bovenrand 1,0 m en schoren 0,9 m dik (in het echt buizen van circa 0,3 m); top uit het AHN-maximum, knoopafstand en voetbreedte van de luchtfoto",
+      "balkons in de inham als platen van 0,9 m dik van wand tot wand; lichtstrook onder het verhoogde dak van toren C als nis van 0,9 m hoog",
+      "luifel voor de entree als plaat van 0,9 m dik (AHN-bovenkant 10,5 tot 11,2)",
+      "dakunit op het oostelijke lage dak (sinds 2024, niet in het AHN): 1,7 x 4,0 m uit de luchtfoto, hoogte 1,5 m geschat uit de schaduw"
+    ]
+  },
+  "sources": [
+    "PDOK BAG pand 0402100001618019 (bouwjaar 2000; verblijfsobjecten Koos Postemalaan 2, 4 en 6 en Jos Brinklaan 1), BGT pand en de luchtfoto's 2016 en 2018 tot en met 2026 (service.pdok.nl/hwh/luchtfotorgb/wms/v1_0); 2026-12-07",
+    "AHN DSM en DTM 0,5 m via de PDOK WCS (service.pdok.nl/rws/ahn/wcs/v1_0), uitgelezen in het gebouwstelsel",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0402100001618019 (3D BAG, LoD2.2 op AHN5 2023, TU Delft/3D geoinformatie, CC BY 4.0): dakniveaus ter controle, inham in de zuidgevel",
+    "https://www.rocva.nl/jongeren/mbo-colleges/mbo-college-hilversum/koos-postemalaan-4 en .../koos-postemalaan-2 (ROC van Amsterdam): MBO College Hilversum in Gateway D (Media Studies) en Gateway C",
+    "https://www.mediapark.nl/?p=7441: Koos Postemalaan 6 is Gateway B; OpenStreetMap (ODbL) way 52653595: het buurpand op nummer 8 is Gateway A",
+    "https://tgooi.info/omroep/gateway.php: Klunder Architecten, 2001; twee foto's uit 2009 van de west- en zuidgevel van toren C (alleen als referentie)"
+  ],
+  "printFiles": [
+    "mbo-college-media-park-hilversum-1-1000.stl"
+  ]
+}
