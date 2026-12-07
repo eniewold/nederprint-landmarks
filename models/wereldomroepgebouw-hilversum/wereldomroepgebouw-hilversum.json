@@ -1,0 +1,80 @@
+{
+  "name": "Wereldomroepgebouw",
+  "file": "wereldomroepgebouw-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    139973.95,
+    472882.72
+  ],
+  "xAxis": [
+    0.9685,
+    0.24903
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      12.5,
+      13.7
+    ],
+    [
+      -15.5,
+      13.7
+    ],
+    [
+      16.5,
+      -16.3
+    ],
+    [
+      -19.5,
+      -16.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001496086"
+  ],
+  "description": "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (139973,95, 472882,72), het kruispunt van de as van de romp en de as van de vleugels, op het maaiveld aan de zuid- en oostkant (NAP +9,4 m). +X wijst 14,42 graden noord van oost langs de vleugels, +Y langs de romp naar het noordnoordwesten. Eén node building:omroepgebouw: de romp van drie kantoorlagen (NAP +14,7 tot +25,27 m, 12 m breed) op een onderbouw die 1,2 m terugligt, met de neus die 3,6 m over de grote studio kraagt; de dwarsvleugel van één bouwlaag (dak +18,34 m, onderkant +13,95 tot +14,7 m, 14,4 bij 91,9 m) met dichte kopwanden, aan de oostkant open op kolommen naast de entreehal, aan de westkant op een dichte onderbouw met aanbouw en buitentrap; de zeshoekige studio's (+13,14 tot +13,29 m) met dakbak en lichtkoepels; de staart van 1989 met de hals, de kern (+28,23 m) en de vluchttrap; de liftmachinekamer (+28,48 m), de trappentoren (+28,43 m, kap +28,95 m) en de luchtkanalen op de daken. Vensterbanden en lamellenvelden liggen 0,35 m terug. Onderkant op NAP +5,4 m, omdat het terrein aan de noordkant op +5,9 m ligt. De vleugels, de overstek van de romp en de neus hangen vrij. Vervangt de PDOK-reconstructie van het BAG-pand. Nodenaam klasse:label bepaalt de materiaalklasse.",
+  "realWorld": {
+    "lengthM": 122.38,
+    "widthM": 91.9,
+    "highestPointNapM": 28.95,
+    "rotationDeg": 14.42,
+    "bodyRoofNapM": 25.27,
+    "bodySoffitNapM": 14.7,
+    "bodyWidthM": 12,
+    "tailWidthM": 13.7,
+    "floorHeightM": 3.523,
+    "wingRoofNapM": 18.34,
+    "wingSoffitNapM": [
+      13.95,
+      14.7
+    ],
+    "wingWidthM": 14.36,
+    "wingLengthM": 91.9,
+    "studioRoofsNapM": {
+      "mid": 13.18,
+      "south": 13.14,
+      "northEast": 13.29,
+      "northWest": 13.29
+    },
+    "neckCoreTopNapM": 28.23,
+    "liftRoomTopNapM": 28.48,
+    "stairTowerTopNapM": 28.43,
+    "groundNapM": 9.4,
+    "sunkenYardNapM": 5.9,
+    "baseNapM": 5.4
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Wereldomroepgebouw",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/532255",
+    "https://commons.wikimedia.org/wiki/Category:Wereldomroepgebouw",
+    "PDOK BAG pand 0402100001496086, EPSG:28992: contour van romp, vleugels, studio's en aanbouw",
+    "PDOK AHN DSM/DTM 0,5 m via WCS: dakhoogtes, dakopbouwen, buitentrap en maaiveld",
+    "3D BAG (LoD2.2) van het pand: dakvlakken ter controle",
+    "PDOK luchtfoto (Actueel_orthoHR)"
+  ],
+  "printFiles": [
+    "wereldomroepgebouw-hilversum-1-1000.stl"
+  ]
+}
