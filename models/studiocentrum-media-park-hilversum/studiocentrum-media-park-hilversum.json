@@ -1,0 +1,115 @@
+{
+  "name": "Studiocentrum en Decorcentrum Media Park",
+  "file": "studiocentrum-media-park-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140288,
+    472249
+  ],
+  "xAxis": [
+    0.9641417378358517,
+    0.2653878470519398
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -61,
+      149
+    ],
+    [
+      -61,
+      119
+    ],
+    [
+      -61,
+      104
+    ],
+    [
+      -36,
+      160
+    ],
+    [
+      -21,
+      160
+    ],
+    [
+      -57,
+      172
+    ]
+  ],
+  "groundHeight": 47.5,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001618010"
+  ],
+  "description": "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (140288, 472249), midden in het middenblok, op het laagste maaiveld (NAP +4,3 m, de expeditiestraat aan de noordwestkant). +X wijst 15,39 graden noord van oost, haaks op de lange gevels, +Y langs die gevels naar het noordnoordwesten. Eén node building:studiocomplex: de hal van het Decorcentrum (NAP +15,75 m) met veertien sheddaktanden (steek 6,0 m, nok +18,95 m, goot +16,07 m, glas op het noorden), vier dwarsmuren en de installaties op het vlakke dakdeel; de technische gebouwen aan de noordkant met het koeltorenblok (+15,32 m); het middenblok (+22,21 m) met het luchtkanaal op het dak, het lagere oostdeel (+18,37 m) met de piramidekap en de lage glazen pui; het Studiocentrum (+14,72 m) met de hoge studiostrook (+21,42 m) en zeven dakopbouwen, de oostvleugel met vier lichtkappen (+17,75 m) en hun driehoekige erkers, de patio, de overdekte doorgang en het ronde trappenhuis in de zuidgevel; en de koker van de loopbrug naar het station (kruin +19,80 m) op de noordrand van het Studiocentrum, tot aan de gevels van het pand. Onderkant op NAP +3,8 m; het terrein ligt aan de zuid- en oostkant 3 tot 4 m hoger dan aan de noordwestkant. Vervangt de PDOK-reconstructie van het BAG-pand. Nodenaam klasse:label bepaalt de materiaalklasse.",
+  "realWorld": {
+    "lengthM": 162.47,
+    "widthM": 405.55,
+    "highestPointNapM": 24,
+    "rotationDeg": 15.39,
+    "groundNapM": 4.3,
+    "baseNapM": 3.8,
+    "hallRoofNapM": 15.75,
+    "shed": {
+      "count": 14,
+      "pitchM": 6,
+      "firstRidgeV": 71.12,
+      "ridgeNapM": 18.95,
+      "gutterNapM": 16.07,
+      "slopeMPerM": 0.642
+    },
+    "firewallsU": [
+      21.6,
+      33.6,
+      45.6,
+      57.6
+    ],
+    "middleRoofsNapM": {
+      "roof": 22.21,
+      "west": 19.83,
+      "east": 18.37,
+      "low": 11.15,
+      "link": 13.67,
+      "duct": 24
+    },
+    "studioRoofsNapM": {
+      "base": 14.72,
+      "high": 21.42,
+      "patio": 11.26,
+      "front": -202.6,
+      "bayWest": -14.4
+    },
+    "lantern": {
+      "ridgesV": [
+        -141.5,
+        -153.5,
+        -165.5,
+        -177.5
+      ],
+      "ridgeNapM": 17.75,
+      "halfWidthM": 2.8
+    },
+    "footbridge": {
+      "axisV": -28.95,
+      "radiusM": 2.4,
+      "crownNapM": 19.8,
+      "fromU": -6.68,
+      "toU": 79.2
+    }
+  },
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Media_Park",
+    "https://commons.wikimedia.org/wiki/File:Overzicht_Media_Park_te_Hilversum.jpg",
+    "https://commons.wikimedia.org/wiki/File:Media_Park,_Hilversum_2022-10-18.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Footbridge,_Station_Hilversum_Media_Park",
+    "PDOK BAG pand 0402100001618010 (bouwjaar 1964), EPSG:28992",
+    "PDOK BGT: overbruggingsdeel G0402.46d045a79f214a218aaea15c02bcd0c6 (de loopbrug, relatieve hoogteligging 3)",
+    "PDOK AHN DSM/DTM 0,5 m via WCS, op 0,25 m uitgelezen in het gebouwstelsel: dakranden en dakhoogtes, sheddak, lichtkappen, loopbrug en maaiveld",
+    "PDOK luchtfoto (Actueel_orthoHR)"
+  ],
+  "printFiles": [
+    "studiocentrum-media-park-hilversum-1-1000.stl"
+  ]
+}
