@@ -1,0 +1,98 @@
+{
+  "name": "NPO-gebouw",
+  "file": "npo-gebouw-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140087.9,
+    472342.03
+  ],
+  "xAxis": [
+    0.9641,
+    0.26556
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -17,
+      0
+    ],
+    [
+      -16,
+      8
+    ],
+    [
+      -16,
+      -8
+    ],
+    [
+      -12,
+      -20
+    ],
+    [
+      -11.5,
+      -30
+    ]
+  ],
+  "groundHeight": 47.4,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001617957",
+    "NL.IMBAG.Pand.0402100001626689"
+  ],
+  "description": "Oorsprong in het hart van de Peperbus op het maaiveld (NAP +4,3 m), +X op 15,40 graden in RD naar de straat, +Y naar het NOS-gebouw; de Peperbus is een ronde kantoortoren van 28,2 m doorsnede en vijf lagen (dak +23,9) met aan de westkant een terras op +20,45 achter een uitkragende ring, een inham in de zuidgevel, een opbouw in de vorm van een b tot +27,55 die aan de noordkant als trappentoren buiten de trommel doorloopt en een glazen lichtkap; aan de oostkant (+X) een lage aanbouw, het atrium met een schuine pui en zes zaagtand-lichtstraten (+14,85) en het voormalige Filmcentrum: de strook van zes lagen langs de straat (+25,05) met laagbouw, luifel en dakopbouwen, en de westvleugel en zuidstrook van vier lagen (+18,55) met een richel op +14,85 en galerijen met traptorens aan de koppen. Voetafdruk uit BAG en BGT, alle hoogtes uit het AHN (gecontroleerd met de 3D BAG); vloerniveaus en vensterbanden zijn geschat.",
+  "realWorld": {
+    "groundNapM": 4.3,
+    "baseNapM": 3.5,
+    "axisDegrees": 15.4,
+    "drumDiameterM": 28.2,
+    "drumRoofNapM": 23.9,
+    "drumTerraceNapM": 20.45,
+    "roofStructureNapM": 27.55,
+    "highestPointNapM": 28.7,
+    "annexNapM": [
+      11.8,
+      8.85,
+      9.05,
+      8.45
+    ],
+    "atriumRoofNapM": 14.85,
+    "atriumFacadeDegreesFromV": 20.2,
+    "skylightRidgeNapM": 15.6,
+    "skylightSlopeDegrees": 14.6,
+    "streetWingNapM": 25.05,
+    "streetWingSetbackNapM": 21.3,
+    "roofPlantNapM": [
+      26.3,
+      27.87,
+      27.65
+    ],
+    "lowWingNapM": 8.42,
+    "officeWingsNapM": 18.55,
+    "ledgeNapM": 14.85,
+    "southWestWingNapM": 15.45,
+    "sizeM": [
+      70.87,
+      114.99
+    ],
+    "estimates": [
+      "vloerniveaus: Peperbus 4,0 m per laag (uit het terras op +20,45 en de aanbouw op +8,4), Filmcentrum 3,5 m per laag (uit de richels op +14,85 en +21,3); de vensterbanden zijn blinde nissen van 0,35 m, 1,6 tot 1,9 m hoog, en geschat: van de gevels is geen open foto gevonden",
+      "ring om het terras 1,0 m breed en 0,55 m boven het terras (AHN 0,2 m), dakrand van de Peperbus 0,35 m hoog en 0,7 m breed",
+      "richel op +14,85 als plaat van 0,9 m dik en 0,9 m breed (AHN 0,7 m); galerijen aan de koppen als plaat van 1,6 en 1,4 m, de open stalen trappen als gesloten torens",
+      "richel op +21,3 langs de westgevel van de strook 0,9 m breed (AHN 0,6 m) en als gesloten trede tot het atriumdak",
+      "luifel aan de straat als uitkragende plaat van 0,9 m dik zonder kolommen; alleen de contour (BAG) en de bovenkant (AHN) zijn gemeten",
+      "atrium en glazen gang als gesloten volumes; wat er onder het dak open is, is niet te zien"
+    ]
+  },
+  "sources": [
+    "PDOK BAG panden 0402100001617957 (Peperbus met aanbouw, bouwjaar 1996; verblijfsobject 0402010001624276, Bart de Graaffweg 2, 15.000 m2 kantoor) en 0402100001626689 (bouwjaar 1996; Bart de Graaffweg 4), BGT pand en Actueel_orthoHR; 2026-12-07",
+    "PDOK luchtfoto's 2018 tot en met 2025 (service.pdok.nl/hwh/luchtfotorgb/wms/v1_0, lagen <jaar>_ortho25 en <jaar>_orthoHR): opbouw, ring, schuine pui, lichtstraten, galerijen en gevelbanden uit de wisselende scheefstand",
+    "AHN DSM en DTM 0,5 m via de PDOK WCS (service.pdok.nl/rws/ahn/wcs/v1_0), uitgelezen in het gebouwstelsel",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0402100001617957 en .../NL.IMBAG.Pand.0402100001626689 (3D BAG, LoD2.2 op AHN5 2023, TU Delft/3D geoinformatie, CC BY 4.0): dakniveaus ter controle",
+    "OpenStreetMap (ODbL): way 52652986 'Peperbus' en way 66559026 'Filmcentrum', alleen voor de namen van de twee bouwdelen",
+    "Bestemmingsplan Media Park Hilversum, bijlage bij de toelichting (ruimtelijkeplannen.nl, NL.IMRO.0402.05bp00mediapark-oh01), uit een zoekresultaat: 'NOS: A. Filmcentrum, kantoren 15.754 m2; B. Peperbus, kantoren 2.995 m2'"
+  ],
+  "printFiles": [
+    "npo-gebouw-hilversum-1-1000.stl"
+  ]
+}
