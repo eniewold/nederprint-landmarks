@@ -1,0 +1,19 @@
+# Koninklijke Schouwburg (Den Haag)
+
+Landmark van de Koninklijke Schouwburg aan het Korte Voorhout 3. Het gebouw is in gebruik bij Het Nationale Theater. De holgebogen voorgevel van het voormalige paleis Nassau-Weilburg is ontworpen door Pieter de Swart. Den Haag noemt 1766–1769, 1804 en 1863 als bouwfasen. In 1804 opende de schouwburg en dat is ook het geregistreerde BAG-bouwjaar. Bij de verbouwing van Charles Vandenhove en HTV Architecten kwam in 1991 de glazen zijuitbouw en in 1999 het nieuwe toneelhuis gereed. [Monumentenzorg Den Haag](https://www.monumentenzorgdenhaag.nl/monumenten/korte-voorhout-3), [rijksmonument 17646](https://monumentenregister.cultureelerfgoed.nl/monumenten/17646), [Fondation Vandenhove](https://fondationvandenhove.be/en/collection/koninklijke-schouwburg/), [Architectuurgids](https://www.architectuur.org/bouwwerk/504/Uitbreiding_Koninklijke_Schouwburg.html), [Het Nationale Theater](https://www.hnt.nl/nl/duurzaamheid-gebouwen-jzlk).
+
+- `koninklijke-schouwburg.glb` gebruikt meters en Y omhoog. De ene verbonden gebouwknoop heet `building:theater`.
+- `koninklijke-schouwburg.json` plaatst het model op RD (81563, 455385). De lokale x-as wijst onder −50,08° van de RD-oostas richting de achterbouw. Het model vervangt uitsluitend BAG-pand `NL.IMBAG.Pand.0518100000215439`, met verblijfsobjecten Korte Voorhout 3 en Schouwburgstraat 10. De aangrenzende panden, waaronder Korte Voorhout 1 en Schouwburgstraat 4, behouden hun reguliere kaartgeometrie.
+- `koninklijke-schouwburg-1-1000.stl` is de steunvrije printvariant op schaal 1:1000, 112,54 × 44,24 × 28,38 mm groot. Opnieuw genereren kan met `node scripts/generate-koninklijke-schouwburg.mjs`.
+
+## Meting en bouwdelen
+
+De BAG-omtrek beslaat netto 3.623,06 m² en bevat een binnenplaats van 56,82 m². Binnen de 0,18 m ingesprongen BAG-grens leveren AHN4 en AHN5 elk 14.206 van 14.206 geldige rastercellen op 0,5 m. De hoogste gemeten dakpunten zijn respectievelijk +29,034 en +29,029 m NAP. De nok van het gekromde toneeldak staat in het model op +29,03 m NAP en die van de historische zaal op circa +19,59 m NAP. Het referentiemaaiveld ligt op +1,34 m NAP. De voorstoep ligt rond +2,66 m NAP. [3DBAG](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0518100000215439), [AHN](https://www.ahn.nl/ahn-viewer).
+
+De paleisvleugels hebben elk een eigen fronton en kapvlakken. Achter de holgebogen middengevel verbindt een dwarskap de vleugels. De boogopeningen van de entree, de traveeën en de zijramen zijn ondiepe nissen. De hoofdzaal heeft een geknikt kapprofiel. Het modernere toneelhuis heeft een brede gebogen kap met lagere zijbouw en sluit aan op de getrapte dienstvleugels rond de open binnenplaats. De lage glazen erker is als gesloten bouwdeel opgenomen. [Gevel- en zijfoto’s van Monumentenzorg](https://www.monumentenzorgdenhaag.nl/monumenten/korte-voorhout-3), [schuine aanzichten en details op Commons](https://commons.wikimedia.org/wiki/Category:Koninklijke_Schouwburg_Den_Haag).
+
+De diepten van de gevelnissen, de bevels van de frontons en de geometrie rond de smalle aansluitingen zijn geschat en op printschaal afgestemd. De raamroeden, het beeldhouwwerk, kleine dakinstallaties en losse ornamenten zijn vereenvoudigd of weggelaten. De bodem van de binnenplaats loopt voor de print door met de onderkant van het gebouw om één geheel te vormen. De binaire STL telt 3.188 driehoeken en 4.782 randen, elk met twee aangrenzende driehoeken. De controle vond één gesloten volume van 61,59 cm³, zonder driehoeken met nuloppervlak of vrijhangende ondersneden. De vier aanzichten zijn gecontroleerd tegen de PDOK-gebouwreconstructie en schuine bronfoto’s.
+
+## Kaart en export
+
+Het hele theatermodel staat in de lokale kaart en de preview-export van 160 × 160 mm op 1:1000. Automatische steun verandert de theatergeometrie niet.
