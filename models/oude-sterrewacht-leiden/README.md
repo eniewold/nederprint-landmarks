@@ -4,15 +4,15 @@ Hoofdgebouw van de Oude Sterrewacht aan de Witte Singel, met vier koepels en twe
 
 ## Bestanden en plaatsing
 
-- De GLB is één gesloten gebouwvolume. De STL is een losse afdruk op 1:1000.
+- De GLB is drie gesloten gebouwvolumes. De STL is een losse afdruk op 1:1000.
 - Oorsprong RD (93182, 463347) en hoofdas -0,9° vanaf het oosten. Referentiemaaiveld NAP +2,43 m.
-- Het model vervangt BAG-pand 0546100000040183. Genereer met `node scripts/generate-oude-sterrewacht-leiden.mjs`.
+- Het model vervangt BAG-panden 0546100000040183, 0546100000047550 en 0546100000047728. Genereer met `node scripts/generate-oude-sterrewacht-leiden.mjs`.
 
 ## Maten en controle
 
-De vier dakkoepels zijn afzonderlijk gevormd uit de gemeten hoogtepieken. Koepelprofielen, dakranden, ramen en de lage dwarsverbindingen zijn vereenvoudigd. De losse historische waarneemtorens buiten het hoofdgebouw behouden hun kaartgeometrie.
+Naast de vier dakkoepels bevat het landmark de twee afzonderlijke waarneempaviljoens, BAG 0546100000047550 en 0546100000047728. Cornissen, pilasters, vensters en koepelspleten zijn uit bronfoto’s vertaald naar ondiep reliëf. De paviljoendaken meten respectievelijk NAP +14,03 m en +13,88 m.
 
-De BAG-omtrek is gecombineerd met gemeten AHN-dakprofielen en de bronbeelden. Vier schuine aanzichten zijn vergeleken met de PDOK-reconstructie. De volledige preview op 1:1000 is gelijk met en zonder automatische ondersteuning. De export maakte geen extra steungroepen aan.
+Vergelijking op vier aanzichten met PDOK en de vorige versie. De volledige kaartuitsnede is als 3MF gecontroleerd.
 
 ## Bronnen
 
@@ -20,4 +20,5 @@ De BAG-omtrek is gecombineerd met gemeten AHN-dakprofielen en de bronbeelden. Vi
 - [Aanvullende gebouwbeschrijving of gevelbeelden](https://werkgroepleidsesterrewacht.nl/sterrewacht/)
 - [Gevelbeelden](https://commons.wikimedia.org/wiki/Category:Main_building_of_Old_Observatory,_Leiden)
 - [BAG en 3D BAG](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0546100000040183)
-- [AHN](https://www.ahn.nl/ahn-viewer)
+- [AHN](https://www.ahn.nl/dataroom)
+- [Projectfoto’s en geometrie](https://www.omdleiden.nl/wp-content/uploads/2025/09/OMDgids.2025.DEF_.klein_.pdf#page=19)
