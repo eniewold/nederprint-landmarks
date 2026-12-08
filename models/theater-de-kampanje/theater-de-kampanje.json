@@ -1,0 +1,70 @@
+{
+  "name": "Theater de Kampanje Den Helder",
+  "file": "theater-de-kampanje.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    113457,
+    552601
+  ],
+  "xAxis": [
+    0.9958843986159703,
+    -0.09063258019778016
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -61,
+      -71
+    ],
+    [
+      -59,
+      74
+    ],
+    [
+      -33,
+      34
+    ],
+    [
+      -12,
+      35
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      5,
+      -15
+    ],
+    [
+      56,
+      -18
+    ],
+    [
+      45,
+      -74
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0400100000024699",
+    "NL.IMBAG.Pand.0400100000045187"
+  ],
+  "description": "Theater de Kampanje in de Rijkswerf, met ketelmakerij en toneeltoren, Stadshal, historische zijvleugels, sheddaken en lage verbindingsfoyer.",
+  "realWorld": {
+    "groundNapM": 1.35,
+    "stageTowerRoofNapM": 28.47,
+    "ketelmakerijRoofNapM": 18.36,
+    "cityHallRidgeNapM": 13.86
+  },
+  "sources": [
+    "PDOK BAG, 3D Basisvoorziening, AHN5 (0,5 m), luchtfoto, 8 december 2026",
+    "https://www.kampanje.nl/historie-willemsoord-theater-de-kampanje-ywql",
+    "https://www.architectuur.org/bouwwerk/907/Theater_De_Kompanje.html",
+    "https://www.nationalestaalprijs.nl/sites/default/files/imported_files/1501/SCHOUWBURG_DE_KAMPANJE_DEN_HELDER_-_vD-K_en_IMD_-_Nationale_Staalprijs_2016_-_lowres.pdf"
+  ],
+  "printFiles": [
+    "theater-de-kampanje-1-1000.stl"
+  ]
+}
