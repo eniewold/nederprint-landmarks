@@ -1,0 +1,80 @@
+{
+  "name": "Grote Kerk (Vlaardingen)",
+  "file": "grote-kerk-vlaardingen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    83130,
+    436013
+  ],
+  "xAxis": [
+    0.998166626538801,
+    0.06052590903199942
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -15.87,
+      -15.58
+    ],
+    [
+      -12.77,
+      -15.52
+    ],
+    [
+      -9.55,
+      -15.51
+    ],
+    [
+      -6.58,
+      -15.52
+    ],
+    [
+      -3.61,
+      -15.49
+    ],
+    [
+      0,
+      -15.5
+    ],
+    [
+      3.17,
+      -15.5
+    ],
+    [
+      6.62,
+      -15.47
+    ],
+    [
+      9.81,
+      -15.44
+    ],
+    [
+      12.78,
+      -15.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0622100000053545"
+  ],
+  "description": "Driebeukige hallenkerk aan de Markt met vijfzijdig koor en de bakstenen westtoren met dubbele achtkantige koepelbekroning.",
+  "realWorld": {
+    "address": "Markt 63, Vlaardingen",
+    "monument": 37422,
+    "towerMonument": 37423,
+    "groundNapM": 3.32,
+    "ahnTopNapM": 51.552,
+    "bagFootprintM2": 1151.652
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/37422",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/37423",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Vlaardingen",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0622100000053545",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "printFiles": [
+    "grote-kerk-vlaardingen-1-1000.stl"
+  ]
+}
