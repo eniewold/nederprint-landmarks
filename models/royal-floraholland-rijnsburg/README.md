@@ -10,13 +10,14 @@ Het veilingcomplex met afzonderlijke veilinghallen, logistieke zuidvleugel en de
 
 ## Maten en controle
 
-De opbouw volgt vijf BAG-registraties. De grotere geknikte vlakke daken zijn uit AHN en luchtfoto onderscheiden. Kleine dakinstallaties en interne details zijn weggelaten. De afdruk op 1:5000 houdt het bijna kilometerlange geheel op een bruikbaar blad.
+De centrale hallen zijn opgebouwd uit twee reeksen doorgaande kapvlakken met een gemeten nokafstand van ongeveer 37,5 m. De zuidelijke logistieke hal kreeg de hogere AHN6-dakpeilen, en de andere bouwvolumes hebben vereenvoudigde laaddocks. De volledige afdruk blijft op 1:5000.
 
-Vier modelaanzichten zijn naast de PDOK-reconstructie gelegd. In de volledige uitsnede van 228 × 228 mm op 1:5000 is de veiling met vijf benoemde bouwvolumes in de 3MF gecontroleerd.
+Vergelijking op vier aanzichten met PDOK en de vorige versie. De volledige kaartuitsnede is als 3MF gecontroleerd.
 
 ## Bronnen
 
 - [Gebouwinformatie of projectdocumentatie](https://www.royalfloraholland.com/over-ons/de-cooperatie/onze-locaties)
 - [Gebouwinformatie of projectdocumentatie](https://www.avecodebondt.nl/projecten/doorontwikkeling-bloemenveiling-florapark-rijnsburg)
-- [AHN](https://www.ahn.nl/ahn-viewer)
+- [AHN](https://www.ahn.nl/dataroom)
 - [PDOK Basisregistratie Adressen en Gebouwen](https://www.pdok.nl/introductie/-/article/basisregistratie-adressen-en-gebouwen-ba-1)
+- [Projectfoto’s en geometrie](https://lokaleregelgeving.overheid.nl/CVDR661311/1)

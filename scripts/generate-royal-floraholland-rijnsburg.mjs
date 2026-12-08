@@ -1,4 +1,4 @@
-import { CrossSection, Manifold, union, writeLandmark } from './efteling-kit.mjs';
+import { rect, CrossSection, Manifold, union, writeLandmark } from './efteling-kit.mjs';
 
 const spec = {"slug":"royal-floraholland-rijnsburg","ground":0.87,"base":-0.7};
 const data = {
@@ -121,15 +121,86 @@ function buildPart(outline,[a,b,c]) {
   return footprint(outline,86).trimByPlane([a/length,b/length,-1/length],-z(c)/length);
 }
 const groups = data.main;
+const measuredRoofHeights = {
+  veilinghallen: {4:9.87, 6:9.74, 7:9.62, 8:13.32, 13:8.51, 42:6.33, 52:7.59, 54:5.49, 55:13.16, 57:7.10, 58:10.72, 60:8.58, 61:11.13},
+  'logistiek-zuid': {2:17.12, 3:17.00, 6:17.48, 10:17.17, 11:12.08, 12:14.05},
+  oosthal: {0:12.43},
+  westhal: {0:8.88},
+  noordoosthal: {0:5.98, 1:8.31},
+};
 const volumes = groups.map(([label,low,outline,roofs]) => {
   const groundForm=footprint(outline,86);
-  const component = union([footprint(outline,low), ...roofs.map(([plane,ring]) =>
-    buildPart(ring,plane).intersect(groundForm))]).simplify(.0002);
+  const component = union([footprint(outline,Math.min(low,...Object.values(measuredRoofHeights[label]??{}))), ...roofs.map(([plane,ring],i) =>
+    buildPart(ring,[plane[0],plane[1],measuredRoofHeights[label]?.[i] ?? plane[2]]).intersect(groundForm))]).simplify(.0002);
   return [label,component];
 });
 
 
-const nodes = volumes.map(([label,solid]) => [`building:${label}`,solid]);
+
+// Ingewerkte gevelopeningen met een oplopende bovenzijde voor de print.
+// De gevelbanden liggen in het bestaande gevelvlak over de volle hoogte.
+function facadeRow(a,b,low,high,pitch,width,depth,margin=1.3) {
+  const [dx,dy]=[b[0]-a[0],b[1]-a[1]];
+  const length=Math.hypot(dx,dy);
+  const [tx,ty]=[dx/length,dy/length];
+  const [nx,ny]=[ty,-tx];
+  const count=Math.floor((length-2*margin+pitch-width)/pitch);
+  const start=(length-(count-1)*pitch-width)/2;
+  const point=(along,offset,nap)=>[a[0]+along*tx+offset*nx,a[1]+along*ty+offset*ny,z(nap)];
+  return Array.from({length:Math.max(count,0)},(_,i)=>{
+    const x=start+i*pitch;
+    const rise=depth+.48;
+    return Manifold.hull([-depth,.35].flatMap(d=>
+      [point(x,d,low),point(x+width,d,low),point(x,d,high+(d>0?rise:0)),point(x+width,d,high+(d>0?rise:0))]));
+  });
+}
+function orderedWall(points) {
+  return polygonArea(points)>0 ? points : [...points].reverse();
+}
+function longWalls(points,limit) {
+  const p=orderedWall(points);
+  return p.map((a,i)=>[a,p[(i+1)%p.length]]).filter(([a,b])=>Math.hypot(b[0]-a[0],b[1]-a[1])>=limit);
+}
+function surfaceOnly(solid) {
+  return union(solid.decompose().filter(part=>part.volume()>0)).simplify(.0002);
+}
+
+
+// De overdekte veilingstraten hebben een herhaald, doorgaand kapprofiel.
+// De nokken liggen volgens AHN6 circa 37,5 m uiteen. De doorsneden gemeten
+// over de volle lengte van een hal bepalen de goot- en nokhoogte.
+const main=groups[0][2];
+const full=footprint(main,80);
+const banks=[
+  {x0:-159.0,x1:-54.8,ys:[-256.5,-219,-181.5,-144,-106.5,-69,-31.5,6.0]},
+  {x0:-30.0,x1:73.3,ys:[-106.5,-69,-31.5,6.0,43.5]},
+];
+const sheds=[];
+const clearing=[];
+for(const {x0,x1,ys} of banks) {
+  for(const y of ys){
+    const shed=footprint([rect(x0,y-16.6,x1,y+17.25)],25);
+    let solid=shed;
+    for(const [b,c] of [[.42,11.98-.42*y],[-.40,11.98+.40*y]]){
+      const len=Math.hypot(b,1);
+      solid=solid.trimByPlane([0,b/len,-1/len],-z(c)/len);
+    }
+    sheds.push(solid.intersect(full));
+    clearing.push(footprint([rect(x0+.02,y-16.6,x1-.02,y+17.25)],25)
+      .trimByPlane([0,0,1],z(5.85)));
+  }
+}
+const mainHalls=union([volumes[0][1].subtract(union(clearing)),...sheds]);
+// De kleinere gebouwen hebben eigen laaddocks op de lange buitengevels.
+const nodes=[
+  ['building:veilinghallen',surfaceOnly(mainHalls)],
+  ...volumes.slice(1).map(([label,solid],i)=>{
+    const edges=longWalls(groups[i+1][2][0],44);
+    const loading=edges.flatMap(([a,b])=>facadeRow(a,b,1.2,4.6,14.4,6.2,.92,6));
+    return [`building:${label}`,surfaceOnly(solid.subtract(union(loading)))];
+  }),
+];
+
 const catalog = {
   "name": "Royal FloraHolland Rijnsburg",
   "origin": [
@@ -151,7 +222,7 @@ const catalog = {
   "sources": [
     "https://www.royalfloraholland.com/over-ons/de-cooperatie/onze-locaties",
     "https://www.avecodebondt.nl/projecten/doorontwikkeling-bloemenveiling-florapark-rijnsburg",
-    "https://www.ahn.nl/ahn-viewer",
+    "https://lokaleregelgeving.overheid.nl/CVDR661311/1", "https://www.ahn.nl/dataroom",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0537100000011326",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0537100001536984",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0537100001536944",
