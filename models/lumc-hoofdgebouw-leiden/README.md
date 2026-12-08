@@ -10,13 +10,13 @@ Ziekenhuisgebouw 1 aan de Albinusdreef, met afzonderlijke dakvolumes, licht- en 
 
 ## Maten en controle
 
-Dakvlakken zijn afzonderlijk afgeleid uit de dominante AHN-DSM-metingen. Kleine technische opbouwen, dakranden en het helikopterplatform zijn vereenvoudigd. Het onderzoeksgebouw en de parkeergarage houden hun afzonderlijke kaartgeometrie.
+De hoge ziekenhuisvleugels zijn als rechthoekige bouwdelen teruggebouwd, met eigen dakpeilen en leesbaar gevelritme. De technische opbouw tot NAP +66,33 m, de helikoptermarkering en de verschillende lage verbindingen zijn opgenomen. De ramen zijn als ondiep reliëf benaderd.
 
-Vier modelaanzichten zijn naast de PDOK-reconstructie gelegd. In de volledige uitsnede van 310 × 310 mm op 1:1000 is het landmark in de 3MF gecontroleerd.
+Vergelijking op vier aanzichten met PDOK en de vorige versie. De volledige kaartuitsnede is als 3MF gecontroleerd.
 
 ## Bronnen
 
 - [Gebouwinformatie of projectdocumentatie](https://www.bdarchitecten.nl/projecten/lumc-bim-model)
 - [Gebouwinformatie of projectdocumentatie](https://www.student.universiteitleiden.nl/binaries/content/assets/geneeskunde-lumc/handleidingen/plattegrond-gebouwen-lumc.pdf)
-- [AHN](https://www.ahn.nl/ahn-viewer)
+- [AHN](https://www.ahn.nl/dataroom)
 - [PDOK Basisregistratie Adressen en Gebouwen](https://www.pdok.nl/introductie/-/article/basisregistratie-adressen-en-gebouwen-ba-1)
