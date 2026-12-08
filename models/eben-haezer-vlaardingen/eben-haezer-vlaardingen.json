@@ -1,0 +1,112 @@
+{
+  "name": "Eben Haëzer (Vlaardingen)",
+  "file": "eben-haezer-vlaardingen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    83872,
+    436217
+  ],
+  "xAxis": [
+    0.0253045728655297,
+    0.9996797880281931
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -14.45,
+      -4.45
+    ],
+    [
+      -14.2,
+      -1.9
+    ],
+    [
+      -14.22,
+      0.84
+    ],
+    [
+      -14.31,
+      3.66
+    ],
+    [
+      -13,
+      6.32
+    ],
+    [
+      -10.15,
+      6.82
+    ],
+    [
+      -6.72,
+      6.8
+    ],
+    [
+      -2.4,
+      6.92
+    ],
+    [
+      1.29,
+      6.84
+    ],
+    [
+      5.08,
+      6.81
+    ],
+    [
+      8.93,
+      6.73
+    ],
+    [
+      12.28,
+      6.65
+    ],
+    [
+      15.51,
+      5.81
+    ],
+    [
+      16.19,
+      2.78
+    ],
+    [
+      16.28,
+      0.32
+    ],
+    [
+      16.2,
+      -2.14
+    ],
+    [
+      14.7,
+      -4.38
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0622100000055944"
+  ],
+  "description": "Christelijke gereformeerde kerk met een vierkante ingangstoren onder een laag schilddak, langwerpige kerkzaal onder een zadeldak en een lage achteraanbouw.",
+  "realWorld": {
+    "address": "Emmastraat 116, Vlaardingen",
+    "bagConstruction": 1923,
+    "firstService": 1921,
+    "renovation": 1967,
+    "currentUse": "Christelijke Gereformeerde Kerk Vlaardingen",
+    "groundNapM": 0.02,
+    "naveRidgeNapM": 11.44,
+    "highestAHNNapM": 14.536,
+    "towerRoofTopNapM": 14.63
+  },
+  "sources": [
+    "https://cgk.nl/gemeenten/vlaardingen/",
+    "https://hvv-vlaardingen.nl/wp-content/uploads/2022/01/TIJDschrift_89_september_2003.pdf#page=20",
+    "https://hvv-vlaardingen.nl/fotos/kerken/",
+    "https://www.ernstlohmann.nl/index.php/vlaardingen/emmastraat-in-vlaardingen",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0622100000055944",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "eben-haezer-vlaardingen-1-1000.stl"
+  ]
+}
