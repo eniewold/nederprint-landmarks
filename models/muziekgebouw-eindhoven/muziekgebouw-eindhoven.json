@@ -1,0 +1,50 @@
+{
+  "name": "Muziekgebouw Eindhoven",
+  "file": "muziekgebouw-eindhoven.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    161453,
+    383323
+  ],
+  "xAxis": [
+    0.9423498307599323,
+    0.33462934190941324
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -71,
+      -37
+    ],
+    [
+      -72,
+      12
+    ],
+    [
+      -73,
+      33
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0772100001010132"
+  ],
+  "description": "Muziekgebouw met verhoogde afgeplatte schildkap van de Grote Zaal, dak van de Kleine Zaal, voorbouw en foyer. Het gedeelde BAG-pand behoudt de dakmassa van de winkelvleugels, passages en koepels als vereenvoudigde omgeving.",
+  "realWorld": {
+    "groundNapM": 16.95,
+    "mainHallRoofNapM": 46.33,
+    "smallerHallRoofNapM": 42.05
+  },
+  "sources": [
+    "PDOK BAG 0772100001010132 en actuele orthofoto, AHN5 DSM/DTM (0,5 m), geraadpleegd 8 december 2026",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0772100001010132",
+    "https://mge.nl/geschiedenis/",
+    "https://mge.nl/stories/een-kijkje-in-onze-foyers/",
+    "https://www.architectuur.nl/project/muziekgebouw-frits-philips-eindhoven/",
+    "https://www.heuveleindhoven.nl/heuvelvernieuwt/"
+  ],
+  "printFiles": [
+    "muziekgebouw-eindhoven-1-1000.stl"
+  ]
+}
