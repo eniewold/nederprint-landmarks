@@ -1,0 +1,72 @@
+{
+  "name": "Schakelkerk (Oude Wetering)",
+  "file": "schakelkerk-oude-wetering.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    104346,
+    469609
+  ],
+  "xAxis": [
+    0.9833501910751581,
+    0.1817206694695185
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      13.7,
+      -5.27
+    ],
+    [
+      13.93,
+      -3.18
+    ],
+    [
+      13.94,
+      -1.39
+    ],
+    [
+      13.94,
+      0.39
+    ],
+    [
+      13.97,
+      2.18
+    ],
+    [
+      13.8,
+      4.4
+    ],
+    [
+      10.86,
+      4.59
+    ],
+    [
+      7.85,
+      4.65
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1884100000001497"
+  ],
+  "description": "Kerk uit 1691 met een dwarsvleugel uit 1843, een fronton aan de Kerkstraat en een zeskantig klokkentorentje boven de dakontmoeting.",
+  "realWorld": {
+    "address": "Kerkstraat 11, Oude Wetering",
+    "construction": "1691, uitgebreid in 1843",
+    "monumentId": "7110",
+    "groundNapM": -0.05,
+    "ahnTopNapM": 15.823,
+    "bagFootprintM2": 332.6
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/7110",
+    "https://pgoudewetering.nl/",
+    "https://commons.wikimedia.org/wiki/Category:Nederlandse_Hervormde_Kerk_(Oude_Wetering)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1884100000001497",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "printFiles": [
+    "schakelkerk-oude-wetering-1-1000.stl"
+  ]
+}
