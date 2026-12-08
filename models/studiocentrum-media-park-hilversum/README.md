@@ -4,8 +4,8 @@ Bestanden:
 
 | Bestand | Inhoud |
 | --- | --- |
-| `studiocentrum-media-park-hilversum.glb` | Catalogusbron in meters: node `building:studiocomplex` (de hal van het Decorcentrum met het sheddak, de technische gebouwen aan de noordkant, het middenblok, het Studiocentrum met de hoge studiostrook en de oostvleugel, en de koker van de loopbrug op het dak, als één gesloten solid) |
-| `studiocentrum-media-park-hilversum-1-1000.stl` | Het complex op 1:1000 met de onderkant (NAP +3,8 m) op het printbed (162,5 × 405,6 × 20,2 mm) |
+| `studiocentrum-media-park-hilversum.glb` | Catalogusbron in meters: node `building:studiocomplex` (de hal van het Decorcentrum met het sheddak, de technische gebouwen aan de noordkant, het middenblok, het Studiocentrum met de hoge studiostrook en de oostvleugel, en de loopbrug naar het station met haar trappentoren en twee perrontorens, als één gesloten solid) |
+| `studiocentrum-media-park-hilversum-1-1000.stl` | Het complex op 1:1000 met de onderkant (NAP +3,8 m) op het printbed (231,6 × 405,6 × 20,2 mm, met de loopbrug tot het station) |
 | `studiocentrum-media-park-hilversum.json` | Catalogusitem met RD-georeferentie, het vervangen BAG-pand, hoofdmaten en bronnen |
 
 De GLB is in meters met de glTF-conventie Y omhoog. De oorsprong ligt op RD
@@ -63,18 +63,28 @@ Opbouw (hoogtes in NAP):
   (steek 12,0 m, nok +17,75 m, 47 graden), die aan de oostgevel uitlopen in een
   driehoekige erker van 3 m diep (BAG).
 - **Loopbrug naar station Hilversum Media Park**: een ronde koker van 4,8 m
-  breed met de kruin op +19,80 m, op de noordrand van het dak van het
-  Studiocentrum, van gevel tot gevel (86 m).
+  breed met de kruin op +19,80 m en de onderkant op +15,7 m, 164 m lang. Hij
+  begint in de trappentoren aan de westkant (7,0 × 13,5 m, +20,2 m), loopt
+  over de noordrand van het dak van het Studiocentrum (86 m) en daarna vrij
+  over de weg en het spoor naar de twee perrontorens (5,6 × 5,5 m, +20,7 m)
+  met hun lagere trapblokken (+15,3 en +17,5 m). Tussen het pand en de eerste
+  toren (42 m) en tussen de torens (17 m) is het model eronder open.
 
 De loopbrug is in de BGT één overbruggingsdeel
 (`G0402.46d045a79f214a218aaea15c02bcd0c6`, relatieve hoogteligging 3) van
 ruim 170 m. De BAG-contour volgt hem alleen waar hij over het Studiocentrum
-loopt: de trappentoren aan de westkant, de 72 m over de weg en het spoor en de
-twee perrontorens liggen buiten het pand en staan daarom niet in het model. In
-de PDOK-tegels van deze uitsnede is geen brugobject gevonden. Met
-`node scripts/generate-studiocentrum-media-park-hilversum.mjs --loopbrug
-volledig --out <map>` bouwt het script ook die delen (koker met de onderkant
-op +15,7 m, torens tot +20,7 m, het model wordt dan 231,7 m breed).
+loopt; de trappentoren, de overspanning en de perrontorens liggen buiten het
+pand. PDOK legt het overbruggingsdeel en de dekken van de twee perrontorens
+plat op de weg, het spoor en de perrons. Het model vervangt die drie vlakken
+(`replacesTerrain`, bepaald met `scripts/replaces-terrain.mjs`); het maaiveld
+eronder blijft staan. Het dek van de westelijke trappentoren
+(`G0402.b10efc4a57384c54870c6a14ab2a3309`) ligt maar voor 65 % onder het model
+en blijft een PDOK-vlak. In de bruggenlaag van de webshop vervalt het
+gegenereerde model van deze loopbrug (`hilversum-brug-215c33b3`), omdat het
+landmark zijn dek vervangt. Met `node
+scripts/generate-studiocentrum-media-park-hilversum.mjs --loopbrug pand --out
+<map>` bouwt het script alleen de koker op het dak van het pand (het model is
+dan 162,5 m breed en vervangt geen terrein).
 
 Vergelijking met het AHN-DSM (0,5 m): binnen de BAG-contour ligt 93,4 % van de
 circa 150.000 cellen binnen 0,5 m, 96,6 % binnen 1 m en 98,1 % binnen 2 m
@@ -85,17 +95,20 @@ glasvlakken van het sheddak (een strook van één cel per tand), op de
 dwarsmuren (in het model 1,2 m breed, in het echt ruim 0,5 m), op de dakranden
 en onder de boomkronen langs de westgevel.
 
-Printbaar op 1:1000 en 1:2000: zonder de doorgang heeft het model geen
-ondervlak dat vlakker hangt dan 45 graden; het script controleert dat. De
-doorgang van 5,8 m is het enige wat de export aanvult. Met Ondersteuning v3.0
-groeit het volume op 1:1000 van 487,7 naar 497,3 cm³: dat is de voet van
-0,25 mm die de export onder het model legt (9,5 cm³) plus 0,1 cm³ opvulling,
-zonder printbare delen die ongedragen blijven; op 1:2000 van 61,0 naar
-63,3 cm³. De dunste delen zijn de dwarsmuren (1,2 m) en het smalle luchtkanaal
+Printbaar op 1:1000 en 1:2000: zonder de loopbrug en de doorgang heeft het
+model geen ondervlak dat vlakker hangt dan 45 graden; het script controleert
+dat. De export vult de doorgang van 5,8 m aan en zet steun onder de vrije
+overspanning van de loopbrug (de koker is op 1:2000 2,4 mm dik en hangt daar
+21 en 8,5 mm vrij). Met Ondersteuning v3.0 groeit het volume op 1:1000 van
+492,5 naar 503,1 cm³: de voet van 0,25 mm die de export onder het model legt
+plus de steun onder de koker, zonder printbare delen die ongedragen blijven;
+op 1:2000 van 61,6 naar 64,2 cm³. De dunste delen zijn de dwarsmuren (1,2 m) en het smalle luchtkanaal
 op het middenblok (1,2 m).
 
 Geschat: de onderkant van de koker (afgevlakt op +15,7 m, in het DSM niet te
-zien) en de sokkel eronder; de breedte van de dwarsmuren (verdikt tot 1,2 m);
+zien) en de sokkel eronder; de torens van de loopbrug als dichte blokken tot
+de grond (in het echt glazen lift- en trappenhuizen), hun plattegrond en
+hoogtes uit het AHN-DSM en de luchtfoto; de breedte van de dwarsmuren (verdikt tot 1,2 m);
 de helling van de glasvlakken van het sheddak (op de grens van de resolutie);
 de peilen van de raamstroken en de onderkant van de doorgang (van een foto);
 het trappenhuis voor de zuidgevel, dat als dichte cilinder tot de grond loopt
@@ -103,7 +116,7 @@ het trappenhuis voor de zuidgevel, dat als dichte cilinder tot de grond loopt
 piramidekap (achtkant, top uit het DSM). De zuidgevel en de uitbouw aan de
 westgevel volgen de dakrand uit het AHN, 1,05 en 2,4 m buiten de BAG-lijn.
 
-Weggelaten: de loopbrug buiten het pand (zie hierboven); de zonnepanelen; het
+Weggelaten: de trap aan de oostgevel onder de loopbrug en eventuele tussensteunen van de overspanning (in het DSM niet te zien); de zonnepanelen; het
 stalen vakwerk op het dak van de studiostrook, de ventilatoren op het
 koeltorenblok en de schachten langs de oostgevel van de studiostrook (dunner
 of lager dan 0,9 m); losse dakunits en kanalen kleiner dan ongeveer 1,5 m; de

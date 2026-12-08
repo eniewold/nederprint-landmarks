@@ -1,14 +1,16 @@
 // Studiocomplex op het Media Park in Hilversum: het Decorcentrum (de grote hal
 // met het sheddak), het middenblok, het Studiocentrum (het lange gebouw met de
 // hoge studiostrook en de oostvleugel met vier lichtkappen), de technische
-// gebouwen aan de noordkant en de loopbrug naar station Hilversum Media Park
-// waar die over het dak van het Studiocentrum loopt. Eén BAG-pand
-// (0402100001618010) van 37.665 m², in de 3D BAG een vlak blok
-// (lod11_fallback).
+// gebouwen aan de noordkant en de loopbrug naar station Hilversum Media Park:
+// de koker over het dak van het Studiocentrum, de trappentoren aan de westkant
+// en de overspanning over de weg en het spoor naar de twee perrontorens. Eén
+// BAG-pand (0402100001618010) van 37.665 m², in de 3D BAG een vlak blok
+// (lod11_fallback); de loopbrug buiten het pand is in de BGT een
+// overbruggingsdeel.
 //
 //   node scripts/generate-studiocentrum-media-park-hilversum.mjs            # 1:1000
 //   node scripts/generate-studiocentrum-media-park-hilversum.mjs --scale 2000
-//   node scripts/generate-studiocentrum-media-park-hilversum.mjs --loopbrug volledig --out <map>
+//   node scripts/generate-studiocentrum-media-park-hilversum.mjs --loopbrug pand --out <map>
 //
 // Het model staat in het stelsel van het complex: de oorsprong ligt op RD
 // (140288, 472249), midden in het middenblok, +u (de modelas X) wijst 15,39
@@ -39,11 +41,11 @@ const X_AXIS = [Math.cos((ANGLE * Math.PI) / 180), Math.sin((ANGLE * Math.PI) / 
 const GROUND_NAP = 4.3;
 const rel = (nap) => nap - GROUND_NAP;
 const BASE = rel(3.8);
-// `--loopbrug volledig` bouwt ook het deel van de loopbrug buiten de
-// pandcontour (de trappentoren aan de westkant, de overspanning over de weg en
-// het spoor en de twee perrontorens). Standaard staat alleen het deel op het
-// dak van het pand in het model.
-const BRIDGE_FULL = flag("--loopbrug", "pand") === "volledig";
+// De loopbrug staat er standaard helemaal in, ook buiten de pandcontour (de
+// trappentoren aan de westkant, de overspanning over de weg en het spoor en de
+// twee perrontorens). `--loopbrug pand` laat alleen het deel op het dak van
+// het pand staan.
+const BRIDGE_FULL = flag("--loopbrug", "volledig") !== "pand";
 
 // Blok van de onderkant tot een dakhoogte (NAP) op een rechthoek of veelhoek.
 const blk = (u0, v0, u1, v1, nap) => box(u0, v0, BASE, u1, v1, rel(nap));
@@ -278,8 +280,22 @@ await writeLandmark({
     // Terugval: het laagste PDOK-maaiveld op die punten, ellipsoïdisch (NAP + 43,2 m).
     groundHeight: 47.5,
     replacesBuildings: ["NL.IMBAG.Pand.0402100001618010"],
+    // De BGT-overbruggingsdelen van de loopbrug en van de twee perrontorens,
+    // die PDOK plat op de weg, het spoor en de perrons legt
+    // (scripts/replaces-terrain.mjs). Het dek van de westelijke trappentoren
+    // (G0402.b10efc4a57384c54870c6a14ab2a3309) ligt maar voor 65 % onder het
+    // model en blijft staan.
+    ...(BRIDGE_FULL
+      ? {
+          replacesTerrain: [
+            "G0402.46d045a79f214a218aaea15c02bcd0c6",
+            "G0402.79ab3c72126a43fa9023f0a465390b61",
+            "G0402.d1fc2f659e174e31a3c3c4d9be39055a",
+          ],
+        }
+      : {}),
     description:
-      "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (140288, 472249), midden in het middenblok, op het laagste maaiveld (NAP +4,3 m, de expeditiestraat aan de noordwestkant). +X wijst 15,39 graden noord van oost, haaks op de lange gevels, +Y langs die gevels naar het noordnoordwesten. Eén node building:studiocomplex: de hal van het Decorcentrum (NAP +15,75 m) met veertien sheddaktanden (steek 6,0 m, nok +18,95 m, goot +16,07 m, glas op het noorden), vier dwarsmuren en de installaties op het vlakke dakdeel; de technische gebouwen aan de noordkant met het koeltorenblok (+15,32 m); het middenblok (+22,21 m) met het luchtkanaal op het dak, het lagere oostdeel (+18,37 m) met de piramidekap en de lage glazen pui; het Studiocentrum (+14,72 m) met de hoge studiostrook (+21,42 m) en zeven dakopbouwen, de oostvleugel met vier lichtkappen (+17,75 m) en hun driehoekige erkers, de patio, de overdekte doorgang en het ronde trappenhuis in de zuidgevel; en de koker van de loopbrug naar het station (kruin +19,80 m) op de noordrand van het Studiocentrum, tot aan de gevels van het pand. Onderkant op NAP +3,8 m; het terrein ligt aan de zuid- en oostkant 3 tot 4 m hoger dan aan de noordwestkant. Vervangt de PDOK-reconstructie van het BAG-pand. Nodenaam klasse:label bepaalt de materiaalklasse.",
+      "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (140288, 472249), midden in het middenblok, op het laagste maaiveld (NAP +4,3 m, de expeditiestraat aan de noordwestkant). +X wijst 15,39 graden noord van oost, haaks op de lange gevels, +Y langs die gevels naar het noordnoordwesten. Eén node building:studiocomplex: de hal van het Decorcentrum (NAP +15,75 m) met veertien sheddaktanden (steek 6,0 m, nok +18,95 m, goot +16,07 m, glas op het noorden), vier dwarsmuren en de installaties op het vlakke dakdeel; de technische gebouwen aan de noordkant met het koeltorenblok (+15,32 m); het middenblok (+22,21 m) met het luchtkanaal op het dak, het lagere oostdeel (+18,37 m) met de piramidekap en de lage glazen pui; het Studiocentrum (+14,72 m) met de hoge studiostrook (+21,42 m) en zeven dakopbouwen, de oostvleugel met vier lichtkappen (+17,75 m) en hun driehoekige erkers, de patio, de overdekte doorgang en het ronde trappenhuis in de zuidgevel; en de loopbrug naar station Hilversum Media Park: een ronde koker van 4,8 m (kruin +19,80 m, onderkant +15,7 m) van de trappentoren aan de westkant over de noordrand van het Studiocentrum en vrij over de weg en het spoor naar de twee perrontorens (+20,7 m), samen 164 m; buiten het pand open eronder. Onderkant op NAP +3,8 m; het terrein ligt aan de zuid- en oostkant 3 tot 4 m hoger dan aan de noordwestkant. Vervangt de PDOK-reconstructie van het BAG-pand. Nodenaam klasse:label bepaalt de materiaalklasse.",
     realWorld: {
       lengthM: +(box3.max[0] - box3.min[0]).toFixed(2),
       widthM: +(box3.max[1] - box3.min[1]).toFixed(2),
