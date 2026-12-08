@@ -10,12 +10,13 @@ Kantoor langs de A44 met een onregelmatige driehoekige plattegrond, lagere entre
 
 ## Maten en controle
 
-De grote daken, entree-overkapping en licht verhoogde opbouwen volgen de 3D BAG en luchtfoto. Kleine installaties en geveldetails zijn gegroepeerd.
+De vijflaagse gevel, langgerekte glasstroken en de lichtopbouw boven het centrale atrium zijn uitgewerkt. Het atrium blijft aan de binnenkant dicht voor de print. Raam- en strookdieptes zijn uit de architectenfoto’s afgeleid.
 
-Vier modelaanzichten zijn naast de PDOK-reconstructie gelegd. In de volledige uitsnede van 125 × 125 mm op 1:1000 is het landmark in de 3MF gecontroleerd.
+Vergelijking op vier aanzichten met PDOK en de vorige versie. De volledige kaartuitsnede is als 3MF gecontroleerd.
 
 ## Bronnen
 
 - [Gebouwinformatie of projectdocumentatie](https://www.breeam.nl/projecten/avery-dennison-17994)
-- [AHN](https://www.ahn.nl/ahn-viewer)
+- [AHN](https://www.ahn.nl/dataroom)
 - [PDOK Basisregistratie Adressen en Gebouwen](https://www.pdok.nl/introductie/-/article/basisregistratie-adressen-en-gebouwen-ba-1)
+- [Projectfoto’s en geometrie](https://paulderuiter.nl/en/projects/avery-dennison)
