@@ -1,0 +1,54 @@
+{
+  "name": "Schouwburg Odeon Zwolle",
+  "file": "odeon-zwolle.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    202853,
+    502768
+  ],
+  "xAxis": [
+    0.9316912275855489,
+    0.36325123047297836
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -28,
+      8
+    ],
+    [
+      -24,
+      -7
+    ],
+    [
+      -17,
+      -19
+    ],
+    [
+      16,
+      -20
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0193100000042207"
+  ],
+  "description": "Schouwburg Odeon met de boogramen aan de Blijmarkt, de historische kap, de foyer en de latere theaterzalen rond de binnenhof.",
+  "realWorld": {
+    "groundNapM": 2.85,
+    "mainHallRidgeNapM": 18.75,
+    "secondHallRidgeNapM": 21.04
+  },
+  "sources": [
+    "PDOK BAG 0193100000042207, AHN5 DSM/DTM (0,5 m), actuele orthofoto, 8 december 2026",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0193100000042207",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/41565",
+    "https://www.zwolle.nl/erfgoed/odeon",
+    "https://www.locaties.nl/locatie/schouwburg_odeon-70739",
+    "https://www.zwolsetheaters.nl/organisatie"
+  ],
+  "printFiles": [
+    "odeon-zwolle-1-1000.stl"
+  ]
+}
