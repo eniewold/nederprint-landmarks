@@ -15,47 +15,87 @@
   "groundOffsetMetres": 0,
   "groundSamplePoints": [
     [
-      -31,
-      -15
+      5,
+      -36
     ],
     [
-      -31,
-      0
+      15,
+      -40
+    ],
+    [
+      25,
+      -36
+    ],
+    [
+      -22,
+      -40
     ],
     [
       -4,
-      -42
-    ],
-    [
-      11,
-      -42
+      -44
     ]
   ],
+  "groundHeight": 48.78,
   "replacesBuildings": [
     "NL.IMBAG.Pand.0402100001624069",
-    "NL.IMBAG.Pand.0402100001617959"
+    "NL.IMBAG.Pand.0402100001617959",
+    "NL.IMBAG.Pand.0402100001627922",
+    "NL.IMBAG.Pand.0402100001626442"
   ],
-  "description": "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (140373,47, 471950,63), het hart van de kubus, op het maaiveld (NAP +5,1 m), +X langs de gevels naar het oosten (15,4 graden vanaf de RD-X-as) en +Y loodrecht daarop. Eén node building:kubus: de vierkante kubus van 55,2 m met een vlak dak op +28,4 m, een lage rand van 2 m breed tegen de zuidoosthoek (+9,2 m) en vier dakopstanden. Onderkant op 0,5 m onder het maaiveld; alle vlakken wijzen omhoog of staan verticaal. Vervangt de PDOK-reconstructie van de kubus en van het ondergrondse pand eromheen. Nodenaam klasse:label bepaalt de materiaalklasse.",
+  "description": "Oorsprong op het hart van de kubus, z = 0 op het wateroppervlak van de vijver zoals PDOK dat legt (NAP +5,62 m), +X op 15,4 graden in RD langs de zuidgevel naar het oosten, +Y naar het noorden. Kubus van 55,2 x 55,2 m met het dak op NAP +33,51 m, voegen van de glashuid per bouwlaag, dakrand, wigvormige lichtstraat met loopbrug en de dakinstallaties; open plint met W-kolommen aan de noordgevel, teruggelegde pui aan de oostgevel, heldere pui aan de zuidgevel en een heldere strook aan de westgevel; zwevende doos om de zuidoosthoek op W-kolommen; terras en loopsteiger; de cascadevijver in zes etappes (water) binnen betonnen randen en stuwen; het paviljoen aan de zuidrand met begroeid dak. Drie nodes: building, water (attributen van het BGT-waterdeel) en vegetation. Voetafdruk uit de BAG en de BGT, hoogtes uit het AHN, het paviljoen uit de PDOK-gebouwtegel en de luchtfoto; plint, kolommen, onderkant van de doos en voegen geschat van foto's.",
   "printFiles": [
     "beeld-en-geluid-1-1000.stl"
   ],
   "realWorld": {
-    "lengthM": 57.3,
-    "widthM": 57.4,
-    "highestPointM": 30.4,
+    "groundNapM": 5.62,
+    "baseNapM": 4,
     "cubeM": [
       55.2,
       55.2
     ],
-    "roofM": 28.4,
-    "rimM": 9.2,
-    "groundNapM": 5.1,
-    "baseM": -0.5
+    "roofNapM": 33.51,
+    "parapetNapM": 33.87,
+    "highestPointNapM": 35.7,
+    "skinEdgeNapM": 14.09,
+    "storeyM": 3.296,
+    "podNapM": [
+      10.4,
+      14.3
+    ],
+    "pondStageNapM": [
+      5.72,
+      6,
+      6.45,
+      6.85,
+      7.2,
+      7.5
+    ],
+    "pondWaterAreaM2": 2345,
+    "pavilionM": [
+      22.9,
+      8.8
+    ],
+    "pavilionRoofNapM": 13.1,
+    "roofUnits": 24,
+    "estimates": [
+      "voegen van de glashuid: één per bouwlaag van 3,3 m (in het echt een raster van 2244 panelen van circa 1,6 x 1,65 m), 0,35 m diep",
+      "plint: diepte van de teruggelegde puien (noord 2,4 m, oost 3,0 m, zuid 0,6 m, west 0,5 m) en hun lengte van foto's; de hoogte volgt de paneelrijen",
+      "W-kolommen: vier V's per zijde, 1,2 m dik in plaats van circa 0,8 m; aantal en plaats van foto's",
+      "zwevende doos: onderkant NAP +10,4 m van een foto (bovenkant +14,3 m uit het AHN); vensterband als nis van 0,3 m",
+      "lichtstraat: opstand +34,35 m met vijftien verdiepte glasvelden in plaats van de werkelijke roedeverdeling",
+      "dakrand aan de noord- en oostzijde gelijk genomen aan de gemeten zuid- en westzijde",
+      "terras 0,3 m boven het PDOK-water (AHN: NAP +5,0 m, PDOK legt het water op +5,62 m)",
+      "vijver: etappe 1 op 0,1 m boven het PDOK-water, de andere etappes op de stuwkruinen uit het AHN; randen en stuwen 0,5 m breed (BGT: stuwen 0,3 m)",
+      "paviljoen: omtrek en hoogte uit de PDOK-gebouwtegel, dakrand 0,9 m en twee units van de luchtfoto; dat het dakveld begroeid is (sedum) is een aanname naar de kleur op de luchtfoto's van 2023 tot 2026"
+    ]
   },
   "sources": [
-    "https://nl.wikipedia.org/wiki/Nederlands_Instituut_voor_Beeld_en_Geluid",
-    "PDOK BAG panden 0402100001624069 en 0402100001617959, EPSG:28992",
-    "PDOK AHN DSM/DTM 0,5 m via WCS: het dak, de zijden en het maaiveld rond de voet",
-    "PDOK luchtfoto (Actueel_orthoHR)"
+    "https://nl.wikipedia.org/wiki/Nederlands_Instituut_voor_Beeld_en_Geluid (54 x 54 m, 26 m hoog, begane grond plus 7 verdiepingen, 2244 glaspanelen, de vijver daalt in zes etappes als cascade af naar de zuidgevel, de tuin ligt op de parkeergarage)",
+    "PDOK BAG panden 0402100001624069, 0402100001617959, 0402100001627922 en 0402100001626442; BGT waterdeel W0155.d74a4611ac8e403f8e4328438b7d6114; 2026-12-08",
+    "AHN DSM en DTM 0,5 m via de PDOK-WCS (service.pdok.nl/rws/ahn/wcs/v1_0, dsm_05m en dtm_05m)",
+    "3D BAG LoD2.2 van pand 0402100001624069 (api.3dbag.nl), als controle van de dakdelen",
+    "PDOK 3D-gebouwtegel en -terreintegel (hoogte van het paviljoen, wateroppervlak van de vijver)",
+    "PDOK luchtfoto's 2016 tot en met 2026 (service.pdok.nl/hwh/luchtfotorgb/wms/v1_0)",
+    "https://commons.wikimedia.org/wiki/Category:Building_of_Netherlands_Institute_for_Sound_and_Vision (foto's, alleen als visuele referentie)"
   ]
 }
