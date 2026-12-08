@@ -78,20 +78,76 @@ function buildPart(outline,[a,b,c]) {
   return footprint(outline,86).trimByPlane([a/length,b/length,-1/length],-z(c)/length);
 }
 const groups = data.main;
-const volumes = groups.map(([label,low,outline,roofs]) => {
-  const groundForm=footprint(outline,86);
-  const component = union([footprint(outline,low), ...roofs.map(([plane,ring]) =>
-    buildPart(ring,plane).intersect(groundForm))]).simplify(.0002);
-  return [label,component];
-});
 
-const additions = [
-  prism(rect(46.8,62.2,68.3,78.0),z(47.86),z(48.58)),
-  prism(rect(53.8,65.6,55.25,74.9),z(48.52),z(48.98)),
-  prism(rect(59.5,65.6,60.95,74.9),z(48.52),z(48.98)),
-  prism(rect(55.16,69.65,59.62,70.98),z(48.52),z(48.98)),
+// Ingewerkte gevelopeningen met een oplopende bovenzijde voor de print.
+// De gevelbanden liggen in het bestaande gevelvlak over de volle hoogte.
+function facadeRow(a,b,low,high,pitch,width,depth,margin=1.3) {
+  const [dx,dy]=[b[0]-a[0],b[1]-a[1]];
+  const length=Math.hypot(dx,dy);
+  const [tx,ty]=[dx/length,dy/length];
+  const [nx,ny]=[ty,-tx];
+  const count=Math.floor((length-2*margin+pitch-width)/pitch);
+  const start=(length-(count-1)*pitch-width)/2;
+  const point=(along,offset,nap)=>[a[0]+along*tx+offset*nx,a[1]+along*ty+offset*ny,z(nap)];
+  return Array.from({length:Math.max(count,0)},(_,i)=>{
+    const x=start+i*pitch;
+    const rise=depth+.48;
+    return Manifold.hull([-depth,.35].flatMap(d=>
+      [point(x,d,low),point(x+width,d,low),point(x,d,high+(d>0?rise:0)),point(x+width,d,high+(d>0?rise:0))]));
+  });
+}
+function orderedWall(points) {
+  return polygonArea(points)>0 ? points : [...points].reverse();
+}
+function longWalls(points,limit) {
+  const p=orderedWall(points);
+  return p.map((a,i)=>[a,p[(i+1)%p.length]]).filter(([a,b])=>Math.hypot(b[0]-a[0],b[1]-a[1])>=limit);
+}
+function surfaceOnly(solid) {
+  return union(solid.decompose().filter(part=>part.volume()>0)).simplify(.0002);
+}
+
+
+// Rechthoekige torens en plinten zijn per bouwvleugel opnieuw uitgemeten.
+// Eerst de lage vleugels, dan de hogere, doorgaande buitenwanden.
+const profile=groups[0][2];
+const bagVolume=footprint(profile,86);
+const lowRoofs=groups[0][3].filter(([[,,height]])=>height<38).map(([plane,rings])=>buildPart(rings,plane).intersect(bagVolume));
+const wings=[
+  { box:[-87,56,-61,103], top:27.5, first:7, title:'westvleugel' },
+  { box:[-91,-56,-61,56], top:25.48, first:6, title:'lange westvleugel' },
+  { box:[-18,33,27,64], top:44.34, first:10, title:'noordelijke beddentoren' },
+  { box:[-15,37,29,53], top:48.82, first:39, title:'dakverdieping' },
+  { box:[42,38,74,79.18], top:48.13, first:10, title:'helikoptervleugel' },
+  { box:[29.5,-12.1,65.6,22.9], top:44.38, first:9, title:'oostelijke beddentoren' },
+  { box:[32.0,-11.88,55.8,20.56], top:48.77, first:38.2, title:'dakverdieping' },
+  { box:[-5.3,-53,36.3,-14.5], top:48.24, first:9, title:'centrale beddentoren' },
+  { box:[18.1,-91.7,58.4,-59.1], top:48.22, first:8, title:'zuidelijke beddentoren' },
 ];
-const nodes = [['building:ziekenhuis',union([volumes[0][1],...additions]).simplify(.0002)]];
+const wallMasses=wings.map(({box:r,top})=>footprint([rect(...r)],top).intersect(bagVolume));
+const cuts=wings.flatMap(({box:r,top,first})=>{
+  const walls=longWalls(rect(...r),18);
+  const levels=Array.from({length:Math.floor((top-first-2.0)/3.7)+1},(_,i)=>first+3.7*i);
+  return walls.flatMap(([a,b])=>levels.flatMap(h=>facadeRow(a,b,h,h+1.50,5.25,3.55,.52,1.9)));
+});
+const penthouse=[
+  prism(rect(32.4,25.9,51.2,39.75),z(42.15),z(56.56)),
+  prism(rect(35.3,28.6,47.7,39.5),z(56.4),z(59.70)),
+  prism(rect(37.1,30.12,45.30,38.85),z(59.6),z(65.48)),
+  prism(rect(39.82,34.60,43.32,38.12),z(65.32),z(66.33)),
+  prism(rect(-0.2,39.7,18.1,48.65),z(48.6),z(50.18)),
+];
+// Markering op het vlakke helikopterplatform, verbonden met de dakplaat.
+const helipad=[
+  prism(rect(46.7,63.15,68.9,78.35),z(47.86),z(48.58)),
+  prism(rect(53.8,65.7,55.35,74.9),z(48.52),z(48.98)),
+  prism(rect(59.5,65.7,61.05,74.9),z(48.52),z(48.98)),
+  prism(rect(55.16,69.65,59.72,71.0),z(48.52),z(48.98)),
+];
+const plinth=footprint(profile,9.3);
+const building=union([plinth,...lowRoofs,...wallMasses,...penthouse,...helipad]).subtract(union(cuts));
+const nodes=[['building:ziekenhuis',surfaceOnly(building)]];
+
 const catalog = {
   "name": "LUMC hoofdgebouw (Leiden)",
   "origin": [
@@ -109,7 +165,7 @@ const catalog = {
   "sources": [
     "https://www.bdarchitecten.nl/projecten/lumc-bim-model",
     "https://www.student.universiteitleiden.nl/binaries/content/assets/geneeskunde-lumc/handleidingen/plattegrond-gebouwen-lumc.pdf",
-    "https://www.ahn.nl/ahn-viewer",
+    "https://www.ahn.nl/dataroom",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0546100000000032"
   ]
 };
