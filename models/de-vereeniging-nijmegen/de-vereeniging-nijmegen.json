@@ -1,0 +1,50 @@
+{
+  "name": "Concertgebouw De Vereeniging (Nijmegen)",
+  "file": "de-vereeniging-nijmegen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187665,
+    428177
+  ],
+  "xAxis": [
+    0.7682835235935234,
+    -0.6401096994849554
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -51,
+      0
+    ],
+    [
+      -46.5,
+      -18.5
+    ],
+    [
+      39.3,
+      -21.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0268100000002994"
+  ],
+  "description": "De twee hoekpartijen, de lage glazen stadsfoyer, de historische concertzaal met schildvormig beëindigde zadeldakkap en de hogere toneelbouw. De afgeronde zijtorens, lagere dienstvleugels en de in 2019 voltooide backstage sluiten aan op de BAG-voetafdruk.",
+  "realWorld": {
+    "groundNapM": 31.24,
+    "concertHallRidgeNapM": 50.48,
+    "frontPavilionRoofNapM": 51.15,
+    "backstageRidgeNapM": 52.86
+  },
+  "sources": [
+    "PDOK BAG 0268100000002994, AHN5 DSM/DTM (0,5 m) en actuele orthofoto, 8 december 2026",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0268100000002994",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/523000",
+    "https://braaksmaroos.nl/project/concertgebouw-de-vereeniging/",
+    "https://commons.wikimedia.org/wiki/Category:Concertgebouw_De_Vereeniging"
+  ],
+  "printFiles": [
+    "de-vereeniging-nijmegen-1-1000.stl"
+  ]
+}
