@@ -1,4 +1,4 @@
-import { CrossSection, Manifold, union, writeLandmark } from './efteling-kit.mjs';
+import { prism, rect, CrossSection, Manifold, union, writeLandmark } from './efteling-kit.mjs';
 
 const spec = {"slug":"willem-einthovenstraat-4-oegstgeest","ground":0.59,"base":-0.55};
 const data = {
@@ -46,8 +46,53 @@ const volumes = groups.map(([label,low,outline,roofs]) => {
   return [label,component];
 });
 
-const additions = [];
-const nodes = [['building:bedrijfsgebouw',union([volumes[0][1],...additions]).simplify(.0002)]];
+
+// Ingewerkte gevelopeningen met een oplopende bovenzijde voor de print.
+// De gevelbanden liggen in het bestaande gevelvlak over de volle hoogte.
+function facadeRow(a,b,low,high,pitch,width,depth,margin=1.3) {
+  const [dx,dy]=[b[0]-a[0],b[1]-a[1]];
+  const length=Math.hypot(dx,dy);
+  const [tx,ty]=[dx/length,dy/length];
+  const [nx,ny]=[ty,-tx];
+  const count=Math.floor((length-2*margin+pitch-width)/pitch);
+  const start=(length-(count-1)*pitch-width)/2;
+  const point=(along,offset,nap)=>[a[0]+along*tx+offset*nx,a[1]+along*ty+offset*ny,z(nap)];
+  return Array.from({length:Math.max(count,0)},(_,i)=>{
+    const x=start+i*pitch;
+    const rise=depth+.48;
+    return Manifold.hull([-depth,.35].flatMap(d=>
+      [point(x,d,low),point(x+width,d,low),point(x,d,high+(d>0?rise:0)),point(x+width,d,high+(d>0?rise:0))]));
+  });
+}
+function faceBand(a,b,levels,depth,margin=1.2) {
+  const width=Math.hypot(b[0]-a[0],b[1]-a[1])-2*margin;
+  return width>1?levels.flatMap(([low,high])=>facadeRow(a,b,low,high,width,width,depth,margin)):[];
+}
+function orderedWall(points) {
+  return polygonArea(points)>0 ? points : [...points].reverse();
+}
+function longWalls(points,limit) {
+  const p=orderedWall(points);
+  return p.map((a,i)=>[a,p[(i+1)%p.length]]).filter(([a,b])=>Math.hypot(b[0]-a[0],b[1]-a[1])>=limit);
+}
+function surfaceOnly(solid) {
+  return union(solid.decompose().filter(part=>part.volume()>0)).simplify(.0002);
+}
+
+const levels=[[5.1,7.66],[9.3,11.78],[13.2,15.66]];
+const ribbon=longWalls(groups[0][2][0],23).flatMap(([a,b])=>faceBand(a,b,levels,.62,1.52));
+const entrance=faceBand([28.64,11.45],[28.64,25.43],[[1.5,4.35]],.77,1.8);
+// Het glazen atrium ligt terug achter de twee lichte gevelvleugels.
+const valley=[[9.57,-1.44],[24.71,-8.95],[26.36,-7.10],[15.35,2.84],[23.63,9.75],
+  [21.58,13.56],[9.06,6.14],[0.12,3.52],[.56,.16]];
+const glass=prism(valley,z(15.7),z(18.07));
+const seams=[
+  prism([[7.3,-.13],[23.6,-7.31],[24.01,-6.49],[7.72,.80]],z(17.92),z(18.42)),
+  prism([[7.66,4.59],[20.80,11.55],[21.21,10.66],[8.04,3.75]],z(17.92),z(18.42)),
+];
+const shape=union([volumes[0][1],glass,...seams]);
+const refined=surfaceOnly(shape.subtract(union([...ribbon,...entrance])));
+const nodes=[['building:bedrijfsgebouw',refined]];
 const catalog = {
   "name": "Bedrijfsgebouw Willem Einthovenstraat 4 (Oegstgeest)",
   "origin": [
@@ -64,7 +109,8 @@ const catalog = {
   },
   "sources": [
     "https://zoek.officielebekendmakingen.nl/gmb-2020-26291.html",
-    "https://www.ahn.nl/ahn-viewer",
+    "https://www.ectorhoogstad.com/nl/project/iff-leiden",
+    "https://www.ahn.nl/dataroom",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0579100000014812"
   ]
 };

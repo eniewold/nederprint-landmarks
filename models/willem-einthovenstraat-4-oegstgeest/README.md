@@ -10,12 +10,13 @@ Bedrijfsgebouw aan de Willem Einthovenstraat met terugliggende entree en geschei
 
 ## Maten en controle
 
-Het gevelvolume, de lage entree en de grote dakopbouwen komen uit de BAG, 3D BAG en orthofoto. Gevelstroken en losse installatieonderdelen zijn vereenvoudigd.
+De gevel is teruggebracht tot een plint en drie doorgaande glasbanden, met verdiepte entree en een V-vormige atriumopbouw. De atriumranden en geveldieptes zijn uit de architectenfoto’s geschat.
 
-Vier modelaanzichten zijn naast de PDOK-reconstructie gelegd. In de volledige uitsnede van 125 × 125 mm op 1:1000 is het landmark in de 3MF gecontroleerd.
+Vergelijking op vier aanzichten met PDOK en de vorige versie. De volledige kaartuitsnede is als 3MF gecontroleerd.
 
 ## Bronnen
 
 - [Gebouwinformatie of projectdocumentatie](https://zoek.officielebekendmakingen.nl/gmb-2020-26291.html)
-- [AHN](https://www.ahn.nl/ahn-viewer)
+- [AHN](https://www.ahn.nl/dataroom)
 - [PDOK Basisregistratie Adressen en Gebouwen](https://www.pdok.nl/introductie/-/article/basisregistratie-adressen-en-gebouwen-ba-1)
+- [Projectfoto’s en geometrie](https://www.ectorhoogstad.com/nl/project/iff-leiden)
