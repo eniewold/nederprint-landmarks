@@ -1,0 +1,32 @@
+{
+  "name": "LUMC hoofdgebouw (Leiden)",
+  "file": "lumc-hoofdgebouw-leiden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    92776,
+    464553
+  ],
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0546100000000032"
+  ],
+  "description": "Ziekenhuisgebouw 1 aan de Albinusdreef, met afzonderlijke dakvolumes, licht- en binnenhoven, techniekopbouwen en het helikopterplatform.",
+  "realWorld": {
+    "groundNapM": 0.55
+  },
+  "sources": [
+    "https://www.bdarchitecten.nl/projecten/lumc-bim-model",
+    "https://www.student.universiteitleiden.nl/binaries/content/assets/geneeskunde-lumc/handleidingen/plattegrond-gebouwen-lumc.pdf",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0546100000000032"
+  ],
+  "xAxis": [
+    0.8367643134589616,
+    0.5475632234925503
+  ],
+  "printFiles": [
+    "lumc-hoofdgebouw-leiden-1-1000.stl"
+  ]
+}
