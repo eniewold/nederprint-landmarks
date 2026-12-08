@@ -1,0 +1,73 @@
+{
+  "name": "Dorpskerk (Boskoop)",
+  "file": "dorpskerk-boskoop.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    105082,
+    454276
+  ],
+  "xAxis": [
+    0.9990482215818578,
+    -0.043619387365336
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -14,
+      -14
+    ],
+    [
+      -9,
+      -14
+    ],
+    [
+      -6,
+      -15
+    ],
+    [
+      0,
+      -19
+    ],
+    [
+      6,
+      -19
+    ],
+    [
+      13,
+      -15
+    ],
+    [
+      -19,
+      -6
+    ],
+    [
+      -19,
+      -8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0499100002014236"
+  ],
+  "description": "Neorenaissance-kruiskerk aan het Kerkplein, met veelhoekig koor, westtoren met naaldspits en lage noordelijke uitbreiding.",
+  "realWorld": {
+    "address": "Kerkplein 5, Boskoop",
+    "construction": "kerk 1896, H.J. Nederhorst; historische gemeentetoren 1781–1783 met herbouw na brand",
+    "monument": "rijksmonument 511500 voor het orgel; gemeentelijk monument WN097 voor de toren",
+    "bagFootprintM2": 769.76,
+    "groundNapM": 0.37,
+    "nokNapM": 19.2,
+    "ahn5SpireNapM": 39.97
+  },
+  "sources": [
+    "https://www.pgboskoop.nl/gebouw-dorpskerk/",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/511500",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk_(Boskoop)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0499100002014236",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "printFiles": [
+    "dorpskerk-boskoop-1-1000.stl"
+  ]
+}
