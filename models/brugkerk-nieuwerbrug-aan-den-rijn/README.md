@@ -12,7 +12,7 @@ De zaalkerk aan de Bruggemeestersstraat 14 is in 1917 gebouwd naar ontwerp van C
 
 Het afgesnoten zadeldak volgt de gemeten dakvlakken. De klokkenstoel op zijn console, de voorgevel met boogvensters en de platte steunberen zijn naar foto's gemodelleerd. De exacte nisdieptes, de indeling aan de waterzijde en achterzijde, de maat van de entree en de kleine kap van de klokkenstoel zijn geschat. De kleine openingen van de klokkenstoel zijn als ondiepe nissen uitgevoerd voor print op schaal.
 
-Vier modelaanzichten zijn beoordeeld naast de PDOK-reconstructie en schuine bronfoto’s. De 1:1.000-STL is één gesloten volume met een vlakke grondzijde. Controle gaf 1.602 driehoeken, 2.403 randen met ieder twee buurvlakken en geen steile neerwaartse vlakken boven de grondzijde. Op de kaart wordt het maaiveld uit het omringende terrein bepaald.
+Vier modelaanzichten zijn beoordeeld naast de PDOK-reconstructie en schuine bronfoto’s. De 1:1.000-STL is één gesloten volume met een vlakke grondzijde. Controle gaf 1.594 driehoeken, 2.391 randen met ieder twee buurvlakken, geen driehoeken met nuloppervlak en geen steile neerwaartse vlakken boven de grondzijde. Op de kaart wordt het maaiveld uit het omringende terrein bepaald.
 
 [Controlekaart](http://localhost:3000/kaart/52.07792/4.81244/200/1x1/0)
 

@@ -84,7 +84,7 @@ const portalSteps = hull([
   ...ring3(rectangle(-9.37,-8.95,-1.51,.33),height(1.02)),
 ]);
 const ribs = [];
-for (const x of [-6.10,-3.04,.02,3.04,6.12]) {
+for (const x of [-6.04,-3.04,.02,3.04,6.12]) {
   ribs.push(roofed(rectangle(x-.26,x+.25,-6.23,-5.91),[[0,.96,12.67]]));
   ribs.push(roofed(rectangle(x-.25,x+.25,4.72,5.08),[[0,-.96,11.53]]));
 }
@@ -145,7 +145,7 @@ await writeLandmark({
       [10.50,-5.68],[8.53,-7.47],[5.49,-7.51],[2.65,-7.53],[-.54,-7.49],[-3.63,-7.50],
       [-6.69,-7.46],[-9.60,-7.41]],
     replacesBuildings: [bag],
-    description: 'Zaalkerk van Cornelis Zaal met rondboogvensters, afgesnoten zadeldak en een kleine klokkenstoel op de voorgevel.',
+    description: 'Zaalkerk van Cornelis Zaal met rondboogvensters, afgesnoten zadeldak en de peperbus boven de entree aan de Bruggemeestersstraat.',
     realWorld: {
       address: 'Bruggemeestersstraat 14, Nieuwerbrug aan den Rijn', bagRegisteredYear: 1917,
       openedYear: 1918, bagFootprintM2: 198.46, groundNapM: groundNap, ridgeNapM: 11.83,
