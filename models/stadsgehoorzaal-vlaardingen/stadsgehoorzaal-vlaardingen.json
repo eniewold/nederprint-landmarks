@@ -1,0 +1,51 @@
+{
+  "name": "Stadsgehoorzaal Vlaardingen",
+  "file": "stadsgehoorzaal-vlaardingen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    83383,
+    436191
+  ],
+  "xAxis": [
+    0.9999395492821014,
+    0.010995352723218221
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -14,
+      -21
+    ],
+    [
+      0.3,
+      -20
+    ],
+    [
+      14,
+      -23
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0622100000065098",
+    "NL.IMBAG.Pand.0622100000065099"
+  ],
+  "description": "Stadsgehoorzaal van Sybold van Ravesteyn met behouden langskap, toneeltoren en vernieuwde glasgevel met X-verstijvingen. Lage technische aanbouw direct tegen het theater en zaalvolumes van de latere uitbreiding opgenomen.",
+  "realWorld": {
+    "groundNapM": 0.65,
+    "mainHallRidgeNapM": 12.61,
+    "towerRoofNapM": 18.73,
+    "glassFoyerRoofNapM": 11.83
+  },
+  "sources": [
+    "PDOK BAG 0622100000065098 en 0622100000065099, AHN5 DSM/DTM (0,5 m), actuele orthofoto, 8 december 2026",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0622100000065098",
+    "https://stadsgehoorzaal.nl/over-de-stadsgehoorzaal",
+    "https://sbke.nl/bekijk-erfgoed/10796/",
+    "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/af5030d6-d0b4-102d-bcf8-003048976d84"
+  ],
+  "printFiles": [
+    "stadsgehoorzaal-vlaardingen-1-1000.stl"
+  ]
+}
