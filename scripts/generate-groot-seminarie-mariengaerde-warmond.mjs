@@ -1,4 +1,4 @@
-import { prism, rect, union, writeLandmark, circle, spire, hull } from './efteling-kit.mjs';
+import { prism, rect, union, writeLandmark, circle, spire, hull, ring3 } from './efteling-kit.mjs';
 const slug = 'groot-seminarie-mariengaerde-warmond';
 const angle = -37.1 * Math.PI / 180;
 const xAxis = [Math.cos(angle),Math.sin(angle)];
@@ -42,13 +42,49 @@ const chapel = roof([[-60.77,-3.08],[-55.5,-8.38],[-50.25,-8.38],[-50.25,-9.48],
  [-22.46,-10.12],[-22.46,12.2],[-43.8,12.2],[-44.65,10.68],[-55.37,9.9],[-60.77,4.36]],
  [ridgeY(.76,18.9,1.11), [1.18,0,87.6]]);
 const link = roof(rect(-23.1,-7.2,-8.9,9.85),[ridgeY(.84,16.70,.33)]);
-const turrets = [
-  turret([-13.55,.75],1.45,19.7,24.64,8,Math.PI/8,13.1),
-  turret([-24.03,-47.35],1.32,18.9,24.17,8,Math.PI/8,12.9),
+
+// Het uurwerk, de opengewerkte klokverdieping als blind reliëf en de slanke spits
+// van de hoofdtoren zijn van elkaar gescheiden. Het AHN6-maximum bepaalt de top.
+const crownBase=[-12.80,.70];
+const towerFoot=rect(-14.59,-1.02,-11.03,2.45);
+const lantern = [
+  prism(towerFoot,z(14.70),z(23.74)),
+  hull([...ring3(rect(-14.34,-.81,-11.20,2.27),z(23.36)),
+    ...ring3(rect(-14.54,-1.03,-11.06,2.42),z(23.86))]),
+  prism(circle(crownBase,1.28,8,Math.PI/8),z(23.71),z(26.63)),
+  spire(crownBase,1.23,z(26.55),z(34.96),8,Math.PI/8),
 ];
-const relief = [-42,-36.6,-31.2,-25.7].map(x =>
-  niche([x,12.18],[0,1],1.55,6.2,11.4,13.5,.42));
-const building = union([front,northWing,southWing,...pavilions,...rows,chapel,link,...turrets]).subtract(union(relief));
+const turrets = [
+  ...lantern,
+  turret([-24.68,-47.18],1.52,22.28,27.78,8,Math.PI/8,11.8),
+];
+function dormer(x,y,sign,eave,peak) {
+  const wallY=y+sign*.91;
+  return hull([...ring3(rect(x-1.03,Math.min(y-.54,wallY),x+1.03,Math.max(y+.54,wallY)),z(eave-.63)),
+    ...ring3(rect(x-1.03,Math.min(y-.5,wallY),x+1.03,Math.max(y+.5,wallY)),z(eave+.59)),
+    [x,y-sign*.51,z(peak)],[x,wallY,z(peak-.20)]]);
+}
+const dormers=[
+  ...[-18,-11,-4,4,11,18].map(y=>dormer(3.13,y,1,15.77,17.38)),
+  ...[-42,-35,-28].map(y=>dormer(2.42,y,1,15.45,17.08)),
+  ...[26.0,32.4,39.0,45.1].map(y=>dormer(2.55,y,1,15.77,17.53)),
+  ...[-35.9,-29.3].map(x=>dormer(x,3.54,1,16.44,17.99)),
+];
+const hippedDormers=[[-8.35,51.58],[.42,51.30],[8.93,51.56],[-12.6,-53.9],[-3.9,-54.1],[6.4,-53.7]]
+  .map(([x,y])=>dormer(x,y,Math.sign(y),15.43,17.32));
+const relief = [
+  ...[-42,-36.6,-31.2,-25.7].map(x=>niche([x,12.18],[0,1],1.55,6.2,11.4,13.5,.42)),
+  ...[-17.9,-12.1,-6.0,0,6,12.02,18].flatMap(y=>
+    [2.78,6.63,10.11].map(h=>niche([7.7,y],[1,0],1.73,h,h+1.87,h+2.10,.42))),
+  ...[-43,-37,-31,-25,26,32,38,44].flatMap(y=>
+    [2.74,6.05,9.55].map(h=>niche([y>0?6.68:6.78,y],[1,0],1.61,h,h+1.79,h+2.04,.43))),
+  niche([7.71,0],[1,0],2.76,.91,4.82,5.76,.54),
+  niche([-11.03,.7],[1,0],1.28,20.10,21.48,22.27,.41),
+  niche([-11.58,.72],[1,0],1.0,24.28,25.39,25.90,.35),
+];
+const all=union([front,northWing,southWing,...pavilions,...rows,chapel,link,...turrets,...dormers,...hippedDormers])
+  .subtract(union(relief));
+const building=union(all.decompose().filter(part=>part.volume()>2.4));
 
 const closed = building.simplify(.00015);
 if (closed.status() !== 'NoError' || closed.decompose().length !== 1) {
@@ -90,7 +126,7 @@ const catalog = {
     "https://monumentenregister.cultureelerfgoed.nl/monumenten/38285",
     "https://www.horsman.nl/projecten/mariengaerde/",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1525100000000018",
-    "https://www.ahn.nl/ahn-viewer"
+    "https://www.ahn.nl/dataroom"
   ]
 };
 await writeLandmark({slug,base,nodes:[['building:seminarie',closed]],catalog:{...catalog,xAxis}});

@@ -10,9 +10,9 @@ Voormalig Theologicum van het Groot Seminarie Warmond met lange vleugels, achter
 
 ## Maten en controle
 
-De lange vleugels, kapel en twee gemeten dakaccenten zijn uitgewerkt. Paviljoenkappen, torentjes, boogvensters en bijbehorende dakonderbrekingen zijn vereenvoudigd. Latere losse bebouwing blijft apart.
+AHN6 meet de centrale spits tot NAP +34,96 m, hoger dan de eerdere meting. De uurwerktoren, hofgevels, paviljoenkappen en dakkapellen zijn uitgewerkt op grond van het raster en de restauratiefoto’s. Ondiepe vensteropeningen en dakkapellen zijn op printschaal vereenvoudigd.
 
-De BAG-omtrek is gecombineerd met gemeten AHN-dakprofielen en de bronbeelden. Vier schuine aanzichten zijn vergeleken met de PDOK-reconstructie. De volledige preview op 1:1000 is gelijk met en zonder automatische ondersteuning. De export maakte geen extra steungroepen aan.
+Vergelijking op vier aanzichten met PDOK en de vorige versie. De volledige kaartuitsnede is als 3MF gecontroleerd.
 
 ## Bronnen
 
@@ -20,3 +20,4 @@ De BAG-omtrek is gecombineerd met gemeten AHN-dakprofielen en de bronbeelden. Vi
 - [Aanvullende gebouwbeschrijving of gevelbeelden](https://www.horsman.nl/projecten/mariengaerde/)
 - [Gevelbeelden](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1525100000000018)
 - [BAG en 3D BAG](https://www.ahn.nl/ahn-viewer)
+- [AHN6-raster](https://www.ahn.nl/dataroom)
