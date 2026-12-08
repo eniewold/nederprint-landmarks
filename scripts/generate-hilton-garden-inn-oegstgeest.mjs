@@ -47,8 +47,43 @@ const volumes = groups.map(([label,low,outline,roofs]) => {
   return [label,component];
 });
 
-const additions = [];
-const nodes = [['building:hotel',union([volumes[0][1],...additions]).simplify(.0002)]];
+
+// Ingewerkte gevelopeningen met een oplopende bovenzijde voor de print.
+// De gevelbanden liggen in het bestaande gevelvlak over de volle hoogte.
+function facadeRow(a,b,low,high,pitch,width,depth,margin=1.3) {
+  const [dx,dy]=[b[0]-a[0],b[1]-a[1]];
+  const length=Math.hypot(dx,dy);
+  const [tx,ty]=[dx/length,dy/length];
+  const [nx,ny]=[ty,-tx];
+  const count=Math.floor((length-2*margin+pitch-width)/pitch);
+  const start=(length-(count-1)*pitch-width)/2;
+  const point=(along,offset,nap)=>[a[0]+along*tx+offset*nx,a[1]+along*ty+offset*ny,z(nap)];
+  return Array.from({length:Math.max(count,0)},(_,i)=>{
+    const x=start+i*pitch;
+    const rise=depth+.48;
+    return Manifold.hull([-depth,.35].flatMap(d=>
+      [point(x,d,low),point(x+width,d,low),point(x,d,high+(d>0?rise:0)),point(x+width,d,high+(d>0?rise:0))]));
+  });
+}
+function orderedWall(points) {
+  return polygonArea(points)>0 ? points : [...points].reverse();
+}
+function longWalls(points,limit) {
+  const p=orderedWall(points);
+  return p.map((a,i)=>[a,p[(i+1)%p.length]]).filter(([a,b])=>Math.hypot(b[0]-a[0],b[1]-a[1])>=limit);
+}
+function surfaceOnly(solid) {
+  return union(solid.decompose().filter(part=>part.volume()>0)).simplify(.0002);
+}
+
+const roofVolume=volumes[0][1];
+// Alleen de hoge buitenwanden krijgen de kamertraveeën van het hotel.
+const rooms=longWalls(groups[0][2][0],28).flatMap(([a,b])=>
+  [5.8,9.0,12.25,15.46,18.75,22.0,25.25].flatMap(low=>facadeRow(a,b,low,low+1.52,3.35,1.52,.47)));
+const shortWall=longWalls(groups[0][2][0],15).filter(([a,b])=>Math.abs(a[0]-b[0])>13&&Math.max(a[1],b[1])<1.5);
+const lobby=shortWall.flatMap(([a,b])=>facadeRow(a,b,1.09,4.76,3.1,2.0,.62));
+const refined=surfaceOnly(roofVolume.subtract(union([...rooms,...lobby])));
+const nodes=[['building:hotel',refined]];
 const catalog = {
   "name": "Hilton Garden Inn (Oegstgeest)",
   "origin": [
@@ -65,7 +100,8 @@ const catalog = {
   },
   "sources": [
     "https://corpuscongresscentre.nl/ons-verhaal/",
-    "https://www.ahn.nl/ahn-viewer",
+    "https://corpuscongresscentre.nl/wp-content/uploads/2025/06/NL-Brochure-2025-def.pdf",
+    "https://www.ahn.nl/dataroom",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0579100000011804"
   ]
 };
