@@ -1,0 +1,136 @@
+{
+  "name": "Theater Zuidplein (Rotterdam)",
+  "file": "theater-zuidplein.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    93075,
+    433630
+  ],
+  "xAxis": [
+    0.9297764858882515,
+    -0.3681245526846779
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -35,
+      -43.8
+    ],
+    [
+      -34.02,
+      -29.4
+    ],
+    [
+      -34.45,
+      -11.7
+    ],
+    [
+      -34.97,
+      4.7
+    ],
+    [
+      -34.34,
+      22.58
+    ],
+    [
+      -34.2,
+      36.66
+    ],
+    [
+      -31.21,
+      44.5
+    ],
+    [
+      -18.02,
+      44.4
+    ],
+    [
+      -3.4,
+      43.32
+    ],
+    [
+      10.61,
+      44.1
+    ],
+    [
+      23.84,
+      44.05
+    ],
+    [
+      37.25,
+      41.59
+    ],
+    [
+      37.18,
+      29.09
+    ],
+    [
+      37.12,
+      12.4
+    ],
+    [
+      37.28,
+      -3.8
+    ],
+    [
+      34.89,
+      -17.56
+    ],
+    [
+      35.12,
+      -29.8
+    ],
+    [
+      34.13,
+      -38.24
+    ],
+    [
+      22.4,
+      -40.25
+    ],
+    [
+      9.3,
+      -39.09
+    ],
+    [
+      0.09,
+      -42.14
+    ],
+    [
+      -12.25,
+      -51.62
+    ],
+    [
+      -24.42,
+      -51.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0599100100018465"
+  ],
+  "description": "Het Kunstenpand aan Gooilandsingel met de gebogen aluminium sluiergevel aan het plein, publieksfoyer en bibliotheek, gesloten zaalvolume en rechthoekige toneeltoren.",
+  "realWorld": {
+    "address": "Gooilandsingel 95, Rotterdam",
+    "opening": 2020,
+    "bagConstruction": 2021,
+    "architect": "De Zwarte Hond",
+    "groundNapM": -0.77,
+    "foyerRoofNapM": 12.41,
+    "hallRoofNapM": 16.66,
+    "stageRoofNapM": 24.92,
+    "highestAHNNapM": 25.577
+  },
+  "sources": [
+    "https://www.theaterzuidplein.nl/bereikbaarheid-l2gp",
+    "https://dezwartehond.nl/projecten/theater-zuidplein-2/",
+    "https://www.metadecor.nl/projecten/theater-zuidplein-kunstenpand-hart-van-zuid-rotterdam/",
+    "https://www.locaties.nl/media/m5qh431x/plattegronden-theater-zuidplein.pdf",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0599100100018465",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "theater-zuidplein-1-1000.stl"
+  ]
+}
