@@ -1,0 +1,51 @@
+{
+  "name": "Theater Heerlen",
+  "file": "theater-heerlen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    196189,
+    322025
+  ],
+  "xAxis": [
+    0.8668967489356029,
+    0.49848773975383026
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      58,
+      -5
+    ],
+    [
+      58,
+      12.2
+    ],
+    [
+      41.7,
+      -24.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0917100000035500"
+  ],
+  "description": "Theater van Peutz met terugliggende entree onder de breed uitkragende glasfoyer, afgeronde RABOzaal, hoog vlak toneelhuis en later toegevoegde Limburgzaal met achtervleugel en zonnepanelen.",
+  "realWorld": {
+    "groundNapM": 107.34,
+    "foyerRoofNapM": 121.53,
+    "mainHallRoofNapM": 126.63,
+    "stageHouseRoofNapM": 136.79,
+    "roofPlantNapM": 137.87
+  },
+  "sources": [
+    "PDOK BAG 0917100000035500, AHN5 DSM/DTM (0,5 m), actuele orthofoto, 8 december 2026",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0917100000035500",
+    "https://www.plt.nl/jouw-bezoek/theater-heerlen/ontdek-de-geschiedenis-van-theater-heerlen",
+    "https://www.agsarchitects.net/portfolio-item/parkstad-limburg-theater/",
+    "https://architectenweb.nl/projecten/project.aspx?id=46184"
+  ],
+  "printFiles": [
+    "theater-heerlen-1-1000.stl"
+  ]
+}
