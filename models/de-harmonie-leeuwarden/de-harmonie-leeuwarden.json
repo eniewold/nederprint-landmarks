@@ -1,0 +1,55 @@
+{
+  "name": "Stadsschouwburg De Harmonie (Leeuwarden)",
+  "file": "de-harmonie-leeuwarden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    181914,
+    579347
+  ],
+  "xAxis": [
+    0.975611225313615,
+    -0.21950566517078035
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -28,
+      17
+    ],
+    [
+      -12,
+      14
+    ],
+    [
+      19,
+      15
+    ],
+    [
+      24,
+      -34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0080100000359755"
+  ],
+  "description": "Stadsschouwburg van Frits van Dongen met ronde stadszaal TOON, de nieuwe ingang tegenover Neushoorn, oplopend zaaldak, lange glasgevel en hoge toneelhuizen. Nieuw entreeportaal naar foto’s van de heropening op 3 oktober 2026.",
+  "realWorld": {
+    "groundNapM": 1.53,
+    "roundFoyerRoofNapM": 10.59,
+    "largestHallRoofNapM": 21.82,
+    "highestStageHouseNapM": 28.49,
+    "otherStageHouseNapM": 26.74
+  },
+  "sources": [
+    "PDOK BAG 0080100000359755, AHN5 DSM/DTM (0,5 m), actuele orthofoto, 8 december 2026",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0080100000359755",
+    "https://www.architectuur.org/bouwwerk/146/Stadsschouwburg_De_Harmonie.html",
+    "https://programmabinnenstad.nl/de-harmonie-gaat-weer-open/",
+    "https://www.bpdcultuurfonds.nl/actueel/nieuws/stadsschouwburg-de-harmonie-heropend-met-nieuwe-stadszaal-toon"
+  ],
+  "printFiles": [
+    "de-harmonie-leeuwarden-1-1000.stl"
+  ]
+}
