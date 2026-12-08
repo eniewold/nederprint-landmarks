@@ -1,0 +1,70 @@
+{
+  "name": "Eendrachtskapel (Rotterdam)",
+  "file": "eendrachtskapel-rotterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    92342,
+    436574
+  ],
+  "xAxis": [
+    0.9271838545667874,
+    0.374606593415912
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      23.67,
+      -6.92
+    ],
+    [
+      23.69,
+      -5
+    ],
+    [
+      23.69,
+      -3.12
+    ],
+    [
+      23.68,
+      -1.24
+    ],
+    [
+      23.69,
+      0.62
+    ],
+    [
+      23.65,
+      2.48
+    ],
+    [
+      23.64,
+      4.29
+    ],
+    [
+      23.61,
+      6.14
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0599100000702380"
+  ],
+  "description": "Neoromaanse Sacramentskapel van Félix Laureys met tweetorenfront, roosvenster, dwarskap en ronde koorapsis.",
+  "realWorld": {
+    "address": "Eendrachtsstraat 95, Rotterdam",
+    "construction": "1867–1871",
+    "groundNapM": -0.91,
+    "ahnTopNapM": 34.854,
+    "bagFootprintM2": 671.159
+  },
+  "sources": [
+    "https://www.dbnl.org/tekst/sten009monu10_01/sten009monu10_01_0152.php",
+    "https://www.bisdomrotterdam.nl/files/saved/ha235d50f6a25e88915213419487523bf.pdf",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0599100000702380",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "printFiles": [
+    "eendrachtskapel-rotterdam-1-1000.stl"
+  ]
+}
