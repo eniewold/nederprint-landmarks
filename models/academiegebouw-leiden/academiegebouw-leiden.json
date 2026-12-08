@@ -1,0 +1,51 @@
+{
+  "name": "Academiegebouw (Leiden)",
+  "file": "academiegebouw-leiden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    93281,
+    463609
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      16,
+      -23
+    ],
+    [
+      17,
+      -16
+    ],
+    [
+      17,
+      -3
+    ],
+    [
+      17,
+      18
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0546100000040599"
+  ],
+  "description": "Leids Academiegebouw in de voormalige kloosterkapel van de Witte Nonnen, met dakruiter en hofvleugels.",
+  "realWorld": {
+    "groundNapM": 0.81
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/25503",
+    "https://www.omdleiden.nl/omd-monument/05-academiegebouw/",
+    "https://commons.wikimedia.org/wiki/Category:Exterior_of_Academiegebouw_(Leiden)_at_canal_side",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0546100000040599",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "xAxis": [
+    0.9694453498951389,
+    0.24530738587880255
+  ],
+  "printFiles": [
+    "academiegebouw-leiden-1-1000.stl"
+  ]
+}
