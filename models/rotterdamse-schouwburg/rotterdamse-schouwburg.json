@@ -1,0 +1,64 @@
+{
+  "name": "Rotterdamse Schouwburg (Rotterdam)",
+  "file": "rotterdamse-schouwburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    92185,
+    437220
+  ],
+  "xAxis": [
+    0.954083620325553,
+    0.2995403903090299
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -6.3,
+      43.2
+    ],
+    [
+      -2.5,
+      43.7
+    ],
+    [
+      1.6,
+      43.5
+    ],
+    [
+      5.3,
+      43.7
+    ],
+    [
+      9.2,
+      43.6
+    ],
+    [
+      13.2,
+      43.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0599100000700394"
+  ],
+  "description": "Schouwburg van Wim Quist met een hoge toneeltoren, brede drievaks entree aan het Schouwburgplein en de flauw gebroken kap boven de zaal.",
+  "realWorld": {
+    "address": "Schouwburgplein 25, Rotterdam",
+    "construction": "1988, Wim Quist",
+    "groundNapM": -1.07,
+    "stageTowerRoofNapM": 32.918,
+    "hallRidgeNapM": 21.4,
+    "bagFootprintM2": 2802.74
+  },
+  "sources": [
+    "https://www.architectuur.org/bouwwerk/41/Schouwburg.html",
+    "https://www.theaterrotterdam.nl/renovaties-schouwburg-8jf1",
+    "https://www.bkor.nl/beeld/three-columns/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0599100000700394",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "printFiles": [
+    "rotterdamse-schouwburg-1-1000.stl"
+  ]
+}
