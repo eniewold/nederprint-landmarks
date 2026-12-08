@@ -10,13 +10,14 @@ NeXus Labs & Offices met vier bouwlagen, een parkeersokkel, terugliggende gevelz
 
 ## Maten en controle
 
-De vier bouwlagen op de sokkel komen uit de projectbeschrijving. De totale hoogte, de inspringingen en dakopbouwen zijn uit de recente luchtfoto en bouwfoto’s geschat; de bronnen voor de hoogte dateren van vóór de oplevering.
+Recente AHN6-metingen vervangen de geschatte dakpeilen. De lagere hoofddaken rond NAP +21,3 m, de verhoogde atrium- en randvolumes rond +24,0 m, de openbare plint en de vier bouwlagen zijn onderscheiden. De diepte van de glasstroken is geschat.
 
-PDOK levert voor deze selectie nog geen eigen bovengrondse gebouwmesh. De vergelijking gebruikt de actuele luchtfoto en de openbare projectfoto’s. In de volledige uitsnede van 125 × 125 mm op 1:1000 is het landmark in de 3MF gecontroleerd.
+Vergelijking op vier aanzichten met PDOK en de vorige versie. De volledige kaartuitsnede is als 3MF gecontroleerd.
 
 ## Bronnen
 
 - [Gebouwinformatie of projectdocumentatie](https://www.duravermeer.nl/projecten/nexus)
 - [Gebouwinformatie of projectdocumentatie](https://leidenbioscienceparkprojects.nl/bouwprojecten/nexus/)
-- [AHN](https://www.ahn.nl/ahn-viewer)
+- [AHN](https://www.ahn.nl/dataroom)
 - [PDOK Basisregistratie Adressen en Gebouwen](https://www.pdok.nl/introductie/-/article/basisregistratie-adressen-en-gebouwen-ba-1)
+- [Projectfoto’s en geometrie](https://facedo.nl/portfolio-item/nexus/)
