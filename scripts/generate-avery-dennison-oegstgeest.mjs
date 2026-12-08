@@ -1,4 +1,4 @@
-import { CrossSection, Manifold, union, writeLandmark } from './efteling-kit.mjs';
+import { prism, rect, CrossSection, Manifold, union, writeLandmark } from './efteling-kit.mjs';
 
 const spec = {"slug":"avery-dennison-oegstgeest","ground":0.63,"base":-0.55};
 const data = {
@@ -53,8 +53,55 @@ const volumes = groups.map(([label,low,outline,roofs]) => {
   return [label,component];
 });
 
-const additions = [];
-const nodes = [['building:kantoor',union([volumes[0][1],...additions]).simplify(.0002)]];
+
+// Ingewerkte gevelopeningen met een oplopende bovenzijde voor de print.
+// De gevelbanden liggen in het bestaande gevelvlak over de volle hoogte.
+function facadeRow(a,b,low,high,pitch,width,depth,margin=1.3) {
+  const [dx,dy]=[b[0]-a[0],b[1]-a[1]];
+  const length=Math.hypot(dx,dy);
+  const [tx,ty]=[dx/length,dy/length];
+  const [nx,ny]=[ty,-tx];
+  const count=Math.floor((length-2*margin+pitch-width)/pitch);
+  const start=(length-(count-1)*pitch-width)/2;
+  const point=(along,offset,nap)=>[a[0]+along*tx+offset*nx,a[1]+along*ty+offset*ny,z(nap)];
+  return Array.from({length:Math.max(count,0)},(_,i)=>{
+    const x=start+i*pitch;
+    const rise=depth+.48;
+    return Manifold.hull([-depth,.35].flatMap(d=>
+      [point(x,d,low),point(x+width,d,low),point(x,d,high+(d>0?rise:0)),point(x+width,d,high+(d>0?rise:0))]));
+  });
+}
+function faceBand(a,b,levels,depth,margin=1.2) {
+  const width=Math.hypot(b[0]-a[0],b[1]-a[1])-2*margin;
+  return width>1?levels.flatMap(([low,high])=>facadeRow(a,b,low,high,width,width,depth,margin)):[];
+}
+function orderedWall(points) {
+  return polygonArea(points)>0 ? points : [...points].reverse();
+}
+function longWalls(points,limit) {
+  const p=orderedWall(points);
+  return p.map((a,i)=>[a,p[(i+1)%p.length]]).filter(([a,b])=>Math.hypot(b[0]-a[0],b[1]-a[1])>=limit);
+}
+function surfaceOnly(solid) {
+  return union(solid.decompose().filter(part=>part.volume()>0)).simplify(.0002);
+}
+
+const footprintOutline=groups[0][2][0];
+const perimeter=longWalls(footprintOutline,11);
+// Vijf bouwlagen, met langgerekte glasstroken op de twee middenlagen.
+const cuts=perimeter.flatMap(([a,b])=>[
+  ...[1.45,14.4,18.35].flatMap(low=>facadeRow(a,b,low,low+2.35,3.45,1.65,.50)),
+  ...faceBand(a,b,[[6.0,7.77],[10.23,11.86]],.48,1.3),
+]);
+const atriumFrame=[
+  prism(rect(-13.0,-5.7,-10.65,11.8),z(24.66),z(25.94)),
+  prism(rect(8.7,-5.7,10.95,11.8),z(24.66),z(25.94)),
+  prism(rect(-11.0,7.2,9.06,9.2),z(24.77),z(25.8)),
+];
+const body=volumes[0][1];
+const glazing=union(atriumFrame).intersect(footprint(groups[0][2],50));
+const refined=surfaceOnly(union([body,glazing]).subtract(union(cuts)));
+const nodes=[['building:kantoor',refined]];
 const catalog = {
   "name": "Avery Dennison (Oegstgeest)",
   "origin": [
@@ -71,7 +118,8 @@ const catalog = {
   },
   "sources": [
     "https://www.breeam.nl/projecten/avery-dennison-17994",
-    "https://www.ahn.nl/ahn-viewer",
+    "https://paulderuiter.nl/en/projects/avery-dennison",
+    "https://www.ahn.nl/dataroom",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0579100000012463"
   ]
 };
