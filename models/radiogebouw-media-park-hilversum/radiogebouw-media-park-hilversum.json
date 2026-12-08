@@ -1,0 +1,105 @@
+{
+  "name": "Muziekpaviljoen",
+  "file": "radiogebouw-media-park-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140290,
+    471880
+  ],
+  "xAxis": [
+    0.98379,
+    0.17932
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -30,
+      53.5
+    ],
+    [
+      -24,
+      53.5
+    ],
+    [
+      -18,
+      53.5
+    ],
+    [
+      -12,
+      53.5
+    ]
+  ],
+  "groundHeight": 49.63,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001618018",
+    "NL.IMBAG.Pand.0402100001618013"
+  ],
+  "replacesTerrain": [
+    "G0402.b5b23aa4cf4d421eb4561004984daed6"
+  ],
+  "description": "Oorsprong midden in de middenvleugel, z = 0 op het maaiveld langs de noordgevel (NAP +6,42 m), +X op 10,33 graden in RD langs de vleugels naar het oostnoordoosten, +Y naar het noordnoordwesten. Het complex staat in een helling: het kelderdek (NAP +12,32 m) ligt aan de zuidwestkant gelijk met het voorplein en staat aan de noordkant 5,9 m boven het maaiveld. Op het dek een vlak grasdak in een L-vorm (AHN-vlak +12,55 m, helling 0,06 procent), twee vleugels van twee lagen met overstekende dakplaten (hoge stroken +21,0 m, lage delen met flauwe zadeldaken tot +19,6 m), daartussen het binnenhof (+13,05 m) met vijf plantenbakken en de glazen entreehal (+17,47 m), een gang met luifel naar het oosten en aan de noordoostkant het aangebouwde schotelgebouw (+16,62 m) met negen schotels. Vier nodes: building (het Muziekpaviljoen met het dek), vegetation (het grasdak, met BGT-attributen), road (voorplein, trap en binnenhof, met de attributen van het BGT-wegdeel) en building (het schotelgebouw). Wanden uit BAG en BGT, alle hoogtes en dakvlakken uit het AHN; vensterritme, luifelkolommen en de stand van de schotels geschat.",
+  "printFiles": [
+    "radiogebouw-media-park-hilversum-1-1000.stl"
+  ],
+  "realWorld": {
+    "groundNapM": 6.42,
+    "deckNapM": 12.32,
+    "grassRoof": {
+      "areaM2": 2161,
+      "napM": 12.553,
+      "slopePercent": 0.058,
+      "slopeDegrees": 0.033
+    },
+    "courtyardNapM": 13.05,
+    "southWing": {
+      "highNapM": 21.02,
+      "hallRidgeNapM": 19.58,
+      "hallEavesNapM": [
+        19.26,
+        19.31
+      ]
+    },
+    "middleWing": {
+      "highNapM": 21,
+      "lowRidgeNapM": 19.56,
+      "lowEavesNapM": [
+        19.33,
+        19.32
+      ],
+      "eastBlockNapM": 17.47
+    },
+    "entranceHallNapM": 17.47,
+    "linkNapM": 17,
+    "canopyNapM": 13.45,
+    "dishBuildingNapM": 16.62,
+    "dishes": 9,
+    "axisDegrees": 10.33,
+    "footprintM": [
+      94.5,
+      115.47
+    ],
+    "estimates": [
+      "vensters als nissen van 0,3 m: ritme en maat naar twee foto's van de zuid- en westkant; de gevels aan het binnenhof, de noordgevel van de middenvleugel en het oostblok zijn niet gefotografeerd en volgen hetzelfde ritme",
+      "glazen hal: dertien traveeën en twee glasstroken in plaats van de werkelijke fijnere verdeling (circa 44 stijlen)",
+      "overstekken van de dakplaten 0,4 tot 1,2 m en 0,5 m dik (AHN: gemengde strook langs de dakranden; in het echt dunner)",
+      "luifel: plaat van 0,5 m op vier kolommen van 0,9 m; de kolommen zijn niet waargenomen",
+      "tochtportaal van de entree: hoogte +16,2 m geschat",
+      "schotels: zes van 3,4 m en drie van 2,0 m, 30 graden boven de horizon naar het zuiden, als schijf op een voet; plaats uit AHN en luchtfoto",
+      "koepels 1,1 m in plaats van circa 0,9 m, 0,35 m hoog; traptreden van 0,95 m in plaats van de werkelijke treden",
+      "graslaag 0,53 m en bestrating 0,5 m dik (onderdelen moeten een eigen volume hebben)"
+    ]
+  },
+  "sources": [
+    "PDOK BAG panden 0402100001618018 (1966) en 0402100001618013 (1994), BGT (pand G0402.855ea64ded4c4eb0bf587d732ddcb7a4, wegdeel G0402.b5b23aa4cf4d421eb4561004984daed6, luifel G0402.5fc46f4fa96744d2a0df00ee9a586471), Actueel_orthoHR en het PDOK-terrein; 2026-12-08",
+    "AHN DSM en DTM 0,5 m via de PDOK-WCS (service.pdok.nl/rws/ahn/wcs/v1_0, dsm_05m en dtm_05m)",
+    "3D BAG LoD2.2 (api.3dbag.nl, op AHN5 2023) als controle op de dakniveaus en de gedeelde wand met pand 0402100001618013",
+    "https://nl.wikipedia.org/wiki/Muziekpaviljoen (naam, P.J. Elling, 1962-1966, Audiocentrum gebouw 1, verbouwing 2011 met de kelder voor regiewagens, gemeentelijk monument GMH1326)",
+    "https://www.wikidata.org/wiki/Q111724001",
+    "https://www.openstreetmap.org/way/52652675 (Muziekpaviljoen, ref:bag 0402100001618018)",
+    "https://commons.wikimedia.org/wiki/File:Muziekpaviljoen_te_Hilversum_vernieuwd.JPG (zuidwestkant, 2014; alleen als visuele referentie)",
+    "https://commons.wikimedia.org/wiki/File:Hilversum_Audiocentrum1_Main_Entrance_1.jpg (entreehal, 2007; alleen als visuele referentie)",
+    "https://commons.wikimedia.org/wiki/File:Media_Park,_Hilversum_2022-10-18.jpg (luchtfoto uit het zuidoosten, 2022; alleen als visuele referentie)"
+  ]
+}
