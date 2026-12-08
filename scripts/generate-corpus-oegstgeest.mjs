@@ -68,9 +68,53 @@ const head = sculpt([[26.25,8.75,-16.25,2.12,2.19],[29.6,9.18,-16.70,2.39,2.43],
 const brow = sculpt([[29.93,10.96,-18.57,1.18,.92],[32.6,11.62,-17.88,.84,.83],
   [33.82,10.12,-17.18,1.28,1.28]]);
 const additions = [...thighs,hips,torso,shoulders,head,brow];
-const museum = union([volumes[0][1],...additions]).simplify(.0002);
-const outer = union(museum.decompose().filter(part => part.volume() > 0));
-const nodes = [['building:museum',outer]];
+
+// Ingewerkte gevelopeningen met een oplopende bovenzijde voor de print.
+// De gevelbanden liggen in het bestaande gevelvlak over de volle hoogte.
+function facadeRow(a,b,low,high,pitch,width,depth,margin=1.3) {
+  const [dx,dy]=[b[0]-a[0],b[1]-a[1]];
+  const length=Math.hypot(dx,dy);
+  const [tx,ty]=[dx/length,dy/length];
+  const [nx,ny]=[ty,-tx];
+  const count=Math.floor((length-2*margin+pitch-width)/pitch);
+  const start=(length-(count-1)*pitch-width)/2;
+  const point=(along,offset,nap)=>[a[0]+along*tx+offset*nx,a[1]+along*ty+offset*ny,z(nap)];
+  return Array.from({length:Math.max(count,0)},(_,i)=>{
+    const x=start+i*pitch;
+    const rise=depth+.48;
+    return Manifold.hull([-depth,.35].flatMap(d=>
+      [point(x,d,low),point(x+width,d,low),point(x,d,high+(d>0?rise:0)),point(x+width,d,high+(d>0?rise:0))]));
+  });
+}
+function faceBand(a,b,levels,depth,margin=1.2) {
+  const width=Math.hypot(b[0]-a[0],b[1]-a[1])-2*margin;
+  return width>1?levels.flatMap(([low,high])=>facadeRow(a,b,low,high,width,width,depth,margin)):[];
+}
+function surfaceOnly(solid) {
+  return union(solid.decompose().filter(part=>part.volume()>0)).simplify(.0002);
+}
+
+// Glazen hoek naast de figuur en de lagere congresvleugel.
+const glassLines=[
+  ...[10.55,14.95,19.35,23.75,28.15].flatMap(h=>
+    facadeRow([-12.72,-21.24],[7.7,-21.24],h,h+2.85,4.5,3.50,.40)),
+  ...[8.3,12.65,17.0,21.35,25.7].flatMap(h=>
+    facadeRow([16.98,-12.7],[17.12,-.9],h,h+2.83,3.1,2.16,.43)),
+  ...faceBand([21.01,2.0],[21.01,31.0],[[9.18,13.7]],.58,1.2),
+];
+const nose=sculpt([[29.0,11.01,-17.55,1.31,1.17],[31.25,12.22,-17.48,.63,.78],
+  [32.68,11.29,-17.37,1.24,1.08]]);
+const jaw=sculpt([[28.75,9.97,-17.47,1.38,1.55],[29.65,11.11,-17.50,1.42,1.65],
+  [30.07,10.84,-17.55,1.22,1.57]]);
+const fingers=sculpt([[12.4,17.05,-21.00,2.48,1.0],[14.12,17.31,-21.10,2.16,1.06],
+  [15.32,14.55,-20.96,1.22,.96]]);
+const eyeCuts=[
+  ...faceBand([11.78,-20.96],[11.78,-18.48],[[31.25,31.94]],.61,.12),
+  ...faceBand([12.0,-16.62],[12.0,-14.53],[[31.19,31.91]],.50,.10),
+];
+const seated=surfaceOnly(union([volumes[0][1],...additions,nose,jaw,fingers])
+  .subtract(union([...glassLines,...eyeCuts])));
+const nodes=[['building:museum',seated]];
 const catalog = {
   "name": "CORPUS (Oegstgeest)",
   "origin": [
@@ -88,7 +132,7 @@ const catalog = {
   "sources": [
     "https://corpuscongresscentre.nl/ons-verhaal/",
     "https://imdbv.nl/storage/files/bouwwereld-2008-07-corpus.pdf",
-    "https://www.ahn.nl/ahn-viewer",
+    "https://www.ahn.nl/dataroom",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0579100000000056"
   ]
 };
