@@ -1,0 +1,68 @@
+{
+  "name": "Isala Theater Capelle aan den IJssel",
+  "file": "isala-theater.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    100039,
+    438442
+  ],
+  "xAxis": [
+    0.9010770213220916,
+    0.4336590845875443
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -20,
+      -29
+    ],
+    [
+      -10,
+      -31
+    ],
+    [
+      2,
+      -31
+    ],
+    [
+      15,
+      -29
+    ],
+    [
+      -18,
+      34
+    ],
+    [
+      -8,
+      36
+    ],
+    [
+      6,
+      35
+    ],
+    [
+      16,
+      34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0502100000009024"
+  ],
+  "description": "Isala Theater met hoge glasfoyer onder de woongevel, gestaffelde woonlaag en het hogere zaalblok achter de voorbouw.",
+  "realWorld": {
+    "groundNapM": -1.74,
+    "stageTowerRoofNapM": 21.64,
+    "frontUpperRoofNapM": 19.62
+  },
+  "sources": [
+    "PDOK BAG, 3D Basisvoorziening, AHN5 (0,5 m), actuele orthofoto, 8 december 2026",
+    "https://www.isalatheater.nl/organisatie-1mrc",
+    "https://www.ggharchitecten.nl/portfolio/isalatheater-capelle-aan-den-ijssel/",
+    "https://commons.wikimedia.org/wiki/File:Stadsplein_Capelle.JPG"
+  ],
+  "printFiles": [
+    "isala-theater-1-1000.stl"
+  ]
+}
