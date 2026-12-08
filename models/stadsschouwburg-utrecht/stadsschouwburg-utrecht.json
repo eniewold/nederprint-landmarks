@@ -1,0 +1,55 @@
+{
+  "name": "Stadsschouwburg Utrecht",
+  "file": "stadsschouwburg-utrecht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    137209,
+    456155
+  ],
+  "xAxis": [
+    0.9040825496607784,
+    0.42735786338719245
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -40,
+      -31
+    ],
+    [
+      -38,
+      -33
+    ],
+    [
+      -26,
+      12
+    ],
+    [
+      -12,
+      33
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0344100000053440"
+  ],
+  "description": "Stadsschouwburg van Dudok met gebogen entree aan het plantsoen, vlakke grote zaal, lagere vleugels, foyer en balkon aan het water. Het gemeten volume van de in 1995 omklede toneeltoren krijgt vensterreliëf en dakinstallaties.",
+  "realWorld": {
+    "groundNapM": 3.3,
+    "mainHallRoofNapM": 17.38,
+    "stageHouseRoofNapM": 30.05,
+    "highestRoofPlantNapM": 31.25
+  },
+  "sources": [
+    "PDOK BAG 0344100000053440, AHN5 DSM/DTM (0,5 m), PDOK orthofoto, 8 december 2026",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0344100000053440",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/530827",
+    "https://dudok.org/alle-werken/stadsschouwburg-utrecht-1937-1941/",
+    "https://www.vanhoogevest.nl/projecten/utrecht-stadsschouwburg/",
+    "https://stadsschouwburg-utrecht.nl/organisatie/geschiedenis"
+  ],
+  "printFiles": [
+    "stadsschouwburg-utrecht-1-1000.stl"
+  ]
+}
