@@ -1,0 +1,74 @@
+{
+  "name": "Eben Haezer (Rijnsburg)",
+  "file": "eben-haezer-rijnsburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    90628,
+    467204
+  ],
+  "xAxis": [
+    0.9825154470411362,
+    0.18618108476844825
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -8.23,
+      -17.13
+    ],
+    [
+      -8.21,
+      -14.53
+    ],
+    [
+      -8.23,
+      -12.55
+    ],
+    [
+      -8.23,
+      -9.6
+    ],
+    [
+      -8.24,
+      -7.22
+    ],
+    [
+      -8.19,
+      -4.32
+    ],
+    [
+      -8.11,
+      -1.68
+    ],
+    [
+      -6.97,
+      -19.34
+    ],
+    [
+      -4.89,
+      -19.62
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0537100000000108"
+  ],
+  "description": "Christelijke gereformeerde zaalkerk uit 1910 met witte topgevel, ronde oculus en boogvensters, naast de aangebouwde pastorie en jongere noordvleugel.",
+  "realWorld": {
+    "address": "Oegstgeesterweg 71, Rijnsburg",
+    "construction": "1910, later uitgebreid",
+    "groundNapM": 1.08,
+    "ahnTopNapM": 12.1,
+    "bagFootprintM2": 709.785
+  },
+  "sources": [
+    "https://extra.katwijk.nl/fileadmin/user_upload/20230525_Kerkenvisie_Katwijk.pdf#page=98",
+    "https://www.cgkrijnsburg.nl/contactoverzicht",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0537100000000108",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "printFiles": [
+    "eben-haezer-rijnsburg-1-1000.stl"
+  ]
+}
