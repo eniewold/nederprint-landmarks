@@ -1,0 +1,64 @@
+{
+  "name": "Theater Sneek",
+  "file": "theater-sneek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    173034,
+    560576
+  ],
+  "xAxis": [
+    0.9834135636447744,
+    0.1813774044347455
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -28,
+      -11
+    ],
+    [
+      -28,
+      17
+    ],
+    [
+      24,
+      -31
+    ],
+    [
+      25,
+      -16
+    ],
+    [
+      27,
+      1
+    ],
+    [
+      25,
+      16
+    ],
+    [
+      -10,
+      38
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1900100000313951"
+  ],
+  "description": "Theater Sneek van Alberts & Van Huut, met schuine glasstijlen aan de Westersingel, groendak en geknikte toneeltorenkroon.",
+  "realWorld": {
+    "groundNapM": 0.61,
+    "mainStageRoofNapM": 24.72,
+    "roofCrownNapM": 26.12,
+    "greenRoofNapM": 14.61
+  },
+  "sources": [
+    "PDOK BAG, 3D Basisvoorziening, AHN5 (0,5 m), actuele orthofoto, 8 december 2026",
+    "https://www.architectuur.org/bouwwerk/899/Theater.html",
+    "https://frisobouwgroep.nl/projecten/herontwikkeling-theater-sneek"
+  ],
+  "printFiles": [
+    "theater-sneek-1-1000.stl"
+  ]
+}
