@@ -1,4 +1,4 @@
-import { CrossSection, Manifold, union, writeLandmark } from './efteling-kit.mjs';
+import { prism, rect, CrossSection, Manifold, union, writeLandmark } from './efteling-kit.mjs';
 
 const spec = {"slug":"the-finch-oegstgeest","ground":0.56,"base":-0.65};
 const data = {
@@ -47,8 +47,46 @@ const volumes = groups.map(([label,low,outline,roofs]) => {
   return [label,component];
 });
 
-const additions = [];
-const nodes = [['building:kantoor',union([volumes[0][1],...additions]).simplify(.0002)]];
+
+// Ingewerkte gevelopeningen met een oplopende bovenzijde voor de print.
+// De gevelbanden liggen in het bestaande gevelvlak over de volle hoogte.
+function facadeRow(a,b,low,high,pitch,width,depth,margin=1.3) {
+  const [dx,dy]=[b[0]-a[0],b[1]-a[1]];
+  const length=Math.hypot(dx,dy);
+  const [tx,ty]=[dx/length,dy/length];
+  const [nx,ny]=[ty,-tx];
+  const count=Math.floor((length-2*margin+pitch-width)/pitch);
+  const start=(length-(count-1)*pitch-width)/2;
+  const point=(along,offset,nap)=>[a[0]+along*tx+offset*nx,a[1]+along*ty+offset*ny,z(nap)];
+  return Array.from({length:Math.max(count,0)},(_,i)=>{
+    const x=start+i*pitch;
+    const rise=depth+.48;
+    return Manifold.hull([-depth,.35].flatMap(d=>
+      [point(x,d,low),point(x+width,d,low),point(x,d,high+(d>0?rise:0)),point(x+width,d,high+(d>0?rise:0))]));
+  });
+}
+function orderedWall(points) {
+  return polygonArea(points)>0 ? points : [...points].reverse();
+}
+function longWalls(points,limit) {
+  const p=orderedWall(points);
+  return p.map((a,i)=>[a,p[(i+1)%p.length]]).filter(([a,b])=>Math.hypot(b[0]-a[0],b[1]-a[1])>=limit);
+}
+function surfaceOnly(solid) {
+  return union(solid.decompose().filter(part=>part.volume()>0)).simplify(.0002);
+}
+
+const walls=longWalls(groups[0][2][0],12);
+const glassLevels=[4.45,8.35,12.26,16.17,20.06,23.96,27.87].map(h=>[h,h+2.07]);
+const bands=walls.flatMap(([a,b])=>glassLevels.flatMap(([low,high])=>facadeRow(a,b,low,high,8.75,7.28,.43,2.1)));
+const lobby=walls.filter(([a,b])=>Math.min(a[1],b[1])< -40).flatMap(([a,b])=>
+  facadeRow(a,b,1.05,3.05,5.1,3.18,.79,2.0));
+const frontTerraces=[
+  prism(rect(-19.42,5.12,-12.1,15.9),z(20.8),z(31.3)),
+  prism(rect(-19.42,3.75,-8.8,17.4),z(25.4),z(31.3)),
+];
+const refined=surfaceOnly(volumes[0][1].subtract(union([...bands,...lobby,...frontTerraces])));
+const nodes=[['building:kantoor',refined]];
 const catalog = {
   "name": "The Finch (Oegstgeest)",
   "origin": [
@@ -65,7 +103,9 @@ const catalog = {
   },
   "sources": [
     "https://www.fundainbusiness.nl/kantoor/oegstgeest/object-43941931-willem-einthovenstraat-13/print/",
-    "https://www.ahn.nl/ahn-viewer",
+    "https://leidenbioscienceparkprojects.nl/en/projects/the-finch/",
+    "https://www.theurbanjungleproject.com/nl/projecten/the-finch-oegstgeest-majestueuze-bomen-decoreren-de-balkons-van-dit-gloednieuwe-kantoorgebouw/",
+    "https://www.ahn.nl/dataroom",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0579100000014999"
   ]
 };
