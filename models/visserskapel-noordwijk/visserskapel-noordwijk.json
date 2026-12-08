@@ -1,0 +1,72 @@
+{
+  "name": "Visserskapel en Kerk aan Zee (Noordwijk)",
+  "file": "visserskapel-noordwijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    89641,
+    473222
+  ],
+  "xAxis": [
+    0.9620276715860859,
+    -0.2729519355173252
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -7.4,
+      20.49
+    ],
+    [
+      -4.61,
+      21.7
+    ],
+    [
+      -1.2,
+      21.76
+    ],
+    [
+      2.5,
+      21.82
+    ],
+    [
+      6.68,
+      21.82
+    ],
+    [
+      10.15,
+      20.92
+    ],
+    [
+      12,
+      18.75
+    ],
+    [
+      13.39,
+      17.48
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0575100000003188"
+  ],
+  "description": "Visserskapel aan de Hoofdstraat met kloktorentje, steunberen en rondboogvensters, verbonden met de hogere Kerk aan Zee uit 1928.",
+  "realWorld": {
+    "address": "Hoofdstraat 96, Noordwijk",
+    "monument": 30769,
+    "construction": "Visserskapel 1647; Kerk aan Zee 1928",
+    "groundNapM": 6.5,
+    "ahnTopNapM": 28.438,
+    "bagFootprintM2": 830.3
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30769",
+    "https://pkn-noordwijk.nl/algemeen/overige-gebouwen/kerk-aan-zee/",
+    "https://commons.wikimedia.org/wiki/Category:Kapel_aan_Zee_(Noordwijk)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0575100000003188",
+    "https://www.ahn.nl/ahn-viewer"
+  ],
+  "printFiles": [
+    "visserskapel-noordwijk-1-1000.stl"
+  ]
+}
