@@ -1,0 +1,65 @@
+{
+  "name": "Domkerk (De Lier)",
+  "file": "domkerk-de-lier.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    76729,
+    443506.8
+  ],
+  "xAxis": [
+    0.992004949679715,
+    0.12619896913582976
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -6.5,
+      0.5
+    ],
+    [
+      0.4,
+      6.2
+    ],
+    [
+      14.5,
+      10.65
+    ],
+    [
+      28.7,
+      -10.75
+    ],
+    [
+      43.1,
+      10.85
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1783100000007630"
+  ],
+  "description": "Laatgotische Domkerk met stompe westtoren, driebeukig schip, lage dwarsdaken en veelhoekig koor.",
+  "realWorld": {
+    "address": "Hoofdstraat 51, De Lier",
+    "monumentNumbers": [
+      25879,
+      25880
+    ],
+    "groundNapM": -0.1,
+    "naveRidgeNapM": 17.68,
+    "choirRidgeNapM": 17.39,
+    "towerParapetNapM": 29.43
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/25879",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/25880",
+    "https://www.monumentaalwestland.nl/monumenten/domkerk-en-toren/",
+    "https://api1.ibabs.eu/publicdownload.aspx?id=4a114329-bcc3-4a43-ae01-497ce13126be&site=Westland#page=105",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_De_Lier",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1783100000007630",
+    "https://www.ahn.nl/dataroom"
+  ],
+  "printFiles": [
+    "domkerk-de-lier-1-1000.stl"
+  ]
+}
