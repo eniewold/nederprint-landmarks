@@ -1,0 +1,60 @@
+{
+  "name": "De Opgang (Emmen)",
+  "file": "de-opgang-emmen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    256338,
+    532139
+  ],
+  "xAxis": [
+    0.9995010629307393,
+    0.03158520540256607
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -22.5,
+      16
+    ],
+    [
+      -13.5,
+      24.05
+    ],
+    [
+      -17.42,
+      -2.8
+    ],
+    [
+      3.25,
+      -14.62
+    ],
+    [
+      14.54,
+      1.23
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0114100000212051"
+  ],
+  "description": "Wijkkerk in Bargeres met een lessenaarsdak boven de kerkzaal, een voorluifel en omliggende lage zalen.",
+  "realWorld": {
+    "address": "Mantingerbrink 199, Emmen",
+    "groundNapM": 20.1,
+    "naveRoofNapM": 27.65,
+    "lowRoofNapM": 23.34,
+    "constructionYear": 1976
+  },
+  "sources": [
+    "https://deopgang-emmen.nl/contact/",
+    "https://www.orgelsindrenthe.nl/nederlands/emmen22.html",
+    "https://reliwiki.nl/index.php/Emmen,_Mantingerbrink_199_-_De_Opgang",
+    "https://www.openstreetmap.org/way/257967564",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0114100000212051",
+    "https://www.ahn.nl/dataroom"
+  ],
+  "printFiles": [
+    "de-opgang-emmen-1-1000.stl"
+  ]
+}
