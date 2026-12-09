@@ -1,0 +1,60 @@
+{
+  "name": "Sint-Petruskerk (Leiden)",
+  "file": "sint-petruskerk-leiden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    93975,
+    462845
+  ],
+  "xAxis": [
+    0.9939609554551797,
+    -0.10973431109104526
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -25,
+      -4
+    ],
+    [
+      -25,
+      3
+    ],
+    [
+      -16,
+      -12
+    ],
+    [
+      -16,
+      10
+    ],
+    [
+      34,
+      -10
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0546100000045961"
+  ],
+  "description": "Driebeukige basiliek van Kropholler met geknikt schipdak, zware fronttoren en ingezwenkte spits.",
+  "realWorld": {
+    "address": "Lammenschansweg 40A, Leiden",
+    "buildYear": 1936,
+    "monumentNumber": 515066,
+    "groundNapM": 0.11,
+    "naveRidgeNapM": 25.95,
+    "highestDsmNapM": 65.8,
+    "estimatedTopNapM": 70.25
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/515066",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Petruskerk,_Leiden",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0546100000045961",
+    "https://www.ahn.nl/dataroom"
+  ],
+  "printFiles": [
+    "sint-petruskerk-leiden-1-1000.stl"
+  ]
+}
