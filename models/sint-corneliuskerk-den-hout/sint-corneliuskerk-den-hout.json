@@ -1,0 +1,62 @@
+{
+  "name": "Sint-Corneliuskerk Den Hout",
+  "file": "sint-corneliuskerk-den-hout.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115263,
+    407922
+  ],
+  "xAxis": [
+    0.99718,
+    0.07505
+  ],
+  "groundHeight": 2.793,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -29,
+      -1.4
+    ],
+    [
+      -29,
+      3.3
+    ],
+    [
+      1,
+      -10.6
+    ],
+    [
+      15,
+      -11.2
+    ],
+    [
+      20,
+      9.5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0826100000000825"
+  ],
+  "description": "Neogotische kruisbasiliek met ingesnoerde achtkante westspits, traptorentjes, dakruiter en vijfzijdig koor. De lokale X-as loopt van de westtoren naar het koor.",
+  "realWorld": {
+    "groundNapM": 2.793,
+    "towerTopNapM": 52.67,
+    "naveRidgeNapM": 22.04,
+    "ridgeTurretTopNapM": 27.27,
+    "built": "1877–1878",
+    "rijksmonument": 31683
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31683",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0826100000000825",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://commons.wikimedia.org/wiki/Category:Exterior_of_Corneliuskerk_(Den_Hout)"
+  ],
+  "printFiles": [
+    "sint-corneliuskerk-den-hout-1-1000.stl"
+  ]
+}
