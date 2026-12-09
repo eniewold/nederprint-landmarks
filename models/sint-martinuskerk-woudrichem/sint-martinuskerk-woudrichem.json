@@ -1,0 +1,70 @@
+{
+  "name": "Sint-Martinuskerk (Woudrichem)",
+  "file": "sint-martinuskerk-woudrichem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128533,
+    425385
+  ],
+  "xAxis": [
+    0.882947592858927,
+    0.4694715627858908
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -26,
+      0
+    ],
+    [
+      -22,
+      13
+    ],
+    [
+      -13,
+      -12
+    ],
+    [
+      0,
+      -18
+    ],
+    [
+      22,
+      -10
+    ],
+    [
+      22,
+      18
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0874100000001505",
+    "NL.IMBAG.Pand.0874100000001506"
+  ],
+  "description": "Laatgotische pseudobasiliek met lagere zijbeuken en dwarsschip, vijfzijdig koor, nevenkapellen en een stompe westtoren met borstwering en kleine leien hoekkap.",
+  "realWorld": {
+    "address": "Kerkstraat 35, Woudrichem",
+    "monumentNumber": 39576,
+    "groundNapM": 2.78,
+    "ridgeNapM": 21.49,
+    "towerDeckNapM": 37.51,
+    "towerRoofNapM": 42.49
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/39576",
+    "https://www.kerkwoudrichem.nl/onze-kerk/geschiedenis/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0874100000001505",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0874100000001506",
+    "https://commons.wikimedia.org/wiki/Category:Martinuskerk_(Woudrichem)",
+    "https://www.destadgorinchem.nl/lokaal/religie/341980/openstelling-martinuskerk-woudrichem-703402",
+    "https://www.reisroutes.nl/blog/noord-brabant/bezienswaardigheden-woudrichem/"
+  ],
+  "printFiles": [
+    "sint-martinuskerk-woudrichem-1-1000.stl"
+  ]
+}
