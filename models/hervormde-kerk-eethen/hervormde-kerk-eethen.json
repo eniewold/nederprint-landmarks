@@ -1,0 +1,78 @@
+{
+  "name": "Hervormde Kerk (Eethen)",
+  "file": "hervormde-kerk-eethen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    131813,
+    415771
+  ],
+  "xAxis": [
+    0.9225380894562464,
+    0.3859060423243186
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -14,
+      0
+    ],
+    [
+      -8,
+      7
+    ],
+    [
+      -8,
+      -8
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      4,
+      -10
+    ],
+    [
+      21,
+      7
+    ],
+    [
+      24.6,
+      0
+    ],
+    [
+      22,
+      -7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0738100000008975",
+    "NL.IMBAG.Pand.0738100000008976"
+  ],
+  "description": "Romaans tufstenen schip met rondboogvelden, westtravee en vierkante toren met ingesnoerde spits, hoger laatgotisch koor en zuidportaal.",
+  "realWorld": {
+    "address": "C. Branderhorststraat 5, Eethen",
+    "monumentNumber": 6815,
+    "groundNapM": 2.9,
+    "naveRidgeNapM": 13.76,
+    "choirRidgeNapM": 17.48,
+    "towerPeakNapM": 30.88
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/6815",
+    "https://open.gemeentealtena.nl/fileadmin/Altena_bestanden/woo/Actief_openbare_informatie/Onderzoeken/Altena_KerkenPaspoort_klein.pdf#page=27",
+    "https://commons.wikimedia.org/wiki/File:Eethen_Hervormde_Kerk_(PKN)_(foto_25-11-2017).1_(f2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Exterieur_vanuit_het_noord-oosten_-_Eethen_-_20067853_-_RCE.jpg",
+    "https://www.openstreetmap.org/way/55651194",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0738100000008975",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0738100000008976"
+  ],
+  "printFiles": [
+    "hervormde-kerk-eethen-1-1000.stl"
+  ]
+}
