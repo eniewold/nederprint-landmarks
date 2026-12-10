@@ -1,0 +1,40 @@
+{
+  "name": "Laurentiuskerk",
+  "file": "laurentiuskerk-mijnsheerenland.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    93317.14,
+    423637.443
+  ],
+  "xAxis": [
+    0.996820491,
+    -0.0796800393
+  ],
+  "groundHeight": -0.382,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0585100001327908"
+  ],
+  "description": "Laatgotische kerk met een hoge westtoren en slanke naaldspits, eenbeukig schip, smaller driezijdig koor en lage consistorie.",
+  "realWorld": {
+    "ahnGroundNapM": -0.382,
+    "ahnTopNapM": 45.843,
+    "estimatedSpireNapM": 46,
+    "modelHeightM": 46.382
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0585100001327908",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30147",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30148",
+    "https://commons.wikimedia.org/wiki/Category:Laurentiuskerk,_Mijnsheerenland",
+    "https://www.hetkompasonline.nl/nieuws/algemeen/169518/kerkproeverij-laurentiuskerk-mijnsheerenland"
+  ],
+  "printFiles": [
+    "laurentiuskerk-mijnsheerenland-1-1000.stl"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Koningskerkje",
+  "file": "koningskerkje-vierlingsbeek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    198093.927,
+    400988.324
+  ],
+  "xAxis": [
+    0.02175638,
+    0.9997633
+  ],
+  "groundHeight": 14.546,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0756100000003597"
+  ],
+  "description": "Waterstaatskerkje in Vierlingsbeek met gezwenkte straatgevel, zeskantige dakruiter en blinde driezijdige sluiting.",
+  "realWorld": {
+    "ahnGroundNapM": 14.546,
+    "ahnTopNapM": 31.338,
+    "estimatedSpireNapM": 31.88,
+    "modelHeightM": 17.334
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0756100000003597",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518582",
+    "https://commons.wikimedia.org/wiki/Category:Nederlandse_Hervormde_Kerk_(Vierlingsbeek)",
+    "https://www.monumenten.nl/monument/518582",
+    "https://www.visitbrabant.com/en/locations/95173695/koningskerkje-in-vierlingsbeek",
+    "https://www.online-begraafplaatsen.nl/begraafplaats/3073/Kerkhof-Koningskerkje-Vierlingsbeek"
+  ],
+  "printFiles": [
+    "koningskerkje-vierlingsbeek-1-1000.stl"
+  ]
+}

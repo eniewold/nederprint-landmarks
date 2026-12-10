@@ -1,0 +1,40 @@
+{
+  "name": "Dorpskerk",
+  "file": "dorpskerk-nootdorp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    86911.444,
+    450974.415
+  ],
+  "xAxis": [
+    0.9984539604,
+    0.055584971
+  ],
+  "groundHeight": -1.389,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1926100000484504"
+  ],
+  "description": "Zaalkerk aan de Dorpsstraat met vier venstertraveeën, lage achterbouw en een westtoren met korte vierzijdige spits.",
+  "realWorld": {
+    "ahnGroundNapM": -1.389,
+    "ahnTopNapM": 25.185,
+    "estimatedSpireNapM": 24.04,
+    "modelHeightM": 25.429
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1926100000484504",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30777",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30776",
+    "https://www.openmonumentendag.nl/monument/dorpskerk-nootdorp/",
+    "https://commons.wikimedia.org/wiki/File:Nootdorp,_de_Dorpskerk_foto7_2012-05-13_12.05.JPG"
+  ],
+  "printFiles": [
+    "dorpskerk-nootdorp-1-1000.stl"
+  ]
+}

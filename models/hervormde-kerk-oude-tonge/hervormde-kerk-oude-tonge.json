@@ -1,0 +1,42 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-oude-tonge.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    73786.396,
+    412000.46
+  ],
+  "xAxis": [
+    0.993550286,
+    -0.1133923686
+  ],
+  "groundHeight": 0.772,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0580100000240494",
+    "NL.IMBAG.Pand.0580100000247875"
+  ],
+  "description": "Laatgotische kerk aan de Kerkring met hoge noordbeuk, lager vijfzijdig koor, sacristie en westtoren met lantaarn.",
+  "realWorld": {
+    "ahnGroundNapM": 0.772,
+    "ahnTopNapM": 36.071,
+    "estimatedSpireNapM": 35.81,
+    "modelHeightM": 35.038
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0580100000240494",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31708",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31709",
+    "https://hervormdoudetonge.nl/kerkgebouw/",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_Kerk_(Oude-Tonge)",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0580100000247875"
+  ],
+  "printFiles": [
+    "hervormde-kerk-oude-tonge-1-1000.stl"
+  ]
+}

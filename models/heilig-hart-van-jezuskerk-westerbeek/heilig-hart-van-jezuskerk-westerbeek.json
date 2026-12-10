@@ -1,0 +1,39 @@
+{
+  "name": "Heilig Hart van Jezuskerk",
+  "file": "heilig-hart-van-jezuskerk-westerbeek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188001.658,
+    399384.604
+  ],
+  "xAxis": [
+    0.36135613,
+    -0.93242788
+  ],
+  "groundHeight": 22.462,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1702100000000104"
+  ],
+  "description": "Eenbeukige neogotische kerk in Westerbeek met ronde traptoren, roosvenster, driezijdig koor en platte nevenruimten.",
+  "realWorld": {
+    "ahnGroundNapM": 22.462,
+    "ahnTopNapM": 37.648,
+    "estimatedSpireNapM": 38.62,
+    "modelHeightM": 16.158
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1702100000000104",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/519228",
+    "https://commons.wikimedia.org/wiki/Category:H._Hart_van_Jezuskerk_(Westerbeek)",
+    "https://kennis.cultureelerfgoed.nl/index.php/Monumenten/519228",
+    "https://bhic.nl/ontdekken/verhalen/de-h-hartparochie-in-westerbeek"
+  ],
+  "printFiles": [
+    "heilig-hart-van-jezuskerk-westerbeek-1-1000.stl"
+  ]
+}

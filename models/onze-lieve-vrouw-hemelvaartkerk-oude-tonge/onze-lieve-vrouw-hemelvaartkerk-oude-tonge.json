@@ -1,0 +1,40 @@
+{
+  "name": "Onze Lieve Vrouw Hemelvaartkerk",
+  "file": "onze-lieve-vrouw-hemelvaartkerk-oude-tonge.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    73654.49,
+    411927.024
+  ],
+  "xAxis": [
+    0.8802664764,
+    -0.4744796419
+  ],
+  "groundHeight": 0.193,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0580100000243974"
+  ],
+  "description": "Neogotische pseudobasiliek aan de Nieuwstraat met een rechtgesloten koor, dwarskappen, sacristie en zeskante dakruiter.",
+  "realWorld": {
+    "ahnGroundNapM": 0.193,
+    "ahnTopNapM": 32.243,
+    "estimatedSpireNapM": 32.2,
+    "modelHeightM": 32.007
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0580100000243974",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/521890",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.monumenten.nl/monument/521890",
+    "https://deheiligefamilie.nl/kerkwijken/o-l-v-hemelvaart/",
+    "https://commons.wikimedia.org/wiki/Category:OLV_Hemelvaart_(Oude-Tonge)"
+  ],
+  "printFiles": [
+    "onze-lieve-vrouw-hemelvaartkerk-oude-tonge-1-1000.stl"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "De Duif",
+  "file": "de-duif-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121593.019,
+    486044.979
+  ],
+  "xAxis": [
+    0.2773808,
+    -0.96076006
+  ],
+  "groundHeight": 0.448,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171729"
+  ],
+  "description": "De Duif aan de Prinsengracht met een neoclassicistische gevel, brede kruiskap, zijbeuken en lage achterbouw aan de Utrechtsedwarsstraat.",
+  "realWorld": {
+    "ahnGroundNapM": 0.448,
+    "ahnTopNapM": 27.966,
+    "estimatedTopNapM": 28.27,
+    "modelHeightM": 27.822
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171729",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/4658",
+    "https://stadsherstel.nl/monumenten/de-duif/",
+    "https://www.archivolt.eu/files/projects/018/amsterdam-de-duif-a4_w.pdf#page=2",
+    "https://amsterdamopdekaart.nl/1850-1940/Prinsengracht/De_Duif"
+  ],
+  "printFiles": [
+    "de-duif-amsterdam-1-1000.stl"
+  ]
+}

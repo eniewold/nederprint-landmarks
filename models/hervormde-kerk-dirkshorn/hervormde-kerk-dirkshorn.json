@@ -1,0 +1,38 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-dirkshorn.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    113836.685,
+    529299.845
+  ],
+  "xAxis": [
+    0.1729965481,
+    0.9849224306
+  ],
+  "groundHeight": -0.531,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0395100000007463"
+  ],
+  "description": "Eclectische zaalkerk met aangezette kopgevels, rondboogvensters en een grotendeels ingebouwde toren met achtzijdige lantaarn en naaldspits.",
+  "realWorld": {
+    "ahnGroundNapM": -0.531,
+    "ahnTopNapM": 34.266,
+    "estimatedSpireNapM": 33.52,
+    "modelHeightM": 34.051
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0395100000007463",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/498906",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Dirkshorn",
+    "https://klokkenwiki.nl/Dirkshorn_gem._Schagen_-_Hervormde_Kerk_en_toren."
+  ],
+  "printFiles": [
+    "hervormde-kerk-dirkshorn-1-1000.stl"
+  ]
+}

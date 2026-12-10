@@ -1,0 +1,37 @@
+{
+  "name": "Oud-Katholieke Laurentiuskerk",
+  "file": "laurentiuskerk-alkmaar.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    111066.791,
+    516184.155
+  ],
+  "xAxis": [
+    0.55066469,
+    0.83472654
+  ],
+  "groundHeight": 0.321,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0361100000014547"
+  ],
+  "description": "Oud-katholieke Laurentiuskerk aan de Nassaulaan 43 in Alkmaar, met schilddak, gemetselde straatgevel en lage achterbouw.",
+  "realWorld": {
+    "ahnGroundNapM": 0.321,
+    "ahnTopNapM": 12.682,
+    "roofRidgeNapM": 12.73,
+    "modelHeightM": 12.409
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0361100000014547",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.erfgoedalkmaar.nl/monumentenkaart/oud-katholieke-parochiekerk-2/",
+    "https://www.erfgoedregistratie.nl/document/689b3f23-8c45-4ccb-a58c-c88cf9063ab6#page=1"
+  ],
+  "printFiles": [
+    "laurentiuskerk-alkmaar-1-1000.stl"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Katholiek Apostolische Gemeente",
+  "file": "katholiek-apostolische-gemeente-s-gravenhage.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    80535.721,
+    455158.155
+  ],
+  "xAxis": [
+    0.8386309566,
+    0.5447000262
+  ],
+  "groundHeight": 0.616,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0518100000240236"
+  ],
+  "description": "Zaalkerk aan de Eerste De Riemerstraat met klokkenlantaarn, vijfzijdig koor, kosterij en lage uitbouwen.",
+  "realWorld": {
+    "ahnGroundNapM": 0.616,
+    "ahnTopNapM": 21.684,
+    "estimatedSpireNapM": 21.77,
+    "modelHeightM": 21.154
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0518100000240236",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/452781",
+    "https://www.burgy.nl/nieuws/kerk-apostolische-gemeente-straalt-weer",
+    "https://monumentenzorgdenhaag.nl/monumenten/eerste-de-riemerstraat-1",
+    "https://www.haagsorgelkontakt.nl/katholiek-apostolische-kerk/"
+  ],
+  "printFiles": [
+    "katholiek-apostolische-gemeente-s-gravenhage-1-1000.stl"
+  ]
+}

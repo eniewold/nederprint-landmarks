@@ -1,0 +1,42 @@
+{
+  "name": "Sint-Martinuskerk",
+  "file": "sint-martinuskerk-voorburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    85533.058,
+    454246.803
+  ],
+  "xAxis": [
+    0.5778576244,
+    -0.8161375901
+  ],
+  "groundHeight": 0.675,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1916100000100637"
+  ],
+  "description": "Neogotische kruisbasiliek aan het Oosteinde, met een hoge fronttoren, een roosvenster en een veelhoekig koor.",
+  "realWorld": {
+    "ahnGroundNapM": 0.675,
+    "ahnTopNapM": 64.561,
+    "estimatedSpireNapM": 64.72,
+    "modelHeightM": 64.045
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1916100000100637",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/37965",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928",
+    "https://www.lv.nl/file/kerkenpaspoorten-leidschendam-voorburg#page=43",
+    "https://www.mariajozef.nl/geschiedenis/st-martinuskerk/",
+    "https://commons.wikimedia.org/wiki/Category:Martinuskerk_(Voorburg)",
+    "https://midvliet.nl/actueel/nieuws-uit-voorburg/32366-toren-sint-martinuskerk-ondanks-de-steigers-toch-in-kerstsfeer"
+  ],
+  "printFiles": [
+    "sint-martinuskerk-voorburg-1-1000.stl"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Protestantse Kerk (Witte Kerkje)",
+  "file": "protestantse-kerk-benningbroek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    131338.708,
+    523846.644
+  ],
+  "xAxis": [
+    0.9999955,
+    0.00299999
+  ],
+  "groundHeight": -0.628,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0420100000006908"
+  ],
+  "description": "Het Witte Kerkje in Benningbroek met spitsboogramen, steunberen, klokkentoren op het schip en een lage consistorie aan de oostzijde.",
+  "realWorld": {
+    "ahnGroundNapM": -0.628,
+    "ahnTopNapM": 27.637,
+    "estimatedSpireNapM": 27.78,
+    "modelHeightM": 28.408
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0420100000006908",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30680",
+    "https://www.pg-hetvierkant.nl/kerk_benningbroek_1/",
+    "https://westfriesgenootschap.nl/het-witte-kerkje-van-benningbroek",
+    "https://www.lijnendoordetijd.nl/wp-content/uploads/2022/06/kroniek2019.pdf#page=2",
+    "https://www.nhnieuws.nl/nieuws/286163/weeff-spotlight-het-witte-kerkje-van-benningbroek"
+  ],
+  "printFiles": [
+    "protestantse-kerk-benningbroek-1-1000.stl"
+  ]
+}

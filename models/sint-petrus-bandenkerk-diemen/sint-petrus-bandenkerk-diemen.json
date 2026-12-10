@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Petrus'-Bandenkerk",
+  "file": "sint-petrus-bandenkerk-diemen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    125824.483,
+    483551.97
+  ],
+  "xAxis": [
+    0.2181229852,
+    0.9759212895
+  ],
+  "groundHeight": -1.072,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0384100000004250"
+  ],
+  "description": "Hallenkerk met rondvensters, westwerk, vierkante klokkentoren met glooiend tentdak, transept en verlaagd koor.",
+  "realWorld": {
+    "ahnGroundNapM": -1.072,
+    "ahnTopNapM": 32.825,
+    "estimatedSpireNapM": 32.19,
+    "modelHeightM": 33.262
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0384100000004250",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/509011",
+    "https://www.diemernieuws.nl/algemeen/algemeen/77643/klok-sint-petrus-bandenkerk-is-al-tijdje-stil",
+    "https://www.diemernieuws.nl/mensen/mensen/367173/zondagmiddag-kerstconcert-in-sint-petrus-bandenkerk",
+    "https://www.dh-architectuur.nl/werk/pastorie-diemen/"
+  ],
+  "printFiles": [
+    "sint-petrus-bandenkerk-diemen-1-1000.stl"
+  ]
+}

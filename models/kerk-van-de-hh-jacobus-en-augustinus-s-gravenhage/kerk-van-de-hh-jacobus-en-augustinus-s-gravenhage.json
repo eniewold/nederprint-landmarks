@@ -1,0 +1,40 @@
+{
+  "name": "Kerk van de H.H. Jacobus en Augustinus",
+  "file": "kerk-van-de-hh-jacobus-en-augustinus-s-gravenhage.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    80879.76,
+    455129.546
+  ],
+  "xAxis": [
+    0.9652361996,
+    0.261379186
+  ],
+  "groundHeight": 2.828,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0518100000307537"
+  ],
+  "description": "Oud-katholieke schuilkerk aan de Juffrouw Idastraat met een afgewolfde kerkzaal, lagere doorgangen en een smalle straatvleugel.",
+  "realWorld": {
+    "ahnGroundNapM": 2.828,
+    "ahnTopNapM": 21.606,
+    "modelRidgeNapM": 21.47,
+    "modelHeightM": 18.642
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0518100000307537",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/17604",
+    "https://monumentenzorgdenhaag.nl/monumenten/juffrouw-idastraat-7-en-7a",
+    "https://denhaag.com/nl/oud-katholieke-schuilkerk-van-de-hh-jacobus-en-augustinus-0",
+    "https://www.haagsorgelkontakt.nl/locatie/id/9/oud-katholieke-kerk/",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?request=getCapabilities&version=1.1.1"
+  ],
+  "printFiles": [
+    "kerk-van-de-hh-jacobus-en-augustinus-s-gravenhage-1-1000.stl"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Lutherse Kerk",
+  "file": "lutherse-kerk-enkhuizen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    148729.85,
+    524118.481
+  ],
+  "xAxis": [
+    0.9956437638,
+    0.0932389168
+  ],
+  "groundHeight": 2.571,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0388100000229427"
+  ],
+  "description": "Ingebouwde lutherse zaalkerk aan de Breedstraat met mezzanine, schilddak en hoge achtervensters.",
+  "realWorld": {
+    "ahnGroundNapM": 2.571,
+    "ahnTopNapM": 14.561,
+    "modelRidgeNapM": 14.16,
+    "modelHeightM": 11.589
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0388100000229427",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/14998",
+    "https://luthermuseum.nl/luthers/gemeenschap/enkhuizen",
+    "https://www.funda.nl/detail/koop/enkhuizen/huis-breedstraat-40/43303552/"
+  ],
+  "printFiles": [
+    "lutherse-kerk-enkhuizen-1-1000.stl"
+  ]
+}

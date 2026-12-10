@@ -1,0 +1,38 @@
+{
+  "name": "Dorpskerk",
+  "file": "dorpskerk-bleiswijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    96107.37,
+    447279.794
+  ],
+  "xAxis": [
+    0.9985170318,
+    0.0544402162
+  ],
+  "groundHeight": -0.993,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1621100000002294"
+  ],
+  "description": "Dorpskerk met een vijfzijdige koorsluiting, westtoren met een slanke spits en een lage dakruiter.",
+  "realWorld": {
+    "ahnGroundNapM": -0.993,
+    "ahnTopNapM": 27.885,
+    "estimatedSpireNapM": 28.34,
+    "modelHeightM": 29.333
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1621100000002294",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9629",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://commons.wikimedia.org/wiki/Category:Dorpskerk_(Bleiswijk)"
+  ],
+  "printFiles": [
+    "dorpskerk-bleiswijk-1-1000.stl"
+  ]
+}

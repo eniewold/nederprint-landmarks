@@ -1,0 +1,39 @@
+{
+  "name": "Lutherse Kerk",
+  "file": "lutherse-kerk-delft.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    84035.994,
+    447977.508
+  ],
+  "xAxis": [
+    0.9066071089,
+    0.4219757695
+  ],
+  "groundHeight": 0.631,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0503100000030646"
+  ],
+  "description": "Voormalige Sint-Joriskapel aan het Noordeinde, met drie hoge vensters in de straatgevel, een klokkentoren met slanke spits en een veelhoekig koor.",
+  "realWorld": {
+    "ahnGroundNapM": 0.631,
+    "ahnTopNapM": 37.816,
+    "estimatedSpireNapM": 38.04,
+    "modelHeightM": 37.409
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0503100000030646",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/11951",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.openmonumentendagdelft.nl/monumenten/lutherse-kerk",
+    "https://delftmusicfestival.nl/locatie/lutherse-kerk"
+  ],
+  "printFiles": [
+    "lutherse-kerk-delft-1-1000.stl"
+  ]
+}

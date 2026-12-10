@@ -1,0 +1,42 @@
+{
+  "name": "Sint Vitus",
+  "file": "sint-vitus-hilversum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140473.968,
+    471089.973
+  ],
+  "xAxis": [
+    0.0377120206,
+    -0.9992886487
+  ],
+  "groundHeight": 7.815,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0402100001493261",
+    "NL.IMBAG.Pand.0402100001522895"
+  ],
+  "description": "Oud-katholieke Sint Vitus aan het Melkpad met neobarok zuilenfront, achtzijdige vieringkoepel, sacristie en aangebouwde pastorie.",
+  "realWorld": {
+    "ahnGroundNapM": 7.815,
+    "ahnTopNapM": 37.298,
+    "estimatedSpireNapM": 37.94,
+    "modelHeightM": 30.125
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0402100001493261",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/522722",
+    "https://kennis.cultureelerfgoed.nl/index.php/Monumenten/522722",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/522723",
+    "https://www.dudokarchitectuurcentrum.nl/andere-werken/oud-katholieke-kerk-st-vitus-1889-p-a-weeldenburg/",
+    "https://albertusperk.nl/eigenperk-artikelen/1989.4%20St%20Vitus%20Melkpad.pdf#page=7",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0402100001522895"
+  ],
+  "printFiles": [
+    "sint-vitus-hilversum-1-1000.stl"
+  ]
+}

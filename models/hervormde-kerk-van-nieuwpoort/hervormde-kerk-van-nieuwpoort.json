@@ -1,0 +1,39 @@
+{
+  "name": "Hervormde Kerk van Nieuwpoort",
+  "file": "hervormde-kerk-van-nieuwpoort.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119390.84,
+    438586.2
+  ],
+  "xAxis": [
+    0.9954954726,
+    0.0948090927
+  ],
+  "groundHeight": 0.755,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0694100000002283"
+  ],
+  "description": "Driebeukige kerk aan de Binnenhaven met doorlopende hoge kap, vijfzijdig koor, steunberen en achtzijdige koepellantaarn.",
+  "realWorld": {
+    "ahnGroundNapM": 0.755,
+    "ahnTopNapM": 26.568,
+    "estimatedSpireNapM": 26.39,
+    "modelHeightM": 25.635
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0694100000002283",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30569",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.kerkvannieuwpoort.nl/fotos/de-kerk-door-de-jaren-heen/",
+    "https://www.dbnl.org/tekst/sten009monu10_01/sten009monu10_01_0114.php"
+  ],
+  "printFiles": [
+    "hervormde-kerk-van-nieuwpoort-1-1000.stl"
+  ]
+}

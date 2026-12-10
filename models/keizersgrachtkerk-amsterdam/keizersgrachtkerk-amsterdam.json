@@ -1,0 +1,38 @@
+{
+  "name": "Keizersgrachtkerk",
+  "file": "keizersgrachtkerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120999.312,
+    486415.664
+  ],
+  "xAxis": [
+    0.68740081,
+    0.72627828
+  ],
+  "groundHeight": 0.383,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177272"
+  ],
+  "description": "Keizersgrachtkerk met neovenetiaanse grachtgevel, zeven gekoppelde spitsboogvensters, roosvenster en twee kleine torenspitsen.",
+  "realWorld": {
+    "ahnGroundNapM": 0.383,
+    "ahnTopNapM": 23.879,
+    "estimatedSpireNapM": 24.53,
+    "modelHeightM": 24.147
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177272",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518347",
+    "https://www.keizersgrachtkerk.nl/geschiedenis-van-de-keizersgrachtkerk/",
+    "https://www.amsterdamopdekaart.nl/1850-1940/Keizersgracht/Keizersgrachtkerk"
+  ],
+  "printFiles": [
+    "keizersgrachtkerk-amsterdam-1-1000.stl"
+  ]
+}

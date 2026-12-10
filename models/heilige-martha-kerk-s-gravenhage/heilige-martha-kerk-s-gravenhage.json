@@ -1,0 +1,40 @@
+{
+  "name": "Heilige Martha Kerk",
+  "file": "heilige-martha-kerk-s-gravenhage.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    80709.3,
+    453445.056
+  ],
+  "xAxis": [
+    0.8119986794,
+    0.583659271
+  ],
+  "groundHeight": 0.498,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0518100000354852"
+  ],
+  "description": "Neogotische hallenkerk met steekkappen, 5/8-koor, zadeldaktoren, een slanke dakruiter en aangebouwde volumes.",
+  "realWorld": {
+    "ahnGroundNapM": 0.498,
+    "ahnTopNapM": 38.789,
+    "estimatedSpireNapM": 38.82,
+    "modelHeightM": 38.322
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0518100000354852",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/459793",
+    "https://www.monumenten.nl/monument/459793",
+    "https://gvgeffen.nl/den-haag-st-martha/",
+    "https://commons.wikimedia.org/wiki/Category:Marthakerk_(The_Hague)",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?request=getCapabilities&version=1.1.1"
+  ],
+  "printFiles": [
+    "heilige-martha-kerk-s-gravenhage-1-1000.stl"
+  ]
+}

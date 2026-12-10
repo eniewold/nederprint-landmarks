@@ -1,0 +1,40 @@
+{
+  "name": "Protestantse Kerk",
+  "file": "protestantse-kerk-de-koog.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    113157.343,
+    568079.741
+  ],
+  "xAxis": [
+    0.9776840608,
+    0.2100806447
+  ],
+  "groundHeight": 2.649,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0448100000003774"
+  ],
+  "description": "Zaalkerkje met zadeldak, uitgebouwd voorportaal en een houten klokkentoren met achtzijdige lantaarn.",
+  "realWorld": {
+    "ahnGroundNapM": 2.649,
+    "ahnTopNapM": 18.433,
+    "estimatedSpireNapM": 18.9,
+    "modelHeightM": 16.251
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0448100000003774",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35230",
+    "https://www.texel.nl/wp-content/uploads/2023/12/Kerkpaspoorten-Gemeente-Texel.pdf#page=11",
+    "https://www.dbnl.org/tekst/berg229west01_01/berg229west01_01_0034.php",
+    "https://www.texel.net/en/activity/bezoek-kerk-dekoog/",
+    "https://onh.nl/verhaal/binnenkijker-huisje-mosk-in-de-koog-op-texel"
+  ],
+  "printFiles": [
+    "protestantse-kerk-de-koog-1-1000.stl"
+  ]
+}

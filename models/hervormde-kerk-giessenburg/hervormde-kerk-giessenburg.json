@@ -1,0 +1,44 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-giessenburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120621.008,
+    429417.171
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 0.096,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0689100000005119",
+    "NL.IMBAG.Pand.0689100000005023",
+    "NL.IMBAG.Pand.0689100000005120"
+  ],
+  "description": "Eenbeukige kerk aan de Kerkweg met vijfzijdig koor, lage zijaanbouw, toegangsportaal en westtoren met ingesnoerde spits.",
+  "realWorld": {
+    "ahnGroundNapM": 0.096,
+    "ahnTopNapM": 27.16,
+    "estimatedSpireNapM": 27.5,
+    "modelHeightM": 27.404
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0689100000005119",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16108",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16109",
+    "https://commons.wikimedia.org/wiki/File:RM16108_-_Kerk_Giessenburg.jpg",
+    "https://geschiedenisalblasserwaard.wordpress.com/2022/03/19/oppassen-aan-de-kerkdeur/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0689100000005023",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0689100000005120"
+  ],
+  "printFiles": [
+    "hervormde-kerk-giessenburg-1-1000.stl"
+  ]
+}

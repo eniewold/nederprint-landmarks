@@ -1,0 +1,42 @@
+{
+  "name": "Dorpskerk",
+  "file": "dorpskerk-ouddorp.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    54895.854,
+    425509.294
+  ],
+  "xAxis": [
+    0.9993766327,
+    0.0353036247
+  ],
+  "groundHeight": 3.503,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0511100001944558",
+    "NL.IMBAG.Pand.0511100001948125"
+  ],
+  "description": "Laatgotische dorpskerk met breed dwarsschip, veelhoekig koor en een westtoren met een achtkantige bovenbouw en spits.",
+  "realWorld": {
+    "ahnGroundNapM": 3.503,
+    "ahnTopNapM": 32.958,
+    "estimatedSpireNapM": 33.11,
+    "modelHeightM": 29.607
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0511100001944558",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16267",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16268",
+    "https://www.eilandennieuws.nl/algemeen/algemeen/24051/zomeravondzang-en-matineeconcerten-in-dorpskerk-ouddorp",
+    "https://commons.wikimedia.org/wiki/File:Kerk_en_toren_zuidgevel_tussenbouw_-_Ouddorp_-_20178352_-_RCE.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0511100001948125"
+  ],
+  "printFiles": [
+    "dorpskerk-ouddorp-1-1000.stl"
+  ]
+}

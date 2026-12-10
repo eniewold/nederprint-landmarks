@@ -1,0 +1,39 @@
+{
+  "name": "Sint Egidius",
+  "file": "sint-egidius-abbenbroek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    76032.271,
+    429501.114
+  ],
+  "xAxis": [
+    0.9881053498,
+    -0.1537784696
+  ],
+  "groundHeight": -0.707,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0568100000100181"
+  ],
+  "description": "Dorpskerk met ingebouwde westtoren, steunberen, zijbeuken met dwarsdaken en recht gesloten koor.",
+  "realWorld": {
+    "ahnGroundNapM": -0.707,
+    "ahnTopNapM": 26.571,
+    "estimatedSpireNapM": 26.55,
+    "modelHeightM": 27.257
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0568100000100181",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9356",
+    "https://www.nissewaardig.nl/voorne/album-abbenbroek/monumenten-abbenbroek",
+    "https://www.grootnissewaard.nl/nieuws/algemeen/157650/kerk-abbenbroek-opent-deuren-voor-luisterend-oor",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec"
+  ],
+  "printFiles": [
+    "sint-egidius-abbenbroek-1-1000.stl"
+  ]
+}

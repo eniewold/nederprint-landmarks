@@ -1,0 +1,40 @@
+{
+  "name": "Protestantse kerk",
+  "file": "protestantse-kerk-stellendam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    61287.148,
+    424985.617
+  ],
+  "xAxis": [
+    0.6883545757,
+    0.725374371
+  ],
+  "groundHeight": 0.655,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0511100001944671"
+  ],
+  "description": "Hervormde zaalkerk aan de Bosschieterstraat met een hoog schilddak, houten dakruiter en twee lagere zijvleugels.",
+  "realWorld": {
+    "ahnGroundNapM": 0.655,
+    "ahnTopNapM": 20.81,
+    "estimatedSpireNapM": 20.92,
+    "modelHeightM": 20.265
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0511100001944671",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16269",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec",
+    "https://kennis.cultureelerfgoed.nl/index.php/Monumenten/16269",
+    "https://www.gelovenindedelta.nl/kerkplekken/stellendam/",
+    "https://www.kerk-en-orgel.nl/record.php?action=display&id=6887"
+  ],
+  "printFiles": [
+    "protestantse-kerk-stellendam-1-1000.stl"
+  ]
+}

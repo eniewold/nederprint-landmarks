@@ -1,0 +1,39 @@
+{
+  "name": "Dominicuskerk",
+  "file": "dominicuskerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121368.218,
+    487795.515
+  ],
+  "xAxis": [
+    0.71379128,
+    0.70035848
+  ],
+  "groundHeight": 0.274,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171033"
+  ],
+  "description": "Dominicuskerk aan de Spuistraat met breed schip, lage zijbeuken, pinakels en de onvoltooide zeszijdige westtoren.",
+  "realWorld": {
+    "ahnGroundNapM": 0.274,
+    "ahnTopNapM": 30.743,
+    "estimatedTopNapM": 31.02,
+    "modelHeightM": 30.746
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171033",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/5621",
+    "https://amsterdamopdekaart.nl/1850-1940/Spuistraat/Dominicuskerk",
+    "https://kennis.cultureelerfgoed.nl/index.php/Monumenten/5621",
+    "https://amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6020"
+  ],
+  "printFiles": [
+    "dominicuskerk-amsterdam-1-1000.stl"
+  ]
+}

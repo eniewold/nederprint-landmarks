@@ -1,0 +1,40 @@
+{
+  "name": "Schuilkerk H.H. Maria en Ursula",
+  "file": "schuilkerk-delft.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    84016.975,
+    447725.248
+  ],
+  "xAxis": [
+    0.537863726,
+    -0.8430317979
+  ],
+  "groundHeight": -0.689,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0503100000009481"
+  ],
+  "description": "Schuilkerk achter de gevelwand van het Bagijnhof, met een brede kap, lage toegang en lagere volumes langs het schip.",
+  "realWorld": {
+    "ahnGroundNapM": -0.689,
+    "ahnTopNapM": 14.463,
+    "estimatedSpireNapM": 14.29,
+    "modelHeightM": 14.979
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0503100000009481",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/11709",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://delft.oudkatholiek.nl/wie-zijn-wij/gebouw/",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/525325",
+    "https://api.pdok.nl/kadaster/brk-kadastrale-kaart/ogc/v1/collections/perceel/items"
+  ],
+  "printFiles": [
+    "schuilkerk-delft-1-1000.stl"
+  ]
+}

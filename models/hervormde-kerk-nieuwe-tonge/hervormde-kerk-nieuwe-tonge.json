@@ -1,0 +1,42 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-nieuwe-tonge.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    70537.839,
+    414607.186
+  ],
+  "xAxis": [
+    0.9960460764,
+    -0.088838132
+  ],
+  "groundHeight": 0.329,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0559100000004347",
+    "NL.IMBAG.Pand.0559100000008490"
+  ],
+  "description": "Eenbeukige kruiskerk aan de Kerkring met vijfzijdig koor, consistorie en gedrongen westtoren met balustrade en achtzijdige spits.",
+  "realWorld": {
+    "ahnGroundNapM": 0.329,
+    "ahnTopNapM": 28.379,
+    "estimatedSpireNapM": 28.73,
+    "modelHeightM": 28.401
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0559100000004347",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/29798",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.openmonumentendag.nl/monument/hervormde-kerk-67/",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk,_Nieuwe-Tonge",
+    "https://www.dbnl.org/tekst/sten009monu10_01/sten009monu10_01_0108.php",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0559100000008490"
+  ],
+  "printFiles": [
+    "hervormde-kerk-nieuwe-tonge-1-1000.stl"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Hervormde Adriaen Janszkerk",
+  "file": "hervormde-adriaen-janszkerk-rotterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    97296.825,
+    435012.17
+  ],
+  "xAxis": [
+    0.9997191922,
+    0.0236967666
+  ],
+  "groundHeight": 0.215,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0599100000640838"
+  ],
+  "description": "Kerk in Oud-IJsselmonde met een slanke westtorenspits, breed dwarsschip en een lager koor met veelhoekige afsluiting.",
+  "realWorld": {
+    "ahnGroundNapM": 0.215,
+    "ahnTopNapM": 39.581,
+    "estimatedSpireNapM": 39.73,
+    "modelHeightM": 39.515
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0599100000640838",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/32943",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.adriaenjanszkerk.nl/kerkgebouw/historie",
+    "https://www.openmonumentendag.nl/monument/adriaen-janszkerk/",
+    "https://www.dehavenloods.nl/nieuws/algemeen/53254/prachtige-adriaen-janszkerk-in-ijsselmonde-viert-zijn-575-jar"
+  ],
+  "printFiles": [
+    "hervormde-adriaen-janszkerk-rotterdam-1-1000.stl"
+  ]
+}

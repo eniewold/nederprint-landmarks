@@ -1,0 +1,39 @@
+{
+  "name": "Gasthuiskerk",
+  "file": "gasthuiskerk-zierikzee.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    53555.121,
+    407813.123
+  ],
+  "xAxis": [
+    0.4223535135,
+    0.9064311941
+  ],
+  "groundHeight": 2.012,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1676100000454171"
+  ],
+  "description": "Gasthuiskerk aan het Havenplein met de Beursgalerij, acht bogen en twee zeskante daktorentjes.",
+  "realWorld": {
+    "ahnGroundNapM": 2.012,
+    "ahnTopNapM": 33.798,
+    "estimatedSpireNapM": 33.72,
+    "modelHeightM": 31.708
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1676100000454171",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/40591",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/40592",
+    "https://www.zierikzee-monumentenstad.nl/gasthuiskerk",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec"
+  ],
+  "printFiles": [
+    "gasthuiskerk-zierikzee-1-1000.stl"
+  ]
+}

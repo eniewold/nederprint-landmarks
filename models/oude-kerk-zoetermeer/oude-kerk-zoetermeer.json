@@ -1,0 +1,41 @@
+{
+  "name": "Oude Kerk",
+  "file": "oude-kerk-zoetermeer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    93889.71,
+    452375.429
+  ],
+  "xAxis": [
+    0.9999253697,
+    -0.0122170008
+  ],
+  "groundHeight": -0.199,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0637100000147658"
+  ],
+  "description": "Classicistische kerkzaal aan de Dorpsstraat met een vierkante toren, getrapte lantaarn en lagere zuidoostelijke aanbouw.",
+  "realWorld": {
+    "ahnGroundNapM": -0.199,
+    "ahnTopNapM": 35.967,
+    "estimatedSpireNapM": 36.03,
+    "modelHeightM": 36.229
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0637100000147658",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/41023",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928",
+    "https://www.oudekerkgemeente.nl/default.aspx?lIntNavId=11259",
+    "https://www.zoetermeeractief.nl/nieuwshome/actueel/22407-herstart-lunchpauzeconcerten-in-oude-kerk",
+    "https://www.openmonumentendag.nl/monument/oude-kerk-14/"
+  ],
+  "printFiles": [
+    "oude-kerk-zoetermeer-1-1000.stl"
+  ]
+}

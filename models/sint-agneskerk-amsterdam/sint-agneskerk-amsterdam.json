@@ -1,0 +1,40 @@
+{
+  "name": "Sint-Agneskerk",
+  "file": "sint-agneskerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118950.128,
+    484841.428
+  ],
+  "xAxis": [
+    0.92140508,
+    0.38860349
+  ],
+  "groundHeight": 0.526,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012166358",
+    "NL.IMBAG.Pand.0363100012197426"
+  ],
+  "description": "Neoromaanse kruisbasiliek met rond koor en vrijstaande vierkante klokkentoren aan de Amstelveenseweg.",
+  "realWorld": {
+    "ahnGroundNapM": 0.526,
+    "ahnTopNapM": 40.478,
+    "estimatedSpireNapM": 40.86,
+    "modelHeightM": 40.334
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012166358",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012197426",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/505910",
+    "https://amsterdamopdekaart.nl/1850-1940/Amstelveenseweg/Agneskerk",
+    "https://deanderekaart.amsterdam/en/map/AGN01-st-agnes-ciborium"
+  ],
+  "printFiles": [
+    "sint-agneskerk-amsterdam-1-1000.stl"
+  ]
+}

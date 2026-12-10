@@ -1,0 +1,42 @@
+{
+  "name": "Hervormde Kerk Wijk",
+  "file": "hervormde-kerk-wijk-en-aalburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    137342.132,
+    419079.637
+  ],
+  "xAxis": [
+    0.99163824,
+    0.12904881
+  ],
+  "groundHeight": 3.597,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0738100000005013",
+    "NL.IMBAG.Pand.0738100000000226"
+  ],
+  "description": "Hervormde kerk aan de Grote Kerkstraat met een hoog westelijk torenlichaam, een achtzijdige leien spits en een laag vijfzijdig koor.",
+  "realWorld": {
+    "ahnGroundNapM": 3.597,
+    "ahnTopNapM": 55.492,
+    "estimatedSpireNapM": 55.78,
+    "modelHeightM": 52.183
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0738100000005013",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0738100000000226",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/6803",
+    "https://hervormdwijk.nl/wie-zijn-wij/gebouwen/kerk/",
+    "https://oomeraamsdonk.nl/portfolio-items/restauratie-nh-kerk-te-wijk-en-aalburg/",
+    "https://www.ad.nl/rivierenland/groeten-uit-wijk-en-aalburg-het-brabantse-dorpje-waar-je-nog-stokvis-kunt-kopen~a8cfc5cc/",
+    "https://commons.wikimedia.org/wiki/Category:Hervormde_Kerk_(Wijk,_Aalburg)"
+  ],
+  "printFiles": [
+    "hervormde-kerk-wijk-en-aalburg-1-1000.stl"
+  ]
+}

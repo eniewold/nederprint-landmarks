@@ -1,0 +1,39 @@
+{
+  "name": "Nederlands Hervormde Kerk Sint Anthoniepolder",
+  "file": "nederlands-hervormde-kerk-maasdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    96004.095,
+    423528.914
+  ],
+  "xAxis": [
+    0.9999999604,
+    -0.00028126
+  ],
+  "groundHeight": -0.248,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0585100001328420"
+  ],
+  "description": "Laatgotische polderkerk aan de Polderdijk met eenbeukig schip, driezijdig koor en westtoren met hoge rondboognissen.",
+  "realWorld": {
+    "ahnGroundNapM": -0.248,
+    "ahnTopNapM": 20.863,
+    "estimatedSpireNapM": 21.03,
+    "modelHeightM": 21.278
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0585100001328420",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/26546",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.hervormdsintanthoniepolder.nl/wie-zijn-wij/kerkenraad/",
+    "https://www.hetkompasonline.nl/nieuws/algemeen/155037/sint-anthoniepolder-overleefde-de-sint-elisabethsvloed"
+  ],
+  "printFiles": [
+    "nederlands-hervormde-kerk-maasdam-1-1000.stl"
+  ]
+}

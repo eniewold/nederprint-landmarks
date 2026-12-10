@@ -1,0 +1,39 @@
+{
+  "name": "De Krijtberg (Sint-Franciscus Xaveriuskerk)",
+  "file": "sint-franciscus-xaveriuskerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121005.163,
+    486769.856
+  ],
+  "xAxis": [
+    0.78587822,
+    0.61838129
+  ],
+  "groundHeight": 0.895,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185920"
+  ],
+  "description": "De Krijtberg aan het Singel met twee slanke torens, vier spitsboogportalen en een vijfzijdig koor met schuine kapellen.",
+  "realWorld": {
+    "ahnGroundNapM": 0.895,
+    "ahnTopNapM": 51.457,
+    "estimatedSpireNapM": 51.98,
+    "modelHeightM": 51.085
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185920",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/5399",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=2382",
+    "https://amsterdamopdekaart.nl/1850-1940/Singel/De_Krijtberg",
+    "https://arcam.nl/architectuur-gids/de-krijtberg/"
+  ],
+  "printFiles": [
+    "sint-franciscus-xaveriuskerk-amsterdam-1-1000.stl"
+  ]
+}

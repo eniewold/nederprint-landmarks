@@ -1,0 +1,39 @@
+{
+  "name": "Fredericus en Odulfuskerk",
+  "file": "fredericus-en-odulfuskerk-leiden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    94216.864,
+    463064.707
+  ],
+  "xAxis": [
+    0.3679279598,
+    0.9298542985
+  ],
+  "groundHeight": 0.722,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0546100000061104"
+  ],
+  "description": "Oud-katholieke zaalkerk uit 1925 met een dakruiter met helmdak, aangebouwd noordportaal en vijf rondboogvensters aan de westzijde.",
+  "realWorld": {
+    "ahnGroundNapM": 0.722,
+    "ahnTopNapM": 16.263,
+    "estimatedSpireNapM": 16.26,
+    "modelHeightM": 15.538
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0546100000061104",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/515053",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.monumenten.nl/monument/515053",
+    "https://oudkatholiek.nl/nieuws/2026/02/parochie-in-the-picture-leiden/"
+  ],
+  "printFiles": [
+    "fredericus-en-odulfuskerk-leiden-1-1000.stl"
+  ]
+}

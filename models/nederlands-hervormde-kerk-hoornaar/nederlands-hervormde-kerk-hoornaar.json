@@ -1,0 +1,39 @@
+{
+  "name": "Nederlands Hervormde Kerk",
+  "file": "nederlands-hervormde-kerk-hoornaar.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124668.548,
+    432510.451
+  ],
+  "xAxis": [
+    0.998034171,
+    0.0626721117
+  ],
+  "groundHeight": 2.7,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0689100000002257"
+  ],
+  "description": "Dorpskerk aan de Dorpsweg met westtoren met drie geledingen en hoekpilasters, eenbeukig schip en vijfzijdig koor.",
+  "realWorld": {
+    "ahnGroundNapM": 2.7,
+    "ahnTopNapM": 35.304,
+    "estimatedSpireNapM": 34.31,
+    "modelHeightM": 31.61
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0689100000002257",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22623",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.hervormdhoornaar.nl/wordpress/verenigingen/kerk/",
+    "https://commons.wikimedia.org/wiki/Category:Nederlandse_Hervormde_Kerk,_Hoornaar"
+  ],
+  "printFiles": [
+    "nederlands-hervormde-kerk-hoornaar-1-1000.stl"
+  ]
+}

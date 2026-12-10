@@ -1,0 +1,39 @@
+{
+  "name": "Onze Lieve Vrouwekerk",
+  "file": "onze-lieve-vrouw-geervliet.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    77305.047,
+    430743.231
+  ],
+  "xAxis": [
+    0.9925295125,
+    0.1220047816
+  ],
+  "groundHeight": -0.064,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0568100000100162"
+  ],
+  "description": "Kerk met een brede schipkap, dwarsschip, diep driezijdig koor en westtoren met houten lantaarn en ingesnoerde spits.",
+  "realWorld": {
+    "ahnGroundNapM": -0.064,
+    "ahnTopNapM": 37.795,
+    "estimatedSpireNapM": 37.85,
+    "modelHeightM": 37.914
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0568100000100162",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9366",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.nissewaardig.nl/putten/album-geervliet/monumenten-geervliet",
+    "https://www.openmonumentendag.nl/monument/onze-lieve-vrouwe-kerk-geervliet/"
+  ],
+  "printFiles": [
+    "onze-lieve-vrouw-geervliet-1-1000.stl"
+  ]
+}

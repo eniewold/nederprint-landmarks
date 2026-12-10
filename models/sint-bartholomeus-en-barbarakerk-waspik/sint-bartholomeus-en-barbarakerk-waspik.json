@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Bartholomeus- en Barbarakerk",
+  "file": "sint-bartholomeus-en-barbarakerk-waspik.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124494.547,
+    411001.121
+  ],
+  "xAxis": [
+    0.17366886,
+    -0.98480411
+  ],
+  "groundHeight": 0.815,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0867100000001185"
+  ],
+  "description": "Waterstaatskerk in Waspik met dorisch portiek, getrapte voorgevel, achtkante koepellantaarn en lage aanbouwen bij het koor.",
+  "realWorld": {
+    "ahnGroundNapM": 0.815,
+    "ahnTopNapM": 30.795,
+    "estimatedSpireNapM": 31.23,
+    "modelHeightM": 30.415
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0867100000001185",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/38340",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Bartholomeus-_en_Barbarakerk",
+    "https://waalwijk.nieuws.nl/nieuws/bartholomeuskerk-waspik-ontvangt-400-000-euro-subsidie"
+  ],
+  "printFiles": [
+    "sint-bartholomeus-en-barbarakerk-waspik-1-1000.stl"
+  ]
+}

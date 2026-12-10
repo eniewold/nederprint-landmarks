@@ -1,0 +1,40 @@
+{
+  "name": "Heilige Johannes de Doperkerk",
+  "file": "heilige-johannes-de-doperkerk-gouda.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    108251.401,
+    447069.497
+  ],
+  "xAxis": [
+    0.7756163682,
+    0.6312046018
+  ],
+  "groundHeight": -0.21,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0513100011120479"
+  ],
+  "description": "Oud-katholieke schuilkerk aan de Hoge Gouwe met een woonhuisachtige straatwand, rondboogvenster boven de kerkdeur en zaal achter de voorhuizen.",
+  "realWorld": {
+    "ahnGroundNapM": -0.21,
+    "ahnTopNapM": 14.441,
+    "estimatedSpireNapM": 14.41,
+    "modelHeightM": 14.62
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0513100011120479",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16761",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://oudkatholiek.nl/kerkplek/gouda/",
+    "https://gouda.oudkatholiek.nl/wie-zijn-wij/historie-gouda/groene-hart-archieven/",
+    "https://www.goudatijdmachine.nl/omeka/s/data/item/101762"
+  ],
+  "printFiles": [
+    "heilige-johannes-de-doperkerk-gouda-1-1000.stl"
+  ]
+}

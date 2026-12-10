@@ -1,0 +1,39 @@
+{
+  "name": "Sint Maria Maior",
+  "file": "sint-maria-maior-dordrecht.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    105620.226,
+    425686.933
+  ],
+  "xAxis": [
+    0.7915021784,
+    -0.6111663453
+  ],
+  "groundHeight": 2.033,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0505100000017972"
+  ],
+  "description": "Oud-katholieke zaalkerk achter de Voorstraat, met een neoclassicistische gevel, halfrond bovenlicht en lagere bijgebouwen.",
+  "realWorld": {
+    "ahnGroundNapM": 2.033,
+    "ahnTopNapM": 14.279,
+    "estimatedSpireNapM": 14.31,
+    "modelHeightM": 12.277
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0505100000017972",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/13866",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://indordrecht.nl/locaties/oud-katholieke-kerk-maria-maior/",
+    "https://dordrecht.oudkatholiek.nl/wie-zijn-wij/"
+  ],
+  "printFiles": [
+    "sint-maria-maior-dordrecht-1-1000.stl"
+  ]
+}

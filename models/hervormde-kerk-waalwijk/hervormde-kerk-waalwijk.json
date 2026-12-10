@@ -1,0 +1,38 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-waalwijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    134685.943,
+    411764.144
+  ],
+  "xAxis": [
+    0.139885,
+    0.99016776
+  ],
+  "groundHeight": 2.032,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0867100000022659"
+  ],
+  "description": "Hervormde kerk aan de Loeffstraat in Baardwijk met langgerekte achtkante zaal, vierzijdige dakruiter en lage consistoriekamer.",
+  "realWorld": {
+    "ahnGroundNapM": 2.032,
+    "ahnTopNapM": 17.302,
+    "estimatedSpireNapM": 17.89,
+    "modelHeightM": 15.858
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0867100000022659",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/521861",
+    "https://commons.wikimedia.org/wiki/Category:Nederlands_Hervormde_Kerk%2C_Waalwijk",
+    "https://www.waalwijk.nl/_flysystem/media/Actualisering%20erfgoedkaart%202011%20-%20Toelichting%20cultuurhistorische_Erfgoedkaart_2011-Toelichting_cultuurhistorische_themakaart.pdf#page=126"
+  ],
+  "printFiles": [
+    "hervormde-kerk-waalwijk-1-1000.stl"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Jacobskerk",
+  "file": "jacobskerk-brielle.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    70955.179,
+    435784.189
+  ],
+  "xAxis": [
+    0.9804917832,
+    -0.1965600749
+  ],
+  "groundHeight": 2.909,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0501100001988312"
+  ],
+  "description": "Jacobskerk met een vijfzijdig koor en een smalle witte toren met een omlopende balkonrand en naaldspits.",
+  "realWorld": {
+    "ahnGroundNapM": 2.909,
+    "ahnTopNapM": 37.06,
+    "estimatedSpireNapM": 37.38,
+    "modelHeightM": 34.471
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0501100001988312",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/10960",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://commons.wikimedia.org/wiki/Category:Jacobskerk_(Brielle)"
+  ],
+  "printFiles": [
+    "jacobskerk-brielle-1-1000.stl"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "’t Huis te Poort",
+  "file": "t-huis-te-poort-schiedam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    86754.736,
+    437081.649
+  ],
+  "xAxis": [
+    0.1719291003,
+    0.9851093262
+  ],
+  "groundHeight": 1.179,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0606100000013312"
+  ],
+  "description": "Oud-katholieke zaalkerk aan Dam 28 met een tuitgevel, hoge rondboogpartij en driezijdige apsis.",
+  "realWorld": {
+    "ahnGroundNapM": 1.179,
+    "ahnTopNapM": 17.772,
+    "estimatedRidgeNapM": 17.77,
+    "modelHeightM": 16.591
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0606100000013312",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/525382",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928",
+    "https://commons.wikimedia.org/wiki/Category:%E2%80%98t_Huis_te_Poort_(Schiedam)",
+    "https://www.sdam.nl/Portals/0/OpenMonumentendag-2023-Boekje-Def.pdf#page=18"
+  ],
+  "printFiles": [
+    "t-huis-te-poort-schiedam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Laurentiuskerk",
+  "file": "sint-laurentiuskerk-heemskerk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    106659.027,
+    502956.967
+  ],
+  "xAxis": [
+    0.8661730046,
+    0.4997442606
+  ],
+  "groundHeight": 0.697,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0396100000126969"
+  ],
+  "description": "Basilicale kruiskerk met houten vieringtoren, gotische voorgevel, traptorens en aangebouwde volumes.",
+  "realWorld": {
+    "ahnGroundNapM": 0.697,
+    "ahnTopNapM": 51.722,
+    "estimatedSpireNapM": 51.7,
+    "modelHeightM": 51.003
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0396100000126969",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/21204",
+    "https://www.historischekringheemskerk.nl/laurentiuskerk/",
+    "https://www.haarlemsdagblad.nl/regio/ijmond/vroeg-uit-de-veren-om-de-laurentiuskerk-in-heemskerk-in-het-wit-te-zien/33110507.html",
+    "https://www.heemskerk.nl/fileadmin/Heemskerk/PDF/Brochures_en_folders/wandelroute_rondje_heemskerk.pdf#page=4"
+  ],
+  "printFiles": [
+    "sint-laurentiuskerk-heemskerk-1-1000.stl"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Dorpskerk",
+  "file": "dorpskerk-spijkenisse.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    81819.345,
+    429634.638
+  ],
+  "xAxis": [
+    0.9990482216,
+    0.0436193874
+  ],
+  "groundHeight": -0.378,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0612100000031297"
+  ],
+  "description": "Laatgotische kruiskerk met brede westbeuk, vijfzijdig koor en de verzakte, met zware steunberen versterkte toren.",
+  "realWorld": {
+    "ahnGroundNapM": -0.378,
+    "ahnTopNapM": 26.004,
+    "estimatedSpireNapM": 26.18,
+    "modelHeightM": 26.558
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0612100000031297",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34140",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec",
+    "https://www.openmonumentendag.nl/monument/dorpskerk-spijkenisse/",
+    "https://tijdschriftholland.nl/wp-content/uploads/1972-04-05.pdf#page=69"
+  ],
+  "printFiles": [
+    "dorpskerk-spijkenisse-1-1000.stl"
+  ]
+}

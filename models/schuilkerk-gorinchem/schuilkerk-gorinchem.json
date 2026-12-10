@@ -1,0 +1,40 @@
+{
+  "name": "Schuilkerk",
+  "file": "schuilkerk-gorinchem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    126609.685,
+    426750.224
+  ],
+  "xAxis": [
+    0.9717328244,
+    -0.2360832862
+  ],
+  "groundHeight": 2.541,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0512100000046818"
+  ],
+  "description": "Lutherse zaalkerk Dit is in Abrahams Schoot achter de Langendijk, met schilddak, bescheiden entree en lage aanbouwen.",
+  "realWorld": {
+    "ahnGroundNapM": 2.541,
+    "ahnTopNapM": 12.691,
+    "estimatedSpireNapM": 12.72,
+    "modelHeightM": 10.179
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0512100000046818",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/16640",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.monumenten.nl/monument/16640",
+    "https://www.mooigorinchem.nl/nl/locaties/3229775804/schuilkerk",
+    "https://www.destadgorinchem.nl/agenda/2025/4/18/goede-vrijdag-viering-1158836"
+  ],
+  "printFiles": [
+    "schuilkerk-gorinchem-1-1000.stl"
+  ]
+}
