@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Anthonius Abtkapel",
+  "file": "sint-anthonius-abtkapel-oirschot.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    151808.415,
+    391419.74275
+  ],
+  "xAxis": [
+    0.0961889,
+    -0.9953631
+  ],
+  "groundHeight": 14.377,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0823100000009659"
+  ],
+  "description": "Sint-Anthonius Abtkapel in Straten bij Oirschot met driezijdige koorsluiting, een doorlopend zadeldak en een kleine klokkengevel boven de ingang.",
+  "realWorld": {
+    "ahnGroundNapM": 14.377,
+    "ahnTopNapM": 20.88,
+    "estimatedSpireNapM": 22.03,
+    "modelHeightM": 7.653
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0823100000009659",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31354",
+    "https://www.visitbrabant.com/en/locations/2943310604/straten-and-de-sint-antoniuskapel",
+    "https://www.museumdevierquartieren.nl/erfgoedplatform"
+  ],
+  "printFiles": [
+    "sint-anthonius-abtkapel-oirschot-1-1000.stl"
+  ]
+}

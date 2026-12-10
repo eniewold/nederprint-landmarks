@@ -1,0 +1,38 @@
+{
+  "name": "Antonius Abtkerk",
+  "file": "antonius-abtkerk-reek.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    175420.003,
+    417516.88625
+  ],
+  "xAxis": [
+    0.9944262,
+    -0.1054351
+  ],
+  "groundHeight": 9.657,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1685100000136359"
+  ],
+  "description": "Antonius Abtkerk in Reek met asymmetrische hoektoren, breed schip, veelhoekig koor en de door een lage vleugel verbonden pastorie.",
+  "realWorld": {
+    "ahnGroundNapM": 9.657,
+    "ahnTopNapM": 42.93,
+    "estimatedSpireNapM": 43.72,
+    "modelHeightM": 34.063
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1685100000136359",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/519141",
+    "https://www.exploremaashorst.nl/locaties-overzicht/57375013/antonius-abtkerk-reek",
+    "https://wierookwijwaterenworstenbrood.nl/ontdekken/verhalen/de-st-antonius-abt-kerk-in-reek"
+  ],
+  "printFiles": [
+    "antonius-abtkerk-reek-1-1000.stl"
+  ]
+}

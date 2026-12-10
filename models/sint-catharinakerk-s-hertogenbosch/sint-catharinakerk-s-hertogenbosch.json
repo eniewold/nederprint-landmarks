@@ -1,0 +1,55 @@
+{
+  "name": "Sint-Catharinakerk",
+  "file": "sint-catharinakerk-s-hertogenbosch.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    148961.157625,
+    410766.54325
+  ],
+  "xAxis": [
+    0.990483,
+    -0.1376351
+  ],
+  "groundHeight": 5.781,
+  "groundSamplePoints": [
+    [
+      -4.7,
+      22.4
+    ],
+    [
+      -3.9,
+      19.5
+    ]
+  ],
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0796100000215469"
+  ],
+  "replacesTerrain": [
+    "G0796.340be0895334bf87e0538d1013ac73b0",
+    "G0796.340be085e81ebf87e0538d1013ac73b0",
+    "G0796.340be08470dfbf87e0538d1013ac73b0"
+  ],
+  "description": "Neobyzantijnse Sint-Cathrien van Jan Stuyt met brede koepel en lantaarn, twee voorste traptorens en een gotisch koor over de Kerkstroom.",
+  "realWorld": {
+    "ahnGroundNapM": 5.781,
+    "ahnTopNapM": 48.66,
+    "modelTopNapM": 49.02,
+    "assumedWaterNapM": 2.2
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/21692",
+    "https://parochiemaria.nl/kerken/cathrien/",
+    "https://www.erfgoedshertogenbosch.nl/verhalen/nooit-gebouwd-een-neogotische-sint-cathrien",
+    "https://commons.wikimedia.org/wiki/File:Gedeelte_koor_dat_over_de_Binnendieze_is_gebouwd_-_%27s-Hertogenbosch_-_20109731_-_RCE.jpg",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/waterdeel",
+    "https://www.denboschpolitiek.nl/documentenonline/Vaarvisie_s-Hertogenbosch.pdf#page=19",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0796100000215469",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "sint-catharinakerk-s-hertogenbosch-1-1000.stl"
+  ]
+}

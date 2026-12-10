@@ -1,0 +1,39 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-kolham.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    245921.079875,
+    577994.5895
+  ],
+  "xAxis": [
+    0.99863,
+    0.0523275
+  ],
+  "groundHeight": 0.771,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0040100000009741"
+  ],
+  "description": "Witgepleisterde zaalkerk met steunberen, driezijdig koor en een open dakruiter met vier stijlen op de westelijke kap.",
+  "realWorld": {
+    "ahnGroundNapM": 0.771,
+    "ahnTopNapM": 19.48,
+    "estimatedSpireNapM": 20.15,
+    "modelHeightM": 19.379
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0040100000009741",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/33811",
+    "https://www.groningerkerken.nl/downloads/kolham_kerkbeschrijving_tz_def_2021_herz.pdf",
+    "https://kerken.nl/news/zomerserie-rondje-groninger-kerken-kolham-asbest-op-dakruiter",
+    "https://www.kerkkolham.nl/algemeen"
+  ],
+  "printFiles": [
+    "hervormde-kerk-kolham-1-1000.stl"
+  ]
+}

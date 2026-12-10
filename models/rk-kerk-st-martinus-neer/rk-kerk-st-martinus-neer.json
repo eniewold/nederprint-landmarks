@@ -1,0 +1,39 @@
+{
+  "name": "R.K. Kerk St. Martinus",
+  "file": "rk-kerk-st-martinus-neer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    196967.037,
+    363579.41375
+  ],
+  "xAxis": [
+    0.9934807,
+    0.1140001
+  ],
+  "groundHeight": 23.955,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1640100000029827"
+  ],
+  "description": "Driebeukige kruisbasiliek met toren naast de voorgevel, rond traptorentje, vieringruiter en driezijdig koor.",
+  "realWorld": {
+    "ahnGroundNapM": 23.955,
+    "ahnTopNapM": 69.19,
+    "estimatedSpireNapM": 70.12,
+    "modelHeightM": 46.165
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1640100000029827",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/522200",
+    "https://www.openmonumentendag.nl/monument/sint-martinuskerk-neer/",
+    "https://www.oosnaer.nl/media/heemkundeblad/oos-naer-21",
+    "https://www.monumenten.nl/monument/522200"
+  ],
+  "printFiles": [
+    "rk-kerk-st-martinus-neer-1-1000.stl"
+  ]
+}

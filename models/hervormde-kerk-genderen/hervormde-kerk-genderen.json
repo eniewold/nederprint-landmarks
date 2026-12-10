@@ -1,0 +1,39 @@
+{
+  "name": "Hervormde Kerk",
+  "file": "hervormde-kerk-genderen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    134404.870125,
+    416355.23975
+  ],
+  "xAxis": [
+    0.1785076,
+    -0.9839385
+  ],
+  "groundHeight": 2.015,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0738100000008423"
+  ],
+  "description": "Hervormde Kerk in Genderen met tufstenen torenonderbouw, het in 1953 herbouwde schip en de aangesloten zaal De Regenboog.",
+  "realWorld": {
+    "ahnGroundNapM": 2.015,
+    "ahnTopNapM": 27.66,
+    "estimatedSpireNapM": 28.55,
+    "modelHeightM": 26.535
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0738100000008423",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/6817",
+    "https://open.gemeentealtena.nl/fileadmin/Altena_bestanden/woo/Actief_openbare_informatie/Onderzoeken/Altena_KerkenPaspoort_klein.pdf#page=26",
+    "https://breda-en-omgeving.nl/fotos-genderen.htm",
+    "https://www.hervormdgenderen.nl/wie-zijn-wij/geschiedenis-van-onze-gemeente/"
+  ],
+  "printFiles": [
+    "hervormde-kerk-genderen-1-1000.stl"
+  ]
+}

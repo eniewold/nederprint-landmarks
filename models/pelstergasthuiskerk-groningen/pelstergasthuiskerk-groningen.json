@@ -1,0 +1,38 @@
+{
+  "name": "Pelstergasthuiskerk",
+  "file": "pelstergasthuiskerk-groningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    233788.38625,
+    581641.304
+  ],
+  "xAxis": [
+    0.884258,
+    0.4669987
+  ],
+  "groundHeight": 5.468,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0014100010948912"
+  ],
+  "description": "Middeleeuwse gasthuiskapel met lang pannendak, een ingesnoerde klokspits en lagere bouwdelen aan het binnenhof en de Pelsterstraat.",
+  "realWorld": {
+    "ahnGroundNapM": 5.468,
+    "ahnTopNapM": 24.24,
+    "estimatedSpireNapM": 29.65,
+    "modelHeightM": 24.182
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010948912",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18653",
+    "https://www.monumentenportaal.nl/locatieverhuur/pelstergasthuis",
+    "https://staatingroningen.nl/collectie/pelstergasthuis"
+  ],
+  "printFiles": [
+    "pelstergasthuiskerk-groningen-1-1000.stl"
+  ]
+}

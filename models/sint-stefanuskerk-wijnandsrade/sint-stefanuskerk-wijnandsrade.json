@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Stefanuskerk",
+  "file": "sint-stefanuskerk-wijnandsrade.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    189925.423625,
+    323812.845
+  ],
+  "xAxis": [
+    0.973026,
+    0.2306956
+  ],
+  "groundHeight": 85.56,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0951100000003488"
+  ],
+  "description": "Eenbeukige Sint-Stefanuskerk aan de kasteelgracht, met een westtoren met klokspits, een lager vijfzijdig koor en de aangebouwde herenloge.",
+  "realWorld": {
+    "ahnGroundNapM": 85.56,
+    "ahnTopNapM": 114.99,
+    "estimatedSpireNapM": 115.62,
+    "modelHeightM": 30.06
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0951100000003488",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30903",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/wijnandsrade/stefanus",
+    "https://vriendenvanwijnandsrade.nl/kerk/"
+  ],
+  "printFiles": [
+    "sint-stefanuskerk-wijnandsrade-1-1000.stl"
+  ]
+}

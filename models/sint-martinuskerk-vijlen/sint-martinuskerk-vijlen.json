@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Martinuskerk",
+  "file": "sint-martinuskerk-vijlen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    195593.124875,
+    311019.9665
+  ],
+  "xAxis": [
+    0.958638,
+    0.2846282
+  ],
+  "groundHeight": 194.752,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0981100000017501"
+  ],
+  "description": "Neogotische driebeukige kerk op de Vijlenberg, met een vijfzijdig koor, monumentale westtoren met drie geledingen en hoge ingesnoerde spits.",
+  "realWorld": {
+    "ahnGroundNapM": 194.752,
+    "ahnTopNapM": 250.09,
+    "estimatedSpireNapM": 253.46,
+    "modelHeightM": 58.708
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0981100000017501",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/36716",
+    "https://www.toerismevaals.nl/te-doen-in-zuid-limburg/attracties-bezienswaardigheden/detail/sint-martinuskerk/59350/",
+    "https://heerlen.nieuws.nl/nieuws/vanaf-pasen-vanuit-de-kerktoren-van-vijlen-het-heuvelland-bewonderen",
+    "https://www.ensie.nl/monumenten-in-limburg/de-rk-st-martinuskerk-in-vijlen"
+  ],
+  "printFiles": [
+    "sint-martinuskerk-vijlen-1-1000.stl"
+  ]
+}

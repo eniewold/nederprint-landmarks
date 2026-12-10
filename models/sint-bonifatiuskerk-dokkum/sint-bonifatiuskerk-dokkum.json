@@ -1,0 +1,58 @@
+{
+  "name": "Sint-Bonifatiuskerk Dokkum",
+  "file": "sint-bonifatiuskerk-dokkum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    195658.863625,
+    593451.1895
+  ],
+  "xAxis": [
+    0.9962,
+    -0.0871
+  ],
+  "groundHeight": 5.558,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -0.8,
+      12.7
+    ],
+    [
+      9.2,
+      2.3
+    ],
+    [
+      24.4,
+      2.6
+    ],
+    [
+      40,
+      11.22
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0058100000213614"
+  ],
+  "description": "Driebeukige neogotische kruisbasiliek van Cuypers, met zuidelijke klokkentoren, westelijk traptorentje en vijfzijdig koor.",
+  "realWorld": {
+    "groundNapM": 5.558,
+    "bellTowerPublishedHeightM": 47,
+    "bellTowerModelHeightM": 46.52,
+    "stairTowerHeightM": 22,
+    "naveRidgeNapM": 22.29,
+    "highestDsmSampleNapM": 51.64,
+    "rijksmonument": 13139
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/13139",
+    "https://behoudbonifatiuserfgoed.nl/Bonifatiuserfgoed.html",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0058100000213614",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-bonifatiuskerk-dokkum-1-1000.stl"
+  ]
+}

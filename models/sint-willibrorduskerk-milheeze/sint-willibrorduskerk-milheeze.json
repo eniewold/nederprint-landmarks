@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Willibrorduskerk",
+  "file": "sint-willibrorduskerk-milheeze.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    182239.7705,
+    390466.77675
+  ],
+  "xAxis": [
+    0.0201351,
+    -0.9997973
+  ],
+  "groundHeight": 24.985,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1652100000001107"
+  ],
+  "description": "Sint-Willibrorduskerk in Milheeze met de laatgotische westtoren, een laag pannendak boven het schip en de later toegevoegde lage aanbouwen.",
+  "realWorld": {
+    "ahnGroundNapM": 24.985,
+    "ahnTopNapM": 50.85,
+    "estimatedSpireNapM": 53.4,
+    "modelHeightM": 28.415
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1652100000001107",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8596",
+    "https://www.brabantorgel.nl/milheeze-sint-willibrorduskerk/",
+    "https://www.heemkundekringbakelenmilheeze.nl/historie-willibrorduskerk-06-bouwwerkzaamheden",
+    "https://wandelingenmetwillem.jouwweb.nl/brabant/schutsboom-route-milheeze"
+  ],
+  "printFiles": [
+    "sint-willibrorduskerk-milheeze-1-1000.stl"
+  ]
+}

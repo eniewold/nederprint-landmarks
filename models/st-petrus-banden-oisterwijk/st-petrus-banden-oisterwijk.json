@@ -1,0 +1,39 @@
+{
+  "name": "St-Petrus' Banden",
+  "file": "st-petrus-banden-oisterwijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    140910.620375,
+    398823.3695
+  ],
+  "xAxis": [
+    0.968267,
+    0.2499181
+  ],
+  "groundHeight": 10.06,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0824100000020973"
+  ],
+  "description": "St-Petrus’ Banden in Oisterwijk met een hoge vieringtoren, vier hoektorentjes, dubbele transeptarmen, koor en aangebouwde pastorie.",
+  "realWorld": {
+    "ahnGroundNapM": 10.06,
+    "ahnTopNapM": 75.66,
+    "estimatedSpireNapM": 76.35,
+    "modelHeightM": 66.29
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0824100000020973",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31362",
+    "https://www.bhic.nl/ontdekken/verhalen/de-h-petruskerk-in-oisterwijk",
+    "https://breda-en-omgeving.nl/binnen-half-uur-krakte-de-toren.htm",
+    "https://oisterwijk.org/nl/geschiedenis/sint-petruskerk/"
+  ],
+  "printFiles": [
+    "st-petrus-banden-oisterwijk-1-1000.stl"
+  ]
+}

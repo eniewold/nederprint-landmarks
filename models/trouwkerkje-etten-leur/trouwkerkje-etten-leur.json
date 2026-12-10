@@ -1,0 +1,39 @@
+{
+  "name": "Trouwkerkje",
+  "file": "trouwkerkje-etten-leur.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    104257.460875,
+    399919.7345
+  ],
+  "xAxis": [
+    0.9174909,
+    0.3977568
+  ],
+  "groundHeight": 3.22,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0777100000129778"
+  ],
+  "description": "Trouwkerkje aan het Van Bergenplein in Leur met rechte tuitgevels, het lage bijgebouw en de vierkante dakruiter met achthoekige lantaarn.",
+  "realWorld": {
+    "ahnGroundNapM": 3.22,
+    "ahnTopNapM": 28.58,
+    "estimatedSpireNapM": 29.9,
+    "modelHeightM": 26.68
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0777100000129778",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/15430",
+    "https://www.openmonumentendag.nl/monument/180404/",
+    "https://www.etten-leurcityapp.nl/locaties/trouwkerkje-5787410b2a5ab0ce37d41342",
+    "https://dwalendoorbrabant.nl/fileadmin/user_upload/persoon/sybrand_heerma_van_voss/locaties/trouwkerkje.jpg"
+  ],
+  "printFiles": [
+    "trouwkerkje-etten-leur-1-1000.stl"
+  ]
+}

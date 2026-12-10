@@ -1,0 +1,56 @@
+{
+  "name": "Sint-Jan de Doperkerk Neerlangel",
+  "file": "sint-jan-de-doperkerk-neerlangel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    172801.28175,
+    424382.91375
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 7.707,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -0.8,
+      5.3
+    ],
+    [
+      6.8,
+      -0.8
+    ],
+    [
+      11.1,
+      10.4
+    ],
+    [
+      22.1,
+      4.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0828100001484072"
+  ],
+  "description": "Neogotisch schip met driezijdig koor, zuidportaal en romaanse westtoren met een steile vierkante spits. De assen volgen RD.",
+  "realWorld": {
+    "groundNapM": 7.707,
+    "naveRidgeNapM": 19.4,
+    "towerEavesNapM": 22.94,
+    "spireTopNapMEstimated": 28.5,
+    "highestDsmSampleNapM": 28.32,
+    "rijksmonument": 32399
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/32399",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0828100001484072",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://commons.wikimedia.org/wiki/File:Neerlangel,_de_kerk_van_Sint-Jan_de_Doper_foto7_2016-04-20_11.35.jpg"
+  ],
+  "printFiles": [
+    "sint-jan-de-doperkerk-neerlangel-1-1000.stl"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "De Kapelberg",
+  "file": "de-kapelberg-roosendaal.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    90921.5165,
+    397256.75225
+  ],
+  "xAxis": [
+    0.9994156,
+    0.0341815
+  ],
+  "groundHeight": 3.651,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1674100001007411"
+  ],
+  "description": "De Kapelberg in Roosendaal, een achthoekige Mariakapel met omlopend schilddak, achtkantige dakruiter en gemetseld toegangsportaal.",
+  "realWorld": {
+    "ahnGroundNapM": 3.651,
+    "ahnTopNapM": 15.47,
+    "estimatedSpireNapM": 16.14,
+    "modelHeightM": 12.489
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1674100001007411",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/517268",
+    "https://kapelberg.com/",
+    "https://www.inroosendaal.nl/locaties/kapelberg-2",
+    "https://bedevaart.meertens.knaw.nl/plaats/385"
+  ],
+  "printFiles": [
+    "de-kapelberg-roosendaal-1-1000.stl"
+  ]
+}

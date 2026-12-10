@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Willibrorduskerk",
+  "file": "sint-willibrorduskerk-heeswijk-dinther.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    160548.132375,
+    406981.413
+  ],
+  "xAxis": [
+    0.289394,
+    0.9572101
+  ],
+  "groundHeight": 9.214,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1721100000003722"
+  ],
+  "description": "Neogotische Sint-Willibrorduskerk in Heeswijk met westtoren, hoge vieringsspits, dwarsschip en kapellen rond het koor.",
+  "realWorld": {
+    "ahnGroundNapM": 9.214,
+    "ahnTopNapM": 58.74,
+    "estimatedSpireNapM": 59.35,
+    "modelHeightM": 50.136
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1721100000003722",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/21277",
+    "https://www.dbnl.org/tekst/sten009monu02_01/sten009monu02_01_0079.php",
+    "https://www.bd.nl/uden-veghel-e-o/liever-een-biertje-dan-een-hostie-toekomst-kerk-heeswijk-boeit-niet-iedereen~a13381c5/",
+    "https://www.shaak.eu/onze-projecten/heeswijk/"
+  ],
+  "printFiles": [
+    "sint-willibrorduskerk-heeswijk-dinther-1-1000.stl"
+  ]
+}

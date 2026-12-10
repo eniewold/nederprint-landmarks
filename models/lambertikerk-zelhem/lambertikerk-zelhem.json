@@ -1,0 +1,37 @@
+{
+  "name": "Lambertikerk",
+  "file": "lambertikerk-zelhem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    221111.92,
+    446890.805
+  ],
+  "xAxis": [
+    0.9826536,
+    -0.1854505
+  ],
+  "groundHeight": 18.417,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1876100000018742"
+  ],
+  "description": "Laatgotische dorpskerk met pseudobasilicaal schip, driezijdig koor, dwarskappen en een vierkante klokkentoren.",
+  "realWorld": {
+    "ahnGroundNapM": 18.417,
+    "ahnTopNapM": 52.66,
+    "estimatedSpireNapM": 53.23,
+    "modelHeightM": 34.813
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1876100000018742",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://oudzelhem.eu/index.php/begraafplaatsen/39-lambertikerk",
+    "https://totslotinbronckhorst.nl/lambertikerk-zelhem"
+  ],
+  "printFiles": [
+    "lambertikerk-zelhem-1-1000.stl"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Willibrorduskerk",
+  "file": "sint-willibrorduskerk-liessel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    185135.518125,
+    380642.1645
+  ],
+  "xAxis": [
+    0.9844851,
+    0.1754684
+  ],
+  "groundHeight": 27.768,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0762100000015164"
+  ],
+  "description": "Neogotische Sint-Willibrorduskerk in Liessel, met hoge oosttoren, vier flankeerspitsjes en een driezijdig gesloten transept en koor.",
+  "realWorld": {
+    "ahnGroundNapM": 27.768,
+    "ahnTopNapM": 83.12,
+    "estimatedSpireNapM": 83.7,
+    "modelHeightM": 55.932
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0762100000015164",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/517785",
+    "https://www.heiligewillibrorddeurne.nl/parochie/locaties/",
+    "https://www.staedte-fotos.de/1200/liessel-neugotische-st-willibrord-kirche-61345.jpg",
+    "https://www.online-begraafplaatsen.nl/begraafplaats/3873/Kerkhof-Sint-Willibrorduskerk-Liessel"
+  ],
+  "printFiles": [
+    "sint-willibrorduskerk-liessel-1-1000.stl"
+  ]
+}

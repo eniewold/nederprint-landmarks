@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Willibrorduskerk",
+  "file": "sint-willibrorduskerk-klein-zundert.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    104229.501125,
+    388018.146
+  ],
+  "xAxis": [
+    0.458761,
+    -0.8885597
+  ],
+  "groundHeight": 9.074,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0879100000006895"
+  ],
+  "description": "Neoromaanse Sint-Willibrorduskerk in Klein Zundert, met asymmetrische zadeldaktoren, dwarskapjes boven de zijbeuken en een halfronde absis.",
+  "realWorld": {
+    "ahnGroundNapM": 9.074,
+    "ahnTopNapM": 30.53,
+    "estimatedSpireNapM": 31.05,
+    "modelHeightM": 21.976
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0879100000006895",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/519318",
+    "https://www.kleinzundert.info/nieuwe-bestemming-voor-de-kerk-van-klein-zundert",
+    "https://beta.bhic.nl/verhalen/de-h-willibrorduskerk-in-klein-zundert",
+    "https://christuskoningzundert.nl/klein-zundert/"
+  ],
+  "printFiles": [
+    "sint-willibrorduskerk-klein-zundert-1-1000.stl"
+  ]
+}

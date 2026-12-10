@@ -1,0 +1,37 @@
+{
+  "name": "Maria ten Hemelopneming",
+  "file": "maria-ten-hemelopneming-bedum.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    236149.848375,
+    591254.426
+  ],
+  "xAxis": [
+    0.9814973,
+    0.1914762
+  ],
+  "groundHeight": 0.117,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0005100000001253"
+  ],
+  "description": "Neogotische Tepekerk met pseudobasilicaal schip, topgevels van het transept, vijfzijdig koor, westtoren en een aangebouwd traptorentje.",
+  "realWorld": {
+    "ahnGroundNapM": 0.117,
+    "ahnTopNapM": 40.38,
+    "estimatedSpireNapM": 40.67,
+    "modelHeightM": 40.553
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0005100000001253",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/510651",
+    "https://www.monumenten.nl/monument/510651"
+  ],
+  "printFiles": [
+    "maria-ten-hemelopneming-bedum-1-1000.stl"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Nicolaaskerk",
+  "file": "sint-nicolaaskerk-haps.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    187862.01775,
+    411296.1065
+  ],
+  "xAxis": [
+    0.4402324,
+    0.8978839
+  ],
+  "groundHeight": 11.581,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1684100000015559"
+  ],
+  "description": "Neogotische Sint-Nicolaaskerk in Haps met zuidtoren, vier flankeerspitsjes, kruisbasiliek, doopkapel en dakruiter.",
+  "realWorld": {
+    "ahnGroundNapM": 11.581,
+    "ahnTopNapM": 67.25,
+    "estimatedSpireNapM": 67.75,
+    "modelHeightM": 56.169
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1684100000015559",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/517531",
+    "https://www.openmonumentendag.nl/monument/h-nicolaaskerk-2/",
+    "https://www.parochiedegoedeherder-mill.nl/",
+    "https://commons.wikimedia.org/wiki/Category:Sint-Nicolaaskerk,_Haps"
+  ],
+  "printFiles": [
+    "sint-nicolaaskerk-haps-1-1000.stl"
+  ]
+}

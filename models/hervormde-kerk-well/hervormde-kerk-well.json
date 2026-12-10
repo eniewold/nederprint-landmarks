@@ -1,0 +1,38 @@
+{
+  "name": "Hervormde Kerk Well",
+  "file": "hervormde-kerk-well.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    142318.2875,
+    417296.57675
+  ],
+  "xAxis": [
+    0.9850941,
+    0.1720164
+  ],
+  "groundHeight": 4.227,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0263100000010322"
+  ],
+  "description": "Laatgotische pseudobasiliek met driebeukig schip, herbouwd driezijdig koor en ingebouwde tufstenen en bakstenen toren.",
+  "realWorld": {
+    "ahnGroundNapM": 4.227,
+    "ahnTopNapM": 29.33,
+    "estimatedSpireNapM": 29.62,
+    "modelHeightM": 25.393
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0263100000010322",
+    "https://www.ahn.nl/ahn-viewer",
+    "https://www.pdok.nl/introductie/-/article/luchtfoto-pdok",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8109",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/8110",
+    "https://www.kerkwell.nl/go/informatie/adres-en-geschiedenis-kerk-well/"
+  ],
+  "printFiles": [
+    "hervormde-kerk-well-1-1000.stl"
+  ]
+}

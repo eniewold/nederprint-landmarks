@@ -1,0 +1,39 @@
+{
+  "name": "Van Goghkerkje",
+  "file": "van-goghkerkje-nuenen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    166524.0665,
+    387636.28475
+  ],
+  "xAxis": [
+    0.6958973,
+    -0.7181413
+  ],
+  "groundHeight": 16.391,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0820100000003606"
+  ],
+  "description": "Van Goghkerkje in Nuenen met een lage zaalkerk, twee driezijdige sluitingen, een kleine dakruiter en de consistorie uit 1928.",
+  "realWorld": {
+    "ahnGroundNapM": 16.391,
+    "ahnTopNapM": 29.77,
+    "estimatedSpireNapM": 31.3,
+    "modelHeightM": 14.909
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0820100000003606",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30821",
+    "https://www.vangoghkerkje.nl/over-ons/historie/architectuur/",
+    "https://www.visitbrabant.com/en/locations/2618265820/van-gogh-church-nuenen",
+    "https://www.nuenen.nl/_flysystem/media/structuurvisie-wereld-van-van-gogh-definitief-maart-2020-webversie.pdf#page=51"
+  ],
+  "printFiles": [
+    "van-goghkerkje-nuenen-1-1000.stl"
+  ]
+}

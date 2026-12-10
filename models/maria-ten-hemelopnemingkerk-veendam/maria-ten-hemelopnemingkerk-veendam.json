@@ -1,0 +1,38 @@
+{
+  "name": "Maria ten Hemelopnemingkerk",
+  "file": "maria-ten-hemelopnemingkerk-veendam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    254553.585,
+    568922.939
+  ],
+  "xAxis": [
+    0.9480085,
+    -0.318245
+  ],
+  "groundHeight": 1.874,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0047100000265410"
+  ],
+  "description": "Waterstaatskerk met brede zaalkap, klassieke voorgevel met middenfronton, een slanke dakruiter en lagere aanbouwen.",
+  "realWorld": {
+    "ahnGroundNapM": 1.874,
+    "ahnTopNapM": 27.82,
+    "estimatedSpireNapM": 28.72,
+    "modelHeightM": 26.846
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0047100000265410",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/36877",
+    "https://www.heiligenorbertusparochie.nl/veendam/historie/",
+    "https://www.heiligenorbertusparochie.nl/veendam/"
+  ],
+  "printFiles": [
+    "maria-ten-hemelopnemingkerk-veendam-1-1000.stl"
+  ]
+}

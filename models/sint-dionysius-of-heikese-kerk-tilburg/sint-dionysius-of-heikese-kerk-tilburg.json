@@ -1,0 +1,40 @@
+{
+  "name": "Sint-Dionysius of Heikese Kerk",
+  "file": "sint-dionysius-of-heikese-kerk-tilburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    134019.1615,
+    396218.875
+  ],
+  "xAxis": [
+    0.933144,
+    0.3595027
+  ],
+  "groundHeight": 15.091,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0855100000630824"
+  ],
+  "description": "Sint-Dionysius of Heikese Kerk in Tilburg met middeleeuwse westtoren, drie evenwijdige kappen, westkapellen en driezijdig gesloten koor.",
+  "realWorld": {
+    "ahnGroundNapM": 15.091,
+    "ahnTopNapM": 71.61,
+    "estimatedSpireNapM": 72.43,
+    "modelHeightM": 57.339
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000630824",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34389",
+    "https://www.monumententilburg.nl/monumenten/heikese-kerk/",
+    "https://www.openmonumentendag.nl/monument/heikese-kerk/",
+    "https://www.infointilburg.com/en/location/heikese-kerk",
+    "https://rijksmonumenten.nl/monument/34389/sint-dionysiuskerk-of-heikese-kerk/tilburg/"
+  ],
+  "printFiles": [
+    "sint-dionysius-of-heikese-kerk-tilburg-1-1000.stl"
+  ]
+}

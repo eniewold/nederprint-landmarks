@@ -1,0 +1,39 @@
+{
+  "name": "Margarita Maria Alacoquekerk",
+  "file": "margarita-maria-alacoquekerk-tilburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    132477.8555,
+    395998.40025
+  ],
+  "xAxis": [
+    0.9220019,
+    -0.3871853
+  ],
+  "groundHeight": 15.623,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0855100000380757"
+  ],
+  "description": "Margarita Maria Alacoquekerk aan de Ringbaan-West in Tilburg met steile schipkap, transepten, meerzijdig koor, dakruiter en de lage volumes van Villa Maria.",
+  "realWorld": {
+    "ahnGroundNapM": 15.623,
+    "ahnTopNapM": 49.08,
+    "estimatedSpireNapM": 49.93,
+    "modelHeightM": 34.307
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000380757",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/521196",
+    "https://dagvandearchitectuur-tilburg.nl/margarita-maria-alacoque-kerk/",
+    "https://www.openmonumentendag.nl/monument/h-margarita-maria-alacoque-kerk/",
+    "https://www.monumententilburg.nl/monumenten/kerk-margarita-maria-alacoque-ringbaan-west-300/"
+  ],
+  "printFiles": [
+    "margarita-maria-alacoquekerk-tilburg-1-1000.stl"
+  ]
+}

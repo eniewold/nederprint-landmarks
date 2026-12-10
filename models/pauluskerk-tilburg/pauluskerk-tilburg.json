@@ -1,0 +1,39 @@
+{
+  "name": "Pauluskerk",
+  "file": "pauluskerk-tilburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    133833.1635,
+    396300.915
+  ],
+  "xAxis": [
+    0.9600378,
+    0.2798704
+  ],
+  "groundHeight": 14.533,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0855100000369049"
+  ],
+  "description": "Pauluskerk aan de Heuvelstraat in Tilburg met langwerpig achtkante zaal, gekroonde dakruiter en lage, platte achterbouw.",
+  "realWorld": {
+    "ahnGroundNapM": 14.533,
+    "ahnTopNapM": 36.56,
+    "estimatedSpireNapM": 37.26,
+    "modelHeightM": 22.727
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000369049",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35712",
+    "https://www.monumententilburg.nl/monumenten/pauluskerk/",
+    "https://www.openmonumentendag.nl/monument/pauluskerk-5/",
+    "https://kesselsmuseum.nl/wp-content/uploads/25-286-RUI-Open-Monumentendag-BoekjeA5-v4.pdf"
+  ],
+  "printFiles": [
+    "pauluskerk-tilburg-1-1000.stl"
+  ]
+}

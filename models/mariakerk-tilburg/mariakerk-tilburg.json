@@ -1,0 +1,40 @@
+{
+  "name": "Mariakerk",
+  "file": "mariakerk-tilburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    134466.587,
+    399875.0525
+  ],
+  "xAxis": [
+    0.6138853,
+    -0.7893953
+  ],
+  "groundHeight": 13.002,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0855100000366283"
+  ],
+  "description": "Mariakerk aan De Schans in Tilburg met neogotische voorgevel, kruisarmkappen, slanke vieringruiter en aangebouwde pastorie.",
+  "realWorld": {
+    "ahnGroundNapM": 13.002,
+    "ahnTopNapM": 43.54,
+    "estimatedSpireNapM": 44.22,
+    "modelHeightM": 31.218
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000366283",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/521101",
+    "https://www.monumententilburg.nl/monumenten/mariakerk-en-mariabeeld-de-schans/",
+    "https://www.abdijvanberne.nl/nieuws/150-jaar-mariakerk-tilburg/",
+    "https://www.caparol.nl/referenties/monumenten/mariakerk-tilburg",
+    "https://www.ridge.nl/project/tilburg/"
+  ],
+  "printFiles": [
+    "mariakerk-tilburg-1-1000.stl"
+  ]
+}

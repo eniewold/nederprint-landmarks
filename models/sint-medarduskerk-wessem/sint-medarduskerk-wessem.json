@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Medarduskerk",
+  "file": "sint-medarduskerk-wessem.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    189410.457625,
+    352160.558
+  ],
+  "xAxis": [
+    0.9437444,
+    -0.3306757
+  ],
+  "groundHeight": 24.205,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1641100001084135"
+  ],
+  "description": "Driebeukige Sint-Medarduskerk met westtoren uit de wederopbouw, lagere zijbeuken en een vijfzijdig koor met aangrenzende kapellen.",
+  "realWorld": {
+    "ahnGroundNapM": 24.205,
+    "ahnTopNapM": 48.23,
+    "estimatedSpireNapM": 58.92,
+    "modelHeightM": 34.715
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1641100001084135",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/38678",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/wessem/medardus",
+    "https://www.openmonumentendag.nl/monument/rk-kerk-h-medardus/",
+    "https://commons.wikimedia.org/wiki/Category:Medarduskerk,_Wessem"
+  ],
+  "printFiles": [
+    "sint-medarduskerk-wessem-1-1000.stl"
+  ]
+}

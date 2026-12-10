@@ -1,0 +1,38 @@
+{
+  "name": "Nederlands Hervormde Kerk",
+  "file": "nederlands-hervormde-kerk-oud-gastel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    90673.1354375,
+    400364.29
+  ],
+  "xAxis": [
+    0.9792276,
+    -0.2027643
+  ],
+  "groundHeight": 2.256,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1655100000506155"
+  ],
+  "description": "Nederlands Hervormde Kerk aan Dorpsstraat 13 in Oud Gastel met rechthoekige kerkzaal, schilddak, dakruiter en lage zijaanbouw.",
+  "realWorld": {
+    "ahnGroundNapM": 2.256,
+    "ahnTopNapM": 16.38,
+    "estimatedSpireNapM": 17.42,
+    "modelHeightM": 15.164
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1655100000506155",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31941",
+    "https://commons.wikimedia.org/wiki/File:Oud_Gastel_-_Dorpsstraat_13_-_Nederlands_Hervormde_kerk.JPG",
+    "https://zoek.officielebekendmakingen.nl/gmb-2024-416442.pdf"
+  ],
+  "printFiles": [
+    "nederlands-hervormde-kerk-oud-gastel-1-1000.stl"
+  ]
+}

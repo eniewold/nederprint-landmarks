@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Luciakerk",
+  "file": "sint-luciakerk-ravenstein.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    173193.41675,
+    423158.74275
+  ],
+  "xAxis": [
+    0.6149336,
+    0.7885789
+  ],
+  "groundHeight": 9.001,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0828100001486274"
+  ],
+  "description": "Sint-Luciakerk in Ravenstein met afgesnoten hoeken, een barok mansardedak, twee klokvormige lantaarnkappen en lage aanbouwen naast het koor.",
+  "realWorld": {
+    "ahnGroundNapM": 9.001,
+    "ahnTopNapM": 38.54,
+    "estimatedSpireNapM": 39.46,
+    "modelHeightM": 30.459
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0828100001486274",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/32337",
+    "https://luciakerk.nl/historie-herbestemming/",
+    "https://www.arenalokaal.nl/nieuws/ravenstein/47261/beslag-loterijfonds-op-sint-luciakerk-in-ravenstein",
+    "https://www.arenalokaal.nl/nieuws/nieuws/40830/st-luciakerk-ravenstein-van-gebedshuis-tot-multifunctioneel-centrum"
+  ],
+  "printFiles": [
+    "sint-luciakerk-ravenstein-1-1000.stl"
+  ]
+}

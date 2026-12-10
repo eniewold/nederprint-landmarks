@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Laurentiuskerk",
+  "file": "sint-laurentiuskerk-ulvenhout.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114001.7568125,
+    396021.00675
+  ],
+  "xAxis": [
+    0.6155413,
+    0.7881046
+  ],
+  "groundHeight": 4.514,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0758100000077747"
+  ],
+  "description": "Sint-Laurentiuskerk in Ulvenhout met hoge oosttoren, transept, vijfzijdig koor, verbindingsvleugel en pastorie.",
+  "realWorld": {
+    "ahnGroundNapM": 4.514,
+    "ahnTopNapM": 68.44,
+    "estimatedSpireNapM": 69.28,
+    "modelHeightM": 64.766
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0758100000077747",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/complexen/519115",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/519116",
+    "https://kunstinbreda.nl/religieus/kerken/ulvenhout/",
+    "https://www.ww2cemeteries.com/nieuw-ginneken-ulvenhout-war-cemetery.html"
+  ],
+  "printFiles": [
+    "sint-laurentiuskerk-ulvenhout-1-1000.stl"
+  ]
+}

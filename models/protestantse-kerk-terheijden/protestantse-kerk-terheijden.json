@@ -1,0 +1,39 @@
+{
+  "name": "Protestantse Kerk",
+  "file": "protestantse-kerk-terheijden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    111128.64925,
+    406174.3215
+  ],
+  "xAxis": [
+    0.8538303,
+    0.5205515
+  ],
+  "groundHeight": 1.577,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1719100000002540"
+  ],
+  "description": "Protestantse Kerk in Terheijden, het Witte Kerkje, met classicistische kerkzaal, fronttorentje en de lage tuinzaal achter de kerk.",
+  "realWorld": {
+    "ahnGroundNapM": 1.577,
+    "ahnTopNapM": 21.79,
+    "estimatedSpireNapM": 22.37,
+    "modelHeightM": 20.793
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1719100000002540",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/34993",
+    "https://wittekerkjeterheijden.nl/over-ons/",
+    "https://wittekerkjeterheijden.nl/mogelijkheden/",
+    "https://www.bhic.nl/ontdekken/verhalen/het-witte-kerkje-van-terheijden-en-de-eeuwen-die-daaraan-vooraf-gingen"
+  ],
+  "printFiles": [
+    "protestantse-kerk-terheijden-1-1000.stl"
+  ]
+}

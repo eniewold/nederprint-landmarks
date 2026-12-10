@@ -1,0 +1,23 @@
+# Sint-Corneliuskerk (Achtmaal)
+
+Driebeukige kruiskerk uit de Waterstaatsperiode met ingebouwde toren aan het straatfront, dwarsarmen en een polygonale koorsluiting.
+
+## Bestanden en plaatsing
+
+- GLB in meters met één gesloten kerkvolume. De modelassen en oorsprong staan in de catalogus-JSON in RD.
+- De catalogus vervangt BAG-pand `0879100000012437`. De terugvalhoogte voor het maaiveld is NAP +13,286 m.
+- De STL is op 1:1000, met een vlakke onderkant.
+- Reproduceer de bestanden met `node scripts/generate-sint-corneliuskerk-achtmaal.mjs`.
+
+## Bouwvorm en bronnen
+
+De toren staat aan de zijde van het straatfront. Het gemeten bouwprofiel loopt van de kapvoet rond NAP +31–32 m naar NAP +40,11 m in het midden. Het omringende meetgat is met een korte extrapolatie overbrugd. De dwarsarmen en latere aanbouwen volgen de 3D BAG en de luchtfoto. De geschatte modeltop ligt op NAP +40,76 m. De spitstop is afgevlakt op 0,9 mm op 1:1000. Fijne tracering en de windvaan of het kruis zijn weggelaten.
+
+- [Rijksmonumentenregister 519323](https://monumentenregister.cultureelerfgoed.nl/monumenten/519323)
+- [Religiana, gevelbeeld en context](https://religiana.com/heilige-cornelius)
+- [Kerkpagina, buitenaanzicht](https://kerkpagina.nl/kerk/h-cornelius2/)
+- [3D BAG-gebouwgegevens](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0879100000012437), [PDOK AHN](https://service.pdok.nl/rws/ahn/wcs/v1_0) en [PDOK-luchtfoto](https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0)
+
+## Controle
+
+De generator meldt `NoError` en één gesloten kerkdeel met genus 0. De uitvoer is byte voor byte reproduceerbaar. De voetafdruk in RD overlapt 99,99% met het BAG-pand, gemeten als doorsnede gedeeld door vereniging. De kaarttest bevestigt de plaatsing, BAG-vervanging, het type `kerk` en de overhangcontrole bij 45°. Vier gerenderde aanzichten van het gebouw zijn gecontroleerd. PrusaSlicer 2.9.7 met Arachne genereert G-code zonder steunmateriaal of waarschuwingen bij een nozzle van 0,4 mm en een laaghoogte van 0,12 mm. Een fysieke proefprint is nog niet uitgevoerd.

@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Matthiaskerk",
+  "file": "sint-matthiaskerk-oploo.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    188761.65325,
+    402335.01275
+  ],
+  "xAxis": [
+    0.9368259,
+    0.3497959
+  ],
+  "groundHeight": 18.436,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1702100000004500"
+  ],
+  "description": "Sint-Matthiaskerk in Oploo met een westtoren, twee transepten, traptorens en lage kapellen naast het koor.",
+  "realWorld": {
+    "ahnGroundNapM": 18.436,
+    "ahnTopNapM": 58.92,
+    "estimatedSpireNapM": 59.52,
+    "modelHeightM": 41.084
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1702100000004500",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/519226",
+    "https://www.ww2cemeteries.com/oploo-st-anthonis-roman-catholic-churchyard.html",
+    "https://bhic.nl/ontdekken/verhalen/matthias-patroon-van-oploo"
+  ],
+  "printFiles": [
+    "sint-matthiaskerk-oploo-1-1000.stl"
+  ]
+}

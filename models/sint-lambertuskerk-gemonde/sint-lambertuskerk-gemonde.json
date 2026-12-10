@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Lambertuskerk",
+  "file": "sint-lambertuskerk-gemonde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    152876.84375,
+    403410.657
+  ],
+  "xAxis": [
+    0.8813677,
+    -0.4724309
+  ],
+  "groundHeight": 6.767,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0845100000011856"
+  ],
+  "description": "Neogotische Sint-Lambertuskerk in Gemonde, met westtoren onder een ingesnoerde spits, driebeukig schip en veelhoekig koor.",
+  "realWorld": {
+    "ahnGroundNapM": 6.767,
+    "ahnTopNapM": 44.47,
+    "estimatedSpireNapM": 44.95,
+    "modelHeightM": 38.183
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0845100000011856",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/519910",
+    "https://kennis.cultureelerfgoed.nl/index.php/Complexen/519908",
+    "https://www.brabantscentrum.nl/gemonde/gemonde/56240/eeuwfeest-sint-lambertuskerk-eindigt-met-viering-vol-roomse-l"
+  ],
+  "printFiles": [
+    "sint-lambertuskerk-gemonde-1-1000.stl"
+  ]
+}

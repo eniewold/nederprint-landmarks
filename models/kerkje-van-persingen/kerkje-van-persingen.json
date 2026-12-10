@@ -1,0 +1,35 @@
+{
+  "name": "Kerkje van Persingen",
+  "file": "kerkje-van-persingen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    191534.4055,
+    428178.46775
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 13.428,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0282100000001189"
+  ],
+  "description": "Laatgotische zaalkerk met twee traveeën, hoger vijfzijdig koor, zuidportaal en afzonderlijk uitgelijnde westtoren.",
+  "realWorld": {
+    "estimatedSpireNapM": 38.72
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35825",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/35826",
+    "https://kerkjepersingen.nl/het-kerkje/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0282100000001189",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "kerkje-van-persingen-1-1000.stl"
+  ]
+}

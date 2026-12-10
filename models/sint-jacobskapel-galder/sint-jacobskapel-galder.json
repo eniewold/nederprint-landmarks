@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Jacobskapel",
+  "file": "sint-jacobskapel-galder.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    112393.8811875,
+    392466.301
+  ],
+  "xAxis": [
+    0.9999619,
+    0.0087238
+  ],
+  "groundHeight": 4.986,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1723100000009674"
+  ],
+  "description": "Sint-Jacobskapel in Galder met middeleeuwse westtoren, laag zadeldak en een driezijdig gesloten koor.",
+  "realWorld": {
+    "ahnGroundNapM": 4.986,
+    "ahnTopNapM": 20.55,
+    "estimatedSpireNapM": 21.03,
+    "modelHeightM": 16.044
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1723100000009674",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/30500",
+    "https://galder-strijbeek.nl/Galder-Strijbeek/Bezienswaardigheden",
+    "https://deoranjeboom.nl/wp-content/uploads/2015/02/Jb-26-1973-04.pdf#page=19",
+    "https://erfgoedbrabantverhalen.nl/religieuze-gebouwen/sint-jacobskapel/"
+  ],
+  "printFiles": [
+    "sint-jacobskapel-galder-1-1000.stl"
+  ]
+}

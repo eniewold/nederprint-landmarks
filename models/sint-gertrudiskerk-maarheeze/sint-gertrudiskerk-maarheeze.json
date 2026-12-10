@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Gertrudiskerk",
+  "file": "sint-gertrudiskerk-maarheeze.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170297.58675,
+    368774.3055
+  ],
+  "xAxis": [
+    0.128712,
+    -0.991682
+  ],
+  "groundHeight": 28.467,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1706100000064953"
+  ],
+  "description": "Neoromaanse Sint-Gertrudiskerk in Maarheeze met twee westtorens onder helmdaken, luchtbogen, breed transept en een veelhoekig koor.",
+  "realWorld": {
+    "ahnGroundNapM": 28.467,
+    "ahnTopNapM": 58.74,
+    "estimatedSpireNapM": 59.28,
+    "modelHeightM": 30.813
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1706100000064953",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518891",
+    "https://www.visitbrabant.com/nl/locaties/3196374909/kerk-h-gertrudis-maarheeze",
+    "https://kennis.cultureelerfgoed.nl/index.php/Monumenten/518891",
+    "https://bewoningsgeschiedenis-cranendonck.nl/Maarheeze/Kerkstraat/Kerkstraat_22"
+  ],
+  "printFiles": [
+    "sint-gertrudiskerk-maarheeze-1-1000.stl"
+  ]
+}

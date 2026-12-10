@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Stephanuskerk",
+  "file": "sint-stephanuskerk-lage-mierde.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    138433.02075,
+    379681.5095
+  ],
+  "xAxis": [
+    0.9630438,
+    0.2693448
+  ],
+  "groundHeight": 26.097,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1667100000000604"
+  ],
+  "description": "Sint-Stephanuskerk in Lage Mierde met middeleeuwse westtoren, markant dwarsschip, koordakruiter en aangebouwde sacristie.",
+  "realWorld": {
+    "ahnGroundNapM": 26.097,
+    "ahnTopNapM": 68.59,
+    "estimatedSpireNapM": 69.15,
+    "modelHeightM": 43.053
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1667100000000604",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/22236",
+    "https://www.verhalenuitdekempen.nl/nl/al-350-handtekeningen-als-steun-voor-koor",
+    "https://hkgdemierden.nl/2021/04/06/parochiekerk-lage-mierde/",
+    "https://www.visitreuseldemierden.nl/nl/locaties-overzicht/3421803851/heilige-stephanuskerk"
+  ],
+  "printFiles": [
+    "sint-stephanuskerk-lage-mierde-1-1000.stl"
+  ]
+}

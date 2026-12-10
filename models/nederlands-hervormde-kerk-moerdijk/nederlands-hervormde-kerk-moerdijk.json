@@ -1,0 +1,38 @@
+{
+  "name": "Nederlands Hervormde Kerk",
+  "file": "nederlands-hervormde-kerk-moerdijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    102202.7505,
+    412909.385
+  ],
+  "xAxis": [
+    0.9053287,
+    -0.4247116
+  ],
+  "groundHeight": 0.275,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1709100000026007"
+  ],
+  "description": "Hervormde kerk aan het Wilhelminaplein in Moerdijk met aangebouwde pastorie onder het gedeelde hoofddak, een dakruiter en lagere achtervolumes.",
+  "realWorld": {
+    "ahnGroundNapM": 0.275,
+    "ahnTopNapM": 13.72,
+    "estimatedSpireNapM": 15.05,
+    "modelHeightM": 14.775
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1709100000026007",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/23678",
+    "https://www.moerdijk.nl/en/bestuur-organisatie/monumenten-en-cultuurhistorie/monumenten/nederlands-hervormde-kerk/",
+    "https://cultuurmoerdijk.nl/k-c-route-oud/protestantse-kerk-moerdijk-2015-2"
+  ],
+  "printFiles": [
+    "nederlands-hervormde-kerk-moerdijk-1-1000.stl"
+  ]
+}

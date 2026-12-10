@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Lambertuskerk",
+  "file": "sint-lambertuskerk-helden.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    197725.68975,
+    370204.02625
+  ],
+  "xAxis": [
+    0.982988,
+    0.1836696
+  ],
+  "groundHeight": 34.222,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1894100000283562"
+  ],
+  "description": "Driebeukige Sint-Lambertuskerk met westtoren uit de wederopbouw, dwarsschip, driezijdig koor en een klein angelustorentje.",
+  "realWorld": {
+    "ahnGroundNapM": 34.222,
+    "ahnTopNapM": 92.2,
+    "estimatedSpireNapM": 93.12,
+    "modelHeightM": 58.898
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1894100000283562",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/21381",
+    "https://www.kerkgebouwen-in-limburg.nl/kerken/helden/lambertus?back=1",
+    "https://www.omroeppenm.nl/nieuws/nieuw-dak-voor-heldense-kerk"
+  ],
+  "printFiles": [
+    "sint-lambertuskerk-helden-1-1000.stl"
+  ]
+}

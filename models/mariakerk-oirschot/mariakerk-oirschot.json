@@ -1,0 +1,37 @@
+{
+  "name": "Mariakerk",
+  "file": "mariakerk-oirschot.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    149536.76075,
+    390426.1135
+  ],
+  "xAxis": [
+    0.9813224,
+    0.1923706
+  ],
+  "groundHeight": 16.84,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0823100000002360"
+  ],
+  "description": "Mariakerk (Boterkerkje) in Oirschot met lang romaans schip, bakstenen koorsluiting, steunberen en houten kloktorentje boven de westgevel.",
+  "realWorld": {
+    "ahnGroundNapM": 16.84,
+    "estimatedSpireNapM": 34.38,
+    "modelHeightM": 17.54
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0823100000002360",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31337",
+    "https://www.brabantorgel.nl/oirschot-boterkerkje/",
+    "https://www.tripadvisor.com/Attraction_Review-g652286-d5567101-Reviews-Mariakerk-Oirschot_North_Brabant_Province.html"
+  ],
+  "printFiles": [
+    "mariakerk-oirschot-1-1000.stl"
+  ]
+}

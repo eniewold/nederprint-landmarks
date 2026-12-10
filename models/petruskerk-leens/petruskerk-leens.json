@@ -1,0 +1,38 @@
+{
+  "name": "Petruskerk",
+  "file": "petruskerk-leens.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    220697.12125,
+    597456.4185
+  ],
+  "xAxis": [
+    0.9856717,
+    0.1686753
+  ],
+  "groundHeight": 4.654,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1663100000003037"
+  ],
+  "description": "Romaanse eenbeukige kruiskerk met lage dwarskappen, halfronde koorsluiting en een latere westtoren met hoekpenanten.",
+  "realWorld": {
+    "ahnGroundNapM": 4.654,
+    "ahnTopNapM": 45.31,
+    "estimatedSpireNapM": 45.74,
+    "modelHeightM": 41.086
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1663100000003037",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/24000",
+    "https://www.dbnl.org/tekst/sten009monu04_01/sten009monu04_01_0057.php",
+    "https://commons.wikimedia.org/wiki/Category:Petruskerk,_Leens"
+  ],
+  "printFiles": [
+    "petruskerk-leens-1-1000.stl"
+  ]
+}

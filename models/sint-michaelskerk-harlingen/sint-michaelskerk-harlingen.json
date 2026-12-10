@@ -1,0 +1,54 @@
+{
+  "name": "Sint-Michaëlskerk Harlingen",
+  "file": "sint-michaelskerk-harlingen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    157057.400125,
+    576190.2555
+  ],
+  "xAxis": [
+    0.166,
+    0.986
+  ],
+  "groundHeight": 1.501,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      10,
+      -9
+    ],
+    [
+      46,
+      4.35
+    ],
+    [
+      65.52,
+      -9.34
+    ],
+    [
+      4.4,
+      -26.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0072100000288896"
+  ],
+  "description": "Neogotische kruisbasiliek aan de Zuiderhaven met ingesnoerde naaldspits, driezijdige transeptarmen, kapellen en aangrenzende bouwdelen.",
+  "realWorld": {
+    "groundNapM": 1.501,
+    "naveRidgeNapM": 26.74,
+    "towerTopNapM": 58.17,
+    "rijksmonument": 20786
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/20786",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0072100000288896",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-michaelskerk-harlingen-1-1000.stl"
+  ]
+}

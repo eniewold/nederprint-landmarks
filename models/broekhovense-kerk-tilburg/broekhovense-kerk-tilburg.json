@@ -1,0 +1,38 @@
+{
+  "name": "Broekhovense Kerk",
+  "file": "broekhovense-kerk-tilburg.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    134271.807875,
+    395599.315
+  ],
+  "xAxis": [
+    0.9775985,
+    0.2104782
+  ],
+  "groundHeight": 13.876,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0855100000282944"
+  ],
+  "description": "Broekhovense Kerk in Tilburg met massale vieringkap en lantaarn, vrij oprijzende klokkentoren, halfronde apsis en tweelaagse sacristie.",
+  "realWorld": {
+    "ahnGroundNapM": 13.876,
+    "ahnTopNapM": 60.83,
+    "estimatedSpireNapM": 61.51,
+    "modelHeightM": 47.634
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0855100000282944",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/521033",
+    "https://www.monumententilburg.nl/monumenten/broekhovense-kerk/",
+    "https://www.bd.nl/tilburg/plan-voor-woningen-voor-jong-en-oud-in-tilburgse-kerk-een-vleugje-koningsoord-naar-broekhoven-halen~a047cbc2/"
+  ],
+  "printFiles": [
+    "broekhovense-kerk-tilburg-1-1000.stl"
+  ]
+}

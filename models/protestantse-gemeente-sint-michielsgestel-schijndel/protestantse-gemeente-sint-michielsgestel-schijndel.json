@@ -1,0 +1,39 @@
+{
+  "name": "Protestantse kerk",
+  "file": "protestantse-gemeente-sint-michielsgestel-schijndel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    152469.93475,
+    405436.453
+  ],
+  "xAxis": [
+    0.4107082,
+    0.9117669
+  ],
+  "groundHeight": 6.281,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0845100000002458"
+  ],
+  "description": "Protestantse kerk aan de Schijndelseweg in Sint-Michielsgestel met driezijdig gesloten zaal, spitsboogvensters en kleine dakruiter.",
+  "realWorld": {
+    "ahnGroundNapM": 6.281,
+    "ahnTopNapM": 20.39,
+    "estimatedSpireNapM": 20.91,
+    "modelHeightM": 14.629
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0845100000002458",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/33636",
+    "https://pgsintmichielsgestel.nl/kerkgebouw/",
+    "https://www.openmonumentendag.nl/monument/ned-hervormde-kerk-2/",
+    "https://www.henrifloor.nl/plaatjes/2013/03/19/foto01.jpg"
+  ],
+  "printFiles": [
+    "protestantse-gemeente-sint-michielsgestel-schijndel-1-1000.stl"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Heilige Annakerk",
+  "file": "heilige-annakerk-rosmalen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    151683.3025,
+    412335.25875
+  ],
+  "xAxis": [
+    0.9997134,
+    0.0239383
+  ],
+  "groundHeight": 6.245,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0796100000273863"
+  ],
+  "description": "Heilige Annakerk in Hintham bij Rosmalen met neogotische kruisbasiliek, zijdelingse toren, roosvenster, veelhoekig koor en de in de BAG opgenomen pastorieverbinding.",
+  "realWorld": {
+    "ahnGroundNapM": 6.245,
+    "ahnTopNapM": 42.34,
+    "estimatedSpireNapM": 43.27,
+    "modelHeightM": 37.025
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0796100000273863",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/522463",
+    "https://www.monumenten.nl/monument/522463",
+    "https://zoek.officielebekendmakingen.nl/gmb-2026-30714/terinzagelegging",
+    "https://kennis.cultureelerfgoed.nl/images/rce/3/31/RCE_advies_1758401_Hintham_43%2C_5246AC_Rosmalen_522463.pdf"
+  ],
+  "printFiles": [
+    "heilige-annakerk-rosmalen-1-1000.stl"
+  ]
+}

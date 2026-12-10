@@ -1,0 +1,39 @@
+{
+  "name": "Sint-Laurentiuskerk",
+  "file": "sint-laurentiuskerk-oud-gastel.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    90744.2904375,
+    400189.751
+  ],
+  "xAxis": [
+    0.999955,
+    0.009489
+  ],
+  "groundHeight": 2.968,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1655100000489310"
+  ],
+  "description": "Sint-Laurentiuskerk in Oud Gastel met een middeleeuwse westtoren, een neogotisch driebeukig schip, dwarsschip, slanke vieringruiter en veelhoekig koor.",
+  "realWorld": {
+    "ahnGroundNapM": 2.968,
+    "ahnTopNapM": 53.24,
+    "estimatedSpireNapM": 60.32,
+    "modelHeightM": 57.352
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1655100000489310",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/521551",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/31944",
+    "https://kerk-en-orgel.nl/record.php?action=display&id=5620",
+    "https://www.bhic.nl/ontdekken/verhalen/de-h-laurentiuskerk-in-oud-gastel"
+  ],
+  "printFiles": [
+    "sint-laurentiuskerk-oud-gastel-1-1000.stl"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Joachimkerk",
+  "file": "sint-joachimkerk-de-moer.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129081.901125,
+    403952.5045
+  ],
+  "xAxis": [
+    0.947885,
+    0.3186126
+  ],
+  "groundHeight": 6.244,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0809100000007661"
+  ],
+  "description": "Neogotische Sint-Joachimkerk met westtoren, polygonaal traptorentje, vieringruiter en driezijdig gesloten transeptarmen en koor.",
+  "realWorld": {
+    "ahnGroundNapM": 6.244,
+    "ahnTopNapM": 33.76,
+    "estimatedSpireNapM": 43.1,
+    "modelHeightM": 36.856
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0809100000007661",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/524407",
+    "https://www.visitbrabant.com/nl/reisidee/wandelen-tussen-schotse-hooglanders-in-huis-ter-heide",
+    "https://commons.wikimedia.org/wiki/Category:Sint_Joachimkerk_(De_Moer)"
+  ],
+  "printFiles": [
+    "sint-joachimkerk-de-moer-1-1000.stl"
+  ]
+}

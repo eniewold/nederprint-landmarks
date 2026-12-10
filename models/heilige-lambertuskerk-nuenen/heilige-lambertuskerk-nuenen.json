@@ -1,0 +1,38 @@
+{
+  "name": "Heilige Lambertuskerk",
+  "file": "heilige-lambertuskerk-nuenen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    164267.468375,
+    389209.116
+  ],
+  "xAxis": [
+    0.0025953,
+    -0.9999966
+  ],
+  "groundHeight": 15.09,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0820100000004020"
+  ],
+  "description": "Heilige Lambertuskerk in Nederwetten, met een zuidelijke vierledige toren, eenbeukig schip, dwarsschip, driezijdige apsis en lage oostelijke aanbouw.",
+  "realWorld": {
+    "ahnGroundNapM": 15.09,
+    "ahnTopNapM": 51.88,
+    "estimatedSpireNapM": 52.54,
+    "modelHeightM": 37.45
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0820100000004020",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/512455",
+    "https://beta.bhic.nl/verhalen/de-h-lambertuskerk-in-nederwetten",
+    "https://zoek.officielebekendmakingen.nl/gmb-2024-427976.pdf#page=7"
+  ],
+  "printFiles": [
+    "heilige-lambertuskerk-nuenen-1-1000.stl"
+  ]
+}

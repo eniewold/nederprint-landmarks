@@ -1,0 +1,34 @@
+{
+  "name": "Protestantse Kerk Horssen",
+  "file": "protestantse-kerk-horssen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    170085.696375,
+    429999.25525
+  ],
+  "xAxis": [
+    0.423,
+    0.906
+  ],
+  "groundHeight": 7.231,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0225100000001766"
+  ],
+  "description": "Protestants zaalkerkje met driezijdige sluiting, lage aanbouw en zeskantige dakruiter.",
+  "realWorld": {
+    "estimatedSpireNapM": 22.85
+  },
+  "sources": [
+    "https://www.pkn-bergharen-horssen.nl/media",
+    "https://kennis.cultureelerfgoed.nl/index.php/Monumenten/22633",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0225100000001766",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "protestantse-kerk-horssen-1-1000.stl"
+  ]
+}

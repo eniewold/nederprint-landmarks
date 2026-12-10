@@ -1,0 +1,38 @@
+{
+  "name": "Stefanuskerk",
+  "file": "stefanuskerk-zoelen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    156203.90625,
+    435350.8895
+  ],
+  "xAxis": [
+    0.9900256,
+    0.1408878
+  ],
+  "groundHeight": 5.756,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0214100000000256"
+  ],
+  "description": "Kerkzaal met brede kap, versmald oostelijk bouwdeel en een laatgotische westtoren met drie geledingen en achtzijdige spits.",
+  "realWorld": {
+    "ahnGroundNapM": 5.756,
+    "ahnTopNapM": 53.92,
+    "estimatedSpireNapM": 54.21,
+    "modelHeightM": 48.454
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0214100000000256",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/11431",
+    "https://www.openmonumentendag.nl/monument/stefanuskerk-zoelen/",
+    "https://www.dbnl.org/tekst/beau018betu01_01/beau018betu01_01_0020.php"
+  ],
+  "printFiles": [
+    "stefanuskerk-zoelen-1-1000.stl"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Sint-Jan de Doper Waalwijk",
+  "file": "sint-jan-de-doper-waalwijk.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    132880.18125,
+    411243.77225
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 2.274,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      4.8,
+      30.7
+    ],
+    [
+      51.9,
+      47.6
+    ],
+    [
+      15.5,
+      65.8
+    ],
+    [
+      31,
+      -1.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0867100000014741"
+  ],
+  "description": "Neobyzantijnse centraalbouw met twaalfzijdige hoofdkoepel, koperen nevenkappen en zeszijdige klokkentoren.",
+  "realWorld": {
+    "groundNapM": 2.274,
+    "principalDomeHeightM": 41.5,
+    "towerHeightM": 67,
+    "roofCount": 19,
+    "rijksmonument": 444705
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/444705",
+    "https://vriendensintjanwaalwijk.nl/hetgebouw",
+    "https://www.openmonumentendag.nl/monument/rk-kerk-sint-jan-de-doper/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0867100000014741",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0"
+  ],
+  "printFiles": [
+    "sint-jan-de-doper-waalwijk-1-1000.stl"
+  ]
+}

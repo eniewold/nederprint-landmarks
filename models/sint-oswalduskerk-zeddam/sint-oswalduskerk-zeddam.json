@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Oswalduskerk",
+  "file": "sint-oswalduskerk-zeddam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    214763.2095,
+    435360.483
+  ],
+  "xAxis": [
+    0.9589828,
+    0.2834644
+  ],
+  "groundHeight": 22.47,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1955100000009847"
+  ],
+  "description": "Neogotische driebeukige hallenkerk met drie evenwijdige kappen, polygonale koorsluitingen en een forse middeleeuwse westtoren.",
+  "realWorld": {
+    "ahnGroundNapM": 22.47,
+    "ahnTopNapM": 69.79,
+    "estimatedSpireNapM": 70.02,
+    "modelHeightM": 47.55
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1955100000009847",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/9289",
+    "https://www.berghapedia.nl/index.php/Sint_Oswalduskerk",
+    "https://achterhoek.nl/Sint-Oswalduskerk-Zeddam"
+  ],
+  "printFiles": [
+    "sint-oswalduskerk-zeddam-1-1000.stl"
+  ]
+}

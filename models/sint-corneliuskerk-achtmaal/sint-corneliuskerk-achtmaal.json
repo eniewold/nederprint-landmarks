@@ -1,0 +1,38 @@
+{
+  "name": "Sint-Corneliuskerk",
+  "file": "sint-corneliuskerk-achtmaal.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    99140.680875,
+    385244.659
+  ],
+  "xAxis": [
+    0.6284813,
+    0.7778247
+  ],
+  "groundHeight": 13.286,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0879100000012437"
+  ],
+  "description": "Driebeukige kruiskerk uit de Waterstaatsperiode met ingebouwde toren aan het straatfront, dwarsarmen en een polygonale koorsluiting.",
+  "realWorld": {
+    "ahnGroundNapM": 13.286,
+    "ahnTopNapM": 40.11,
+    "estimatedSpireNapM": 40.76,
+    "modelHeightM": 27.474
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0879100000012437",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/519323",
+    "https://religiana.com/heilige-cornelius",
+    "https://kerkpagina.nl/kerk/h-cornelius2/"
+  ],
+  "printFiles": [
+    "sint-corneliuskerk-achtmaal-1-1000.stl"
+  ]
+}

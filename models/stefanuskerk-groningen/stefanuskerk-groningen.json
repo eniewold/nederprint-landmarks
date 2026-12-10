@@ -1,0 +1,39 @@
+{
+  "name": "Stefanuskerk",
+  "file": "stefanuskerk-groningen.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    237803.39125,
+    584891.047
+  ],
+  "xAxis": [
+    0.9417943,
+    0.3361896
+  ],
+  "groundHeight": 0.601,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0014100010958192"
+  ],
+  "description": "Stefanuskerk in Noorddijk met eenbeukig schip, lager veelhoekig koor en een vierkante westtoren met piramidedak.",
+  "realWorld": {
+    "ahnGroundNapM": 0.601,
+    "ahnTopNapM": 26.66,
+    "estimatedSpireNapM": 26.93,
+    "modelHeightM": 26.329
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0014100010958192",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/18760",
+    "https://damsterboord.nl/wp-content/uploads/2024/04/Infobrochure-Stefanuskerk.pdf",
+    "https://commons.wikimedia.org/wiki/Category:Stephanuskerk_(Noorddijk)",
+    "https://www.kerkvaan.nl/groningen/911-noorddijk.html"
+  ],
+  "printFiles": [
+    "stefanuskerk-groningen-1-1000.stl"
+  ]
+}
