@@ -1,0 +1,40 @@
+{
+  "name": "Doopsgezinde kerk",
+  "file": "doopsgezinde-kerk-damwald.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    196213.725,
+    589489.811
+  ],
+  "xAxis": [
+    0.9992152711,
+    0.0396086101
+  ],
+  "groundHeight": 1.872,
+  "groundOffsetMetres": 0,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.1891100001636889"
+  ],
+  "description": "Doopsgezinde vermaning aan de Doniawei, met een lang zadeldak, een noordelijke ingang en een haaks aangebouwde vleugel.",
+  "realWorld": {
+    "ahnGroundNapM": 1.872,
+    "ahnTopNapM": 12.27,
+    "estimatedRidgeNapM": 12.34,
+    "modelHeightM": 10.468
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.1891100001636889",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928",
+    "https://www.dbnl.org/tekst/berg229noor03_01/berg229noor03_01_0009.php#p57",
+    "https://commons.wikimedia.org/wiki/Category:Doopsgezinde_kerk,_Damwâld",
+    "https://www.dantumadiel.frl/stembureaus"
+  ],
+  "printFiles": [
+    "doopsgezinde-kerk-damwald-1-1000.stl"
+  ]
+}
