@@ -1,0 +1,60 @@
+{
+  "name": "Damrak 70 – Beurspassage",
+  "file": "damrak-70-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121439.59,
+    487494.63
+  ],
+  "xAxis": [
+    0.6083107925674165,
+    0.7936989225430521
+  ],
+  "groundHeight": 44.19,
+  "groundSamplePoints": [
+    [
+      5,
+      -2.7
+    ],
+    [
+      18,
+      -2.7
+    ],
+    [
+      37,
+      -3.2
+    ],
+    [
+      38,
+      53
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165746"
+  ],
+  "description": "Damrak 70 met de open Beurspassage naar de Nieuwendijk. Het gewelf van Amsterdam Oersoep heeft zeven vereenvoudigde medaillons.",
+  "realWorld": {
+    "groundNapM": 1.32,
+    "damrakFrontM": 52.75,
+    "roofHeightM": 38.85,
+    "passageWidthM": 4.5,
+    "passageHeightM": 8
+  },
+  "sources": [
+    "https://rijnboutt.nl/project/beurspassage-amsterdam",
+    "https://www.ramsa.com/projects/project/damrak-70",
+    "https://arcam.nl/architectuur-gids/de-beurspassage-nowadays/",
+    "https://pojedime.com/amsterdam-oersoep",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/wegdeel",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165746"
+  ],
+  "printFiles": [
+    "damrak-70-amsterdam-1-1000.stl"
+  ]
+}
