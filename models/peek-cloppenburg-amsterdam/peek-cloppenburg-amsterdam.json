@@ -1,0 +1,59 @@
+{
+  "name": "Peek & Cloppenburg (Dam 20)",
+  "file": "peek-cloppenburg-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121327.313,
+    487311.285
+  ],
+  "xAxis": [
+    -0.997,
+    0.0774
+  ],
+  "groundHeight": 44.93,
+  "groundSamplePoints": [
+    [
+      4,
+      -2.7
+    ],
+    [
+      14,
+      -2.7
+    ],
+    [
+      24,
+      -2.7
+    ],
+    [
+      37,
+      -2.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175378"
+  ],
+  "description": "Oorsprong bij de hoek Dam–Rokin, op straatniveau. +X volgt de Dam richting Kalverstraat en +Y wijst naar de Kromelleboogsteeg.",
+  "realWorld": {
+    "groundNapM": 2.06,
+    "damFrontM": 43.09,
+    "ridgeHeightM": 31.27,
+    "ventilationCrownM": 33.3
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518421",
+    "https://amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6842",
+    "https://amsterdamopdekaart.nl/1850-1940/Dam/Peek_Cloppenburg",
+    "https://manchesterhistory.net/architecture/1920/peekcloppenburg.html",
+    "https://commons.wikimedia.org/wiki/Category:Peek_%26_Cloppenburg,_Amsterdam",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175378"
+  ],
+  "printFiles": [
+    "peek-cloppenburg-amsterdam-1-1000.stl"
+  ]
+}
