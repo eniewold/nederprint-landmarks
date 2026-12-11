@@ -1,0 +1,60 @@
+{
+  "name": "Industria",
+  "file": "industria-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121389.222,
+    487292.166
+  ],
+  "xAxis": [
+    -0.9462,
+    0.3236
+  ],
+  "groundHeight": 44.79,
+  "groundSamplePoints": [
+    [
+      5,
+      -2.7
+    ],
+    [
+      13,
+      -2.7
+    ],
+    [
+      20,
+      -2.7
+    ],
+    [
+      34,
+      -2.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165129"
+  ],
+  "description": "Oorsprong bij de oostelijke hoek van de Damgevel. +X loopt langs de Dam naar het Rokin, +Y naar de zuidzijde. Het Beurspoortje is een open doorgang.",
+  "realWorld": {
+    "groundNapM": 1.9,
+    "towerHeightM": 40.04,
+    "gateWidthM": 3.44,
+    "gateLengthM": 5.8
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518422",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6843",
+    "https://amsterdamopdekaart.nl/1850-1940/Dam/Gebouw_Industria",
+    "https://arcam.nl/architectuur-gids/industrieele-groote-club/",
+    "https://commons.wikimedia.org/wiki/Category:Beurspoortje,_Amsterdam",
+    "https://www.igc.nl/en/home",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165129"
+  ],
+  "printFiles": [
+    "industria-amsterdam-1-1000.stl"
+  ]
+}
