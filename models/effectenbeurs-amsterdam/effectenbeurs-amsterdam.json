@@ -1,0 +1,58 @@
+{
+  "name": "Effectenbeurs",
+  "file": "effectenbeurs-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121558.207,
+    487519.102
+  ],
+  "xAxis": [
+    -0.6877,
+    -0.726
+  ],
+  "groundHeight": 44.1,
+  "groundSamplePoints": [
+    [
+      5,
+      -2.7
+    ],
+    [
+      32,
+      -2.7
+    ],
+    [
+      55,
+      -2.7
+    ],
+    [
+      77,
+      -2.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165051"
+  ],
+  "description": "Oorsprong op straatniveau aan het noordelijke uiteinde van de Beurspleingevel. +X loopt langs de gevel naar de Papenbrugsteeg en +Y naar de Warmoesstraat.",
+  "realWorld": {
+    "groundNapM": 1.3,
+    "frontLengthM": 83.46,
+    "lanternTopM": 39,
+    "hallRidgeM": 31.35
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518417",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6840",
+    "https://amsterdamopdekaart.nl/1850-1940/Beursplein/Effectenbeurs",
+    "https://commons.wikimedia.org/wiki/Category:Beursplein_5,_Amsterdam",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165051"
+  ],
+  "printFiles": [
+    "effectenbeurs-amsterdam-1-1000.stl"
+  ]
+}
