@@ -1,0 +1,57 @@
+{
+  "name": "De Bisschop",
+  "file": "de-bisschop-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121338.396,
+    487393.463
+  ],
+  "xAxis": [
+    0.8672444611169821,
+    -0.4978825611144816
+  ],
+  "groundHeight": 44.63,
+  "groundSamplePoints": [
+    [
+      2.6,
+      -2.5
+    ],
+    [
+      6.9,
+      -3
+    ],
+    [
+      11.5,
+      0.8
+    ],
+    [
+      14.5,
+      8.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253910"
+  ],
+  "description": "Dam 2–2A met de twee tuitgevels aan de Dam en het Damrak, de lagere vleugel aan de Valkensteeg en de Sint-Nicolaassteen.",
+  "realWorld": {
+    "groundNapM": 1.8,
+    "mainRidgeHeightM": 27.83,
+    "damGableHeightM": 29
+  },
+  "sources": [
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=7039",
+    "https://amsterdamopdekaart.nl/1850-1940/Dam/2-2A",
+    "https://commons.wikimedia.org/wiki/Category:De_Bisschop_(Amsterdam)",
+    "https://www.sinterklaasmijnhobby.nl/sint-nicolaas-amsterdam/cafe-de-bisschop",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253910"
+  ],
+  "printFiles": [
+    "de-bisschop-amsterdam-1-1000.stl"
+  ]
+}
