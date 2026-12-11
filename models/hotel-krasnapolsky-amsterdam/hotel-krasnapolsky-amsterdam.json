@@ -1,0 +1,60 @@
+{
+  "name": "Hotel Krasnapolsky",
+  "file": "hotel-krasnapolsky-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121443.07,
+    487331.52
+  ],
+  "xAxis": [
+    -0.5976005978706558,
+    -0.8017939419979642
+  ],
+  "groundHeight": 44.91,
+  "groundSamplePoints": [
+    [
+      4,
+      -4
+    ],
+    [
+      12,
+      -4
+    ],
+    [
+      21,
+      -4
+    ],
+    [
+      29,
+      13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165293"
+  ],
+  "description": "Hotelcomplex aan Dam 9 met de monumentale Warmoesstraatvleugel en de kap van de Wintertuin. +X volgt de Dam naar de Damstraat.",
+  "realWorld": {
+    "groundNapM": 2.08,
+    "damFrontM": 25.37,
+    "corniceHeightM": 21.14,
+    "winterGardenRidgeM": 14.4
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518313",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518312",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=10334",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6787",
+    "https://commons.wikimedia.org/wiki/File:Hotel_Krasnapolsky_Amsterdam_2018.jpg",
+    "https://www.travoh.com/stays/anantara-grand-hotel-krasnapolsky-amsterdam-netherlands/attachment/109-anantara-grand-hotel-krasnapolsky-amsterdam-netherlands-aerial-view/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165293"
+  ],
+  "printFiles": [
+    "hotel-krasnapolsky-amsterdam-1-1000.stl"
+  ]
+}
