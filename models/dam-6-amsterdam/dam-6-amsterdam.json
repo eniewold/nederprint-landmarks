@@ -1,0 +1,56 @@
+{
+  "name": "Dam 6",
+  "file": "dam-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121302.355,
+    487413.815
+  ],
+  "xAxis": [
+    0.9088103490567905,
+    -0.41720947909566314
+  ],
+  "groundHeight": 45.26,
+  "groundSamplePoints": [
+    [
+      1.5,
+      -2
+    ],
+    [
+      4,
+      -2
+    ],
+    [
+      6.8,
+      -2
+    ],
+    [
+      11.1,
+      4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175387"
+  ],
+  "description": "Historisch winkelwoonhuis op de hoek van Dam en Nieuwendijk met een gebogen entree, omlijste middenas en mansardekap.",
+  "realWorld": {
+    "groundNapM": 2.4,
+    "corniceHeightM": 13.85,
+    "roofRidgeM": 18.64
+  },
+  "sources": [
+    "https://data.amsterdam.nl/monumenten/ed3a00b6-0750-40fd-a0e4-96ac6b8dc53b",
+    "https://www.amsterdamopdekaart.nl/1850-1940/Dam/6",
+    "https://commons.wikimedia.org/wiki/Category:Dam_6,_Amsterdam",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175387"
+  ],
+  "printFiles": [
+    "dam-6-amsterdam-1-100.stl"
+  ]
+}
