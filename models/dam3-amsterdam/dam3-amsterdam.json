@@ -1,0 +1,59 @@
+{
+  "name": "DAM3 (Royal Dam Centre)",
+  "file": "dam3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121407.589,
+    487367.057
+  ],
+  "xAxis": [
+    0.791065724913023,
+    -0.6117311655194899
+  ],
+  "groundHeight": 44.86,
+  "groundSamplePoints": [
+    [
+      4,
+      -3.2
+    ],
+    [
+      15,
+      -3.2
+    ],
+    [
+      28,
+      -3.2
+    ],
+    [
+      39,
+      -3.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168116",
+    "NL.IMBAG.Pand.0363100012179183"
+  ],
+  "description": "Dam 3–7 tussen de Bijenkorf en het Krasnapolsky. De natuurstenen gevel met drie erkers en twee terugliggende kroonlagen volgt de renovatie door Dam & Partners.",
+  "realWorld": {
+    "groundNapM": 2.02,
+    "damFrontM": 42.03,
+    "terraceHeightM": 30.02,
+    "penthouseRoofM": 34.62
+  },
+  "sources": [
+    "https://damenpartners.com/projecten/dam-3/",
+    "https://amsterdamopdekaart.nl/1850-1940/Dam/3-7",
+    "https://commons.wikimedia.org/wiki/Category:Dam_5-7,_Amsterdam",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168116",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179183"
+  ],
+  "printFiles": [
+    "dam3-amsterdam-1-1000.stl"
+  ]
+}
