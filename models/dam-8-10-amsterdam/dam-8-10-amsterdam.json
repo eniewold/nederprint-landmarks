@@ -1,0 +1,56 @@
+{
+  "name": "Dam 8–10 (Reisbureau der Staatsspoorwegen)",
+  "file": "dam-8-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121296.85,
+    487416.329
+  ],
+  "xAxis": [
+    0.909635071210146,
+    -0.41540827775155437
+  ],
+  "groundHeight": 45.23,
+  "groundSamplePoints": [
+    [
+      0.8,
+      -2.3
+    ],
+    [
+      3,
+      -2.5
+    ],
+    [
+      5.1,
+      -2.1
+    ],
+    [
+      -3.1,
+      3.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175388"
+  ],
+  "description": "Rijksmonument 854, voormalig Reisbureau der Staatsspoorwegen van K.P.C. de Bazel. Afgeschuinde hoek, geblokte lisenen en hoge kap.",
+  "realWorld": {
+    "groundNapM": 2.37,
+    "corniceHeightM": 18.94,
+    "ridgeHeightM": 24.19
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/854",
+    "https://www.amsterdamopdekaart.nl/1850-1940/Dam/8-10",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=3713",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175388"
+  ],
+  "printFiles": [
+    "dam-8-10-amsterdam-1-1000.stl"
+  ]
+}
