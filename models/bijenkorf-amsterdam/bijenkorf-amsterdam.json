@@ -1,0 +1,61 @@
+{
+  "name": "De Bijenkorf",
+  "file": "bijenkorf-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121386.49,
+    487384.63
+  ],
+  "xAxis": [
+    0.7655,
+    -0.6435
+  ],
+  "groundHeight": 44.12,
+  "groundSamplePoints": [
+    [
+      -3.1,
+      7
+    ],
+    [
+      -3.1,
+      58
+    ],
+    [
+      -3.1,
+      105
+    ],
+    [
+      13,
+      -3.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168052"
+  ],
+  "description": "De oorsprong op straatniveau ligt op de hoek Dam en Damrak. +X wijst naar de Warmoesstraat, +Y langs het Damrak naar het Beursplein.",
+  "realWorld": {
+    "groundNapM": 1.3,
+    "damrakLengthM": 111.68,
+    "damWidthM": 26.76,
+    "domeTopM": 45.05
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518426",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6847",
+    "https://www.cultureelerfgoeddebijenkorf.nl/architectuur/bouwfasesamsterdam",
+    "https://www.amsterdamopdekaart.nl/1850-1940/Dam/De_Bijenkorf",
+    "https://commons.wikimedia.org/wiki/Category:Bijenkorf_Amsterdam",
+    "https://www.hotels.com/go/netherlands/de-bijenkorf-amsterdam",
+    "https://www.arrivalguides.com/en/Travelguide/AMSTERDAM/shopping/de-bijenkorf-614",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168052"
+  ],
+  "printFiles": [
+    "bijenkorf-amsterdam-1-1000.stl"
+  ]
+}
