@@ -1,0 +1,57 @@
+{
+  "name": "Ronde Lutherse Kerk",
+  "file": "ronde-lutherse-kerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121399.28,
+    487900
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.81,
+  "groundSamplePoints": [
+    [
+      -15,
+      7
+    ],
+    [
+      -13,
+      11
+    ],
+    [
+      -16,
+      2
+    ],
+    [
+      -16,
+      -3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179368"
+  ],
+  "description": "Classicistische koepelkerk aan het Singel van Adriaan Dortsman. Met koperen koepel, lantaarn met zwaan en gebogen zijbeuk. Rijksmonument 2207.",
+  "realWorld": {
+    "groundNapM": 1.05,
+    "roofSpringHeightM": 23.88,
+    "domeTopHeightM": 35.78,
+    "highestPointM": 48.32
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/2207",
+    "https://arcam.nl/architectuur-gids/ronde-lutherse-kerk/",
+    "https://commons.wikimedia.org/wiki/Category:Ronde_Lutherse_Kerk",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179368",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "printFiles": [
+    "ronde-lutherse-kerk-amsterdam-1-1000.stl"
+  ]
+}
