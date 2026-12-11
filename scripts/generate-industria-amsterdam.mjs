@@ -1,25 +1,21 @@
 // Industria aan de Dam, inclusief het huidige Beurspoortje.
 // Lokaal +X naar het Rokin en +Y van de Dam af. Hoogtes boven NAP +1,90 m.
 import { CrossSection, Manifold, box, ccw, circle, hull, prism, rect, ring3, union, writeLandmark } from "./efteling-kit.mjs";
+import { AXIS, GROUND_HEIGHT, GROUND_NAP, GROUND_POINTS, ORIGIN, PARTY_WALL_X } from "./beurspoortje-placement.mjs";
 
 const SLUG = "industria-amsterdam";
 const BASE = -0.5;
-const GROUND_NAP = 1.9;
-const ORIGIN = [121389.222, 487292.166];
-const AXIS = [-0.9462, 0.3236];
-const GROUND_POINTS = [[5, -2.7], [13, -2.7], [20, -2.7], [34, -2.7]];
 const BAG_ID = "NL.IMBAG.Pand.0363100012165129";
 const TOWER_TOP = 40.04;
 const GATE = { x: 10.37, halfWidth: 1.72, spring: 2.45, rear: 5.80 };
 const FOOTPRINT = [
-  [0, 0], [34.37, 0], [34.37, 0.6], [36.27, 0.6], [36.27, 0],
+  [PARTY_WALL_X, 0], [34.37, 0], [34.37, 0.6], [36.27, 0.6], [36.27, 0],
   [37.17, 0], [37.17, 3.56], [37.82, 3.66], [36.75, 10.73],
   [37.35, 10.82], [36.92, 13.65], [36.02, 13.87], [35.64, 16.34],
   [36.34, 16.45], [36.43, 16.91], [36, 19.74], [35.4, 19.65],
   [34.32, 26.71], [32.89, 25.9], [32.8, 26.5], [31.55, 26.31],
   [30.83, 31.22], [15.46, 28.96], [15.85, 26.33], [14.32, 26.1],
-  [12.97, 18.51], [12.62, 18.51], [12.61, 5.8], [8.21, 5.81],
-  [7.79, 16.93], [-0.88, 16.1],
+  [12.97, 18.51], [12.62, 18.51], [12.61, 5.8], [PARTY_WALL_X, 5.81],
 ];
 
 const wall = (x0, x1, y0, y1, top) => box(x0, y0, BASE, x1, y1, top);
@@ -52,14 +48,10 @@ const main = [
   wall(21.3, 27.8, 11.65, 16.85, 31.01),
 ];
 
-// De lagere linker kop, de twee verdiepingen boven de doorgang en
-// het rooilijnverschil met de buurvleugel blijven zichtbaar boven de poort.
-const eastWing = [
-  wall(-0.95, 8.18, 0, 16.97, 19.52),
-  gableY([-0.95, 8.18, 0.2, 16.97], 19.2, 3.35, 22.85, 22.58),
-  gableY([0.3, 6.36, 0, 5.55], 18.8, 3.34, 23.35, 22.55),
-  wall(7.7, 12.72, 0, 5.87, 16.35),
-  loft([7.7, 12.72, 0, 5.86], 16.31, [8.2, 12.15, 0.8, 4.9], 17.65),
+// De twee verdiepingen boven de doorgang blijven bij Industria.
+const portalWing = [
+  wall(PARTY_WALL_X, 12.72, 0, 5.87, 16.35),
+  loft([PARTY_WALL_X, 12.72, 0, 5.86], 16.31, [8.2, 12.15, 0.8, 4.9], 17.65),
 ];
 
 const details = [];
@@ -124,8 +116,6 @@ function facade(f, count, floors, ornament = false) {
   corbel(f, 0.07, f.length - 0.07, 3.58, 4.68, 0.21);
 }
 
-const damLeft = face([0.02, 0], [7.7, 0]);
-facade(damLeft, 3, [[0.35, 3.43, 0.75, true], [5.26, 8.23, 0.58], [9.42, 12.1, 0.57], [13.32, 16.2, 0.56]]);
 const gateFront = face([8.18, 0], [12.6, 0]);
 for (const lo of [6.30, 11.05]) {
   for (const s of [1.32, 3.08]) window(gateFront, s, 1.08, lo, lo + 2.85);
@@ -219,7 +209,7 @@ for (const [lo, hi] of [[9.75, 13.17], [14.23, 17.68], [18.73, 21.96], [23.0, 25
 for (const [x0, x1, y0, y1, z] of [
   [18.4, 20.25, 8.1, 11.1, 32.48], [27.7, 29.5, 8.98, 11.3, 32.28],
   [18.7, 20.9, 15.9, 18.65, 32.9], [26.8, 29.2, 15.9, 19.1, 32.72],
-  [29.9, 31.4, 21.1, 23.85, 26.6], [7.3, 8.5, 4.65, 5.45, 20.35],
+  [29.9, 31.4, 21.1, 23.85, 26.6],
 ]) main.push(wall(x0, x1, y0, y1, z));
 
 for (const [x, y, z] of [[28.3, 3.5, 28.62], [32.3, 4.34, 27.73], [34.47, 7.25, 27.85],
@@ -252,7 +242,7 @@ const outerArch = vaultProfile(GATE.x, GATE.halfWidth + 0.37, GATE.spring + 0.22
 details.push(portalSolid(outerArch, -0.18, 0.42), portalSolid(outerArch, GATE.rear - 0.40, GATE.rear + 0.20));
 
 const outline = prism(FOOTPRINT, BASE, 41);
-const body = union([prism(FOOTPRINT, BASE, 14.6), ...main, ...eastWing]).intersect(outline);
+const body = union([prism(FOOTPRINT, BASE, 14.6), ...main, ...portalWing]).intersect(outline);
 const roofWell = loft([22.8, 25.75, 12.35, 14.72], 25.65, [21.95, 26.55, 11.6, 15.55], 34);
 const solid = union([body, ...details]).subtract(union([...cuts, cutGate, roofWell]));
 if (solid.status() !== "NoError" || solid.decompose().length !== 1 || solid.volume() <= 0) {
@@ -268,10 +258,10 @@ await writeLandmark({
     name: "Industria",
     origin: ORIGIN,
     xAxis: AXIS,
-    groundHeight: 44.79, // Laagste PDOK-sample, ellipsoïdische hoogte.
+    groundHeight: GROUND_HEIGHT, // Laagste PDOK-sample, ellipsoïdische hoogte.
     groundSamplePoints: GROUND_POINTS,
     replacesBuildings: [BAG_ID],
-    description: "Oorsprong bij de oostelijke hoek van de Damgevel. +X loopt langs de Dam naar het Rokin, +Y naar de zuidzijde. Het Beurspoortje is een open doorgang.",
+    description: "Oorsprong bij de oostelijke hoek van de Damgevel. +X loopt langs de Dam naar het Rokin, +Y naar de zuidzijde. De zijde van Dam 17–21 sluit aan op het afzonderlijke landmark Lewenstein. De doorgang blijft open.",
     realWorld: { groundNapM: GROUND_NAP, towerHeightM: TOWER_TOP, gateWidthM: 2 * GATE.halfWidth, gateLengthM: GATE.rear },
     sources: [
       "https://monumentenregister.cultureelerfgoed.nl/monumenten/518422",

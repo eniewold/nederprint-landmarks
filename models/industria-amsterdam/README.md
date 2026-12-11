@@ -2,8 +2,7 @@
 
 Sociëteitsgebouw van Foeke Kuipers uit 1913–1916 aan de Dam en het Rokin,
 rijksmonument 518422. Dit model vervangt BAG-pand
-`NL.IMBAG.Pand.0363100012165129`. Het bevat ook de lagere bebouwing binnen
-datzelfde pand, aan de linkerzijde van het poortje.
+`NL.IMBAG.Pand.0363100012165129`. De bebouwing links van de poortpijler behoort bouwkundig bij Lewenstein en is opgenomen in het afzonderlijke landmark aan Dam 17–21.
 
 ## Bestanden en plaatsing
 
@@ -15,7 +14,7 @@ datzelfde pand, aan de linkerzijde van het poortje.
   Vier PDOK-terreinpunten op de Dam gaven 44,79 tot 44,94 m ellipsoïdische
   hoogte. De laagste is de terugvalhoogte.
 - `industria-amsterdam-1-1000.stl` is de losse print in millimeters, circa
-  38,9 × 32,2 × 40,5 mm, met de onderkant op Z = 0.
+  30,4 × 32,2 × 40,5 mm, met de onderkant op Z = 0.
 
 Genereer de bestanden met `node scripts/generate-industria-amsterdam.mjs`.
 
@@ -46,11 +45,11 @@ is een blinde nis. Alleen het Beurspoortje loopt door het model heen.
 ## Controle
 
 - Eén gesloten printvolume met status `NoError`, genus 0
-  en 6.160 driehoeken. De STL heeft geen vrijliggende neerwaartse
+  en 5.736 driehoeken. De STL heeft geen vrijliggende neerwaartse
   vlakken steiler dan 45°.
-- Ten opzichte van het 0,5 m AHN-DSM is de mediane absolute
-  hoogteafwijking 1,56 m op 11.490 geldige rasterpunten binnen het
-  gebouw, bemonsterd in het lokale modelstelsel op 0,25 m.
+- De twee afzonderlijke modellen delen dezelfde as, terreinmonsters
+  en het peil. De aansluiting ligt op lokale x = 7,62 m en houdt
+  ongeveer 1 m metselwerk aan de linkerzijde van de boog.
 - De GLB is vanuit vier hoeken met three.js naast de PDOK-gebouwtegel
   bekeken. De plaatsingstest controleert het BAG-nummer, de positie van de
   toren en het open volume van het poortje vóór en na printondersteuning.

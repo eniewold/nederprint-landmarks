@@ -1,0 +1,57 @@
+{
+  "name": "Dam 4 (Magazijn Nederland)",
+  "file": "dam-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121319.491,
+    487404.48
+  ],
+  "xAxis": [
+    0.8546571499717676,
+    -0.519192792710122
+  ],
+  "groundHeight": 44.89,
+  "groundSamplePoints": [
+    [
+      2,
+      -3
+    ],
+    [
+      8,
+      -3
+    ],
+    [
+      14,
+      -3
+    ],
+    [
+      20,
+      -3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167972"
+  ],
+  "description": "Dam 2B–4A, het voormalige Magazijn Nederland. De hoek aan de Nieuwendijk draagt een lantaarn. Het model volgt de gerestaureerde winkelgevel.",
+  "realWorld": {
+    "groundNapM": 2.06,
+    "damFrontM": 21.88,
+    "corniceHeightM": 18.02,
+    "towerHeightM": 25.11
+  },
+  "sources": [
+    "https://amsterdamopdekaart.nl/1850-1940/Dam/2B-4A",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=7040",
+    "https://www.rappange.nl/projecten/retail-dam-amsterdam/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167972"
+  ],
+  "printFiles": [
+    "dam-4-amsterdam-1-1000.stl"
+  ]
+}
