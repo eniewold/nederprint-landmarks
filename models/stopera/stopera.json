@@ -12,7 +12,6 @@
     1,
     0
   ],
-  "groundOffsetMetres": 0,
   "groundSamplePoints": [
     [
       -101,
@@ -27,22 +26,58 @@
       -25
     ]
   ],
+  "groundOffsetMetres": 0,
   "replacesBuildings": [
     "NL.IMBAG.Pand.0363100012186092"
   ],
-  "description": "Stadhuis en muziektheater aan de Amstel, met L-vormige stadhuisvleugel, toneeltoren en gebogen foyer met raamvlakken. Lokale X en Y liggen langs RD-oost en RD-noord; z=0 is maaiveld NAP +0,871 m.",
+  "description": "Stadhuis en muziektheater aan de Amstel. De twee stadhuisvleugels met terugliggende trappenhuizen omsluiten de raadzaal, lichtstraten en glazen galerij. Rond de operazaal staan zes verschillende foyergevels. De toneeltoren, de ronde achterbouw en de bouwdelen rond de binnenhoven volgen de afzonderlijke dakhoogtes.",
   "realWorld": {
     "groundNapM": 0.871,
     "stadhuisDakNapM": 23.82,
     "foyerDakNapM": 16.07,
+    "foyerRandNapM": 17.83,
     "zaalDakNapM": 23.13,
     "toneeltorenNapM": 32.64
   },
   "sources": [
-    "PDOK BAG pand 0363100012186092 en AHN5 DSM 0,5 m, geraadpleegd 10 november 2026",
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=121765,486675,121985,486875&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand/items?bbox=121765,486675,121985,486875&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
     "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012186092",
-    "https://arcam.nl/architectuur-gids/stopera/",
-    "https://commons.wikimedia.org/wiki/Category:Stopera"
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "Gemeente Amsterdam, panoramabeelden 2024 en 2025, open data CC0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03709/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03730/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04266/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04276/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04283/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04287/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04298/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04299/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04302/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04310/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04312/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04317/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04323/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04328/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04334/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04343/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04348/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04350/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04353/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04356/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03705/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03729/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04284/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04308/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01085/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04304/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04267/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_00264/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250130_0915_Track35_Sphere_00041/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250130_0915_Track35_Sphere_00138/equirectangular/panorama_4000.jpg"
   ],
   "printFiles": [
     "stopera-1-1000.stl"

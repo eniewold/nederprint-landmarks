@@ -1,66 +1,342 @@
-// Stopera: gemeten vlakke bouwdelen met de operazaal en gebogen foyer. Coördinaten in meters RD t.o.v. het lokale oorsprongspunt.
-import {Manifold,CrossSection,ccw,hull,union,writeLandmark} from './efteling-kit.mjs';
-const G=.871, BASE=-.5;
-const part=(p,h)=>Manifold.extrude(new CrossSection([ccw(p)]).offset(.08),h-G-BASE).translate([0,0,BASE]);
-const stadhuis_aanbouw=part([[-87.11, -32.54], [-79.4, -20.69], [-91.22, -12.59], [-99.12, -24.24]],19.86);
-const west_voorbouw=part([[-68.76, -18.64], [-86.79, -6.06], [-91.22, -12.59], [-79.4, -20.69], [-87.11, -32.54], [-81.04, -36.74]],16.66);
-const theater_opbouw_oost=part([[33.49, -14.37], [43.51, -1.43], [26.14, 12.22], [16.46, 0.01]],24.55);
-const stadhuis_dakopbouw_1=part([[-7.03, 59.76], [-0.51, 55.44], [7.26, 66.64], [1.08, 70.83]],27.76);
-const theater_dakopbouw=part([[28.53, -42.98], [21.11, -37.37], [16.69, -41.52], [25.19, -48.77]],33.42);
-const stadhuis_dakopbouw_2=part([[-48.44, 66.8], [-37.62, 59.29], [-32.95, 65.72], [-44.02, 73.22]],27.75);
-const halfronde_toneelaanbouw=part([[41.13, -42.47], [43.49, -34.31], [38.95, -26.59], [29.88, -23.84], [22.46, -29.03], [22.84, -30.33], [38.42, -42.64]],22.44);
-const stadhuis_dakopbouw_5=part([[87.39, 11.74], [79.93, 0.36], [86.16, -3.73], [93.83, 7.45], [90.19, 9.87], [90.43, 10.87], [88.88, 10.74]],27.79);
-const stadhuis_dakopbouw_3=part([[36.27, 29.96], [42.89, 25.95], [50.32, 36.97], [44.21, 41.25]],27.78);
-const opera_zaal=part([[-0.58, -42.57], [0.04, -41.98], [-2.12, -40.21], [-2.91, -41.21], [-13.65, -34.95], [-19.22, -47.18], [-16.65, -64.54], [-11.34, -74.01], [-0.33, -82.64], [15.64, -88.17], [16.39, -87.42], [24.46, -88.25], [41.52, -81.79], [42.3, -80.8], [33.61, -63.67], [31.62, -66.27], [29.16, -65.76], [31.1, -61.06]],23.13);
-const toneelhuis=part([[18.01, -1.3], [14.52, 1.66], [-9.62, -28.74], [-10.19, -27.34], [-13.65, -34.95], [-2.91, -41.21], [-2.12, -40.21], [0.04, -41.98], [-0.58, -42.57], [31.15, -61.09], [32.62, -60.6], [33.1, -62.01], [35.66, -60.99], [45.91, -47.58], [41.12, -44.76], [38.3, -46.4], [37.96, -45.34], [39.77, -43.7], [16.28, -25.31], [28.63, -10.27], [23.4, -5.85], [20.87, -5.94], [22.07, -7.16], [20.8, -7.34], [20.77, -8.0], [19.66, -7.51], [16.62, -7.95], [17.2, -6.41], [16.47, -6.09], [17.33, -6.06], [18.4, -3.19]],20.46);
-const stadhuis_binnenvleugel=part([[-27.49, 41.19], [-61.18, -7.31], [-60.77, -7.58], [-61.73, -8.99], [-62.18, -8.75], [-64.99, -12.82], [-87.58, 2.41], [-84.59, -0.06], [-101.47, -24.84], [-100.15, -25.75], [-86.79, -6.06], [-68.76, -18.64], [-81.99, -38.15], [-69.43, -46.72], [-5.72, 46.86], [-17.88, 55.28], [-26.95, 42.95]],9.84);
-const theater_opbouw_west=part([[79.22, -29.71], [62.05, -16.02], [52.09, -28.7], [69.39, -42.27]],24.54);
-const noordfoyer=part([[-15.97, 9.59], [-21.93, -1.39], [-20.68, -8.44], [-17.89, -13.48], [-17.16, -13.36], [-14.54, -16.59], [-12.84, -20.79], [19.37, 19.95], [1.92, 33.65], [-16.19, 10.71]],10.27);
-const opera_noordvleugel=part([[21.64, 22.81], [87.03, -28.96], [89.77, -25.48], [83.85, -20.78], [84.18, -20.33], [18.13, 30.79], [14.05, 24.12], [19.37, 19.95]],9.76);
-const lage_binnenplaats=part([[-48.22, -34.17], [-35.58, -42.43], [-31.43, -36.29], [-29.39, -37.69], [-30.61, -39.78], [-14.41, -16.93], [-17.16, -13.36], [-17.89, -13.48], [-20.68, -8.44], [-20.78, -6.97], [-25.21, -12.38], [-34.33, -5.74], [-3.04, 39.97], [-0.88, 38.62], [2.13, 41.43], [-5.72, 46.86], [-68.82, -45.82], [-64.03, -48.69], [-47.94, -25.05], [-43.88, -27.8]],6.16);
-const opera_nevenruimte=part([[14.52, 1.66], [16.46, 0.01], [26.14, 12.22], [43.51, -1.43], [33.49, -14.37], [40.8, -20.55], [39.57, -24.04], [38.79, -23.68], [37.98, -26.48], [39.46, -27.46], [43.56, -24.09], [54.29, -32.3], [53.7, -33.07], [55.82, -34.63], [33.61, -63.67], [42.3, -80.8], [82.84, -29.2], [25.8, 15.87]],20.46);
-const stadhuis_dakopbouw_4=part([[-62.35, 22.08], [-73.62, 29.85], [-76.03, 28.11], [-75.43, 27.16], [-77.84, 23.57], [-67.23, 15.33]],27.77);
-const stadhuis_tussenvleugel=part([[-59.19, 20.89], [-62.39, 17.83], [-61.79, 17.07], [-67.37, 8.87], [-68.23, 9.4], [-69.43, 7.66], [-71.78, 2.39], [-76.73, -4.87], [-64.99, -12.82], [-62.18, -8.75], [-61.73, -8.99], [-60.77, -7.58], [-61.18, -7.31], [-27.49, 41.19], [-26.95, 42.95], [-17.88, 55.28], [-27.53, 61.96], [-23.65, 67.13], [-26.5, 68.92], [-47.37, 39.69], [-46.71, 39.22], [-47.05, 38.73], [-53.39, 31.08], [-52.59, 30.58]],13.34);
-const gebogen_foyer=part([[-29.63, -60.73], [-27.23, -60.06], [-26.62, -62.06], [-28.98, -63.46], [-21.14, -77.9], [-20.2, -78.5], [-18.29, -77.43], [-16.95, -79.02], [-18.33, -80.76], [-19.3, -80.7], [-5.03, -91.95], [-3.19, -89.88], [-1.38, -90.8], [-1.92, -92.91], [-2.53, -93.1], [-0.36, -93.94], [15.67, -98.26], [15.01, -97.48], [15.57, -95.37], [17.64, -95.49], [17.59, -97.91], [18.28, -98.16], [36.24, -95.63], [35.3, -95.17], [34.95, -93.01], [36.95, -92.29], [38.09, -94.18], [37.83, -95.01], [53.29, -85.56], [49.57, -76.4], [47.61, -74.05], [41.52, -81.79], [24.46, -88.25], [16.39, -87.42], [15.64, -88.17], [-0.33, -82.64], [-11.34, -74.01], [-16.65, -64.54], [-19.22, -47.18], [-10.19, -27.34], [-14.41, -16.93], [-30.61, -39.78], [-28.59, -40.53], [-28.83, -42.66], [-31.53, -42.96]],16.07);
-const stadhuis_L=part([[99.91, -4.16], [102.46, -3.6], [104.37, -1.84], [105.14, 0.65], [104.55, 3.19], [101.97, 5.47], [99.38, 5.75], [97.3, 4.92], [93.83, 7.45], [86.16, -3.73], [79.93, 0.36], [87.39, 11.74], [88.88, 10.74], [90.43, 10.87], [91.02, 11.16], [90.97, 13.12], [52.14, 39.66], [42.89, 25.95], [36.27, 29.96], [44.21, 41.25], [46.97, 39.82], [47.44, 41.6], [46.82, 41.93], [47.7, 42.56], [8.95, 69.08], [-0.51, 55.44], [-7.03, 59.76], [1.08, 70.83], [2.98, 69.54], [4.52, 72.1], [-31.95, 96.99], [-43.14, 80.6], [-44.16, 81.15], [-43.11, 80.34], [-44.73, 77.98], [-46.02, 78.8], [-45.43, 76.96], [-77.45, 30.33], [-76.03, 28.11], [-73.62, 29.85], [-62.35, 22.08], [-67.23, 15.33], [-80.6, 25.72], [-93.7, 6.51], [-76.73, -4.87], [-74.43, -1.51], [-75.33, -0.97], [-73.3, 1.99], [-72.38, 1.5], [-69.43, 7.66], [-68.23, 9.4], [-67.37, 8.87], [-61.79, 17.07], [-62.39, 17.83], [-59.19, 20.89], [-52.59, 30.58], [-53.39, 31.08], [-47.05, 38.73], [-46.71, 39.22], [-47.37, 39.69], [-26.31, 68.93], [-23.65, 67.13], [-25.07, 64.88], [103.37, -19.24], [108.15, -12.24], [97.14, -4.71], [97.81, -3.59]],23.82);
-const operagevel=part([[63.12, -11.43], [73.68, -19.79], [72.64, -21.15], [82.84, -29.2], [47.61, -74.05], [49.57, -76.4], [87.03, -28.96], [21.64, 22.81], [-12.84, -20.79], [-9.62, -28.74], [25.8, 15.87], [62.18, -12.88]],13.54);
-const podiumtoren=part([[33.5,-65.2],[2.8,-40.8],[16.1,-24.0],[46.8,-48.4]],32.64);
-// Galerij: glas ontbreekt grotendeels in het AHN; gedaante en ligging afgeleid van ortho en foto's.
-const ga=[-25.1,64.9],gb=[103.4,-19.2],gw=2.5,dx=gb[0]-ga[0],dy=gb[1]-ga[1],gl=Math.hypot(dx,dy),nx=-dy/gl,ny=dx/gl;
-const edge=(p,s,z)=>[p[0]+nx*s,p[1]+ny*s,z-G];
-const galerij=hull([edge(ga,-gw,G+BASE),edge(ga,gw,G+BASE),edge(gb,-gw,G+BASE),edge(gb,gw,G+BASE),edge(ga,-gw,10.0),edge(ga,gw,10.0),edge(gb,-gw,10.0),edge(gb,gw,10.0),edge(ga,0,12.0),edge(gb,0,12.0)]);
-const aansluitvlak=(p,h)=>Manifold.extrude(new CrossSection([ccw(p)]).offset(.35),h-G-BASE).translate([0,0,BASE]);
-// Lagere dakvlakken rond het toneelhuis, afgeleid uit 3D BAG en gecontroleerd met AHN5.
-const schouder_noord_laag=aansluitvlak([[33.5,-18.9],[35.9,-18.3],[27.2,-12.1],[17,-24.5],[20.4,-28.1],[26.9,-23.1],[28,-18.6],[32.7,-20.8]],13.74);
-const schouder_noord_midden=aansluitvlak([[28,-18.6],[26.9,-23.1],[20.4,-28.1],[21.3,-29.1],[22.3,-28.5],[22.5,-29],[29.9,-23.8],[31.1,-24.2],[32.7,-20.8]],16.81);
-const schouder_noord_hoog=aansluitvlak([[37.7,-18],[33.5,-18.9],[31.1,-24.2],[38.1,-26.1],[40.8,-20.5]],19.7);
-const schouder_zuid_laag=aansluitvlak([[55.8,-34.6],[53.7,-33.1],[54.3,-32.3],[43.6,-24.1],[41.7,-25.6],[48.6,-34.5],[43.5,-39.4],[43.9,-40.5],[41.2,-44.8],[45.9,-47.6]],13.7);
-const schouder_zuid_midden=aansluitvlak([[43.9,-40.5],[43.5,-39.4],[48.6,-34.5],[46,-30.9],[42.8,-33.2],[43.5,-34.3],[41.4,-42.2],[40.5,-42.9],[41.8,-43.9]],16.82);
-const schouder_zuid_hoog=aansluitvlak([[41.7,-25.6],[39.5,-27.5],[42.8,-33.2],[46,-30.9]],19.7);
-let body=union([schouder_noord_laag,schouder_noord_midden,schouder_noord_hoog,schouder_zuid_laag,schouder_zuid_midden,schouder_zuid_hoog,stadhuis_L,opera_zaal,toneelhuis,stadhuis_binnenvleugel,noordfoyer,opera_noordvleugel,lage_binnenplaats,opera_nevenruimte,stadhuis_tussenvleugel,gebogen_foyer,operagevel,theater_opbouw_oost,theater_opbouw_west,stadhuis_aanbouw,west_voorbouw,halfronde_toneelaanbouw,stadhuis_dakopbouw_1,stadhuis_dakopbouw_2,stadhuis_dakopbouw_3,stadhuis_dakopbouw_4,theater_dakopbouw,stadhuis_dakopbouw_5,podiumtoren,galerij]);
-// Doorlopende gevelstijlen vereenvoudigen het raamritme en hebben geen overhang.
-const arc=[[-29.44,-60.26],[-28.98,-63.46],[-21.14,-77.9],[-19.3,-80.7],[-5.03,-91.95],[-.36,-93.94],[15.67,-98.26],[36.24,-95.63],[53.29,-85.56]];
-const stijlen=[];
-function gevel(path,top,width,step){for(let i=0;i<path.length-1;i++){
- const a=path[i],b=path[i+1],dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy),ux=dx/l,uy=dy/l,nx=-uy,ny=ux;
- for(let s=width/2+1;s<l-width/2-1;s+=step){const x=a[0]+ux*s,y=a[1]+uy*s,w=width/2;const poly=[[x-ux*w-nx*.5,y-uy*w-ny*.5],[x+ux*w-nx*.5,y+uy*w-ny*.5],[x+ux*w+nx*.5,y+uy*w+ny*.5],[x-ux*w+nx*.5,y-uy*w+ny*.5]];stijlen.push(part(poly,top));}
-}}
-gevel(arc,15.5,1,5.5);
-// Herhaal de raamverdeling van de bakstenen stadhuisvleugel, op basis van gevelbeelden.
-const buiten=[[-93.7,6.51],[-31.95,96.99],[90.97,13.12]];
-gevel(buiten,23.6,1,5.8);
-body=union([body,...stijlen]);
-// Blinde ramen aan de Waterlooplein- en Zwanenburgwalvleugels; getrapte bovenrand.
-const vensters=[];
-for(let i=0;i<buiten.length-1;i++) { if(!(i>=1))continue;
- const a=buiten[i],b=buiten[i+1],dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy),ux=dx/l,uy=dy/l,nx=-uy,ny=ux;
- for(let t=2;t<l-3;t+=5.8) for(const z of [5.2,9.4,13.6,17.8]) {
-  const pts=[];for(const x of [t,t+3.3])for(const depth of [-.45,.52])for(const top of [false,true]){
-   const h=top?z+2.1-(depth<0?1.5:0):z;
-   pts.push([a[0]+ux*x+nx*depth,a[1]+uy*x+ny*depth,h]);
-  } vensters.push(hull(pts));
- }
+// Stopera, Amsterdam. Maten in m, horizontaal t.o.v. RD (121875,486775).
+// Alle peilen in dit script zijn NAP. De export trekt het straatpeil af.
+// Dakvlakken naar AHN5, deels afgeleid van © 3DBAG by tudelft3d and 3DGI,
+// CC BY 4.0. Vereenvoudigde contouren en nieuw getekende gevels en kappen.
+import { circle, hull, prism, rect, union, writeLandmark } from "./efteling-kit.mjs";
+
+const ground = .871, base = -.5, foot = ground + base;
+const parts = [], cuts = [];
+const volume = (points, top, bottom = foot) => parts.push(prism(points, bottom, top));
+
+// Twee eigen assenstelsels voor de haaks op elkaar staande vleugels van
+// elk complex. De achtergevel van het theater staat scheef op het stadhuis.
+function axes([x, y], [u, v], sign) {
+  const d = Math.hypot(u-x, v-y), c = (u-x)/d, s = (v-y)/d;
+  const point = (a,b) => [x+c*a-sign*s*b, y+s*a+sign*c*b];
+  const polygon = (pts, ...z) => volume(pts.map(([a,b]) => point(a,b)), ...z);
+  const block = (x0,y0,x1,y1,...z) => polygon(rect(x0,y0,x1,y1),...z);
+  const wall = (x0,y0,x1,y1) => facade(point(x0,y0),point(x1,y1));
+  return {point, polygon, block, wall};
 }
-body=body.subtract(union(vensters));body=body.decompose().sort((a,b)=>b.volume()-a.volume())[0];
-if(body.status()!=='NoError'||body.decompose().length!==1) throw Error('Stopera moet een verbonden manifold zijn');
-await writeLandmark({slug:'stopera',base:BASE,nodes:[['building:stopera',body]],catalog:{name:'Stopera',origin:[121875,486775],xAxis:[1,0],groundOffsetMetres:0,groundSamplePoints:[[-101,-12],[-82,-48],[108,-25]],replacesBuildings:['NL.IMBAG.Pand.0363100012186092'],description:'Stadhuis en muziektheater aan de Amstel, met L-vormige stadhuisvleugel, toneeltoren en gebogen foyer met raamvlakken. Lokale X en Y liggen langs RD-oost en RD-noord; z=0 is maaiveld NAP +0,871 m.',realWorld:{groundNapM:G,stadhuisDakNapM:23.82,foyerDakNapM:16.07,zaalDakNapM:23.13,toneeltorenNapM:32.64},sources:['PDOK BAG pand 0363100012186092 en AHN5 DSM 0,5 m, geraadpleegd 10 november 2026','https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012186092','https://arcam.nl/architectuur-gids/stopera/','https://commons.wikimedia.org/wiki/Category:Stopera']}});
+
+// Gezien vanaf de straat van links naar rechts. Positieve diepte naar binnen.
+// De bovendorpel van elke nis loopt steiler dan 45° op, ook bij de puien.
+function facade(a,b) {
+  const L = Math.hypot(b[0]-a[0], b[1]-a[1]);
+  const {point} = axes(a,b,1);
+  const pt = (s,d,z) => [...point(s,d),z];
+  function recess(left,right,sill,head,depth=.48) {
+    const z = head-depth*1.22;
+    if (right-left<.9 || z-sill<.85) throw Error("Te kleine gevelopening " + [left,right,sill,head]);
+    cuts.push(hull([left,right].flatMap(x => [
+      pt(x,-.52,sill),pt(x,depth,sill),pt(x,depth,z),
+      pt(x,-.52,head+.52*1.22)
+    ])));
+  }
+  function row(n,sill,head,start=0,end=L,gap=1,depth=.48) {
+    const step=(end-start)/n;
+    for(let i=0;i<n;i++) recess(start+i*step+gap/2,start+(i+1)*step-gap/2,sill,head,depth);
+  }
+  // Dwarsprofiel, o.a. zadeldaken, afgeschuinde luifels en daklijsten.
+  function profile(start,end,section) {
+    parts.push(hull([start,end].flatMap(s => section.map(([d,z])=>pt(s,d,z)))));
+  }
+  function cornice(top,start=.1,end=L-.1,reach=.38) {
+    profile(start,end,[[.5,top-1.6],[0,top-1.6],[-reach,top-.94],[-reach,top],[.5,top]]);
+  }
+  return {L,point,row,recess,profile,cornice};
+}
+const city = axes([-31.95,96.99],[95.92,9.7],-1);
+const theatre = axes([49.3,-76.8],[89.8,-25.5],1);
+
+// Stadhuis. Verspringende bakstenen fronten met vijf glazen trappenhuizen.
+// Penanten en smalle vensters boven de dubbele glaspuien zijn gegroepeerd
+// tot een printbaar ritme, met extra hoge portieken aan de uiteinden.
+function council(w,n,entrances,cornerIndex=-1) {
+  const pitch=(w.L-1.1)/n;
+  for(let i=0;i<n;i++) {
+    const a=.55+i*pitch, b=a+pitch;
+    if (entrances.includes(i)) {
+      const corner = i===cornerIndex;
+      w.recess(a+.52,b-.52,.99,8.05,corner ? .39 : 1.96);
+    } else {
+      w.recess(a+.52,b-.52,1.36,4.55,.88);
+      w.recess(a+.52,b-.52,5.75,8.05);
+    }
+    w.recess(a+.52,b-.52,9.04,15.46,.75);
+  }
+  for(const z of [16.54,19.91]) w.row(Math.floor((w.L-1.1)/2.02),z,z+2.25,.55,w.L-.55,.97,.56);
+  w.cornice(23.82,.05,w.L-.05,.26);
+}
+city.block(3,3,155,20.45,23.82);
+city.block(3,3,20.45,109.8,23.82);
+city.block(0,0,20,20,23.82);
+for(const [a,b,n,doors] of [[0,44.1,12,[9,10,11]],[49.5,96.5,13,[0,1]],[101.9,149,13,[0,1]]]) {
+  city.block(a,0,b,4,23.82);
+  council(city.wall(b,0,a,0),n,doors,a===0 ? n-1 : -1);
+}
+for(const [a,b,n,doors] of [[0,26.5,7,[0,1,2,3,4,5,6]],[32.2,80.8,13,[]],[86.3,109.8,6,[0,1,2,3,4,5]]]) {
+  city.block(0,a,4,b,23.82);
+  council(city.wall(0,a,0,b),n,doors,a===0 ? 0 : -1);
+}
+function stair(w) {
+  for (const z of [1.32,5.46,8.95,12.44,15.93,19.42]) w.row(1,z,z+2.52,0,w.L,.98,.46);
+}
+for (const x of [44.1,96.5,149]) {
+  stair(city.wall(x+5.4,3,x,3));
+  city.block(x-2.27,3,x+5.4,16.65,27.78,22);
+}
+for (const y of [26.5,80.8]) {
+  stair(city.wall(3,y,3,y+5.5));
+  city.block(3,y-1.92,16.85,y+5.5,27.76,22);
+}
+// Gevouwen glazen luifel aan de Zwanenburgwal. Onderzijde schuin
+// terug naar de muur. De hogere nok heeft een eigen vlak.
+const awning = city.wall(0,19.9,0,26.4);
+const coverIndex = parts.length;
+awning.profile(0,6.5,[[2.3,3],[0,5.5],[-2.63,8.52],[-2.63,9.52],[2.3,9.52]]);
+parts.push(hull([-.15,-2.63].flatMap(x=>[
+  [...city.point(x,19.9),9.33],[...city.point(x,26.4),9.33],
+  [...city.point(x,22.69),10.99],[...city.point(x,23.61),10.99]
+])));
+const cover = parts.splice(coverIndex);
+// Kleine opbouw bij de noordhoek en de langgerekte installatiekast.
+city.block(24.2,6.6,29.8,10.5,26.04,23);
+city.block(127,10.5,142.8,15.9,25.39,23);
+city.wall(142.8,10.5,127,10.5).row(5,23.88,25.32,0,15.8,1,.32);
+
+// Ronde erker en de gesloten bakstenen kop aan het Waterlooplein.
+// De deuropening staat in het lange zijvlak, de smalle kop is blind.
+city.block(154,3,164,20.45,23.82);
+city.block(163,11.25,177.33,19.78,23.82);
+const turret = city.point(163.25,4.87);
+volume(circle(turret,4.94,36),23.82);
+for(let i=0;i<7;i++) {
+  const at = k => city.point(163.25+4.96*Math.cos(k),4.87+4.96*Math.sin(k));
+  const w = facade(at(.48-i*.39),at(.09-i*.39));
+  for (const z of [2,6,9.5,13,16.5,20]) w.row(1,z,z+2.45,0,w.L,.96,.46);
+}
+city.wall(177.33,11.25,164,11.25).recess(2.1,9.8,1.04,5.35,1.45);
+const metro = city.wall(164,19.78,177.33,19.78);
+metro.row(2,1.16,5.05,1.1,12.6,1.3,.75);
+offices(metro,4,[6.08,9.47,12.86,16.25,19.64]);
+const end = city.wall(0,109.8,20.45,109.8);
+end.recess(2,8.1,1,8.1,1.42);
+end.recess(2.35,6.9,9.24,11.59);
+end.recess(8.9,11.65,1.3,21.88,.8);
+end.recess(12.7,18.3,10.48,12.72);
+
+// Binnengevels hoog boven de lagere vleugels en de glazen galerij.
+function offices(w,n,rows) {
+  for(const z of rows) w.row(n,z,z+2.3,.58,w.L-.58,1.13,.53);
+}
+offices(city.wall(20.45,109.8,20.45,20.45),23,[13.86,17.1,20.38]);
+offices(city.wall(20.45,20.45,164,20.45),37,[13.36,16.72,20.08]);
+city.block(20,25.8,35,109.45,13.34);
+city.block(20,20,24,27,13.34);
+city.block(34.5,26,50,139.8,9.84);
+city.block(49.8,26,55.7,138.6,6.16);
+city.block(55,26,59,31,6.16);
+city.block(55,85.8,78.4,109.8,6.16);
+city.block(67,78.6,81.7,87,6.16);
+city.block(79,83.5,82.5,87.6,10.27);
+city.block(60.5,109,75.6,117.35,6.16);
+city.block(75,109,78.76,111.38,6.16);
+offices(city.wall(35,109.45,35,26.5),20,[10.29]);
+offices(city.wall(50,136.45,50,26.6),26,[6.74]);
+offices(city.wall(55.7,85.8,55.7,32),12,[2.08]);
+
+// Twee lichtstraten met getande dwarsribben op de groene daken.
+// Boven de lage galerij loopt een afzonderlijke, doorlopende glaskap.
+function skylight(w,halfWidth,eave,ridge,n) {
+  const cap = (a,b,z) => w.profile(a,b,[
+    [-halfWidth,eave-.78],[halfWidth,eave-.78],[halfWidth,eave+z],
+    [.48,ridge+z],[-.48,ridge+z],[-halfWidth,eave+z]
+  ]);
+  cap(0,w.L,0);
+  for(let i=0;i<=n;i++) {
+    const x=(w.L-1)*i/n;
+    cap(x,x+1,.49);
+  }
+}
+skylight(city.wall(23.7,29,23.7,106.5),2.6,13.46,14.18,30);
+skylight(city.wall(38.1,29,38.1,106.5),2.52,10,10.74,30);
+city.block(23.5,20,162,26.45,10);
+skylight(city.wall(24,23.45,162,23.45),3,10,12,23);
+offices(city.wall(59,26.45,78,26.45),5,[2,6]);
+offices(city.wall(95,26.45,156,26.45),15,[2,6]);
+city.block(155,26,162,32,9.76);
+const passage=city.wall(162,32,162,20.45);
+passage.recess(.8,10.65,1.1,8.72,2.4);
+skylight(city.wall(155,26.2,162,26.2),5.45,9.95,11.63,2);
+
+// Raadzaal aan de Amstel. De hogere gesloten volumes staan achter
+// een lage omloop met brede winkelruiten en een diepe entree.
+city.block(11.25,109,35.2,139.8,10.16);
+city.block(12.86,116,34.9,138.2,16.66);
+city.block(12.86,124,27.3,138.2,19.86);
+for(const [w,n] of [[city.wall(11.25,109.8,11.25,139.8),5],[city.wall(11.25,139.8,50,139.8),6]]) {
+  w.row(n,1.1,5.06,1.28,w.L-1.28,1.25,1.04);
+  w.row(n,6.04,9.12,.5,w.L-.5,1.25,.68);
+  w.cornice(10.16);
+}
+city.wall(55.7,138.6,55.7,110).row(4,1.4,5.15,2.9,28,1.3,.82);
+city.block(49.8,136.7,59.18,139.8,9.84);
+city.wall(50,139.8,59.18,139.8).recess(.93,8.12,1.04,8.56,2.1);
+city.wall(60.5,117.35,75.6,117.35).row(3,1.35,5.22,.42,14.7,1.08,.7);
+
+// Muziektheater. Zes vrijstaande gevelvlakken rond de foyer met glas
+// achter de knikken. Het AHN meet op de witte schermen een hogere rand
+// dan op het platte dak. De westelijke puien zijn verdiepingshoog.
+const fronts = [
+  [[-31.57,-42.04],[-29.9,-61.1]],
+  [[-29.4,-62.6],[-20.3,-79.5]],
+  [[-19.3,-80.7],[-4.3,-92.5]],
+  [[-2.8,-93.3],[15.7,-98.2]],
+  [[17.2,-98.3],[36.2,-95.6]],
+  [[37.7,-95.1],[53.97,-85.13]],
+];
+const back = [[-28.6,-40.5],[-27.2,-60],[-26.62,-62.06],[-18.29,-77.43],
+  [-16.95,-79.02],[-3.19,-89.88],[-1.38,-90.8],[15.57,-95.37],
+  [17.64,-95.49],[34.95,-93.01],[36.95,-92.29],[49.3,-76.8],
+  theatre.point(12,56),theatre.point(6,84),city.point(78.1,84.4),[-30.8,-39.7]];
+volume(back,16.07);
+for(const [i,[a,b]] of fronts.entries()) {
+  const w = facade(a,b), L=w.L, mid=L/2;
+  const [u,v]=back.slice(2*i,2*i+2);
+  volume([a,b,v,u],16.07);
+  volume([a,b,w.point(L,1.36),w.point(0,1.36)],17.83);
+  for (const [s,t] of [[1.63,mid-.94],[mid+.94,L-1.63]]) {
+    w.row(4,15.52,16.93,s-.48,t+.48,.96,.41);
+    if(i===0) w.recess(s,t,1.06,14.57,1.72);
+    else {
+      w.row(2,1.05,3.8,s-.5,t+.5,1.03,1.18);
+      if (i<3) w.recess(s,t,4.82,14.57,1.25);
+      else {
+        w.row(2,4.82,7.36,s-.5,t+.5,1.03,.86);
+        if(i===3) w.recess(s,t,8.39,14.57,1.13);
+        else for(const z of [8.39,12]) w.row(2,z,z+2.56,s-.5,t+.5,1.03,.86);
+      }
+    }
+  }
+}
+const flank=facade(fronts[5][1],[49.3,-76.8]);
+for (const h of [1.05,4.82,8.39,12]) flank.row(2,h,h+2.56,.86,flank.L-.86,1.16,.85);
+// De zaalwand volgt de gebogen contour binnen de facetten van de foyer.
+const T=theatre;
+const arc = (x,y,r,a,b,n) => Array.from({length:n+1},(_,i) => {
+  const angle=(a+(b-a)*i/n)*Math.PI/180;
+  return [x+r*Math.cos(angle),y+r*Math.sin(angle)];
+});
+const zaal = [[-6.2,75.3],[-19.2,72.1],[-25.9,66.4],[-31.2,59.4],[-35.4,49.3],
+  [-36.02,42.1],[-35.3,35.3],[-33.1,27.1],[-29.8,19.4],[-24.4,12.4],
+  [-17.2,6.9],[-8.7,3],[-7.5,3],[.6,20.5],[1,24]];
+T.polygon(zaal,23.13);
+for(let i=0;i<zaal.length-2;i++) {
+  const w = T.wall(...zaal[i],...zaal[i+1]);
+  w.cornice(23.48,.08,w.L-.08,.26);
+}
+// Paneelvelden van de zaal en de lange stadhuisdaken. Per strook één
+// afgeschuind vlak, de individuele zonnecellen zijn te klein op deze schaal.
+function panels(w,n,span,z) {
+  for(let i=0;i<n;i++) {
+    const d=i*span;
+    w.profile(0,w.L,[[d,z-.24],[d+span-.95,z-.24],[d+span-.95,z+.56],[d,z+.18]]);
+  }
+}
+panels(T.wall(-30.6,26.8,-7.3,26.8),10,3.43,23.13);
+panels(city.wall(2,17.3,15.8,17.3),4,3.8,23.82);
+panels(city.wall(2,76.8,16.9,76.8),11,3.65,23.82);
+panels(city.wall(2,107,16.9,107),5,3.64,23.82);
+panels(city.wall(52,18.3,92,18.3),4,3.7,23.82);
+panels(city.wall(104,18.3,124.4,18.3),4,3.7,23.82);
+
+// Het hoge toneelhuis, de halfronde achterbouw en de zes lagere
+// schouders omsluiten de toneelvloer. De toren zelf heeft blinde wanden.
+T.block(-.65,19.6,20.8,58.8,32.64);
+T.block(7.46,36.98,13.71,47.02,33.42,32);
+T.block(-1,57.8,40,75.95,20.46);
+T.block(-2,3,58.15,20.8,20.46);
+T.polygon([[-7.5,3],[.8,3],[1.3,75.95],[-6.2,75.3],[.3,20.5]],20.46);
+T.block(38.85,19,58.15,75.95,20.46);
+T.block(39.66,5.7,55.55,27.72,24.54,19);
+T.block(39.66,51.19,55.55,73.38,24.55,19);
+T.polygon([[20,27.58],...arc(21.3,39.16,11.67,-90,90,18),[20,50.83]],22.44);
+T.block(20,20.4,39.1,58.24,13.74);
+T.block(20,20.4,35,27.8,16.82);
+T.block(20,50.6,35,58.2,16.81);
+T.block(30.2,26.9,39.2,51.34,19.7);
+T.block(32.4,22.9,39.1,37.6,16.82);
+T.block(32.4,41,39.1,55.3,16.81);
+for(const w of [T.wall(-.65,58.8,-.65,19.6),T.wall(-.65,19.6,20.8,19.6),
+  T.wall(20.8,19.6,20.8,58.8),T.wall(20.8,58.8,-.65,58.8)]) w.cornice(32.64,0,w.L,.27);
+
+// Amstelzijde en de laadpoorten aan het Waterlooplein. De laatste
+// glasstrook ligt boven het platte dak van de lagere bakstenen gevel.
+T.block(-.2,0,60.95,3.6,13.54);
+T.block(58,0,60.95,83.5,13.54);
+T.block(4.5,75.6,60.95,83.5,13.54);
+T.block(60.5,0,65.4,90.88,9.76);
+T.block(57.28,82,61.1,90.2,9.76);
+T.polygon([[1,75.6],[7,75.6],[7,83.5],[5.5,83.5]],13.54);
+const street=T.wall(0,0,60.95,0);
+T.block(0,0,60.95,1.6,15.62,13);
+street.row(10,12.34,14.68,.64,60.32,1.18,.62);
+street.row(20,8.97,11.25,.64,54.32,1.02,.52);
+street.row(14,5.68,7.96,16.87,54.32,1.02,.48);
+for (const [x,y] of [[1.3,13.9],[16.4,21.5],[27.2,32.7],[36,41],[43,51.2],[52.6,63.8]]) {
+  street.recess(x,y,1.16,4.67,1.13);
+}
+street.cornice(15.62,.25,60.95);
+offices(T.wall(0,3,58.15,3),13,[16.68]);
+offices(T.wall(58.15,3,58.15,75.95),17,[14.26,17.47]);
+offices(T.wall(58.15,75.95,1.4,75.95),13,[14.26,17.47]);
+offices(T.wall(60.95,.3,60.95,83.5),19,[10.4]);
+offices(T.wall(60.95,83.5,7,83.5),13,[10.4]);
+offices(T.wall(65.4,14.4,65.4,67),13,[2,6.1]);
+
+// Noordfoyer met gebogen eindwand langs het open binnenhof.
+const rond = [[5.5,83.22],[57.5,83.22],[57.5,105.55],[27.4,105.55],
+  [21.15,104.63],[15.1,102.6],[10.3,97.3],[8.1,92],[7.7,87.4]];
+T.polygon(rond,10.27);
+for(let i=2;i<rond.length-1;i++) {
+  const w=T.wall(...rond[i],...rond[i+1]);
+  offices(w,Math.max(1,Math.round(w.L/4.3)),i>=5 ? [6.42] : [2.2,6.42]);
+  w.cornice(10.27,0,w.L,.24);
+}
+T.block(28,85.9,52.4,88.6,11.14,9.85);
+T.wall(52.4,88.6,28,88.6).cornice(11.25);
+
+const model = union(parts).subtract(union(cuts)).add(union(cover)).asOriginal().simplify(.0006)
+  .warp(v => { for(let j=0;j<3;j++) v[j]=Math.round(v[j]*10000)/10000; })
+  .asOriginal().simplify(.0009).translate([0,0,-ground]);
+// Alleen de twee hoven mogen open zijn. Ook ingesloten holtes afkeuren.
+if(model.status()!=="NoError" || model.decompose().length!==1 || model.genus()!==2) {
+  throw Error("Onverwachte onderdelen " + JSON.stringify(model.decompose().slice(0,8).map(p=>[p.volume(),p.boundingBox()])));
+}
+
+const panorama = id => "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_" +
+  id + "/equirectangular/panorama_4000.jpg";
+await writeLandmark({
+  slug:"stopera", base, nodes:[["building:stopera",model]],
+  catalog:{
+    name:"Stopera", origin:[121875,486775], xAxis:[1,0],
+    groundSamplePoints:[[-101,-12],[-82,-48],[108,-25]], groundOffsetMetres:0,
+    replacesBuildings:["NL.IMBAG.Pand.0363100012186092"],
+    description:"Stadhuis en muziektheater aan de Amstel. De twee stadhuisvleugels met terugliggende trappenhuizen omsluiten de raadzaal, lichtstraten en glazen galerij. Rond de operazaal staan zes verschillende foyergevels. De toneeltoren, de ronde achterbouw en de bouwdelen rond de binnenhoven volgen de afzonderlijke dakhoogtes.",
+    realWorld:{groundNapM:ground,stadhuisDakNapM:23.82,foyerDakNapM:16.07,foyerRandNapM:17.83,zaalDakNapM:23.13,toneeltorenNapM:32.64},
+    sources:[
+      ...["bag/ogc/v2","bgt/ogc/v1"].map(api=>"https://api.pdok.nl/kadaster/"+api+"/collections/pand/items?bbox=121765,486675,121985,486875&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json"),
+      "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+      "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+      "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012186092",
+      "https://docs.3dbag.nl/en/copyright/",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "Gemeente Amsterdam, panoramabeelden 2024 en 2025, open data CC0",
+      ...["03709","03730","04266","04276","04283","04287","04298","04299","04302",
+        "04310","04312","04317","04323","04328","04334","04343","04348","04350","04353","04356","03705","03729","04284","04308","01085","04304","04267"].map(panorama),
+      "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_00264/equirectangular/panorama_4000.jpg",
+      ...["00041","00138"].map(n=>"https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250130_0915_Track35_Sphere_"+n+"/equirectangular/panorama_4000.jpg")
+    ]
+  }
+});
