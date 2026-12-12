@@ -1,0 +1,55 @@
+{
+  "name": "IJburglaan 714",
+  "file": "ijburglaan-714-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128100.07,
+    485466.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 46.36,
+  "groundSamplePoints": [
+    [
+      -4.036,
+      -4.588
+    ],
+    [
+      -2.982,
+      -5.515
+    ],
+    [
+      -5.091,
+      -3.662
+    ],
+    [
+      -4.729,
+      -5.377
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012142906"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,61 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 3.37,
+    "highestPointM": 12.43
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000505/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012142906"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ijburglaan-714-amsterdam-1-1000.stl"
+  ]
+}

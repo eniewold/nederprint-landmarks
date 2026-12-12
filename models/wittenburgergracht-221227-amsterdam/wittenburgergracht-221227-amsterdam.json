@@ -1,0 +1,55 @@
+{
+  "name": "Wittenburgergracht 221–227",
+  "file": "wittenburgergracht-221227-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123176.64,
+    486964.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.042,
+  "groundSamplePoints": [
+    [
+      -3.975,
+      -6.715
+    ],
+    [
+      -3.261,
+      -7.128
+    ],
+    [
+      -4.69,
+      -6.303
+    ],
+    [
+      -4.5,
+      -7.625
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180565"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,3 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.052,
+    "highestPointM": 13.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01559/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180565"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wittenburgergracht-221227-amsterdam-1-1000.stl"
+  ]
+}

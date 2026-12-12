@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 277 · pand 174222",
+  "file": "prinsengracht-277-12174222-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120700.6,
+    487536.72
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.485,
+  "groundSamplePoints": [
+    [
+      -4.833,
+      0.254
+    ],
+    [
+      -4.695,
+      3.074
+    ],
+    [
+      -4.971,
+      -2.565
+    ],
+    [
+      -5.882,
+      0.306
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174222"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,29 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.495,
+    "highestPointM": 39.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_03170/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174222"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-277-12174222-amsterdam-1-1000.stl"
+  ]
+}

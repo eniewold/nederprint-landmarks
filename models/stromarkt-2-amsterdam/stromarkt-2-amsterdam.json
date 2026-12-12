@@ -1,0 +1,55 @@
+{
+  "name": "Stromarkt 2",
+  "file": "stromarkt-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121417.9,
+    487947.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.762,
+  "groundSamplePoints": [
+    [
+      -3.293,
+      2.177
+    ],
+    [
+      -4.765,
+      -0.123
+    ],
+    [
+      -1.82,
+      4.478
+    ],
+    [
+      -4.177,
+      2.743
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171106"
+  ],
+  "description": "Hoekpand met terugliggende lage uitbouw, gesloten penant aan de waterkant en een brede, uitkragende daklijst.",
+  "realWorld": {
+    "groundNapM": 0.772,
+    "highestPointM": 16.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01180/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171106"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "stromarkt-2-amsterdam-1-1000.stl"
+  ]
+}

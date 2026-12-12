@@ -1,0 +1,105 @@
+// Nassaukade 310 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012156556",
+  origin: [120112.94,486938.63],
+  groundHeight: 43.58,
+  groundSamplePoints: [[8.455,3.308],[7.855,4.748],[9.055,1.868],[9.424,3.712]],
+  groundNapM: 0.59,
+  parts: [
+  {
+    vertices: [
+      [-10.382,-1.2,-0.55],
+      [6.01,5.657,-0.55],
+      [8.411,-0.102,-0.55],
+      [-4.07,-5.302,-0.55],
+      [-5.599,-1.774,-0.55],
+      [-9.52,-3.462,-0.55],
+      [-6.394,-2.116,-0.55],
+      [-6.9,0.256,-0.55],
+      [5.022,5.244,-0.55],
+      [7.374,-0.535,-0.55],
+      [5.022,5.244,18.671],
+      [-6.9,0.256,15.884],
+      [-6.9,0.256,18.321],
+      [6.01,5.657,16.179],
+      [-10.382,-1.2,15.896],
+      [-6.394,-2.116,15.816],
+      [-6.394,-2.116,18.346],
+      [-5.599,-1.774,18.37],
+      [-4.07,-5.302,18.432],
+      [7.374,-0.535,18.769],
+      [-9.52,-3.462,15.825],
+      [8.411,-0.102,16.158],
+    ],
+    faces: [
+      [6,5,0],
+      [2,8,1],
+      [8,2,9],
+      [9,3,4],
+      [7,6,0],
+      [4,8,9],
+      [6,7,4],
+      [8,4,7],
+      [11,12,10],
+      [8,7,11],
+      [11,10,8],
+      [8,10,13],
+      [13,1,8],
+      [0,14,11],
+      [11,7,0],
+      [16,11,15],
+      [11,16,12],
+      [17,4,3],
+      [3,18,17],
+      [18,3,9],
+      [9,19,18],
+      [20,0,5],
+      [0,20,14],
+      [15,6,4],
+      [15,17,16],
+      [17,15,4],
+      [1,13,21],
+      [21,2,1],
+      [21,9,2],
+      [9,21,19],
+      [15,5,6],
+      [5,15,20],
+      [17,18,19],
+      [12,16,17],
+      [19,10,17],
+      [12,17,10],
+      [13,10,21],
+      [19,21,10],
+      [11,14,15],
+      [20,15,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[8.409,-0.091],[6.009,5.669]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.83,0.72],[4.91,7.18,0.58],[8.08,10.36,0.58],[11.26,13.53,0.58],[14.43,16.71,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 17.35,
+    sill: true,
+    ledge: 4.35,
+    top: {"center":3.12,"width":5.16,"peak":20.21,"eave":17.2,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nassaukade-310-amsterdam",
+  name: "Nassaukade 310",
+  description: "De gevel aan de waterzijde is circa 6,24 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-58-37_00412/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

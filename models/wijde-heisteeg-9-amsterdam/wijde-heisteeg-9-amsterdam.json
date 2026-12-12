@@ -1,0 +1,55 @@
+{
+  "name": "Wijde Heisteeg 9",
+  "file": "wijde-heisteeg-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120939.49,
+    486875.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.37,
+  "groundSamplePoints": [
+    [
+      -4.089,
+      -1.079
+    ],
+    [
+      -4.025,
+      0.475
+    ],
+    [
+      -4.154,
+      -2.632
+    ],
+    [
+      -5.138,
+      -1.035
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176658"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,8 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.38,
+    "highestPointM": 12.71
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00576/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176658"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wijde-heisteeg-9-amsterdam-1-1000.stl"
+  ]
+}

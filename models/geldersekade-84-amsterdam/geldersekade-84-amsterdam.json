@@ -1,0 +1,55 @@
+{
+  "name": "Geldersekade 84",
+  "file": "geldersekade-84-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121881.1,
+    487481.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.76,
+  "groundSamplePoints": [
+    [
+      4.245,
+      -1.643
+    ],
+    [
+      3.385,
+      -4.596
+    ],
+    [
+      5.105,
+      1.309
+    ],
+    [
+      5.253,
+      -1.937
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182294"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,3 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.77,
+    "highestPointM": 14.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track19_Sphere_00497/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182294"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "geldersekade-84-amsterdam-1-1000.stl"
+  ]
+}

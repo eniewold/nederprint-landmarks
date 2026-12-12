@@ -1,0 +1,105 @@
+// Stettineiland 93 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012249562",
+  origin: [120515.28,489783.77],
+  groundHeight: 42.592,
+  groundSamplePoints: [[-4.805,-0.106],[1.033,4.646]],
+  groundNapM: -0.398,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [1.586,-5.639,-0.55],
+      [-5.556,2.897,-0.55],
+      [-1.854,5.996,-0.55],
+      [5.553,-2.858,-0.55],
+      [1.61,-6.155,-0.55],
+      [1.345,-5.839,-0.55],
+      [3.68,-0.619,-0.55],
+      [0.228,-4.016,-0.55],
+      [0.678,2.969,-0.55],
+      [-3.006,-0.15,-0.55],
+      [-3.006,-0.15,14.977],
+      [0.228,-4.016,7.976],
+      [0.228,-4.016,10.43],
+      [3.68,-0.619,8.069],
+      [3.68,-0.619,10.749],
+      [-5.556,2.897,11.423],
+      [0.678,2.969,14.968],
+      [-1.854,5.996,11.438],
+      [1.586,-5.639,7.924],
+      [1.345,-5.839,7.919],
+      [1.61,-6.155,7.909],
+      [5.553,-2.858,7.998],
+    ],
+    faces: [
+      [0,6,3],
+      [0,4,5],
+      [1,8,9],
+      [8,1,2],
+      [4,0,3],
+      [6,9,8],
+      [7,6,0],
+      [9,6,7],
+      [11,9,7],
+      [11,12,10],
+      [9,11,10],
+      [12,11,13],
+      [13,14,12],
+      [15,1,9],
+      [9,10,15],
+      [2,17,8],
+      [16,8,17],
+      [1,15,2],
+      [17,2,15],
+      [5,19,0],
+      [18,0,19],
+      [18,7,0],
+      [7,18,11],
+      [20,5,4],
+      [5,20,19],
+      [20,4,3],
+      [3,21,20],
+      [8,16,13],
+      [13,6,8],
+      [14,13,16],
+      [6,13,21],
+      [21,3,6],
+      [17,15,16],
+      [10,16,15],
+      [10,12,14],
+      [14,16,10],
+      [19,20,18],
+      [13,11,18],
+      [21,18,20],
+      [21,13,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.854,5.993],[-5.555,2.894]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.78,0.72],[3.97,5.72,0.65],[6.73,8.47,0.65],[9.48,11.22,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.86,
+    sill: false,
+    ledge: 3.3,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "stettineiland-93-amsterdam",
+  name: "Stettineiland 93",
+  description: "De gevel aan de waterzijde is circa 4,83 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

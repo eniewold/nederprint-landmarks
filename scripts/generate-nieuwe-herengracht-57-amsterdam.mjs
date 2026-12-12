@@ -1,0 +1,110 @@
+// Nieuwe Herengracht 57 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181870",
+  origin: [122231.43,486686.52],
+  groundHeight: 43.76,
+  groundSamplePoints: [[4.804,-2.679],[5.559,-1.872],[4.05,-3.485],[5.571,-3.396]],
+  groundNapM: 0.77,
+  parts: [
+  {
+    vertices: [
+      [2.304,-3.307,-0.55],
+      [2.31,-3.356,-0.55],
+      [0.79,-3.597,-0.55],
+      [0.785,-3.546,-0.55],
+      [-4.829,-0.386,-0.55],
+      [-2.191,4.197,-0.55],
+      [5.329,-0.13,-0.55],
+      [4.476,0.361,-0.55],
+      [4.266,-1.245,-0.55],
+      [2.31,-3.356,14.915],
+      [2.304,-3.307,14.917],
+      [-4.829,-0.386,15.041],
+      [0.785,-3.546,14.909],
+      [-2.191,4.197,15.227],
+      [0.79,-3.597,14.906],
+      [4.266,-1.245,13.357],
+      [4.266,-1.245,15.001],
+      [4.476,0.361,15.066],
+      [4.476,0.361,13.366],
+      [5.329,-0.13,13.373],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,5],
+      [8,7,6],
+      [1,3,0],
+      [7,3,5],
+      [0,3,8],
+      [7,8,3],
+      [0,10,9],
+      [9,1,0],
+      [12,4,3],
+      [4,12,11],
+      [11,5,4],
+      [5,11,13],
+      [14,3,2],
+      [3,14,12],
+      [14,2,1],
+      [1,9,14],
+      [15,16,10],
+      [0,8,15],
+      [15,10,0],
+      [5,13,18],
+      [18,7,5],
+      [17,18,13],
+      [7,18,6],
+      [19,6,18],
+      [6,19,15],
+      [15,8,6],
+      [18,17,16],
+      [16,15,18],
+      [14,9,12],
+      [13,11,12],
+      [16,17,12],
+      [10,12,9],
+      [13,12,17],
+      [16,12,10],
+      [15,19,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.83,-0.4],[0.789,-3.61]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,4.11,0.72],[5.19,7.62,0.58],[8.52,10.94,0.58],[11.84,14.27,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 14.91,
+    sill: true,
+    ledge: 4.63,
+  },
+  {
+    line: [[2.309,-3.37],[5.327,-0.143]],
+    margin: 0.35,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.11,0.58],[5.19,7.61,0.58],[8.51,10.93,0.58],[11.83,14.25,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-herengracht-57-amsterdam",
+  name: "Nieuwe Herengracht 57",
+  description: "De gevel aan de waterzijde is circa 6,47 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02066/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

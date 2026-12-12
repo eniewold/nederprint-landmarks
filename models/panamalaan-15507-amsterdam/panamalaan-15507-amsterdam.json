@@ -1,0 +1,55 @@
+{
+  "name": "Panamalaan 15–507",
+  "file": "panamalaan-15507-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124090.05,
+    486772.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.85,
+  "groundSamplePoints": [
+    [
+      17.203,
+      -5.448
+    ],
+    [
+      16.878,
+      3.621
+    ],
+    [
+      17.528,
+      -14.516
+    ],
+    [
+      16.154,
+      -5.485
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012254926"
+  ],
+  "description": "De gevel aan de waterzijde is circa 32,13 m breed met een uitstekende daklijst. Het model heeft 11 vensterassen en 6 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.86,
+    "highestPointM": 27.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-17_13-06-25_00748/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012254926"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "panamalaan-15507-amsterdam-1-1000.stl"
+  ]
+}

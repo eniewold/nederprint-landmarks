@@ -1,0 +1,55 @@
+{
+  "name": "Admiralengracht 49",
+  "file": "admiralengracht-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118906.16,
+    486647.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.57,
+  "groundSamplePoints": [
+    [
+      7.021,
+      -0.1
+    ],
+    [
+      7.163,
+      -1.507
+    ],
+    [
+      6.878,
+      1.307
+    ],
+    [
+      6.742,
+      3.058
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012069170"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,1 m breed met halsgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.58,
+    "highestPointM": 17.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_26_10_36_44_00715/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012069170"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "admiralengracht-49-amsterdam-1-1000.stl"
+  ]
+}

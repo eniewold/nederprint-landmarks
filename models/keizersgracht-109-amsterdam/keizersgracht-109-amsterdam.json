@@ -1,0 +1,55 @@
+{
+  "name": "Keizersgracht 109",
+  "file": "keizersgracht-109-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121005.55,
+    487781.38
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.147,
+  "groundSamplePoints": [
+    [
+      -13.805,
+      7.628
+    ],
+    [
+      -14.42,
+      6.547
+    ],
+    [
+      -13.19,
+      8.708
+    ],
+    [
+      -14.717,
+      8.147
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177289"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,97 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.157,
+    "highestPointM": 23.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01709/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177289"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "keizersgracht-109-amsterdam-1-1000.stl"
+  ]
+}

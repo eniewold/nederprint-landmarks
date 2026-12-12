@@ -1,0 +1,69 @@
+{
+  "name": "Europarking · Marnixstraat 248–250",
+  "file": "marnixstraat-248250-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120194.683,
+    487018.401
+  ],
+  "xAxis": [
+    0.38575425,
+    -0.92260157
+  ],
+  "groundHeight": 43.459,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      9.609,
+      -17.721
+    ],
+    [
+      9.238,
+      -17.238
+    ],
+    [
+      9.207,
+      -16.975
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185422",
+    "NL.IMBAG.Pand.0363100012243632",
+    "NL.IMBAG.Pand.0363100012243633",
+    "NL.IMBAG.Pand.0363100012243634",
+    "NL.IMBAG.Pand.0363100012245310"
+  ],
+  "description": "Europarking aan de Singelgracht. De lokale X-as volgt de lange watergevel vanaf de noordwesthoek. Twee in tegengestelde richting lopende spiraalbanen rond open schachten sluiten aan op het parkeerdek. Onderaan liggen de ruimten van Waterkant.",
+  "realWorld": {
+    "groundNapM": 0.469,
+    "lengthM": 70.98,
+    "depthM": 38.62,
+    "deckHeightM": 21.87,
+    "liftTowerM": 28.22,
+    "outerRadiusM": 9.29,
+    "innerRadiusM": 3.85,
+    "pitchM": 2.69
+  },
+  "sources": [
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=120170,486950,120260,487038&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand/items?bbox=120170,486950,120260,487038&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "Gemeente Amsterdam, openbare panoramabeelden 2021–2025",
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001967/pano_0000_001049/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001967/pano_0000_001045/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001967/pano_0000_001042/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001967/pano_0000_001038/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2021/01/25/TMX7316010203-001979/pano_0001_000210/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2021/01/25/TMX7316010203-001979/pano_0001_000213/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00153/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00160/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2022/06/28/TMX7316010203-002637/pano_0000_000010/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2021/01/25/TMX7316010203-001979/pano_0001_000199/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "marnixstraat-248250-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Majanggracht 16",
+  "file": "majanggracht-16-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123846.02,
+    487925.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.374,
+  "groundSamplePoints": [
+    [
+      6.704,
+      -1.895
+    ],
+    [
+      7.019,
+      -0.818
+    ],
+    [
+      6.39,
+      -2.971
+    ],
+    [
+      7.712,
+      -2.189
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012119173"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,49 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.384,
+    "highestPointM": 15.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_08-26-12_02663/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012119173"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "majanggracht-16-amsterdam-1-1000.stl"
+  ]
+}

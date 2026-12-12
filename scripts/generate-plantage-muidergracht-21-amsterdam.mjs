@@ -1,0 +1,107 @@
+// Plantage Muidergracht 21 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181361",
+  origin: [122463.69,486582.35],
+  groundHeight: 43.376,
+  groundSamplePoints: [[-4.33,-7.563],[-5.296,-7.006],[-3.363,-8.119],[-4.853,-8.473]],
+  groundNapM: 0.386,
+  parts: [
+  {
+    vertices: [
+      [-1.722,-7.491,-0.55],
+      [-5.589,-5.265,-0.55],
+      [1.724,7.524,-0.55],
+      [5.597,5.31,-0.55],
+      [3.413,1.49,-0.55],
+      [-0.24,4.09,-0.55],
+      [0.634,-3.369,-0.55],
+      [-3.248,-1.171,-0.55],
+      [3.413,1.49,2.932],
+      [5.597,5.31,2.669],
+      [-3.248,-1.171,13.163],
+      [-5.589,-5.265,10.195],
+      [1.724,7.524,2.652],
+      [-0.24,4.09,2.888],
+      [-1.722,-7.491,10.2],
+      [3.413,1.49,9.604],
+      [-0.193,3.514,2.918],
+      [-0.193,3.514,9.663],
+      [0.634,-3.369,13.186],
+      [0.634,-3.369,13.188],
+      [-0.24,4.09,9.361],
+      [-3.248,-1.171,13.239],
+      [0.533,-3.312,13.187],
+    ],
+    faces: [
+      [7,4,6],
+      [7,0,1],
+      [3,5,2],
+      [5,3,4],
+      [0,7,6],
+      [4,7,5],
+      [3,9,4],
+      [8,4,9],
+      [11,7,1],
+      [7,11,10],
+      [2,12,3],
+      [9,3,12],
+      [12,2,5],
+      [5,13,12],
+      [11,1,0],
+      [0,14,11],
+      [16,17,15],
+      [15,8,16],
+      [8,15,6],
+      [6,4,8],
+      [18,6,15],
+      [18,19,14],
+      [0,6,14],
+      [18,14,6],
+      [13,20,16],
+      [17,16,20],
+      [13,5,7],
+      [10,21,20],
+      [20,13,7],
+      [7,10,20],
+      [21,10,22],
+      [18,22,19],
+      [9,12,13],
+      [16,8,13],
+      [9,13,8],
+      [17,20,21],
+      [18,15,22],
+      [21,22,17],
+      [17,22,15],
+      [11,14,22],
+      [22,10,11],
+      [19,22,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.59,-5.28],[-1.723,-7.505]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.8,0.72],[4.88,6.91,0.58],[7.81,9.84,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 10.48,
+    sill: true,
+    ledge: 4.32,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "plantage-muidergracht-21-amsterdam",
+  name: "Plantage Muidergracht 21",
+  description: "De gevel aan de waterzijde is circa 4,46 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track24_Sphere_00133/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

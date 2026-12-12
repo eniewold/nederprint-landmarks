@@ -1,0 +1,55 @@
+{
+  "name": "Sarphatikade 10",
+  "file": "sarphatikade-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122047.62,
+    485829.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.237,
+  "groundSamplePoints": [
+    [
+      11.285,
+      3.056
+    ],
+    [
+      10.674,
+      5.024
+    ],
+    [
+      11.896,
+      1.089
+    ],
+    [
+      12.287,
+      3.368
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171468"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,24 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.247,
+    "highestPointM": 20.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_03894/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171468"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sarphatikade-10-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Willem Parelstraat 170–288",
+  "file": "willem-parelstraat-170288-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123649.16,
+    487018.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.01,
+  "groundSamplePoints": [
+    [
+      -12.372,
+      -18.178
+    ],
+    [
+      18.243,
+      12.259
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253341"
+  ],
+  "description": "De gevel aan de waterzijde is circa 40,47 m breed. Het model heeft 14 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.02,
+    "highestPointM": 21.41
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/03/19/TMX7316010203-002049/pano_0000_000661/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253341"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willem-parelstraat-170288-amsterdam-1-1000.stl"
+  ]
+}

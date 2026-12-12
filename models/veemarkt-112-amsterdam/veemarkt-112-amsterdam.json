@@ -1,0 +1,55 @@
+{
+  "name": "Veemarkt 112",
+  "file": "veemarkt-112-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124466.05,
+    486723.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.273,
+  "groundSamplePoints": [
+    [
+      0.029,
+      -7.362
+    ],
+    [
+      1.913,
+      -7.354
+    ],
+    [
+      -1.856,
+      -7.371
+    ],
+    [
+      0.033,
+      -8.412
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012066664"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,54 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.283,
+    "highestPointM": 6.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001983/pano_0001_000233/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012066664"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "veemarkt-112-amsterdam-1-1000.stl"
+  ]
+}

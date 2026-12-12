@@ -1,0 +1,55 @@
+{
+  "name": "Kattenburgerkruisstraat 8–50",
+  "file": "kattenburgerkruisstraat-850-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123167.68,
+    487241.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.192,
+  "groundSamplePoints": [
+    [
+      13.971,
+      -13.873
+    ],
+    [
+      15.921,
+      -11.896
+    ],
+    [
+      12.02,
+      -15.851
+    ],
+    [
+      14.718,
+      -14.611
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170382"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,11 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.202,
+    "highestPointM": 13.97
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/06/23/TMX7316010203-002624/pano_0003_000057/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170382"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kattenburgerkruisstraat-850-amsterdam-1-1000.stl"
+  ]
+}

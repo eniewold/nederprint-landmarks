@@ -1,0 +1,55 @@
+{
+  "name": "Korte Marnixstraat 18",
+  "file": "korte-marnixstraat-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120645.22,
+    488597.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.571,
+  "groundSamplePoints": [
+    [
+      -1.963,
+      -3.404
+    ],
+    [
+      0.332,
+      -4.347
+    ],
+    [
+      -4.259,
+      -2.461
+    ],
+    [
+      -2.362,
+      -4.375
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168728"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,93 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.581,
+    "highestPointM": 17.84
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_02030/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168728"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-marnixstraat-18-amsterdam-1-1000.stl"
+  ]
+}

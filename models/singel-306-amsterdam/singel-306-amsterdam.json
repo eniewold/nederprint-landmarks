@@ -1,0 +1,55 @@
+{
+  "name": "Singel 306",
+  "file": "singel-306-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120990.9,
+    487179.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.732,
+  "groundSamplePoints": [
+    [
+      11.498,
+      -1.366
+    ],
+    [
+      11.678,
+      -0.017
+    ],
+    [
+      11.317,
+      -2.714
+    ],
+    [
+      12.538,
+      -1.505
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177182"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,44 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.742,
+    "highestPointM": 18.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01475/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177182"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "singel-306-amsterdam-1-1000.stl"
+  ]
+}

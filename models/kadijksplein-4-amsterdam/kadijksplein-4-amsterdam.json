@@ -1,0 +1,55 @@
+{
+  "name": "Kadijksplein 4",
+  "file": "kadijksplein-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122635.51,
+    487009.06
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.209,
+  "groundSamplePoints": [
+    [
+      -6.429,
+      7.522
+    ],
+    [
+      -5.749,
+      7.762
+    ],
+    [
+      -7.109,
+      7.282
+    ],
+    [
+      -6.779,
+      8.512
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181490"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,88 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.219,
+    "highestPointM": 6.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01636/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181490"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kadijksplein-4-amsterdam-1-1000.stl"
+  ]
+}

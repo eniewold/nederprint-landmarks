@@ -1,0 +1,105 @@
+// Brouwersgracht 50 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175130",
+  origin: [121316.06,488057.49],
+  groundHeight: 44.148,
+  groundSamplePoints: [[-2.394,-6.17],[-3.354,-5.801],[-1.435,-6.54],[-2.772,-7.15]],
+  groundNapM: 1.158,
+  parts: [
+  {
+    vertices: [
+      [0.011,-5.656,-0.55],
+      [-3.826,-4.176,-0.55],
+      [0.148,5.944,-0.55],
+      [3.743,3.841,-0.55],
+      [3.262,2.617,-0.55],
+      [-0.449,4.426,-0.55],
+      [-1.831,-4.946,-0.55],
+      [3.743,3.841,0.823],
+      [0.148,5.944,0.866],
+      [1.498,3.477,13.959],
+      [1.498,3.477,0.812],
+      [-0.449,4.426,0.831],
+      [-0.449,4.426,10.557],
+      [1.564,3.645,13.96],
+      [1.564,3.645,0.816],
+      [-3.826,-4.176,10.531],
+      [2.0,3.232,13.009],
+      [2.0,3.232,0.808],
+      [-1.831,-4.946,13.901],
+      [0.011,-5.656,10.532],
+      [3.262,2.617,0.795],
+      [3.262,2.617,10.618],
+    ],
+    faces: [
+      [4,0,6],
+      [6,1,5],
+      [5,2,3],
+      [5,4,6],
+      [4,5,3],
+      [2,8,7],
+      [7,3,2],
+      [11,12,10],
+      [9,10,12],
+      [9,14,10],
+      [14,9,13],
+      [11,5,1],
+      [11,15,12],
+      [15,11,1],
+      [14,13,16],
+      [16,17,14],
+      [15,1,6],
+      [6,18,15],
+      [19,6,0],
+      [6,19,18],
+      [11,2,5],
+      [2,11,8],
+      [3,7,20],
+      [20,4,3],
+      [20,21,19],
+      [0,4,20],
+      [20,19,0],
+      [17,16,21],
+      [21,20,17],
+      [15,9,12],
+      [9,15,18],
+      [11,10,14],
+      [7,8,14],
+      [17,20,7],
+      [11,14,8],
+      [14,17,7],
+      [18,19,21],
+      [13,9,16],
+      [18,21,16],
+      [18,16,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.828,-4.171],[0.01,-5.65]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.75,3.25,0.72],[4.38,6.0,0.58],[6.9,8.52,0.58],[9.42,11.03,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.39,
+    sill: true,
+    ledge: 3.54,
+    top: {"center":2.06,"width":3.03,"peak":16.16,"eave":11.24,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "brouwersgracht-50-amsterdam",
+  name: "Brouwersgracht 50",
+  description: "De gevel aan de waterzijde is circa 4,11 m breed met halsgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01258/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

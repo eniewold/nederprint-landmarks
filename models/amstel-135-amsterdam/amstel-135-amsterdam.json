@@ -1,0 +1,55 @@
+{
+  "name": "Amstel 135",
+  "file": "amstel-135-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122111.24,
+    486121.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.049,
+  "groundSamplePoints": [
+    [
+      -23.485,
+      -4.426
+    ],
+    [
+      -24.271,
+      -1.724
+    ],
+    [
+      -22.698,
+      -7.127
+    ],
+    [
+      -24.493,
+      -4.719
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182171"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,25 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.059,
+    "highestPointM": 16.09
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00286/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182171"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstel-135-amsterdam-1-1000.stl"
+  ]
+}

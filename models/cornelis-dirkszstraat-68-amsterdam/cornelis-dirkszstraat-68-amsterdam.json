@@ -1,0 +1,55 @@
+{
+  "name": "Cornelis Dirkszstraat 6–8",
+  "file": "cornelis-dirkszstraat-68-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118916.33,
+    487224.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.686,
+  "groundSamplePoints": [
+    [
+      -19.208,
+      4.783
+    ],
+    [
+      -19.137,
+      4.392
+    ],
+    [
+      -19.28,
+      5.174
+    ],
+    [
+      -18.703,
+      5.44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012091522"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,14 m breed. Het model heeft 1 vensteras en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.696,
+    "highestPointM": 15.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_26_09_12_44_00034/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012091522"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "cornelis-dirkszstraat-68-amsterdam-1-1000.stl"
+  ]
+}

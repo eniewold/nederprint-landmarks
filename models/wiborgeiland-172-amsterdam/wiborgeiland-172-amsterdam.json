@@ -1,0 +1,47 @@
+{
+  "name": "Wiborgeiland 1–72",
+  "file": "wiborgeiland-172-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120280.24,
+    489644.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.464,
+  "groundSamplePoints": [
+    [
+      4.359,
+      29.664
+    ],
+    [
+      5.165,
+      30.338
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012247551"
+  ],
+  "description": "De gevel aan de waterzijde is circa 47,14 m breed met een uitstekende daklijst. Het model heeft 16 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.474,
+    "highestPointM": 18.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2016/06/09/TMX7315120208-000074/pano_0000_001156/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012247551"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wiborgeiland-172-amsterdam-1-1000.stl"
+  ]
+}

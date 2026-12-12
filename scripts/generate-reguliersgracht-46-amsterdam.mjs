@@ -1,0 +1,107 @@
+// Reguliersgracht 46 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179864",
+  origin: [121517.67,486233.23],
+  groundHeight: 43.727,
+  groundSamplePoints: [[8.256,0.349],[8.205,1.932],[8.307,-1.234],[9.305,0.382]],
+  groundNapM: 0.737,
+  parts: [
+  {
+    vertices: [
+      [-6.168,3.026,-0.55],
+      [6.804,3.483,-0.55],
+      [7.007,-2.848,-0.55],
+      [-7.615,-3.37,-0.55],
+      [-3.993,3.102,-0.55],
+      [-4.678,-3.265,-0.55],
+      [6.124,-2.879,-0.55],
+      [4.437,3.4,-0.55],
+      [6.124,-2.879,13.486],
+      [6.124,-2.879,12.029],
+      [7.007,-2.848,12.375],
+      [6.272,-2.471,13.285],
+      [-7.615,-3.37,2.953],
+      [-4.678,-3.265,2.963],
+      [-4.53,-1.888,15.453],
+      [-4.53,-1.888,2.961],
+      [-4.678,-3.265,11.201],
+      [6.804,3.483,12.418],
+      [-6.168,3.026,2.948],
+      [-3.993,3.102,2.955],
+      [-3.993,3.102,15.389],
+      [4.437,3.4,15.393],
+      [4.522,-1.787,15.46],
+    ],
+    faces: [
+      [5,3,0],
+      [6,7,1],
+      [1,2,6],
+      [4,5,0],
+      [5,7,6],
+      [7,5,4],
+      [9,6,2],
+      [9,10,8],
+      [10,9,2],
+      [9,8,11],
+      [12,3,5],
+      [5,13,12],
+      [16,15,13],
+      [15,16,14],
+      [1,17,10],
+      [10,2,1],
+      [18,0,3],
+      [3,12,18],
+      [13,5,6],
+      [13,9,16],
+      [9,13,6],
+      [0,18,4],
+      [19,4,18],
+      [20,19,15],
+      [15,14,20],
+      [7,21,17],
+      [17,1,7],
+      [19,20,21],
+      [7,4,19],
+      [19,21,7],
+      [12,13,15],
+      [19,18,15],
+      [12,15,18],
+      [10,17,11],
+      [11,8,10],
+      [21,22,17],
+      [11,17,22],
+      [16,22,14],
+      [22,16,9],
+      [22,9,11],
+      [20,14,22],
+      [22,21,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.008,-2.86],[6.805,3.471]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.53,0.72],[4.61,6.6,0.58],[7.5,9.48,0.58],[10.38,12.37,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 13.01,
+    sill: true,
+    ledge: 4.05,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "reguliersgracht-46-amsterdam",
+  name: "Reguliersgracht 46",
+  description: "De gevel aan de waterzijde is circa 6,33 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01194/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

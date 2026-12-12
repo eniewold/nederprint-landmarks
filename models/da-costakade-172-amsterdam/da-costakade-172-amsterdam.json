@@ -1,0 +1,55 @@
+{
+  "name": "Da Costakade 172",
+  "file": "da-costakade-172-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119990.27,
+    486738.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.614,
+  "groundSamplePoints": [
+    [
+      5.143,
+      2.324
+    ],
+    [
+      5.613,
+      1.074
+    ],
+    [
+      4.673,
+      3.575
+    ],
+    [
+      6.126,
+      2.694
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012160810"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,34 m breed met trapgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.624,
+    "highestPointM": 18.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_08-46-40_01618/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012160810"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "da-costakade-172-amsterdam-1-1000.stl"
+  ]
+}

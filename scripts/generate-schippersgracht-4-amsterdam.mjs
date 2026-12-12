@@ -1,0 +1,105 @@
+// Schippersgracht 4 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181575",
+  origin: [122626.02,487108.25],
+  groundHeight: 45.563,
+  groundSamplePoints: [[5.656,-5.663],[4.719,-6.556],[6.594,-4.77],[6.38,-6.423]],
+  groundNapM: 2.573,
+  parts: [
+  {
+    vertices: [
+      [-4.844,0.667,-0.55],
+      [-3.108,2.33,-0.55],
+      [-6.378,5.358,-0.55],
+      [-4.499,7.387,-0.55],
+      [6.601,-2.889,-0.55],
+      [2.851,-6.461,-0.55],
+      [-1.265,4.393,-0.55],
+      [4.716,-4.685,-0.55],
+      [-3.212,2.427,-0.55],
+      [-3.108,2.33,16.039],
+      [-4.844,0.667,14.865],
+      [2.851,-6.461,14.723],
+      [-6.378,5.358,12.714],
+      [-3.212,2.427,12.652],
+      [4.716,-4.685,15.98],
+      [6.601,-2.889,14.897],
+      [-1.265,4.393,12.92],
+      [-1.265,4.393,15.111],
+      [-3.04,2.601,16.161],
+      [-3.04,2.601,12.675],
+      [-3.212,2.427,16.041],
+      [-4.499,7.387,12.983],
+    ],
+    faces: [
+      [6,4,7],
+      [1,5,0],
+      [8,2,3],
+      [1,6,7],
+      [5,1,7],
+      [6,8,3],
+      [8,6,1],
+      [0,10,1],
+      [9,1,10],
+      [11,0,5],
+      [0,11,10],
+      [13,2,8],
+      [2,13,12],
+      [11,5,7],
+      [7,14,11],
+      [16,17,15],
+      [4,6,16],
+      [16,15,4],
+      [15,7,4],
+      [7,15,14],
+      [20,19,13],
+      [19,20,18],
+      [12,3,2],
+      [3,12,21],
+      [13,8,1],
+      [13,9,20],
+      [9,13,1],
+      [3,21,16],
+      [16,6,3],
+      [17,16,19],
+      [19,18,17],
+      [12,13,19],
+      [16,21,19],
+      [12,19,21],
+      [10,11,9],
+      [18,20,9],
+      [14,9,11],
+      [14,18,9],
+      [15,17,14],
+      [18,14,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.85,-6.471],[6.6,-2.9]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,4.44,0.72],[4.96,7.42,0.58],[8.32,10.79,0.58],[11.69,14.15,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 15.07,
+    sill: true,
+    ledge: 4.68,
+    top: {"center":2.59,"width":4.1,"peak":18.89,"eave":14.92,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "schippersgracht-4-amsterdam",
+  name: "Schippersgracht 4",
+  description: "De gevel aan de waterzijde is circa 5,18 m breed met halsgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01560/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

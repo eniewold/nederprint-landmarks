@@ -1,0 +1,105 @@
+// Prinsengracht 461 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169419",
+  origin: [120670.93,487048.92],
+  groundHeight: 43.975,
+  groundSamplePoints: [[-6.905,0.526],[-6.819,1.84],[-6.992,-0.789],[-7.953,0.595]],
+  groundNapM: 0.985,
+  parts: [
+  {
+    vertices: [
+      [-5.736,-2.054,-0.55],
+      [-5.383,3.081,-0.55],
+      [5.177,2.405,-0.55],
+      [4.316,-3.105,-0.55],
+      [-5.73,-2.176,-0.55],
+      [5.065,1.689,-0.55],
+      [4.719,-0.527,-0.55],
+      [-5.572,0.343,-0.55],
+      [-4.072,2.998,-0.55],
+      [-5.736,-2.054,8.423],
+      [-5.73,-2.176,8.229],
+      [4.316,-3.105,7.997],
+      [-5.383,3.081,7.882],
+      [-5.572,0.343,12.256],
+      [5.065,1.689,12.963],
+      [5.065,1.689,8.58],
+      [5.177,2.405,12.949],
+      [4.719,-0.527,12.147],
+      [-4.072,2.998,7.825],
+      [-4.072,2.998,12.908],
+      [-4.401,2.595,12.915],
+      [-4.401,2.595,8.513],
+    ],
+    faces: [
+      [7,3,0],
+      [3,4,0],
+      [8,7,1],
+      [5,8,2],
+      [3,7,6],
+      [6,8,5],
+      [8,6,7],
+      [10,0,4],
+      [0,10,9],
+      [11,4,3],
+      [4,11,10],
+      [12,1,7],
+      [7,13,12],
+      [2,16,15],
+      [15,5,2],
+      [14,15,16],
+      [9,7,0],
+      [7,9,13],
+      [6,17,11],
+      [11,3,6],
+      [18,19,16],
+      [2,8,18],
+      [18,16,2],
+      [1,12,18],
+      [18,8,1],
+      [5,15,6],
+      [17,6,15],
+      [20,21,15],
+      [15,14,20],
+      [19,18,21],
+      [21,20,19],
+      [11,13,9],
+      [9,10,11],
+      [13,11,17],
+      [14,16,19],
+      [19,20,14],
+      [17,15,21],
+      [21,18,12],
+      [13,17,21],
+      [21,12,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.385,3.066],[-5.731,-2.192]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.17,0.72],[4.25,5.86,0.58],[6.76,8.36,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 9.0,
+    sill: true,
+    ledge: 3.69,
+    top: {"center":2.63,"width":4.19,"peak":12.08,"eave":8.85,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-461-amsterdam",
+  name: "Prinsengracht 461",
+  description: "De gevel aan de waterzijde is circa 5,27 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02293/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

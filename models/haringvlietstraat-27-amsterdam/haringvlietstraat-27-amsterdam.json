@@ -1,0 +1,55 @@
+{
+  "name": "Haringvlietstraat 27",
+  "file": "haringvlietstraat-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120906.92,
+    484345.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.647,
+  "groundSamplePoints": [
+    [
+      -9.173,
+      -0.622
+    ],
+    [
+      -9.1,
+      0.185
+    ],
+    [
+      -9.247,
+      -1.428
+    ],
+    [
+      -8.127,
+      -0.717
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012110991"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,16 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.657,
+    "highestPointM": 10.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_09-44-59_00145/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012110991"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haringvlietstraat-27-amsterdam-1-1000.stl"
+  ]
+}

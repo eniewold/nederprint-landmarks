@@ -1,0 +1,55 @@
+{
+  "name": "Lauriergracht 2",
+  "file": "lauriergracht-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120620.67,
+    487247.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.222,
+  "groundSamplePoints": [
+    [
+      3.515,
+      -7.894
+    ],
+    [
+      4.574,
+      -7.44
+    ],
+    [
+      2.457,
+      -8.347
+    ],
+    [
+      3.929,
+      -8.859
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169607"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,61 m breed met tuitgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.232,
+    "highestPointM": 12.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01667/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169607"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lauriergracht-2-amsterdam-1-1000.stl"
+  ]
+}

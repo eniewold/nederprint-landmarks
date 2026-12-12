@@ -1,0 +1,55 @@
+{
+  "name": "Prinseneiland 12 · pand 238905",
+  "file": "prinseneiland-12-12238905-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121012.61,
+    488861.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.115,
+  "groundSamplePoints": [
+    [
+      -0.296,
+      5.156
+    ],
+    [
+      2.296,
+      5.312
+    ],
+    [
+      -2.887,
+      5
+    ],
+    [
+      -0.359,
+      6.204
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012238905"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,39 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.125,
+    "highestPointM": 7.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/21/TMX7316010203-001973/pano_0000_000180/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012238905"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinseneiland-12-12238905-amsterdam-1-1000.stl"
+  ]
+}

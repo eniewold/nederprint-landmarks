@@ -1,0 +1,105 @@
+// Nieuwe Prinsengracht 14 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012183089",
+  origin: [122175.91,486233.21],
+  groundHeight: 44.33,
+  groundSamplePoints: [[-2.0,6.962],[0.056,7.566],[-4.057,6.357],[-2.296,7.969]],
+  groundNapM: 1.34,
+  parts: [
+  {
+    vertices: [
+      [-5.735,4.46,-0.55],
+      [2.491,6.879,-0.55],
+      [5.781,-4.406,-0.55],
+      [-2.562,-6.865,-0.55],
+      [-5.215,2.604,-0.55],
+      [-1.85,5.602,-0.55],
+      [-1.503,5.704,-0.55],
+      [2.886,5.524,-0.55],
+      [2.886,5.524,14.403],
+      [2.491,6.879,13.724],
+      [2.886,5.524,16.388],
+      [-0.475,4.711,14.31],
+      [-0.475,4.711,16.397],
+      [5.781,-4.406,16.254],
+      [-1.503,5.704,13.709],
+      [-2.562,-6.865,16.271],
+      [-5.735,4.46,13.693],
+      [-5.215,2.604,14.621],
+      [-1.85,5.602,13.708],
+      [-1.85,5.602,16.415],
+      [-5.215,2.604,16.398],
+      [-1.503,5.704,16.415],
+    ],
+    faces: [
+      [5,4,0],
+      [4,5,6],
+      [6,1,7],
+      [4,2,3],
+      [7,4,6],
+      [4,7,2],
+      [1,9,7],
+      [8,7,9],
+      [11,12,8],
+      [10,8,12],
+      [8,10,13],
+      [2,7,8],
+      [8,13,2],
+      [6,14,1],
+      [9,1,14],
+      [13,3,2],
+      [3,13,15],
+      [16,0,4],
+      [4,17,16],
+      [0,16,5],
+      [18,5,16],
+      [17,20,19],
+      [19,18,17],
+      [14,21,11],
+      [12,11,21],
+      [18,19,14],
+      [6,5,18],
+      [21,14,19],
+      [14,6,18],
+      [17,4,3],
+      [17,15,20],
+      [15,17,3],
+      [18,16,17],
+      [8,9,11],
+      [14,11,9],
+      [21,19,12],
+      [13,10,12],
+      [20,15,12],
+      [20,12,19],
+      [13,12,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.494,6.876],[-5.733,4.457]],
+    margin: 0.24,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,3.82,0.72],[4.9,7.09,0.58],[7.99,10.18,0.58],[11.08,13.28,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 13.92,
+    sill: true,
+    ledge: 4.34,
+    top: {"center":4.29,"width":7.5,"peak":17.06,"eave":13.77,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-prinsengracht-14-amsterdam",
+  name: "Nieuwe Prinsengracht 14",
+  description: "De gevel aan de waterzijde is circa 8,58 m breed met tuitgevel. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00428/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

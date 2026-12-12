@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Dijksgracht (170410)",
+  "file": "pand-bij-dijksgracht-170410-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123054.71,
+    487554.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.664,
+  "groundSamplePoints": [
+    [
+      1.724,
+      6.624
+    ],
+    [
+      0.64,
+      6.902
+    ],
+    [
+      2.808,
+      6.346
+    ],
+    [
+      1.985,
+      7.641
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170410"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,48 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.674,
+    "highestPointM": 2.65
+  },
+  "sources": [
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170410"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-dijksgracht-170410-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Singel 159 · pand 175932 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175932",
+  origin: [121139.5,487531.91],
+  groundHeight: 44.661,
+  groundSamplePoints: [[-5.036,3.291],[-5.978,2.088],[-4.093,4.495],[-5.863,3.939]],
+  groundNapM: 1.671,
+  parts: [
+  {
+    vertices: [
+      [-5.857,0.038,-0.55],
+      [-5.799,0.216,-0.55],
+      [-2.209,4.785,-0.55],
+      [-2.087,4.853,-0.55],
+      [5.729,0.071,-0.55],
+      [2.37,-4.994,-0.55],
+      [3.314,-3.57,-0.55],
+      [-4.023,2.477,-0.55],
+      [-0.816,4.075,-0.55],
+      [5.086,-0.899,-0.55],
+      [2.37,-4.994,15.158],
+      [3.314,-3.57,18.072],
+      [-5.857,0.038,12.867],
+      [-4.023,2.477,18.089],
+      [-5.799,0.216,13.165],
+      [-2.209,4.785,13.051],
+      [-2.087,4.853,12.828],
+      [-0.816,4.075,12.468],
+      [5.729,0.071,14.511],
+      [-0.816,4.075,13.148],
+      [5.086,-0.899,13.191],
+      [5.086,-0.899,12.6],
+    ],
+    faces: [
+      [6,5,0],
+      [0,1,7],
+      [8,2,3],
+      [8,4,9],
+      [7,6,0],
+      [2,8,7],
+      [6,8,9],
+      [7,8,6],
+      [6,11,10],
+      [10,5,6],
+      [12,0,5],
+      [5,10,12],
+      [14,7,1],
+      [7,14,13],
+      [15,2,7],
+      [7,13,15],
+      [2,15,16],
+      [16,3,2],
+      [12,1,0],
+      [1,12,14],
+      [3,16,17],
+      [17,8,3],
+      [17,19,18],
+      [4,8,17],
+      [17,18,4],
+      [4,18,21],
+      [21,9,4],
+      [20,21,18],
+      [19,17,21],
+      [21,20,19],
+      [9,21,6],
+      [11,6,21],
+      [14,12,10],
+      [10,11,13],
+      [13,14,10],
+      [20,18,19],
+      [15,13,11],
+      [17,16,15],
+      [11,21,17],
+      [17,15,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.088,4.866],[-5.858,0.052]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,3.2,0.72],[4.28,5.89,0.58],[6.79,8.39,0.58],[9.29,10.89,0.58],[11.79,13.39,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.75,
+    sill: true,
+    ledge: 3.44,
+    top: {"center":3.06,"width":5.03,"peak":18.03,"eave":13.6,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "singel-159-12175932-amsterdam",
+  name: "Singel 159 · pand 175932",
+  description: "De gevel aan de waterzijde is circa 6,11 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00355/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

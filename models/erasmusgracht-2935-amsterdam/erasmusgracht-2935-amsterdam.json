@@ -1,0 +1,55 @@
+{
+  "name": "Erasmusgracht 29–35",
+  "file": "erasmusgracht-2935-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118149.42,
+    487583.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.492,
+  "groundSamplePoints": [
+    [
+      1.158,
+      7.847
+    ],
+    [
+      -4.497,
+      6.69
+    ],
+    [
+      6.813,
+      9.004
+    ],
+    [
+      0.947,
+      8.876
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012115747"
+  ],
+  "description": "De gevel aan de waterzijde is circa 23,09 m breed met een uitstekende daklijst. Het model heeft 10 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.502,
+    "highestPointM": 17.87
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_25_08_03_55_00111/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012115747"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "erasmusgracht-2935-amsterdam-1-1000.stl"
+  ]
+}

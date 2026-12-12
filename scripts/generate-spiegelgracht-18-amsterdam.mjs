@@ -1,0 +1,105 @@
+// Spiegelgracht 18 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177135",
+  origin: [120938.8,486168.6],
+  groundHeight: 43.669,
+  groundSamplePoints: [[4.437,-2.952],[4.037,-3.659],[4.838,-2.245],[3.524,-2.435]],
+  groundNapM: 0.679,
+  parts: [
+  {
+    vertices: [
+      [3.15,-0.36,-0.55],
+      [1.548,-3.188,-0.55],
+      [-3.468,0.79,-0.55],
+      [-1.179,2.913,-0.55],
+      [-0.004,2.025,-0.55],
+      [1.947,-2.485,-0.55],
+      [-2.265,-0.164,-0.55],
+      [-1.179,2.913,11.228],
+      [-3.468,0.79,11.347],
+      [-2.265,-0.164,9.694],
+      [1.548,-3.188,10.199],
+      [1.947,-2.485,12.177],
+      [1.947,-2.485,14.469],
+      [0.126,-0.369,13.202],
+      [3.15,-0.36,10.523],
+      [-2.265,-0.164,11.549],
+      [-1.32,0.751,12.958],
+      [-1.32,0.751,11.494],
+      [-1.737,0.347,11.518],
+      [-0.004,2.025,10.068],
+      [-0.004,2.025,11.419],
+      [-0.636,1.413,11.455],
+    ],
+    faces: [
+      [4,0,5],
+      [5,1,6],
+      [6,2,3],
+      [6,4,5],
+      [4,6,3],
+      [2,8,7],
+      [7,3,2],
+      [9,6,1],
+      [1,10,9],
+      [11,12,13],
+      [0,14,5],
+      [11,5,14],
+      [12,11,14],
+      [9,2,6],
+      [9,15,8],
+      [2,9,8],
+      [5,11,10],
+      [10,1,5],
+      [17,18,16],
+      [15,9,18],
+      [19,20,21],
+      [16,21,17],
+      [4,19,0],
+      [14,0,19],
+      [3,7,19],
+      [19,4,3],
+      [20,19,7],
+      [13,16,18],
+      [18,9,10],
+      [10,11,13],
+      [13,18,10],
+      [13,12,14],
+      [21,16,13],
+      [14,19,21],
+      [21,13,14],
+      [17,21,7],
+      [15,18,8],
+      [7,8,17],
+      [20,7,21],
+      [18,17,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.548,-3.183],[3.151,-0.355]],
+    margin: 0.24,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.15,0.72],[5.23,7.53,0.58],[8.43,10.73,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 11.37,
+    sill: true,
+    ledge: 4.67,
+    top: {"center":1.63,"width":2.17,"peak":13.94,"eave":11.22,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "spiegelgracht-18-amsterdam",
+  name: "Spiegelgracht 18",
+  description: "De gevel aan de waterzijde is circa 3,25 m breed met tuitgevel. Het model heeft 1 vensteras en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00410/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

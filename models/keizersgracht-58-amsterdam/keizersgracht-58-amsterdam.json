@@ -1,0 +1,55 @@
+{
+  "name": "Keizersgracht 58",
+  "file": "keizersgracht-58-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121012.68,
+    487947.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.825,
+  "groundSamplePoints": [
+    [
+      12.298,
+      -7.082
+    ],
+    [
+      11.577,
+      -8.308
+    ],
+    [
+      13.019,
+      -5.856
+    ],
+    [
+      13.203,
+      -7.615
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167725"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,69 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.835,
+    "highestPointM": 15.13
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241121_1354_Track03_Sphere_00693/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167725"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "keizersgracht-58-amsterdam-1-1000.stl"
+  ]
+}

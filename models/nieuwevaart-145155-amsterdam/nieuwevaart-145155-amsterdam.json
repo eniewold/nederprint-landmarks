@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwevaart 145–155",
+  "file": "nieuwevaart-145155-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122959.8,
+    486963.39
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.319,
+  "groundSamplePoints": [
+    [
+      3.326,
+      6.094
+    ],
+    [
+      0.167,
+      7.971
+    ],
+    [
+      6.484,
+      4.217
+    ],
+    [
+      3.862,
+      6.997
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180984"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,7 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.329,
+    "highestPointM": 15.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001983/pano_0001_000043/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180984"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwevaart-145155-amsterdam-1-1000.stl"
+  ]
+}

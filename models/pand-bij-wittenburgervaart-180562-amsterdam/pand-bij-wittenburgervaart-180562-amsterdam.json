@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Wittenburgervaart (180562)",
+  "file": "pand-bij-wittenburgervaart-180562-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123219.94,
+    486966.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.997,
+  "groundSamplePoints": [
+    [
+      2.777,
+      -1.843
+    ],
+    [
+      2.498,
+      -2.264
+    ],
+    [
+      3.056,
+      -1.422
+    ],
+    [
+      3.653,
+      -2.423
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180562"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,02 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.007,
+    "highestPointM": 2.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01547/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180562"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-wittenburgervaart-180562-amsterdam-1-1000.stl"
+  ]
+}

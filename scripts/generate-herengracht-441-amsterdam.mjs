@@ -1,0 +1,105 @@
+// Herengracht 441 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176248",
+  origin: [121056.12,486661.26],
+  groundHeight: 44.253,
+  groundSamplePoints: [[-4.389,-3.675],[-5.532,-2.554],[-3.246,-4.796],[-5.125,-4.425]],
+  groundNapM: 1.263,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-5.476,-0.896,-0.55],
+      [-4.714,-0.454,-0.55],
+      [-5.098,-0.08,-0.55],
+      [3.136,4.497,-0.55],
+      [5.57,2.223,-0.55],
+      [-1.158,-4.97,-0.55],
+      [1.641,3.666,-0.55],
+      [-0.64,-4.416,-0.55],
+      [-0.64,-4.416,21.091],
+      [-0.64,-4.416,19.636],
+      [5.57,2.223,21.076],
+      [3.136,4.497,21.069],
+      [1.641,3.666,5.321],
+      [1.641,3.666,21.07],
+      [-5.476,-0.896,17.943],
+      [-1.158,-4.97,17.886],
+      [-5.098,-0.08,5.525],
+      [-4.714,-0.454,21.078],
+      [-4.714,-0.454,19.887],
+      [2.089,3.504,5.475],
+      [2.089,3.504,21.071],
+      [-4.714,-0.454,5.753],
+    ],
+    faces: [
+      [1,5,0],
+      [1,2,6],
+      [6,3,4],
+      [5,1,7],
+      [7,6,4],
+      [6,7,1],
+      [4,10,9],
+      [9,7,4],
+      [8,9,10],
+      [3,11,4],
+      [10,4,11],
+      [12,13,11],
+      [3,6,12],
+      [12,11,3],
+      [15,0,5],
+      [0,15,14],
+      [2,16,12],
+      [12,6,2],
+      [7,9,15],
+      [15,5,7],
+      [8,18,9],
+      [18,8,17],
+      [13,12,19],
+      [19,20,13],
+      [0,14,21],
+      [21,1,0],
+      [18,21,14],
+      [16,2,1],
+      [1,21,16],
+      [18,17,20],
+      [19,21,18],
+      [18,20,19],
+      [18,14,15],
+      [15,9,18],
+      [12,16,21],
+      [21,19,12],
+      [11,13,20],
+      [8,10,20],
+      [20,17,8],
+      [11,20,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.476,-0.896],[-1.158,-4.97]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.48,0.72],[4.56,6.62,0.58],[7.52,9.57,0.58],[10.47,12.53,0.58],[13.43,15.48,0.58],[16.38,18.44,0.58]],
+    depth: 0.16,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "herengracht-441-amsterdam",
+  name: "Herengracht 441",
+  description: "De gevel aan de waterzijde is circa 5,94 m breed. Het model heeft 3 vensterassen en 6 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00522/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

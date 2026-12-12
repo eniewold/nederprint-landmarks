@@ -1,0 +1,55 @@
+{
+  "name": "Weesperstraat 430–446",
+  "file": "weesperstraat-430446-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122271.09,
+    486196.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.462,
+  "groundSamplePoints": [
+    [
+      7.312,
+      -19.392
+    ],
+    [
+      10.525,
+      -18.391
+    ],
+    [
+      4.099,
+      -20.394
+    ],
+    [
+      7.624,
+      -20.395
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182924"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,46 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 11 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.472,
+    "highestPointM": 35.9
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00351/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182924"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weesperstraat-430446-amsterdam-1-1000.stl"
+  ]
+}

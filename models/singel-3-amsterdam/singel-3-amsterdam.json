@@ -1,0 +1,52 @@
+{
+  "name": "Singel 3",
+  "file": "singel-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121409.85,
+    487939.991
+  ],
+  "xAxis": [
+    -0.533391669,
+    -0.845868386
+  ],
+  "groundHeight": 43.773,
+  "groundSamplePoints": [
+    [
+      1.971,
+      -1.35
+    ],
+    [
+      0.986,
+      -1.35
+    ],
+    [
+      2.957,
+      -1.35
+    ],
+    [
+      1.971,
+      -2.401
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179415"
+  ],
+  "description": "Twee brede vensterassen, getoogde ontlastingsbogen, een geprofileerde kroonlijst en een verhoogde voordeur met een dwars geplaatste stoep. De kap knikt mee met de achterbouw.",
+  "realWorld": {
+    "groundNapM": 0.783,
+    "highestPointM": 14.59
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179415",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01177/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-3-amsterdam-1-1000.stl"
+  ]
+}

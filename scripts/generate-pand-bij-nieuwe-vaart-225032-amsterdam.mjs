@@ -1,0 +1,105 @@
+// Pand bij Nieuwe Vaart (225032) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012225032",
+  origin: [124989.26,486669.38],
+  groundHeight: 44.057,
+  groundSamplePoints: [[0.277,10.081],[-0.897,10.067],[1.45,10.096],[0.263,11.131]],
+  groundNapM: 1.067,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-1.661,-9.184,-0.55],
+      [-1.66,-8.936,-0.55],
+      [-1.979,-8.931,-0.55],
+      [-2.053,8.707,-0.55],
+      [2.643,8.766,-0.55],
+      [2.631,6.394,-0.55],
+      [1.881,6.374,-0.55],
+      [1.921,-9.104,-0.55],
+      [-1.992,-5.798,-0.55],
+      [1.915,-6.44,-0.55],
+      [2.643,8.766,2.25],
+      [-2.053,8.707,2.319],
+      [-1.992,-5.798,2.44],
+      [1.881,6.374,2.281],
+      [2.631,6.394,2.27],
+      [1.915,-6.44,2.389],
+      [1.915,-6.44,2.956],
+      [-1.992,-5.798,2.928],
+      [-1.661,-9.184,3.018],
+      [1.921,-9.104,3.027],
+      [-1.979,-8.931,3.01],
+      [-1.66,-8.936,3.011],
+    ],
+    faces: [
+      [1,2,8],
+      [6,4,5],
+      [1,9,7],
+      [7,0,1],
+      [6,8,3],
+      [4,6,3],
+      [8,9,1],
+      [9,8,6],
+      [3,11,10],
+      [10,4,3],
+      [11,3,8],
+      [8,12,11],
+      [14,6,5],
+      [6,14,13],
+      [4,10,5],
+      [14,5,10],
+      [6,13,9],
+      [15,9,13],
+      [12,17,16],
+      [16,15,12],
+      [18,0,7],
+      [7,19,18],
+      [15,16,19],
+      [7,9,15],
+      [15,19,7],
+      [12,8,2],
+      [12,20,17],
+      [20,12,2],
+      [20,2,1],
+      [1,21,20],
+      [21,1,0],
+      [0,18,21],
+      [14,10,13],
+      [12,15,13],
+      [11,13,10],
+      [11,12,13],
+      [17,20,21],
+      [19,16,21],
+      [21,18,19],
+      [17,21,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.271,-9.175],[1.531,-9.113]],
+    margin: 0.22,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.33,0.72]],
+    depth: 0.12,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "pand-bij-nieuwe-vaart-225032-amsterdam",
+  name: "Pand bij Nieuwe Vaart (225032)",
+  description: "De gevel aan de waterzijde is circa 2,8 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001983/pano_0001_000285/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

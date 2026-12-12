@@ -1,0 +1,55 @@
+{
+  "name": "De Wittenkade 361–441",
+  "file": "de-wittenkade-361441-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120085.62,
+    488279.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.027,
+  "groundSamplePoints": [
+    [
+      -1.964,
+      -22.259
+    ],
+    [
+      -3.082,
+      -22.121
+    ],
+    [
+      -0.847,
+      -22.398
+    ],
+    [
+      -3.464,
+      -21.929
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012077069"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,96 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 6 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.037,
+    "highestPointM": 20.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_07-44-47_02036/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012077069"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-wittenkade-361441-amsterdam-1-1000.stl"
+  ]
+}

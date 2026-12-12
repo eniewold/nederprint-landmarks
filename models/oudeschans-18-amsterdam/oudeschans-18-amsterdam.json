@@ -1,0 +1,55 @@
+{
+  "name": "Oudeschans 18",
+  "file": "oudeschans-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122138.86,
+    487216.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.026,
+  "groundSamplePoints": [
+    [
+      6.897,
+      -5.866
+    ],
+    [
+      8.055,
+      -4.992
+    ],
+    [
+      5.74,
+      -6.74
+    ],
+    [
+      7.53,
+      -6.704
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182102"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,8 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.036,
+    "highestPointM": 16.58
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00507/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182102"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudeschans-18-amsterdam-1-1000.stl"
+  ]
+}

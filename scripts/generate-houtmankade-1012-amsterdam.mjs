@@ -1,0 +1,105 @@
+// Houtmankade 10–12 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012118924",
+  origin: [120783.42,489304.83],
+  groundHeight: 45.286,
+  groundSamplePoints: [[6.633,-2.823],[6.637,-3.485],[6.629,-2.16],[7.683,-2.817]],
+  groundNapM: 2.296,
+  parts: [
+  {
+    vertices: [
+      [-6.113,-1.592,-0.55],
+      [-4.904,4.115,-0.55],
+      [5.357,1.874,-0.55],
+      [5.282,1.238,-0.55],
+      [5.799,0.93,-0.55],
+      [5.747,-1.259,-0.55],
+      [5.275,-1.502,-0.55],
+      [5.292,-4.152,-0.55],
+      [-2.079,-2.498,-0.55],
+      [-1.449,3.36,-0.55],
+      [5.747,-1.259,14.901],
+      [5.799,0.93,14.885],
+      [5.275,-1.502,14.907],
+      [-6.113,-1.592,12.457],
+      [-2.079,-2.498,12.554],
+      [-1.449,3.36,14.939],
+      [-1.449,3.36,12.487],
+      [-2.079,-2.498,14.987],
+      [5.282,1.238,14.888],
+      [5.292,-4.152,14.925],
+      [5.357,1.874,14.882],
+      [-4.904,4.115,12.404],
+    ],
+    faces: [
+      [9,0,1],
+      [9,2,3],
+      [6,4,5],
+      [6,7,8],
+      [0,9,8],
+      [4,6,3],
+      [3,6,8],
+      [3,8,9],
+      [4,11,5],
+      [10,5,11],
+      [10,6,5],
+      [6,10,12],
+      [13,0,8],
+      [8,14,13],
+      [15,16,14],
+      [14,17,15],
+      [3,18,11],
+      [11,4,3],
+      [6,12,7],
+      [19,7,12],
+      [2,20,3],
+      [18,3,20],
+      [21,1,0],
+      [0,13,21],
+      [1,21,9],
+      [16,9,21],
+      [16,15,20],
+      [2,9,16],
+      [16,20,2],
+      [14,8,7],
+      [14,19,17],
+      [19,14,7],
+      [13,14,16],
+      [16,21,13],
+      [20,15,18],
+      [10,11,12],
+      [17,19,12],
+      [17,18,15],
+      [18,12,11],
+      [18,17,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.291,-4.116],[5.259,1.195]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,3.81,0.72],[5.0,7.5,0.65],[8.51,11.0,0.65],[11.47,13.97,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.86,
+    sill: false,
+    ledge: 4.05,
+    step: 0.83,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "houtmankade-1012-amsterdam",
+  name: "Houtmankade 10–12",
+  description: "De gevel aan de waterzijde is circa 5,31 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_10-48-55_00660/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

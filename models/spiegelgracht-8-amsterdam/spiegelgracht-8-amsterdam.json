@@ -1,0 +1,55 @@
+{
+  "name": "Spiegelgracht 8",
+  "file": "spiegelgracht-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120946.24,
+    486191.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.807,
+  "groundSamplePoints": [
+    [
+      8.098,
+      -4.24
+    ],
+    [
+      8.864,
+      -2.874
+    ],
+    [
+      7.333,
+      -5.605
+    ],
+    [
+      9.014,
+      -4.753
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170881"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,26 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.817,
+    "highestPointM": 14.15
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00406/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170881"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spiegelgracht-8-amsterdam-1-1000.stl"
+  ]
+}

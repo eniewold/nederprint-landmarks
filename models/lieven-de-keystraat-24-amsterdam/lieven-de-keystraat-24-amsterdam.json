@@ -1,0 +1,55 @@
+{
+  "name": "Lieven de Keystraat 2–4",
+  "file": "lieven-de-keystraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114986.2,
+    488243.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.891,
+  "groundSamplePoints": [
+    [
+      0.146,
+      -9.445
+    ],
+    [
+      -2.311,
+      -9.502
+    ],
+    [
+      2.603,
+      -9.387
+    ],
+    [
+      0.17,
+      -10.494
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012134692"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,83 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.099,
+    "highestPointM": 17.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-17_04-06-15_01487/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012134692"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lieven-de-keystraat-24-amsterdam-1-1000.stl"
+  ]
+}

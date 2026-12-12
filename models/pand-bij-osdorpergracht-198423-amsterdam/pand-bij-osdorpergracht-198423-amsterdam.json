@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Osdorpergracht (198423)",
+  "file": "pand-bij-osdorpergracht-198423-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115570.43,
+    486126.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.206,
+  "groundSamplePoints": [
+    [
+      0.045,
+      -2.898
+    ],
+    [
+      0.775,
+      -2.887
+    ],
+    [
+      -0.685,
+      -2.91
+    ],
+    [
+      0.062,
+      -3.948
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012198423"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,92 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.784,
+    "highestPointM": 2.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_24_09_11_56_00754/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012198423"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-osdorpergracht-198423-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Eerste Marnixplantsoen 2",
+  "file": "eerste-marnixplantsoen-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120492.05,
+    488276.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.481,
+  "groundSamplePoints": [
+    [
+      -2.329,
+      2.025
+    ],
+    [
+      -2.894,
+      1.376
+    ],
+    [
+      -1.764,
+      2.675
+    ],
+    [
+      -3.121,
+      2.714
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173375"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,44 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.491,
+    "highestPointM": 3.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track09_Sphere_00004/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173375"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-marnixplantsoen-2-amsterdam-1-1000.stl"
+  ]
+}

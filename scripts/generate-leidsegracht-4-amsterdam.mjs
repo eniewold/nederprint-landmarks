@@ -1,0 +1,105 @@
+// Leidsegracht 4 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169507",
+  origin: [120871.22,486751.1],
+  groundHeight: 44.365,
+  groundSamplePoints: [[3.991,-6.639],[3.089,-7.153],[4.892,-6.125],[4.511,-7.551]],
+  groundNapM: 1.375,
+  parts: [
+  {
+    vertices: [
+      [5.125,-4.454,-0.55],
+      [1.518,-6.51,-0.55],
+      [-5.67,5.632,-0.55],
+      [-0.672,5.334,-0.55],
+      [-0.089,4.348,-0.55],
+      [-4.074,2.935,-0.55],
+      [3.372,-5.452,-0.55],
+      [-5.67,5.632,3.88],
+      [-4.074,2.935,3.874],
+      [-2.541,3.545,15.295],
+      [-2.541,3.545,3.924],
+      [-4.074,2.935,12.096],
+      [-2.303,2.632,14.815],
+      [-2.303,2.632,3.914],
+      [-1.552,3.214,16.657],
+      [-1.552,3.214,3.944],
+      [1.518,-6.51,12.471],
+      [-0.672,5.334,4.005],
+      [-0.089,4.348,13.025],
+      [-0.089,4.348,4.003],
+      [5.125,-4.454,12.651],
+      [3.372,-5.452,16.648],
+    ],
+    faces: [
+      [5,2,3],
+      [4,0,6],
+      [4,1,5],
+      [5,3,4],
+      [1,4,6],
+      [8,2,5],
+      [2,8,7],
+      [8,11,10],
+      [9,10,11],
+      [10,9,12],
+      [12,13,10],
+      [13,12,15],
+      [14,15,12],
+      [8,5,1],
+      [8,16,11],
+      [16,8,1],
+      [2,7,3],
+      [17,3,7],
+      [15,14,18],
+      [18,19,15],
+      [19,18,20],
+      [0,4,19],
+      [19,20,0],
+      [3,17,19],
+      [19,4,3],
+      [16,1,6],
+      [6,21,16],
+      [20,6,0],
+      [6,20,21],
+      [13,15,10],
+      [7,8,10],
+      [19,17,15],
+      [10,15,17],
+      [7,10,17],
+      [12,21,14],
+      [12,9,11],
+      [21,12,16],
+      [12,11,16],
+      [18,14,20],
+      [21,20,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.519,-6.494],[5.125,-4.438]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.73,0.72],[4.81,6.93,0.58],[7.83,9.96,0.58],[10.86,12.99,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.63,
+    sill: true,
+    ledge: 4.25,
+    top: {"center":2.08,"width":3.07,"peak":16.55,"eave":13.48,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leidsegracht-4-amsterdam",
+  name: "Leidsegracht 4",
+  description: "De gevel aan de waterzijde is circa 4,15 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01763/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

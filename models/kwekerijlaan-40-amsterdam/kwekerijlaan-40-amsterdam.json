@@ -1,0 +1,55 @@
+{
+  "name": "Kwekerijlaan 40",
+  "file": "kwekerijlaan-40-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121895.77,
+    491245.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.535,
+  "groundSamplePoints": [
+    [
+      -3.942,
+      2.948
+    ],
+    [
+      -2.716,
+      4.432
+    ],
+    [
+      -5.167,
+      1.465
+    ],
+    [
+      -4.751,
+      3.617
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012113816"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,7 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.545,
+    "highestPointM": 9.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-10-03_11-26-22_00364/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012113816"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kwekerijlaan-40-amsterdam-1-1000.stl"
+  ]
+}

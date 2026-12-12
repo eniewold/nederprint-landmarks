@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Herengracht (171822)",
+  "file": "pand-bij-herengracht-171822-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120946.77,
+    486933.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.866,
+  "groundSamplePoints": [
+    [
+      -6.796,
+      0.86
+    ],
+    [
+      -6.684,
+      2.379
+    ],
+    [
+      -6.909,
+      -0.659
+    ],
+    [
+      -7.843,
+      0.938
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171822"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,09 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.876,
+    "highestPointM": 15.7
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01941/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171822"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-herengracht-171822-amsterdam-1-1000.stl"
+  ]
+}

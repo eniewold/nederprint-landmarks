@@ -1,0 +1,105 @@
+// Brouwersgracht 48 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175131",
+  origin: [121320.32,488056.18],
+  groundHeight: 43.973,
+  groundSamplePoints: [[-2.384,-6.43],[-3.542,-6.021],[-1.227,-6.838],[-2.733,-7.42]],
+  groundNapM: 0.983,
+  parts: [
+  {
+    vertices: [
+      [-4.249,-4.346,-0.55],
+      [0.221,7.026,-0.55],
+      [3.004,5.545,-0.55],
+      [1.818,2.911,-0.55],
+      [3.95,1.952,-0.55],
+      [0.381,-5.978,-0.55],
+      [-0.818,4.384,-0.55],
+      [1.912,3.118,-0.55],
+      [-1.867,-5.186,-0.55],
+      [3.004,5.545,5.019],
+      [0.221,7.026,5.171],
+      [-0.818,4.384,5.179],
+      [0.381,-5.978,9.877],
+      [3.95,1.952,9.657],
+      [-1.867,-5.186,13.988],
+      [1.681,3.225,14.133],
+      [1.681,3.225,5.046],
+      [-0.818,4.384,9.559],
+      [1.912,3.118,5.033],
+      [1.912,3.118,13.693],
+      [1.818,2.911,13.698],
+      [-4.249,-4.346,9.795],
+    ],
+    faces: [
+      [3,5,8],
+      [3,0,6],
+      [6,1,2],
+      [6,7,3],
+      [5,3,4],
+      [7,6,2],
+      [0,3,8],
+      [1,10,9],
+      [9,2,1],
+      [10,1,6],
+      [6,11,10],
+      [4,13,5],
+      [12,5,13],
+      [12,8,5],
+      [8,12,14],
+      [11,17,16],
+      [15,16,17],
+      [2,9,7],
+      [18,7,9],
+      [16,15,19],
+      [19,18,16],
+      [18,19,20],
+      [3,7,18],
+      [18,20,3],
+      [3,20,13],
+      [13,4,3],
+      [21,0,8],
+      [8,14,21],
+      [11,6,0],
+      [11,21,17],
+      [21,11,0],
+      [10,11,9],
+      [18,9,16],
+      [16,9,11],
+      [20,19,15],
+      [12,13,14],
+      [15,14,20],
+      [20,14,13],
+      [15,21,14],
+      [21,15,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.25,-4.34],[0.38,-5.973]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.54,2.84,0.72],[3.82,5.3,0.58],[6.58,8.06,0.58],[8.96,10.44,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 10.8,
+    sill: true,
+    ledge: 3.36,
+    top: {"center":2.45,"width":3.83,"peak":17.17,"eave":10.65,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "brouwersgracht-48-amsterdam",
+  name: "Brouwersgracht 48",
+  description: "De gevel aan de waterzijde is circa 4,91 m breed met halsgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01257/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

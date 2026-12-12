@@ -1,0 +1,111 @@
+// Leidsegracht 27 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172227",
+  origin: [120823.13,486673.51],
+  groundHeight: 44.371,
+  groundSamplePoints: [[-2.579,4.297],[-1.196,5.09],[-3.961,3.503],[-3.101,5.207]],
+  groundNapM: 1.381,
+  parts: [
+  {
+    vertices: [
+      [0.651,-5.175,-0.55],
+      [-5.375,0.391,-0.55],
+      [-4.392,1.281,-0.55],
+      [-4.658,1.53,-0.55],
+      [0.859,4.698,-0.55],
+      [5.548,-0.343,-0.55],
+      [1.587,-4.545,-0.55],
+      [1.385,-4.358,-0.55],
+      [3.632,-2.375,-0.55],
+      [-1.968,3.075,-0.55],
+      [5.548,-0.343,10.76],
+      [0.859,4.698,10.445],
+      [1.385,-4.358,10.182],
+      [1.587,-4.545,10.186],
+      [3.632,-2.375,15.071],
+      [-1.968,3.075,15.312],
+      [0.651,-5.175,8.382],
+      [-4.392,1.281,10.451],
+      [-5.375,0.391,8.286],
+      [-4.658,1.53,10.45],
+    ],
+    faces: [
+      [8,6,7],
+      [2,0,1],
+      [2,3,9],
+      [8,4,5],
+      [9,7,2],
+      [0,2,7],
+      [4,8,9],
+      [7,9,8],
+      [4,11,5],
+      [10,5,11],
+      [12,7,6],
+      [6,13,12],
+      [8,14,13],
+      [13,6,8],
+      [9,15,11],
+      [11,4,9],
+      [7,12,16],
+      [16,0,7],
+      [5,10,8],
+      [14,8,10],
+      [1,18,2],
+      [17,2,18],
+      [18,1,0],
+      [0,16,18],
+      [3,19,9],
+      [15,9,19],
+      [19,3,2],
+      [2,17,19],
+      [11,15,10],
+      [14,10,15],
+      [17,18,16],
+      [12,13,14],
+      [17,15,19],
+      [17,16,12],
+      [12,15,17],
+      [15,12,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.823,4.693],[-5.762,0.913]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,4.07,0.72],[5.15,7.37,0.58],[8.27,10.5,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 11.14,
+    sill: true,
+    ledge: 4.59,
+    step: 0.83,
+  },
+  {
+    line: [[-6.478,2.08],[0.65,-5.16]],
+    margin: 0.71,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,3.31,0.58],[4.39,6.08,0.58],[6.98,8.67,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leidsegracht-27-amsterdam",
+  name: "Leidsegracht 27",
+  description: "De gevel aan de waterzijde is circa 7,59 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track19_Sphere_00030/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

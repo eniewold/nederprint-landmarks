@@ -1,0 +1,55 @@
+{
+  "name": "Stromarkt 15",
+  "file": "stromarkt-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121451.11,
+    487965.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.885,
+  "groundSamplePoints": [
+    [
+      -9.905,
+      -2.838
+    ],
+    [
+      -9.799,
+      -1.313
+    ],
+    [
+      -10.01,
+      -4.364
+    ],
+    [
+      -10.952,
+      -2.766
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171138"
+  ],
+  "description": "Hoge topgevel met drie assen en twee zoldervensters boven de lijst. De zijmuur volgt de smalle Gouwenaarssteeg.",
+  "realWorld": {
+    "groundNapM": 0.895,
+    "highestPointM": 19.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01070/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171138"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "stromarkt-15-amsterdam-1-1000.stl"
+  ]
+}

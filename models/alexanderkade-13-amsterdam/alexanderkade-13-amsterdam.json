@@ -1,0 +1,55 @@
+{
+  "name": "Alexanderkade 13",
+  "file": "alexanderkade-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123263.38,
+    486311.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.022,
+  "groundSamplePoints": [
+    [
+      1.49,
+      -6.929
+    ],
+    [
+      2.956,
+      -6.615
+    ],
+    [
+      0.024,
+      -7.243
+    ],
+    [
+      1.71,
+      -7.956
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180514"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,0 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.032,
+    "highestPointM": 22.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00571/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180514"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "alexanderkade-13-amsterdam-1-1000.stl"
+  ]
+}

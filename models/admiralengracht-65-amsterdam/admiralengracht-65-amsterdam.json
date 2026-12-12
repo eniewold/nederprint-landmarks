@@ -1,0 +1,55 @@
+{
+  "name": "Admiralengracht 65",
+  "file": "admiralengracht-65-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118899.37,
+    486703.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.597,
+  "groundSamplePoints": [
+    [
+      7.101,
+      0.643
+    ],
+    [
+      7.276,
+      -1.098
+    ],
+    [
+      6.926,
+      2.383
+    ],
+    [
+      8.146,
+      0.748
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012078806"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,0 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.607,
+    "highestPointM": 16.91
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_26_10_36_44_00704/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012078806"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "admiralengracht-65-amsterdam-1-1000.stl"
+  ]
+}

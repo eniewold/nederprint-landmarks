@@ -1,0 +1,55 @@
+{
+  "name": "Nassaukade 15",
+  "file": "nassaukade-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120507.51,
+    488540.03
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.421,
+  "groundSamplePoints": [
+    [
+      7.338,
+      -2.907
+    ],
+    [
+      6.781,
+      -4.283
+    ],
+    [
+      7.894,
+      -1.532
+    ],
+    [
+      8.311,
+      -3.301
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012163809"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,94 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.431,
+    "highestPointM": 17
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_01258/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012163809"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nassaukade-15-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Moestuinlaan 29",
+  "file": "moestuinlaan-29-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121944.58,
+    491420.38
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.392,
+  "groundSamplePoints": [
+    [
+      -3.219,
+      4.71
+    ],
+    [
+      -5.798,
+      3.03
+    ],
+    [
+      -4.152,
+      4.005
+    ],
+    [
+      -2.286,
+      5.415
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012136642"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,56 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.402,
+    "highestPointM": 9.27
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-15_12-05-19_02093/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012136642"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "moestuinlaan-29-amsterdam-1-1000.stl"
+  ]
+}

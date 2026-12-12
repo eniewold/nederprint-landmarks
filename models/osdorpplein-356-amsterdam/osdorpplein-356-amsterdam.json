@@ -1,0 +1,55 @@
+{
+  "name": "Osdorpplein 356",
+  "file": "osdorpplein-356-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115245.91,
+    485914.45
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.258,
+  "groundSamplePoints": [
+    [
+      -1.981,
+      3.595
+    ],
+    [
+      -3.787,
+      2.389
+    ],
+    [
+      -0.174,
+      4.802
+    ],
+    [
+      -2.564,
+      4.469
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012111347"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,69 m breed. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.732,
+    "highestPointM": 3.28
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-09_08-44-18_00340/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012111347"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "osdorpplein-356-amsterdam-1-1000.stl"
+  ]
+}

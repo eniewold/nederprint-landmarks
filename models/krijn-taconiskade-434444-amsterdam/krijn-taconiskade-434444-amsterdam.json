@@ -1,0 +1,55 @@
+{
+  "name": "Krijn Taconiskade 434–444",
+  "file": "krijn-taconiskade-434444-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129083.31,
+    485154.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.877,
+  "groundSamplePoints": [
+    [
+      -14.718,
+      7.035
+    ],
+    [
+      -14.202,
+      6.605
+    ],
+    [
+      -15.235,
+      7.465
+    ],
+    [
+      -14.549,
+      7.292
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012101105"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,97 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 8 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.887,
+    "highestPointM": 27.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-10-16_08-04-05_00588/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012101105"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "krijn-taconiskade-434444-amsterdam-1-1000.stl"
+  ]
+}

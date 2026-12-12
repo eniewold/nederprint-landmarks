@@ -1,0 +1,107 @@
+// Lauriergracht 88 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169891",
+  origin: [120489.26,487191.84],
+  groundHeight: 43.161,
+  groundSamplePoints: [[2.954,-7.619],[4.099,-7.134],[1.81,-8.104],[3.364,-8.586]],
+  groundNapM: 0.171,
+  parts: [
+  {
+    vertices: [
+      [3.294,-4.459,-0.55],
+      [3.876,-5.775,-0.55],
+      [0.14,-7.359,-0.55],
+      [-4.164,3.104,-0.55],
+      [-3.463,7.663,-0.55],
+      [-1.076,8.668,-0.55],
+      [3.925,-3.494,-0.55],
+      [-1.98,4.057,-0.55],
+      [0.828,4.036,-0.55],
+      [3.876,-5.775,14.257],
+      [3.294,-4.459,14.265],
+      [0.14,-7.359,14.685],
+      [-0.468,4.046,14.314],
+      [-0.468,4.046,12.129],
+      [-1.98,4.057,12.079],
+      [-1.98,4.057,14.463],
+      [0.828,4.036,12.171],
+      [0.828,4.036,11.687],
+      [-1.076,8.668,12.422],
+      [3.925,-3.494,12.12],
+      [-3.463,7.663,12.275],
+      [-4.164,3.104,14.714],
+      [0.593,4.038,12.164],
+    ],
+    faces: [
+      [0,1,2],
+      [0,3,7],
+      [7,4,5],
+      [7,6,0],
+      [3,0,2],
+      [7,5,8],
+      [6,7,8],
+      [0,10,9],
+      [9,1,0],
+      [9,2,1],
+      [2,9,11],
+      [14,15,12],
+      [12,13,14],
+      [5,18,17],
+      [17,8,5],
+      [16,17,18],
+      [8,17,6],
+      [19,6,17],
+      [4,20,5],
+      [18,5,20],
+      [11,3,2],
+      [3,11,21],
+      [6,19,0],
+      [10,0,19],
+      [3,21,14],
+      [14,7,3],
+      [15,14,21],
+      [14,4,7],
+      [4,14,20],
+      [12,22,13],
+      [17,16,22],
+      [20,14,18],
+      [16,18,22],
+      [13,18,14],
+      [22,18,13],
+      [17,22,19],
+      [10,19,12],
+      [22,12,19],
+      [11,9,10],
+      [15,21,12],
+      [10,12,21],
+      [11,10,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.139,-7.346],[4.716,-5.406]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.98,0.72],[5.06,7.36,0.58],[8.26,10.57,0.58],[11.47,13.78,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 14.42,
+    sill: true,
+    ledge: 4.5,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lauriergracht-88-amsterdam",
+  name: "Lauriergracht 88",
+  description: "De gevel aan de waterzijde is circa 4,97 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01697/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

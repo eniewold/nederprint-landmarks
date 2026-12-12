@@ -1,0 +1,55 @@
+{
+  "name": "Haringvlietstraat 36",
+  "file": "haringvlietstraat-36-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120854.96,
+    484207.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.459,
+  "groundSamplePoints": [
+    [
+      -7.099,
+      0.5
+    ],
+    [
+      -7.327,
+      -1.86
+    ],
+    [
+      -6.872,
+      2.86
+    ],
+    [
+      -8.144,
+      0.601
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012094857"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,48 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.469,
+    "highestPointM": 9.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001967/pano_0000_000007/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012094857"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haringvlietstraat-36-amsterdam-1-1000.stl"
+  ]
+}

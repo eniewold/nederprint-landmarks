@@ -1,0 +1,55 @@
+{
+  "name": "John Fernhouthof 32",
+  "file": "john-fernhouthof-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128454.18,
+    485654.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.856,
+  "groundSamplePoints": [
+    [
+      -4.258,
+      -4.849
+    ],
+    [
+      -5.328,
+      -3.909
+    ],
+    [
+      -3.188,
+      -5.79
+    ],
+    [
+      -4.951,
+      -5.638
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012246401"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,7 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.866,
+    "highestPointM": 9.7
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000568/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012246401"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "john-fernhouthof-32-amsterdam-1-1000.stl"
+  ]
+}

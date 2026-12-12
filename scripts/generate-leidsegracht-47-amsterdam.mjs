@@ -1,0 +1,110 @@
+// Leidsegracht 47 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174581",
+  origin: [120714.8,486610.33],
+  groundHeight: 43.773,
+  groundSamplePoints: [[-3.923,6.005],[-3.038,6.5],[-4.808,5.511],[-3.41,5.089]],
+  groundNapM: 0.783,
+  parts: [
+  {
+    vertices: [
+      [-4.522,2.907,-0.55],
+      [-1.021,4.925,-0.55],
+      [4.718,-1.07,-0.55],
+      [0.236,-5.585,-0.55],
+      [-3.332,3.592,-0.55],
+      [-2.071,4.319,-0.55],
+      [3.018,-2.782,-0.55],
+      [-3.562,1.193,-0.55],
+      [-2.071,4.319,12.683],
+      [-2.071,4.319,12.629],
+      [-3.332,3.592,10.741],
+      [-1.021,4.925,10.682],
+      [4.718,-1.07,9.636],
+      [-1.92,4.077,12.688],
+      [0.236,-5.585,8.419],
+      [3.018,-2.782,13.542],
+      [-4.522,2.907,10.455],
+      [-3.562,1.193,8.809],
+      [-3.562,1.193,10.22],
+      [-3.233,3.387,10.711],
+    ],
+    faces: [
+      [6,1,2],
+      [6,3,7],
+      [7,0,4],
+      [7,1,6],
+      [1,7,5],
+      [5,7,4],
+      [4,10,5],
+      [9,5,10],
+      [8,9,10],
+      [5,9,11],
+      [11,1,5],
+      [1,11,12],
+      [12,2,1],
+      [8,13,9],
+      [6,15,14],
+      [14,3,6],
+      [2,12,6],
+      [15,6,12],
+      [17,0,7],
+      [17,18,16],
+      [0,17,16],
+      [14,7,3],
+      [7,14,17],
+      [0,16,4],
+      [10,4,16],
+      [17,19,18],
+      [9,13,11],
+      [12,11,13],
+      [15,12,13],
+      [10,16,19],
+      [18,19,16],
+      [15,17,14],
+      [19,15,13],
+      [13,8,10],
+      [15,19,17],
+      [13,10,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.718,-1.055],[-0.982,4.899]],
+    margin: 0.24,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,3.86,0.72],[4.94,7.02,0.58],[7.92,9.99,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 10.63,
+    sill: true,
+    ledge: 4.38,
+  },
+  {
+    line: [[-0.982,4.899],[-4.522,2.921]],
+    margin: 0.32,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.84,0.58],[4.92,6.97,0.58],[7.87,9.93,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leidsegracht-47-amsterdam",
+  name: "Leidsegracht 47",
+  description: "De gevel aan de waterzijde is circa 8,24 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00145/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

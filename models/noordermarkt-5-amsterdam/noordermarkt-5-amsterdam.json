@@ -1,0 +1,55 @@
+{
+  "name": "Noordermarkt 5",
+  "file": "noordermarkt-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120975.95,
+    488157.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.743,
+  "groundSamplePoints": [
+    [
+      3.321,
+      -12.16
+    ],
+    [
+      4.574,
+      -11.787
+    ],
+    [
+      2.068,
+      -12.532
+    ],
+    [
+      3.62,
+      -13.166
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167763"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,23 m breed met halsgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.753,
+    "highestPointM": 17.33
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track34_Sphere_00004/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167763"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "noordermarkt-5-amsterdam-1-1000.stl"
+  ]
+}

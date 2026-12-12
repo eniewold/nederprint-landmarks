@@ -1,0 +1,107 @@
+// Amstelveld 8 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178591",
+  origin: [121567.69,486155.4],
+  groundHeight: 44.445,
+  groundSamplePoints: [[-3.901,-1.169],[-3.293,-3.121],[-4.508,0.783],[-4.903,-1.481]],
+  groundNapM: 1.455,
+  parts: [
+  {
+    vertices: [
+      [3.8,-3.059,-0.55],
+      [0.24,-4.13,-0.55],
+      [-1.255,-4.613,-0.55],
+      [-1.305,-4.45,-0.55],
+      [-1.45,-4.491,-0.55],
+      [-3.826,3.148,-0.55],
+      [1.481,4.588,-0.55],
+      [-3.64,3.199,-0.55],
+      [2.611,0.859,-0.55],
+      [-3.64,3.199,5.45],
+      [-3.64,3.199,5.295],
+      [-3.826,3.148,5.189],
+      [0.24,-4.13,5.3],
+      [3.8,-3.059,5.375],
+      [2.611,0.859,11.343],
+      [1.481,4.588,5.603],
+      [-1.45,-4.491,5.146],
+      [-3.61,3.099,5.449],
+      [-1.305,-4.45,5.35],
+      [-1.305,-4.45,5.473],
+      [-1.255,-4.613,5.223],
+      [-1.218,-4.425,5.472],
+      [1.74,0.598,11.326],
+    ],
+    faces: [
+      [8,7,6],
+      [8,0,1],
+      [1,2,3],
+      [7,4,5],
+      [3,7,8],
+      [8,1,3],
+      [4,7,3],
+      [5,11,7],
+      [10,7,11],
+      [9,10,11],
+      [12,1,0],
+      [0,13,12],
+      [8,14,13],
+      [13,0,8],
+      [6,15,8],
+      [14,8,15],
+      [16,5,4],
+      [5,16,11],
+      [7,10,6],
+      [15,6,10],
+      [9,17,10],
+      [16,4,3],
+      [3,18,16],
+      [20,3,2],
+      [18,20,19],
+      [3,20,18],
+      [19,21,18],
+      [20,2,1],
+      [1,12,20],
+      [14,15,22],
+      [17,22,15],
+      [10,17,15],
+      [17,21,22],
+      [17,9,11],
+      [11,16,18],
+      [21,17,18],
+      [17,11,18],
+      [22,13,14],
+      [12,22,21],
+      [21,19,20],
+      [13,22,12],
+      [12,21,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.826,3.136],[-1.397,-4.672]],
+    margin: 0.24,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,2.99,0.72],[4.07,5.19,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 5.83,
+    sill: true,
+    ledge: 3.51,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "amstelveld-8-amsterdam",
+  name: "Amstelveld 8",
+  description: "De gevel aan de waterzijde is circa 8,18 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02010/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

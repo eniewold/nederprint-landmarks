@@ -1,0 +1,55 @@
+{
+  "name": "Plein '40-'45 2 · pand 254076",
+  "file": "plein-40-45-2-12254076-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    116470.59,
+    488093.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.339,
+  "groundSamplePoints": [
+    [
+      7.312,
+      -1.927
+    ],
+    [
+      6.884,
+      -3.544
+    ],
+    [
+      7.741,
+      -0.309
+    ],
+    [
+      8.328,
+      -2.195
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012254076"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,69 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.349,
+    "highestPointM": 3.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-02_12-00-03_01167/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012254076"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plein-40-45-2-12254076-amsterdam-1-1000.stl"
+  ]
+}

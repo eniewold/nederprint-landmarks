@@ -1,0 +1,52 @@
+{
+  "name": "Singel 31",
+  "file": "singel-31-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121336.559,
+    487830.289
+  ],
+  "xAxis": [
+    -0.586950168,
+    -0.809623061
+  ],
+  "groundHeight": 43.908,
+  "groundSamplePoints": [
+    [
+      2.825,
+      -1.35
+    ],
+    [
+      4.237,
+      -1.35
+    ],
+    [
+      1.412,
+      -1.35
+    ],
+    [
+      2.824,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175241"
+  ],
+  "description": "Stoep aan de rechterkant met drie getoogde vakken daarboven, een paar grote bovenvensters en een geknikte geveltop met bekroning. Een smalle opstaande meetstrook boven de rechter hoek is vervangen door de gemodelleerde top.",
+  "realWorld": {
+    "groundNapM": 0.918,
+    "highestPointM": 14.77
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175241",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01138/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-31-amsterdam-1-1000.stl"
+  ]
+}

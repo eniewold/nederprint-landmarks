@@ -1,0 +1,55 @@
+{
+  "name": "Reguliersgracht 1",
+  "file": "reguliersgracht-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121554.54,
+    486407.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.643,
+  "groundSamplePoints": [
+    [
+      -4.272,
+      -0.158
+    ],
+    [
+      -4.222,
+      -0.806
+    ],
+    [
+      -4.323,
+      0.491
+    ],
+    [
+      -5.319,
+      -0.239
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178770"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,6 m breed. Het model heeft 1 vensteras en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.653,
+    "highestPointM": 14.44
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02061/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178770"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersgracht-1-amsterdam-1-1000.stl"
+  ]
+}

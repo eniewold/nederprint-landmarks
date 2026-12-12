@@ -1,0 +1,105 @@
+// Geldersekade 36–38 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182534",
+  origin: [121920.5,487604.41],
+  groundHeight: 44.512,
+  groundSamplePoints: [[5.549,-3.241],[5.183,-4.326],[5.913,-2.156],[6.544,-3.576]],
+  groundNapM: 1.522,
+  parts: [
+  {
+    vertices: [
+      [4.999,-0.637,-0.55],
+      [3.538,-4.978,-0.55],
+      [-4.115,0.306,-0.55],
+      [-3.232,1.586,-0.55],
+      [-5.734,3.312,-0.55],
+      [-4.615,4.932,-0.55],
+      [-3.559,1.112,-0.55],
+      [-1.54,3.15,-0.55],
+      [4.327,-2.633,-0.55],
+      [-3.559,1.112,13.305],
+      [-3.559,1.112,2.637],
+      [-4.115,0.306,11.599],
+      [-5.734,3.312,2.932],
+      [-3.232,1.586,2.604],
+      [-4.615,4.932,2.818],
+      [3.538,-4.978,11.138],
+      [4.327,-2.633,15.313],
+      [-2.808,1.87,15.126],
+      [-2.808,1.87,2.556],
+      [-1.54,3.15,2.419],
+      [4.999,-0.637,11.717],
+      [-1.54,3.15,12.053],
+    ],
+    faces: [
+      [8,3,7],
+      [3,4,5],
+      [7,0,8],
+      [8,1,2],
+      [3,5,7],
+      [6,8,2],
+      [3,8,6],
+      [10,6,2],
+      [10,11,9],
+      [11,10,2],
+      [13,4,3],
+      [4,13,12],
+      [14,5,4],
+      [4,12,14],
+      [15,2,1],
+      [2,15,11],
+      [8,16,15],
+      [15,1,8],
+      [9,18,10],
+      [18,9,17],
+      [5,14,19],
+      [19,7,5],
+      [19,21,20],
+      [0,7,19],
+      [19,20,0],
+      [0,20,8],
+      [16,8,20],
+      [13,3,6],
+      [6,10,13],
+      [21,19,18],
+      [18,17,21],
+      [15,9,11],
+      [17,15,16],
+      [15,17,9],
+      [16,20,21],
+      [21,17,16],
+      [13,10,18],
+      [14,12,18],
+      [18,19,14],
+      [13,18,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.539,-4.981],[4.999,-0.641]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.97,0.72],[4.16,6.09,0.65],[7.1,9.02,0.65],[10.03,11.96,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 12.6,
+    sill: false,
+    ledge: 3.49,
+    top: {"center":2.29,"width":3.5,"peak":15.09,"eave":12.45,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "geldersekade-3638-amsterdam",
+  name: "Geldersekade 36–38",
+  description: "De gevel aan de waterzijde is circa 4,58 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track19_Sphere_00472/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

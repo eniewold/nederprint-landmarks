@@ -1,0 +1,48 @@
+{
+  "name": "Narva-eiland 38–98",
+  "file": "narva-eiland-3898-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120528.97,
+    489543.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.48,
+  "groundSamplePoints": [
+    [
+      -14.265,
+      -20.781
+    ],
+    [
+      -14.451,
+      -20.552
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012247037",
+    "NL.IMBAG.Pand.0363100012247047"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,47 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.49,
+    "highestPointM": 16.25
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2018/06/21/TMX7316010203-000802/pano_0000_000881/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012247037"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "narva-eiland-3898-amsterdam-1-1000.stl"
+  ]
+}

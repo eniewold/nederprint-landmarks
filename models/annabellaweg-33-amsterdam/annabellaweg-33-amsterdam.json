@@ -1,0 +1,55 @@
+{
+  "name": "Annabellaweg 33",
+  "file": "annabellaweg-33-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121867.85,
+    491060.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.645,
+  "groundSamplePoints": [
+    [
+      -6.706,
+      1.95
+    ],
+    [
+      -6.29,
+      3.448
+    ],
+    [
+      -7.121,
+      0.453
+    ],
+    [
+      -7.718,
+      2.231
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012240749"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,22 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.655,
+    "highestPointM": 10.05
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-15_12-05-19_01402/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012240749"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "annabellaweg-33-amsterdam-1-1000.stl"
+  ]
+}

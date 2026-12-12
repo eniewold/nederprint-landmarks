@@ -1,0 +1,105 @@
+// Da Costakade 23 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012159173",
+  origin: [120008.49,487302.01],
+  groundHeight: 43.776,
+  groundSamplePoints: [[-7.067,2.856],[-7.622,1.462],[-6.512,4.25],[-8.042,3.244]],
+  groundNapM: 0.786,
+  parts: [
+  {
+    vertices: [
+      [4.681,-5.152,-0.55],
+      [-6.922,-0.433,-0.55],
+      [-4.702,5.141,-0.55],
+      [6.924,0.413,-0.55],
+      [3.705,-4.756,-0.55],
+      [-3.954,-1.641,-0.55],
+      [-1.304,3.759,-0.55],
+      [5.96,0.805,-0.55],
+      [6.924,0.413,16.314],
+      [5.96,0.805,16.475],
+      [5.96,0.805,17.029],
+      [-1.304,3.759,16.187],
+      [-1.304,3.759,16.883],
+      [-2.579,2.196,16.186],
+      [-2.579,2.196,16.801],
+      [4.681,-5.152,16.356],
+      [-4.702,5.141,16.156],
+      [-6.922,-0.433,16.171],
+      [3.705,-4.756,16.519],
+      [3.705,-4.756,16.809],
+      [-3.954,-1.641,16.198],
+      [-3.954,-1.641,16.655],
+    ],
+    faces: [
+      [5,1,2],
+      [4,3,0],
+      [6,4,5],
+      [5,2,6],
+      [3,4,7],
+      [7,4,6],
+      [7,9,8],
+      [8,3,7],
+      [11,12,9],
+      [7,6,11],
+      [10,9,12],
+      [9,7,11],
+      [14,11,13],
+      [11,14,12],
+      [3,8,0],
+      [15,0,8],
+      [16,2,1],
+      [1,17,16],
+      [15,4,0],
+      [4,15,18],
+      [2,16,6],
+      [11,6,16],
+      [9,10,19],
+      [19,18,9],
+      [21,13,20],
+      [13,21,14],
+      [17,1,5],
+      [5,20,17],
+      [20,5,4],
+      [18,19,21],
+      [18,20,4],
+      [20,18,21],
+      [15,8,18],
+      [9,18,8],
+      [11,16,13],
+      [17,20,13],
+      [17,13,16],
+      [12,14,10],
+      [19,10,14],
+      [21,19,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.703,5.145],[-6.922,-0.431]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.06,0.72],[4.25,6.3,0.65],[7.31,9.36,0.65],[10.37,12.42,0.65],[13.43,15.48,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 16.12,
+    sill: false,
+    ledge: 3.58,
+    top: {"center":3.0,"width":4.92,"peak":18.51,"eave":15.97,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "da-costakade-23-amsterdam",
+  name: "Da Costakade 23",
+  description: "De gevel aan de waterzijde is circa 6,0 m breed met halsgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_0838_Track65_Sphere_00023/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "L. van Sonsbeeckstraat 1–3",
+  "file": "l-van-sonsbeeckstraat-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115147.03,
+    485872.25
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.02,
+  "groundSamplePoints": [
+    [
+      -6.47,
+      34.836
+    ],
+    [
+      15.682,
+      41.959
+    ],
+    [
+      -28.621,
+      27.714
+    ],
+    [
+      -6.791,
+      35.836
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012073285"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,96 m breed. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.97,
+    "highestPointM": 32.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_23_10_57_25_00963/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012073285"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "l-van-sonsbeeckstraat-13-amsterdam-1-1000.stl"
+  ]
+}

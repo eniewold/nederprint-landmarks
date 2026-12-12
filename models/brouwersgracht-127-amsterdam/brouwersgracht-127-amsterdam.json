@@ -1,0 +1,55 @@
+{
+  "name": "Brouwersgracht 127",
+  "file": "brouwersgracht-127-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120913.91,
+    488267.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.532,
+  "groundSamplePoints": [
+    [
+      5.532,
+      6.207
+    ],
+    [
+      6.502,
+      5.307
+    ],
+    [
+      4.563,
+      7.108
+    ],
+    [
+      4.818,
+      5.438
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176381"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,29 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.542,
+    "highestPointM": 16.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00274/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176381"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brouwersgracht-127-amsterdam-1-1000.stl"
+  ]
+}

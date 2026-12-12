@@ -1,0 +1,107 @@
+// Lijnbaansgracht 81 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168071",
+  origin: [120345.46,487679.1],
+  groundHeight: 43.3,
+  groundSamplePoints: [[-5.331,0.893],[-4.877,2.028],[-5.785,-0.242],[-6.306,1.283]],
+  groundNapM: 0.31,
+  parts: [
+  {
+    vertices: [
+      [-3.166,2.651,-0.55],
+      [6.02,0.772,-0.55],
+      [5.615,-0.8,-0.55],
+      [3.326,-0.424,-0.55],
+      [2.72,-2.14,-0.55],
+      [-4.982,-1.889,-0.55],
+      [4.231,-0.572,-0.55],
+      [-1.125,-2.015,-0.55],
+      [0.419,1.917,-0.55],
+      [4.51,1.08,-0.55],
+      [4.231,-0.572,8.824],
+      [4.231,-0.572,8.991],
+      [4.379,0.3,8.979],
+      [4.51,1.08,8.968],
+      [4.51,1.08,9.118],
+      [3.326,-0.424,9.627],
+      [-3.166,2.651,9.632],
+      [-4.982,-1.889,9.644],
+      [-1.125,-2.015,12.837],
+      [5.615,-0.8,9.893],
+      [6.02,0.772,9.959],
+      [2.72,-2.14,9.586],
+      [0.419,1.917,12.802],
+    ],
+    faces: [
+      [9,2,6],
+      [8,4,7],
+      [7,5,0],
+      [2,9,1],
+      [8,7,0],
+      [3,9,6],
+      [4,8,3],
+      [9,3,8],
+      [10,11,12],
+      [14,12,13],
+      [10,3,6],
+      [3,10,15],
+      [16,0,5],
+      [5,17,16],
+      [17,5,7],
+      [7,18,17],
+      [10,6,2],
+      [10,19,11],
+      [19,10,2],
+      [9,13,1],
+      [20,1,13],
+      [21,7,4],
+      [7,21,18],
+      [1,20,19],
+      [19,2,1],
+      [3,15,21],
+      [21,4,3],
+      [0,16,8],
+      [22,8,16],
+      [8,22,13],
+      [13,9,8],
+      [14,13,22],
+      [12,11,19],
+      [20,13,12],
+      [12,19,20],
+      [17,18,16],
+      [22,16,18],
+      [10,12,15],
+      [18,21,22],
+      [14,22,15],
+      [14,15,12],
+      [15,22,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.169,2.661],[-4.986,-1.879]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.62,0.72],[4.7,6.61,0.58],[7.51,9.42,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 10.06,
+    sill: true,
+    ledge: 4.14,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lijnbaansgracht-81-amsterdam",
+  name: "Lijnbaansgracht 81",
+  description: "De gevel aan de waterzijde is circa 4,89 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_01020/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

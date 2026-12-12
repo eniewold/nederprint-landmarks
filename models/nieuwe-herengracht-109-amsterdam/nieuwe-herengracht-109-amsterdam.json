@@ -1,0 +1,53 @@
+{
+  "name": "Nieuwe Herengracht 109",
+  "file": "nieuwe-herengracht-109-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122348.76,
+    486816.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.631,
+  "groundSamplePoints": [
+    [
+      6.615,
+      -6.234
+    ],
+    [
+      4.894,
+      -8.02
+    ],
+    [
+      8.335,
+      -4.449
+    ],
+    [
+      7.371,
+      -6.963
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571637"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,92 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.641,
+    "highestPointM": 17.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02028/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCapabilities"
+  ],
+  "attribution": "AHN via PDOK, DSM 0,5 m. Hoogten bewerkt en gecombineerd met BAG-pandgrens. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.",
+  "printFiles": [
+    "nieuwe-herengracht-109-amsterdam-1-1000.stl"
+  ]
+}

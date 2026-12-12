@@ -1,0 +1,55 @@
+{
+  "name": "Brouwersgracht 182",
+  "file": "brouwersgracht-182-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120999.03,
+    488278.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.403,
+  "groundSamplePoints": [
+    [
+      -11.542,
+      -12.464
+    ],
+    [
+      -12.611,
+      -11.398
+    ],
+    [
+      -10.473,
+      -13.531
+    ],
+    [
+      -12.283,
+      -13.208
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177499"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,04 m breed met halsgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.413,
+    "highestPointM": 16.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00125/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177499"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brouwersgracht-182-amsterdam-1-1000.stl"
+  ]
+}

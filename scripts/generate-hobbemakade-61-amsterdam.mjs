@@ -1,0 +1,107 @@
+// Hobbemakade 61 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012118975",
+  origin: [120868.47,485262.21],
+  groundHeight: 43.972,
+  groundSamplePoints: [[7.026,1.71],[7.032,0.277],[7.021,3.144],[8.076,1.714]],
+  groundNapM: 0.982,
+  parts: [
+  {
+    vertices: [
+      [5.686,-1.177,-0.55],
+      [-1.097,-3.208,-0.55],
+      [-1.183,-2.943,-0.55],
+      [-5.181,-4.203,-0.55],
+      [-6.72,0.324,-0.55],
+      [-5.817,0.581,-0.55],
+      [-5.817,0.671,-0.55],
+      [5.666,4.557,-0.55],
+      [4.317,4.101,-0.55],
+      [5.673,2.636,-0.55],
+      [-5.181,-4.203,15.785],
+      [-1.183,-2.943,15.662],
+      [-5.817,0.671,15.852],
+      [-5.817,0.581,15.851],
+      [-1.097,-3.208,15.657],
+      [5.686,-1.177,15.449],
+      [5.666,4.557,13.957],
+      [4.317,4.101,15.544],
+      [4.317,4.101,17.012],
+      [-6.72,0.324,15.879],
+      [5.673,2.636,12.12],
+      [5.673,2.636,15.485],
+      [4.729,3.655,15.526],
+    ],
+    faces: [
+      [9,8,7],
+      [8,0,2],
+      [0,1,2],
+      [5,3,4],
+      [2,6,8],
+      [6,2,5],
+      [3,5,2],
+      [0,8,9],
+      [11,3,2],
+      [3,11,10],
+      [13,6,5],
+      [6,13,12],
+      [15,1,0],
+      [1,15,14],
+      [14,2,1],
+      [2,14,11],
+      [17,18,16],
+      [7,8,16],
+      [17,16,8],
+      [4,19,13],
+      [13,5,4],
+      [10,4,3],
+      [4,10,19],
+      [7,16,20],
+      [20,9,7],
+      [20,21,15],
+      [0,9,20],
+      [20,15,0],
+      [20,22,21],
+      [18,17,22],
+      [6,12,17],
+      [17,8,6],
+      [20,16,22],
+      [18,22,16],
+      [15,21,22],
+      [11,14,15],
+      [19,10,13],
+      [17,12,11],
+      [15,22,11],
+      [11,13,10],
+      [17,11,22],
+      [13,11,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.687,-1.161],[5.666,4.572]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.8,0.72],[3.99,5.77,0.65],[6.78,8.57,0.65],[9.58,11.36,0.65],[12.37,14.16,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.8,
+    sill: false,
+    ledge: 3.32,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "hobbemakade-61-amsterdam",
+  name: "Hobbemakade 61",
+  description: "De gevel aan de waterzijde is circa 5,73 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-30_09-27-21_00771/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,105 @@
+// Recht Boomssloot 47 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182868",
+  origin: [122025.52,487313.21],
+  groundHeight: 44.528,
+  groundSamplePoints: [[-6.208,-8.871],[-7.956,-8.721],[-6.906,-9.655],[-9.006,-7.787]],
+  groundNapM: 1.538,
+  parts: [
+  {
+    vertices: [
+      [-8.461,-5.061,-0.55],
+      [4.268,8.868,-0.55],
+      [8.268,4.969,-0.55],
+      [8.349,4.819,-0.55],
+      [-4.262,-8.796,-0.55],
+      [6.484,6.709,-0.55],
+      [-6.076,-7.182,-0.55],
+      [8.268,4.969,10.601],
+      [6.484,6.709,14.7],
+      [8.349,4.819,10.338],
+      [0.475,-0.903,13.605],
+      [0.475,-0.903,11.884],
+      [1.547,1.054,11.85],
+      [1.547,1.054,14.461],
+      [1.691,-0.756,12.285],
+      [1.691,-0.756,11.892],
+      [2.389,0.263,12.563],
+      [2.389,0.263,11.875],
+      [-6.076,-7.182,14.643],
+      [-4.262,-8.796,10.648],
+      [-8.461,-5.061,9.949],
+      [4.268,8.868,10.154],
+    ],
+    faces: [
+      [0,1,5],
+      [5,2,3],
+      [3,4,6],
+      [6,0,5],
+      [5,3,6],
+      [5,8,7],
+      [7,2,5],
+      [2,7,9],
+      [9,3,2],
+      [12,13,10],
+      [10,11,12],
+      [11,10,14],
+      [14,15,11],
+      [14,17,15],
+      [17,14,16],
+      [19,6,4],
+      [6,19,18],
+      [16,12,17],
+      [12,16,13],
+      [3,9,4],
+      [19,4,9],
+      [20,0,6],
+      [6,18,20],
+      [1,21,5],
+      [8,5,21],
+      [20,1,0],
+      [1,20,21],
+      [11,15,12],
+      [17,12,15],
+      [9,7,16],
+      [10,18,14],
+      [18,10,13],
+      [19,14,18],
+      [8,18,13],
+      [14,19,9],
+      [8,13,7],
+      [16,14,9],
+      [16,7,13],
+      [8,20,18],
+      [20,8,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-8.461,-5.06],[-4.261,-8.796]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,4.18,0.72],[5.26,7.59,0.58],[8.49,10.82,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.46,
+    sill: true,
+    ledge: 4.7,
+    top: {"center":2.81,"width":4.54,"peak":14.35,"eave":11.31,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "recht-boomssloot-47-amsterdam",
+  name: "Recht Boomssloot 47",
+  description: "De gevel aan de waterzijde is circa 5,62 m breed met halsgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00571/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

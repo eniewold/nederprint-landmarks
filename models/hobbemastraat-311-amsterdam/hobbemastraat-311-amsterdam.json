@@ -1,0 +1,55 @@
+{
+  "name": "Hobbemastraat 3–11",
+  "file": "hobbemastraat-311-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120653.86,
+    486061.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.482,
+  "groundSamplePoints": [
+    [
+      5.966,
+      24.78
+    ],
+    [
+      -1.975,
+      24.935
+    ],
+    [
+      13.907,
+      24.624
+    ],
+    [
+      5.986,
+      25.83
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012233471"
+  ],
+  "description": "De gevel aan de waterzijde is circa 31,77 m breed met een uitstekende daklijst. Het model heeft 14 vensterassen en 7 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.492,
+    "highestPointM": 28.25
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_00371/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012233471"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hobbemastraat-311-amsterdam-1-1000.stl"
+  ]
+}

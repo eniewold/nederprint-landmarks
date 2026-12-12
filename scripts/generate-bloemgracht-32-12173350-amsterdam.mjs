@@ -1,0 +1,105 @@
+// Bloemgracht 32 · pand 173350 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173350",
+  origin: [120611.84,487602.8],
+  groundHeight: 43.303,
+  groundSamplePoints: [[2.626,-6.739],[3.526,-6.401],[1.726,-7.077],[2.995,-7.722]],
+  groundNapM: 0.313,
+  parts: [
+  {
+    vertices: [
+      [0.353,-6.142,-0.55],
+      [-4.434,7.115,-0.55],
+      [-3.115,7.589,-0.55],
+      [-1.705,3.656,-0.55],
+      [0.603,4.484,-0.55],
+      [3.952,-4.791,-0.55],
+      [-3.17,3.615,-0.55],
+      [-1.86,4.089,-0.55],
+      [1.805,-5.597,-0.55],
+      [-1.587,3.698,-0.55],
+      [0.603,4.484,7.443],
+      [-1.587,3.698,10.526],
+      [-1.705,3.656,10.358],
+      [-1.86,4.089,4.313],
+      [-1.86,4.089,10.359],
+      [-3.17,3.615,4.101],
+      [-3.17,3.615,8.512],
+      [-4.434,7.115,3.996],
+      [-3.115,7.589,4.209],
+      [0.353,-6.142,8.52],
+      [3.952,-4.791,7.538],
+      [1.805,-5.597,10.578],
+    ],
+    faces: [
+      [3,8,0],
+      [7,1,2],
+      [6,3,0],
+      [5,9,4],
+      [9,5,8],
+      [1,7,6],
+      [8,3,9],
+      [3,6,7],
+      [9,11,10],
+      [10,4,9],
+      [3,12,9],
+      [11,9,12],
+      [13,14,12],
+      [3,7,13],
+      [13,12,3],
+      [15,16,13],
+      [14,13,16],
+      [17,1,6],
+      [6,15,17],
+      [1,17,2],
+      [18,2,17],
+      [15,6,0],
+      [15,19,16],
+      [19,15,0],
+      [2,18,7],
+      [13,7,18],
+      [4,10,5],
+      [20,5,10],
+      [19,0,8],
+      [8,21,19],
+      [20,8,5],
+      [8,20,21],
+      [17,15,13],
+      [13,18,17],
+      [12,21,11],
+      [12,14,16],
+      [16,21,12],
+      [21,16,19],
+      [10,11,20],
+      [21,20,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.351,-6.151],[3.951,-4.799]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.62,0.72],[5.7,8.02,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 8.66,
+    sill: true,
+    ledge: 5.14,
+    top: {"center":1.92,"width":2.77,"peak":11.05,"eave":8.51,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bloemgracht-32-12173350-amsterdam",
+  name: "Bloemgracht 32 · pand 173350",
+  description: "De gevel aan de waterzijde is circa 3,85 m breed met tuitgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00833/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

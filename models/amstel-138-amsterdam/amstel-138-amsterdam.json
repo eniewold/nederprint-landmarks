@@ -1,0 +1,55 @@
+{
+  "name": "Amstel 138",
+  "file": "amstel-138-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121708.81,
+    486666.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.567,
+  "groundSamplePoints": [
+    [
+      1.013,
+      6.189
+    ],
+    [
+      2.775,
+      5.987
+    ],
+    [
+      -0.748,
+      6.39
+    ],
+    [
+      1.132,
+      7.232
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177695"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,09 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.577,
+    "highestPointM": 18.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01148/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177695"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstel-138-amsterdam-1-1000.stl"
+  ]
+}

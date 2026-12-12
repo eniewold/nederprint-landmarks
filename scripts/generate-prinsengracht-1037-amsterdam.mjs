@@ -1,0 +1,107 @@
+// Prinsengracht 1037 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180126",
+  origin: [121501.09,486127.9],
+  groundHeight: 43.734,
+  groundSamplePoints: [[-3.72,-16.217],[-2.661,-16.466],[-4.779,-15.968],[-3.96,-17.239]],
+  groundNapM: 0.744,
+  courts: 0,
+  voids: "Delen binnen de BAG-omtrek zonder bevestigd dak zijn opengelaten. Dit betreft circa 57 m².",
+  parts: [
+  {
+    vertices: [
+      [2.573,1.495,-0.55],
+      [-1.294,-15.386,-0.55],
+      [-5.531,-14.392,-0.55],
+      [-1.753,2.098,-0.55],
+      [1.294,-4.089,-0.55],
+      [-3.022,-3.441,-0.55],
+      [-3.416,-14.888,-0.55],
+      [0.268,1.816,-0.55],
+      [0.268,1.816,7.077],
+      [0.268,1.816,4.087],
+      [-0.96,-3.751,4.131],
+      [-0.96,-3.751,7.103],
+      [-1.753,2.098,4.129],
+      [1.294,-4.089,7.062],
+      [2.573,1.495,7.036],
+      [-5.531,-14.392,10.563],
+      [-3.416,-14.888,14.679],
+      [-3.022,-3.441,10.809],
+      [-3.022,-3.441,4.174],
+      [-1.294,-15.386,10.773],
+      [-0.96,-3.751,14.752],
+      [1.294,-4.089,10.679],
+    ],
+    faces: [
+      [6,2,5],
+      [5,3,7],
+      [7,0,4],
+      [4,1,6],
+      [4,5,7],
+      [5,4,6],
+      [8,9,10],
+      [10,11,8],
+      [3,12,9],
+      [9,7,3],
+      [0,14,4],
+      [13,4,14],
+      [15,2,6],
+      [6,16,15],
+      [18,5,2],
+      [18,15,17],
+      [15,18,2],
+      [9,8,14],
+      [0,7,9],
+      [9,14,0],
+      [19,6,1],
+      [6,19,16],
+      [12,3,5],
+      [5,18,12],
+      [18,17,11],
+      [11,10,18],
+      [20,11,17],
+      [13,21,19],
+      [1,4,13],
+      [13,19,1],
+      [11,20,21],
+      [21,13,11],
+      [9,12,10],
+      [18,10,12],
+      [20,17,15],
+      [15,16,20],
+      [16,19,21],
+      [21,20,16],
+      [14,8,13],
+      [11,13,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.53,-14.405],[-1.293,-15.4]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.24,0.72],[5.32,7.72,0.58],[8.62,11.01,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 11.65,
+    sill: true,
+    ledge: 4.76,
+    top: {"center":2.18,"width":3.27,"peak":14.65,"eave":11.5,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-1037-amsterdam",
+  name: "Prinsengracht 1037",
+  description: "De gevel aan de waterzijde is circa 4,35 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01526/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

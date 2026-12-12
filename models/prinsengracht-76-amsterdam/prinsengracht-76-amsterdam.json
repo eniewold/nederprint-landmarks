@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 76",
+  "file": "prinsengracht-76-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120821.74,
+    487865.22
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.44,
+  "groundSamplePoints": [
+    [
+      5.879,
+      -6.776
+    ],
+    [
+      5.241,
+      -7.891
+    ],
+    [
+      6.517,
+      -5.661
+    ],
+    [
+      6.79,
+      -7.298
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173304"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,14 m breed met tuitgevel. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.45,
+    "highestPointM": 18.87
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01905/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173304"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-76-amsterdam-1-1000.stl"
+  ]
+}

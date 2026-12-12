@@ -1,0 +1,47 @@
+{
+  "name": "Plantage Muidergracht 22",
+  "file": "plantage-muidergracht-22-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122817.99,
+    486347.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.729,
+  "groundSamplePoints": [
+    [
+      -29.928,
+      7.774
+    ],
+    [
+      21.325,
+      -21.707
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170826"
+  ],
+  "description": "De gevel aan de waterzijde is circa 56,43 m breed met een uitstekende daklijst. Het model heeft 19 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.739,
+    "highestPointM": 19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000871/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170826"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-muidergracht-22-amsterdam-1-1000.stl"
+  ]
+}

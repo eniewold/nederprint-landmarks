@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 153",
+  "file": "prinsengracht-153-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120937.48,
+    487938.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.85,
+  "groundSamplePoints": [
+    [
+      -12.378,
+      7.178
+    ],
+    [
+      -11.657,
+      8.407
+    ],
+    [
+      -13.099,
+      5.949
+    ],
+    [
+      -13.284,
+      7.709
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167719"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,7 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.86,
+    "highestPointM": 17.06
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02006/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167719"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-153-amsterdam-1-1000.stl"
+  ]
+}

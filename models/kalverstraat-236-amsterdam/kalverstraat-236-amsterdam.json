@@ -1,0 +1,55 @@
+{
+  "name": "Kalverstraat 236",
+  "file": "kalverstraat-236-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121326.64,
+    486708.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.233,
+  "groundSamplePoints": [
+    [
+      2.822,
+      -3.087
+    ],
+    [
+      1.996,
+      -3.631
+    ],
+    [
+      3.647,
+      -2.542
+    ],
+    [
+      1.074,
+      -3.933
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175218"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,75 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 6 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.243,
+    "highestPointM": 19.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01582/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175218"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kalverstraat-236-amsterdam-1-1000.stl"
+  ]
+}

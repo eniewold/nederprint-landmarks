@@ -1,0 +1,105 @@
+// Ben van Meerendonkstraat 78 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012150895",
+  origin: [129158.79,484853.63],
+  groundHeight: 45.209,
+  groundSamplePoints: [[-4.203,-4.783],[-3.303,-5.573],[-5.102,-3.994],[-4.895,-5.573]],
+  groundNapM: 2.219,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [1.7,5.134,-0.55],
+      [4.875,2.346,-0.55],
+      [5.04,2.533,-0.55],
+      [5.259,2.341,-0.55],
+      [-1.512,-5.347,-0.55],
+      [-5.111,-2.19,-0.55],
+      [1.641,5.516,-0.55],
+      [1.864,5.323,-0.55],
+      [1.051,-2.435,-0.55],
+      [-2.674,0.591,-0.55],
+      [-2.674,0.591,9.244],
+      [-2.674,0.591,6.339],
+      [1.051,-2.435,6.147],
+      [1.051,-2.435,9.155],
+      [5.04,2.533,9.152],
+      [4.875,2.346,9.153],
+      [5.259,2.341,9.147],
+      [-1.512,-5.347,6.279],
+      [1.7,5.134,9.231],
+      [1.864,5.323,9.23],
+      [1.641,5.516,9.236],
+      [-5.111,-2.19,6.465],
+    ],
+    faces: [
+      [1,2,3],
+      [9,4,5],
+      [0,6,7],
+      [1,3,8],
+      [4,9,8],
+      [6,0,9],
+      [0,1,8],
+      [8,9,0],
+      [13,11,12],
+      [11,13,10],
+      [14,2,1],
+      [1,15,14],
+      [2,14,16],
+      [16,3,2],
+      [8,12,4],
+      [17,4,12],
+      [7,19,0],
+      [18,0,19],
+      [6,20,19],
+      [19,7,6],
+      [17,5,4],
+      [5,17,21],
+      [11,6,9],
+      [11,10,20],
+      [6,11,20],
+      [11,9,5],
+      [5,21,11],
+      [3,16,12],
+      [12,8,3],
+      [13,12,16],
+      [0,18,15],
+      [15,1,0],
+      [17,12,11],
+      [11,21,17],
+      [16,14,15],
+      [10,13,18],
+      [19,20,18],
+      [16,15,13],
+      [10,18,20],
+      [15,18,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.112,-2.19],[-1.513,-5.347]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.86,0.72],[4.05,5.63,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 6.27,
+    sill: false,
+    ledge: 3.38,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "ben-van-meerendonkstraat-78-amsterdam",
+  name: "Ben van Meerendonkstraat 78",
+  description: "De gevel aan de waterzijde is circa 4,79 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_14-30-30_00090/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

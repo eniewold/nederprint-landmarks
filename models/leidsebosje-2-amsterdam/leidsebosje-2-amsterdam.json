@@ -1,0 +1,55 @@
+{
+  "name": "Leidsebosje 2",
+  "file": "leidsebosje-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120498.52,
+    486284.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.634,
+  "groundSamplePoints": [
+    [
+      2.837,
+      2.964
+    ],
+    [
+      1.419,
+      4.324
+    ],
+    [
+      4.256,
+      1.604
+    ],
+    [
+      3.564,
+      3.722
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012243136"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,86 m breed. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.644,
+    "highestPointM": 4.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001968/pano_0000_000121/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012243136"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsebosje-2-amsterdam-1-1000.stl"
+  ]
+}

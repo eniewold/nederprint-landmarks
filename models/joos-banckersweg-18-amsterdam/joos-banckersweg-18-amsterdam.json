@@ -1,0 +1,55 @@
+{
+  "name": "Joos Banckersweg 18",
+  "file": "joos-banckersweg-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118830.05,
+    487677.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.473,
+  "groundSamplePoints": [
+    [
+      -35.455,
+      -6.107
+    ],
+    [
+      -36.859,
+      1.52
+    ],
+    [
+      -34.051,
+      -13.734
+    ],
+    [
+      -36.488,
+      -6.297
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012116190"
+  ],
+  "description": "De gevel aan de waterzijde is circa 31,02 m breed met een uitstekende daklijst. Het model heeft 11 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.483,
+    "highestPointM": 11.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/03/29/TMX7316010203-002066/pano_0000_001727/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012116190"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "joos-banckersweg-18-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Houtmankade 29",
+  "file": "houtmankade-29-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120861.5,
+    489209.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.426,
+  "groundSamplePoints": [
+    [
+      -5.83,
+      1.419
+    ],
+    [
+      -6.419,
+      -0.624
+    ],
+    [
+      -5.241,
+      3.461
+    ],
+    [
+      -6.839,
+      1.709
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012161916"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,5 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.436,
+    "highestPointM": 19.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_10-48-55_00138/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012161916"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "houtmankade-29-amsterdam-1-1000.stl"
+  ]
+}

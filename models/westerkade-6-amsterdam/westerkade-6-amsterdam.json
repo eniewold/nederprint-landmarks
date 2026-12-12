@@ -1,0 +1,55 @@
+{
+  "name": "Westerkade 6",
+  "file": "westerkade-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120347.94,
+    487780.22
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.865,
+  "groundSamplePoints": [
+    [
+      4.109,
+      -1.671
+    ],
+    [
+      5.381,
+      1.528
+    ],
+    [
+      2.837,
+      -4.87
+    ],
+    [
+      5.085,
+      -2.059
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168168"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,77 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.875,
+    "highestPointM": 17.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track15_Sphere_00024/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168168"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerkade-6-amsterdam-1-1000.stl"
+  ]
+}

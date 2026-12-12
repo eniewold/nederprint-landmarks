@@ -1,0 +1,55 @@
+{
+  "name": "Oudeschans 16 · pand 170373",
+  "file": "oudeschans-16-12170373-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122140.36,
+    487224.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.889,
+  "groundSamplePoints": [
+    [
+      2.765,
+      -2.919
+    ],
+    [
+      4.4,
+      -1.63
+    ],
+    [
+      1.13,
+      -4.208
+    ],
+    [
+      3.415,
+      -3.744
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170373"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,33 m breed. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.899,
+    "highestPointM": 13.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00508/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170373"
+  ],
+  "attribution": "© 3DBAG door tudelft3d en 3DGI, https://docs.3dbag.nl/nl/copyright/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "oudeschans-16-12170373-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Keizersgracht 514 · pand 571274",
+  "file": "keizersgracht-514-12571274-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120901.95,
+    486541.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.89,
+  "groundSamplePoints": [
+    [
+      1.596,
+      -1.937
+    ],
+    [
+      2.351,
+      -2.666
+    ],
+    [
+      1.794,
+      -1.732
+    ],
+    [
+      2.549,
+      -2.461
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571274"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,27 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.9,
+    "highestPointM": 2.8
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00174/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00174/equirectangular/panorama_4000.jpg"
+  ],
+  "attribution": "Gemeente Amsterdam, panoramabeeld 2025-06-16. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  "printFiles": [
+    "keizersgracht-514-12571274-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Pand bij Binnenamstel (091429)",
+  "file": "pand-bij-binnenamstel-091429-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121545.52,
+    486691.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.544,
+  "groundSamplePoints": [
+    [
+      3.053,
+      0.054
+    ],
+    [
+      3.066,
+      -0.526
+    ],
+    [
+      3.039,
+      0.634
+    ],
+    [
+      4.102,
+      0.078
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100091429"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,4 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.554,
+    "highestPointM": 2.8
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01179/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121540,486686,121551,486696&WIDTH=22&HEIGHT=20&FORMAT=GeoTIFF"
+  ],
+  "attribution": "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  "printFiles": [
+    "pand-bij-binnenamstel-091429-amsterdam-1-1000.stl"
+  ]
+}

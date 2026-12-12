@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Achtergracht 100",
+  "file": "nieuwe-achtergracht-100-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122431.33,
+    486168.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.496,
+  "groundSamplePoints": [
+    [
+      -4.815,
+      14.875
+    ],
+    [
+      -15.663,
+      11.518
+    ],
+    [
+      6.033,
+      18.232
+    ],
+    [
+      -5.125,
+      15.878
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253824"
+  ],
+  "description": "De gevel aan de waterzijde is circa 45,42 m breed met een uitstekende daklijst. Het model heeft 21 vensterassen en 8 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.506,
+    "highestPointM": 26.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02285/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253824"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-achtergracht-100-amsterdam-1-1000.stl"
+  ]
+}

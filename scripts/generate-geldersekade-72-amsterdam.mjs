@@ -1,0 +1,105 @@
+// Geldersekade 72 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182365",
+  origin: [121895.48,487528.25],
+  groundHeight: 44.597,
+  groundSamplePoints: [[4.84,-2.596],[4.583,-3.379],[5.096,-1.814],[5.837,-2.923]],
+  groundNapM: 1.607,
+  parts: [
+  {
+    vertices: [
+      [-4.291,0.796,-0.55],
+      [-2.774,3.623,-0.55],
+      [4.069,-0.608,-0.55],
+      [3.043,-3.738,-0.55],
+      [-3.446,2.372,-0.55],
+      [-3.806,0.497,-0.55],
+      [3.543,-2.211,-0.55],
+      [-3.446,2.372,11.488],
+      [-3.446,2.372,3.971],
+      [-2.53,1.782,4.11],
+      [-2.53,1.782,11.511],
+      [-2.841,1.233,4.094],
+      [-2.841,1.233,11.742],
+      [4.069,-0.608,11.085],
+      [-2.774,3.623,10.968],
+      [3.043,-3.738,9.341],
+      [3.543,-2.211,11.691],
+      [-4.291,0.796,3.931],
+      [-2.954,1.034,11.402],
+      [-2.954,1.034,4.088],
+      [-3.806,0.497,4.004],
+      [-3.806,0.497,10.103],
+    ],
+    faces: [
+      [5,0,4],
+      [4,1,2],
+      [6,3,5],
+      [5,4,2],
+      [2,6,5],
+      [7,8,9],
+      [9,10,7],
+      [10,9,11],
+      [11,12,10],
+      [1,14,2],
+      [13,2,14],
+      [8,1,4],
+      [8,7,14],
+      [1,8,14],
+      [6,16,15],
+      [15,3,6],
+      [2,13,6],
+      [16,6,13],
+      [17,4,0],
+      [4,17,8],
+      [20,21,19],
+      [18,19,21],
+      [17,0,5],
+      [5,20,17],
+      [20,5,3],
+      [20,15,21],
+      [15,20,3],
+      [18,11,19],
+      [11,18,12],
+      [10,12,13],
+      [14,7,10],
+      [16,13,12],
+      [14,10,13],
+      [17,20,19],
+      [9,8,11],
+      [19,11,8],
+      [17,19,8],
+      [18,21,15],
+      [15,16,12],
+      [12,18,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.044,-3.741],[4.069,-0.611]],
+    margin: 0.24,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.7,3.42,0.72],[4.25,6.41,0.65],[7.33,9.48,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 10.4,
+    sill: false,
+    ledge: 3.77,
+    top: {"center":1.65,"width":2.21,"peak":14.78,"eave":10.25,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "geldersekade-72-amsterdam",
+  name: "Geldersekade 72",
+  description: "De gevel aan de waterzijde is circa 3,29 m breed met halsgevel. Het model heeft 1 vensteras en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track19_Sphere_00488/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

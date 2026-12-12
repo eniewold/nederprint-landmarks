@@ -1,0 +1,105 @@
+// Staalstraat 4 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177775",
+  origin: [121596.94,486815.47],
+  groundHeight: 44.271,
+  groundSamplePoints: [[1.767,7.212],[0.515,7.324],[3.019,7.1],[1.86,8.258]],
+  groundNapM: 1.281,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-4.308,-4.07,-0.55],
+      [-3.282,-1.489,-0.55],
+      [-0.857,6.08,-0.55],
+      [4.151,5.631,-0.55],
+      [0.689,-7.056,-0.55],
+      [-0.915,-6.097,-0.55],
+      [1.361,-4.591,-0.55],
+      [-1.127,5.236,-0.55],
+      [-0.956,-3.902,13.708],
+      [-0.956,-3.902,13.331],
+      [-0.956,-3.902,2.683],
+      [1.361,-4.591,2.673],
+      [1.361,-4.591,13.789],
+      [-0.915,-6.097,13.714],
+      [-0.915,-6.097,3.017],
+      [-0.857,6.08,13.569],
+      [-1.127,5.236,11.739],
+      [-1.127,5.236,13.573],
+      [4.151,5.631,13.729],
+      [-3.282,-1.489,7.747],
+      [-4.308,-4.07,5.768],
+      [0.689,-7.056,3.085],
+    ],
+    faces: [
+      [5,0,1],
+      [7,2,3],
+      [6,4,5],
+      [6,1,7],
+      [7,3,6],
+      [1,6,5],
+      [9,10,11],
+      [9,12,8],
+      [12,9,11],
+      [10,9,14],
+      [13,14,9],
+      [16,2,7],
+      [16,17,15],
+      [2,16,15],
+      [2,15,3],
+      [18,3,15],
+      [3,18,11],
+      [11,6,3],
+      [12,11,18],
+      [20,1,0],
+      [1,20,19],
+      [19,7,1],
+      [7,19,16],
+      [14,5,4],
+      [4,21,14],
+      [14,0,5],
+      [14,13,20],
+      [0,14,20],
+      [6,11,4],
+      [21,4,11],
+      [17,16,9],
+      [9,8,17],
+      [9,16,19],
+      [9,20,13],
+      [20,9,19],
+      [10,14,11],
+      [21,11,14],
+      [18,15,17],
+      [8,12,17],
+      [18,17,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.15,5.643],[-0.858,6.092]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.21,0.72],[4.4,6.57,0.65],[7.58,9.75,0.65],[10.76,12.93,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.57,
+    sill: false,
+    ledge: 3.73,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "staalstraat-4-amsterdam",
+  name: "Staalstraat 4",
+  description: "De gevel aan de waterzijde is circa 5,03 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/04/26/TMX7316010203-002546/pano_0000_000108/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

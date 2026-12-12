@@ -1,0 +1,55 @@
+{
+  "name": "Rapenburgerplein 100",
+  "file": "rapenburgerplein-100-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122597.2,
+    487042.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 46.032,
+  "groundSamplePoints": [
+    [
+      2.984,
+      -2.843
+    ],
+    [
+      2.743,
+      -3.094
+    ],
+    [
+      3.224,
+      -2.592
+    ],
+    [
+      3.742,
+      -3.569
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185927"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,15 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 3.042,
+    "highestPointM": 3.37
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01631/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185927"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rapenburgerplein-100-amsterdam-1-1000.stl"
+  ]
+}

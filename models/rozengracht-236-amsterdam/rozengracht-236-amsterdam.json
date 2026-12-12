@@ -1,0 +1,55 @@
+{
+  "name": "Rozengracht 236",
+  "file": "rozengracht-236-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120110.03,
+    487270.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.106,
+  "groundSamplePoints": [
+    [
+      -3.703,
+      10.202
+    ],
+    [
+      -5.134,
+      9.682
+    ],
+    [
+      -2.273,
+      10.722
+    ],
+    [
+      -4.062,
+      11.189
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169826"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,09 m breed. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.116,
+    "highestPointM": 18.9
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001967/pano_0000_001077/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169826"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-236-amsterdam-1-1000.stl"
+  ]
+}

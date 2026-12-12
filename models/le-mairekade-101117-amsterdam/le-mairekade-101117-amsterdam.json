@@ -1,0 +1,55 @@
+{
+  "name": "Le Mairekade 101–117",
+  "file": "le-mairekade-101117-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120639.47,
+    489177.58
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.282,
+  "groundSamplePoints": [
+    [
+      1.741,
+      7.211
+    ],
+    [
+      -1.436,
+      7.896
+    ],
+    [
+      4.917,
+      6.525
+    ],
+    [
+      1.962,
+      8.237
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012099922"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,0 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.292,
+    "highestPointM": 13.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/26/TMX7316010203-002548/pano_0000_001470/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012099922"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "le-mairekade-101117-amsterdam-1-1000.stl"
+  ]
+}

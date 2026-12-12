@@ -1,0 +1,55 @@
+{
+  "name": "Oostersekade 4",
+  "file": "oostersekade-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122267.18,
+    487185.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.613,
+  "groundSamplePoints": [
+    [
+      4.661,
+      4.194
+    ],
+    [
+      5.307,
+      3.655
+    ],
+    [
+      4.016,
+      4.734
+    ],
+    [
+      5.335,
+      5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182657"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,37 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.623,
+    "highestPointM": 19.46
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03862/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182657"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oostersekade-4-amsterdam-1-1000.stl"
+  ]
+}

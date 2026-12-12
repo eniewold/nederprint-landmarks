@@ -1,0 +1,55 @@
+{
+  "name": "Kloveniersburgwal 43",
+  "file": "kloveniersburgwal-43-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121751.38,
+    487096.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.856,
+  "groundSamplePoints": [
+    [
+      -6.866,
+      4.268
+    ],
+    [
+      -7.4,
+      3.337
+    ],
+    [
+      -6.332,
+      5.199
+    ],
+    [
+      -7.777,
+      4.79
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165016"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,32 m breed met halsgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.866,
+    "highestPointM": 17.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03178/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165016"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kloveniersburgwal-43-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Singel 12",
+  "file": "singel-12-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121407.432,
+    488023.256
+  ],
+  "xAxis": [
+    0.582177771,
+    0.813061525
+  ],
+  "groundHeight": 45.172,
+  "groundSamplePoints": [
+    [
+      2.5668,
+      -1.35
+    ],
+    [
+      3.8497,
+      -1.3502
+    ],
+    [
+      1.2831,
+      -1.3505
+    ],
+    [
+      2.5658,
+      -2.3999
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179482"
+  ],
+  "description": "Smalle hoge lijstgevel met vier verdiepingsrijen, hoge winkelpui en een uitkragende kroonlijst op drie consoles.",
+  "realWorld": {
+    "groundNapM": 2.182,
+    "facadeWidthM": 5.1325,
+    "highestPointM": 18.06
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01046/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179482",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-12-amsterdam-1-1000.stl"
+  ]
+}

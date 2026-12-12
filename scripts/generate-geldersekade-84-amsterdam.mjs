@@ -1,0 +1,107 @@
+// Geldersekade 84 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182294",
+  origin: [121881.1,487481.41],
+  groundHeight: 44.76,
+  groundSamplePoints: [[4.245,-1.643],[3.385,-4.596],[5.105,1.309],[5.253,-1.937]],
+  groundNapM: 1.77,
+  parts: [
+  {
+    vertices: [
+      [-5.551,-2.965,-0.55],
+      [0.289,7.172,-0.55],
+      [4.668,4.643,-0.55],
+      [2.983,-1.252,-0.55],
+      [1.229,-7.168,-0.55],
+      [-2.871,-4.626,-0.55],
+      [1.433,6.512,-0.55],
+      [-1.414,4.218,-0.55],
+      [4.668,4.643,14.468],
+      [1.433,6.512,10.956],
+      [1.433,6.512,14.506],
+      [-0.537,1.415,10.858],
+      [-0.537,1.415,14.49],
+      [-1.414,4.218,11.186],
+      [-1.414,4.218,10.041],
+      [-5.551,-2.965,13.637],
+      [-0.537,1.415,8.776],
+      [-1.103,3.223,10.331],
+      [-2.871,-4.626,14.47],
+      [-2.871,-4.626,9.29],
+      [1.229,-7.168,14.421],
+      [0.289,7.172,10.347],
+      [2.983,-1.252,14.444],
+    ],
+    faces: [
+      [5,0,7],
+      [7,1,6],
+      [7,2,3],
+      [3,4,5],
+      [2,7,6],
+      [7,3,5],
+      [9,10,8],
+      [2,6,9],
+      [9,8,2],
+      [12,9,11],
+      [9,12,10],
+      [14,7,0],
+      [14,15,13],
+      [15,14,0],
+      [16,11,17],
+      [13,17,14],
+      [19,5,4],
+      [19,20,18],
+      [20,19,4],
+      [14,1,7],
+      [1,14,21],
+      [3,22,20],
+      [20,4,3],
+      [2,8,22],
+      [22,3,2],
+      [1,21,6],
+      [9,6,21],
+      [19,0,5],
+      [0,19,15],
+      [11,16,19],
+      [11,18,12],
+      [18,11,19],
+      [17,11,9],
+      [21,14,9],
+      [17,9,14],
+      [13,15,17],
+      [19,16,15],
+      [17,15,16],
+      [8,10,12],
+      [20,22,18],
+      [12,18,22],
+      [8,12,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.229,-7.171],[4.669,4.639]],
+    margin: 0.24,
+    bays: 6,
+    entrance: 0,
+    storeys: [[0.53,3.97,0.72],[5.05,7.35,0.58],[8.25,10.55,0.58],[11.45,13.75,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 14.39,
+    sill: false,
+    ledge: 4.49,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "geldersekade-84-amsterdam",
+  name: "Geldersekade 84",
+  description: "De gevel aan de waterzijde is circa 12,3 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track19_Sphere_00497/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

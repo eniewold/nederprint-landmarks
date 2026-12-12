@@ -1,0 +1,108 @@
+// Groenburgwal 49 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169335",
+  origin: [121698.63,486844.24],
+  groundHeight: 43.672,
+  groundSamplePoints: [[-8.596,4.538],[-7.84,5.81],[-9.351,3.266],[-9.499,5.074]],
+  groundNapM: 0.682,
+  parts: [
+  {
+    vertices: [
+      [-8.944,1.292,-0.55],
+      [-5.922,6.38,-0.55],
+      [10.661,-3.382,-0.55],
+      [8.761,-6.268,-0.55],
+      [0.545,-1.582,-0.55],
+      [-0.636,-3.52,-0.55],
+      [2.356,1.507,-0.55],
+      [0.623,-1.627,-0.55],
+      [-7.383,3.92,-0.55],
+      [-7.383,3.92,13.751],
+      [-8.944,1.292,8.91],
+      [-5.922,6.38,9.172],
+      [-0.636,-3.52,8.926],
+      [0.545,-1.582,12.518],
+      [0.623,-1.627,9.356],
+      [0.623,-1.627,12.519],
+      [8.761,-6.268,9.307],
+      [10.661,-3.382,9.313],
+      [1.0,-0.945,13.752],
+      [1.0,-0.945,9.357],
+      [2.327,1.454,9.363],
+      [2.356,1.507,9.364],
+      [2.356,1.507,9.268],
+    ],
+    faces: [
+      [6,2,3],
+      [6,7,4],
+      [4,5,0],
+      [8,1,6],
+      [7,6,3],
+      [4,0,8],
+      [8,6,4],
+      [10,8,0],
+      [8,10,9],
+      [11,1,8],
+      [8,9,11],
+      [10,0,5],
+      [5,12,10],
+      [4,13,12],
+      [12,5,4],
+      [14,4,7],
+      [14,15,13],
+      [4,14,13],
+      [2,17,16],
+      [16,3,2],
+      [19,20,18],
+      [21,22,20],
+      [19,18,15],
+      [15,14,19],
+      [16,7,3],
+      [7,16,14],
+      [22,21,17],
+      [2,6,22],
+      [22,17,2],
+      [1,11,6],
+      [22,6,11],
+      [13,18,9],
+      [9,10,12],
+      [18,13,15],
+      [9,12,13],
+      [14,16,19],
+      [20,19,17],
+      [17,21,20],
+      [16,17,19],
+      [9,18,11],
+      [22,11,20],
+      [20,11,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.924,6.393],[-8.946,1.304]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.6,3.18,0.72],[4.06,6.06,0.65],[7.03,9.03,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 9.95,
+    sill: false,
+    ledge: 3.62,
+    top: {"center":2.96,"width":4.84,"peak":13.6,"eave":9.8,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "groenburgwal-49-amsterdam",
+  name: "Groenburgwal 49",
+  description: "De gevel aan de waterzijde is circa 5,92 m breed met tuitgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00001/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

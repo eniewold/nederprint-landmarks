@@ -1,0 +1,55 @@
+{
+  "name": "Looiersgracht 27–29",
+  "file": "looiersgracht-2729-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120540.58,
+    486826.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.281,
+  "groundSamplePoints": [
+    [
+      -3.632,
+      7.289
+    ],
+    [
+      -7.096,
+      5.49
+    ],
+    [
+      -0.167,
+      9.088
+    ],
+    [
+      -4.116,
+      8.221
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168828"
+  ],
+  "description": "De gevel aan de waterzijde is circa 15,61 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.291,
+    "highestPointM": 15.26
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track04_Sphere_00091/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168828"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "looiersgracht-2729-amsterdam-1-1000.stl"
+  ]
+}

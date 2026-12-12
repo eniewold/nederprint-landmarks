@@ -1,0 +1,55 @@
+{
+  "name": "Prinseneiland 5",
+  "file": "prinseneiland-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120979.26,
+    488772.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.453,
+  "groundSamplePoints": [
+    [
+      17.207,
+      -1.411
+    ],
+    [
+      17.292,
+      0.111
+    ],
+    [
+      17.122,
+      -2.934
+    ],
+    [
+      18.255,
+      -1.47
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176903"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,1 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.463,
+    "highestPointM": 16.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00649/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176903"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinseneiland-5-amsterdam-1-1000.stl"
+  ]
+}

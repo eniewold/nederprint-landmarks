@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Doelenstraat 10",
+  "file": "nieuwe-doelenstraat-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121461.42,
+    486759.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.911,
+  "groundSamplePoints": [
+    [
+      12.029,
+      -13.056
+    ],
+    [
+      13.905,
+      -11.924
+    ],
+    [
+      10.154,
+      -14.188
+    ],
+    [
+      9.999,
+      -14.601
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168239"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,89 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.079,
+    "highestPointM": 25.92
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_001285/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168239"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-doelenstraat-10-amsterdam-1-1000.stl"
+  ]
+}

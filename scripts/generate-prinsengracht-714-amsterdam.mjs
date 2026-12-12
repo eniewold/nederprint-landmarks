@@ -1,0 +1,108 @@
+// Prinsengracht 714 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179168",
+  origin: [121444.72,486070.54],
+  groundHeight: 43.776,
+  groundSamplePoints: [[1.962,9.2],[0.921,9.441],[3.003,8.958],[2.199,10.222]],
+  groundNapM: 0.786,
+  parts: [
+  {
+    vertices: [
+      [-0.427,8.381,-0.55],
+      [3.739,7.415,-0.55],
+      [-0.151,-9.475,-0.55],
+      [-3.125,-8.79,-0.55],
+      [-1.829,-3.175,-0.55],
+      [-3.026,-2.899,-0.55],
+      [-1.847,-3.251,-0.55],
+      [1.708,7.886,-0.55],
+      [1.095,-4.067,-0.55],
+      [-0.427,8.381,10.348],
+      [-3.026,-2.899,10.243],
+      [-1.829,-3.175,12.325],
+      [-1.847,-3.251,10.668],
+      [-3.125,-8.79,10.677],
+      [3.739,7.415,10.509],
+      [1.708,7.886,14.064],
+      [-0.151,-9.475,10.806],
+      [-1.847,-3.251,12.324],
+      [-0.858,-3.525,10.711],
+      [-0.858,-3.525,14.062],
+      [1.095,-4.067,10.797],
+      [1.095,-4.067,10.608],
+      [0.991,-4.038,10.792],
+    ],
+    faces: [
+      [8,6,4],
+      [4,5,0],
+      [8,7,1],
+      [3,8,2],
+      [8,3,6],
+      [7,4,0],
+      [7,8,4],
+      [10,0,5],
+      [0,10,9],
+      [10,5,4],
+      [4,11,10],
+      [12,6,3],
+      [3,13,12],
+      [7,15,14],
+      [14,1,7],
+      [13,3,2],
+      [2,16,13],
+      [0,9,7],
+      [15,7,9],
+      [12,4,6],
+      [12,17,11],
+      [4,12,11],
+      [17,12,18],
+      [18,19,17],
+      [21,22,20],
+      [19,18,22],
+      [21,20,16],
+      [2,8,21],
+      [21,16,2],
+      [1,14,8],
+      [21,8,14],
+      [11,19,15],
+      [15,9,10],
+      [19,11,17],
+      [15,10,11],
+      [12,13,18],
+      [22,18,16],
+      [16,20,22],
+      [13,16,18],
+      [15,19,14],
+      [21,14,22],
+      [22,14,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.739,7.401],[-0.426,8.368]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.14,0.72],[5.22,7.52,0.58],[8.42,10.71,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.35,
+    sill: true,
+    ledge: 4.66,
+    top: {"center":2.14,"width":3.2,"peak":13.97,"eave":11.2,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-714-amsterdam",
+  name: "Prinsengracht 714",
+  description: "De gevel aan de waterzijde is circa 4,28 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01320/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

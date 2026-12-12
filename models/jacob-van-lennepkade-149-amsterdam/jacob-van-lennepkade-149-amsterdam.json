@@ -1,0 +1,55 @@
+{
+  "name": "Jacob van Lennepkade 149",
+  "file": "jacob-van-lennepkade-149-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119439.02,
+    486260.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.538,
+  "groundSamplePoints": [
+    [
+      -3.061,
+      8.348
+    ],
+    [
+      -4.203,
+      7.955
+    ],
+    [
+      -1.919,
+      8.741
+    ],
+    [
+      -3.403,
+      9.341
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012160000"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,83 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.548,
+    "highestPointM": 15.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_10-03-10_00424/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012160000"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jacob-van-lennepkade-149-amsterdam-1-1000.stl"
+  ]
+}

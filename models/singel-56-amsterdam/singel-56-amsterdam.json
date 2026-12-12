@@ -1,0 +1,56 @@
+{
+  "name": "Singel 56",
+  "file": "singel-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121310.36,
+    487881.209
+  ],
+  "xAxis": [
+    0.56259148,
+    0.82673504
+  ],
+  "groundHeight": 43.744,
+  "groundSamplePoints": [
+    [
+      2.9146,
+      -1.3502
+    ],
+    [
+      1.4571,
+      -1.3502
+    ],
+    [
+      4.3722,
+      -1.3502
+    ],
+    [
+      2.9152,
+      -2.3997
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175321"
+  ],
+  "description": "Hoog smal huis met een verhoogde linkeringang, een rond bovenlicht en een centrale boogopening in het hoofdgestel.",
+  "realWorld": {
+    "groundNapM": 0.754,
+    "facadeWidthM": 5.8302,
+    "highestPointM": 18.56
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00925/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175321",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-56-amsterdam-1-1000.stl"
+  ]
+}

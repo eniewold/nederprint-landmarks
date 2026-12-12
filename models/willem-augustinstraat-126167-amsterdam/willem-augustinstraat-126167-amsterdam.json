@@ -1,0 +1,55 @@
+{
+  "name": "Willem Augustinstraat 126–167",
+  "file": "willem-augustinstraat-126167-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    117691.9,
+    487638.39
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.346,
+  "groundSamplePoints": [
+    [
+      2.43,
+      9.196
+    ],
+    [
+      11.276,
+      6.855
+    ],
+    [
+      -6.416,
+      11.536
+    ],
+    [
+      2.698,
+      10.211
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012239154"
+  ],
+  "description": "De gevel aan de waterzijde is circa 36,6 m breed met een uitstekende daklijst. Het model heeft 12 vensterassen en 9 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.356,
+    "highestPointM": 31.27
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-02_10-16-10_01495/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012239154"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willem-augustinstraat-126167-amsterdam-1-1000.stl"
+  ]
+}

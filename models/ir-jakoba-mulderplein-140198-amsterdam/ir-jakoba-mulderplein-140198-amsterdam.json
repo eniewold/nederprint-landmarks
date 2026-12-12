@@ -1,0 +1,55 @@
+{
+  "name": "Ir. Jakoba Mulderplein 140–198",
+  "file": "ir-jakoba-mulderplein-140198-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123504.8,
+    486526.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.074,
+  "groundSamplePoints": [
+    [
+      7.853,
+      -7.932
+    ],
+    [
+      5.999,
+      -9.767
+    ],
+    [
+      9.708,
+      -6.097
+    ],
+    [
+      5.907,
+      -8.158
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180761"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,51 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 7 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.084,
+    "highestPointM": 30.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00622/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180761"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ir-jakoba-mulderplein-140198-amsterdam-1-1000.stl"
+  ]
+}

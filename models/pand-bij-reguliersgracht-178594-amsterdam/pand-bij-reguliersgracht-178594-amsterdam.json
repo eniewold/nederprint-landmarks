@@ -1,0 +1,53 @@
+{
+  "name": "Pand bij Reguliersgracht (178594)",
+  "file": "pand-bij-reguliersgracht-178594-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121566.29,
+    486161.84
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.501,
+  "groundSamplePoints": [
+    [
+      -3.434,
+      -0.058
+    ],
+    [
+      -3.208,
+      1.486
+    ],
+    [
+      -3.66,
+      -1.602
+    ],
+    [
+      -4.473,
+      0.094
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178594"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,24 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.511,
+    "highestPointM": 5.49
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02012/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121560,486155,121573,486169&WIDTH=26&HEIGHT=28&FORMAT=GeoTIFF"
+  ],
+  "attribution": "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  "printFiles": [
+    "pand-bij-reguliersgracht-178594-amsterdam-1-1000.stl"
+  ]
+}

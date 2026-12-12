@@ -1,0 +1,55 @@
+{
+  "name": "Louise Wentstraat 125–137",
+  "file": "louise-wentstraat-125137-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123366.49,
+    486505.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.431,
+  "groundSamplePoints": [
+    [
+      -10.273,
+      3.392
+    ],
+    [
+      -9.389,
+      4.274
+    ],
+    [
+      -11.158,
+      2.511
+    ],
+    [
+      -11.014,
+      4.136
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181498"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,92 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.441,
+    "highestPointM": 18.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00459/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181498"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "louise-wentstraat-125137-amsterdam-1-1000.stl"
+  ]
+}

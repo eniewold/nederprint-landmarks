@@ -1,0 +1,52 @@
+{
+  "name": "Singel 9",
+  "file": "singel-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121405.298,
+    487932.782
+  ],
+  "xAxis": [
+    -0.556063302,
+    -0.831139943
+  ],
+  "groundHeight": 43.815,
+  "groundSamplePoints": [
+    [
+      5.753,
+      -1.35
+    ],
+    [
+      2.877,
+      -1.35
+    ],
+    [
+      8.629,
+      -1.349
+    ],
+    [
+      5.753,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179411"
+  ],
+  "description": "Vier geledingen met gekoppelde vensters. De hogere reeks laaddeuren staat rechts van het midden en is verbreed met smalle zijlichten. Ook de bakstenen gevel aan de Jeroenensteeg heeft een eigen poort en verticale raamstroken.",
+  "realWorld": {
+    "groundNapM": 0.825,
+    "highestPointM": 14.88
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179411",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01175/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-9-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Oudezijds Achterburgwal 60 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172006",
+  origin: [121750.76,487423.42],
+  groundHeight: 44.065,
+  groundSamplePoints: [[6.673,-3.295],[7.468,-2.166],[5.878,-4.424],[7.532,-3.9]],
+  groundNapM: 1.075,
+  parts: [
+  {
+    vertices: [
+      [-5.597,2.508,-0.55],
+      [-4.25,4.901,-0.55],
+      [7.16,-0.256,-0.55],
+      [3.98,-4.771,-0.55],
+      [-6.744,-0.088,-0.55],
+      [-0.473,3.194,-0.55],
+      [6.697,-0.046,-0.55],
+      [5.32,-2.868,-0.55],
+      [-5.914,1.791,-0.55],
+      [-5.597,2.508,15.07],
+      [-5.914,1.791,16.046],
+      [-0.473,3.194,11.832],
+      [-4.25,4.901,11.67],
+      [-0.473,3.194,13.692],
+      [-1.164,1.878,13.678],
+      [-6.744,-0.088,13.549],
+      [3.98,-4.771,13.284],
+      [5.32,-2.868,16.047],
+      [7.16,-0.256,12.16],
+      [6.697,-0.046,13.639],
+      [6.697,-0.046,12.141],
+      [6.205,-1.133,13.627],
+    ],
+    faces: [
+      [7,6,2],
+      [5,4,8],
+      [5,8,0],
+      [0,1,5],
+      [6,7,5],
+      [4,5,3],
+      [3,5,7],
+      [9,0,8],
+      [8,10,9],
+      [1,12,5],
+      [11,5,12],
+      [13,11,14],
+      [12,1,0],
+      [0,9,12],
+      [16,4,3],
+      [4,16,15],
+      [15,8,4],
+      [8,15,10],
+      [7,17,16],
+      [16,3,7],
+      [2,18,7],
+      [17,7,18],
+      [11,13,20],
+      [6,5,11],
+      [19,20,13],
+      [20,6,11],
+      [19,21,20],
+      [6,20,2],
+      [18,2,20],
+      [13,14,21],
+      [21,19,13],
+      [16,10,15],
+      [10,16,17],
+      [12,9,14],
+      [14,11,12],
+      [18,20,21],
+      [10,14,9],
+      [17,18,21],
+      [14,10,17],
+      [17,21,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.979,-4.776],[7.16,-0.26]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.72,0.72],[4.8,6.92,0.58],[7.82,9.94,0.58],[10.84,12.96,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.6,
+    sill: true,
+    ledge: 4.24,
+    top: {"center":2.76,"width":4.44,"peak":15.99,"eave":13.45,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oudezijds-achterburgwal-60-amsterdam",
+  name: "Oudezijds Achterburgwal 60",
+  description: "De gevel aan de waterzijde is circa 5,52 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01573/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

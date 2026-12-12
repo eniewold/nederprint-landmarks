@@ -1,0 +1,106 @@
+// Stettineiland 5 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012252866",
+  origin: [120323.45,489623.53],
+  groundHeight: 44.2372,
+  groundSamplePoints: [[4.4001,-7.1106],[5.3234,-6.3409],[6.2466,-5.5711]],
+  groundNapM: 1.2472,
+  sourceNote: "Het peil volgt de mediaan van drie PDOK-wegmonsters in dezelfde straat achter de huizenrij, circa 2,4 m uit de achtergevel. Zo blijven de absolute 3DBAG-nokhoogten behouden zonder invloed van het water of de oplopende zijstraat. De actuele dakvorm is getoetst aan AHN6 en de BGT. Bij oudere panorama’s is de gevelverdeling geschat.",
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [1.939,-6.034,-0.55],
+      [-5.674,3.078,-0.55],
+      [-3.121,5.208,-0.55],
+      [-2.875,4.914,-0.55],
+      [-1.741,5.864,-0.55],
+      [5.633,-2.956,-0.55],
+      [0.121,-3.858,-0.55],
+      [3.597,-0.52,-0.55],
+      [-2.911,-0.23,-0.55],
+      [0.772,2.858,-0.55],
+      [-2.875,4.914,9.7128],
+      [-3.121,5.208,9.3638],
+      [-1.741,5.864,9.6998],
+      [-5.674,3.078,9.3888],
+      [-2.911,-0.23,13.3128],
+      [3.597,-0.52,9.3048],
+      [3.597,-0.52,6.4638],
+      [0.772,2.858,13.2658],
+      [1.939,-6.034,6.4728],
+      [5.633,-2.956,6.4988],
+      [0.121,-3.858,6.4418],
+      [0.121,-3.858,9.0588],
+    ],
+    faces: [
+      [6,5,0],
+      [3,8,1],
+      [1,2,3],
+      [3,4,9],
+      [5,6,7],
+      [9,8,3],
+      [8,7,6],
+      [7,8,9],
+      [2,11,3],
+      [10,3,11],
+      [3,10,12],
+      [12,4,3],
+      [13,1,8],
+      [8,14,13],
+      [1,13,11],
+      [11,2,1],
+      [9,17,16],
+      [16,7,9],
+      [15,16,17],
+      [18,0,5],
+      [5,19,18],
+      [4,12,9],
+      [17,9,12],
+      [20,6,0],
+      [0,18,20],
+      [21,20,16],
+      [16,15,21],
+      [7,16,5],
+      [19,5,16],
+      [20,8,6],
+      [20,21,14],
+      [8,20,14],
+      [13,14,10],
+      [10,11,13],
+      [17,12,10],
+      [17,10,14],
+      [20,18,19],
+      [19,16,20],
+      [15,17,14],
+      [14,21,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.74,5.861],[-5.674,3.075]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.09,0.72],[4.28,6.26,0.65],[7.27,9.26,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 9.9,
+    sill: false,
+    ledge: 3.61,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "stettineiland-5-amsterdam",
+  name: "Stettineiland 5",
+  description: "De gevel aan de waterzijde is circa 4,82 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_29_07_54_42_00122/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,105 @@
+// Entrepotdok 47 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012185601",
+  origin: [122850.74,486847.23],
+  groundHeight: 43.72,
+  groundSamplePoints: [[-4.298,-7.443],[-2.975,-8.207],[-5.621,-6.679],[-4.823,-8.352]],
+  groundNapM: 0.73,
+  parts: [
+  {
+    vertices: [
+      [0.967,7.795,-0.55],
+      [6.26,4.744,-0.55],
+      [-0.98,-7.804,-0.55],
+      [-6.271,-4.747,-0.55],
+      [4.563,1.802,-0.55],
+      [-3.298,-6.465,-0.55],
+      [-5.497,-5.194,-0.55],
+      [-0.745,4.829,-0.55],
+      [0.967,7.795,12.577],
+      [-0.745,4.829,12.7],
+      [0.289,4.24,14.634],
+      [0.289,4.24,12.685],
+      [-0.745,4.829,15.071],
+      [-6.271,-4.747,14.709],
+      [4.563,1.802,12.623],
+      [6.26,4.744,12.5],
+      [4.563,1.802,14.134],
+      [2.212,3.143,12.657],
+      [2.212,3.143,16.927],
+      [-0.98,-7.804,14.249],
+      [-3.298,-6.465,17.012],
+      [-5.497,-5.194,14.381],
+    ],
+    faces: [
+      [5,4,2],
+      [7,5,6],
+      [6,3,7],
+      [4,0,1],
+      [5,7,4],
+      [0,4,7],
+      [8,0,7],
+      [7,9,8],
+      [9,12,10],
+      [10,11,9],
+      [9,7,3],
+      [9,13,12],
+      [13,9,3],
+      [1,15,4],
+      [14,4,15],
+      [17,18,16],
+      [16,14,17],
+      [14,16,19],
+      [2,4,14],
+      [14,19,2],
+      [19,5,2],
+      [5,19,20],
+      [21,6,5],
+      [5,20,21],
+      [21,3,6],
+      [3,21,13],
+      [0,8,15],
+      [15,1,0],
+      [11,10,17],
+      [18,17,10],
+      [10,12,21],
+      [13,21,12],
+      [21,20,10],
+      [18,10,20],
+      [19,16,18],
+      [18,20,19],
+      [8,9,11],
+      [14,15,17],
+      [11,17,8],
+      [15,8,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.268,-4.746],[-0.977,-7.802]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.76,0.72],[3.95,5.7,0.65],[6.71,8.45,0.65],[9.46,11.21,0.65],[12.22,13.97,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.61,
+    sill: false,
+    ledge: 3.28,
+    top: {"center":3.06,"width":5.03,"peak":18.4,"eave":14.46,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "entrepotdok-47-amsterdam",
+  name: "Entrepotdok 47",
+  description: "De gevel aan de waterzijde is circa 6,11 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01790/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

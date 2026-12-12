@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Leliestraat 8",
+  "file": "nieuwe-leliestraat-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120710.74,
+    487692.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.818,
+  "groundSamplePoints": [
+    [
+      3.06,
+      -9.07
+    ],
+    [
+      4.364,
+      -8.631
+    ],
+    [
+      1.757,
+      -9.51
+    ],
+    [
+      3.396,
+      -10.065
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173565"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,5 m breed met halsgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.828,
+    "highestPointM": 13.01
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00034/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173565"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-leliestraat-8-amsterdam-1-1000.stl"
+  ]
+}

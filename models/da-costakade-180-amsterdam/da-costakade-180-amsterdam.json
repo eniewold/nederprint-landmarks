@@ -1,0 +1,55 @@
+{
+  "name": "Da Costakade 180",
+  "file": "da-costakade-180-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119997.1,
+    486713.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.954,
+  "groundSamplePoints": [
+    [
+      8.015,
+      3.698
+    ],
+    [
+      8.585,
+      2.328
+    ],
+    [
+      7.445,
+      5.068
+    ],
+    [
+      8.985,
+      4.101
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012152709"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,94 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.964,
+    "highestPointM": 17.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_08-46-40_01623/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012152709"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "da-costakade-180-amsterdam-1-1000.stl"
+  ]
+}

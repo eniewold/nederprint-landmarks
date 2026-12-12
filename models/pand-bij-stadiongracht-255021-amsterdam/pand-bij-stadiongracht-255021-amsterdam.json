@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Stadiongracht (255021)",
+  "file": "pand-bij-stadiongracht-255021-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118750.25,
+    484507.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.689,
+  "groundSamplePoints": [
+    [
+      0.028,
+      -2.733
+    ],
+    [
+      -0.791,
+      -2.726
+    ],
+    [
+      0.848,
+      -2.741
+    ],
+    [
+      0.019,
+      -3.783
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012255021"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,28 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.699,
+    "highestPointM": 2.25
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001966/pano_0000_000098/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012255021"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-stadiongracht-255021-amsterdam-1-1000.stl"
+  ]
+}

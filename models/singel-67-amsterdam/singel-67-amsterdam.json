@@ -1,0 +1,52 @@
+{
+  "name": "Singel 67",
+  "file": "singel-67-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121280.83,
+    487748.19
+  ],
+  "xAxis": [
+    -0.596785568,
+    -0.802400764
+  ],
+  "groundHeight": 43.738,
+  "groundSamplePoints": [
+    [
+      2.492,
+      -1.35
+    ],
+    [
+      3.738,
+      -1.35
+    ],
+    [
+      1.246,
+      -1.35
+    ],
+    [
+      2.493,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175186"
+  ],
+  "description": "Twee vensterlagen boven drie hoge puivakken met rechts de toegang. Een geprofileerd portaal met eigen lijst en een hoge rechte hals met ronde kuif onderscheiden het huis van de buurpanden. De korte kap boven het voorhuis is op basis van de luchtfoto en het AHN tot circa 5,3 m achter de gevel doorgezet. De achterbouw heeft een plat dak.",
+  "realWorld": {
+    "groundNapM": 0.748,
+    "highestPointM": 12.78
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175186",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track07_Sphere_00009/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-67-amsterdam-1-1000.stl"
+  ]
+}

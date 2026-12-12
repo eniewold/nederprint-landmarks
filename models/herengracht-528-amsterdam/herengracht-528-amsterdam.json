@@ -1,0 +1,55 @@
+{
+  "name": "Herengracht 528",
+  "file": "herengracht-528-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121489.01,
+    486408.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.149,
+  "groundSamplePoints": [
+    [
+      2.704,
+      12.224
+    ],
+    [
+      6.336,
+      11.407
+    ],
+    [
+      -0.929,
+      13.04
+    ],
+    [
+      2.934,
+      13.248
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180307"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,89 m breed. Het model heeft 7 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.159,
+    "highestPointM": 20.44
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01145/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180307"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herengracht-528-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Prinsengracht 973 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180184",
+  origin: [121330.87,486159.11],
+  groundHeight: 43.786,
+  groundSamplePoints: [[-2.238,-8.732],[-3.476,-8.46],[-1.001,-9.005],[-2.464,-9.758]],
+  groundNapM: 0.796,
+  parts: [
+  {
+    vertices: [
+      [0.528,-7.947,-0.55],
+      [-4.423,-6.856,-0.55],
+      [-1.871,4.281,-0.55],
+      [0.194,3.808,-0.55],
+      [1.484,9.436,-0.55],
+      [4.359,8.777,-0.55],
+      [0.229,3.957,-0.55],
+      [3.142,3.468,-0.55],
+      [-1.787,-7.437,-0.55],
+      [-4.423,-6.856,8.49],
+      [-1.787,-7.437,12.691],
+      [1.484,9.436,2.261],
+      [0.229,3.957,2.348],
+      [0.693,3.879,12.559],
+      [0.693,3.879,2.339],
+      [0.229,3.957,11.828],
+      [4.359,8.777,2.206],
+      [0.194,3.808,11.827],
+      [-1.871,4.281,8.528],
+      [3.142,3.468,2.291],
+      [0.528,-7.947,8.644],
+      [3.142,3.468,8.322],
+    ],
+    faces: [
+      [3,1,2],
+      [7,4,5],
+      [3,0,8],
+      [1,3,8],
+      [4,7,6],
+      [0,3,7],
+      [6,7,3],
+      [9,1,8],
+      [8,10,9],
+      [11,4,6],
+      [6,12,11],
+      [12,15,14],
+      [13,14,15],
+      [4,11,16],
+      [16,5,4],
+      [2,18,3],
+      [17,3,18],
+      [12,6,3],
+      [12,17,15],
+      [17,12,3],
+      [9,2,1],
+      [2,9,18],
+      [5,16,7],
+      [19,7,16],
+      [19,21,20],
+      [0,7,19],
+      [19,20,0],
+      [20,8,0],
+      [8,20,10],
+      [14,13,21],
+      [21,19,14],
+      [11,12,14],
+      [19,16,14],
+      [11,14,16],
+      [17,13,15],
+      [17,18,9],
+      [13,17,10],
+      [17,9,10],
+      [20,21,10],
+      [13,10,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.423,-6.869],[0.527,-7.959]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.38,0.72],[4.46,6.2,0.58],[7.1,8.84,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 9.48,
+    sill: true,
+    ledge: 3.9,
+    top: {"center":2.53,"width":3.99,"peak":12.43,"eave":9.33,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-973-amsterdam",
+  name: "Prinsengracht 973",
+  description: "De gevel aan de waterzijde is circa 5,07 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01560/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

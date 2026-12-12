@@ -1,0 +1,105 @@
+// Scheepsbouwweg 179 in Amsterdam. RD-assen, lokale meters.
+// AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012249195",
+  origin: [121832.99,491201.1],
+  groundHeight: 44.209,
+  groundSamplePoints: [[8.885,-2.472],[8.591,-3.532],[9.179,-1.413],[7.873,-2.191]],
+  groundNapM: 1.219,
+  source: "AHN",
+  sourceUrl: "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121822,491194,121844,491209&WIDTH=44&HEIGHT=30&FORMAT=GeoTIFF",
+  attribution: "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  sourceNote: "De voorrand op 6,97 m ligt voor een terugliggende bovenste bouwlaag, met het hoofddak op 9.45 m volgens de AHN6-dwarsdoorsneden. De lage uitbouw aan de achterzijde ligt op 3,54 m.",
+  heightCheck: {"delta":[0.02,0.04,0.17],"coverage":1.0,"kind":"AHN6 DSM 0.5 m","count":161,"roofZones":[]},
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-5.1009,-0.8871,9.45],
+      [6.5446,0.4611,9.45],
+      [-3.9134,3.3887,9.45],
+      [-3.9134,3.3887,-0.55],
+      [6.5446,0.4611,-0.55],
+      [-5.1009,-0.8871,-0.55],
+      [-7.1367,-0.3248,3.54],
+      [-5.1009,-0.8871,3.54],
+      [-3.9134,3.3887,3.54],
+      [-7.1367,-0.3248,-0.55],
+      [5.3671,-3.7786,9.45],
+      [5.3671,-3.7786,-0.55],
+      [7.1609,0.2886,6.97],
+      [6.5446,0.4611,6.97],
+      [5.3671,-3.7786,6.97],
+      [7.1609,0.2886,-0.55],
+      [5.984,-3.949,6.97],
+      [5.984,-3.949,-0.55],
+      [-5.953,3.9597,3.54],
+      [-5.953,3.9597,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [3,4,5],
+      [6,7,8],
+      [3,5,9],
+      [10,1,0],
+      [5,4,11],
+      [12,13,14],
+      [11,4,15],
+      [16,12,14],
+      [11,15,17],
+      [18,6,8],
+      [3,9,19],
+      [8,7,2],
+      [2,7,0],
+      [4,3,13],
+      [13,3,1],
+      [1,3,8],
+      [1,8,2],
+      [9,5,6],
+      [6,5,7],
+      [5,11,7],
+      [7,11,0],
+      [0,11,14],
+      [0,14,10],
+      [14,13,10],
+      [10,13,1],
+      [15,4,12],
+      [12,4,13],
+      [11,17,14],
+      [14,17,16],
+      [17,15,16],
+      [16,15,12],
+      [3,19,8],
+      [8,19,18],
+      [19,9,18],
+      [18,9,6],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.984,-3.949],[7.161,0.289]],
+    margin: 0.24,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.19,0.72],[4.38,6.29,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 6.93,
+    sill: false,
+    ledge: 3.71,
+    top: {"center":2.2,"width":3.32,"peak":9.45,"eave":6.78,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "scheepsbouwweg-179-amsterdam",
+  name: "Scheepsbouwweg 179",
+  description: "De gevel aan de waterzijde is circa 4,4 m breed met tuitgevel. Het model heeft 1 vensteras en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-10-03_11-26-22_00379/equirectangular/panorama_4000.jpg"],
+});

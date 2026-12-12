@@ -1,0 +1,107 @@
+// Alexanderkade 4 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180597",
+  origin: [123113.32,486243.48],
+  groundHeight: 44.349,
+  groundSamplePoints: [[6.096,-4.437],[7.041,-3.239],[5.15,-5.635],[6.92,-5.088]],
+  groundNapM: 1.359,
+  parts: [
+  {
+    vertices: [
+      [-6.857,1.162,-0.55],
+      [-3.078,5.957,-0.55],
+      [6.924,-1.206,-0.55],
+      [4.483,-3.952,-0.55],
+      [4.557,-4.021,-0.55],
+      [3.141,-5.997,-0.55],
+      [1.996,-5.177,-0.55],
+      [5.941,-0.502,-0.55],
+      [3.914,-4.918,-0.55],
+      [-6.857,1.162,18.361],
+      [1.996,-5.177,19.271],
+      [1.996,-5.177,19.273],
+      [2.337,-4.773,19.376],
+      [2.337,-4.773,19.274],
+      [2.004,-5.168,19.273],
+      [3.914,-4.918,18.161],
+      [3.914,-4.918,16.92],
+      [4.483,-3.952,17.263],
+      [6.924,-1.206,17.101],
+      [5.941,-0.502,19.287],
+      [-3.078,5.957,18.358],
+      [4.557,-4.021,17.081],
+      [3.141,-5.997,17.783],
+    ],
+    faces: [
+      [6,0,1],
+      [3,7,2],
+      [3,4,8],
+      [8,5,6],
+      [7,6,1],
+      [3,8,6],
+      [7,3,6],
+      [9,0,6],
+      [10,11,9],
+      [9,6,10],
+      [12,13,14],
+      [10,14,11],
+      [13,12,15],
+      [15,16,13],
+      [2,18,3],
+      [17,3,18],
+      [7,19,18],
+      [18,2,7],
+      [20,1,0],
+      [0,9,20],
+      [3,17,21],
+      [21,4,3],
+      [4,21,16],
+      [16,8,4],
+      [22,6,5],
+      [6,22,10],
+      [16,15,22],
+      [5,8,16],
+      [16,22,5],
+      [1,20,7],
+      [19,7,20],
+      [19,13,17],
+      [17,18,19],
+      [16,21,17],
+      [16,17,13],
+      [14,10,22],
+      [15,12,22],
+      [14,22,12],
+      [11,14,9],
+      [20,9,13],
+      [13,19,20],
+      [14,13,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.145,-5.996],[6.927,-1.205]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.97,0.72],[5.05,7.43,0.58],[8.33,10.71,0.58],[11.61,14.0,0.58],[14.9,17.28,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 17.92,
+    sill: true,
+    ledge: 4.49,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "alexanderkade-4-amsterdam",
+  name: "Alexanderkade 4",
+  description: "De gevel aan de waterzijde is circa 6,1 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/06/24/TMX7316010203-002625/pano_0002_000009/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

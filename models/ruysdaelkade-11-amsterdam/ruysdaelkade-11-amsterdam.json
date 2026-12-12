@@ -1,0 +1,55 @@
+{
+  "name": "Ruysdaelkade 11",
+  "file": "ruysdaelkade-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120953.07,
+    485802.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.491,
+  "groundSamplePoints": [
+    [
+      -4.006,
+      9.314
+    ],
+    [
+      -5.526,
+      8.668
+    ],
+    [
+      -2.487,
+      9.96
+    ],
+    [
+      -4.417,
+      10.28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012155606"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,6 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.501,
+    "highestPointM": 17.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-04_05-35-54_04571/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012155606"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ruysdaelkade-11-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Suikerpeerpad 48",
+  "file": "suikerpeerpad-48-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121910.56,
+    491302.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.402,
+  "groundSamplePoints": [
+    [
+      -5.494,
+      1.534
+    ],
+    [
+      -4.95,
+      3.513
+    ],
+    [
+      -6.039,
+      -0.445
+    ],
+    [
+      -4.482,
+      1.255
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012114991"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,21 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.412,
+    "highestPointM": 9.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-15_12-05-19_02116/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012114991"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "suikerpeerpad-48-amsterdam-1-1000.stl"
+  ]
+}

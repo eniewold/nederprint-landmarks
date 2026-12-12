@@ -1,0 +1,55 @@
+{
+  "name": "Zwanebloemlaan 131",
+  "file": "zwanebloemlaan-131-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128558.05,
+    484976.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.286,
+  "groundSamplePoints": [
+    [
+      5.483,
+      6.572
+    ],
+    [
+      6.724,
+      5.483
+    ],
+    [
+      4.243,
+      7.661
+    ],
+    [
+      6.176,
+      7.361
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012133807"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,6 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.296,
+    "highestPointM": 10.04
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000125/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012133807"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zwanebloemlaan-131-amsterdam-1-1000.stl"
+  ]
+}

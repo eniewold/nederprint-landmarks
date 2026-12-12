@@ -1,0 +1,47 @@
+{
+  "name": "Albardagracht 74",
+  "file": "albardagracht-74-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115324.4,
+    488248.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.551,
+  "groundSamplePoints": [
+    [
+      -7.285,
+      -12.792
+    ],
+    [
+      -9.155,
+      -12.83
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012240140"
+  ],
+  "description": "De gevel aan de waterzijde is circa 22,78 m breed met een uitstekende daklijst. Het model heeft 8 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.439,
+    "highestPointM": 16.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-17_06-04-09_02176/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012240140"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "albardagracht-74-amsterdam-1-1000.stl"
+  ]
+}

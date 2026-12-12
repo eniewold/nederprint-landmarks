@@ -1,0 +1,55 @@
+{
+  "name": "Reguliersgracht 71",
+  "file": "reguliersgracht-71-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121568.56,
+    486047.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.007,
+  "groundSamplePoints": [
+    [
+      -5.215,
+      -0.204
+    ],
+    [
+      -5.173,
+      -1.385
+    ],
+    [
+      -6.264,
+      -0.242
+    ],
+    [
+      -6.307,
+      0.939
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178484"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,73 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.017,
+    "highestPointM": 15.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00728/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178484"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersgracht-71-amsterdam-1-1000.stl"
+  ]
+}

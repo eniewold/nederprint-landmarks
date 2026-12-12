@@ -1,0 +1,55 @@
+{
+  "name": "Tweede Looiersdwarsstraat 56–62",
+  "file": "tweede-looiersdwarsstraat-5662-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120466.98,
+    486836.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.415,
+  "groundSamplePoints": [
+    [
+      4.133,
+      -8.277
+    ],
+    [
+      5.31,
+      -7.658
+    ],
+    [
+      2.956,
+      -8.896
+    ],
+    [
+      4.621,
+      -9.206
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169999"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,32 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.425,
+    "highestPointM": 15.01
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00154/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169999"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-looiersdwarsstraat-5662-amsterdam-1-1000.stl"
+  ]
+}

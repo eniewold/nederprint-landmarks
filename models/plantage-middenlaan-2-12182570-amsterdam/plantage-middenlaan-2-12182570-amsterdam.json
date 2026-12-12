@@ -1,0 +1,55 @@
+{
+  "name": "Plantage Middenlaan 2 · pand 182570",
+  "file": "plantage-middenlaan-2-12182570-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122315.48,
+    486679.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.152,
+  "groundSamplePoints": [
+    [
+      -15.104,
+      8.788
+    ],
+    [
+      -16.209,
+      7.474
+    ],
+    [
+      -13.999,
+      10.103
+    ],
+    [
+      -15.908,
+      9.464
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182570"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,87 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.162,
+    "highestPointM": 10.46
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_00635/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182570"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-middenlaan-2-12182570-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Hildo Kropplein 4–30",
+  "file": "hildo-kropplein-430-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124741.72,
+    486736.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.244,
+  "groundSamplePoints": [
+    [
+      2.659,
+      -13.629
+    ],
+    [
+      4.15,
+      -13.622
+    ],
+    [
+      1.168,
+      -13.637
+    ],
+    [
+      2.664,
+      -14.68
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012147787"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,14 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.254,
+    "highestPointM": 15.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/05/10/TMX7316010203-002136/pano_0000_000079/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012147787"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hildo-kropplein-430-amsterdam-1-1000.stl"
+  ]
+}

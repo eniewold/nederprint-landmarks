@@ -1,0 +1,105 @@
+// Ben van Meerendonkstraat 60 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012096092",
+  origin: [129125.09,484883.2],
+  groundHeight: 46.004,
+  groundSamplePoints: [[-4.2,-4.784],[-5.102,-3.993],[-3.298,-5.576],[-4.892,-5.573]],
+  groundNapM: 3.014,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-1.505,-5.351,-0.55],
+      [-5.113,-2.187,-0.55],
+      [1.646,5.515,-0.55],
+      [1.865,5.319,-0.55],
+      [1.709,5.141,-0.55],
+      [4.872,2.364,-0.55],
+      [5.033,2.547,-0.55],
+      [5.254,2.35,-0.55],
+      [-2.604,0.672,-0.55],
+      [0.969,-2.532,-0.55],
+      [-2.604,0.672,9.127],
+      [-2.604,0.672,6.284],
+      [0.969,-2.532,6.215],
+      [0.969,-2.532,9.135],
+      [-5.113,-2.187,6.295],
+      [5.033,2.547,9.162],
+      [4.872,2.364,9.161],
+      [5.254,2.35,9.163],
+      [1.709,5.141,9.154],
+      [1.865,5.319,9.155],
+      [1.646,5.515,9.154],
+      [-1.505,-5.351,6.226],
+    ],
+    faces: [
+      [4,2,3],
+      [5,6,7],
+      [9,0,1],
+      [2,4,8],
+      [5,7,9],
+      [5,8,4],
+      [8,5,9],
+      [8,9,1],
+      [13,11,12],
+      [11,13,10],
+      [11,8,1],
+      [1,14,11],
+      [16,6,5],
+      [6,16,15],
+      [6,15,7],
+      [17,7,15],
+      [4,18,5],
+      [16,5,18],
+      [3,19,18],
+      [18,4,3],
+      [2,20,3],
+      [19,3,20],
+      [21,1,0],
+      [1,21,14],
+      [9,12,0],
+      [21,0,12],
+      [7,17,12],
+      [12,9,7],
+      [13,12,17],
+      [11,2,8],
+      [11,10,20],
+      [2,11,20],
+      [11,14,12],
+      [21,12,14],
+      [18,19,20],
+      [17,15,16],
+      [10,13,16],
+      [18,20,10],
+      [17,16,13],
+      [16,18,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.113,-2.187],[-1.506,-5.352]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.82,0.72],[4.01,5.56,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 6.2,
+    sill: false,
+    ledge: 3.34,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "ben-van-meerendonkstraat-60-amsterdam",
+  name: "Ben van Meerendonkstraat 60",
+  description: "De gevel aan de waterzijde is circa 4,8 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-19_11-04-07_04942/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

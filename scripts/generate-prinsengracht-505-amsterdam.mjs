@@ -1,0 +1,108 @@
+// Prinsengracht 505 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173558",
+  origin: [120663.95,486940.88],
+  groundHeight: 43.472,
+  groundSamplePoints: [[-6.634,0.415],[-6.699,-0.73],[-6.569,1.56],[-7.682,0.475]],
+  groundNapM: 0.482,
+  parts: [
+  {
+    vertices: [
+      [-5.155,2.643,-0.55],
+      [5.433,1.966,-0.55],
+      [5.14,-2.61,-0.55],
+      [-5.414,-1.935,-0.55],
+      [1.692,-2.389,-0.55],
+      [-5.345,-0.716,-0.55],
+      [-5.237,1.19,-0.55],
+      [5.339,0.485,-0.55],
+      [5.339,0.485,14.786],
+      [5.433,1.966,12.332],
+      [5.14,-2.61,10.07],
+      [5.339,0.485,14.83],
+      [1.692,-2.389,11.721],
+      [1.692,-2.389,10.048],
+      [1.448,-1.23,11.799],
+      [1.4,-0.998,12.148],
+      [1.4,-0.998,11.814],
+      [-3.253,-0.874,11.853],
+      [-5.414,-1.935,11.797],
+      [-5.155,2.643,12.326],
+      [-5.237,1.19,14.807],
+      [-5.237,1.19,14.734],
+      [-5.345,-0.716,11.877],
+    ],
+    faces: [
+      [5,4,3],
+      [4,5,6],
+      [4,0,1],
+      [4,7,2],
+      [0,4,6],
+      [4,1,7],
+      [1,9,7],
+      [8,7,9],
+      [8,11,10],
+      [2,7,10],
+      [8,10,7],
+      [13,14,12],
+      [15,16,14],
+      [16,15,17],
+      [13,3,4],
+      [13,12,18],
+      [3,13,18],
+      [0,19,1],
+      [9,1,19],
+      [22,6,5],
+      [21,22,20],
+      [6,22,21],
+      [18,5,3],
+      [5,18,22],
+      [19,0,6],
+      [6,21,19],
+      [13,4,2],
+      [2,10,13],
+      [21,20,8],
+      [11,8,20],
+      [14,16,17],
+      [18,12,17],
+      [17,22,18],
+      [14,17,12],
+      [17,20,22],
+      [20,17,15],
+      [10,14,13],
+      [15,10,11],
+      [20,15,11],
+      [10,15,14],
+      [9,19,8],
+      [21,8,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.156,2.628],[-5.416,-1.951]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.3,0.72],[5.38,7.83,0.58],[8.73,11.18,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 11.82,
+    sill: true,
+    ledge: 4.82,
+    top: {"center":2.29,"width":3.51,"peak":17.07,"eave":11.67,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-505-amsterdam",
+  name: "Prinsengracht 505",
+  description: "De gevel aan de waterzijde is circa 4,59 m breed met halsgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02272/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

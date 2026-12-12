@@ -1,0 +1,55 @@
+{
+  "name": "Rapenburg 26–30",
+  "file": "rapenburg-2630-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122363.43,
+    487174.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.001,
+  "groundSamplePoints": [
+    [
+      -7.369,
+      -2.961
+    ],
+    [
+      -6.357,
+      -3.842
+    ],
+    [
+      -8.381,
+      -2.079
+    ],
+    [
+      -8.058,
+      -3.752
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181216"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,91 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.011,
+    "highestPointM": 14.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/25/TMX7316010203-001981/pano_0000_000566/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181216"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rapenburg-2630-amsterdam-1-1000.stl"
+  ]
+}

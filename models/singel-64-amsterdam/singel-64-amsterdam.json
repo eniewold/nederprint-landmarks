@@ -1,0 +1,56 @@
+{
+  "name": "Singel 64",
+  "file": "singel-64-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121297.043,
+    487861.735
+  ],
+  "xAxis": [
+    0.560825639,
+    0.827933936
+  ],
+  "groundHeight": 43.726,
+  "groundSamplePoints": [
+    [
+      3.4387,
+      -1.3498
+    ],
+    [
+      5.1574,
+      -1.3498
+    ],
+    [
+      3.4384,
+      -2.3996
+    ],
+    [
+      5.1577,
+      -2.4005
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185841"
+  ],
+  "description": "Brede trapgevel met drie vensterassen, een opvallende middenopening in de top, twee kleine zijlichten en een verhoogde rechteringang.",
+  "realWorld": {
+    "groundNapM": 0.736,
+    "facadeWidthM": 6.8774,
+    "highestPointM": 18.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00930/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185841",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-64-amsterdam-1-1000.stl"
+  ]
+}

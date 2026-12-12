@@ -1,0 +1,56 @@
+{
+  "name": "Singel 38",
+  "file": "singel-38-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121346.61,
+    487934.029
+  ],
+  "xAxis": [
+    0.566622727,
+    0.823977357
+  ],
+  "groundHeight": 43.81,
+  "groundSamplePoints": [
+    [
+      2.938,
+      -1.3499
+    ],
+    [
+      4.4065,
+      -1.3498
+    ],
+    [
+      1.4688,
+      -1.3505
+    ],
+    [
+      2.9379,
+      -2.3997
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171073"
+  ],
+  "description": "Lijstgevel met drie rijen licht getoogde vensters, een rechter voordeur, een gebroken kroonlijst en een centraal dakvenster.",
+  "realWorld": {
+    "groundNapM": 0.82,
+    "facadeWidthM": 5.8752,
+    "highestPointM": 15.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00912/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171073",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-38-amsterdam-1-1000.stl"
+  ]
+}

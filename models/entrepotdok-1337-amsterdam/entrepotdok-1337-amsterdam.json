@@ -1,0 +1,55 @@
+{
+  "name": "Entrepotdok 13–37",
+  "file": "entrepotdok-1337-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122738.24,
+    486921.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.724,
+  "groundSamplePoints": [
+    [
+      -9.03,
+      -14.171
+    ],
+    [
+      24.846,
+      -33.723
+    ],
+    [
+      -9.555,
+      -15.08
+    ],
+    [
+      -43.431,
+      4.472
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012164981"
+  ],
+  "description": "De gevel aan de waterzijde is circa 156,45 m breed met een uitstekende daklijst. Het model heeft 30 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.734,
+    "highestPointM": 18.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00020/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012164981"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "entrepotdok-1337-amsterdam-1-1000.stl"
+  ]
+}

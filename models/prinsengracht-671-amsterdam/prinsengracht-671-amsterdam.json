@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 671",
+  "file": "prinsengracht-671-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120693.49,
+    486581.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.847,
+  "groundSamplePoints": [
+    [
+      -7.516,
+      -7.22
+    ],
+    [
+      -8.551,
+      -6.08
+    ],
+    [
+      -6.482,
+      -8.359
+    ],
+    [
+      -6.739,
+      -6.514
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174673"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,16 m breed met halsgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.857,
+    "highestPointM": 18.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02715/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174673"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-671-amsterdam-1-1000.stl"
+  ]
+}

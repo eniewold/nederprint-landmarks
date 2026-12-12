@@ -1,0 +1,55 @@
+{
+  "name": "Elzenhagensingel 861–1549",
+  "file": "elzenhagensingel-8611549-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123827.76,
+    490361.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 39.533,
+  "groundSamplePoints": [
+    [
+      -75.823,
+      -53.515
+    ],
+    [
+      -76.788,
+      -53.93
+    ],
+    [
+      -75.648,
+      -53.921
+    ],
+    [
+      -76.613,
+      -54.336
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012255008"
+  ],
+  "description": "De gevel aan de waterzijde is circa 18,76 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -3.457,
+    "highestPointM": 7.7
+  },
+  "sources": [
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012255008"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elzenhagensingel-8611549-amsterdam-1-1000.stl"
+  ]
+}

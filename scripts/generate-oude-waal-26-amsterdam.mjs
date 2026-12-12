@@ -1,0 +1,106 @@
+// Oude Waal 26 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182158",
+  origin: [122114.43,487309.06],
+  groundHeight: 44.503,
+  groundSamplePoints: [[6.19,4.528],[5.762,4.913],[6.619,4.143],[6.892,5.309]],
+  groundNapM: 1.513,
+  parts: [
+  {
+    vertices: [
+      [3.556,3.305,-0.55],
+      [4.431,4.279,-0.55],
+      [6.146,2.74,-0.55],
+      [5.269,1.766,-0.55],
+      [5.33,1.7,-0.55],
+      [-1.869,-5.771,-0.55],
+      [-5.81,-2.062,-0.55],
+      [-2.909,1.019,-0.55],
+      [1.238,5.387,-0.55],
+      [3.32,3.516,-0.55],
+      [-3.746,-4.004,-0.55],
+      [5.269,1.766,15.302],
+      [6.146,2.74,15.359],
+      [5.33,1.7,15.151],
+      [4.431,4.279,19.277],
+      [3.556,3.305,19.22],
+      [3.32,3.516,19.759],
+      [1.238,5.387,15.431],
+      [-2.909,1.019,15.346],
+      [-5.81,-2.062,15.315],
+      [-1.869,-5.771,15.312],
+      [-3.746,-4.004,19.696],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,5],
+      [10,6,7],
+      [7,8,9],
+      [1,3,0],
+      [7,5,10],
+      [0,7,9],
+      [7,3,5],
+      [3,7,0],
+      [2,12,11],
+      [11,3,2],
+      [3,11,13],
+      [13,4,3],
+      [15,1,0],
+      [1,15,14],
+      [1,14,12],
+      [12,2,1],
+      [8,17,9],
+      [16,9,17],
+      [18,8,7],
+      [8,18,17],
+      [19,7,6],
+      [7,19,18],
+      [4,13,5],
+      [20,5,13],
+      [19,6,10],
+      [10,21,19],
+      [20,10,5],
+      [10,20,21],
+      [9,16,15],
+      [15,0,9],
+      [18,16,17],
+      [21,18,19],
+      [18,21,16],
+      [12,14,15],
+      [20,13,21],
+      [16,21,15],
+      [11,12,15],
+      [11,21,13],
+      [11,15,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.239,1.806],[1.268,5.375]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.55,0.72],[4.63,6.7,0.58],[7.6,9.67,0.58],[10.57,12.64,0.58],[13.54,15.62,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 16.26,
+    sill: true,
+    ledge: 4.07,
+    step: 0.83,
+    top: {"center":2.67,"width":4.26,"peak":19.64,"eave":16.11,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oude-waal-26-amsterdam",
+  name: "Oude Waal 26",
+  description: "De gevel aan de waterzijde is circa 5,34 m breed met tuitgevel. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_02034/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

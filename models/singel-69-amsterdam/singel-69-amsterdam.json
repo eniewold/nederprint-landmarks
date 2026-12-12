@@ -1,0 +1,52 @@
+{
+  "name": "Singel 69",
+  "file": "singel-69-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121277.855,
+    487744.19
+  ],
+  "xAxis": [
+    -0.577627738,
+    -0.81630031
+  ],
+  "groundHeight": 43.731,
+  "groundSamplePoints": [
+    [
+      2.493,
+      -1.35
+    ],
+    [
+      3.74,
+      -1.35
+    ],
+    [
+      1.247,
+      -1.35
+    ],
+    [
+      2.493,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175236"
+  ],
+  "description": "Dubbele deur rechts en een gedeeld venster links in de onderpui. Twee brede assen onder een uitkragende kroonlijst. De dakkapel heeft een eigen fronton en is iets teruggelegd op het dak.",
+  "realWorld": {
+    "groundNapM": 0.741,
+    "highestPointM": 14.39
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175236",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track07_Sphere_00008/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-69-amsterdam-1-1000.stl"
+  ]
+}

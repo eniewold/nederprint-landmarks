@@ -1,0 +1,105 @@
+// Leidsegracht 51 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174578",
+  origin: [120707.78,486605.51],
+  groundHeight: 43.8,
+  groundSamplePoints: [[-3.293,5.962],[-2.379,6.489],[-4.208,5.435],[-3.817,6.871]],
+  groundNapM: 0.81,
+  parts: [
+  {
+    vertices: [
+      [-4.447,3.723,-0.55],
+      [-0.79,5.831,-0.55],
+      [4.251,-3.156,-0.55],
+      [1.778,-4.611,-0.55],
+      [2.683,-6.15,-0.55],
+      [1.553,-6.814,-0.55],
+      [0.259,-4.542,-0.55],
+      [-3.816,4.087,-0.55],
+      [-2.071,5.093,-0.55],
+      [3.065,-3.854,-0.55],
+      [-2.071,5.093,12.736],
+      [-3.816,4.087,8.2],
+      [-0.79,5.831,8.848],
+      [1.553,-6.814,6.486],
+      [2.683,-6.15,9.439],
+      [1.778,-4.611,9.393],
+      [4.251,-3.156,9.137],
+      [0.259,-4.542,6.501],
+      [3.065,-3.854,12.754],
+      [-4.447,3.723,8.288],
+      [0.259,-4.542,8.141],
+      [0.901,-4.273,8.057],
+    ],
+    faces: [
+      [3,5,6],
+      [6,0,7],
+      [2,8,1],
+      [8,2,9],
+      [5,3,4],
+      [8,6,7],
+      [6,9,3],
+      [8,9,6],
+      [7,11,8],
+      [10,8,11],
+      [8,10,12],
+      [12,1,8],
+      [13,5,4],
+      [4,14,13],
+      [3,15,4],
+      [14,4,15],
+      [1,12,2],
+      [16,2,12],
+      [13,6,5],
+      [6,13,17],
+      [15,3,9],
+      [9,18,15],
+      [16,9,2],
+      [9,16,18],
+      [0,19,11],
+      [11,7,0],
+      [17,0,6],
+      [17,20,19],
+      [0,17,19],
+      [20,17,21],
+      [11,19,20],
+      [20,21,11],
+      [16,12,10],
+      [10,18,16],
+      [18,10,11],
+      [21,17,13],
+      [21,14,15],
+      [15,18,11],
+      [14,21,13],
+      [15,11,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.79,5.846],[-4.448,3.738]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.59,0.72],[5.67,7.96,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 8.6,
+    sill: true,
+    ledge: 5.11,
+    top: {"center":2.11,"width":3.14,"peak":14.61,"eave":8.45,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leidsegracht-51-amsterdam",
+  name: "Leidsegracht 51",
+  description: "De gevel aan de waterzijde is circa 4,22 m breed met halsgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00085/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

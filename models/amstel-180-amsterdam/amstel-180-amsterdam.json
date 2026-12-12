@@ -1,0 +1,55 @@
+{
+  "name": "Amstel 180",
+  "file": "amstel-180-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121780.01,
+    486644.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.603,
+  "groundSamplePoints": [
+    [
+      1.976,
+      4.719
+    ],
+    [
+      0.764,
+      5.409
+    ],
+    [
+      3.188,
+      4.028
+    ],
+    [
+      2.496,
+      5.631
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182494"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,58 m breed met halsgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.613,
+    "highestPointM": 14.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01132/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182494"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstel-180-amsterdam-1-1000.stl"
+  ]
+}

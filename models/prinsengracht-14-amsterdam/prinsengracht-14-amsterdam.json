@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 14",
+  "file": "prinsengracht-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120990.64,
+    488156.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.811,
+  "groundSamplePoints": [
+    [
+      4.486,
+      -3.9
+    ],
+    [
+      5.46,
+      -2.217
+    ],
+    [
+      3.512,
+      -5.584
+    ],
+    [
+      5.395,
+      -4.426
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100093759"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,78 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.821,
+    "highestPointM": 12.71
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01837/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167765"
+  ],
+  "attribution": "© 3DBAG door tudelft3d en 3DGI, https://docs.3dbag.nl/nl/copyright/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "prinsengracht-14-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Jacob Husleystraat 2–4",
+  "file": "jacob-husleystraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114770.37,
+    488242.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.296,
+  "groundSamplePoints": [
+    [
+      0.313,
+      -11.73
+    ],
+    [
+      2.431,
+      -11.685
+    ],
+    [
+      -1.805,
+      -11.774
+    ],
+    [
+      0.335,
+      -12.78
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012145604"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,47 m breed met tuitgevel. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.694,
+    "highestPointM": 8.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_07-39-50_00750/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012145604"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jacob-husleystraat-24-amsterdam-1-1000.stl"
+  ]
+}

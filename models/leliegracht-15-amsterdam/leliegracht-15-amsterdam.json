@@ -1,0 +1,55 @@
+{
+  "name": "Leliegracht 15",
+  "file": "leliegracht-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120922.31,
+    487561.18
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.747,
+  "groundSamplePoints": [
+    [
+      6.767,
+      8.339
+    ],
+    [
+      6.336,
+      8.592
+    ],
+    [
+      7.198,
+      8.087
+    ],
+    [
+      7.298,
+      9.245
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176424"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,77 m breed met halsgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.757,
+    "highestPointM": 19.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01518/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176424"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leliegracht-15-amsterdam-1-1000.stl"
+  ]
+}

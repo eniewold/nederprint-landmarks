@@ -1,0 +1,107 @@
+// Prinsengracht 537 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174946",
+  origin: [120662.36,486876.39],
+  groundHeight: 43.539,
+  groundSamplePoints: [[-9.127,0.547],[-9.204,-0.808],[-9.05,1.902],[-10.175,0.606]],
+  groundNapM: 0.549,
+  parts: [
+  {
+    vertices: [
+      [-7.624,3.165,-0.55],
+      [7.999,2.202,-0.55],
+      [7.552,-3.209,-0.55],
+      [-7.932,-2.256,-0.55],
+      [7.022,-3.177,-0.55],
+      [-4.812,-2.448,-0.55],
+      [-7.887,-1.461,-0.55],
+      [7.392,2.24,-0.55],
+      [7.392,2.24,17.558],
+      [7.392,2.24,15.226],
+      [-7.624,3.165,17.833],
+      [7.999,2.202,14.421],
+      [-7.887,-1.461,14.333],
+      [-7.932,-2.256,14.336],
+      [-7.887,-1.461,17.816],
+      [7.552,-3.209,14.549],
+      [-4.812,-2.448,17.756],
+      [-4.812,-2.448,19.022],
+      [7.022,-3.177,15.251],
+      [7.022,-3.177,17.539],
+      [-4.921,-1.928,17.76],
+      [-4.921,-1.928,18.812],
+      [-5.609,-1.819,17.773],
+    ],
+    faces: [
+      [0,5,6],
+      [5,3,6],
+      [5,0,7],
+      [7,1,2],
+      [5,7,4],
+      [4,7,2],
+      [0,10,9],
+      [9,7,0],
+      [8,9,10],
+      [7,9,11],
+      [11,1,7],
+      [12,6,3],
+      [3,13,12],
+      [12,0,6],
+      [12,14,10],
+      [0,12,10],
+      [1,11,2],
+      [15,2,11],
+      [13,3,5],
+      [16,17,13],
+      [13,5,16],
+      [18,5,4],
+      [18,19,16],
+      [5,18,16],
+      [9,8,18],
+      [19,18,8],
+      [15,4,2],
+      [4,15,18],
+      [20,21,16],
+      [17,16,21],
+      [20,22,21],
+      [14,12,22],
+      [13,22,12],
+      [22,13,17],
+      [22,17,21],
+      [11,9,18],
+      [18,15,11],
+      [8,10,20],
+      [16,19,20],
+      [14,22,10],
+      [8,20,19],
+      [22,20,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-7.625,3.18],[-7.933,-2.24]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,2.81,0.72],[4.0,5.81,0.65],[6.82,8.63,0.65],[9.64,11.46,0.65],[12.47,14.28,0.65],[15.29,17.11,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 17.75,
+    sill: false,
+    ledge: 3.33,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-537-amsterdam",
+  name: "Prinsengracht 537",
+  description: "De gevel aan de waterzijde is circa 5,43 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 6 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02259/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

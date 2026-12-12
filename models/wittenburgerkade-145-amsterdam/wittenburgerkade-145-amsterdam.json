@@ -1,0 +1,55 @@
+{
+  "name": "Wittenburgerkade 1–45",
+  "file": "wittenburgerkade-145-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123110,
+    487082.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.831,
+  "groundSamplePoints": [
+    [
+      -19.455,
+      -9.846
+    ],
+    [
+      -24.29,
+      -14.691
+    ],
+    [
+      -14.619,
+      -5.001
+    ],
+    [
+      -20.198,
+      -9.105
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180640"
+  ],
+  "description": "De gevel aan de waterzijde is circa 46,63 m breed met een uitstekende daklijst. Het model heeft 16 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.841,
+    "highestPointM": 17.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01232/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180640"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wittenburgerkade-145-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Dick Greinerstraat 32–52",
+  "file": "dick-greinerstraat-3252-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124586.75,
+    486755.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.498,
+  "groundSamplePoints": [
+    [
+      5.073,
+      -5.837
+    ],
+    [
+      6.423,
+      -5.828
+    ],
+    [
+      3.723,
+      -5.847
+    ],
+    [
+      4.77,
+      -5.54
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012091656"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,02 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.508,
+    "highestPointM": 12.09
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2017/04/05/TMX7316010203-000245/pano_0000_001346/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012091656"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "dick-greinerstraat-3252-amsterdam-1-1000.stl"
+  ]
+}

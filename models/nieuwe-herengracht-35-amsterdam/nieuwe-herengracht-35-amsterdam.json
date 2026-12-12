@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Herengracht 35",
+  "file": "nieuwe-herengracht-35-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122038.3,
+    486617.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.839,
+  "groundSamplePoints": [
+    [
+      2.739,
+      -9.033
+    ],
+    [
+      3.819,
+      -8.708
+    ],
+    [
+      1.659,
+      -9.358
+    ],
+    [
+      3.042,
+      -10.038
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181765"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,51 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.849,
+    "highestPointM": 17.86
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02463/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181765"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-herengracht-35-amsterdam-1-1000.stl"
+  ]
+}

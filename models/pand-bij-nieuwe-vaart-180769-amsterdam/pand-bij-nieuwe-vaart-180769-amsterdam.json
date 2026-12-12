@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Nieuwe Vaart (180769)",
+  "file": "pand-bij-nieuwe-vaart-180769-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123523.46,
+    486776.08
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.765,
+  "groundSamplePoints": [
+    [
+      -3.061,
+      -3.091
+    ],
+    [
+      -3.509,
+      -2.648
+    ],
+    [
+      -2.614,
+      -3.534
+    ],
+    [
+      -3.8,
+      -3.837
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180769"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,52 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.775,
+    "highestPointM": 3.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01481/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180769"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-nieuwe-vaart-180769-amsterdam-1-1000.stl"
+  ]
+}

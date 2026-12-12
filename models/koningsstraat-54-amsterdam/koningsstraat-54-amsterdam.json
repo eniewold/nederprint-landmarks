@@ -1,0 +1,55 @@
+{
+  "name": "Koningsstraat 54",
+  "file": "koningsstraat-54-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121968.78,
+    487243.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.793,
+  "groundSamplePoints": [
+    [
+      9.831,
+      1.239
+    ],
+    [
+      11.314,
+      -0.246
+    ],
+    [
+      8.347,
+      2.723
+    ],
+    [
+      10.573,
+      1.981
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182699"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,39 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.803,
+    "highestPointM": 15.28
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_01115/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182699"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "koningsstraat-54-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "De Rijpgracht 9",
+  "file": "de-rijpgracht-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119252.3,
+    487833.72
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.084,
+  "groundSamplePoints": [
+    [
+      -1.42,
+      6.474
+    ],
+    [
+      0.092,
+      6.806
+    ],
+    [
+      -2.933,
+      6.141
+    ],
+    [
+      -1.646,
+      7.499
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012065393"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,19 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.094,
+    "highestPointM": 16.87
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_26_07_41_39_00760/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012065393"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-rijpgracht-9-amsterdam-1-1000.stl"
+  ]
+}

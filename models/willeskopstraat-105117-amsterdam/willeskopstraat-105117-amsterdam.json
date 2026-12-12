@@ -1,0 +1,55 @@
+{
+  "name": "Willeskopstraat 105–117",
+  "file": "willeskopstraat-105117-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127651.01,
+    478635.72
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.916,
+  "groundSamplePoints": [
+    [
+      -0.002,
+      -7.188
+    ],
+    [
+      4.037,
+      -7.187
+    ],
+    [
+      -4.041,
+      -7.189
+    ],
+    [
+      -0.001,
+      -8.238
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012071008"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,16 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.074,
+    "highestPointM": 11.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2018/07/20/TMX7316010203-000850/pano_0000_001481/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012071008"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willeskopstraat-105117-amsterdam-1-1000.stl"
+  ]
+}

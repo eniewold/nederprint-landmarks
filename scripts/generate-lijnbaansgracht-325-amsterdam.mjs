@@ -1,0 +1,105 @@
+// Lijnbaansgracht 325 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179742",
+  origin: [121308.75,485920.41],
+  groundHeight: 43.649,
+  groundSamplePoints: [[-0.415,-5.951],[-1.519,-5.843],[0.689,-6.059],[-0.517,-6.996]],
+  groundNapM: 0.659,
+  parts: [
+  {
+    vertices: [
+      [-2.492,-4.379,-0.55],
+      [-1.523,5.927,-0.55],
+      [0.536,5.681,-0.55],
+      [0.333,3.414,-0.55],
+      [2.63,3.136,-0.55],
+      [1.924,-4.81,-0.55],
+      [-0.281,-4.594,-0.55],
+      [-1.691,4.143,-0.55],
+      [0.379,3.923,-0.55],
+      [0.388,3.407,-0.55],
+      [0.379,3.923,9.599],
+      [0.536,5.681,9.607],
+      [0.388,3.407,13.34],
+      [0.333,3.414,13.253],
+      [0.379,3.923,13.251],
+      [-1.523,5.927,9.597],
+      [-1.691,4.143,9.589],
+      [-2.492,-4.379,9.914],
+      [-0.281,-4.594,13.445],
+      [2.63,3.136,10.055],
+      [1.924,-4.81,10.219],
+      [-1.691,4.143,9.942],
+    ],
+    faces: [
+      [3,0,7],
+      [7,1,2],
+      [7,8,3],
+      [6,4,5],
+      [0,3,6],
+      [8,7,2],
+      [4,6,9],
+      [9,6,3],
+      [2,11,10],
+      [10,8,2],
+      [3,13,9],
+      [12,9,13],
+      [10,14,13],
+      [3,8,10],
+      [10,13,3],
+      [1,15,2],
+      [11,2,15],
+      [16,1,7],
+      [1,16,15],
+      [17,0,6],
+      [6,18,17],
+      [9,12,19],
+      [19,4,9],
+      [4,19,5],
+      [20,5,19],
+      [20,6,5],
+      [6,20,18],
+      [16,7,0],
+      [16,17,21],
+      [17,16,0],
+      [16,21,10],
+      [14,10,21],
+      [19,12,18],
+      [18,20,19],
+      [11,15,16],
+      [16,10,11],
+      [13,21,17],
+      [13,18,12],
+      [21,13,14],
+      [18,13,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.492,-4.392],[1.924,-4.823]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.98,0.72],[5.06,7.22,0.58],[8.12,10.28,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 10.92,
+    sill: true,
+    ledge: 4.5,
+    top: {"center":2.22,"width":3.36,"peak":13.43,"eave":10.77,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lijnbaansgracht-325-amsterdam",
+  name: "Lijnbaansgracht 325",
+  description: "De gevel aan de waterzijde is circa 4,44 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00645/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

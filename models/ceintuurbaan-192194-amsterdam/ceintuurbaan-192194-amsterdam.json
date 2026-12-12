@@ -1,0 +1,55 @@
+{
+  "name": "Ceintuurbaan 192–194",
+  "file": "ceintuurbaan-192194-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120932.4,
+    485013.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.92,
+  "groundSamplePoints": [
+    [
+      -22.771,
+      -11.926
+    ],
+    [
+      -22.731,
+      -10.736
+    ],
+    [
+      -22.81,
+      -13.116
+    ],
+    [
+      -23.82,
+      -11.891
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012237188"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,76 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.93,
+    "highestPointM": 18.87
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_12-19-22_01481/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012237188"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ceintuurbaan-192194-amsterdam-1-1000.stl"
+  ]
+}

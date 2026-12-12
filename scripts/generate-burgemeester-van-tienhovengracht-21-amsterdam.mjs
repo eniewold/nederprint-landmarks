@@ -1,0 +1,105 @@
+// Burgemeester Van Tienhovengracht 21 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012098415",
+  origin: [117056.13,487818.91],
+  groundHeight: 43.662,
+  groundSamplePoints: [[2.141,6.452],[0.994,6.755],[3.288,6.149],[-0.751,5.822]],
+  groundNapM: 0.672,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [1.408,-5.613,-0.55],
+      [-4.198,-4.137,-0.55],
+      [-2.124,3.712,-0.55],
+      [-1.109,3.444,-0.55],
+      [-0.497,5.763,-0.55],
+      [4.093,4.552,-0.55],
+      [-0.996,3.87,-0.55],
+      [3.471,2.198,-0.55],
+      [2.471,-1.588,-0.55],
+      [-3.133,-0.105,-0.55],
+      [1.408,-5.613,5.581],
+      [2.471,-1.588,7.899],
+      [-0.497,5.763,1.082],
+      [-0.996,3.87,1.066],
+      [4.093,4.552,1.079],
+      [-1.109,3.444,5.744],
+      [-2.124,3.712,5.748],
+      [-0.996,3.87,5.502],
+      [-3.133,-0.105,7.919],
+      [-4.198,-4.137,5.597],
+      [3.471,2.198,1.058],
+      [3.471,2.198,5.747],
+    ],
+    faces: [
+      [9,0,1],
+      [3,9,2],
+      [6,4,5],
+      [0,9,8],
+      [6,7,3],
+      [7,6,5],
+      [3,8,9],
+      [8,3,7],
+      [8,11,10],
+      [10,0,8],
+      [13,4,6],
+      [4,13,12],
+      [4,12,14],
+      [14,5,4],
+      [2,16,15],
+      [15,3,2],
+      [13,6,3],
+      [13,15,17],
+      [15,13,3],
+      [16,2,9],
+      [9,18,16],
+      [19,9,1],
+      [9,19,18],
+      [5,14,20],
+      [20,7,5],
+      [10,1,0],
+      [1,10,19],
+      [20,21,8],
+      [8,7,20],
+      [11,8,21],
+      [13,17,20],
+      [21,20,17],
+      [11,18,10],
+      [19,10,18],
+      [18,11,15],
+      [15,16,18],
+      [21,17,15],
+      [21,15,11],
+      [14,12,13],
+      [13,20,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.224,3.335],[-4.098,-3.76]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.83,0.72],[4.02,5.57,0.65]],
+    depth: 0.12,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "burgemeester-van-tienhovengracht-21-amsterdam",
+  name: "Burgemeester Van Tienhovengracht 21",
+  description: "De gevel aan de waterzijde is circa 7,34 m breed. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_12-13-00_00863/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

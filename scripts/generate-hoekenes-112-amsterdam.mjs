@@ -1,0 +1,105 @@
+// Hoekenes 112 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012153997",
+  origin: [115246.06,484902.17],
+  groundHeight: 42.26,
+  groundSamplePoints: [[-5.676,-3.459],[-5.085,-5.283],[-6.267,-1.634],[-5.54,-1.908]],
+  groundNapM: -0.73,
+  parts: [
+  {
+    vertices: [
+      [-6.524,0.284,-0.55],
+      [-7.551,3.419,-0.55],
+      [1.954,6.529,-0.55],
+      [4.789,4.288,-0.55],
+      [7.289,-3.352,-0.55],
+      [-3.211,-6.704,-0.55],
+      [-5.574,0.594,-0.55],
+      [2.881,3.692,-0.55],
+      [-5.642,0.572,-0.55],
+      [-5.775,0.963,6.381],
+      [-5.775,0.963,2.929],
+      [-5.642,0.572,2.936],
+      [-5.642,0.572,6.382],
+      [-6.524,0.284,2.941],
+      [-3.211,-6.704,6.403],
+      [7.289,-3.352,6.342],
+      [2.881,3.692,6.331],
+      [2.881,3.692,2.888],
+      [1.954,6.529,2.836],
+      [-7.551,3.419,2.883],
+      [4.789,4.288,6.32],
+      [-5.574,0.594,6.382],
+    ],
+    faces: [
+      [7,3,4],
+      [7,5,6],
+      [8,0,1],
+      [6,2,7],
+      [5,7,4],
+      [6,8,1],
+      [2,6,1],
+      [9,10,11],
+      [11,12,9],
+      [11,0,8],
+      [0,11,13],
+      [15,5,4],
+      [5,15,14],
+      [10,9,16],
+      [16,17,10],
+      [1,19,18],
+      [18,2,1],
+      [19,1,0],
+      [0,13,19],
+      [2,18,7],
+      [17,7,18],
+      [17,16,20],
+      [3,7,17],
+      [17,20,3],
+      [11,8,6],
+      [11,21,12],
+      [21,11,6],
+      [3,20,4],
+      [15,4,20],
+      [21,6,5],
+      [5,14,21],
+      [13,11,10],
+      [17,18,10],
+      [19,13,10],
+      [19,10,18],
+      [9,12,21],
+      [20,16,15],
+      [21,14,16],
+      [9,21,16],
+      [15,16,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.578,3.704],[-3.222,-6.653]],
+    margin: 0.24,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.53,2.23,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+    step: 0.83,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "hoekenes-112-amsterdam",
+  name: "Hoekenes 112",
+  description: "De gevel aan de waterzijde is circa 10,89 m breed. Het model heeft 4 vensterassen en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/15/TMX7316010203-001958/pano_0000_000258/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

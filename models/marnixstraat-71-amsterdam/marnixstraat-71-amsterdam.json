@@ -1,0 +1,55 @@
+{
+  "name": "Marnixstraat 71",
+  "file": "marnixstraat-71-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120588.25,
+    488383.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.047,
+  "groundSamplePoints": [
+    [
+      7.311,
+      -2.875
+    ],
+    [
+      6.762,
+      -4.266
+    ],
+    [
+      7.86,
+      -1.484
+    ],
+    [
+      8.288,
+      -3.26
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172789"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,98 m breed met tuitgevel. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.057,
+    "highestPointM": 17.93
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001974/pano_0000_000104/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172789"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-71-amsterdam-1-1000.stl"
+  ]
+}

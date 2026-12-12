@@ -1,0 +1,55 @@
+{
+  "name": "Leidsegracht 51",
+  "file": "leidsegracht-51-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120707.78,
+    486605.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.8,
+  "groundSamplePoints": [
+    [
+      -3.293,
+      5.962
+    ],
+    [
+      -2.379,
+      6.489
+    ],
+    [
+      -4.208,
+      5.435
+    ],
+    [
+      -3.817,
+      6.871
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174578"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,22 m breed met halsgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.81,
+    "highestPointM": 14.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00085/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174578"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsegracht-51-amsterdam-1-1000.stl"
+  ]
+}

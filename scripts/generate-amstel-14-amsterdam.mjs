@@ -1,0 +1,105 @@
+// Amstel 14 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179467",
+  origin: [121436.78,486673.27],
+  groundHeight: 43.973,
+  groundSamplePoints: [[1.926,6.195],[0.442,6.405],[3.411,5.986],[2.073,7.235]],
+  groundNapM: 0.983,
+  parts: [
+  {
+    vertices: [
+      [-1.231,5.282,-0.55],
+      [-1.123,5.317,-0.55],
+      [4.707,4.444,-0.55],
+      [1.086,-5.526,-0.55],
+      [-4.679,-4.215,-0.55],
+      [2.131,4.83,-0.55],
+      [0.316,-5.352,-0.55],
+      [-1.267,-4.992,-0.55],
+      [-1.231,5.282,13.929],
+      [-4.679,-4.215,13.683],
+      [4.707,4.444,15.401],
+      [2.131,4.83,19.275],
+      [1.086,-5.526,15.647],
+      [-1.123,5.317,14.075],
+      [-0.92,-3.988,19.275],
+      [-0.92,-3.988,14.307],
+      [0.351,-5.297,14.373],
+      [0.351,-5.297,16.812],
+      [-1.267,-4.992,19.276],
+      [-1.267,-4.992,14.404],
+      [0.316,-5.352,14.379],
+      [0.316,-5.352,16.834],
+    ],
+    faces: [
+      [5,2,3],
+      [5,6,7],
+      [7,4,0],
+      [0,1,5],
+      [6,5,3],
+      [7,0,5],
+      [9,0,4],
+      [0,9,8],
+      [5,11,10],
+      [10,2,5],
+      [2,10,3],
+      [12,3,10],
+      [0,8,1],
+      [13,1,8],
+      [17,15,16],
+      [15,17,14],
+      [15,14,19],
+      [18,19,14],
+      [9,4,7],
+      [19,18,9],
+      [9,7,19],
+      [20,7,6],
+      [7,20,19],
+      [1,13,5],
+      [11,5,13],
+      [17,16,20],
+      [20,21,17],
+      [20,6,3],
+      [20,12,21],
+      [12,20,3],
+      [9,13,8],
+      [14,9,18],
+      [9,11,13],
+      [11,9,14],
+      [15,19,16],
+      [20,16,19],
+      [11,14,10],
+      [12,10,17],
+      [17,21,12],
+      [17,10,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.706,4.439],[-1.231,5.278]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,3.07,0.72],[4.16,5.7,0.58],[6.6,8.15,0.58],[9.05,10.59,0.58],[11.49,13.04,0.58],[13.94,15.48,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 15.84,
+    sill: true,
+    ledge: 3.32,
+    top: {"center":3.0,"width":4.92,"peak":21.06,"eave":15.69,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "amstel-14-amsterdam",
+  name: "Amstel 14",
+  description: "De gevel aan de waterzijde is circa 6,0 m breed met halsgevel. Het model heeft 3 vensterassen en 6 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01202/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

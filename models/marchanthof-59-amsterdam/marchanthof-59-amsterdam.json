@@ -1,0 +1,55 @@
+{
+  "name": "Marchanthof 59",
+  "file": "marchanthof-59-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114701.98,
+    488131.22
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.228,
+  "groundSamplePoints": [
+    [
+      -0.077,
+      4.195
+    ],
+    [
+      2.171,
+      4.235
+    ],
+    [
+      -2.326,
+      4.155
+    ],
+    [
+      -0.096,
+      5.245
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012141277"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,0 m breed met tuitgevel. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.762,
+    "highestPointM": 8.73
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_05-51-37_01337/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012141277"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marchanthof-59-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Reguliersgracht 45",
+  "file": "reguliersgracht-45-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121563.91,
+    486235.3
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.026,
+  "groundSamplePoints": [
+    [
+      -7.104,
+      -0.095
+    ],
+    [
+      -7.085,
+      -0.889
+    ],
+    [
+      -7.123,
+      0.699
+    ],
+    [
+      -8.153,
+      -0.12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178587"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,18 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.036,
+    "highestPointM": 17.14
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02027/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178587"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersgracht-45-amsterdam-1-1000.stl"
+  ]
+}

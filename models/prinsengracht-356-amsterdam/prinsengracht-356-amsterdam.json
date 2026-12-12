@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 356",
+  "file": "prinsengracht-356-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120599.72,
+    486793.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.4,
+  "groundSamplePoints": [
+    [
+      7.041,
+      1.947
+    ],
+    [
+      6.963,
+      0.672
+    ],
+    [
+      7.12,
+      3.222
+    ],
+    [
+      8.09,
+      1.883
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173822"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,11 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.41,
+    "highestPointM": 15.96
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02360/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173822"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-356-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Prinsengracht 837 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175999",
+  origin: [121080.59,486214.56],
+  groundHeight: 43.785,
+  groundSamplePoints: [[-1.446,-6.789],[-2.461,-6.546],[-0.432,-7.031],[-1.69,-7.81]],
+  groundNapM: 0.795,
+  parts: [
+  {
+    vertices: [
+      [-3.163,-4.997,-0.55],
+      [-0.425,7.321,-0.55],
+      [0.806,7.048,-0.55],
+      [0.32,4.863,-0.55],
+      [3.163,4.234,-0.55],
+      [0.896,-5.965,-0.55],
+      [-0.748,5.865,-0.55],
+      [0.345,4.972,-0.55],
+      [1.28,4.651,-0.55],
+      [-1.025,-5.508,-0.55],
+      [3.163,4.234,9.397],
+      [1.28,4.651,12.641],
+      [0.806,7.048,2.28],
+      [-0.425,7.321,2.308],
+      [-3.163,-4.997,9.12],
+      [-1.025,-5.508,12.667],
+      [0.896,-5.965,9.347],
+      [-0.748,5.865,2.433],
+      [-0.748,5.865,9.014],
+      [0.345,4.972,2.458],
+      [0.345,4.972,11.054],
+      [0.32,4.863,11.055],
+    ],
+    faces: [
+      [6,2,7],
+      [9,8,4],
+      [4,5,9],
+      [3,0,6],
+      [2,6,1],
+      [8,9,3],
+      [6,7,3],
+      [0,3,9],
+      [8,11,10],
+      [10,4,8],
+      [1,13,12],
+      [12,2,1],
+      [14,0,9],
+      [9,15,14],
+      [4,10,16],
+      [16,5,4],
+      [16,9,5],
+      [9,16,15],
+      [13,1,6],
+      [6,17,13],
+      [17,6,0],
+      [17,14,18],
+      [14,17,0],
+      [2,12,7],
+      [19,7,12],
+      [17,18,19],
+      [20,19,18],
+      [19,20,21],
+      [3,7,19],
+      [19,21,3],
+      [3,21,8],
+      [11,8,21],
+      [10,11,15],
+      [15,16,10],
+      [12,13,17],
+      [17,19,12],
+      [21,20,18],
+      [11,14,15],
+      [14,11,21],
+      [14,21,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.162,-4.991],[0.896,-5.96]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.67,0.72],[4.75,6.69,0.58],[7.59,9.54,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 10.18,
+    sill: true,
+    ledge: 4.19,
+    top: {"center":2.09,"width":3.09,"peak":15.36,"eave":10.03,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-837-amsterdam",
+  name: "Prinsengracht 837",
+  description: "De gevel aan de waterzijde is circa 4,17 m breed met halsgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02605/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

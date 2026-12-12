@@ -1,0 +1,55 @@
+{
+  "name": "Rini Ottehof 18",
+  "file": "rini-ottehof-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129319.83,
+    484492.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.554,
+  "groundSamplePoints": [
+    [
+      -5.722,
+      5.024
+    ],
+    [
+      -6.613,
+      4.008
+    ],
+    [
+      -4.83,
+      6.04
+    ],
+    [
+      -6.511,
+      5.717
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012245947"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,41 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.564,
+    "highestPointM": 6.03
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/09/10/TMX7316010203-001921/pano_0001_000160/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012245947"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rini-ottehof-18-amsterdam-1-1000.stl"
+  ]
+}

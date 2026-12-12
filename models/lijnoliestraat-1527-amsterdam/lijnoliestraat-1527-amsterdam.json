@@ -1,0 +1,55 @@
+{
+  "name": "Lijnoliestraat 15–27",
+  "file": "lijnoliestraat-1527-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    125404.94,
+    486752.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.102,
+  "groundSamplePoints": [
+    [
+      -2.406,
+      -11.868
+    ],
+    [
+      -6.94,
+      -11.907
+    ],
+    [
+      2.128,
+      -11.829
+    ],
+    [
+      -2.397,
+      -12.918
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012200208"
+  ],
+  "description": "De gevel aan de waterzijde is circa 18,07 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 8 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.112,
+    "highestPointM": 27.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_11-43-26_01008/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012200208"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lijnoliestraat-1527-amsterdam-1-1000.stl"
+  ]
+}

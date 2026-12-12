@@ -1,0 +1,55 @@
+{
+  "name": "Baarsjesweg 224",
+  "file": "baarsjesweg-224-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118961.23,
+    486305.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.96,
+  "groundSamplePoints": [
+    [
+      7.657,
+      36.014
+    ],
+    [
+      6.082,
+      36.874
+    ],
+    [
+      9.232,
+      35.154
+    ],
+    [
+      8.16,
+      36.935
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012110713"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,18 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.97,
+    "highestPointM": 25.77
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241206_0806_Track30_Sphere_00102/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012110713"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "baarsjesweg-224-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Entrepotdoksluis (169283)",
+  "file": "pand-bij-entrepotdoksluis-169283-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123186.85,
+    486727.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.697,
+  "groundSamplePoints": [
+    [
+      -41.671,
+      28.991
+    ],
+    [
+      -46.565,
+      20.702
+    ],
+    [
+      -45.022,
+      25.38
+    ],
+    [
+      -42.575,
+      29.525
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169283"
+  ],
+  "description": "De gevel aan de waterzijde is circa 19,25 m breed met een uitstekende daklijst. Het model heeft 9 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.707,
+    "highestPointM": 19.09
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00608/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169283"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-entrepotdoksluis-169283-amsterdam-1-1000.stl"
+  ]
+}

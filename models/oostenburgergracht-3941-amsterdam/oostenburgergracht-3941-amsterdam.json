@@ -1,0 +1,55 @@
+{
+  "name": "Oostenburgergracht 39–41",
+  "file": "oostenburgergracht-3941-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123311.51,
+    486889.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.978,
+  "groundSamplePoints": [
+    [
+      -4.36,
+      -7.616
+    ],
+    [
+      -2.466,
+      -8.676
+    ],
+    [
+      -6.254,
+      -6.557
+    ],
+    [
+      -4.873,
+      -8.533
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180538"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,68 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.988,
+    "highestPointM": 19.65
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01528/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180538"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oostenburgergracht-3941-amsterdam-1-1000.stl"
+  ]
+}

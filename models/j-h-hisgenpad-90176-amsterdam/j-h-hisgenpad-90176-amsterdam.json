@@ -1,0 +1,55 @@
+{
+  "name": "J.H. Hisgenpad 90–176",
+  "file": "j-h-hisgenpad-90176-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123552.05,
+    490387.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 39.958,
+  "groundSamplePoints": [
+    [
+      -12.885,
+      -8.069
+    ],
+    [
+      -15.068,
+      -5.471
+    ],
+    [
+      -10.703,
+      -10.667
+    ],
+    [
+      -13.689,
+      -8.744
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012250245"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,57 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -3.032,
+    "highestPointM": 12.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_07-34-08_01227/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012250245"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "j-h-hisgenpad-90176-amsterdam-1-1000.stl"
+  ]
+}

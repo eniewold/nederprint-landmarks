@@ -1,0 +1,107 @@
+// Bloemgracht 85 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174269",
+  origin: [120445.47,487499.47],
+  groundHeight: 43.465,
+  groundSamplePoints: [[-2.604,7.52],[-1.504,7.938],[-2.978,8.501],[-1.878,8.92]],
+  groundNapM: 0.475,
+  courts: 0,
+  voids: "Delen binnen de BAG-omtrek zonder bevestigd dak zijn opengelaten. Dit betreft circa 5 m².",
+  parts: [
+  {
+    vertices: [
+      [1.956,-4.356,-0.55],
+      [0.149,-6.778,-0.55],
+      [-4.321,5.411,-0.55],
+      [0.08,7.085,-0.55],
+      [3.895,-3.034,-0.55],
+      [1.76,-3.819,-0.55],
+      [-0.559,-4.846,-0.55],
+      [1.88,-4.147,-0.55],
+      [-2.205,6.24,-0.55],
+      [0.08,7.085,13.042],
+      [-2.205,6.24,17.071],
+      [1.76,-3.819,16.41],
+      [3.895,-3.034,12.645],
+      [-4.321,5.411,12.902],
+      [-0.559,-4.846,2.106],
+      [-0.559,-4.846,13.082],
+      [0.149,-6.778,1.28],
+      [1.956,-4.356,2.113],
+      [1.88,-4.147,16.402],
+      [1.88,-4.147,2.152],
+      [1.514,-4.252,17.031],
+      [1.514,-4.252,2.145],
+    ],
+    faces: [
+      [5,3,4],
+      [6,7,0],
+      [0,1,6],
+      [5,2,8],
+      [3,5,8],
+      [7,6,5],
+      [2,5,6],
+      [8,10,9],
+      [9,3,8],
+      [12,5,4],
+      [5,12,11],
+      [3,9,12],
+      [12,4,3],
+      [14,2,6],
+      [14,15,13],
+      [2,14,13],
+      [0,17,16],
+      [16,1,0],
+      [5,11,19],
+      [19,7,5],
+      [18,19,11],
+      [18,21,19],
+      [21,18,20],
+      [7,19,17],
+      [17,0,7],
+      [2,13,8],
+      [10,8,13],
+      [15,14,21],
+      [21,20,15],
+      [16,6,1],
+      [6,16,14],
+      [20,10,13],
+      [13,15,20],
+      [17,19,21],
+      [14,16,21],
+      [17,21,16],
+      [12,9,10],
+      [20,18,11],
+      [11,12,10],
+      [10,20,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.076,7.095],[-4.325,5.421]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.8,0.72],[4.88,7.06,0.58],[7.96,10.13,0.58],[11.03,13.21,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 13.85,
+    sill: true,
+    ledge: 4.32,
+    top: {"center":2.35,"width":3.63,"peak":16.91,"eave":13.7,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bloemgracht-85-amsterdam",
+  name: "Bloemgracht 85",
+  description: "De gevel aan de waterzijde is circa 4,71 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00666/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

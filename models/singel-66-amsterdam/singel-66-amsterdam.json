@@ -1,0 +1,56 @@
+{
+  "name": "Singel 66",
+  "file": "singel-66-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121293.491,
+    487856.5407
+  ],
+  "xAxis": [
+    0.564718344,
+    0.825283704
+  ],
+  "groundHeight": 43.586,
+  "groundSamplePoints": [
+    [
+      4.857,
+      -2.4297
+    ],
+    [
+      5.3965,
+      -2.4301
+    ],
+    [
+      4.3181,
+      -2.4301
+    ],
+    [
+      4.8572,
+      -3.4801
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175360"
+  ],
+  "description": "Hoog lijsthuis met een geprofileerde toegang rechts, drie rijen hoge getoogde vensters, kortere zoldervensters en een boog in het hoofdgestel.",
+  "realWorld": {
+    "groundNapM": 0.596,
+    "facadeWidthM": 5.9352,
+    "highestPointM": 18.97
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00931/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175360",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-66-amsterdam-1-1000.stl"
+  ]
+}

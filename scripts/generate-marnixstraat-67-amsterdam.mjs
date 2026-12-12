@@ -1,0 +1,105 @@
+// Marnixstraat 67 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172600",
+  origin: [120592.62,488395.04],
+  groundHeight: 42.949,
+  groundSamplePoints: [[7.325,-2.894],[6.779,-4.277],[7.87,-1.511],[8.302,-3.28]],
+  groundNapM: -0.041,
+  parts: [
+  {
+    vertices: [
+      [4.977,-5.165,-0.55],
+      [-7.146,-0.407,-0.55],
+      [-4.95,5.189,-0.55],
+      [7.16,0.368,-0.55],
+      [-0.336,3.352,-0.55],
+      [2.208,2.34,-0.55],
+      [6.141,-2.214,-0.55],
+      [-5.987,2.549,-0.55],
+      [7.16,0.368,14.246],
+      [2.208,2.34,14.141],
+      [1.988,0.687,16.26],
+      [1.988,0.687,16.237],
+      [2.208,2.34,16.139],
+      [-0.336,3.352,14.087],
+      [-0.336,3.352,16.179],
+      [-1.012,1.763,16.316],
+      [-5.987,2.549,17.653],
+      [-7.146,-0.407,13.551],
+      [4.977,-5.165,13.733],
+      [1.89,0.702,16.263],
+      [-4.95,5.189,13.99],
+      [6.141,-2.214,17.828],
+    ],
+    faces: [
+      [0,5,6],
+      [5,3,6],
+      [5,0,1],
+      [4,7,2],
+      [5,1,4],
+      [4,1,7],
+      [5,9,3],
+      [8,3,9],
+      [9,12,11],
+      [10,11,12],
+      [13,14,9],
+      [5,4,13],
+      [12,9,14],
+      [9,5,13],
+      [14,13,15],
+      [17,7,1],
+      [7,17,16],
+      [17,1,0],
+      [0,18,17],
+      [11,10,19],
+      [20,2,7],
+      [7,16,20],
+      [3,8,6],
+      [21,6,8],
+      [6,21,18],
+      [18,0,6],
+      [2,20,4],
+      [13,4,20],
+      [12,14,15],
+      [19,10,12],
+      [12,15,19],
+      [18,16,17],
+      [16,18,21],
+      [13,20,15],
+      [8,9,11],
+      [16,15,20],
+      [21,8,11],
+      [15,16,21],
+      [21,11,19],
+      [19,15,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.978,-5.165],[7.16,0.367]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.55,2.83,0.72],[3.72,5.52,0.65],[6.53,8.33,0.65],[9.34,11.14,0.65],[12.15,13.95,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.87,
+    sill: false,
+    ledge: 3.33,
+    top: {"center":2.97,"width":4.87,"peak":17.56,"eave":14.72,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-67-amsterdam",
+  name: "Marnixstraat 67",
+  description: "De gevel aan de waterzijde is circa 5,95 m breed met halsgevel. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001974/pano_0000_000103/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

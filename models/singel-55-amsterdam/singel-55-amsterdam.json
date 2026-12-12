@@ -1,0 +1,52 @@
+{
+  "name": "Singel 55",
+  "file": "singel-55-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121295.239,
+    487770.209
+  ],
+  "xAxis": [
+    -0.520265141,
+    -0.854004791
+  ],
+  "groundHeight": 43.95,
+  "groundSamplePoints": [
+    [
+      1.844,
+      -1.349
+    ],
+    [
+      1.844,
+      -2.4
+    ],
+    [
+      0.922,
+      -2.4
+    ],
+    [
+      2.767,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175279"
+  ],
+  "description": "Twee assen met getoogde vensters, een lichte pui met links een hoge deur en rechts een kelderraam. Een smalle strook van de belendende hoogbouw in de laserdata is afgetopt naar de eigen nokhoogte.",
+  "realWorld": {
+    "groundNapM": 0.96,
+    "highestPointM": 10.91
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175279",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track07_Sphere_00014/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-55-amsterdam-1-1000.stl"
+  ]
+}

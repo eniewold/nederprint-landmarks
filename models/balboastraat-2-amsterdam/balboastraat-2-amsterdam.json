@@ -1,0 +1,55 @@
+{
+  "name": "Balboastraat 2",
+  "file": "balboastraat-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118858.03,
+    486982.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.429,
+  "groundSamplePoints": [
+    [
+      5.686,
+      1.021
+    ],
+    [
+      6.027,
+      -0.881
+    ],
+    [
+      5.345,
+      2.923
+    ],
+    [
+      6.72,
+      1.207
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012075573"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,73 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.439,
+    "highestPointM": 14.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_26_10_36_44_00136/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012075573"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "balboastraat-2-amsterdam-1-1000.stl"
+  ]
+}

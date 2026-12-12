@@ -1,0 +1,55 @@
+{
+  "name": "Pannerdenstraat 39–58",
+  "file": "pannerdenstraat-3958-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    126901.95,
+    479052.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.656,
+  "groundSamplePoints": [
+    [
+      14.832,
+      -5.481
+    ],
+    [
+      21.804,
+      -1.628
+    ],
+    [
+      7.86,
+      -9.333
+    ],
+    [
+      15.34,
+      -6.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012098177"
+  ],
+  "description": "De gevel aan de waterzijde is circa 38,96 m breed. Het model heeft 13 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.334,
+    "highestPointM": 11.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/06/09/TMX7316010203-002163/pano_0000_001873/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012098177"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pannerdenstraat-3958-amsterdam-1-1000.stl"
+  ]
+}

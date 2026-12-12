@@ -1,0 +1,55 @@
+{
+  "name": "Schalkwijkpad 87",
+  "file": "schalkwijkpad-87-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127181.98,
+    478543.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.616,
+  "groundSamplePoints": [
+    [
+      0.356,
+      6.617
+    ],
+    [
+      -0.767,
+      6.676
+    ],
+    [
+      1.48,
+      6.557
+    ],
+    [
+      0.412,
+      7.665
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012065245"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,5 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.374,
+    "highestPointM": 11.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_08-17-10_01022/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012065245"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "schalkwijkpad-87-amsterdam-1-1000.stl"
+  ]
+}

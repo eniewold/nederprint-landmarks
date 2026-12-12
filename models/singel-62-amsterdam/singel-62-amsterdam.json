@@ -1,0 +1,57 @@
+{
+  "name": "Singel 62",
+  "file": "singel-62-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121300.9004,
+    487867.4292
+  ],
+  "xAxis": [
+    0.561040679,
+    0.827788232
+  ],
+  "groundHeight": 43.709,
+  "groundSamplePoints": [
+    [
+      3.6184,
+      -1.35
+    ],
+    [
+      4.5536,
+      -1.3504
+    ],
+    [
+      2.6831,
+      -1.3497
+    ],
+    [
+      3.6183,
+      -2.3999
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175357"
+  ],
+  "description": "Trapgevel met twee vensterassen onder diepe rondbogen, een klein zolderlicht en een linkerstoep naast de brede winkelruit.",
+  "realWorld": {
+    "groundNapM": 0.719,
+    "facadeWidthM": 5.4891,
+    "highestPointM": 17.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00928/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00929/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175357",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-62-amsterdam-1-1000.stl"
+  ]
+}

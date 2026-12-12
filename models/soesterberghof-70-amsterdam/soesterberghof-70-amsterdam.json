@@ -1,0 +1,55 @@
+{
+  "name": "Soesterberghof 70",
+  "file": "soesterberghof-70-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127269.6,
+    478625.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.69,
+  "groundSamplePoints": [
+    [
+      -0.356,
+      -6.616
+    ],
+    [
+      0.74,
+      -6.674
+    ],
+    [
+      -1.452,
+      -6.557
+    ],
+    [
+      -0.412,
+      -7.664
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012092946"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,39 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.3,
+    "highestPointM": 11.35
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_08-17-10_01036/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012092946"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "soesterberghof-70-amsterdam-1-1000.stl"
+  ]
+}

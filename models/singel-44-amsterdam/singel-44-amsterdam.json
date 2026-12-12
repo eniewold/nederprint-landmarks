@@ -1,0 +1,57 @@
+{
+  "name": "Singel 44",
+  "file": "singel-44-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121336.92,
+    487920.009
+  ],
+  "xAxis": [
+    0.573616325,
+    0.819124112
+  ],
+  "groundHeight": 43.875,
+  "groundSamplePoints": [
+    [
+      2.8329,
+      -1.3502
+    ],
+    [
+      1.4164,
+      -1.3497
+    ],
+    [
+      4.2489,
+      -1.35
+    ],
+    [
+      2.8331,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175361"
+  ],
+  "description": "Smal hoekpand met een verhoogde ingang rechts, twee rijen getoogde vensters, een zolderraam in de hals en een zijgevel langs de steeg.",
+  "realWorld": {
+    "groundNapM": 0.885,
+    "facadeWidthM": 5.6658,
+    "highestPointM": 15.01
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00916/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00919/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175361",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-44-amsterdam-1-1000.stl"
+  ]
+}

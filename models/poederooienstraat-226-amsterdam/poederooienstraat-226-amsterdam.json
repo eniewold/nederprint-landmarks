@@ -1,0 +1,55 @@
+{
+  "name": "Poederooienstraat 2–26",
+  "file": "poederooienstraat-226-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127190.01,
+    479150
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.505,
+  "groundSamplePoints": [
+    [
+      -6.638,
+      10.742
+    ],
+    [
+      -3.359,
+      12.558
+    ],
+    [
+      -9.916,
+      8.925
+    ],
+    [
+      -7.147,
+      11.66
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012113405"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,99 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.485,
+    "highestPointM": 14.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/06/07/TMX7316010203-002159/pano_0000_007387/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012113405"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "poederooienstraat-226-amsterdam-1-1000.stl"
+  ]
+}

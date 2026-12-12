@@ -1,0 +1,108 @@
+// Brouwersgracht 252 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169328",
+  origin: [120846.01,488416.1],
+  groundHeight: 43.363,
+  groundSamplePoints: [[-9.236,-10.001],[-8.189,-10.979],[-10.283,-9.023],[-9.953,-10.768]],
+  groundNapM: 0.373,
+  parts: [
+  {
+    vertices: [
+      [-6.22,-10.968,-0.55],
+      [-10.407,-7.056,-0.55],
+      [6.217,10.965,-0.55],
+      [10.41,7.061,-0.55],
+      [7.969,9.334,-0.55],
+      [4.677,0.845,-0.55],
+      [2.231,-1.806,-0.55],
+      [-8.695,-8.654,-0.55],
+      [10.41,7.061,9.453],
+      [7.969,9.334,14.537],
+      [4.677,0.845,9.437],
+      [4.677,0.845,9.397],
+      [-8.695,-8.654,14.57],
+      [-6.22,-10.968,9.406],
+      [3.104,1.906,12.295],
+      [3.104,1.906,9.549],
+      [2.231,-1.806,9.775],
+      [2.231,-1.806,9.43],
+      [1.114,-1.062,9.883],
+      [1.114,-1.062,11.45],
+      [2.029,-1.671,9.794],
+      [-10.407,-7.056,10.562],
+      [6.217,10.965,10.44],
+    ],
+    faces: [
+      [4,3,5],
+      [6,0,7],
+      [6,2,5],
+      [2,4,5],
+      [1,6,7],
+      [2,6,1],
+      [4,9,8],
+      [8,3,4],
+      [3,8,11],
+      [11,5,3],
+      [10,11,8],
+      [13,7,0],
+      [7,13,12],
+      [10,15,11],
+      [15,10,14],
+      [5,11,6],
+      [17,6,11],
+      [16,17,11],
+      [19,20,18],
+      [17,16,20],
+      [6,17,13],
+      [13,0,6],
+      [15,14,19],
+      [19,18,15],
+      [21,1,7],
+      [7,12,21],
+      [2,22,4],
+      [9,4,22],
+      [22,2,1],
+      [1,21,22],
+      [13,17,12],
+      [9,12,14],
+      [10,8,14],
+      [20,12,17],
+      [9,14,8],
+      [19,12,20],
+      [14,12,19],
+      [16,11,20],
+      [18,20,15],
+      [15,20,11],
+      [9,21,12],
+      [21,9,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-10.408,-7.059],[-6.221,-10.97]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,4.03,0.72],[5.11,7.31,0.58],[8.21,10.4,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.04,
+    sill: true,
+    ledge: 4.55,
+    top: {"center":2.86,"width":4.65,"peak":14.47,"eave":10.89,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "brouwersgracht-252-amsterdam",
+  name: "Brouwersgracht 252",
+  description: "De gevel aan de waterzijde is circa 5,73 m breed met tuitgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00039/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

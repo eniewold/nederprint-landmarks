@@ -1,0 +1,47 @@
+{
+  "name": "Peter Wotkehof 19",
+  "file": "peter-wotkehof-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128279.83,
+    485737.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.969,
+  "groundSamplePoints": [
+    [
+      -4.389,
+      -1.143
+    ],
+    [
+      0.625,
+      4.435
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012239026"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,8 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.021,
+    "highestPointM": 13.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000546/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012239026"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "peter-wotkehof-19-amsterdam-1-1000.stl"
+  ]
+}

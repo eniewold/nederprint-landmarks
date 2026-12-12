@@ -1,0 +1,55 @@
+{
+  "name": "Jacob Catskade 49",
+  "file": "jacob-catskade-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120243.12,
+    488232.18
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.364,
+  "groundSamplePoints": [
+    [
+      -2.883,
+      7.529
+    ],
+    [
+      -1.016,
+      8.258
+    ],
+    [
+      -4.751,
+      6.8
+    ],
+    [
+      -3.265,
+      8.507
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165283"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,02 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.374,
+    "highestPointM": 18.93
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_08-56-14_00342/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165283"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jacob-catskade-49-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Bilderdijkkade 107",
+  "file": "bilderdijkkade-107-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119915.25,
+    486548.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.048,
+  "groundSamplePoints": [
+    [
+      -4.498,
+      -1.931
+    ],
+    [
+      -3.903,
+      -3.363
+    ],
+    [
+      -5.093,
+      -0.499
+    ],
+    [
+      -5.468,
+      -2.334
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012166670"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,2 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.058,
+    "highestPointM": 16.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_08-46-40_01677/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012166670"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bilderdijkkade-107-amsterdam-1-1000.stl"
+  ]
+}

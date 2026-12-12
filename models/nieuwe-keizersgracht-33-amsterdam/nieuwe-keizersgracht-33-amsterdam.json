@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Keizersgracht 33",
+  "file": "nieuwe-keizersgracht-33-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122252.8,
+    486527.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.577,
+  "groundSamplePoints": [
+    [
+      2.877,
+      -8.846
+    ],
+    [
+      4.037,
+      -8.488
+    ],
+    [
+      1.717,
+      -9.203
+    ],
+    [
+      3.187,
+      -9.849
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169748"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,86 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.587,
+    "highestPointM": 17.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02818/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169748"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-keizersgracht-33-amsterdam-1-1000.stl"
+  ]
+}

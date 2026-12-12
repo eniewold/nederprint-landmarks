@@ -1,0 +1,55 @@
+{
+  "name": "Leidsekade 86",
+  "file": "leidsekade-86-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120443.13,
+    486405.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.54,
+  "groundSamplePoints": [
+    [
+      -10.859,
+      -3.211
+    ],
+    [
+      -10.446,
+      -4.504
+    ],
+    [
+      -11.271,
+      -1.918
+    ],
+    [
+      -11.859,
+      -3.53
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168517"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,43 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.55,
+    "highestPointM": 16.06
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-58-37_00028/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168517"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsekade-86-amsterdam-1-1000.stl"
+  ]
+}

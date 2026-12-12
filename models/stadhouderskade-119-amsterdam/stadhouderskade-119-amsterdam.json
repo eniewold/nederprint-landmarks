@@ -1,0 +1,55 @@
+{
+  "name": "Stadhouderskade 119",
+  "file": "stadhouderskade-119-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121734.21,
+    485628.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.192,
+  "groundSamplePoints": [
+    [
+      -2.634,
+      7.572
+    ],
+    [
+      -0.716,
+      8.188
+    ],
+    [
+      -4.552,
+      6.955
+    ],
+    [
+      -2.956,
+      8.571
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012098788"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,06 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.202,
+    "highestPointM": 18.41
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_09-14-27_00182/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012098788"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "stadhouderskade-119-amsterdam-1-1000.stl"
+  ]
+}

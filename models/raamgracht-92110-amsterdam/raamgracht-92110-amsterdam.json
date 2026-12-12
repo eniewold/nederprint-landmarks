@@ -1,0 +1,55 @@
+{
+  "name": "Raamgracht 92–110",
+  "file": "raamgracht-92110-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121800.74,
+    486945.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.275,
+  "groundSamplePoints": [
+    [
+      8.4,
+      2.221
+    ],
+    [
+      6.103,
+      4.005
+    ],
+    [
+      10.696,
+      0.438
+    ],
+    [
+      3.087,
+      6.404
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171545"
+  ],
+  "description": "De gevel aan de waterzijde is circa 19,62 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.285,
+    "highestPointM": 15.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03692/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171545"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "raamgracht-92110-amsterdam-1-1000.stl"
+  ]
+}

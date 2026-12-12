@@ -1,0 +1,56 @@
+{
+  "name": "Singel 4",
+  "file": "singel-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121438.075,
+    488066.935
+  ],
+  "xAxis": [
+    0.561937915,
+    0.827179412
+  ],
+  "groundHeight": 45.524,
+  "groundSamplePoints": [
+    [
+      2.941,
+      -2.4001
+    ],
+    [
+      1.4704,
+      -2.3994
+    ],
+    [
+      4.411,
+      -2.4001
+    ],
+    [
+      2.9407,
+      -1.3498
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178169"
+  ],
+  "description": "Drieassig huis met hoog portaal, een dubbele kroonlijst op consoles, drie rijen licht getoogde vensters en een bekroonde dakkapel.",
+  "realWorld": {
+    "groundNapM": 2.534,
+    "facadeWidthM": 5.8814,
+    "highestPointM": 18.05
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01225/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178169",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-4-amsterdam-1-1000.stl"
+  ]
+}

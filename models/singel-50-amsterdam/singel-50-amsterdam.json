@@ -1,0 +1,56 @@
+{
+  "name": "Singel 50",
+  "file": "singel-50-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121320.019,
+    487895.34
+  ],
+  "xAxis": [
+    0.561388744,
+    0.827552221
+  ],
+  "groundHeight": 43.891,
+  "groundSamplePoints": [
+    [
+      5.6429,
+      -1.3499
+    ],
+    [
+      8.4645,
+      -1.3499
+    ],
+    [
+      2.8214,
+      -1.3499
+    ],
+    [
+      5.6434,
+      -2.3997
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175297"
+  ],
+  "description": "Zesassig dubbelhuis met souterrain, brede stoep, een omlijste entree met bovenlicht en een reeks zolderlichten onder de kroonlijst.",
+  "realWorld": {
+    "groundNapM": 0.901,
+    "facadeWidthM": 11.2863,
+    "highestPointM": 15.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00921/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175297",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-50-amsterdam-1-1000.stl"
+  ]
+}

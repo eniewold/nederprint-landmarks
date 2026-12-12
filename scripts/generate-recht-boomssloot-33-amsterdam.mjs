@@ -1,0 +1,105 @@
+// Recht Boomssloot 33 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182872",
+  origin: [121994.14,487337.28],
+  groundHeight: 44.027,
+  groundSamplePoints: [[-5.079,-5.44],[-6.196,-4.372],[-3.961,-6.509],[-5.804,-6.199]],
+  groundNapM: 1.037,
+  parts: [
+  {
+    vertices: [
+      [1.823,6.577,-0.55],
+      [6.428,2.335,-0.55],
+      [-1.912,-6.601,-0.55],
+      [-6.38,-2.328,-0.55],
+      [-3.124,-5.443,-0.55],
+      [-4.151,-4.46,-0.55],
+      [-5.314,-3.348,-0.55],
+      [2.891,5.593,-0.55],
+      [4.055,4.522,-0.55],
+      [3.749,-0.535,-0.55],
+      [-4.151,-4.46,18.179],
+      [-3.124,-5.443,15.863],
+      [4.055,4.522,18.097],
+      [2.891,5.593,15.616],
+      [-5.314,-3.348,15.657],
+      [-1.912,-6.601,15.671],
+      [6.428,2.335,12.837],
+      [3.749,-0.535,12.931],
+      [3.749,-0.535,15.459],
+      [1.841,-0.134,15.676],
+      [-6.38,-2.328,15.711],
+      [1.823,6.577,15.669],
+    ],
+    faces: [
+      [0,9,3],
+      [9,0,7],
+      [9,8,1],
+      [9,2,4],
+      [3,9,6],
+      [8,9,7],
+      [9,4,5],
+      [6,9,5],
+      [11,5,4],
+      [5,11,10],
+      [7,13,8],
+      [12,8,13],
+      [14,6,5],
+      [5,10,14],
+      [15,4,2],
+      [4,15,11],
+      [8,12,16],
+      [16,1,8],
+      [1,16,9],
+      [17,9,16],
+      [17,19,18],
+      [17,18,15],
+      [2,9,17],
+      [17,15,2],
+      [14,3,6],
+      [3,14,20],
+      [0,21,13],
+      [13,7,0],
+      [21,0,3],
+      [3,20,21],
+      [10,11,19],
+      [17,16,19],
+      [12,10,19],
+      [12,19,16],
+      [19,11,15],
+      [15,18,19],
+      [12,14,10],
+      [14,12,13],
+      [14,13,20],
+      [21,20,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.38,-2.328],[-1.911,-6.601]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.4,0.72],[4.48,6.44,0.58],[7.34,9.3,0.58],[10.2,12.15,0.58],[13.05,15.01,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 15.65,
+    sill: true,
+    ledge: 3.92,
+    top: {"center":3.09,"width":5.1,"peak":18.14,"eave":15.5,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "recht-boomssloot-33-amsterdam",
+  name: "Recht Boomssloot 33",
+  description: "De gevel aan de waterzijde is circa 6,18 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00579/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

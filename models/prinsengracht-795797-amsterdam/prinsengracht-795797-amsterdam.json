@@ -1,0 +1,58 @@
+{
+  "name": "Prinsengracht 795–797",
+  "file": "prinsengracht-795797-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120981.95,
+    486254.67
+  ],
+  "xAxis": [
+    0.66927663,
+    -0.74301332
+  ],
+  "groundHeight": 43.772,
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      4.516,
+      -1.35
+    ],
+    [
+      2.258,
+      -1.35
+    ],
+    [
+      6.774,
+      -1.35
+    ],
+    [
+      4.516,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167602"
+  ],
+  "description": "Twee huizen op één perceel met links een hoge lijstgevel met consoles en rechts een smalle gevel met erker. Langskap, dakopbouw en lage achteraanbouw volgen de hoogteverschillen in het AHN.",
+  "realWorld": {
+    "groundNapM": 0.782,
+    "frontWidthM": 9.032,
+    "ridgeHeightM": 15.58,
+    "depthM": 17.58
+  },
+  "sources": [
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=120980,486246,121003,486265&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json",
+    "https://api.pdok.nl/lv/bgt/ogc/v1/collections/pand/items?bbox=120980,486246,121003,486265&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167602",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "Gemeente Amsterdam, panoramabeelden 2025, open data CC0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02627/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02628/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "prinsengracht-795797-amsterdam-1-1000.stl"
+  ]
+}

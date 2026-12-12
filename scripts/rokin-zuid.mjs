@@ -163,16 +163,16 @@ export function rokinBuilding(survey) {
       nodes: pieces.map((piece, i) => [i ? "building:Achtervleugel" : "building:Hoofdgebouw", piece]),
       catalog: {
         name, origin, xAxis: [1, 0], groundHeight, groundSamplePoints,
-        replacesBuildings: ["NL.IMBAG.Pand." + id], description,
+        replacesBuildings: (survey.replacementIds ?? [id]).map((bagId) => "NL.IMBAG.Pand." + bagId), description,
         realWorld: { groundNapM, highestPointM: +solid.boundingBox().max[2].toFixed(2) },
         sources: [
           ...references,
           "https://service.pdok.nl/lv/bag/wfs/v2_0",
           "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
           "https://service.pdok.nl/rws/ahn/wcs/v1_0",
-          "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand." + id,
+          survey.sourceUrl ?? ("https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand." + id),
         ],
-        attribution: "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+        attribution: survey.attribution ?? "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
       },
     });
   }

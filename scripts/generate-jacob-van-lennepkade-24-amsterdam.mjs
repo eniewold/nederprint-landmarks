@@ -1,0 +1,105 @@
+// Jacob van Lennepkade 24 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012152705",
+  origin: [120147.23,486634.26],
+  groundHeight: 43.762,
+  groundSamplePoints: [[3.463,-7.166],[2.099,-7.802],[4.827,-6.53],[3.907,-8.118]],
+  groundNapM: 0.772,
+  parts: [
+  {
+    vertices: [
+      [0.166,-7.218,-0.55],
+      [-5.621,4.673,-0.55],
+      [-0.019,7.215,-0.55],
+      [1.271,4.265,-0.55],
+      [5.622,-4.674,-0.55],
+      [0.647,5.691,-0.55],
+      [5.514,-4.454,-0.55],
+      [-0.164,-6.539,-0.55],
+      [-4.824,3.036,-0.55],
+      [1.271,4.265,17.469],
+      [0.647,5.691,16.651],
+      [0.647,5.691,17.634],
+      [-4.824,3.036,16.596],
+      [-4.824,3.036,17.589],
+      [-5.621,4.673,16.384],
+      [-0.164,-6.539,16.457],
+      [-0.164,-6.539,14.449],
+      [5.514,-4.454,14.408],
+      [5.514,-4.454,16.438],
+      [-0.019,7.215,16.458],
+      [0.166,-7.218,14.293],
+      [5.622,-4.674,14.358],
+    ],
+    faces: [
+      [6,4,0],
+      [5,1,2],
+      [7,6,0],
+      [1,5,8],
+      [6,7,3],
+      [3,8,5],
+      [8,3,7],
+      [10,11,9],
+      [3,5,10],
+      [10,9,3],
+      [12,13,10],
+      [11,10,13],
+      [14,1,8],
+      [8,12,14],
+      [18,16,17],
+      [16,18,15],
+      [3,9,17],
+      [17,6,3],
+      [18,17,9],
+      [1,14,2],
+      [19,2,14],
+      [20,0,4],
+      [4,21,20],
+      [6,17,21],
+      [21,4,6],
+      [2,19,5],
+      [10,5,19],
+      [16,8,7],
+      [12,15,13],
+      [8,16,12],
+      [15,12,16],
+      [20,7,0],
+      [7,20,16],
+      [14,12,10],
+      [10,19,14],
+      [9,11,13],
+      [15,18,9],
+      [9,13,15],
+      [21,17,20],
+      [16,20,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.165,-7.214],[5.62,-4.671]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.96,0.72],[5.04,7.34,0.58],[8.24,10.54,0.58],[11.44,13.74,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.38,
+    sill: true,
+    ledge: 4.48,
+    top: {"center":3.01,"width":4.94,"peak":17.39,"eave":14.23,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "jacob-van-lennepkade-24-amsterdam",
+  name: "Jacob van Lennepkade 24",
+  description: "De gevel aan de waterzijde is circa 6,02 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_08-46-40_01514/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

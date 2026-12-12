@@ -1,0 +1,47 @@
+{
+  "name": "Weteringschans 91",
+  "file": "weteringschans-91-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120950.83,
+    486031.54
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.415,
+  "groundSamplePoints": [
+    [
+      7.305,
+      1.332
+    ],
+    [
+      -0.428,
+      7.277
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171970"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,01 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.425,
+    "highestPointM": 18.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00561/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171970"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weteringschans-91-amsterdam-1-1000.stl"
+  ]
+}

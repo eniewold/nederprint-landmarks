@@ -1,0 +1,55 @@
+{
+  "name": "Westermarkt 1",
+  "file": "westermarkt-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120774.49,
+    487449.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.124,
+  "groundSamplePoints": [
+    [
+      3.848,
+      -0.194
+    ],
+    [
+      3.744,
+      -2.058
+    ],
+    [
+      3.953,
+      1.67
+    ],
+    [
+      4.897,
+      -0.253
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169515"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,47 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.134,
+    "highestPointM": 14.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00674/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169515"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westermarkt-1-amsterdam-1-1000.stl"
+  ]
+}

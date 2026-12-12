@@ -1,0 +1,62 @@
+// Pand bij Polygoongracht (248106) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012248106",
+  origin: [128741.36,485410.43],
+  groundHeight: 44.655,
+  groundSamplePoints: [[-1.58,-1.798],[-2.148,-1.298],[-1.012,-2.299],[-2.274,-2.586]],
+  groundNapM: 1.665,
+  parts: [
+  {
+    vertices: [
+      [-1.824,0.213,-0.55],
+      [-0.449,1.773,-0.55],
+      [1.82,-0.226,-0.55],
+      [0.449,-1.79,-0.55],
+      [1.82,-0.226,2.573],
+      [-0.449,1.773,2.56],
+      [-1.824,0.213,2.566],
+      [0.449,-1.79,2.579],
+    ],
+    faces: [
+      [0,1,2],
+      [2,3,0],
+      [5,1,0],
+      [0,6,5],
+      [1,5,2],
+      [4,2,5],
+      [6,0,3],
+      [3,7,6],
+      [2,4,3],
+      [7,3,4],
+      [5,6,4],
+      [7,4,6],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.824,0.216],[0.449,-1.786]],
+    margin: 0.24,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,1.89,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "pand-bij-polygoongracht-248106-amsterdam",
+  name: "Pand bij Polygoongracht (248106)",
+  description: "De gevel aan de waterzijde is circa 3,03 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000606/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

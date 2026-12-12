@@ -1,0 +1,55 @@
+{
+  "name": "Huiswoudstraat 2–70",
+  "file": "huiswoudstraat-270-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129498.93,
+    484898.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.477,
+  "groundSamplePoints": [
+    [
+      -32.866,
+      -20.326
+    ],
+    [
+      -30.156,
+      -25.693
+    ],
+    [
+      -35.575,
+      -14.959
+    ],
+    [
+      -33.803,
+      -20.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012254396"
+  ],
+  "description": "De gevel aan de waterzijde is circa 24,05 m breed met een uitstekende daklijst. Het model heeft 8 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.487,
+    "highestPointM": 19.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_07-52-16_00112/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012254396"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "huiswoudstraat-270-amsterdam-1-1000.stl"
+  ]
+}

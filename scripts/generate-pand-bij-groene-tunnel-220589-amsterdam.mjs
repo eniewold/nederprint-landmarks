@@ -1,0 +1,63 @@
+// Pand bij Groene Tunnel (220589) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012220589",
+  origin: [128504.0,485091.09],
+  groundHeight: 46.68,
+  groundSamplePoints: [[2.583,2.932],[2.339,3.147]],
+  groundNapM: 3.69,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [1.203,2.345,-0.55],
+      [2.181,1.485,-0.55],
+      [-1.202,-2.357,-0.55],
+      [-2.181,-1.496,-0.55],
+      [2.181,1.485,2.504],
+      [1.203,2.345,2.529],
+      [-1.202,-2.357,2.61],
+      [-2.181,-1.496,2.635],
+    ],
+    faces: [
+      [0,1,2],
+      [2,3,0],
+      [0,5,4],
+      [4,1,0],
+      [1,4,2],
+      [6,2,4],
+      [5,0,3],
+      [3,7,5],
+      [6,3,2],
+      [3,6,7],
+      [4,5,6],
+      [7,6,5],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.944,-2.064],[1.923,1.192]],
+    margin: 0.24,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,1.86,0.72]],
+    depth: 0.12,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "pand-bij-groene-tunnel-220589-amsterdam",
+  name: "Pand bij Groene Tunnel (220589)",
+  description: "De gevel aan de waterzijde is circa 4,34 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000450/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Geldersekade 72",
+  "file": "geldersekade-72-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121895.48,
+    487528.25
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.597,
+  "groundSamplePoints": [
+    [
+      4.84,
+      -2.596
+    ],
+    [
+      4.583,
+      -3.379
+    ],
+    [
+      5.096,
+      -1.814
+    ],
+    [
+      5.837,
+      -2.923
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182365"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,29 m breed met halsgevel. Het model heeft 1 vensteras en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.607,
+    "highestPointM": 14.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track19_Sphere_00488/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182365"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "geldersekade-72-amsterdam-1-1000.stl"
+  ]
+}

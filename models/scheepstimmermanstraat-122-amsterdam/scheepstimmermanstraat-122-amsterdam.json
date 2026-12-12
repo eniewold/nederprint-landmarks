@@ -1,0 +1,47 @@
+{
+  "name": "Scheepstimmermanstraat 122",
+  "file": "scheepstimmermanstraat-122-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    125324.24,
+    487256.84
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.446,
+  "groundSamplePoints": [
+    [
+      -2.814,
+      -4.555
+    ],
+    [
+      4.193,
+      -3.33
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012070377"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,41 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.456,
+    "highestPointM": 9.77
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001983/pano_0001_001475/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012070377"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "scheepstimmermanstraat-122-amsterdam-1-1000.stl"
+  ]
+}

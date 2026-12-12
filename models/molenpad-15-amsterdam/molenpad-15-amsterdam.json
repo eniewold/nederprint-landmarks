@@ -1,0 +1,55 @@
+{
+  "name": "Molenpad 1–5",
+  "file": "molenpad-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120717.46,
+    486684.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.635,
+  "groundSamplePoints": [
+    [
+      -3.436,
+      8.349
+    ],
+    [
+      -7.889,
+      5.937
+    ],
+    [
+      1.017,
+      10.76
+    ],
+    [
+      -3.936,
+      9.272
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174768"
+  ],
+  "description": "De gevel aan de waterzijde is circa 20,26 m breed met een uitstekende daklijst. Het model heeft 9 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.645,
+    "highestPointM": 12.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02169/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174768"
+  ],
+  "attribution": "© 3DBAG door tudelft3d en 3DGI, https://docs.3dbag.nl/nl/copyright/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "molenpad-15-amsterdam-1-1000.stl"
+  ]
+}

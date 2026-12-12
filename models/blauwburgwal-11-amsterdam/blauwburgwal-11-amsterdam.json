@@ -1,0 +1,55 @@
+{
+  "name": "Blauwburgwal 11",
+  "file": "blauwburgwal-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121174.4,
+    487737.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.732,
+  "groundSamplePoints": [
+    [
+      3.981,
+      6.231
+    ],
+    [
+      3.125,
+      6.807
+    ],
+    [
+      4.837,
+      5.655
+    ],
+    [
+      4.567,
+      7.102
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180425"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,13 m breed met halsgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.742,
+    "highestPointM": 14.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01344/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180425"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "blauwburgwal-11-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Egelantiersgracht 442 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170106",
+  origin: [120487.84,487683.21],
+  groundHeight: 43.903,
+  groundSamplePoints: [[2.05,-5.446],[3.186,-5.051],[0.914,-5.841],[2.395,-6.438]],
+  groundNapM: 0.913,
+  parts: [
+  {
+    vertices: [
+      [3.882,-3.391,-0.55],
+      [-0.661,-4.97,-0.55],
+      [-3.858,3.307,-0.55],
+      [0.642,4.999,-0.55],
+      [1.73,-4.139,-0.55],
+      [-2.874,0.759,-0.55],
+      [-3.529,3.43,-0.55],
+      [-1.522,4.185,-0.55],
+      [-1.998,3.107,8.893],
+      [-1.998,3.107,6.8],
+      [-1.426,1.812,6.745],
+      [-1.426,1.812,8.985],
+      [-3.529,3.43,6.75],
+      [-3.858,3.307,6.727],
+      [-2.874,0.759,6.611],
+      [3.882,-3.391,6.823],
+      [0.642,4.999,6.713],
+      [-2.874,0.759,6.686],
+      [-0.661,-4.97,6.694],
+      [-1.522,4.185,9.999],
+      [-3.529,3.43,7.148],
+      [1.73,-4.139,10.059],
+    ],
+    faces: [
+      [5,4,1],
+      [6,5,2],
+      [0,5,3],
+      [5,0,4],
+      [7,5,6],
+      [3,5,7],
+      [8,9,10],
+      [10,11,8],
+      [2,13,6],
+      [12,6,13],
+      [14,2,5],
+      [2,14,13],
+      [3,16,0],
+      [15,0,16],
+      [14,5,1],
+      [14,18,17],
+      [18,14,1],
+      [12,20,19],
+      [7,6,12],
+      [12,19,7],
+      [7,19,16],
+      [16,3,7],
+      [18,1,4],
+      [4,21,18],
+      [15,4,0],
+      [4,15,21],
+      [20,12,9],
+      [9,8,20],
+      [14,17,10],
+      [11,10,17],
+      [12,13,14],
+      [10,9,14],
+      [12,14,9],
+      [19,20,8],
+      [21,17,18],
+      [11,21,19],
+      [19,8,11],
+      [17,21,11],
+      [15,16,19],
+      [19,21,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.665,-4.96],[3.879,-3.381]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.04,0.72],[5.12,6.86,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 7.5,
+    sill: true,
+    ledge: 4.56,
+    top: {"center":2.41,"width":3.73,"peak":9.95,"eave":7.35,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "egelantiersgracht-442-amsterdam",
+  name: "Egelantiersgracht 442",
+  description: "De gevel aan de waterzijde is circa 4,81 m breed met tuitgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00750/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Kalkmarkt 6",
+  "file": "kalkmarkt-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122279.86,
+    487324.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.776,
+  "groundSamplePoints": [
+    [
+      8.728,
+      -11.202
+    ],
+    [
+      9.551,
+      -10.595
+    ],
+    [
+      7.905,
+      -11.809
+    ],
+    [
+      9.351,
+      -12.047
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182748"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,09 m breed met halsgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.786,
+    "highestPointM": 17.87
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03949/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182748"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kalkmarkt-6-amsterdam-1-1000.stl"
+  ]
+}

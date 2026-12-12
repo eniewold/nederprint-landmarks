@@ -1,0 +1,105 @@
+// Keizersgracht 782 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178132",
+  origin: [121760.47,486307.15],
+  groundHeight: 43.726,
+  groundSamplePoints: [[-3.016,11.435],[-4.441,10.998],[-1.592,11.873],[-3.325,12.439]],
+  groundNapM: 0.736,
+  parts: [
+  {
+    vertices: [
+      [-5.468,9.27,-0.55],
+      [0.23,11.02,-0.55],
+      [4.475,-3.244,-0.55],
+      [1.329,-4.193,-0.55],
+      [4.371,-14.058,-0.55],
+      [1.736,-14.874,-0.55],
+      [-1.167,-5.146,-0.55],
+      [1.862,-4.033,-0.55],
+      [-2.496,10.184,-0.55],
+      [-2.496,10.184,17.767],
+      [-5.468,9.27,13.392],
+      [0.23,11.02,13.805],
+      [4.371,-14.058,2.462],
+      [1.329,-4.193,2.49],
+      [1.736,-14.874,2.555],
+      [4.475,-3.244,13.823],
+      [1.862,-4.033,17.615],
+      [1.862,-4.033,2.471],
+      [1.846,-3.979,17.615],
+      [1.846,-3.979,2.471],
+      [-1.167,-5.146,2.58],
+      [-1.167,-5.146,13.08],
+    ],
+    faces: [
+      [6,4,5],
+      [3,6,0],
+      [2,8,1],
+      [8,2,7],
+      [4,6,3],
+      [3,8,7],
+      [8,3,0],
+      [0,10,8],
+      [9,8,10],
+      [8,9,11],
+      [11,1,8],
+      [3,13,12],
+      [12,4,3],
+      [12,5,4],
+      [5,12,14],
+      [1,11,2],
+      [15,2,11],
+      [17,7,2],
+      [17,15,16],
+      [15,17,2],
+      [18,19,17],
+      [17,16,18],
+      [17,3,7],
+      [3,17,13],
+      [20,0,6],
+      [20,21,10],
+      [0,20,10],
+      [14,6,5],
+      [6,14,20],
+      [21,20,19],
+      [19,18,21],
+      [11,9,15],
+      [16,15,18],
+      [18,15,9],
+      [13,17,19],
+      [14,12,20],
+      [13,19,20],
+      [13,20,12],
+      [10,18,9],
+      [18,10,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.229,11.02],[-5.469,9.27]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.71,3.29,0.72],[4.24,5.98,0.58],[7.11,8.84,0.58],[9.74,11.48,0.58],[12.38,14.12,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.48,
+    sill: true,
+    ledge: 3.63,
+    top: {"center":2.98,"width":4.88,"peak":21.12,"eave":14.33,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "keizersgracht-782-amsterdam",
+  name: "Keizersgracht 782",
+  description: "De gevel aan de waterzijde is circa 5,96 m breed met halsgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00884/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

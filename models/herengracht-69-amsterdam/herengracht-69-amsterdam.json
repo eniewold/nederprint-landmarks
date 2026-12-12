@@ -1,0 +1,55 @@
+{
+  "name": "Herengracht 69",
+  "file": "herengracht-69-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121227.08,
+    487871.46
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.248,
+  "groundSamplePoints": [
+    [
+      -14.314,
+      9.775
+    ],
+    [
+      -14.972,
+      8.527
+    ],
+    [
+      -13.657,
+      11.023
+    ],
+    [
+      -15.243,
+      10.265
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179675"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,64 m breed met halsgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.258,
+    "highestPointM": 16.28
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00843/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179675"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herengracht-69-amsterdam-1-1000.stl"
+  ]
+}

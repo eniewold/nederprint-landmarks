@@ -1,0 +1,55 @@
+{
+  "name": "Marnixkade 27",
+  "file": "marnixkade-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120541.31,
+    488399.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.301,
+  "groundSamplePoints": [
+    [
+      -7.436,
+      2.928
+    ],
+    [
+      -7.966,
+      1.581
+    ],
+    [
+      -6.906,
+      4.275
+    ],
+    [
+      -8.413,
+      3.312
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173446"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,79 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.311,
+    "highestPointM": 17.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_02200/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173446"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixkade-27-amsterdam-1-1000.stl"
+  ]
+}

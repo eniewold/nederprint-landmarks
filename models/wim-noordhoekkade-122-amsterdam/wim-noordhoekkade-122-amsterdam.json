@@ -1,0 +1,55 @@
+{
+  "name": "Wim Noordhoekkade 122",
+  "file": "wim-noordhoekkade-122-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129422.08,
+    484693.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.286,
+  "groundSamplePoints": [
+    [
+      4.227,
+      4.041
+    ],
+    [
+      4.833,
+      3.009
+    ],
+    [
+      3.621,
+      5.074
+    ],
+    [
+      5.133,
+      4.573
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012241938"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,79 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.296,
+    "highestPointM": 12.9
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_13-46-33_01833/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012241938"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wim-noordhoekkade-122-amsterdam-1-1000.stl"
+  ]
+}

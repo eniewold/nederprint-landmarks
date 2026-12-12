@@ -1,0 +1,107 @@
+// Prinsengracht 1049 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171932",
+  origin: [121704.13,486151.28],
+  groundHeight: 43.819,
+  groundSamplePoints: [[1.221,-4.248],[0.243,-4.534],[1.515,-5.256],[0.537,-5.542]],
+  groundNapM: 0.829,
+  parts: [
+  {
+    vertices: [
+      [-2.913,2.278,-0.55],
+      [1.245,3.493,-0.55],
+      [2.799,-2.38,-0.55],
+      [-1.114,-3.522,-0.55],
+      [1.647,1.971,-0.55],
+      [1.879,1.093,-0.55],
+      [-0.243,-3.268,-0.55],
+      [-2.529,1.043,-0.55],
+      [-2.913,2.278,10.952],
+      [-2.529,1.043,10.994],
+      [-1.199,1.338,12.037],
+      [-1.199,1.338,10.956],
+      [-2.529,1.043,12.64],
+      [2.799,-2.38,13.656],
+      [1.879,1.093,13.65],
+      [1.245,3.493,10.821],
+      [-1.114,-3.522,12.5],
+      [-1.127,0.991,12.042],
+      [-1.017,0.46,12.049],
+      [-1.017,0.46,13.703],
+      [1.647,1.971,10.874],
+      [-0.243,-3.268,12.099],
+      [-0.243,-3.268,13.713],
+    ],
+    faces: [
+      [5,2,6],
+      [6,3,7],
+      [7,0,1],
+      [7,5,6],
+      [4,7,1],
+      [5,7,4],
+      [8,0,7],
+      [7,9,8],
+      [9,12,10],
+      [10,11,9],
+      [5,14,2],
+      [13,2,14],
+      [0,8,15],
+      [15,1,0],
+      [9,7,3],
+      [9,16,12],
+      [16,9,3],
+      [10,17,11],
+      [18,19,17],
+      [4,20,5],
+      [14,5,20],
+      [1,15,4],
+      [20,4,15],
+      [21,3,6],
+      [3,21,16],
+      [19,18,21],
+      [21,22,19],
+      [21,6,2],
+      [21,13,22],
+      [13,21,2],
+      [17,19,14],
+      [20,11,17],
+      [17,14,20],
+      [9,11,8],
+      [15,8,11],
+      [20,15,11],
+      [12,16,18],
+      [17,10,12],
+      [21,18,16],
+      [18,17,12],
+      [14,19,13],
+      [22,13,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.114,-3.524],[2.798,-2.381]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.29,0.72],[4.37,6.18,0.58],[7.08,8.89,0.58],[9.79,11.6,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 12.24,
+    sill: true,
+    ledge: 3.81,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-1049-amsterdam",
+  name: "Prinsengracht 1049",
+  description: "De gevel aan de waterzijde is circa 4,08 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01482/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

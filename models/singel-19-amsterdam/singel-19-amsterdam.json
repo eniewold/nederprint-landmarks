@@ -1,0 +1,52 @@
+{
+  "name": "Singel 19",
+  "file": "singel-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121366.749,
+    487875.789
+  ],
+  "xAxis": [
+    -0.546216195,
+    -0.837644237
+  ],
+  "groundHeight": 43.87,
+  "groundSamplePoints": [
+    [
+      8.871,
+      -1.35
+    ],
+    [
+      13.305,
+      -1.35
+    ],
+    [
+      4.435,
+      -1.35
+    ],
+    [
+      8.87,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179408"
+  ],
+  "description": "Brede gevel met een reeks centrale hijsdeuren, sterk geprofileerde hals, hoge stoep, zijingang en dakkapellen. De deurtravee staat rechts van de middenas. De historische nummering is 19–21, de inventaris geeft Singel 19.",
+  "realWorld": {
+    "groundNapM": 0.88,
+    "highestPointM": 18.42
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179408",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01148/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-19-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Herengracht 434–442",
+  "file": "herengracht-434442-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121023.47,
+    486603.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.051,
+  "groundSamplePoints": [
+    [
+      12.365,
+      11.451
+    ],
+    [
+      2.544,
+      20.728
+    ],
+    [
+      22.185,
+      2.174
+    ],
+    [
+      11.644,
+      10.687
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171661"
+  ],
+  "description": "De gevel aan de waterzijde is circa 54,04 m breed met een uitstekende daklijst. Het model heeft 24 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.061,
+    "highestPointM": 27.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_0939_Track01_Sphere_00877/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171661"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herengracht-434442-amsterdam-1-1000.stl"
+  ]
+}

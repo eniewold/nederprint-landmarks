@@ -1,0 +1,55 @@
+{
+  "name": "Oudezijds Achterburgwal 2",
+  "file": "oudezijds-achterburgwal-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121849.47,
+    487582.22
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.804,
+  "groundSamplePoints": [
+    [
+      11.511,
+      -4.023
+    ],
+    [
+      10.584,
+      -8.099
+    ],
+    [
+      12.438,
+      0.053
+    ],
+    [
+      12.535,
+      -4.256
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171496"
+  ],
+  "description": "De gevel aan de waterzijde is circa 21,79 m breed met een uitstekende daklijst. Het model heeft 10 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.814,
+    "highestPointM": 15.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/25/TMX7316010203-001981/pano_0000_000296/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171496"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudezijds-achterburgwal-2-amsterdam-1-1000.stl"
+  ]
+}

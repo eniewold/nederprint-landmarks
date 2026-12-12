@@ -1,0 +1,108 @@
+// Oudezijds Voorburgwal 9 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178038",
+  origin: [121834.07,487576.81],
+  groundHeight: 43.769,
+  groundSamplePoints: [[-6.34,3.919],[-6.845,3.149],[-5.835,4.689],[-7.218,4.495]],
+  groundNapM: 0.779,
+  parts: [
+  {
+    vertices: [
+      [6.179,-1.605,-0.55],
+      [4.27,-4.737,-0.55],
+      [-6.22,1.642,-0.55],
+      [-4.201,4.723,-0.55],
+      [2.575,0.592,-0.55],
+      [0.687,-2.559,-0.55],
+      [-4.973,3.544,-0.55],
+      [-4.201,4.723,12.095],
+      [-4.973,3.544,14.279],
+      [-6.22,1.642,10.488],
+      [1.313,-0.537,14.273],
+      [1.313,-0.537,14.296],
+      [1.516,-1.176,13.564],
+      [1.516,-1.176,10.401],
+      [1.313,-0.537,10.398],
+      [1.739,-0.804,10.407],
+      [1.739,-0.804,14.285],
+      [0.687,-2.559,10.381],
+      [0.687,-2.559,10.878],
+      [4.27,-4.737,10.458],
+      [6.179,-1.605,10.506],
+      [2.575,0.592,10.428],
+      [2.575,0.592,11.764],
+    ],
+    faces: [
+      [5,0,1],
+      [6,5,2],
+      [6,3,4],
+      [0,5,4],
+      [5,6,4],
+      [7,3,6],
+      [6,8,7],
+      [9,6,2],
+      [6,9,8],
+      [10,11,8],
+      [14,10,12],
+      [12,13,14],
+      [10,14,15],
+      [10,16,11],
+      [16,10,15],
+      [17,2,5],
+      [17,18,9],
+      [2,17,9],
+      [17,5,1],
+      [1,19,17],
+      [13,12,18],
+      [18,17,13],
+      [0,20,19],
+      [19,1,0],
+      [21,22,15],
+      [16,15,22],
+      [4,21,0],
+      [20,0,21],
+      [3,7,21],
+      [21,4,3],
+      [22,21,7],
+      [18,12,10],
+      [18,8,9],
+      [8,18,10],
+      [17,19,13],
+      [15,14,13],
+      [20,21,15],
+      [20,13,19],
+      [20,15,13],
+      [11,16,22],
+      [7,8,11],
+      [11,22,7],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.201,4.719],[-6.221,1.639]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,3.06,0.72],[4.25,5.99,0.65],[7.0,8.74,0.65],[9.75,11.49,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.85,
+    sill: false,
+    ledge: 3.3,
+    top: {"center":1.84,"width":2.6,"peak":17.58,"eave":11.7,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oudezijds-voorburgwal-9-amsterdam",
+  name: "Oudezijds Voorburgwal 9",
+  description: "De gevel aan de waterzijde is circa 3,68 m breed met halsgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02013/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

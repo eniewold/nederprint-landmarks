@@ -1,0 +1,105 @@
+// Nieuwe Herengracht 183 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181524",
+  origin: [122483.73,486960.62],
+  groundHeight: 44.238,
+  groundSamplePoints: [[7.638,-6.56],[8.516,-5.607],[8.41,-7.271],[9.288,-6.319]],
+  groundNapM: 1.248,
+  parts: [
+  {
+    vertices: [
+      [4.89,-7.565,-0.55],
+      [-10.06,5.956,-0.55],
+      [-8.099,8.056,-0.55],
+      [-0.436,4.532,-0.55],
+      [8.401,-3.754,-0.55],
+      [-2.493,2.798,-0.55],
+      [-2.264,2.584,-0.55],
+      [6.707,-5.592,-0.55],
+      [-4.556,0.979,-0.55],
+      [-3.171,2.496,13.914],
+      [-3.171,2.496,10.068],
+      [-4.556,0.979,10.079],
+      [-4.556,0.979,10.623],
+      [-2.493,2.798,15.001],
+      [-2.493,2.798,10.063],
+      [8.401,-3.754,10.958],
+      [-0.436,4.532,10.76],
+      [6.707,-5.592,14.92],
+      [4.89,-7.565,10.623],
+      [-10.06,5.956,10.091],
+      [-8.099,8.056,10.076],
+      [-2.264,2.584,14.994],
+    ],
+    faces: [
+      [7,3,4],
+      [6,0,8],
+      [8,1,2],
+      [3,7,6],
+      [8,2,5],
+      [0,6,7],
+      [8,5,6],
+      [12,10,11],
+      [10,12,9],
+      [10,9,14],
+      [13,14,9],
+      [3,16,4],
+      [15,4,16],
+      [4,15,7],
+      [17,7,15],
+      [7,17,18],
+      [18,0,7],
+      [11,1,8],
+      [1,11,19],
+      [11,8,0],
+      [11,18,12],
+      [18,11,0],
+      [20,2,1],
+      [1,19,20],
+      [16,3,6],
+      [6,21,16],
+      [14,13,21],
+      [6,5,14],
+      [14,21,6],
+      [2,20,14],
+      [14,5,2],
+      [17,15,16],
+      [16,21,17],
+      [21,13,9],
+      [9,12,18],
+      [18,17,21],
+      [21,9,18],
+      [19,11,10],
+      [14,20,10],
+      [19,10,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.89,-7.551],[8.4,-3.74]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.26,0.72],[5.34,7.76,0.58],[8.66,11.08,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 11.72,
+    sill: true,
+    ledge: 4.78,
+    top: {"center":2.59,"width":4.1,"peak":14.81,"eave":11.57,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-herengracht-183-amsterdam",
+  name: "Nieuwe Herengracht 183",
+  description: "De gevel aan de waterzijde is circa 5,18 m breed met halsgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01465/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

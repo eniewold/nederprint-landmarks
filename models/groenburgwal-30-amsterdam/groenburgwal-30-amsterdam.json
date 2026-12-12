@@ -1,0 +1,55 @@
+{
+  "name": "Groenburgwal 30",
+  "file": "groenburgwal-30-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121682.88,
+    486894.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.573,
+  "groundSamplePoints": [
+    [
+      4.196,
+      -7.366
+    ],
+    [
+      3.367,
+      -8.752
+    ],
+    [
+      5.025,
+      -5.979
+    ],
+    [
+      5.097,
+      -7.904
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178909"
+  ],
+  "description": "De gevel aan de waterzijde is circa 15,14 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.583,
+    "highestPointM": 18.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03566/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178909"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "groenburgwal-30-amsterdam-1-1000.stl"
+  ]
+}

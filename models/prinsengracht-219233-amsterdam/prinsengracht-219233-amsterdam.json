@@ -1,0 +1,53 @@
+{
+  "name": "Prinsengracht 219–233",
+  "file": "prinsengracht-219233-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120848.25,
+    487765.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.39,
+  "groundSamplePoints": [
+    [
+      -19.611,
+      11.237
+    ],
+    [
+      -14.248,
+      20.486
+    ],
+    [
+      -24.975,
+      1.987
+    ],
+    [
+      -20.52,
+      11.763
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169308"
+  ],
+  "description": "De gevel aan de waterzijde is circa 42,77 m breed met een uitstekende daklijst. Het model heeft 19 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.4,
+    "highestPointM": 18.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01967/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "prinsengracht-219233-amsterdam-1-1000.stl"
+  ]
+}

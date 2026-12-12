@@ -1,0 +1,55 @@
+{
+  "name": "De Lierhof 34–72",
+  "file": "de-lierhof-3472-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118056.12,
+    484948.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.551,
+  "groundSamplePoints": [
+    [
+      12.213,
+      -3.428
+    ],
+    [
+      12.258,
+      0.921
+    ],
+    [
+      12.167,
+      -7.776
+    ],
+    [
+      12.308,
+      2.885
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012098057"
+  ],
+  "description": "De gevel aan de waterzijde is circa 23,44 m breed met een uitstekende daklijst. Het model heeft 8 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.561,
+    "highestPointM": 18.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/05/06/TMX7316010203-001691/pano_0001_002940/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012098057"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-lierhof-3472-amsterdam-1-1000.stl"
+  ]
+}

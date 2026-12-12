@@ -1,0 +1,55 @@
+{
+  "name": "Oudezijds Kolk 55–71",
+  "file": "oudezijds-kolk-5571-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121898.09,
+    487658.52
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.853,
+  "groundSamplePoints": [
+    [
+      -15.174,
+      11.586
+    ],
+    [
+      -16.338,
+      10.632
+    ],
+    [
+      -14.01,
+      12.539
+    ],
+    [
+      -15.839,
+      12.398
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165694"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,8 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.863,
+    "highestPointM": 14.11
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/25/TMX7316010203-001981/pano_0000_000388/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165694"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudezijds-kolk-5571-amsterdam-1-1000.stl"
+  ]
+}

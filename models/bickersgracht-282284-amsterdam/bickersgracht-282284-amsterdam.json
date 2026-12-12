@@ -1,0 +1,55 @@
+{
+  "name": "Bickersgracht 282–284",
+  "file": "bickersgracht-282284-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121087.01,
+    488859.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.583,
+  "groundSamplePoints": [
+    [
+      -5.805,
+      -0.03
+    ],
+    [
+      -5.945,
+      -1.585
+    ],
+    [
+      -5.665,
+      1.525
+    ],
+    [
+      -6.851,
+      0.065
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175539"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,25 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.593,
+    "highestPointM": 12.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00610/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175539"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bickersgracht-282284-amsterdam-1-1000.stl"
+  ]
+}

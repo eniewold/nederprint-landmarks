@@ -1,0 +1,55 @@
+{
+  "name": "Roggeveenstraat 12–208",
+  "file": "roggeveenstraat-12208-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120927.97,
+    489242.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.299,
+  "groundSamplePoints": [
+    [
+      -39.688,
+      24.49
+    ],
+    [
+      -41.739,
+      22.786
+    ],
+    [
+      -37.636,
+      26.194
+    ],
+    [
+      -40.358,
+      25.298
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012233590"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,67 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.309,
+    "highestPointM": 15.65
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_01955/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012233590"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "roggeveenstraat-12208-amsterdam-1-1000.stl"
+  ]
+}

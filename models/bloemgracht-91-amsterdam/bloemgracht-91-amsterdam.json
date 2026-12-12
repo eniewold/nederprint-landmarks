@@ -1,0 +1,55 @@
+{
+  "name": "Bloemgracht 91",
+  "file": "bloemgracht-91-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120434.61,
+    487496.01
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.658,
+  "groundSamplePoints": [
+    [
+      -2.653,
+      6.949
+    ],
+    [
+      -1.726,
+      7.289
+    ],
+    [
+      -3.581,
+      6.609
+    ],
+    [
+      -3.015,
+      7.935
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174179"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,95 m breed met halsgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.668,
+    "highestPointM": 14.43
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track09_Sphere_00045/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174179"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bloemgracht-91-amsterdam-1-1000.stl"
+  ]
+}

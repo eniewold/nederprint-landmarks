@@ -1,0 +1,55 @@
+{
+  "name": "Brouwersgracht 62",
+  "file": "brouwersgracht-62-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121279.71,
+    488072.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.687,
+  "groundSamplePoints": [
+    [
+      -2.749,
+      -7.495
+    ],
+    [
+      -4.099,
+      -6.96
+    ],
+    [
+      -1.4,
+      -8.029
+    ],
+    [
+      -3.136,
+      -8.471
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179579"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,81 m breed met halsgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.697,
+    "highestPointM": 15.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01266/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179579"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brouwersgracht-62-amsterdam-1-1000.stl"
+  ]
+}

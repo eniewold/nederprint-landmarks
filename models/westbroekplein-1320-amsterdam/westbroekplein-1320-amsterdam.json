@@ -1,0 +1,55 @@
+{
+  "name": "Westbroekplein 13–20",
+  "file": "westbroekplein-1320-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127787.33,
+    478630.5
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.576,
+  "groundSamplePoints": [
+    [
+      -1.837,
+      -10.155
+    ],
+    [
+      -1.09,
+      -10.405
+    ],
+    [
+      -2.583,
+      -9.904
+    ],
+    [
+      -2.171,
+      -11.15
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012083441"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,97 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.414,
+    "highestPointM": 11.29
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_07-40-24_00551/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012083441"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westbroekplein-1320-amsterdam-1-1000.stl"
+  ]
+}

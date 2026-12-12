@@ -1,0 +1,55 @@
+{
+  "name": "Bilderdijkstraat 216",
+  "file": "bilderdijkstraat-216-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119971.75,
+    486551.5
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.284,
+  "groundSamplePoints": [
+    [
+      2.923,
+      -6.798
+    ],
+    [
+      4.467,
+      -6.064
+    ],
+    [
+      1.38,
+      -7.533
+    ],
+    [
+      3.375,
+      -7.747
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012163541"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,84 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.294,
+    "highestPointM": 15.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/05/11/TMX7316010203-001702/pano_0000_003705/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012163541"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bilderdijkstraat-216-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Brouwersgracht 254",
+  "file": "brouwersgracht-254-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120841.81,
+    488420.01
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.427,
+  "groundSamplePoints": [
+    [
+      -9.232,
+      -9.993
+    ],
+    [
+      -10.284,
+      -9.011
+    ],
+    [
+      -8.181,
+      -10.974
+    ],
+    [
+      -9.949,
+      -10.76
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169329"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,75 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.437,
+    "highestPointM": 14.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00037/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169329"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brouwersgracht-254-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Elegaststraat 1–2",
+  "file": "elegaststraat-12-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118850.13,
+    487829.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.432,
+  "groundSamplePoints": [
+    [
+      2.221,
+      -7.019
+    ],
+    [
+      4.448,
+      -6.655
+    ],
+    [
+      -0.006,
+      -7.383
+    ],
+    [
+      2.39,
+      -8.055
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012062166"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,03 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.442,
+    "highestPointM": 14.73
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_25_12_21_54_00027/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012062166"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elegaststraat-12-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Prinsengracht 32",
+  "file": "prinsengracht-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120884.1,
+    487974.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.588,
+  "groundSamplePoints": [
+    [
+      7.403,
+      -3.59
+    ],
+    [
+      7.978,
+      -2.579
+    ],
+    [
+      6.828,
+      -4.601
+    ],
+    [
+      8.316,
+      -4.109
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176689"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,65 m breed met halsgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.598,
+    "highestPointM": 14.26
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01879/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "prinsengracht-32-amsterdam-1-1000.stl"
+  ]
+}

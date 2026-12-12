@@ -1,0 +1,55 @@
+{
+  "name": "Oostersekade 5–6",
+  "file": "oostersekade-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122272.13,
+    487181.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.562,
+  "groundSamplePoints": [
+    [
+      3.914,
+      4.659
+    ],
+    [
+      2.459,
+      5.881
+    ],
+    [
+      5.37,
+      3.438
+    ],
+    [
+      4.59,
+      5.464
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182743"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,6 m breed met halsgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.572,
+    "highestPointM": 18.83
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03861/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182743"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oostersekade-56-amsterdam-1-1000.stl"
+  ]
+}

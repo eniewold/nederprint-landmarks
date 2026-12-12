@@ -1,0 +1,55 @@
+{
+  "name": "Wilnisgracht 75–89",
+  "file": "wilnisgracht-7589-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127744.88,
+    478969.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.937,
+  "groundSamplePoints": [
+    [
+      -5.337,
+      7.274
+    ],
+    [
+      -6.812,
+      7.273
+    ],
+    [
+      -3.862,
+      7.274
+    ],
+    [
+      -3.012,
+      7.346
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012138084"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,6 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.053,
+    "highestPointM": 10.9
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_13-08-19_00077/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012138084"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wilnisgracht-7589-amsterdam-1-1000.stl"
+  ]
+}

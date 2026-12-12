@@ -1,0 +1,55 @@
+{
+  "name": "Scheepsbouwweg 181",
+  "file": "scheepsbouwweg-181-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121834.19,
+    491205.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.199,
+  "groundSamplePoints": [
+    [
+      8.862,
+      -2.464
+    ],
+    [
+      8.568,
+      -3.524
+    ],
+    [
+      9.157,
+      -1.404
+    ],
+    [
+      7.851,
+      -2.183
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012249196"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,4 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.209,
+    "highestPointM": 7.03
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-10-03_11-26-22_00378/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012249196"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "scheepsbouwweg-181-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Rijksmuseum Amsterdam",
+  "file": "rijksmuseum-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120805.02746,
+    485905.78595
+  ],
+  "xAxis": [
+    0.7663809009012869,
+    -0.6423864216604612
+  ],
+  "groundHeight": 43.706,
+  "groundOffsetMetres": -0.45,
+  "groundSamplePoints": [
+    [
+      69.986,
+      23.191
+    ],
+    [
+      71.034,
+      23.258
+    ],
+    [
+      69.664,
+      28.198
+    ],
+    [
+      69.342,
+      33.206
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012237298",
+    "NL.IMBAG.Pand.0363100012241554"
+  ],
+  "description": "Hoofdgebouw van het Rijksmuseum met open Passage, beide traptorens en voorhal, hoekpaviljoens, eregalerij, glasdaken, zuidwestelijke aanbouw en Aziatisch Paviljoen. De oorsprong ligt op de as van de Passage. De X-as loopt naar het zuidoosten, evenwijdig aan de nokken aan de Stadhouderskade. Fijne ornamenten zijn vereenvoudigd. De aangrenzende Philipsvleugel is een apart pand.",
+  "realWorld": {
+    "groundNapM": 0.716,
+    "frontWidthM": 137.97,
+    "highestPointM": 62.47,
+    "towerPitchM": 30.74,
+    "passageWidthM": 19.49
+  },
+  "sources": [
+    "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=120690,485800,120910,485990&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand/items?bbox=120690,485800,120910,485990&bbox-crs=http://www.opengis.net/def/crs/EPSG/0/28992&f=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012237298",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012241554",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "Gemeente Amsterdam, panoramabeelden 2025, open data CC0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_00322/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01399/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01436/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01204/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01476/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01340/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01327/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01393/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01369/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01589/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01343/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01332/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01388/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01391/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01384/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "rijksmuseum-amsterdam-1-1000.stl"
+  ]
+}

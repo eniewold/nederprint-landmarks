@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Oostenburgerstraat 1",
+  "file": "nieuwe-oostenburgerstraat-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123387.68,
+    487020.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.812,
+  "groundSamplePoints": [
+    [
+      -5.706,
+      5.723
+    ],
+    [
+      -5.118,
+      6.302
+    ],
+    [
+      -6.293,
+      5.143
+    ],
+    [
+      -6.443,
+      6.47
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252351"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,07 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.178,
+    "highestPointM": 18.05
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001982/pano_0000_000824/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252351"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-oostenburgerstraat-1-amsterdam-1-1000.stl"
+  ]
+}

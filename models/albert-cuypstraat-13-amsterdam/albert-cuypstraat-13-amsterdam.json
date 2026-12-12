@@ -1,0 +1,55 @@
+{
+  "name": "Albert Cuypstraat 13",
+  "file": "albert-cuypstraat-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120934.84,
+    485328.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.882,
+  "groundSamplePoints": [
+    [
+      -3.926,
+      -0.015
+    ],
+    [
+      -4.1,
+      3.958
+    ],
+    [
+      -3.753,
+      -3.987
+    ],
+    [
+      -4.975,
+      -0.061
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012159442"
+  ],
+  "description": "De gevel aan de waterzijde is circa 15,91 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.892,
+    "highestPointM": 15.28
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-04_05-35-54_03607/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012159442"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "albert-cuypstraat-13-amsterdam-1-1000.stl"
+  ]
+}

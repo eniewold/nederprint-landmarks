@@ -1,0 +1,55 @@
+{
+  "name": "Blauwburgwal 14–16",
+  "file": "blauwburgwal-1416-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121179.93,
+    487775.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.742,
+  "groundSamplePoints": [
+    [
+      -2.601,
+      -3.871
+    ],
+    [
+      -1.051,
+      -4.907
+    ],
+    [
+      -4.151,
+      -2.835
+    ],
+    [
+      -3.185,
+      -4.744
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179583"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,46 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.752,
+    "highestPointM": 17.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track20_Sphere_00007/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179583"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "blauwburgwal-1416-amsterdam-1-1000.stl"
+  ]
+}

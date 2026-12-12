@@ -1,0 +1,52 @@
+{
+  "name": "Singel 47",
+  "file": "singel-47-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121305.014,
+    487784.585
+  ],
+  "xAxis": [
+    -0.569747062,
+    -0.821820105
+  ],
+  "groundHeight": 44.149,
+  "groundSamplePoints": [
+    [
+      3.558,
+      -2.58
+    ],
+    [
+      3.074,
+      -2.58
+    ],
+    [
+      4.042,
+      -2.58
+    ],
+    [
+      3.558,
+      -3.63
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175288"
+  ],
+  "description": "Het uitstekende BAG-segment van 1,94 m is de stoep rechts voor het huis. De gehele gevel van circa 4,53 m is achter deze stoep geplaatst. Twee brede assen onder een lager driedelig zolderraam, een kelderopening onder het bordes en een trap vanuit links. De laserreconstructie boven het bordes is tegen de gevel teruggezet.",
+  "realWorld": {
+    "groundNapM": 1.159,
+    "highestPointM": 17.04
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175288",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2023/03/06/TMX7316010203-002988/pano_0022_000388/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-47-amsterdam-1-1000.stl"
+  ]
+}

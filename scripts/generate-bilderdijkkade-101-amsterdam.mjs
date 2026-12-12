@@ -1,0 +1,105 @@
+// Bilderdijkkade 101 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012152671",
+  origin: [119898.59,486591.5],
+  groundHeight: 43.947,
+  groundSamplePoints: [[-5.442,-2.307],[-5.906,-1.184],[-4.978,-3.429],[-6.412,-2.708]],
+  groundNapM: 0.957,
+  parts: [
+  {
+    vertices: [
+      [-5.122,0.465,-0.55],
+      [3.35,3.971,-0.55],
+      [5.184,-0.291,-0.55],
+      [-3.266,-4.023,-0.55],
+      [-4.202,0.846,-0.55],
+      [4.136,2.144,-0.55],
+      [-2.123,-3.519,-0.55],
+      [3.35,3.971,15.044],
+      [-4.202,0.846,13.84],
+      [-4.202,0.846,14.805],
+      [-3.849,0.106,13.835],
+      [-3.849,0.106,15.135],
+      [4.136,2.144,15.84],
+      [-5.122,0.465,13.686],
+      [-3.266,-4.023,13.615],
+      [-3.184,-1.291,15.754],
+      [-3.184,-1.291,13.825],
+      [-2.123,-3.519,13.809],
+      [-2.123,-3.519,14.48],
+      [-3.694,-1.53,15.748],
+      [-3.694,-1.53,13.737],
+      [5.184,-0.291,14.47],
+    ],
+    faces: [
+      [4,1,5],
+      [5,2,6],
+      [4,3,0],
+      [6,4,5],
+      [3,4,6],
+      [8,9,7],
+      [1,4,8],
+      [8,7,1],
+      [9,8,10],
+      [10,11,9],
+      [1,7,5],
+      [12,5,7],
+      [14,0,3],
+      [0,14,13],
+      [18,16,17],
+      [16,18,15],
+      [19,20,16],
+      [16,15,19],
+      [0,13,4],
+      [8,4,13],
+      [11,10,20],
+      [20,19,11],
+      [14,3,6],
+      [6,17,14],
+      [5,12,21],
+      [21,2,5],
+      [17,6,2],
+      [17,21,18],
+      [21,17,2],
+      [8,13,10],
+      [20,10,13],
+      [17,16,20],
+      [14,20,13],
+      [14,17,20],
+      [11,19,15],
+      [7,9,11],
+      [15,12,11],
+      [7,11,12],
+      [12,15,21],
+      [18,21,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.123,0.454],[-3.266,-4.035]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,4.02,0.72],[4.87,7.01,0.58],[7.71,9.85,0.58],[10.61,12.75,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.67,
+    sill: true,
+    ledge: 4.26,
+    top: {"center":2.43,"width":3.78,"peak":17.0,"eave":13.52,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bilderdijkkade-101-amsterdam",
+  name: "Bilderdijkkade 101",
+  description: "De gevel aan de waterzijde is circa 4,86 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_08-46-40_01700/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

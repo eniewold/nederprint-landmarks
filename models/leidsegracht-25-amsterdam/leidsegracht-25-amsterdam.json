@@ -1,0 +1,55 @@
+{
+  "name": "Leidsegracht 25",
+  "file": "leidsegracht-25-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120828.38,
+    486677.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.267,
+  "groundSamplePoints": [
+    [
+      -2.322,
+      3.558
+    ],
+    [
+      -3.693,
+      2.771
+    ],
+    [
+      -0.95,
+      4.345
+    ],
+    [
+      -2.844,
+      4.469
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172275"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,32 m breed met tuitgevel. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.277,
+    "highestPointM": 13.41
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track19_Sphere_00031/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172275"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsegracht-25-amsterdam-1-1000.stl"
+  ]
+}

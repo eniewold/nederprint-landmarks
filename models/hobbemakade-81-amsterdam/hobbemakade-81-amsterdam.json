@@ -1,0 +1,55 @@
+{
+  "name": "Hobbemakade 81",
+  "file": "hobbemakade-81-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120847.79,
+    485111.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.731,
+  "groundSamplePoints": [
+    [
+      8.052,
+      0.121
+    ],
+    [
+      8.101,
+      1.613
+    ],
+    [
+      8.004,
+      -1.371
+    ],
+    [
+      9.102,
+      0.087
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012161543"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,97 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.741,
+    "highestPointM": 19.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-30_09-59-09_00547/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012161543"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hobbemakade-81-amsterdam-1-1000.stl"
+  ]
+}

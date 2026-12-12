@@ -1,0 +1,110 @@
+// Leidsegracht 29 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172218",
+  origin: [120772.43,486644.68],
+  groundHeight: 44.38,
+  groundSamplePoints: [[-3.14,4.015],[-1.887,4.737],[-4.393,3.294],[-3.664,4.925]],
+  groundNapM: 1.39,
+  parts: [
+  {
+    vertices: [
+      [5.224,0.598,-0.55],
+      [-0.857,-5.738,-0.55],
+      [-4.972,1.386,-0.55],
+      [0.041,4.273,-0.55],
+      [1.52,4.185,-0.55],
+      [2.977,2.773,-0.55],
+      [4.324,-0.34,-0.55],
+      [-2.703,-2.541,-0.55],
+      [-3.44,-1.267,-0.55],
+      [0.041,4.273,14.182],
+      [-4.972,1.386,13.993],
+      [-3.44,-1.267,16.993],
+      [-2.703,-2.541,15.683],
+      [-0.857,-5.738,15.72],
+      [1.52,4.185,15.021],
+      [4.324,-0.34,13.966],
+      [4.324,-0.34,15.535],
+      [5.224,0.598,14.238],
+      [2.194,0.411,15.552],
+      [2.977,2.773,16.949],
+    ],
+    faces: [
+      [5,3,4],
+      [5,0,6],
+      [6,1,7],
+      [3,8,2],
+      [8,3,5],
+      [5,6,7],
+      [8,5,7],
+      [2,10,3],
+      [9,3,10],
+      [10,2,8],
+      [8,11,10],
+      [12,7,1],
+      [1,13,12],
+      [3,9,4],
+      [14,4,9],
+      [15,16,13],
+      [1,6,15],
+      [15,13,1],
+      [0,17,15],
+      [15,6,0],
+      [15,18,16],
+      [12,8,7],
+      [8,12,11],
+      [5,19,17],
+      [17,0,5],
+      [4,14,5],
+      [19,5,14],
+      [13,16,18],
+      [18,12,13],
+      [9,10,11],
+      [19,14,9],
+      [9,11,19],
+      [15,17,18],
+      [11,12,18],
+      [19,18,17],
+      [19,11,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.519,4.2],[-4.973,1.402]],
+    margin: 0.24,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.31,3.25,0.72],[4.38,6.81,0.65],[7.82,10.25,0.65],[11.26,13.7,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.62,
+    sill: false,
+    ledge: 3.99,
+  },
+  {
+    line: [[5.223,0.613],[1.519,4.2]],
+    margin: 0.41,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.85,0.65],[4.04,5.87,0.65],[6.88,8.72,0.65],[9.73,11.56,0.65],[12.57,14.41,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leidsegracht-29-amsterdam",
+  name: "Leidsegracht 29",
+  description: "De gevel aan de waterzijde is circa 7,07 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00100/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

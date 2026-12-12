@@ -1,0 +1,55 @@
+{
+  "name": "Zoutkeetsgracht 139–153",
+  "file": "zoutkeetsgracht-139153-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121021.2,
+    489026.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.345,
+  "groundSamplePoints": [
+    [
+      -3.858,
+      6.685
+    ],
+    [
+      -5.794,
+      6.688
+    ],
+    [
+      -1.922,
+      6.682
+    ],
+    [
+      -3.856,
+      7.735
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177002"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,41 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.355,
+    "highestPointM": 12.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/21/TMX7316010203-001973/pano_0000_000124/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177002"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zoutkeetsgracht-139153-amsterdam-1-1000.stl"
+  ]
+}

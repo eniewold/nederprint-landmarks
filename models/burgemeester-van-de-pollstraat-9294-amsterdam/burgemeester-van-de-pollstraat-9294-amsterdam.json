@@ -1,0 +1,55 @@
+{
+  "name": "Burgemeester Van de Pollstraat 92–94",
+  "file": "burgemeester-van-de-pollstraat-9294-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    117313.52,
+    487653.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.361,
+  "groundSamplePoints": [
+    [
+      9.284,
+      -2.449
+    ],
+    [
+      8.964,
+      -3.744
+    ],
+    [
+      9.603,
+      -1.153
+    ],
+    [
+      10.303,
+      -2.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012112108"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,71 m breed. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.371,
+    "highestPointM": 11.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_12-13-00_00945/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012112108"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "burgemeester-van-de-pollstraat-9294-amsterdam-1-1000.stl"
+  ]
+}

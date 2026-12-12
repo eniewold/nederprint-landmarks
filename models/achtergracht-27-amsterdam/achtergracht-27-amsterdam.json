@@ -1,0 +1,55 @@
+{
+  "name": "Achtergracht 27",
+  "file": "achtergracht-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121922.02,
+    486094.92
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.637,
+  "groundSamplePoints": [
+    [
+      9.512,
+      -25.147
+    ],
+    [
+      8.388,
+      -25.505
+    ],
+    [
+      10.636,
+      -24.789
+    ],
+    [
+      9.831,
+      -26.148
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185917"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,72 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.647,
+    "highestPointM": 14.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01540/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185917"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "achtergracht-27-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Leidsekade 69",
+  "file": "leidsekade-69-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120427.01,
+    486504.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.7,
+  "groundSamplePoints": [
+    [
+      -8.065,
+      1.962
+    ],
+    [
+      -7.528,
+      0.788
+    ],
+    [
+      -8.601,
+      3.135
+    ],
+    [
+      -9.02,
+      1.525
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174362"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,18 m breed met tuitgevel. Het model heeft 5 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.71,
+    "highestPointM": 19.58
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track35_Sphere_00029/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174362"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsekade-69-amsterdam-1-1000.stl"
+  ]
+}

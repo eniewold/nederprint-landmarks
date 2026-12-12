@@ -1,0 +1,55 @@
+{
+  "name": "Warmondstraat 71",
+  "file": "warmondstraat-71-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118376.8,
+    485514.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.608,
+  "groundSamplePoints": [
+    [
+      -6.471,
+      -0.027
+    ],
+    [
+      -6.477,
+      1.498
+    ],
+    [
+      -6.466,
+      -1.552
+    ],
+    [
+      -7.521,
+      -0.031
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012107826"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,1 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.618,
+    "highestPointM": 18.96
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_10_01_06_47_55_00726/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012107826"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "warmondstraat-71-amsterdam-1-1000.stl"
+  ]
+}

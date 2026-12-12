@@ -1,0 +1,105 @@
+// Hugo de Grootkade 10 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012152373",
+  origin: [120069.95,487413.08],
+  groundHeight: 44.035,
+  groundSamplePoints: [[2.535,-7.596],[3.394,-7.317],[1.676,-7.876],[2.86,-8.595]],
+  groundNapM: 1.045,
+  parts: [
+  {
+    vertices: [
+      [0.397,-6.883,-0.55],
+      [-3.988,6.753,-0.55],
+      [-2.085,7.366,-0.55],
+      [-1.318,4.985,-0.55],
+      [0.214,5.479,-0.55],
+      [3.832,-5.768,-0.55],
+      [3.311,-4.149,-0.55],
+      [-0.126,-5.258,-0.55],
+      [-3.331,4.709,-0.55],
+      [-1.356,5.101,-0.55],
+      [-1.356,5.101,13.981],
+      [-2.085,7.366,13.846],
+      [0.214,5.479,16.461],
+      [-1.318,4.985,16.477],
+      [-1.356,5.101,16.478],
+      [-3.988,6.753,14.067],
+      [-3.331,4.709,14.189],
+      [0.397,-6.883,14.347],
+      [3.832,-5.768,14.318],
+      [-3.331,4.709,16.501],
+      [-0.126,-5.258,16.409],
+      [3.311,-4.149,16.372],
+    ],
+    faces: [
+      [7,5,0],
+      [3,7,8],
+      [8,1,2],
+      [3,4,6],
+      [5,7,6],
+      [8,2,9],
+      [7,3,6],
+      [8,9,3],
+      [2,11,9],
+      [10,9,11],
+      [3,13,12],
+      [12,4,3],
+      [10,14,13],
+      [3,9,10],
+      [10,13,3],
+      [1,15,11],
+      [11,2,1],
+      [15,1,8],
+      [8,16,15],
+      [18,0,5],
+      [0,18,17],
+      [16,19,14],
+      [14,10,16],
+      [16,8,7],
+      [16,20,19],
+      [20,16,7],
+      [17,7,0],
+      [7,17,20],
+      [6,21,18],
+      [18,5,6],
+      [4,12,21],
+      [21,6,4],
+      [11,15,16],
+      [16,10,11],
+      [17,21,20],
+      [21,17,18],
+      [19,20,13],
+      [13,14,19],
+      [21,12,13],
+      [21,13,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.4,-6.871],[3.835,-5.754]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.52,3.22,0.72],[4.15,5.97,0.58],[7.26,9.08,0.58],[10.03,11.85,0.58],[12.75,14.58,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.94,
+    sill: true,
+    ledge: 3.74,
+    top: {"center":1.81,"width":2.53,"peak":17.89,"eave":14.79,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "hugo-de-grootkade-10-amsterdam",
+  name: "Hugo de Grootkade 10",
+  description: "De gevel aan de waterzijde is circa 3,61 m breed met tuitgevel. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_08-56-14_02548/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

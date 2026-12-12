@@ -1,0 +1,105 @@
+// Lijnbaansgracht 281 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172731",
+  origin: [120897.43,486143.37],
+  groundHeight: 43.718,
+  groundSamplePoints: [[-5.56,-4.704],[-6.163,-3.968],[-6.372,-5.37],[-6.975,-4.634]],
+  groundNapM: 0.728,
+  parts: [
+  {
+    vertices: [
+      [-3.31,-5.326,-0.55],
+      [-5.722,-2.383,-0.55],
+      [0.953,3.633,-0.55],
+      [1.996,2.477,-0.55],
+      [5.056,5.234,-0.55],
+      [6.556,3.57,-0.55],
+      [2.19,2.651,-0.55],
+      [3.45,0.768,-0.55],
+      [-4.407,-3.988,-0.55],
+      [5.056,5.234,3.85],
+      [2.19,2.651,3.847],
+      [1.996,2.477,10.005],
+      [0.953,3.633,7.59],
+      [-5.722,-2.383,7.656],
+      [-3.31,-5.326,7.853],
+      [3.45,0.768,4.26],
+      [3.45,0.768,7.773],
+      [6.556,3.57,4.262],
+      [-4.407,-3.988,10.87],
+      [2.477,2.223,10.794],
+      [2.477,2.223,3.941],
+      [2.19,2.651,10.003],
+    ],
+    faces: [
+      [6,4,5],
+      [8,7,0],
+      [3,8,1],
+      [1,2,3],
+      [7,6,5],
+      [8,3,7],
+      [6,7,3],
+      [6,10,4],
+      [9,4,10],
+      [2,12,3],
+      [11,3,12],
+      [1,13,12],
+      [12,2,1],
+      [15,0,7],
+      [15,16,14],
+      [0,15,14],
+      [4,9,5],
+      [17,5,9],
+      [13,1,8],
+      [8,18,13],
+      [14,8,0],
+      [8,14,18],
+      [10,21,20],
+      [19,20,21],
+      [3,11,10],
+      [10,6,3],
+      [21,10,11],
+      [20,19,16],
+      [16,15,20],
+      [15,7,5],
+      [5,17,15],
+      [12,13,18],
+      [19,21,11],
+      [11,12,18],
+      [18,19,11],
+      [9,10,20],
+      [15,17,20],
+      [9,20,17],
+      [19,18,14],
+      [14,16,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.721,-2.377],[-3.31,-5.321]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.65,0.72],[5.73,8.06,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 8.7,
+    sill: true,
+    ledge: 5.17,
+    top: {"center":1.9,"width":2.73,"peak":11.09,"eave":8.55,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lijnbaansgracht-281-amsterdam",
+  name: "Lijnbaansgracht 281",
+  description: "De gevel aan de waterzijde is circa 3,81 m breed met tuitgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01510/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Singel 60",
+  "file": "singel-60-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121304.0028,
+    487871.9708
+  ],
+  "xAxis": [
+    0.570197229,
+    0.821507833
+  ],
+  "groundHeight": 43.515,
+  "groundSamplePoints": [
+    [
+      0.969,
+      -2.4305
+    ],
+    [
+      1.4534,
+      -2.4303
+    ],
+    [
+      0.4841,
+      -2.4299
+    ],
+    [
+      0.9684,
+      -3.4802
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175358"
+  ],
+  "description": "Gevel met hoge deur links boven een uitstekende stoep, drie vensterassen, een dubbele kroonlijst en een ronde opening boven de middenas.",
+  "realWorld": {
+    "groundNapM": 0.525,
+    "facadeWidthM": 5.5967,
+    "highestPointM": 18.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00928/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175358",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-60-amsterdam-1-1000.stl"
+  ]
+}

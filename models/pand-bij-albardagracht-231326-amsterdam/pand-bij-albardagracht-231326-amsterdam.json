@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Albardagracht (231326)",
+  "file": "pand-bij-albardagracht-231326-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115811.7,
+    488219.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.094,
+  "groundSamplePoints": [
+    [
+      -0.082,
+      3.999
+    ],
+    [
+      0.681,
+      4.014
+    ],
+    [
+      -0.844,
+      3.984
+    ],
+    [
+      -0.103,
+      5.049
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012231326"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,05 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.896,
+    "highestPointM": 2.7
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-02_11-19-33_00624/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012231326"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-albardagracht-231326-amsterdam-1-1000.stl"
+  ]
+}

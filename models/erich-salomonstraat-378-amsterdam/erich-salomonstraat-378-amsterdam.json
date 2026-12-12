@@ -1,0 +1,47 @@
+{
+  "name": "Erich Salomonstraat 378",
+  "file": "erich-salomonstraat-378-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128497.24,
+    485434.46
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.511,
+  "groundSamplePoints": [
+    [
+      -5.442,
+      -4.018
+    ],
+    [
+      3.283,
+      5.918
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012138502"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,52 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.521,
+    "highestPointM": 9.56
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_12-28-12_00105/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012138502"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "erich-salomonstraat-378-amsterdam-1-1000.stl"
+  ]
+}

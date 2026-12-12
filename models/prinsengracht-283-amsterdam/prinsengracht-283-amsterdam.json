@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 283",
+  "file": "prinsengracht-283-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120699.11,
+    487454.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.598,
+  "groundSamplePoints": [
+    [
+      -9.997,
+      0.758
+    ],
+    [
+      -10.102,
+      -0.754
+    ],
+    [
+      -9.892,
+      2.271
+    ],
+    [
+      -11.044,
+      0.831
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174408"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,06 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.608,
+    "highestPointM": 16.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02895/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174408"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-283-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Pand bij Singel (177167) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177167",
+  origin: [120999.47,487228.45],
+  groundHeight: 43.955,
+  groundSamplePoints: [[8.789,-0.992],[8.639,-2.476],[8.938,0.492],[9.833,-1.097]],
+  groundNapM: 0.965,
+  parts: [
+  {
+    vertices: [
+      [7.147,-3.81,-0.55],
+      [-7.784,-2.078,-0.55],
+      [-7.083,3.849,-0.55],
+      [7.746,2.126,-0.55],
+      [7.451,-0.789,-0.55],
+      [1.12,-3.11,-0.55],
+      [-0.972,-2.868,-0.55],
+      [-7.438,0.851,-0.55],
+      [-7.438,0.851,16.332],
+      [-7.784,-2.078,12.182],
+      [7.746,2.126,12.249],
+      [-7.083,3.849,12.064],
+      [7.147,-3.81,12.12],
+      [7.451,-0.789,16.392],
+      [1.12,-3.11,12.145],
+      [1.12,-3.11,14.935],
+      [1.258,-1.133,14.933],
+      [-0.805,-1.547,14.943],
+      [-0.805,-1.547,14.028],
+      [-0.972,-2.868,12.154],
+      [-0.972,-2.868,14.944],
+      [-0.263,-0.956,14.94],
+    ],
+    faces: [
+      [4,0,5],
+      [7,6,1],
+      [6,2,3],
+      [5,3,4],
+      [3,5,6],
+      [2,6,7],
+      [9,7,1],
+      [7,9,8],
+      [2,11,3],
+      [10,3,11],
+      [4,13,12],
+      [12,0,4],
+      [12,5,0],
+      [5,12,14],
+      [14,16,15],
+      [11,2,7],
+      [7,8,11],
+      [20,18,19],
+      [18,20,17],
+      [19,1,6],
+      [1,19,9],
+      [3,10,4],
+      [13,4,10],
+      [14,6,5],
+      [19,15,20],
+      [6,14,19],
+      [15,19,14],
+      [18,17,21],
+      [20,15,17],
+      [21,17,15],
+      [16,21,15],
+      [10,11,13],
+      [8,13,11],
+      [18,9,19],
+      [16,14,12],
+      [9,18,8],
+      [16,12,13],
+      [8,18,21],
+      [21,16,13],
+      [13,8,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.146,-3.824],[7.745,2.112]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,3.34,0.72],[4.53,6.55,0.65],[7.56,9.58,0.65],[10.59,12.61,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 12.97,
+    sill: false,
+    ledge: 3.58,
+    top: {"center":2.98,"width":4.89,"peak":16.29,"eave":12.82,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "pand-bij-singel-177167-amsterdam",
+  name: "Pand bij Singel (177167)",
+  description: "De gevel aan de waterzijde is circa 5,97 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01465/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

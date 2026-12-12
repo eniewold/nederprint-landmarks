@@ -1,0 +1,55 @@
+{
+  "name": "Martin Vlaarkade 89–123",
+  "file": "martin-vlaarkade-89123-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120570.15,
+    489076.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.408,
+  "groundSamplePoints": [
+    [
+      1.702,
+      13.014
+    ],
+    [
+      5.366,
+      12.211
+    ],
+    [
+      -1.961,
+      13.817
+    ],
+    [
+      1.927,
+      14.04
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012093931"
+  ],
+  "description": "De gevel aan de waterzijde is circa 15,0 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.418,
+    "highestPointM": 13.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_29_07_20_07_00058/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012093931"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "martin-vlaarkade-89123-amsterdam-1-1000.stl"
+  ]
+}

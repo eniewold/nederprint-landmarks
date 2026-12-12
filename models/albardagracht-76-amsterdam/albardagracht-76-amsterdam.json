@@ -1,0 +1,55 @@
+{
+  "name": "Albardagracht 76",
+  "file": "albardagracht-76-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115305.27,
+    488243.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.656,
+  "groundSamplePoints": [
+    [
+      0.096,
+      -6.068
+    ],
+    [
+      -1.253,
+      -6.062
+    ],
+    [
+      1.446,
+      -6.073
+    ],
+    [
+      0.092,
+      -7.118
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012240141"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,4 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.334,
+    "highestPointM": 14.62
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-17_06-04-09_02173/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012240141"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "albardagracht-76-amsterdam-1-1000.stl"
+  ]
+}

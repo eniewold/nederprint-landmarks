@@ -1,0 +1,55 @@
+{
+  "name": "Oudezijds Voorburgwal 247",
+  "file": "oudezijds-voorburgwal-247-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121461.63,
+    486959.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.968,
+  "groundSamplePoints": [
+    [
+      -10.111,
+      2.6
+    ],
+    [
+      -10.867,
+      -0.491
+    ],
+    [
+      -9.355,
+      5.691
+    ],
+    [
+      -9.091,
+      2.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179859"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,73 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.978,
+    "highestPointM": 14.03
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02191/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179859"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudezijds-voorburgwal-247-amsterdam-1-1000.stl"
+  ]
+}

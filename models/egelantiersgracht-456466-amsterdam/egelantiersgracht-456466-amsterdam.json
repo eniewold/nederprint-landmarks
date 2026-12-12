@@ -1,0 +1,55 @@
+{
+  "name": "Egelantiersgracht 456–466",
+  "file": "egelantiersgracht-456466-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120463.49,
+    487676.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.439,
+  "groundSamplePoints": [
+    [
+      2.468,
+      -6.973
+    ],
+    [
+      0.276,
+      -7.738
+    ],
+    [
+      4.661,
+      -6.208
+    ],
+    [
+      2.814,
+      -7.965
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170108"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,29 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.449,
+    "highestPointM": 12.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00755/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170108"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "egelantiersgracht-456466-amsterdam-1-1000.stl"
+  ]
+}

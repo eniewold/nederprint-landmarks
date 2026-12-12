@@ -1,0 +1,55 @@
+{
+  "name": "Herman Heijermansweg 41",
+  "file": "herman-heijermansweg-41-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120802.93,
+    484231.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.536,
+  "groundSamplePoints": [
+    [
+      7.829,
+      -1.111
+    ],
+    [
+      8.105,
+      1.999
+    ],
+    [
+      7.552,
+      -4.221
+    ],
+    [
+      8.875,
+      -1.204
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012098616"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,49 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.546,
+    "highestPointM": 10.72
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001967/pano_0000_000050/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012098616"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herman-heijermansweg-41-amsterdam-1-1000.stl"
+  ]
+}

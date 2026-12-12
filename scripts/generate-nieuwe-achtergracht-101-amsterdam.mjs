@@ -1,0 +1,105 @@
+// Nieuwe Achtergracht 101 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170354",
+  origin: [122476.15,486245.61],
+  groundHeight: 43.926,
+  groundSamplePoints: [[2.073,-6.831],[3.418,-6.421],[0.728,-7.241],[2.379,-7.836]],
+  groundNapM: 0.936,
+  parts: [
+  {
+    vertices: [
+      [-4.364,4.725,-0.55],
+      [1.014,6.349,-0.55],
+      [4.365,-4.717,-0.55],
+      [-1.014,-6.357,-0.55],
+      [2.988,-5.137,-0.55],
+      [1.747,-5.516,-0.55],
+      [-1.247,-5.587,-0.55],
+      [4.119,-3.903,-0.55],
+      [-4.364,4.725,16.457],
+      [-1.247,-5.587,17.238],
+      [1.014,6.349,16.409],
+      [2.988,-5.137,14.845],
+      [4.365,-4.717,14.798],
+      [4.119,-3.903,17.185],
+      [2.988,-5.137,17.259],
+      [4.049,-3.925,17.186],
+      [-1.014,-6.357,14.981],
+      [1.747,-5.516,14.887],
+      [1.442,-5.335,15.627],
+      [1.442,-5.335,17.254],
+      [0.133,-5.154,17.224],
+      [1.747,-5.516,17.271],
+    ],
+    faces: [
+      [6,5,3],
+      [7,6,0],
+      [0,1,7],
+      [7,2,4],
+      [6,7,5],
+      [5,7,4],
+      [8,0,6],
+      [6,9,8],
+      [0,8,10],
+      [10,1,0],
+      [12,4,2],
+      [4,12,11],
+      [1,10,7],
+      [13,7,10],
+      [7,13,12],
+      [12,2,7],
+      [11,15,14],
+      [17,3,5],
+      [3,17,16],
+      [16,6,3],
+      [6,16,9],
+      [18,19,20],
+      [21,18,17],
+      [18,21,19],
+      [11,5,4],
+      [17,14,21],
+      [5,11,17],
+      [14,17,11],
+      [15,11,12],
+      [12,13,15],
+      [16,18,20],
+      [20,9,16],
+      [18,16,17],
+      [8,9,20],
+      [13,10,15],
+      [21,14,19],
+      [8,20,10],
+      [15,10,20],
+      [15,19,14],
+      [19,15,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.011,-6.36],[4.369,-4.72]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.11,0.72],[4.3,6.4,0.65],[7.41,9.52,0.65],[10.53,12.63,0.65],[13.64,15.74,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 16.38,
+    sill: false,
+    ledge: 3.63,
+    top: {"center":2.81,"width":4.54,"peak":19.73,"eave":16.23,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-achtergracht-101-amsterdam",
+  name: "Nieuwe Achtergracht 101",
+  description: "De gevel aan de waterzijde is circa 5,62 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02328/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

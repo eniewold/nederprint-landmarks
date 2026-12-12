@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Teertuinen 4–5",
+  "file": "nieuwe-teertuinen-45-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120841.46,
+    488862.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.295,
+  "groundSamplePoints": [
+    [
+      6.972,
+      -0.564
+    ],
+    [
+      7.219,
+      2.593
+    ],
+    [
+      6.726,
+      -3.721
+    ],
+    [
+      8.019,
+      -0.646
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173412"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,67 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.305,
+    "highestPointM": 14.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00781/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173412"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-teertuinen-45-amsterdam-1-1000.stl"
+  ]
+}

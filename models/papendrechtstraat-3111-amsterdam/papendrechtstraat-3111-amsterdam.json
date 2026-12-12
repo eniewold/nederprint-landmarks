@@ -1,0 +1,55 @@
+{
+  "name": "Papendrechtstraat 3–111",
+  "file": "papendrechtstraat-3111-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127020.59,
+    478999.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.619,
+  "groundSamplePoints": [
+    [
+      5.129,
+      72.289
+    ],
+    [
+      6.808,
+      73.252
+    ],
+    [
+      3.45,
+      71.327
+    ],
+    [
+      4.607,
+      73.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012080133"
+  ],
+  "description": "De gevel aan de waterzijde is circa 20,96 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.371,
+    "highestPointM": 17.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/06/09/TMX7316010203-002163/pano_0000_001853/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012080133"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "papendrechtstraat-3111-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Marnixstraat 79",
+  "file": "marnixstraat-79-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120579.42,
+    488361.54
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.072,
+  "groundSamplePoints": [
+    [
+      7.319,
+      -2.867
+    ],
+    [
+      7.865,
+      -1.482
+    ],
+    [
+      6.772,
+      -4.252
+    ],
+    [
+      8.296,
+      -3.252
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172601"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,96 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.082,
+    "highestPointM": 18.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_02639/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172601"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-79-amsterdam-1-1000.stl"
+  ]
+}

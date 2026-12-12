@@ -1,0 +1,55 @@
+{
+  "name": "Wethouder De Roosplein 2–9",
+  "file": "wethouder-de-roosplein-29-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127899.24,
+    478621.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.159,
+  "groundSamplePoints": [
+    [
+      -0.087,
+      -9.457
+    ],
+    [
+      3.019,
+      -9.457
+    ],
+    [
+      -3.193,
+      -9.458
+    ],
+    [
+      -0.087,
+      -10.507
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012126316"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,42 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.831,
+    "highestPointM": 10.87
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_10-13-12_00578/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012126316"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wethouder-de-roosplein-29-amsterdam-1-1000.stl"
+  ]
+}

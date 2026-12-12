@@ -1,0 +1,55 @@
+{
+  "name": "Reigersbos 102–186",
+  "file": "reigersbos-102186-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    126945.39,
+    478663.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.899,
+  "groundSamplePoints": [
+    [
+      10.337,
+      -32.831
+    ],
+    [
+      16.427,
+      -31.169
+    ],
+    [
+      4.247,
+      -34.493
+    ],
+    [
+      24.562,
+      -28.942
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012144844"
+  ],
+  "description": "De gevel aan de waterzijde is circa 25,25 m breed met een uitstekende daklijst. Het model heeft 9 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.091,
+    "highestPointM": 11.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_13-25-57_00238/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012144844"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reigersbos-102186-amsterdam-1-1000.stl"
+  ]
+}

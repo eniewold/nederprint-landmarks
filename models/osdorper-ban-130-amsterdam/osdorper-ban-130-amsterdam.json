@@ -1,0 +1,55 @@
+{
+  "name": "Osdorper Ban 130",
+  "file": "osdorper-ban-130-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114722.01,
+    486132.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.55,
+  "groundSamplePoints": [
+    [
+      28.508,
+      -7.034
+    ],
+    [
+      28.661,
+      -7.511
+    ],
+    [
+      28.355,
+      -6.557
+    ],
+    [
+      29.508,
+      -6.713
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012124586"
+  ],
+  "description": "De gevel aan de waterzijde is circa 20,42 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.44,
+    "highestPointM": 16.31
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-09_06-44-43_03866/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012124586"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "osdorper-ban-130-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Oudeschans 152–162",
+  "file": "oudeschans-152162-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121925.93,
+    487074.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.015,
+  "groundSamplePoints": [
+    [
+      -5.33,
+      -3.416
+    ],
+    [
+      -6.376,
+      -1.038
+    ],
+    [
+      -4.285,
+      -5.795
+    ],
+    [
+      -6.291,
+      -3.839
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012183058"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,39 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.025,
+    "highestPointM": 17.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track08_Sphere_00014/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012183058"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudeschans-152162-amsterdam-1-1000.stl"
+  ]
+}

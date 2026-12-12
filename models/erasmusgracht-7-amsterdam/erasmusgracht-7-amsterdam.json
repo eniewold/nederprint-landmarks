@@ -1,0 +1,55 @@
+{
+  "name": "Erasmusgracht 7",
+  "file": "erasmusgracht-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118293.86,
+    487627.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.958,
+  "groundSamplePoints": [
+    [
+      -2.103,
+      6.283
+    ],
+    [
+      -3.605,
+      5.794
+    ],
+    [
+      -0.602,
+      6.772
+    ],
+    [
+      -2.428,
+      7.281
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012087065"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,32 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.968,
+    "highestPointM": 15.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-02_13-35-18_00981/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012087065"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "erasmusgracht-7-amsterdam-1-1000.stl"
+  ]
+}

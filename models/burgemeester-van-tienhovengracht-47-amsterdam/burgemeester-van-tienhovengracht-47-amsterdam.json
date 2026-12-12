@@ -1,0 +1,55 @@
+{
+  "name": "Burgemeester Van Tienhovengracht 47",
+  "file": "burgemeester-van-tienhovengracht-47-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    116836.69,
+    487876.9
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.547,
+  "groundSamplePoints": [
+    [
+      2.133,
+      6.413
+    ],
+    [
+      0.99,
+      6.714
+    ],
+    [
+      3.276,
+      6.112
+    ],
+    [
+      -0.756,
+      5.779
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012085921"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,66 m breed. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.557,
+    "highestPointM": 7.86
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_12-13-00_00818/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012085921"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "burgemeester-van-tienhovengracht-47-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Tussen de Bogen 62",
+  "file": "tussen-de-bogen-62-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120809.74,
+    488719.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.504,
+  "groundSamplePoints": [
+    [
+      7.076,
+      8.921
+    ],
+    [
+      4.611,
+      10.945
+    ],
+    [
+      9.541,
+      6.898
+    ],
+    [
+      7.742,
+      9.733
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173126"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,76 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.514,
+    "highestPointM": 5.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_01851/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCapabilities"
+  ],
+  "attribution": "AHN via PDOK, DSM 0,5 m. Hoogten bewerkt en gecombineerd met BAG-pandgrens. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.",
+  "printFiles": [
+    "tussen-de-bogen-62-amsterdam-1-1000.stl"
+  ]
+}

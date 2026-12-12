@@ -1,0 +1,55 @@
+{
+  "name": "Bos en Lommerplantsoen 2",
+  "file": "bos-en-lommerplantsoen-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118216.97,
+    487664.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.936,
+  "groundSamplePoints": [
+    [
+      1.189,
+      -3.664
+    ],
+    [
+      0.475,
+      -3.894
+    ],
+    [
+      1.902,
+      -3.434
+    ],
+    [
+      1.511,
+      -4.663
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012243805"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,0 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.946,
+    "highestPointM": 3.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_25_08_03_55_00038/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012243805"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bos-en-lommerplantsoen-2-amsterdam-1-1000.stl"
+  ]
+}

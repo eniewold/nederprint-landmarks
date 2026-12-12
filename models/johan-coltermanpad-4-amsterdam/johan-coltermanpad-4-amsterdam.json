@@ -1,0 +1,55 @@
+{
+  "name": "Johan Coltermanpad 4",
+  "file": "johan-coltermanpad-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115403.85,
+    488173.15
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.317,
+  "groundSamplePoints": [
+    [
+      -0.124,
+      7.604
+    ],
+    [
+      1.299,
+      7.632
+    ],
+    [
+      -1.546,
+      7.575
+    ],
+    [
+      -0.145,
+      8.653
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012239338"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,69 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.673,
+    "highestPointM": 8.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/20/TMX7316010203-001883/pano_0001_003845/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012239338"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "johan-coltermanpad-4-amsterdam-1-1000.stl"
+  ]
+}

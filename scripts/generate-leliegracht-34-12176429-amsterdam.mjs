@@ -1,0 +1,110 @@
+// Leliegracht 34 · pand 176429 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176429",
+  origin: [120902.57,487620.71],
+  groundHeight: 44.537,
+  groundSamplePoints: [[-2.347,-4.156],[-4.682,-2.858],[-0.012,-5.453],[-2.857,-5.073]],
+  groundNapM: 1.547,
+  parts: [
+  {
+    vertices: [
+      [-6.36,-0.373,-0.55],
+      [-2.993,5.454,-0.55],
+      [-2.869,5.59,-0.55],
+      [6.346,0.323,-0.55],
+      [2.98,-5.562,-0.55],
+      [4.515,-2.878,-0.55],
+      [-4.87,2.206,-0.55],
+      [4.515,-2.878,14.606],
+      [6.346,0.323,9.423],
+      [-2.869,5.59,9.051],
+      [-2.993,5.454,9.303],
+      [-4.87,2.206,14.579],
+      [-6.36,-0.373,9.434],
+      [2.98,-5.562,9.265],
+      [1.37,2.535,12.838],
+      [1.37,2.535,10.005],
+      [-1.337,1.73,12.809],
+      [2.163,1.405,12.82],
+      [2.163,1.405,10.874],
+      [1.026,0.465,12.797],
+    ],
+    faces: [
+      [6,4,0],
+      [5,1,3],
+      [1,2,3],
+      [4,6,5],
+      [1,5,6],
+      [3,8,5],
+      [7,5,8],
+      [9,2,1],
+      [1,10,9],
+      [10,1,6],
+      [6,11,10],
+      [13,0,4],
+      [0,13,12],
+      [2,9,3],
+      [8,3,9],
+      [12,6,0],
+      [6,12,11],
+      [15,16,14],
+      [5,7,13],
+      [13,4,5],
+      [15,14,18],
+      [17,18,14],
+      [18,17,19],
+      [13,11,12],
+      [11,13,7],
+      [14,16,19],
+      [19,17,14],
+      [9,10,15],
+      [15,8,9],
+      [8,15,18],
+      [15,10,16],
+      [8,18,7],
+      [11,16,10],
+      [19,7,18],
+      [16,11,7],
+      [7,19,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.361,-0.381],[2.979,-5.57]],
+    margin: 0.24,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.66,0.72],[4.74,6.68,0.58],[7.58,9.52,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 10.16,
+    sill: true,
+    ledge: 4.18,
+  },
+  {
+    line: [[-2.869,5.583],[-6.361,-0.381]],
+    margin: 0.55,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.7,0.58],[4.78,6.75,0.58],[7.65,9.62,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leliegracht-34-12176429-amsterdam",
+  name: "Leliegracht 34 · pand 176429",
+  description: "De gevel aan de waterzijde is circa 10,68 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01658/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

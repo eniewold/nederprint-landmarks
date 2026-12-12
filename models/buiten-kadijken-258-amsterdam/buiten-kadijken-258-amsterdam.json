@@ -1,0 +1,55 @@
+{
+  "name": "Buiten Kadijken 2–58",
+  "file": "buiten-kadijken-258-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122991.51,
+    486912.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.459,
+  "groundSamplePoints": [
+    [
+      15.543,
+      12.334
+    ],
+    [
+      7.097,
+      17.408
+    ],
+    [
+      23.989,
+      7.26
+    ],
+    [
+      16.083,
+      13.234
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180972"
+  ],
+  "description": "De gevel aan de waterzijde is circa 39,41 m breed met een uitstekende daklijst. Het model heeft 13 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.469,
+    "highestPointM": 15.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00672/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180972"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "buiten-kadijken-258-amsterdam-1-1000.stl"
+  ]
+}

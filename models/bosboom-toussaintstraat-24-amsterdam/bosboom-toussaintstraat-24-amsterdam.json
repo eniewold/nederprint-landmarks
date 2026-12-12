@@ -1,0 +1,55 @@
+{
+  "name": "Bosboom Toussaintstraat 2–4",
+  "file": "bosboom-toussaintstraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120276.25,
+    486589.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.682,
+  "groundSamplePoints": [
+    [
+      10.08,
+      6.539
+    ],
+    [
+      8.255,
+      8.464
+    ],
+    [
+      11.905,
+      4.614
+    ],
+    [
+      10.842,
+      7.261
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012236066"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,61 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.692,
+    "highestPointM": 19.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241121_0951_Track22_Sphere_00620/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012236066"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bosboom-toussaintstraat-24-amsterdam-1-1000.stl"
+  ]
+}

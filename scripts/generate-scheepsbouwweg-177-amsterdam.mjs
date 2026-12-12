@@ -1,0 +1,105 @@
+// Scheepsbouwweg 177 in Amsterdam. RD-assen, lokale meters.
+// AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012249194",
+  origin: [121831.84,491196.85],
+  groundHeight: 44.219,
+  groundSamplePoints: [[8.858,-2.459],[8.564,-3.519],[9.152,-1.4],[7.846,-2.178]],
+  groundNapM: 1.229,
+  source: "AHN",
+  sourceUrl: "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121821,491189,121842,491204&WIDTH=42&HEIGHT=30&FORMAT=GeoTIFF",
+  attribution: "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  sourceNote: "De voorrand op 6,97 m ligt voor een terugliggende bovenste bouwlaag, met het hoofddak op 9.44 m volgens de AHN6-dwarsdoorsneden. De lage uitbouw aan de achterzijde ligt op 3,54 m.",
+  heightCheck: {"delta":[0.02,0.03,0.11],"coverage":1.0,"kind":"AHN6 DSM 0.5 m","count":157,"roofZones":[]},
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-4.9344,-0.8863,9.44],
+      [6.517,0.471,9.44],
+      [-3.7677,3.3124,9.44],
+      [-3.7677,3.3124,-0.55],
+      [6.517,0.471,-0.55],
+      [-4.9344,-0.8863,-0.55],
+      [-7.1444,-0.2677,3.54],
+      [-4.9344,-0.8863,3.54],
+      [-3.7677,3.3124,3.54],
+      [-7.1444,-0.2677,-0.55],
+      [5.3407,-3.7625,9.44],
+      [5.3407,-3.7625,-0.55],
+      [7.1339,0.3005,6.97],
+      [6.517,0.471,6.97],
+      [5.3407,-3.7625,6.97],
+      [7.1339,0.3005,-0.55],
+      [5.957,-3.935,6.97],
+      [5.957,-3.935,-0.55],
+      [-5.9866,3.9254,3.54],
+      [-5.9866,3.9254,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [3,4,5],
+      [6,7,8],
+      [3,5,9],
+      [10,1,0],
+      [5,4,11],
+      [12,13,14],
+      [11,4,15],
+      [16,12,14],
+      [11,15,17],
+      [18,6,8],
+      [3,9,19],
+      [8,7,2],
+      [2,7,0],
+      [4,3,13],
+      [13,3,1],
+      [1,3,8],
+      [1,8,2],
+      [9,5,6],
+      [6,5,7],
+      [5,11,7],
+      [7,11,0],
+      [0,11,14],
+      [0,14,10],
+      [14,13,10],
+      [10,13,1],
+      [15,4,12],
+      [12,4,13],
+      [11,17,14],
+      [14,17,16],
+      [17,15,16],
+      [16,15,12],
+      [3,19,8],
+      [8,19,18],
+      [19,9,18],
+      [18,9,6],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.957,-3.935],[7.134,0.301]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.19,0.72],[4.38,6.29,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 6.93,
+    sill: false,
+    ledge: 3.71,
+    top: {"center":2.2,"width":3.32,"peak":9.44,"eave":6.78,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "scheepsbouwweg-177-amsterdam",
+  name: "Scheepsbouwweg 177",
+  description: "De gevel aan de waterzijde is circa 4,4 m breed met tuitgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-10-03_11-26-22_00380/equirectangular/panorama_4000.jpg"],
+});

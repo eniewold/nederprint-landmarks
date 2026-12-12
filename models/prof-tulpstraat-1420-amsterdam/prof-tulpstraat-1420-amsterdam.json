@@ -1,0 +1,55 @@
+{
+  "name": "Prof. Tulpstraat 14–20",
+  "file": "prof-tulpstraat-1420-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122253.96,
+    485909.72
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.228,
+  "groundSamplePoints": [
+    [
+      3.442,
+      -10.475
+    ],
+    [
+      1.826,
+      -10.946
+    ],
+    [
+      5.058,
+      -10.004
+    ],
+    [
+      3.736,
+      -11.483
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165751"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,73 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.238,
+    "highestPointM": 18.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_04090/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165751"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prof-tulpstraat-1420-amsterdam-1-1000.stl"
+  ]
+}

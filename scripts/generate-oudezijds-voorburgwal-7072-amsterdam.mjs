@@ -1,0 +1,107 @@
+// Oudezijds Voorburgwal 70–72 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178471",
+  origin: [121734.65,487508.21],
+  groundHeight: 43.865,
+  groundSamplePoints: [[3.24,-0.614],[3.188,0.229],[3.292,-1.457],[4.288,-0.55]],
+  groundNapM: 0.875,
+  parts: [
+  {
+    vertices: [
+      [1.79,0.993,-0.55],
+      [1.996,-2.379,-0.55],
+      [-2.082,-2.632,-0.55],
+      [-2.132,-1.798,-0.55],
+      [-0.742,-1.163,-0.55],
+      [-2.242,1.965,-0.55],
+      [0.02,3.215,-0.55],
+      [0.618,-2.465,-0.55],
+      [0.706,2.353,-0.55],
+      [1.996,-2.379,5.295],
+      [1.79,0.993,5.082],
+      [-0.742,-1.163,7.695],
+      [-2.132,-1.798,7.938],
+      [-2.082,-2.632,7.988],
+      [0.618,-2.465,7.59],
+      [0.706,2.353,7.245],
+      [0.706,2.353,6.65],
+      [0.02,3.215,7.284],
+      [-2.242,1.965,7.695],
+      [-0.047,0.427,7.486],
+      [-0.047,0.427,8.214],
+      [0.367,1.487,7.354],
+      [0.544,-1.302,7.52],
+    ],
+    faces: [
+      [4,7,2],
+      [2,3,4],
+      [8,5,6],
+      [7,0,1],
+      [0,7,4],
+      [5,8,4],
+      [0,4,8],
+      [0,10,1],
+      [9,1,10],
+      [3,12,11],
+      [11,4,3],
+      [12,3,2],
+      [2,13,12],
+      [14,2,7],
+      [2,14,13],
+      [6,17,16],
+      [16,8,6],
+      [15,16,17],
+      [5,18,17],
+      [17,6,5],
+      [18,5,4],
+      [4,11,18],
+      [19,20,21],
+      [15,21,16],
+      [8,16,10],
+      [10,0,8],
+      [20,19,22],
+      [9,7,1],
+      [7,9,14],
+      [13,14,11],
+      [11,12,13],
+      [17,18,21],
+      [21,15,17],
+      [22,11,14],
+      [21,18,19],
+      [11,22,19],
+      [11,19,18],
+      [21,20,22],
+      [10,16,21],
+      [14,9,22],
+      [10,21,22],
+      [10,22,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.996,-2.383],[0.02,3.211]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.45,0.72],[4.53,5.92,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 6.56,
+    sill: true,
+    ledge: 3.97,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oudezijds-voorburgwal-7072-amsterdam",
+  name: "Oudezijds Voorburgwal 70–72",
+  description: "De gevel aan de waterzijde is circa 5,93 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02048/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

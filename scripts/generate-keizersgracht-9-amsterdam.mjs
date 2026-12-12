@@ -1,0 +1,105 @@
+// Keizersgracht 9 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168066",
+  origin: [121147.38,488045.39],
+  groundHeight: 44.014,
+  groundSamplePoints: [[-8.279,4.732],[-7.745,5.66],[-8.814,3.805],[-7.37,4.208]],
+  groundNapM: 1.024,
+  parts: [
+  {
+    vertices: [
+      [7.32,-1.822,-0.55],
+      [5.26,-5.364,-0.55],
+      [-7.268,1.674,-0.55],
+      [-5.13,5.384,-0.55],
+      [2.806,0.791,-0.55],
+      [1.057,-3.003,-0.55],
+      [-6.139,3.632,-0.55],
+      [-7.268,1.674,8.409],
+      [1.057,-3.003,1.022],
+      [1.057,-3.003,8.343],
+      [-6.139,3.632,11.407],
+      [-5.13,5.384,8.613],
+      [2.806,0.791,8.746],
+      [2.806,0.791,0.972],
+      [5.26,-5.364,1.003],
+      [7.32,-1.822,0.952],
+      [1.857,-1.344,1.0],
+      [1.857,-1.344,10.782],
+      [1.904,-0.872,0.995],
+      [1.904,-0.872,11.36],
+      [2.185,-1.029,0.994],
+      [2.185,-1.029,11.358],
+    ],
+    faces: [
+      [5,2,6],
+      [6,3,4],
+      [5,0,1],
+      [4,5,6],
+      [0,5,4],
+      [8,2,5],
+      [8,9,7],
+      [2,8,7],
+      [7,6,2],
+      [6,7,10],
+      [11,3,6],
+      [6,10,11],
+      [3,11,13],
+      [13,4,3],
+      [12,13,11],
+      [0,15,1],
+      [14,1,15],
+      [16,17,9],
+      [9,8,16],
+      [18,19,17],
+      [17,16,18],
+      [14,5,1],
+      [5,14,8],
+      [21,18,20],
+      [18,21,19],
+      [13,12,20],
+      [21,20,12],
+      [4,13,15],
+      [15,0,4],
+      [17,19,10],
+      [10,7,9],
+      [9,17,10],
+      [10,19,11],
+      [12,11,19],
+      [21,12,19],
+      [8,14,16],
+      [20,18,16],
+      [15,13,20],
+      [16,14,20],
+      [15,20,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.131,5.389],[-7.269,1.679]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,3.58,0.72],[4.66,6.34,0.58],[7.24,8.93,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 9.29,
+    sill: true,
+    ledge: 3.82,
+    top: {"center":2.14,"width":3.2,"peak":11.68,"eave":9.14,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "keizersgracht-9-amsterdam",
+  name: "Keizersgracht 9",
+  description: "De gevel aan de waterzijde is circa 4,28 m breed met tuitgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01769/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

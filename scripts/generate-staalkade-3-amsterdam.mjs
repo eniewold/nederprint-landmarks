@@ -1,0 +1,105 @@
+// Staalkade 3 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178361",
+  origin: [121662.07,486769.93],
+  groundHeight: 43.451,
+  groundSamplePoints: [[-1.722,-7.258],[-3.316,-7.019],[-0.127,-7.498],[-1.878,-8.297]],
+  groundNapM: 0.461,
+  parts: [
+  {
+    vertices: [
+      [1.669,-6.415,-0.55],
+      [-4.708,-5.457,-0.55],
+      [-2.356,4.582,-0.55],
+      [-0.051,4.195,-0.55],
+      [0.765,7.913,-0.55],
+      [4.418,5.249,-0.55],
+      [-1.691,-5.91,-0.55],
+      [-0.348,4.245,-0.55],
+      [0.15,5.109,-0.55],
+      [3.673,5.791,-0.55],
+      [-0.051,4.195,13.55],
+      [-0.051,4.195,12.761],
+      [0.206,4.104,13.199],
+      [-0.348,4.245,12.269],
+      [0.765,7.913,9.143],
+      [0.15,5.109,13.507],
+      [1.669,-6.415,8.848],
+      [4.418,5.249,8.063],
+      [-4.708,-5.457,8.313],
+      [-1.691,-5.91,13.28],
+      [-2.356,4.582,8.955],
+      [3.673,5.791,9.145],
+    ],
+    faces: [
+      [6,1,2],
+      [6,3,0],
+      [8,4,9],
+      [3,5,0],
+      [7,6,2],
+      [3,8,9],
+      [3,6,7],
+      [5,3,9],
+      [10,11,12],
+      [7,13,3],
+      [11,3,13],
+      [14,4,8],
+      [8,15,14],
+      [5,17,0],
+      [16,0,17],
+      [18,1,6],
+      [6,19,18],
+      [18,2,1],
+      [2,18,20],
+      [16,6,0],
+      [6,16,19],
+      [4,14,9],
+      [21,9,14],
+      [11,8,3],
+      [11,10,15],
+      [8,11,15],
+      [9,21,17],
+      [17,5,9],
+      [2,20,7],
+      [13,7,20],
+      [14,15,21],
+      [15,10,12],
+      [17,21,12],
+      [19,16,12],
+      [15,12,21],
+      [17,12,16],
+      [13,20,18],
+      [13,19,12],
+      [12,11,13],
+      [19,13,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.71,-5.444],[1.668,-6.403]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,3.67,0.72],[4.19,5.94,0.58],[6.84,8.59,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 9.51,
+    sill: true,
+    ledge: 3.91,
+    top: {"center":3.22,"width":5.37,"peak":14.67,"eave":9.36,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "staalkade-3-amsterdam",
+  name: "Staalkade 3",
+  description: "De gevel aan de waterzijde is circa 6,45 m breed met halsgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03746/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

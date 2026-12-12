@@ -1,0 +1,108 @@
+// Reguliersgracht 74 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179943",
+  origin: [121523.25,486155.26],
+  groundHeight: 44.107,
+  groundSamplePoints: [[5.708,0.458],[5.641,1.568],[6.757,0.522],[6.689,1.631]],
+  groundNapM: 1.117,
+  parts: [
+  {
+    vertices: [
+      [4.495,-1.831,-0.55],
+      [-5.778,-2.226,-0.55],
+      [-5.242,0.118,-0.55],
+      [-2.504,0.222,-0.55],
+      [-2.586,2.345,-0.55],
+      [4.226,2.607,-0.55],
+      [-1.996,-2.08,-0.55],
+      [-2.635,0.217,-0.55],
+      [4.361,0.377,-0.55],
+      [-2.586,2.345,7.957],
+      [-2.504,0.222,11.649],
+      [4.226,2.607,7.875],
+      [4.361,0.377,11.757],
+      [-5.242,0.118,5.723],
+      [-5.778,-2.226,8.895],
+      [-2.635,0.217,11.651],
+      [-2.635,0.217,5.689],
+      [-2.602,0.1,5.85],
+      [-2.602,0.1,11.856],
+      [-1.996,-2.08,7.911],
+      [4.495,-1.831,7.804],
+      [-1.996,-2.08,8.845],
+      [-2.077,-1.787,8.442],
+    ],
+    faces: [
+      [6,1,2],
+      [3,4,5],
+      [8,0,6],
+      [6,2,7],
+      [3,5,8],
+      [3,6,7],
+      [6,3,8],
+      [9,4,3],
+      [3,10,9],
+      [4,9,11],
+      [11,5,4],
+      [5,11,8],
+      [12,8,11],
+      [13,2,1],
+      [1,14,13],
+      [15,16,17],
+      [17,18,15],
+      [2,13,16],
+      [16,7,2],
+      [20,6,0],
+      [6,20,19],
+      [8,12,20],
+      [20,0,8],
+      [16,15,10],
+      [3,7,16],
+      [16,10,3],
+      [19,22,21],
+      [18,17,22],
+      [19,1,6],
+      [19,21,14],
+      [1,19,14],
+      [12,18,22],
+      [22,19,20],
+      [20,12,22],
+      [16,13,17],
+      [22,17,13],
+      [14,21,22],
+      [14,22,13],
+      [10,15,18],
+      [11,9,10],
+      [18,12,10],
+      [11,10,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.496,-1.843],[4.226,2.595]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.81,4.97,0.72],[6.03,8.41,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 8.79,
+    sill: true,
+    ledge: 5.21,
+    top: {"center":2.22,"width":3.37,"peak":14.17,"eave":8.64,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "reguliersgracht-74-amsterdam",
+  name: "Reguliersgracht 74",
+  description: "De gevel aan de waterzijde is circa 4,45 m breed met halsgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01986/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

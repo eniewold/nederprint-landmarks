@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Prinsengracht 96",
+  "file": "nieuwe-prinsengracht-96-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122466.84,
+    486317.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.933,
+  "groundSamplePoints": [
+    [
+      -2.392,
+      8.138
+    ],
+    [
+      -3.594,
+      7.781
+    ],
+    [
+      -1.19,
+      8.496
+    ],
+    [
+      -2.692,
+      9.145
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181198"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,02 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.943,
+    "highestPointM": 17.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02522/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181198"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-prinsengracht-96-amsterdam-1-1000.stl"
+  ]
+}

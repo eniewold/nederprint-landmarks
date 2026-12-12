@@ -1,0 +1,105 @@
+// Lauriergracht 118 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174527",
+  origin: [120380.39,487144.18],
+  groundHeight: 43.346,
+  groundSamplePoints: [[2.542,-6.152],[3.483,-5.763],[1.602,-6.542],[2.944,-7.122]],
+  groundNapM: 0.356,
+  parts: [
+  {
+    vertices: [
+      [-3.904,4.11,-0.55],
+      [-0.143,5.67,-0.55],
+      [3.908,-4.138,-0.55],
+      [0.146,-5.695,-0.55],
+      [1.462,1.784,-0.55],
+      [2.569,-4.693,-0.55],
+      [-0.546,-4.02,-0.55],
+      [-0.143,5.67,15.511],
+      [-3.904,4.11,15.375],
+      [1.462,1.784,13.965],
+      [1.462,1.784,15.557],
+      [0.459,1.633,15.522],
+      [0.1,1.579,15.509],
+      [0.1,1.579,16.078],
+      [1.47,-1.899,15.548],
+      [1.47,-1.899,16.106],
+      [-0.546,-4.02,12.135],
+      [0.146,-5.695,12.194],
+      [-0.546,-4.02,15.472],
+      [1.181,-2.204,15.537],
+      [2.569,-4.693,16.129],
+      [3.908,-4.138,13.845],
+    ],
+    faces: [
+      [0,1,4],
+      [4,2,5],
+      [5,3,6],
+      [6,0,4],
+      [4,5,6],
+      [0,8,1],
+      [7,1,8],
+      [9,10,11],
+      [13,11,12],
+      [13,12,14],
+      [14,15,13],
+      [1,7,9],
+      [9,4,1],
+      [10,9,7],
+      [16,6,3],
+      [3,17,16],
+      [16,19,18],
+      [15,14,19],
+      [17,3,5],
+      [5,20,17],
+      [21,5,2],
+      [5,21,20],
+      [16,0,6],
+      [16,18,8],
+      [0,16,8],
+      [4,9,21],
+      [21,2,4],
+      [10,7,11],
+      [19,14,12],
+      [8,18,12],
+      [11,7,12],
+      [19,12,18],
+      [8,12,7],
+      [20,15,19],
+      [20,16,17],
+      [16,20,19],
+      [11,13,15],
+      [21,9,15],
+      [15,20,21],
+      [11,15,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.145,-5.684],[3.907,-4.126]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.19,0.72],[4.38,6.53,0.65],[7.54,9.69,0.65],[10.7,12.85,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.49,
+    sill: false,
+    ledge: 3.71,
+    top: {"center":2.04,"width":2.99,"peak":18.17,"eave":13.34,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lauriergracht-118-amsterdam",
+  name: "Lauriergracht 118",
+  description: "De gevel aan de waterzijde is circa 4,07 m breed met halsgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01347/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

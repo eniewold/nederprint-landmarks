@@ -1,0 +1,105 @@
+// Nieuwe Herengracht 219–221 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181527",
+  origin: [122495.29,486971.0],
+  groundHeight: 43.977,
+  groundSamplePoints: [[6.22,-6.134],[5.39,-6.992],[6.974,-6.865],[7.804,-6.007]],
+  groundNapM: 0.987,
+  parts: [
+  {
+    vertices: [
+      [6.91,-3.495,-0.55],
+      [3.591,-6.924,-0.55],
+      [-4.904,1.043,-0.55],
+      [-3.479,2.56,-0.55],
+      [-6.959,5.824,-0.55],
+      [-5.115,7.789,-0.55],
+      [-4.13,1.867,-0.55],
+      [-1.536,4.431,-0.55],
+      [5.405,-5.049,-0.55],
+      [-6.959,5.824,4.287],
+      [-3.479,2.56,4.312],
+      [-5.115,7.789,4.303],
+      [-4.904,1.043,11.217],
+      [3.591,-6.924,11.212],
+      [-4.13,1.867,13.102],
+      [-1.536,4.431,11.785],
+      [-1.536,4.431,4.329],
+      [-3.14,2.845,4.315],
+      [-3.14,2.845,15.42],
+      [-3.479,2.56,14.686],
+      [5.405,-5.049,15.56],
+      [6.91,-3.495,12.069],
+    ],
+    faces: [
+      [1,2,6],
+      [3,4,5],
+      [8,7,0],
+      [8,1,6],
+      [7,3,5],
+      [3,8,6],
+      [7,8,3],
+      [9,4,3],
+      [3,10,9],
+      [9,5,4],
+      [5,9,11],
+      [13,2,1],
+      [2,13,12],
+      [12,6,2],
+      [6,12,14],
+      [17,18,15],
+      [15,16,17],
+      [5,11,7],
+      [16,7,11],
+      [10,19,17],
+      [18,17,19],
+      [10,3,6],
+      [10,14,19],
+      [14,10,6],
+      [0,21,8],
+      [20,8,21],
+      [16,15,21],
+      [0,7,16],
+      [16,21,0],
+      [8,20,13],
+      [13,1,8],
+      [11,9,17],
+      [17,16,11],
+      [10,17,9],
+      [18,20,15],
+      [21,15,20],
+      [13,20,18],
+      [13,19,14],
+      [14,12,13],
+      [19,13,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.59,-6.91],[6.909,-3.481]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.81,4.91,0.72],[5.83,8.61,0.58],[9.12,11.91,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 12.83,
+    sill: true,
+    ledge: 5.15,
+    top: {"center":2.39,"width":3.69,"peak":15.24,"eave":12.68,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-herengracht-219221-amsterdam",
+  name: "Nieuwe Herengracht 219–221",
+  description: "De gevel aan de waterzijde is circa 4,77 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01462/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

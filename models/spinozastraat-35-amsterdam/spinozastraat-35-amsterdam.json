@@ -1,0 +1,55 @@
+{
+  "name": "Spinozastraat 35",
+  "file": "spinozastraat-35-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122533.13,
+    486022.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.786,
+  "groundSamplePoints": [
+    [
+      2.307,
+      -6.964
+    ],
+    [
+      3.754,
+      -6.488
+    ],
+    [
+      0.86,
+      -7.44
+    ],
+    [
+      2.635,
+      -7.962
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181002"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,09 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.796,
+    "highestPointM": 16.72
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_03473/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181002"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spinozastraat-35-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Willy Mullenskade 1–11",
+  "file": "willy-mullenskade-111-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128661.09,
+    485060.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.027,
+  "groundSamplePoints": [
+    [
+      16.442,
+      -21.977
+    ],
+    [
+      13.656,
+      -25.15
+    ],
+    [
+      19.229,
+      -18.804
+    ],
+    [
+      17.231,
+      -22.67
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012127406"
+  ],
+  "description": "De gevel aan de waterzijde is circa 31,32 m breed met een uitstekende daklijst. Het model heeft 11 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.037,
+    "highestPointM": 21.65
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_11-53-27_01540/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012127406"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willy-mullenskade-111-amsterdam-1-1000.stl"
+  ]
+}

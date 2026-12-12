@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Prinsengracht 51",
+  "file": "nieuwe-prinsengracht-51-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122185.91,
+    486298.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.593,
+  "groundSamplePoints": [
+    [
+      3.426,
+      -9.986
+    ],
+    [
+      4.903,
+      -9.556
+    ],
+    [
+      1.948,
+      -10.416
+    ],
+    [
+      3.719,
+      -10.994
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181836"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,16 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.603,
+    "highestPointM": 15.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00463/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181836"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-prinsengracht-51-amsterdam-1-1000.stl"
+  ]
+}

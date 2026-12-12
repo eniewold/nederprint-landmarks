@@ -1,0 +1,53 @@
+{
+  "name": "Marnixstraat 252 · pand 093388",
+  "file": "marnixstraat-252-00093388-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120288.95,
+    486918.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.369,
+  "groundSamplePoints": [
+    [
+      2.42,
+      0.95
+    ],
+    [
+      2.833,
+      -0.109
+    ],
+    [
+      2.006,
+      2.01
+    ],
+    [
+      3.398,
+      1.332
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100093388"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,55 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.379,
+    "highestPointM": 3.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00262/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00262/equirectangular/panorama_4000.jpg"
+  ],
+  "attribution": "Gemeente Amsterdam, panoramabeeld 2025-07-03. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  "printFiles": [
+    "marnixstraat-252-00093388-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Marnixstraat 111–113 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173378",
+  origin: [120541.96,488266.6],
+  groundHeight: 42.993,
+  groundSamplePoints: [[7.312,-2.889],[6.749,-4.318],[7.876,-1.46],[8.289,-3.275]],
+  groundNapM: 0.003,
+  parts: [
+  {
+    vertices: [
+      [4.929,-5.251,-0.55],
+      [-7.191,-0.439,-0.55],
+      [-4.97,5.226,-0.55],
+      [7.184,0.465,-0.55],
+      [6.017,0.922,-0.55],
+      [3.757,-4.785,-0.55],
+      [2.32,-4.215,-0.55],
+      [3.85,1.77,-0.55],
+      [3.85,1.77,17.411],
+      [3.85,1.77,16.784],
+      [-4.97,5.226,16.294],
+      [6.017,0.922,16.505],
+      [4.278,-0.477,17.57],
+      [4.278,-0.477,16.651],
+      [4.929,-5.251,14.704],
+      [7.184,0.465,14.673],
+      [-7.191,-0.439,16.34],
+      [3.757,-4.785,16.547],
+      [2.32,-4.215,16.733],
+      [2.32,-4.215,17.548],
+    ],
+    faces: [
+      [4,3,0],
+      [7,6,1],
+      [1,2,7],
+      [5,4,0],
+      [4,6,7],
+      [6,4,5],
+      [2,10,7],
+      [9,7,10],
+      [8,9,10],
+      [7,9,11],
+      [11,4,7],
+      [9,8,13],
+      [12,13,8],
+      [3,15,0],
+      [14,0,15],
+      [10,2,1],
+      [1,16,10],
+      [14,5,0],
+      [5,14,17],
+      [17,6,5],
+      [6,17,18],
+      [16,1,6],
+      [18,19,16],
+      [16,6,18],
+      [4,11,15],
+      [15,3,4],
+      [13,12,18],
+      [19,18,12],
+      [10,16,8],
+      [12,8,19],
+      [16,19,8],
+      [14,15,17],
+      [11,17,15],
+      [13,18,17],
+      [11,9,13],
+      [13,17,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.929,-5.252],[7.184,0.464]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.34,0.72],[4.42,6.33,0.58],[7.23,9.15,0.58],[10.05,11.96,0.58],[12.86,14.77,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 15.41,
+    sill: true,
+    ledge: 3.86,
+  },
+  {
+    line: [[-4.97,5.226],[-7.191,-0.44]],
+    margin: 0.49,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.57,0.58],[4.65,6.73,0.58],[7.63,9.72,0.58],[10.62,12.7,0.58],[13.6,15.69,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-111113-amsterdam",
+  name: "Marnixstraat 111–113",
+  description: "De gevel aan de waterzijde is circa 6,14 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_02619/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

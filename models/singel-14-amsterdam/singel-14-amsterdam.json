@@ -1,0 +1,57 @@
+{
+  "name": "Singel 14",
+  "file": "singel-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121404.559,
+    488019.039
+  ],
+  "xAxis": [
+    0.563038816,
+    0.826430452
+  ],
+  "groundHeight": 45.085,
+  "groundSamplePoints": [
+    [
+      2.5509,
+      -1.3501
+    ],
+    [
+      3.827,
+      -1.3494
+    ],
+    [
+      1.2756,
+      -1.3501
+    ],
+    [
+      2.5512,
+      -2.4002
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179488"
+  ],
+  "description": "Hoekhuis met hoge klokgevel, vier vensterrijen en aan de Brouwersgracht een zijingang en verspringende vensters.",
+  "realWorld": {
+    "groundNapM": 2.095,
+    "facadeWidthM": 5.1027,
+    "highestPointM": 19.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01045/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01239/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179488",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-14-amsterdam-1-1000.stl"
+  ]
+}

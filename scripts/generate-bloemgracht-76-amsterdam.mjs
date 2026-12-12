@@ -1,0 +1,107 @@
+// Bloemgracht 76 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169899",
+  origin: [120538.42,487577.59],
+  groundHeight: 44.106,
+  groundSamplePoints: [[2.897,-7.954],[3.986,-7.547],[1.807,-8.36],[3.264,-8.938]],
+  groundNapM: 1.116,
+  parts: [
+  {
+    vertices: [
+      [0.25,-7.511,-0.55],
+      [-2.724,0.599,-0.55],
+      [-4.616,5.851,-0.55],
+      [-0.168,7.445,-0.55],
+      [4.608,-5.886,-0.55],
+      [-2.597,6.574,-0.55],
+      [1.944,-6.879,-0.55],
+      [-0.829,-4.57,-0.55],
+      [1.944,-6.879,13.891],
+      [1.944,-6.879,12.709],
+      [4.608,-5.886,9.39],
+      [0.25,-7.511,12.614],
+      [-4.616,5.851,10.258],
+      [-2.724,0.599,10.353],
+      [-2.597,6.574,13.808],
+      [-0.829,-4.57,12.57],
+      [-0.829,-4.57,10.496],
+      [1.167,-4.67,13.924],
+      [1.167,-4.67,13.561],
+      [1.167,-4.67,12.677],
+      [1.288,-4.676,13.746],
+      [0.571,-4.64,12.645],
+      [-0.168,7.445,9.721],
+    ],
+    faces: [
+      [1,3,4],
+      [6,0,7],
+      [5,1,2],
+      [3,1,5],
+      [4,6,7],
+      [1,4,7],
+      [10,6,4],
+      [9,10,8],
+      [6,10,9],
+      [11,0,6],
+      [6,9,11],
+      [12,2,1],
+      [1,13,12],
+      [2,12,5],
+      [14,5,12],
+      [16,7,0],
+      [16,11,15],
+      [11,16,0],
+      [18,19,9],
+      [18,8,17],
+      [8,18,9],
+      [17,20,18],
+      [15,21,16],
+      [19,18,21],
+      [13,1,7],
+      [7,16,13],
+      [3,22,10],
+      [10,4,3],
+      [5,14,22],
+      [22,3,5],
+      [11,9,21],
+      [21,15,11],
+      [19,21,9],
+      [13,14,12],
+      [21,13,16],
+      [13,20,14],
+      [18,13,21],
+      [20,13,18],
+      [8,10,20],
+      [20,17,8],
+      [22,14,20],
+      [22,20,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.246,-7.502],[4.604,-5.876]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.42,0.72],[4.61,6.93,0.65],[7.94,10.27,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 10.91,
+    sill: false,
+    ledge: 3.94,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bloemgracht-76-amsterdam",
+  name: "Bloemgracht 76",
+  description: "De gevel aan de waterzijde is circa 4,65 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00849/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

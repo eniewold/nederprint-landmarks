@@ -1,0 +1,55 @@
+{
+  "name": "Annie Boshof 15",
+  "file": "annie-boshof-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129399.52,
+    484606.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.858,
+  "groundSamplePoints": [
+    [
+      -5.922,
+      5.202
+    ],
+    [
+      -5.036,
+      6.209
+    ],
+    [
+      -6.807,
+      4.195
+    ],
+    [
+      -6.71,
+      5.896
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252087"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,36 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.868,
+    "highestPointM": 9.73
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_12-28-12_02791/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252087"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "annie-boshof-15-amsterdam-1-1000.stl"
+  ]
+}

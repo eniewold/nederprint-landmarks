@@ -1,0 +1,55 @@
+{
+  "name": "Oude Waal 4–5",
+  "file": "oude-waal-45-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122031.7,
+    487383.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.757,
+  "groundSamplePoints": [
+    [
+      7.041,
+      4.065
+    ],
+    [
+      5.96,
+      6.34
+    ],
+    [
+      7.716,
+      4.87
+    ],
+    [
+      4.205,
+      7.809
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012183029"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,16 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.767,
+    "highestPointM": 15.55
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01988/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012183029"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-waal-45-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Marnixkade 62",
+  "file": "marnixkade-62-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120419.29,
+    488091.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.626,
+  "groundSamplePoints": [
+    [
+      -6.929,
+      3.035
+    ],
+    [
+      -7.504,
+      1.59
+    ],
+    [
+      -6.354,
+      4.48
+    ],
+    [
+      -7.905,
+      3.423
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173506"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,22 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.636,
+    "highestPointM": 16.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_02533/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173506"
+  ],
+  "attribution": "© 3DBAG door tudelft3d en 3DGI, https://docs.3dbag.nl/nl/copyright/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "marnixkade-62-amsterdam-1-1000.stl"
+  ]
+}

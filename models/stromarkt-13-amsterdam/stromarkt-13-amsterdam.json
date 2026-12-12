@@ -1,0 +1,55 @@
+{
+  "name": "Stromarkt 13",
+  "file": "stromarkt-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121450.42,
+    487971.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.043,
+  "groundSamplePoints": [
+    [
+      -8.743,
+      -2.6
+    ],
+    [
+      -8.666,
+      -1.315
+    ],
+    [
+      -8.82,
+      -3.885
+    ],
+    [
+      -9.791,
+      -2.537
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171139"
+  ],
+  "description": "Smalle lijstgevel met drie vensterassen, hoge pui en een bekroning met twee zolderramen.",
+  "realWorld": {
+    "groundNapM": 1.053,
+    "highestPointM": 13.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01068/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171139"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "stromarkt-13-amsterdam-1-1000.stl"
+  ]
+}

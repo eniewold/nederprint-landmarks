@@ -1,0 +1,53 @@
+{
+  "name": "Libau-eiland 2–18",
+  "file": "libau-eiland-218-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120635.1,
+    489448.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.459,
+  "groundSamplePoints": [
+    [
+      4.351,
+      -4.912
+    ],
+    [
+      11.099,
+      0.733
+    ],
+    [
+      5.025,
+      -5.717
+    ],
+    [
+      11.772,
+      -0.072
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100091377"
+  ],
+  "description": "De gevel aan de waterzijde is circa 35,19 m breed met een uitstekende daklijst. Het model heeft 12 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.469,
+    "highestPointM": 13.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/08/TMX7316010203-002498/pano_0000_000222/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=120615,489430,120656,489466&WIDTH=82&HEIGHT=72&FORMAT=GeoTIFF"
+  ],
+  "attribution": "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  "printFiles": [
+    "libau-eiland-218-amsterdam-1-1000.stl"
+  ]
+}

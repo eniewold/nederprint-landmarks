@@ -1,0 +1,55 @@
+{
+  "name": "Leliegracht 7",
+  "file": "leliegracht-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120941.35,
+    487548.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.883,
+  "groundSamplePoints": [
+    [
+      5.461,
+      9.464
+    ],
+    [
+      4.282,
+      10.154
+    ],
+    [
+      6.641,
+      8.774
+    ],
+    [
+      5.991,
+      10.37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167643"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,47 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.893,
+    "highestPointM": 17.9
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01523/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167643"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leliegracht-7-amsterdam-1-1000.stl"
+  ]
+}

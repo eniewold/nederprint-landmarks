@@ -1,0 +1,53 @@
+{
+  "name": "Muiderlaan 403",
+  "file": "muiderlaan-403-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129528.95,
+    484772.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.501,
+  "groundSamplePoints": [
+    [
+      -7.61,
+      -4.181
+    ],
+    [
+      -6.599,
+      -6.175
+    ],
+    [
+      -8.621,
+      -2.187
+    ],
+    [
+      -8.547,
+      -4.655
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252840"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,94 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 6 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.511,
+    "highestPointM": 19.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_07-52-16_00136/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=129517,484762,129541,484784&WIDTH=48&HEIGHT=44&FORMAT=GeoTIFF"
+  ],
+  "attribution": "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  "printFiles": [
+    "muiderlaan-403-amsterdam-1-1000.stl"
+  ]
+}

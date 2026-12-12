@@ -1,0 +1,55 @@
+{
+  "name": "Amstel 132",
+  "file": "amstel-132-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121686.86,
+    486664.54
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.626,
+  "groundSamplePoints": [
+    [
+      0.887,
+      10.077
+    ],
+    [
+      -0.343,
+      10.202
+    ],
+    [
+      2.117,
+      9.951
+    ],
+    [
+      0.994,
+      11.121
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177698"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,94 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.636,
+    "highestPointM": 17.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01152/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177698"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstel-132-amsterdam-1-1000.stl"
+  ]
+}

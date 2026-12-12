@@ -1,0 +1,55 @@
+{
+  "name": "Jan de Greefstraat 49",
+  "file": "jan-de-greefstraat-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114913.08,
+    488271.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.109,
+  "groundSamplePoints": [
+    [
+      0.029,
+      -6.244
+    ],
+    [
+      -1.754,
+      -6.282
+    ],
+    [
+      1.811,
+      -6.205
+    ],
+    [
+      0.051,
+      -7.293
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012143550"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,13 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.881,
+    "highestPointM": 17.45
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-17_04-06-15_01080/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012143550"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jan-de-greefstraat-49-amsterdam-1-1000.stl"
+  ]
+}

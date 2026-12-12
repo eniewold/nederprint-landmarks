@@ -1,0 +1,47 @@
+{
+  "name": "Planciusstraat 1",
+  "file": "planciusstraat-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120866.04,
+    488999.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.499,
+  "groundSamplePoints": [
+    [
+      0.331,
+      21.789
+    ],
+    [
+      -0.145,
+      20.209
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177386"
+  ],
+  "description": "De gevel aan de waterzijde is circa 41,3 m breed met een uitstekende daklijst. Het model heeft 19 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.509,
+    "highestPointM": 16.45
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/21/TMX7316010203-001973/pano_0000_000157/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177386"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "planciusstraat-1-amsterdam-1-1000.stl"
+  ]
+}

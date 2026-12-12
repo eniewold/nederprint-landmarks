@@ -1,0 +1,55 @@
+{
+  "name": "Conradstraat 3–31",
+  "file": "conradstraat-331-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123612.71,
+    486895.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.893,
+  "groundSamplePoints": [
+    [
+      -12.466,
+      12.308
+    ],
+    [
+      -14.453,
+      10.335
+    ],
+    [
+      -10.479,
+      14.28
+    ],
+    [
+      -13.206,
+      13.053
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180752"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,2 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.903,
+    "highestPointM": 11.21
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/03/19/TMX7316010203-002049/pano_0000_000684/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180752"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "conradstraat-331-amsterdam-1-1000.stl"
+  ]
+}

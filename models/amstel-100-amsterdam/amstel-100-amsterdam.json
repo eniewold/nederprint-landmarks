@@ -1,0 +1,55 @@
+{
+  "name": "Amstel 100",
+  "file": "amstel-100-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121597.17,
+    486667.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.519,
+  "groundSamplePoints": [
+    [
+      -1.35,
+      13.443
+    ],
+    [
+      -0.097,
+      13.557
+    ],
+    [
+      -2.603,
+      13.329
+    ],
+    [
+      -1.446,
+      14.489
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178953"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,03 m breed met halsgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.529,
+    "highestPointM": 16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01171/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178953"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstel-100-amsterdam-1-1000.stl"
+  ]
+}

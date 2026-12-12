@@ -1,0 +1,107 @@
+// Prinsengracht 6 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177428",
+  origin: [121001.93,488175.86],
+  groundHeight: 44.355,
+  groundSamplePoints: [[4.72,-2.639],[4.195,-3.559],[5.245,-1.718],[5.632,-3.159]],
+  groundNapM: 1.365,
+  parts: [
+  {
+    vertices: [
+      [4.597,-0.118,-0.55],
+      [2.497,-3.8,-0.55],
+      [-4.941,0.43,-0.55],
+      [-2.049,3.66,-0.55],
+      [-1.134,3.139,-0.55],
+      [2.408,-3.748,-0.55],
+      [-3.152,-0.588,-0.55],
+      [-3.152,-0.588,12.581],
+      [2.408,-3.748,12.886],
+      [-1.747,-0.443,16.053],
+      [-1.747,-0.443,15.146],
+      [2.408,-3.748,16.111],
+      [-2.049,3.66,13.407],
+      [-4.941,0.43,13.386],
+      [2.497,-3.8,16.112],
+      [4.597,-0.118,16.137],
+      [-3.152,-0.588,13.371],
+      [-2.765,0.127,15.066],
+      [-2.765,0.127,13.377],
+      [-3.029,-0.361,13.373],
+      [-2.765,0.127,16.039],
+      [-1.134,3.139,16.057],
+      [-1.134,3.139,13.399],
+    ],
+    faces: [
+      [5,0,1],
+      [6,2,3],
+      [0,5,4],
+      [4,6,3],
+      [6,4,5],
+      [7,6,5],
+      [5,8,7],
+      [11,10,8],
+      [10,11,9],
+      [13,3,2],
+      [3,13,12],
+      [0,15,14],
+      [14,1,0],
+      [7,2,6],
+      [7,16,13],
+      [2,7,13],
+      [8,5,1],
+      [8,14,11],
+      [14,8,1],
+      [17,18,19],
+      [7,19,16],
+      [20,17,10],
+      [10,9,20],
+      [17,22,18],
+      [17,20,21],
+      [22,17,21],
+      [22,21,15],
+      [0,4,22],
+      [22,15,0],
+      [3,12,22],
+      [22,4,3],
+      [10,17,19],
+      [19,7,8],
+      [8,10,19],
+      [11,14,15],
+      [21,20,9],
+      [11,15,9],
+      [21,9,15],
+      [19,18,13],
+      [13,16,19],
+      [22,12,18],
+      [13,18,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.497,-3.81],[4.597,-0.129]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.05,0.72],[4.24,6.28,0.65],[7.29,9.33,0.65],[10.34,12.38,0.65],[13.39,15.43,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 16.07,
+    sill: false,
+    ledge: 3.57,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-6-amsterdam",
+  name: "Prinsengracht 6",
+  description: "De gevel aan de waterzijde is circa 4,24 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01832/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

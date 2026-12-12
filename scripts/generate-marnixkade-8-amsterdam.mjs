@@ -1,0 +1,107 @@
+// Marnixkade 8 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173742",
+  origin: [120581.54,488501.5],
+  groundHeight: 43.373,
+  groundSamplePoints: [[-7.446,2.937],[-6.916,4.285],[-7.976,1.589],[-8.423,3.321]],
+  groundNapM: 0.383,
+  parts: [
+  {
+    vertices: [
+      [5.146,-5.122,-0.55],
+      [-7.25,-0.253,-0.55],
+      [-5.13,5.14,-0.55],
+      [7.252,0.237,-0.55],
+      [5.313,1.006,-0.55],
+      [3.584,-4.509,-0.55],
+      [1.332,-3.623,-0.55],
+      [-3.988,-1.535,-0.55],
+      [-1.854,3.843,-0.55],
+      [3.456,1.741,-0.55],
+      [-3.988,-1.535,17.51],
+      [1.332,-3.623,17.569],
+      [-5.13,5.14,13.523],
+      [-7.25,-0.253,13.571],
+      [5.146,-5.122,11.524],
+      [7.252,0.237,11.489],
+      [5.313,1.006,15.298],
+      [5.313,1.006,15.424],
+      [3.584,-4.509,14.692],
+      [-1.854,3.843,17.485],
+      [3.584,-4.509,14.85],
+      [4.548,-1.433,15.1],
+      [3.456,1.741,17.544],
+    ],
+    faces: [
+      [2,7,1],
+      [7,2,8],
+      [5,4,3],
+      [3,0,5],
+      [7,8,6],
+      [6,4,5],
+      [4,6,9],
+      [9,6,8],
+      [10,7,6],
+      [6,11,10],
+      [12,2,1],
+      [1,13,12],
+      [13,1,7],
+      [7,10,13],
+      [3,15,0],
+      [14,0,15],
+      [16,17,15],
+      [3,4,15],
+      [16,15,4],
+      [14,5,0],
+      [5,14,18],
+      [2,12,8],
+      [19,8,12],
+      [18,6,5],
+      [18,20,11],
+      [6,18,11],
+      [18,21,20],
+      [17,16,21],
+      [9,22,16],
+      [16,4,9],
+      [8,19,9],
+      [22,9,19],
+      [19,12,13],
+      [13,10,19],
+      [14,15,21],
+      [21,18,14],
+      [17,21,15],
+      [19,10,11],
+      [11,22,19],
+      [21,16,22],
+      [11,20,21],
+      [21,22,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.13,5.14],[-7.249,-0.253]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.87,0.72],[4.95,7.18,0.58],[8.08,10.32,0.58],[11.22,13.45,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.09,
+    sill: true,
+    ledge: 4.39,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixkade-8-amsterdam",
+  name: "Marnixkade 8",
+  description: "De gevel aan de waterzijde is circa 5,79 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_02222/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

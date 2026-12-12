@@ -1,0 +1,55 @@
+{
+  "name": "Weteringschans 57",
+  "file": "weteringschans-57-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120845.32,
+    486101.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.279,
+  "groundSamplePoints": [
+    [
+      -4.824,
+      -5.579
+    ],
+    [
+      -3.661,
+      -6.482
+    ],
+    [
+      -5.988,
+      -4.676
+    ],
+    [
+      -5.468,
+      -6.409
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169474"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,89 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.289,
+    "highestPointM": 16.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_00274/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169474"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weteringschans-57-amsterdam-1-1000.stl"
+  ]
+}

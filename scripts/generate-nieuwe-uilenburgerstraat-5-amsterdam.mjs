@@ -1,0 +1,107 @@
+// Nieuwe Uilenburgerstraat 5 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012164958",
+  origin: [122307.38,487137.66],
+  groundHeight: 43.731,
+  groundSamplePoints: [[1.05,-8.398],[7.246,-4.13]],
+  groundNapM: 0.741,
+  parts: [
+  {
+    vertices: [
+      [-10.28,11.105,-0.55],
+      [-6.31,13.864,-0.55],
+      [10.265,-11.142,-0.55],
+      [6.326,-13.922,-0.55],
+      [7.701,-7.273,-0.55],
+      [8.344,-12.498,-0.55],
+      [7.071,-13.396,-0.55],
+      [7.071,-13.396,13.89],
+      [8.344,-12.498,15.415],
+      [5.916,-8.479,13.894],
+      [5.916,-8.479,15.242],
+      [7.115,-7.669,13.907],
+      [7.701,-7.273,13.254],
+      [7.701,-7.273,13.913],
+      [-6.31,13.864,13.858],
+      [-10.28,11.105,13.817],
+      [6.326,-13.922,13.882],
+      [10.265,-11.142,13.247],
+      [5.779,-8.572,15.394],
+      [5.779,-8.572,13.893],
+      [4.498,-9.437,13.88],
+      [5.817,-8.63,15.395],
+      [5.817,-8.63,13.893],
+    ],
+    faces: [
+      [4,2,5],
+      [4,3,0],
+      [0,1,4],
+      [4,5,6],
+      [3,4,6],
+      [7,6,5],
+      [5,8,7],
+      [10,11,9],
+      [12,13,11],
+      [1,14,12],
+      [12,4,1],
+      [13,12,14],
+      [15,0,3],
+      [3,16,15],
+      [0,15,1],
+      [14,1,15],
+      [17,5,2],
+      [5,17,8],
+      [16,3,6],
+      [6,7,16],
+      [19,20,18],
+      [19,18,22],
+      [21,22,18],
+      [10,9,22],
+      [22,21,10],
+      [4,12,17],
+      [17,2,4],
+      [7,8,20],
+      [18,20,21],
+      [21,20,8],
+      [16,7,20],
+      [14,15,9],
+      [11,13,14],
+      [19,22,9],
+      [16,20,15],
+      [9,11,14],
+      [20,19,15],
+      [19,9,15],
+      [21,8,11],
+      [11,10,21],
+      [17,12,11],
+      [17,11,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.326,-13.908],[10.265,-11.128]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.79,0.72],[4.87,7.05,0.58],[7.95,10.13,0.58],[11.03,13.2,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 13.84,
+    sill: true,
+    ledge: 4.31,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-uilenburgerstraat-5-amsterdam",
+  name: "Nieuwe Uilenburgerstraat 5",
+  description: "De gevel aan de waterzijde is circa 4,82 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/25/TMX7316010203-001981/pano_0000_000571/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

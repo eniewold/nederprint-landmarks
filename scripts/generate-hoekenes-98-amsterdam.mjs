@@ -1,0 +1,105 @@
+// Hoekenes 98 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012145510",
+  origin: [115205.12,485029.26],
+  groundHeight: 42.429,
+  groundSamplePoints: [[-5.676,-3.438],[-5.083,-5.283],[-6.268,-1.594],[-5.558,-1.851]],
+  groundNapM: -0.561,
+  parts: [
+  {
+    vertices: [
+      [-6.372,0.396,-0.55],
+      [-6.459,0.649,-0.55],
+      [-6.614,0.599,-0.55],
+      [-7.53,3.446,-0.55],
+      [1.989,6.507,-0.55],
+      [2.903,3.666,-0.55],
+      [4.808,4.276,-0.55],
+      [7.26,-3.352,-0.55],
+      [-3.206,-6.726,-0.55],
+      [-5.576,0.651,-0.55],
+      [4.723,4.249,-0.55],
+      [2.903,3.666,6.0],
+      [1.989,6.507,6.015],
+      [4.723,4.249,6.02],
+      [-7.53,3.446,5.91],
+      [-5.576,0.651,5.904],
+      [-3.206,-6.726,5.866],
+      [-6.372,0.396,5.895],
+      [7.26,-3.352,5.981],
+      [4.808,4.276,6.021],
+      [-6.614,0.599,5.895],
+      [-6.459,0.649,5.897],
+    ],
+    faces: [
+      [9,0,1],
+      [1,2,3],
+      [9,4,5],
+      [7,10,6],
+      [5,7,8],
+      [9,1,3],
+      [7,5,10],
+      [4,9,3],
+      [5,8,9],
+      [4,12,11],
+      [11,5,4],
+      [5,11,10],
+      [13,10,11],
+      [3,14,4],
+      [12,4,14],
+      [16,9,8],
+      [9,16,15],
+      [17,0,9],
+      [9,15,17],
+      [6,19,18],
+      [18,7,6],
+      [10,13,6],
+      [19,6,13],
+      [16,8,7],
+      [7,18,16],
+      [20,3,2],
+      [3,20,14],
+      [20,2,1],
+      [1,21,20],
+      [17,1,0],
+      [1,17,21],
+      [14,20,21],
+      [11,12,15],
+      [19,13,18],
+      [16,18,11],
+      [21,17,15],
+      [12,14,15],
+      [13,11,18],
+      [21,15,14],
+      [15,16,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.561,3.728],[-3.217,-6.676]],
+    margin: 0.24,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.53,2.65,0.72],[3.84,5.2,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 5.84,
+    sill: false,
+    ledge: 3.17,
+    step: 0.83,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "hoekenes-98-amsterdam",
+  name: "Hoekenes 98",
+  description: "De gevel aan de waterzijde is circa 10,93 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/15/TMX7316010203-001958/pano_0000_000272/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

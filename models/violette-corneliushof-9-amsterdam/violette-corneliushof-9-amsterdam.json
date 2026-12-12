@@ -1,0 +1,47 @@
+{
+  "name": "Violette Corneliushof 9",
+  "file": "violette-corneliushof-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128726.57,
+    485424.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.633,
+  "groundSamplePoints": [
+    [
+      -5.743,
+      0.579
+    ],
+    [
+      1.394,
+      -5.528
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012248122"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,69 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.643,
+    "highestPointM": 9.01
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000604/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012248122"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "violette-corneliushof-9-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Oostenburgervoorstraat 13 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012245786",
+  origin: [123295.17,486923.31],
+  groundHeight: 44.178,
+  groundSamplePoints: [[-5.908,4.527],[-6.952,2.922],[-4.864,6.131],[-6.788,5.099]],
+  groundNapM: 1.188,
+  parts: [
+  {
+    vertices: [
+      [6.651,-2.569,-0.55],
+      [4.11,-6.528,-0.55],
+      [-6.864,0.591,-0.55],
+      [-2.688,7.011,-0.55],
+      [3.14,1.581,-0.55],
+      [4.057,0.677,-0.55],
+      [3.919,0.538,-0.55],
+      [6.802,-2.423,-0.55],
+      [5.678,-4.087,-0.55],
+      [-5.294,3.004,-0.55],
+      [4.057,0.677,10.073],
+      [3.14,1.581,10.072],
+      [3.919,0.538,10.066],
+      [-2.688,7.011,10.055],
+      [-6.864,0.591,7.136],
+      [4.11,-6.528,7.12],
+      [6.802,-2.423,10.068],
+      [6.651,-2.569,10.061],
+      [5.678,-4.087,9.998],
+      [5.678,-4.087,7.187],
+      [-5.294,3.004,7.203],
+      [-5.294,3.004,9.887],
+    ],
+    faces: [
+      [6,1,2],
+      [9,3,4],
+      [4,5,6],
+      [6,7,0],
+      [1,6,8],
+      [2,9,4],
+      [8,6,0],
+      [2,4,6],
+      [4,11,5],
+      [10,5,11],
+      [5,10,12],
+      [12,6,5],
+      [3,13,4],
+      [11,4,13],
+      [15,2,1],
+      [2,15,14],
+      [6,12,7],
+      [16,7,12],
+      [17,0,7],
+      [7,16,17],
+      [0,17,19],
+      [19,8,0],
+      [18,19,17],
+      [20,3,9],
+      [20,21,13],
+      [3,20,13],
+      [14,9,2],
+      [9,14,20],
+      [8,19,15],
+      [15,1,8],
+      [21,20,19],
+      [19,18,21],
+      [14,15,19],
+      [19,20,14],
+      [11,13,21],
+      [12,10,11],
+      [17,16,12],
+      [21,18,12],
+      [12,11,21],
+      [17,12,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.689,7.0],[-6.864,0.581]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.29,0.72],[4.48,6.49,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 7.13,
+    sill: false,
+    ledge: 3.81,
+    top: {"center":3.83,"width":6.58,"peak":10.05,"eave":6.98,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oostenburgervoorstraat-13-amsterdam",
+  name: "Oostenburgervoorstraat 13",
+  description: "De gevel aan de waterzijde is circa 7,66 m breed met tuitgevel. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001982/pano_0000_000811/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

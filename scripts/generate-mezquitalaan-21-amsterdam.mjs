@@ -1,0 +1,110 @@
+// Mezquitalaan 21 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012067409",
+  origin: [117196.25,487019.94],
+  groundHeight: 42.322,
+  groundSamplePoints: [[1.031,6.402],[-0.798,6.195],[2.859,6.61],[0.912,7.446]],
+  groundNapM: -0.668,
+  parts: [
+  {
+    vertices: [
+      [1.91,-5.877,-0.55],
+      [-4.788,-4.098,-0.55],
+      [-4.636,-3.52,-0.55],
+      [-4.731,-3.495,-0.55],
+      [-4.299,-1.857,-0.55],
+      [-4.202,-1.883,-0.55],
+      [-2.473,4.657,-0.55],
+      [4.841,5.488,-0.55],
+      [2.916,-1.719,-0.55],
+      [3.023,-1.707,-0.55],
+      [-4.202,-1.883,8.353],
+      [-4.299,-1.857,8.354],
+      [-2.473,4.657,8.358],
+      [-4.731,-3.495,8.352],
+      [-4.636,-3.52,8.352],
+      [-4.788,-4.098,8.351],
+      [1.91,-5.877,8.311],
+      [2.916,-1.719,8.315],
+      [4.841,5.488,8.321],
+      [3.023,-1.707,8.315],
+    ],
+    faces: [
+      [0,1,2],
+      [5,3,4],
+      [8,6,7],
+      [8,9,0],
+      [3,5,2],
+      [6,8,5],
+      [2,5,0],
+      [5,8,0],
+      [4,11,10],
+      [10,5,4],
+      [10,6,5],
+      [6,10,12],
+      [13,3,2],
+      [2,14,13],
+      [13,4,3],
+      [4,13,11],
+      [16,1,0],
+      [1,16,15],
+      [15,2,1],
+      [2,15,14],
+      [7,18,17],
+      [17,8,7],
+      [6,12,18],
+      [18,7,6],
+      [9,19,16],
+      [16,0,9],
+      [8,17,19],
+      [19,9,8],
+      [15,16,14],
+      [11,13,10],
+      [18,12,17],
+      [19,17,16],
+      [14,10,13],
+      [10,17,12],
+      [14,16,10],
+      [17,10,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.84,5.476],[-2.474,4.646]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.55,0.72],[3.74,5.19,0.65],[6.2,7.65,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 8.29,
+    sill: false,
+    ledge: 3.07,
+  },
+  {
+    line: [[-2.474,4.646],[-4.789,-4.11]],
+    margin: 0.71,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,2.56,0.65],[3.75,5.2,0.65],[6.21,7.67,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "mezquitalaan-21-amsterdam",
+  name: "Mezquitalaan 21",
+  description: "De gevel aan de waterzijde is circa 7,36 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_25_07_10_15_00903/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

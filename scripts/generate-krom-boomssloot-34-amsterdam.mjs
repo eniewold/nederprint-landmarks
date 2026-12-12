@@ -1,0 +1,107 @@
+// Krom Boomssloot 34 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171312",
+  origin: [121947.71,487158.87],
+  groundHeight: 44.296,
+  groundSamplePoints: [[3.886,-4.068],[4.506,-2.879],[3.267,-5.257],[4.817,-4.553]],
+  groundNapM: 1.306,
+  parts: [
+  {
+    vertices: [
+      [0.008,-4.102,-0.55],
+      [-4.35,5.638,-0.55],
+      [-3.643,6.167,-0.55],
+      [3.927,-1.068,-0.55],
+      [1.769,-5.078,-0.55],
+      [0.982,-5.405,-0.55],
+      [-2.869,2.328,-0.55],
+      [-0.779,3.43,-0.55],
+      [-1.666,2.236,12.048],
+      [-1.666,2.236,9.789],
+      [-1.703,2.186,9.793],
+      [-1.703,2.186,11.885],
+      [3.927,-1.068,12.033],
+      [-0.779,3.43,9.708],
+      [-0.779,3.43,12.06],
+      [-3.643,6.167,9.857],
+      [-4.35,5.638,9.914],
+      [-2.869,2.328,8.926],
+      [-2.869,2.328,9.87],
+      [1.769,-5.078,11.992],
+      [0.008,-4.102,8.494],
+      [-2.506,2.284,9.846],
+      [0.982,-5.405,9.458],
+    ],
+    faces: [
+      [4,5,0],
+      [2,6,1],
+      [6,2,7],
+      [0,3,4],
+      [7,0,6],
+      [0,7,3],
+      [11,9,10],
+      [9,11,8],
+      [13,14,12],
+      [3,7,13],
+      [13,12,3],
+      [14,13,9],
+      [9,8,14],
+      [1,16,15],
+      [15,2,1],
+      [17,1,6],
+      [17,18,16],
+      [1,17,16],
+      [2,15,13],
+      [13,7,2],
+      [3,12,19],
+      [19,4,3],
+      [20,6,0],
+      [6,20,17],
+      [10,21,11],
+      [18,17,21],
+      [20,0,5],
+      [5,22,20],
+      [22,5,4],
+      [4,19,22],
+      [14,8,12],
+      [19,12,8],
+      [15,16,18],
+      [9,13,21],
+      [21,10,9],
+      [15,18,13],
+      [21,13,18],
+      [11,19,8],
+      [20,21,17],
+      [19,20,22],
+      [20,11,21],
+      [11,20,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.45,-5.821],[3.928,-1.067]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.81,4.05,0.72],[4.68,7.34,0.65],[8.35,11.02,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.94,
+    sill: false,
+    ledge: 4.29,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "krom-boomssloot-34-amsterdam",
+  name: "Krom Boomssloot 34",
+  description: "De gevel aan de waterzijde is circa 5,36 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00833/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

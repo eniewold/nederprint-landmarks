@@ -1,0 +1,48 @@
+{
+  "name": "Rosy Wertheimstraat 20–64",
+  "file": "rosy-wertheimstraat-2064-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120138.52,
+    483210.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.578,
+  "groundSamplePoints": [
+    [
+      -9.042,
+      -10.481
+    ],
+    [
+      -10.092,
+      -10.479
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012240478",
+    "NL.IMBAG.Pand.0363100012240476"
+  ],
+  "description": "De gevel aan de waterzijde is circa 15,34 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.412,
+    "highestPointM": 23.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_13-02-15_00626/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012240478"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rosy-wertheimstraat-2064-amsterdam-1-1000.stl"
+  ]
+}

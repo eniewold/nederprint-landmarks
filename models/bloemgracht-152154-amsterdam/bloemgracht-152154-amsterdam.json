@@ -1,0 +1,55 @@
+{
+  "name": "Bloemgracht 152–154",
+  "file": "bloemgracht-152154-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120339.07,
+    487511.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.406,
+  "groundSamplePoints": [
+    [
+      4.726,
+      -13.093
+    ],
+    [
+      6.74,
+      -12.346
+    ],
+    [
+      2.712,
+      -13.84
+    ],
+    [
+      5.091,
+      -14.078
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174830"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,59 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.416,
+    "highestPointM": 10.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00275/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174830"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bloemgracht-152154-amsterdam-1-1000.stl"
+  ]
+}

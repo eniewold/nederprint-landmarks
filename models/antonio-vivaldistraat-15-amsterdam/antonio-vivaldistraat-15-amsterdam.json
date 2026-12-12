@@ -1,0 +1,55 @@
+{
+  "name": "Antonio Vivaldistraat 15",
+  "file": "antonio-vivaldistraat-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120549.78,
+    483204.09
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.962,
+  "groundSamplePoints": [
+    [
+      -0.013,
+      -11.249
+    ],
+    [
+      16.963,
+      -11.244
+    ],
+    [
+      -16.988,
+      -11.253
+    ],
+    [
+      -0.012,
+      -12.299
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012246281"
+  ],
+  "description": "De gevel aan de waterzijde is circa 67,9 m breed met een uitstekende daklijst. Het model heeft 23 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.028,
+    "highestPointM": 14.42
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_13-02-15_00544/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012246281"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "antonio-vivaldistraat-15-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Palmgracht 85–97",
+  "file": "palmgracht-8597-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120619.54,
+    488324.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.38,
+  "groundSamplePoints": [
+    [
+      -1.542,
+      6.625
+    ],
+    [
+      -5.054,
+      5.805
+    ],
+    [
+      1.971,
+      7.445
+    ],
+    [
+      -1.781,
+      7.647
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172065"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,43 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.39,
+    "highestPointM": 11.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00795/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172065"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "palmgracht-8597-amsterdam-1-1000.stl"
+  ]
+}

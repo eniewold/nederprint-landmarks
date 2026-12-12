@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 777–779",
+  "file": "prinsengracht-777779-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120964.9,
+    486291.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.777,
+  "groundSamplePoints": [
+    [
+      -9.723,
+      -9.266
+    ],
+    [
+      -6.576,
+      -12.7
+    ],
+    [
+      -12.87,
+      -5.831
+    ],
+    [
+      -10.498,
+      -9.975
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169700"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,48 m breed. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.787,
+    "highestPointM": 21.73
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02636/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169700"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-777779-amsterdam-1-1000.stl"
+  ]
+}

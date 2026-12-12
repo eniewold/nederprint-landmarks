@@ -1,0 +1,53 @@
+{
+  "name": "Amstel 124–126",
+  "file": "amstel-124126-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121668.7,
+    486664.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.649,
+  "groundSamplePoints": [
+    [
+      0.993,
+      11.873
+    ],
+    [
+      -1.043,
+      12.091
+    ],
+    [
+      3.031,
+      11.655
+    ],
+    [
+      1.105,
+      12.917
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100093083"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,19 m breed met halsgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.659,
+    "highestPointM": 20.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01156/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "amstel-124126-amsterdam-1-1000.stl"
+  ]
+}

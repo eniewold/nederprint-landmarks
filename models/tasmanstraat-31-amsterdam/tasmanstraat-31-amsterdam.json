@@ -1,0 +1,55 @@
+{
+  "name": "Tasmanstraat 31",
+  "file": "tasmanstraat-31-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120663.83,
+    489341.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.355,
+  "groundSamplePoints": [
+    [
+      2.075,
+      10.234
+    ],
+    [
+      0.449,
+      10.533
+    ],
+    [
+      3.701,
+      9.936
+    ],
+    [
+      2.264,
+      11.267
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012083646"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,61 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.365,
+    "highestPointM": 17.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_29_07_20_07_00458/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012083646"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tasmanstraat-31-amsterdam-1-1000.stl"
+  ]
+}

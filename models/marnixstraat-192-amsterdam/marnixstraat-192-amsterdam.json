@@ -1,0 +1,55 @@
+{
+  "name": "Marnixstraat 192",
+  "file": "marnixstraat-192-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120170.29,
+    487202.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.349,
+  "groundSamplePoints": [
+    [
+      7.867,
+      3.482
+    ],
+    [
+      7.362,
+      4.667
+    ],
+    [
+      8.371,
+      2.297
+    ],
+    [
+      8.833,
+      3.893
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170800"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,15 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.359,
+    "highestPointM": 17.44
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00119/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170800"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-192-amsterdam-1-1000.stl"
+  ]
+}

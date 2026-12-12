@@ -1,0 +1,110 @@
+// Weteringschans 30 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176829",
+  origin: [121002.8,485937.95],
+  groundHeight: 44.625,
+  groundSamplePoints: [[-1.924,4.825],[-2.404,4.236],[-1.443,5.414],[-2.737,5.489]],
+  groundNapM: 1.635,
+  parts: [
+  {
+    vertices: [
+      [-4.525,-1.322,-0.55],
+      [-4.922,-0.991,-0.55],
+      [-3.094,1.249,-0.55],
+      [-2.034,0.384,-0.55],
+      [-0.779,1.921,-0.55],
+      [-1.839,2.788,-0.55],
+      [0.084,5.145,-0.55],
+      [4.809,1.285,-0.55],
+      [-0.301,-4.976,-0.55],
+      [-4.623,-1.444,-0.55],
+      [-0.779,1.921,4.053],
+      [-2.034,0.384,4.046],
+      [-1.839,2.788,4.056],
+      [0.084,5.145,4.068],
+      [4.809,1.285,4.055],
+      [-0.301,-4.976,4.025],
+      [-3.094,1.249,4.049],
+      [-4.922,-0.991,4.038],
+      [-4.525,-1.322,4.037],
+      [-4.623,-1.444,4.036],
+    ],
+    faces: [
+      [0,1,2],
+      [4,5,6],
+      [3,7,8],
+      [8,9,0],
+      [0,2,3],
+      [7,4,6],
+      [8,0,3],
+      [7,3,4],
+      [11,4,3],
+      [4,11,10],
+      [10,5,4],
+      [5,10,12],
+      [12,6,5],
+      [6,12,13],
+      [6,13,14],
+      [14,7,6],
+      [7,14,15],
+      [15,8,7],
+      [2,16,11],
+      [11,3,2],
+      [18,1,0],
+      [1,18,17],
+      [17,2,1],
+      [2,17,16],
+      [15,9,8],
+      [9,15,19],
+      [19,0,9],
+      [0,19,18],
+      [16,17,18],
+      [13,12,10],
+      [15,14,11],
+      [18,19,15],
+      [11,16,18],
+      [13,10,14],
+      [11,18,15],
+      [10,11,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.779,1.927],[-5.024,-1.111]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.36,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: 4.0,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-5.024,-1.111],[-0.301,-4.971]],
+    margin: 0.49,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.35,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "weteringschans-30-amsterdam",
+  name: "Weteringschans 30",
+  description: "De gevel aan de waterzijde is circa 5,22 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_00098/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

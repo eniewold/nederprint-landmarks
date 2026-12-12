@@ -1,0 +1,55 @@
+{
+  "name": "Mezquitalaan 5",
+  "file": "mezquitalaan-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    117249.52,
+    487025.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.294,
+  "groundSamplePoints": [
+    [
+      -0.753,
+      6.767
+    ],
+    [
+      0.511,
+      6.91
+    ],
+    [
+      -2.017,
+      6.624
+    ],
+    [
+      -0.871,
+      7.811
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012093006"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,09 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.696,
+    "highestPointM": 8.49
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_25_07_10_15_00871/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012093006"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "mezquitalaan-5-amsterdam-1-1000.stl"
+  ]
+}

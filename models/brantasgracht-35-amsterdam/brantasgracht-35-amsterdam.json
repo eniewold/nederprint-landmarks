@@ -1,0 +1,55 @@
+{
+  "name": "Brantasgracht 3–5",
+  "file": "brantasgracht-35-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123573.17,
+    488051.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.168,
+  "groundSamplePoints": [
+    [
+      -15.06,
+      -4.768
+    ],
+    [
+      -15.853,
+      -7.484
+    ],
+    [
+      -14.267,
+      -2.052
+    ],
+    [
+      -13.485,
+      0.93
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012099914"
+  ],
+  "description": "De gevel aan de waterzijde is circa 24,12 m breed met een uitstekende daklijst. Het model heeft 8 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.178,
+    "highestPointM": 26.11
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_08-26-12_02475/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012099914"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brantasgracht-35-amsterdam-1-1000.stl"
+  ]
+}

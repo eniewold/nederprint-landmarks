@@ -1,0 +1,55 @@
+{
+  "name": "Korte Amstelstraat 18–26",
+  "file": "korte-amstelstraat-1826-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122143.05,
+    486086.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.648,
+  "groundSamplePoints": [
+    [
+      -2.443,
+      8.125
+    ],
+    [
+      -3.675,
+      7.747
+    ],
+    [
+      -1.211,
+      8.502
+    ],
+    [
+      -2.751,
+      9.129
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182132"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,15 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.658,
+    "highestPointM": 16.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00304/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182132"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-amstelstraat-1826-amsterdam-1-1000.stl"
+  ]
+}

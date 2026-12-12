@@ -1,0 +1,55 @@
+{
+  "name": "Schalkwijkpad 43–63",
+  "file": "schalkwijkpad-4363-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127236.2,
+    478537.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.658,
+  "groundSamplePoints": [
+    [
+      3.881,
+      8.324
+    ],
+    [
+      3.866,
+      8.043
+    ],
+    [
+      3.852,
+      7.761
+    ],
+    [
+      -0.86,
+      9.08
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012137444"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,67 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.332,
+    "highestPointM": 11.37
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_08-17-10_00538/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012137444"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "schalkwijkpad-4363-amsterdam-1-1000.stl"
+  ]
+}

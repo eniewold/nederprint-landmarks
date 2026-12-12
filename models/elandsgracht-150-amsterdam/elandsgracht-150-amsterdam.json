@@ -1,0 +1,53 @@
+{
+  "name": "Elandsgracht 150",
+  "file": "elandsgracht-150-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120290.05,
+    486912.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.422,
+  "groundSamplePoints": [
+    [
+      3.408,
+      1.409
+    ],
+    [
+      3.201,
+      1.912
+    ],
+    [
+      3.614,
+      0.906
+    ],
+    [
+      4.379,
+      1.808
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571031"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,18 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.432,
+    "highestPointM": 3.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00264/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00264/equirectangular/panorama_4000.jpg"
+  ],
+  "attribution": "Gemeente Amsterdam, panoramabeeld 2025-07-03. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  "printFiles": [
+    "elandsgracht-150-amsterdam-1-1000.stl"
+  ]
+}

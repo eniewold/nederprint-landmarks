@@ -1,0 +1,110 @@
+// Raamgracht 12 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178225",
+  origin: [121729.7,486971.08],
+  groundHeight: 43.772,
+  groundSamplePoints: [[2.51,8.715],[4.547,9.144],[6.253,8.576],[2.842,9.711]],
+  groundNapM: 0.782,
+  parts: [
+  {
+    vertices: [
+      [0.378,8.003,-0.55],
+      [7.3,5.91,-0.55],
+      [-0.78,-8.625,-0.55],
+      [-7.05,-5.076,-0.55],
+      [-3.739,-6.95,-0.55],
+      [-6.287,-3.733,-0.55],
+      [-1.901,3.989,-0.55],
+      [3.931,6.928,-0.55],
+      [0.378,8.003,10.599],
+      [-1.901,3.989,10.544],
+      [-1.901,3.989,13.2],
+      [0.284,2.713,13.599],
+      [-6.287,-3.733,10.438],
+      [-7.05,-5.076,10.42],
+      [-0.78,-8.625,10.951],
+      [7.3,5.91,10.864],
+      [3.931,6.928,14.979],
+      [-6.287,-3.733,12.927],
+      [-1.462,-0.237,13.484],
+      [-3.739,-6.95,15.014],
+    ],
+    faces: [
+      [4,3,5],
+      [6,0,7],
+      [6,1,2],
+      [6,4,5],
+      [1,6,7],
+      [6,2,4],
+      [9,0,6],
+      [0,9,8],
+      [10,11,9],
+      [13,5,3],
+      [5,13,12],
+      [1,15,2],
+      [14,2,15],
+      [0,8,7],
+      [16,7,8],
+      [7,16,15],
+      [15,1,7],
+      [12,6,5],
+      [9,17,10],
+      [6,12,9],
+      [17,9,12],
+      [17,12,18],
+      [13,3,4],
+      [4,19,13],
+      [14,4,2],
+      [4,14,19],
+      [11,10,18],
+      [17,18,10],
+      [16,8,9],
+      [19,12,13],
+      [16,9,11],
+      [12,19,18],
+      [18,16,11],
+      [16,18,19],
+      [14,15,19],
+      [16,19,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.2,5.731],[0.378,8.002]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,4.43,0.72],[5.24,7.54,0.58],[8.63,10.93,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 11.38,
+    sill: true,
+    ledge: 4.67,
+  },
+  {
+    line: [[-0.78,-8.625],[7.2,5.731]],
+    margin: 0.71,
+    bays: 7,
+    entrance: -1,
+    storeys: [[0.53,4.18,0.58],[5.26,7.6,0.58],[8.5,10.83,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "raamgracht-12-amsterdam",
+  name: "Raamgracht 12",
+  description: "De gevel aan de waterzijde is circa 7,19 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03545/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,111 @@
+// Witte Klok 9–12 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012126348",
+  origin: [115121.04,485975.45],
+  groundHeight: 42.035,
+  groundSamplePoints: [[3.522,-10.562],[6.003,-10.326],[4.052,-11.468],[7.953,-9.183]],
+  groundNapM: -0.955,
+  parts: [
+  {
+    vertices: [
+      [4.188,4.005,-0.55],
+      [5.362,2.026,-0.55],
+      [4.416,1.233,-0.55],
+      [8.69,-5.963,-0.55],
+      [0.889,-10.533,-0.55],
+      [-8.834,5.855,-0.55],
+      [-1.066,10.464,-0.55],
+      [3.037,3.554,-0.55],
+      [4.808,-8.237,-0.55],
+      [-4.911,8.182,-0.55],
+      [3.037,3.554,14.559],
+      [-1.066,10.464,14.564],
+      [4.188,4.005,13.757],
+      [-8.834,5.855,14.498],
+      [0.889,-10.533,14.515],
+      [8.69,-5.963,14.552],
+      [4.416,1.233,14.557],
+      [5.362,2.026,13.757],
+      [-4.911,8.182,17.504],
+      [4.808,-8.237,17.508],
+    ],
+    faces: [
+      [7,5,9],
+      [9,6,7],
+      [2,0,1],
+      [2,3,8],
+      [5,2,4],
+      [0,2,7],
+      [4,2,8],
+      [5,7,2],
+      [6,11,10],
+      [10,7,6],
+      [7,10,12],
+      [12,0,7],
+      [13,5,4],
+      [4,14,13],
+      [2,16,15],
+      [15,3,2],
+      [17,2,1],
+      [2,17,16],
+      [0,12,17],
+      [17,1,0],
+      [5,13,9],
+      [18,9,13],
+      [9,18,11],
+      [11,6,9],
+      [14,4,8],
+      [8,19,14],
+      [15,8,3],
+      [8,15,19],
+      [10,11,18],
+      [17,12,16],
+      [19,15,16],
+      [10,18,16],
+      [10,16,12],
+      [19,16,18],
+      [13,14,18],
+      [19,18,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.889,-10.54],[8.69,-5.97]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.85,0.72],[4.04,5.89,0.65],[6.9,8.74,0.65],[9.75,11.6,0.65],[12.61,14.45,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 15.09,
+    sill: false,
+    ledge: 3.37,
+    top: {"center":4.52,"width":7.96,"peak":17.48,"eave":14.94,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-8.833,5.848],[0.889,-10.54]],
+    margin: 0.71,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,2.8,0.65],[3.99,5.78,0.65],[6.79,8.57,0.65],[9.58,11.37,0.65],[12.38,14.17,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "witte-klok-912-amsterdam",
+  name: "Witte Klok 9–12",
+  description: "De gevel aan de waterzijde is circa 9,04 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/15/TMX7316010203-001958/pano_0000_000383/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

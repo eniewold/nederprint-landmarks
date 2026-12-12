@@ -1,0 +1,55 @@
+{
+  "name": "Poeldijkstraat 255–317",
+  "file": "poeldijkstraat-255317-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118045.55,
+    484807.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.942,
+  "groundSamplePoints": [
+    [
+      16.698,
+      -0.644
+    ],
+    [
+      16.711,
+      5.273
+    ],
+    [
+      16.686,
+      -6.562
+    ],
+    [
+      17.749,
+      -0.647
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012247464"
+  ],
+  "description": "De gevel aan de waterzijde is circa 23,67 m breed met een uitstekende daklijst. Het model heeft 9 vensterassen en 8 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.952,
+    "highestPointM": 29.91
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/05/06/TMX7316010203-001691/pano_0001_002967/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012247464"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "poeldijkstraat-255317-amsterdam-1-1000.stl"
+  ]
+}

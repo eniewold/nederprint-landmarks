@@ -1,0 +1,55 @@
+{
+  "name": "Oudeschans 36",
+  "file": "oudeschans-36-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122082.5,
+    487175.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.622,
+  "groundSamplePoints": [
+    [
+      5.795,
+      -6.226
+    ],
+    [
+      2.37,
+      -8.631
+    ],
+    [
+      9.22,
+      -3.821
+    ],
+    [
+      6.398,
+      -7.085
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182088"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,79 m breed. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.632,
+    "highestPointM": 20.26
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00493/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182088"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudeschans-36-amsterdam-1-1000.stl"
+  ]
+}

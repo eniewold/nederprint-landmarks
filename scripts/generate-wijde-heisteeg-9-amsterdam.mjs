@@ -1,0 +1,108 @@
+// Wijde Heisteeg 9 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176658",
+  origin: [120939.49,486875.33],
+  groundHeight: 44.37,
+  groundSamplePoints: [[-4.089,-1.079],[-4.025,0.475],[-4.154,-2.632],[-5.138,-1.035]],
+  groundNapM: 1.38,
+  parts: [
+  {
+    vertices: [
+      [-1.315,4.238,-0.55],
+      [-0.979,4.162,-0.55],
+      [-0.989,4.532,-0.55],
+      [2.933,4.127,-0.55],
+      [2.049,-3.8,-0.55],
+      [-1.673,-4.308,-0.55],
+      [-2.871,-4.257,-0.55],
+      [-2.612,1.956,-0.55],
+      [-1.412,1.907,-0.55],
+      [-0.746,-4.182,-0.55],
+      [-2.612,1.956,7.82],
+      [-2.871,-4.257,7.901],
+      [2.933,4.127,11.719],
+      [-0.989,4.532,11.696],
+      [-0.979,4.162,11.285],
+      [-0.979,4.162,11.699],
+      [-1.673,-4.308,10.621],
+      [-1.412,1.907,10.544],
+      [-0.746,-4.182,11.753],
+      [-0.746,-4.182,12.71],
+      [2.049,-3.8,11.765],
+      [-1.315,4.238,10.514],
+      [-0.909,1.645,11.715],
+    ],
+    faces: [
+      [8,9,5],
+      [5,6,7],
+      [8,0,1],
+      [1,2,3],
+      [8,4,9],
+      [5,7,8],
+      [8,1,3],
+      [4,8,3],
+      [10,7,6],
+      [6,11,10],
+      [2,13,3],
+      [12,3,13],
+      [14,2,1],
+      [14,15,13],
+      [2,14,13],
+      [11,6,5],
+      [5,16,11],
+      [7,10,8],
+      [17,8,10],
+      [16,5,9],
+      [18,19,16],
+      [16,9,18],
+      [3,12,4],
+      [20,4,12],
+      [21,0,8],
+      [8,17,21],
+      [0,21,1],
+      [14,1,21],
+      [18,9,4],
+      [4,20,18],
+      [18,22,19],
+      [15,14,22],
+      [17,22,14],
+      [14,21,17],
+      [17,10,11],
+      [22,16,19],
+      [16,22,17],
+      [16,17,11],
+      [12,13,15],
+      [18,20,22],
+      [15,22,12],
+      [20,12,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.303,4.54],[-1.67,-4.252]],
+    margin: 0.24,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,4.25,0.72],[5.33,7.73,0.58],[8.63,11.03,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 11.67,
+    sill: true,
+    ledge: 4.77,
+    step: 0.83,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "wijde-heisteeg-9-amsterdam",
+  name: "Wijde Heisteeg 9",
+  description: "De gevel aan de waterzijde is circa 8,8 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00576/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

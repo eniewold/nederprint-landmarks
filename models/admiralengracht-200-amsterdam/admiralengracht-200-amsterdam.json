@@ -1,0 +1,55 @@
+{
+  "name": "Admiralengracht 200",
+  "file": "admiralengracht-200-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118877.29,
+    487286.01
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.522,
+  "groundSamplePoints": [
+    [
+      -9.396,
+      -1.468
+    ],
+    [
+      -9.014,
+      -3.591
+    ],
+    [
+      -9.778,
+      0.656
+    ],
+    [
+      -10.429,
+      -1.653
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012098581"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,63 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.532,
+    "highestPointM": 14.91
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_26_09_12_44_00098/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012098581"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "admiralengracht-200-amsterdam-1-1000.stl"
+  ]
+}

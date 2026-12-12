@@ -1,0 +1,55 @@
+{
+  "name": "Alexanderkade 4",
+  "file": "alexanderkade-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123113.32,
+    486243.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.349,
+  "groundSamplePoints": [
+    [
+      6.096,
+      -4.437
+    ],
+    [
+      7.041,
+      -3.239
+    ],
+    [
+      5.15,
+      -5.635
+    ],
+    [
+      6.92,
+      -5.088
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180597"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,1 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.359,
+    "highestPointM": 19.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/06/24/TMX7316010203-002625/pano_0002_000009/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180597"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "alexanderkade-4-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Sarphatistraat 219 in Amsterdam. RD-assen, lokale meters.
+// Gemeente Amsterdam, panoramabeeld 2021-01-22. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012571267",
+  origin: [122960.59,486245.99],
+  groundHeight: 44.167,
+  groundSamplePoints: [[-0.816,2.465],[-1.635,2.194],[0.003,2.736],[-1.147,3.462]],
+  groundNapM: 1.177,
+  source: "Panorama",
+  sourceUrl: "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000855/equirectangular/panorama_4000.jpg",
+  attribution: "Gemeente Amsterdam, panoramabeeld 2021-01-22. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  sourceNote: "Laag huisje in het gras met een smalle vlakke dakrand. Hoogte boven straat visueel geschat op 2.72 m met circa 0.45 m onzekerheid, aan de hand van de gevelprojectie en werkelijke BAG-breedte.",
+  visualHeightM: 2.72,
+  visualUncertaintyM: 0.45,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-1.158,-1.5474,2.615],
+      [1.8493,-0.5597,2.615],
+      [-1.8531,0.5521,2.615],
+      [-1.8531,0.5521,-0.55],
+      [1.8493,-0.5597,-0.55],
+      [-1.158,-1.5474,-0.55],
+      [1.1568,1.549,2.615],
+      [1.1568,1.549,-0.55],
+      [2.026,-0.649,2.72],
+      [1.1568,1.549,2.72],
+      [1.8493,-0.5597,2.72],
+      [2.026,-0.649,-0.55],
+      [-2.03,0.641,2.72],
+      [-1.8531,0.5521,2.72],
+      [-2.03,0.641,-0.55],
+      [-1.247,-1.724,2.72],
+      [-1.158,-1.5474,2.72],
+      [-1.247,-1.724,-0.55],
+      [1.246,1.726,2.72],
+      [1.246,1.726,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [6,2,1],
+      [2,6,13],
+      [13,6,9],
+      [6,1,9],
+      [9,1,10],
+      [1,0,10],
+      [10,0,16],
+      [0,2,16],
+      [16,2,13],
+      [15,16,13],
+      [15,10,16],
+      [8,10,15],
+      [8,9,10],
+      [8,18,9],
+      [18,12,9],
+      [12,13,9],
+      [12,15,13],
+      [12,17,15],
+      [17,11,15],
+      [15,11,8],
+      [11,19,8],
+      [8,19,18],
+      [19,14,18],
+      [18,14,12],
+      [14,17,12],
+      [3,17,14],
+      [3,5,17],
+      [5,4,17],
+      [17,4,11],
+      [4,7,11],
+      [7,19,11],
+      [7,14,19],
+      [7,3,14],
+      [4,3,7],
+      [3,4,5],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.246,1.726],[-2.03,0.641]],
+    margin: 0.24,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,1.94,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sarphatistraat-219-amsterdam",
+  name: "Sarphatistraat 219",
+  description: "De gevel aan de waterzijde is circa 3,45 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000855/equirectangular/panorama_4000.jpg"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Plantage Muidergracht 157",
+  "file": "plantage-muidergracht-157-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123005.77,
+    486339.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.506,
+  "groundSamplePoints": [
+    [
+      5.897,
+      -8.492
+    ],
+    [
+      7.384,
+      -7.552
+    ],
+    [
+      4.41,
+      -9.433
+    ],
+    [
+      6.458,
+      -9.38
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012186001"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,04 m breed met halsgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.516,
+    "highestPointM": 17.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_01421/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012186001"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-muidergracht-157-amsterdam-1-1000.stl"
+  ]
+}

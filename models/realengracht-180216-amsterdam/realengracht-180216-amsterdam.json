@@ -1,0 +1,55 @@
+{
+  "name": "Realengracht 180–216",
+  "file": "realengracht-180216-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121013.13,
+    488944.97
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.315,
+  "groundSamplePoints": [
+    [
+      9.672,
+      -6.874
+    ],
+    [
+      11.161,
+      -6.729
+    ],
+    [
+      8.183,
+      -7.019
+    ],
+    [
+      9.774,
+      -7.919
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171270"
+  ],
+  "description": "De gevel aan de waterzijde is circa 20,12 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.325,
+    "highestPointM": 14.46
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00397/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171270"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "realengracht-180216-amsterdam-1-1000.stl"
+  ]
+}

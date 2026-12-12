@@ -1,0 +1,55 @@
+{
+  "name": "Alexanderplein 9",
+  "file": "alexanderplein-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123200.16,
+    486309.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.8,
+  "groundSamplePoints": [
+    [
+      -6.974,
+      -4.653
+    ],
+    [
+      -6.151,
+      -5.888
+    ],
+    [
+      -7.797,
+      -3.418
+    ],
+    [
+      -7.848,
+      -5.235
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180666"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,16 m breed. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.81,
+    "highestPointM": 16.74
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00554/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180666"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "alexanderplein-9-amsterdam-1-1000.stl"
+  ]
+}

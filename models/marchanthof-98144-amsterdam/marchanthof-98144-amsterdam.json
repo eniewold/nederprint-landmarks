@@ -1,0 +1,55 @@
+{
+  "name": "Marchanthof 98–144",
+  "file": "marchanthof-98144-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    114719.99,
+    488157.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.595,
+  "groundSamplePoints": [
+    [
+      5.914,
+      10.32
+    ],
+    [
+      2.738,
+      9.689
+    ],
+    [
+      5.709,
+      11.35
+    ],
+    [
+      8.886,
+      11.981
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012106674"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,95 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 6 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.395,
+    "highestPointM": 22.33
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_07-39-50_00737/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012106674"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marchanthof-98144-amsterdam-1-1000.stl"
+  ]
+}

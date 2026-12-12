@@ -1,0 +1,56 @@
+{
+  "name": "Koggestraat 11",
+  "file": "koggestraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121346.85,
+    487826.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.934,
+  "groundSamplePoints": [
+    [
+      -4.626,
+      11.272
+    ],
+    [
+      -3.611,
+      11.645
+    ],
+    [
+      -4.988,
+      12.258
+    ],
+    [
+      -3.973,
+      12.631
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170999"
+  ],
+  "description": "Hoekhuis aan het Singel met een lage schuine aanbouw aan de Koggestraat. De stoep, de kelderingang en twee hoge vensters bepalen de gevel onder de kroonlijst met hijsbalk. De X-as loopt vanaf de BAG-centroïde naar het oosten. Fijne roeden en ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 0.944,
+    "highestPointM": 13.83
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01141/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01143/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170999"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "koggestraat-11-amsterdam-1-1000.stl"
+  ]
+}

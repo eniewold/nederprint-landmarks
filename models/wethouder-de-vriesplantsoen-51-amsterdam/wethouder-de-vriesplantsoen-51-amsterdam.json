@@ -1,0 +1,55 @@
+{
+  "name": "Wethouder De Vriesplantsoen 51",
+  "file": "wethouder-de-vriesplantsoen-51-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128127.97,
+    478546.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.113,
+  "groundSamplePoints": [
+    [
+      1.363,
+      8.367
+    ],
+    [
+      0.861,
+      8.366
+    ],
+    [
+      1.865,
+      8.368
+    ],
+    [
+      1.361,
+      9.417
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012063703"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,01 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.877,
+    "highestPointM": 8.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_12-30-50_00330/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012063703"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wethouder-de-vriesplantsoen-51-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Nannie van Wehlstraat 16 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012074761",
+  origin: [115714.68,488214.98],
+  groundHeight: 41.636,
+  groundSamplePoints: [[-5.034,-0.48],[-4.996,-2.507],[-5.072,1.547],[-6.084,-0.5]],
+  groundNapM: -1.354,
+  parts: [
+  {
+    vertices: [
+      [-3.762,3.597,-0.55],
+      [4.387,3.759,-0.55],
+      [4.489,-1.474,-0.55],
+      [1.568,-1.532,-0.55],
+      [1.624,-4.412,-0.55],
+      [-3.611,-4.51,-0.55],
+      [0.452,-4.434,-0.55],
+      [1.579,-2.124,-0.55],
+      [4.387,3.759,6.323],
+      [-3.762,3.597,6.319],
+      [-0.137,-1.698,6.251],
+      [-0.137,-1.698,3.559],
+      [1.579,-2.124,3.451],
+      [1.579,-2.124,6.246],
+      [0.452,-4.434,6.215],
+      [0.452,-4.434,3.504],
+      [1.568,-1.532,6.253],
+      [4.489,-1.474,6.255],
+      [-3.611,-4.51,6.213],
+      [1.624,-4.412,3.433],
+    ],
+    faces: [
+      [3,5,0],
+      [3,1,2],
+      [7,4,6],
+      [1,3,0],
+      [5,7,6],
+      [7,5,3],
+      [0,9,1],
+      [8,1,9],
+      [13,11,12],
+      [11,13,10],
+      [11,10,14],
+      [14,15,11],
+      [16,3,2],
+      [2,17,16],
+      [1,8,17],
+      [17,2,1],
+      [18,0,5],
+      [0,18,9],
+      [3,16,12],
+      [12,7,3],
+      [13,12,16],
+      [15,5,6],
+      [15,14,18],
+      [5,15,18],
+      [19,6,4],
+      [6,19,15],
+      [7,12,19],
+      [19,4,7],
+      [8,9,16],
+      [16,17,8],
+      [10,13,16],
+      [18,14,10],
+      [10,16,9],
+      [18,10,9],
+      [11,15,12],
+      [19,12,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.76,3.599],[-3.609,-4.509]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.82,0.72],[4.01,5.55,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 6.19,
+    sill: false,
+    ledge: 3.34,
+  },
+  {
+    line: [[4.389,3.761],[-3.76,3.599]],
+    margin: 0.65,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,2.86,0.65],[4.05,5.64,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nannie-van-wehlstraat-16-amsterdam",
+  name: "Nannie van Wehlstraat 16",
+  description: "De gevel aan de waterzijde is circa 8,11 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/06/30/TMX7316010203-002654/pano_0010_000067/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

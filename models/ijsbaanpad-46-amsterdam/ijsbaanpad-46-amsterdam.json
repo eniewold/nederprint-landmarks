@@ -1,0 +1,55 @@
+{
+  "name": "IJsbaanpad 4–6",
+  "file": "ijsbaanpad-46-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118800.86,
+    483871.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.31,
+  "groundSamplePoints": [
+    [
+      10.797,
+      22.84
+    ],
+    [
+      8.014,
+      22.383
+    ],
+    [
+      13.581,
+      23.297
+    ],
+    [
+      7.627,
+      21.945
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012146758"
+  ],
+  "description": "De gevel aan de waterzijde is circa 17,24 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.32,
+    "highestPointM": 14.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001966/pano_0000_000269/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012146758"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ijsbaanpad-46-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwendijk 2",
+  "file": "nieuwendijk-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121459.11,
+    487994.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.011,
+  "groundSamplePoints": [
+    [
+      -2.335,
+      3.134
+    ],
+    [
+      -4.738,
+      1.482
+    ],
+    [
+      0.067,
+      4.785
+    ],
+    [
+      -2.93,
+      3.999
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179619"
+  ],
+  "description": "Hoekhuis met een verhoogd hoekdeel, vier bovenramen in twee paren langs het Singel en een lage winkelpui onder een doorlopende lijst.",
+  "realWorld": {
+    "groundNapM": 2.021,
+    "highestPointM": 11.42
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01060/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179619"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-2-amsterdam-1-1000.stl"
+  ]
+}

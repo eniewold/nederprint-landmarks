@@ -1,0 +1,105 @@
+// Da Costakade 91 · pand 160415 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012160415",
+  origin: [119955.19,486995.95],
+  groundHeight: 44.338,
+  groundSamplePoints: [[-7.851,-3.124],[-7.33,-4.439],[-8.372,-1.81],[-8.827,-3.511]],
+  groundNapM: 1.348,
+  parts: [
+  {
+    vertices: [
+      [-7.638,-0.001,-0.55],
+      [5.563,5.253,-0.55],
+      [7.641,-0.008,-0.55],
+      [-5.553,-5.258,-0.55],
+      [-6.569,-2.697,-0.55],
+      [-6.329,0.52,-0.55],
+      [4.636,4.884,-0.55],
+      [6.298,3.392,-0.55],
+      [7.641,-0.008,15.76],
+      [6.298,3.392,12.86],
+      [6.298,3.392,15.779],
+      [5.476,2.677,15.484],
+      [5.476,2.677,15.791],
+      [4.636,4.884,15.803],
+      [4.636,4.884,15.513],
+      [-6.329,0.52,15.965],
+      [5.563,5.253,12.951],
+      [-6.569,-2.697,15.969],
+      [-6.569,-2.697,12.738],
+      [-5.553,-5.258,15.955],
+      [-7.638,-0.001,13.018],
+      [-5.955,-0.317,15.96],
+    ],
+    faces: [
+      [4,0,5],
+      [7,6,1],
+      [5,2,3],
+      [3,4,5],
+      [2,6,7],
+      [6,2,5],
+      [9,10,8],
+      [2,7,9],
+      [9,8,2],
+      [11,12,10],
+      [10,9,11],
+      [5,15,14],
+      [14,6,5],
+      [13,14,15],
+      [6,14,16],
+      [16,1,6],
+      [18,4,3],
+      [18,19,17],
+      [19,18,3],
+      [8,3,2],
+      [3,8,19],
+      [1,16,9],
+      [9,7,1],
+      [0,20,5],
+      [15,5,20],
+      [18,17,21],
+      [18,0,4],
+      [0,18,20],
+      [14,13,12],
+      [12,11,14],
+      [21,15,20],
+      [20,18,21],
+      [9,16,14],
+      [14,11,9],
+      [12,13,21],
+      [8,10,12],
+      [17,19,21],
+      [15,21,13],
+      [8,12,19],
+      [12,21,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-7.638,0.002],[-5.554,-5.256]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.43,3.23,0.72],[4.24,6.52,0.65],[7.53,9.82,0.65],[10.83,13.12,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.04,
+    sill: false,
+    ledge: 3.85,
+    top: {"center":2.83,"width":4.58,"peak":16.43,"eave":13.89,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "da-costakade-91-12160415-amsterdam",
+  name: "Da Costakade 91 · pand 160415",
+  description: "De gevel aan de waterzijde is circa 5,66 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-58-37_00968/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

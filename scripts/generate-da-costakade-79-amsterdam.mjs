@@ -1,0 +1,105 @@
+// Da Costakade 79 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012164499",
+  origin: [119937.12,487080.61],
+  groundHeight: 43.92,
+  groundSamplePoints: [[-6.835,-0.085],[-6.847,-1.808],[-6.822,1.637],[-7.885,-0.078]],
+  groundNapM: 0.93,
+  parts: [
+  {
+    vertices: [
+      [-5.46,3.348,-0.55],
+      [6.247,3.131,-0.55],
+      [5.038,-3.179,-0.55],
+      [-5.509,-3.541,-0.55],
+      [5.233,-2.164,-0.55],
+      [5.181,3.15,-0.55],
+      [-5.477,0.956,-0.55],
+      [-4.022,3.322,-0.55],
+      [-4.022,3.322,15.823],
+      [-5.46,3.348,12.869],
+      [5.233,-2.164,16.41],
+      [5.233,-2.164,13.163],
+      [4.378,-2.27,13.457],
+      [4.378,-2.27,16.394],
+      [5.038,-3.179,16.406],
+      [-5.477,0.956,16.213],
+      [-5.477,0.956,12.902],
+      [-5.509,-3.541,16.211],
+      [6.247,3.131,12.888],
+      [5.181,3.15,13.257],
+      [5.181,3.15,16.411],
+      [-4.022,3.322,16.241],
+    ],
+    faces: [
+      [6,0,7],
+      [5,1,4],
+      [4,2,3],
+      [4,6,7],
+      [7,5,4],
+      [6,4,3],
+      [0,9,7],
+      [8,7,9],
+      [12,13,10],
+      [10,11,12],
+      [11,10,14],
+      [2,4,11],
+      [11,14,2],
+      [16,6,3],
+      [16,17,15],
+      [17,16,3],
+      [17,3,2],
+      [2,14,17],
+      [1,18,4],
+      [11,4,18],
+      [5,19,18],
+      [18,1,5],
+      [19,20,12],
+      [13,12,20],
+      [8,21,20],
+      [5,7,19],
+      [8,20,19],
+      [8,19,7],
+      [9,0,6],
+      [6,16,9],
+      [15,8,16],
+      [8,15,21],
+      [11,18,19],
+      [19,12,11],
+      [16,8,9],
+      [13,20,21],
+      [14,10,13],
+      [15,17,13],
+      [13,21,15],
+      [14,13,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.46,3.35],[-5.51,-3.54]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.39,3.17,0.72],[4.37,6.63,0.65],[7.48,9.74,0.65],[10.75,13.01,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.93,
+    sill: false,
+    ledge: 3.82,
+    top: {"center":3.45,"width":5.81,"peak":17.72,"eave":13.78,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "da-costakade-79-amsterdam",
+  name: "Da Costakade 79",
+  description: "De gevel aan de waterzijde is circa 6,89 m breed met halsgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-58-37_00706/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

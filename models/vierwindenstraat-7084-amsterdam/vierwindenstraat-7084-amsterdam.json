@@ -1,0 +1,55 @@
+{
+  "name": "Vierwindenstraat 70–84",
+  "file": "vierwindenstraat-7084-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120997.9,
+    489009.2
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.303,
+  "groundSamplePoints": [
+    [
+      -1.463,
+      16.926
+    ],
+    [
+      -4.28,
+      16.721
+    ],
+    [
+      1.355,
+      17.131
+    ],
+    [
+      -1.539,
+      17.973
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176997"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,3 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.313,
+    "highestPointM": 14.77
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/06/22/TMX7316010203-002620/pano_0010_000010/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176997"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vierwindenstraat-7084-amsterdam-1-1000.stl"
+  ]
+}

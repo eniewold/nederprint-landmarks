@@ -1,0 +1,55 @@
+{
+  "name": "Singel 434–436",
+  "file": "singel-434436-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121001.46,
+    486802.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.136,
+  "groundSamplePoints": [
+    [
+      8.695,
+      5.993
+    ],
+    [
+      6.506,
+      8.623
+    ],
+    [
+      10.884,
+      3.363
+    ],
+    [
+      9.502,
+      6.665
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176839"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,69 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.146,
+    "highestPointM": 18.26
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track17_Sphere_00028/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176839"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "singel-434436-amsterdam-1-1000.stl"
+  ]
+}

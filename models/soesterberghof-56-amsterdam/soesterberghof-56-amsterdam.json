@@ -1,0 +1,55 @@
+{
+  "name": "Soesterberghof 56",
+  "file": "soesterberghof-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127298.4,
+    478624.38
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.765,
+  "groundSamplePoints": [
+    [
+      -0.352,
+      -6.624
+    ],
+    [
+      0.736,
+      -6.681
+    ],
+    [
+      -1.44,
+      -6.566
+    ],
+    [
+      -0.407,
+      -7.672
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012121746"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,36 m breed met tuitgevel. Het model heeft 1 vensteras en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.225,
+    "highestPointM": 11.27
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_14-51-47_00036/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012121746"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "soesterberghof-56-amsterdam-1-1000.stl"
+  ]
+}

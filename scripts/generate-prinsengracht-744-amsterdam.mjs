@@ -1,0 +1,107 @@
+// Prinsengracht 744 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171723",
+  origin: [121517.4,486054.97],
+  groundHeight: 43.947,
+  groundSamplePoints: [[1.858,7.958],[0.326,8.334],[3.39,7.583],[2.108,8.978]],
+  groundNapM: 0.957,
+  parts: [
+  {
+    vertices: [
+      [1.543,-7.343,-0.55],
+      [-4.6,-5.928,-0.55],
+      [-1.527,7.412,-0.55],
+      [4.6,5.909,-0.55],
+      [-2.175,4.6,-0.55],
+      [-3.832,-2.591,-0.55],
+      [-2.321,3.965,-0.55],
+      [4.6,5.909,13.43],
+      [-1.527,7.412,13.557],
+      [-1.884,3.281,13.556],
+      [-1.884,3.281,12.223],
+      [-1.884,3.281,11.465],
+      [-3.832,-2.591,11.474],
+      [-3.832,-2.591,13.585],
+      [1.543,-7.343,13.468],
+      [-2.175,4.6,10.808],
+      [-2.321,3.965,10.712],
+      [-4.6,-5.928,13.594],
+      [-2.321,3.965,11.375],
+      [-2.117,3.645,11.417],
+      [-2.175,4.6,13.565],
+      [-1.302,5.035,12.97],
+      [-1.302,5.035,13.548],
+    ],
+    faces: [
+      [4,2,3],
+      [5,0,1],
+      [0,5,6],
+      [6,4,3],
+      [0,6,3],
+      [2,8,7],
+      [7,3,2],
+      [10,11,12],
+      [10,13,9],
+      [13,10,12],
+      [3,7,0],
+      [14,0,7],
+      [16,4,6],
+      [4,16,15],
+      [14,1,0],
+      [1,14,17],
+      [12,5,1],
+      [12,17,13],
+      [17,12,1],
+      [16,6,5],
+      [16,12,18],
+      [12,16,5],
+      [18,19,16],
+      [11,10,19],
+      [15,2,4],
+      [15,20,8],
+      [2,15,8],
+      [20,15,21],
+      [21,22,20],
+      [9,21,10],
+      [21,9,22],
+      [19,18,12],
+      [12,11,19],
+      [19,21,15],
+      [15,16,19],
+      [21,19,10],
+      [8,20,22],
+      [14,7,9],
+      [13,17,14],
+      [22,9,7],
+      [8,22,7],
+      [13,14,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.601,5.896],[-1.527,7.398]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.66,0.72],[4.74,6.82,0.58],[7.72,9.8,0.58],[10.7,12.77,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 13.41,
+    sill: true,
+    ledge: 4.18,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-744-amsterdam",
+  name: "Prinsengracht 744",
+  description: "De gevel aan de waterzijde is circa 6,31 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01335/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

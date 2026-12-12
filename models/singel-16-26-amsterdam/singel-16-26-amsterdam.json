@@ -1,0 +1,59 @@
+{
+  "name": "Singel 16–26",
+  "file": "singel-16-26-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121365.779,
+    487962.449
+  ],
+  "xAxis": [
+    0.564114542,
+    0.825696544
+  ],
+  "groundHeight": 43.909,
+  "groundSamplePoints": [
+    [
+      5.9826,
+      -1.3505
+    ],
+    [
+      8.9738,
+      -1.3501
+    ],
+    [
+      2.9909,
+      -1.3501
+    ],
+    [
+      5.9829,
+      -2.4003
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171101"
+  ],
+  "description": "Samengesteld pand aan Singel en Brouwersgracht. Aan de kade staan een halsgevel, twee lijstgevels en na een onderbreking een breed hoekhuis met zes vensterassen.",
+  "realWorld": {
+    "groundNapM": 0.919,
+    "facadeWidthM": 11.9657,
+    "highestPointM": 19.56
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00905/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00899/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00894/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00903/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171101",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-16-26-amsterdam-1-1000.stl"
+  ]
+}

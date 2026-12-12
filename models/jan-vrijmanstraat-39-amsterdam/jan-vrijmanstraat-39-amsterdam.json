@@ -1,0 +1,55 @@
+{
+  "name": "Jan Vrijmanstraat 39",
+  "file": "jan-vrijmanstraat-39-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128707.27,
+    484827.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.968,
+  "groundSamplePoints": [
+    [
+      4.512,
+      5.149
+    ],
+    [
+      5.529,
+      4.258
+    ],
+    [
+      3.496,
+      6.04
+    ],
+    [
+      5.204,
+      5.938
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165897"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,41 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.978,
+    "highestPointM": 11.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-19_11-04-07_03010/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165897"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jan-vrijmanstraat-39-amsterdam-1-1000.stl"
+  ]
+}

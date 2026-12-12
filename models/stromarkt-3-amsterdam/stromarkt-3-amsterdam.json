@@ -1,0 +1,55 @@
+{
+  "name": "Stromarkt 3",
+  "file": "stromarkt-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121446.06,
+    487986.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.584,
+  "groundSamplePoints": [
+    [
+      -1.773,
+      3.166
+    ],
+    [
+      -2.076,
+      2.968
+    ],
+    [
+      -1.47,
+      3.364
+    ],
+    [
+      -2.348,
+      4.045
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179487"
+  ],
+  "description": "Smalle hoektravee met een geknikte rooilijn en een hoge kroonlijst op de overgang naar de twee topgevels aan het plein.",
+  "realWorld": {
+    "groundNapM": 1.594,
+    "highestPointM": 12.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01063/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179487"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "stromarkt-3-amsterdam-1-1000.stl"
+  ]
+}

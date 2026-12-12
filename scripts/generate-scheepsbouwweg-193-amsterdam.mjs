@@ -1,0 +1,110 @@
+// Scheepsbouwweg 193 in Amsterdam. RD-assen, lokale meters.
+// AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012249202",
+  origin: [121845.98,491231.59],
+  groundHeight: 44.11,
+  groundSamplePoints: [[3.697,-0.961],[2.967,-3.589],[4.428,1.667],[4.709,-1.242]],
+  groundNapM: 1.12,
+  source: "AHN",
+  sourceUrl: "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121838,491222,121853,491241&WIDTH=30&HEIGHT=38&FORMAT=GeoTIFF",
+  attribution: "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  sourceNote: "De derde bouwlaag ligt terug van de witte straatgevel. Het hogere platte dak is gemeten in AHN6 en bevestigd op het gevelbeeld van deze woningen.",
+  heightCheck: {"delta":[0.07,0.14,0.24],"coverage":1.0,"kind":"AHN6 DSM 0.5 m","count":144,"roofZones":[]},
+  courts: 1,
+  parts: [
+  {
+    vertices: [
+      [0.3201,-5.6811,9.68],
+      [3.2401,4.8266,9.68],
+      [-2.7378,-1.0136,9.68],
+      [-2.7378,-1.0136,-0.55],
+      [3.2401,4.8266,-0.55],
+      [0.3201,-5.6811,-0.55],
+      [-0.8113,5.9488,9.68],
+      [-0.8113,5.9488,-0.55],
+      [-2.997,-0.9415,9.68],
+      [-3.9914,-4.4639,9.68],
+      [-3.9914,-4.4639,-0.55],
+      [-2.997,-0.9415,-0.55],
+      [3.8569,4.6557,7.17],
+      [3.2401,4.8266,7.17],
+      [0.3201,-5.6811,7.17],
+      [3.8569,4.6557,-0.55],
+      [0.936,-5.855,7.17],
+      [0.936,-5.855,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [3,4,5],
+      [6,2,1],
+      [4,3,7],
+      [8,9,2],
+      [3,10,11],
+      [0,2,9],
+      [10,3,5],
+      [12,13,14],
+      [5,4,15],
+      [16,12,14],
+      [5,15,17],
+      [14,13,0],
+      [0,13,1],
+      [4,7,13],
+      [13,7,1],
+      [1,7,6],
+      [7,3,6],
+      [6,3,2],
+      [3,11,2],
+      [2,11,8],
+      [11,10,8],
+      [8,10,9],
+      [10,5,9],
+      [9,5,14],
+      [9,14,0],
+      [15,4,12],
+      [12,4,13],
+      [5,17,14],
+      [14,17,16],
+      [17,15,16],
+      [16,15,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.936,-5.855],[3.857,4.656]],
+    margin: 0.24,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.29,0.72],[4.48,6.49,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 7.13,
+    sill: false,
+    ledge: 3.81,
+  },
+  {
+    line: [[3.857,4.656],[-0.811,5.949]],
+    margin: 0.39,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.99,0.65],[4.18,6.07,0.65],[7.08,8.97,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "scheepsbouwweg-193-amsterdam",
+  name: "Scheepsbouwweg 193",
+  description: "De gevel aan de waterzijde is circa 10,91 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-15_12-05-19_01434/equirectangular/panorama_4000.jpg"],
+});

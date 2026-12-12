@@ -1,0 +1,55 @@
+{
+  "name": "Oostenburgervoorstraat 17",
+  "file": "oostenburgervoorstraat-17-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123300.35,
+    486934.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.176,
+  "groundSamplePoints": [
+    [
+      -5.367,
+      5.665
+    ],
+    [
+      -4.439,
+      6.631
+    ],
+    [
+      -6.296,
+      4.699
+    ],
+    [
+      -6.124,
+      6.393
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012245788"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,36 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.186,
+    "highestPointM": 13.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001982/pano_0000_000811/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012245788"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oostenburgervoorstraat-17-amsterdam-1-1000.stl"
+  ]
+}

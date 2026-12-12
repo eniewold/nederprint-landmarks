@@ -1,0 +1,55 @@
+{
+  "name": "Pieter Calandlaan 194–196",
+  "file": "pieter-calandlaan-194196-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115062.95,
+    485133.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.583,
+  "groundSamplePoints": [
+    [
+      19.898,
+      -1.756
+    ],
+    [
+      20.344,
+      -2.546
+    ],
+    [
+      21.931,
+      -6.89
+    ],
+    [
+      17.864,
+      3.378
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012130895"
+  ],
+  "description": "De gevel aan de waterzijde is circa 22,09 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.407,
+    "highestPointM": 14.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_23_10_31_55_00199/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012130895"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pieter-calandlaan-194196-amsterdam-1-1000.stl"
+  ]
+}

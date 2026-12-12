@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Herengracht 97",
+  "file": "nieuwe-herengracht-97-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122315.6,
+    486782.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.835,
+  "groundSamplePoints": [
+    [
+      8.351,
+      -7.899
+    ],
+    [
+      7.438,
+      -8.878
+    ],
+    [
+      9.264,
+      -6.92
+    ],
+    [
+      7.583,
+      -7.183
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182642"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,35 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.845,
+    "highestPointM": 17.8
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02038/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182642"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-herengracht-97-amsterdam-1-1000.stl"
+  ]
+}

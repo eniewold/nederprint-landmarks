@@ -1,0 +1,55 @@
+{
+  "name": "Westlandgracht 181",
+  "file": "westlandgracht-181-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118141.67,
+    484832.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.641,
+  "groundSamplePoints": [
+    [
+      -6.723,
+      -1.772
+    ],
+    [
+      -6.721,
+      -2.431
+    ],
+    [
+      -6.726,
+      -1.113
+    ],
+    [
+      -7.773,
+      -1.775
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012113179"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,03 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.651,
+    "highestPointM": 17.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-08-01_08-04-28_00528/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012113179"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westlandgracht-181-amsterdam-1-1000.stl"
+  ]
+}

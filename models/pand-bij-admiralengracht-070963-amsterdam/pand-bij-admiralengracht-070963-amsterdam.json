@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Admiralengracht (070963)",
+  "file": "pand-bij-admiralengracht-070963-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118889.31,
+    487186.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.776,
+  "groundSamplePoints": [
+    [
+      -3.715,
+      -0.664
+    ],
+    [
+      -4.092,
+      1.462
+    ],
+    [
+      -3.337,
+      -2.79
+    ],
+    [
+      -4.749,
+      -0.847
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012070963"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,64 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.786,
+    "highestPointM": 16.29
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_26_09_12_44_00078/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012070963"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-admiralengracht-070963-amsterdam-1-1000.stl"
+  ]
+}

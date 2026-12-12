@@ -1,0 +1,55 @@
+{
+  "name": "Westerkade 27",
+  "file": "westerkade-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120233.76,
+    487474.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.208,
+  "groundSamplePoints": [
+    [
+      5.918,
+      -0.628
+    ],
+    [
+      6.166,
+      0.597
+    ],
+    [
+      5.671,
+      -1.853
+    ],
+    [
+      6.947,
+      -0.836
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169795"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,0 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.218,
+    "highestPointM": 17.17
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00296/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169795"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerkade-27-amsterdam-1-1000.stl"
+  ]
+}

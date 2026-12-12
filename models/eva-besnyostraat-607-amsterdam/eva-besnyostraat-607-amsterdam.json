@@ -1,0 +1,47 @@
+{
+  "name": "Eva Besnyöstraat 607",
+  "file": "eva-besnyostraat-607-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129339.69,
+    484615.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.325,
+  "groundSamplePoints": [
+    [
+      -0.11,
+      -5.425
+    ],
+    [
+      4.743,
+      1.126
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012125175"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,42 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.335,
+    "highestPointM": 11.72
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/09/15/TMX7316010203-002311/pano_0004_001281/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012125175"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eva-besnyostraat-607-amsterdam-1-1000.stl"
+  ]
+}

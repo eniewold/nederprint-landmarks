@@ -1,0 +1,55 @@
+{
+  "name": "Blauwvoetstraat 1–55",
+  "file": "blauwvoetstraat-155-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    117666.1,
+    487783.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.768,
+  "groundSamplePoints": [
+    [
+      -9.169,
+      -31.597
+    ],
+    [
+      -13.122,
+      -30.547
+    ],
+    [
+      -5.216,
+      -32.646
+    ],
+    [
+      -9.439,
+      -32.612
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012239379"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,36 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.778,
+    "highestPointM": 18.74
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-02_10-16-10_00814/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012239379"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "blauwvoetstraat-155-amsterdam-1-1000.stl"
+  ]
+}

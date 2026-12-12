@@ -1,0 +1,55 @@
+{
+  "name": "Keizersgracht 486",
+  "file": "keizersgracht-486-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120816.27,
+    486594.06
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.756,
+  "groundSamplePoints": [
+    [
+      8.143,
+      8.616
+    ],
+    [
+      6.765,
+      9.926
+    ],
+    [
+      9.52,
+      7.305
+    ],
+    [
+      8.866,
+      9.376
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172155"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,61 m breed met halsgevel. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.766,
+    "highestPointM": 18.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00154/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172155"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "keizersgracht-486-amsterdam-1-1000.stl"
+  ]
+}

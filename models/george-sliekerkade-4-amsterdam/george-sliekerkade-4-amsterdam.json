@@ -1,0 +1,55 @@
+{
+  "name": "George Sliekerkade 4",
+  "file": "george-sliekerkade-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128722.32,
+    485026.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.608,
+  "groundSamplePoints": [
+    [
+      -4.854,
+      4.264
+    ],
+    [
+      -4.013,
+      5.221
+    ],
+    [
+      -5.696,
+      3.306
+    ],
+    [
+      -5.643,
+      4.957
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012139133"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,1 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.618,
+    "highestPointM": 6.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_13-46-33_00033/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012139133"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "george-sliekerkade-4-amsterdam-1-1000.stl"
+  ]
+}

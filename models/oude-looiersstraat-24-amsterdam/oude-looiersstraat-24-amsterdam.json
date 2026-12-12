@@ -1,0 +1,55 @@
+{
+  "name": "Oude Looiersstraat 2–4",
+  "file": "oude-looiersstraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120605.11,
+    486974.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.581,
+  "groundSamplePoints": [
+    [
+      1.788,
+      -3.417
+    ],
+    [
+      0.36,
+      -4.166
+    ],
+    [
+      3.217,
+      -2.668
+    ],
+    [
+      2.276,
+      -4.347
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173859"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,45 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.591,
+    "highestPointM": 15.15
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track22_Sphere_00004/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173859"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-looiersstraat-24-amsterdam-1-1000.stl"
+  ]
+}

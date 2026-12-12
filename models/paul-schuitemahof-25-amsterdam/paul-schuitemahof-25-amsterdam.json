@@ -1,0 +1,51 @@
+{
+  "name": "Paul Schuitemahof 25",
+  "file": "paul-schuitemahof-25-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128411.77,
+    485624.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.031,
+  "groundSamplePoints": [
+    [
+      4.461,
+      5.074
+    ],
+    [
+      5.588,
+      4.085
+    ],
+    [
+      3.334,
+      6.063
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012079286"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,0 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.041,
+    "highestPointM": 13.37
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000567/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012079286"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "paul-schuitemahof-25-amsterdam-1-1000.stl"
+  ]
+}

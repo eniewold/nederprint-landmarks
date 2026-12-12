@@ -1,0 +1,52 @@
+{
+  "name": "Singel 63",
+  "file": "singel-63-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121286.509,
+    487756.779
+  ],
+  "xAxis": [
+    -0.549616501,
+    -0.835417082
+  ],
+  "groundHeight": 43.779,
+  "groundSamplePoints": [
+    [
+      2.729,
+      -1.35
+    ],
+    [
+      4.094,
+      -1.35
+    ],
+    [
+      1.365,
+      -1.35
+    ],
+    [
+      2.729,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167987"
+  ],
+  "description": "Drie vensterassen, een rechter bordes met schuine opgang en een zolderraam tussen de ingezwenkte schouders van de klokgevel. De indeling van de dwarsvleugel en de inspringende binnenplaats volgt de kadastrale grenzen.",
+  "realWorld": {
+    "groundNapM": 0.789,
+    "highestPointM": 15.8
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167987",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track07_Sphere_00011/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-63-amsterdam-1-1000.stl"
+  ]
+}

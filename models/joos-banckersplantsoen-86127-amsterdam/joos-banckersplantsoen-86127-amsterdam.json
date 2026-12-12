@@ -1,0 +1,55 @@
+{
+  "name": "Joos Banckersplantsoen 86–127",
+  "file": "joos-banckersplantsoen-86127-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118844.19,
+    487757.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.165,
+  "groundSamplePoints": [
+    [
+      22.327,
+      14.404
+    ],
+    [
+      27.834,
+      15.41
+    ],
+    [
+      16.821,
+      13.399
+    ],
+    [
+      22.139,
+      15.437
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012096169"
+  ],
+  "description": "De gevel aan de waterzijde is circa 47,35 m breed met een uitstekende daklijst. Het model heeft 16 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.175,
+    "highestPointM": 15.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2017/07/10/TMX7316010203-000362/pano_0000_000419/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012096169"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "joos-banckersplantsoen-86127-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// J.M. van der Meylaan 98 in Amsterdam. RD-assen, lokale meters.
+// Gemeente Amsterdam, panoramabeeld 2025-06-16. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100100091432",
+  origin: [124933.17,486760.54],
+  groundHeight: 44.654,
+  groundSamplePoints: [[1.184,-5.219],[0.599,-5.351],[1.769,-5.087],[1.416,-6.243]],
+  groundNapM: 1.664,
+  source: "Panorama",
+  sourceUrl: "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_12-22-09_01218/equirectangular/panorama_4000.jpg",
+  attribution: "Gemeente Amsterdam, panoramabeeld 2025-06-16. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  sourceNote: "Langwerpig nutsgebouw met vlak dak. Hoogte boven straat visueel geschat op 2.55 m met circa 0.30 m onzekerheid, aan de hand van de gevelprojectie en werkelijke BAG-breedte.",
+  visualHeightM: 2.55,
+  visualUncertaintyM: 0.3,
+  courts: 1,
+  parts: [
+  {
+    vertices: [
+      [-0.284,-4.167,2.55],
+      [1.8896,-3.5323,2.55],
+      [-0.1783,-3.9996,2.55],
+      [-0.1783,-3.9996,-0.55],
+      [1.8896,-3.5323,-0.55],
+      [-0.284,-4.167,-0.55],
+      [0.1873,3.9976,2.445],
+      [-0.1783,-3.9996,2.445],
+      [1.8896,-3.5323,2.445],
+      [0.1873,3.9976,-0.55],
+      [0.293,4.165,2.55],
+      [0.1873,3.9976,2.55],
+      [0.293,4.165,-0.55],
+      [-1.8806,3.5303,2.445],
+      [-1.8806,3.5303,-0.55],
+      [-1.8806,3.5303,2.55],
+      [-2.048,3.636,2.55],
+      [-2.048,3.636,-0.55],
+      [2.057,-3.638,2.55],
+      [2.057,-3.638,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [1,7,2],
+      [7,13,2],
+      [2,13,15],
+      [13,6,15],
+      [15,6,11],
+      [6,8,11],
+      [11,8,1],
+      [8,7,1],
+      [6,7,8],
+      [13,7,6],
+      [10,11,1],
+      [10,15,11],
+      [10,16,15],
+      [16,0,15],
+      [0,2,15],
+      [16,5,0],
+      [5,19,0],
+      [0,19,18],
+      [19,12,18],
+      [18,12,10],
+      [12,17,10],
+      [10,17,16],
+      [17,5,16],
+      [14,5,17],
+      [14,3,5],
+      [3,4,5],
+      [5,4,19],
+      [4,12,19],
+      [4,9,12],
+      [9,14,12],
+      [14,17,12],
+      [9,3,14],
+      [4,3,9],
+      [18,10,1],
+      [18,1,0],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.284,-4.167],[2.057,-3.638]],
+    margin: 0.19,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,1.76,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "j-m-van-der-meylaan-98-amsterdam",
+  name: "J.M. van der Meylaan 98",
+  description: "De gevel aan de waterzijde is circa 2,4 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_12-22-09_01218/equirectangular/panorama_4000.jpg"],
+});

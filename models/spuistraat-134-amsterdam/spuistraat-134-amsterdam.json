@@ -1,0 +1,55 @@
+{
+  "name": "Spuistraat 134",
+  "file": "spuistraat-134-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121118.73,
+    487450.44
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.819,
+  "groundSamplePoints": [
+    [
+      -13.113,
+      5.865
+    ],
+    [
+      -16.135,
+      -5.925
+    ],
+    [
+      -10.091,
+      17.655
+    ],
+    [
+      -14.13,
+      6.126
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165429"
+  ],
+  "description": "De gevel aan de waterzijde is circa 48,68 m breed met een uitstekende daklijst. Het model heeft 17 vensterassen en 7 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.829,
+    "highestPointM": 32.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00337/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165429"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spuistraat-134-amsterdam-1-1000.stl"
+  ]
+}

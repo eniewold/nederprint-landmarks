@@ -1,0 +1,55 @@
+{
+  "name": "Ernest Staesstraat 25–27",
+  "file": "ernest-staesstraat-2527-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    117732.11,
+    487732.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.745,
+  "groundSamplePoints": [
+    [
+      -2.158,
+      -8.176
+    ],
+    [
+      -4.505,
+      -7.561
+    ],
+    [
+      0.19,
+      -8.791
+    ],
+    [
+      -2.424,
+      -9.192
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012140254"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,71 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.755,
+    "highestPointM": 14.56
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/03/29/TMX7316010203-002067/pano_0000_000420/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012140254"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ernest-staesstraat-2527-amsterdam-1-1000.stl"
+  ]
+}

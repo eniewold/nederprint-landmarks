@@ -1,0 +1,55 @@
+{
+  "name": "Scherpenzeelstraat 143–155",
+  "file": "scherpenzeelstraat-143155-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127102.73,
+    478586.39
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.647,
+  "groundSamplePoints": [
+    [
+      0.579,
+      8.622
+    ],
+    [
+      -3.433,
+      8.83
+    ],
+    [
+      4.592,
+      8.413
+    ],
+    [
+      0.633,
+      9.67
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012074686"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,07 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.343,
+    "highestPointM": 11.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_08-17-10_01001/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012074686"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "scherpenzeelstraat-143155-amsterdam-1-1000.stl"
+  ]
+}

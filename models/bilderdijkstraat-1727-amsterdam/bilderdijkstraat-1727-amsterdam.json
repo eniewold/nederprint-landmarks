@@ -1,0 +1,55 @@
+{
+  "name": "Bilderdijkstraat 17–27",
+  "file": "bilderdijkstraat-1727-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119885.22,
+    487224.09
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.194,
+  "groundSamplePoints": [
+    [
+      34.96,
+      4.376
+    ],
+    [
+      41.381,
+      20.329
+    ],
+    [
+      28.539,
+      -11.577
+    ],
+    [
+      35.934,
+      3.984
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012077314"
+  ],
+  "description": "De gevel aan de waterzijde is circa 68,79 m breed met een uitstekende daklijst. Het model heeft 23 vensterassen en 6 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.204,
+    "highestPointM": 25.05
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_0838_Track39_Sphere_00074/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012077314"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bilderdijkstraat-1727-amsterdam-1-1000.stl"
+  ]
+}

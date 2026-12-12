@@ -1,0 +1,56 @@
+{
+  "name": "Singel 40–42",
+  "file": "singel-40-42-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121340.17,
+    487924.65
+  ],
+  "xAxis": [
+    0.566047515,
+    0.824372616
+  ],
+  "groundHeight": 43.827,
+  "groundSamplePoints": [
+    [
+      5.6883,
+      -1.3503
+    ],
+    [
+      2.8447,
+      -1.3498
+    ],
+    [
+      8.5328,
+      -1.3501
+    ],
+    [
+      5.6889,
+      -2.4004
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171072"
+  ],
+  "description": "Dubbelpand met twee gescheiden langskappen. Links een hogere kroonlijst en voordeur op de bel-etage, rechts een bredere kelderdeur en vier rijen ramen.",
+  "realWorld": {
+    "groundNapM": 0.837,
+    "facadeWidthM": 11.3771,
+    "highestPointM": 18.73
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00914/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171072",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-40-42-amsterdam-1-1000.stl"
+  ]
+}

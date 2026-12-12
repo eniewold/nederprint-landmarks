@@ -1,0 +1,105 @@
+// Lindengracht 239 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173262",
+  origin: [120532.13,488080.6],
+  groundHeight: 43.549,
+  groundSamplePoints: [[-1.028,4.832],[-2.454,4.456],[0.398,5.209],[-1.296,5.848]],
+  groundNapM: 0.559,
+  parts: [
+  {
+    vertices: [
+      [2.199,3.857,-0.55],
+      [3.477,-2.959,-0.55],
+      [-2.096,-4.284,-0.55],
+      [-3.559,2.878,-0.55],
+      [2.131,4.272,-0.55],
+      [0.659,-3.628,-0.55],
+      [-0.74,-3.96,-0.55],
+      [-2.768,-0.997,-0.55],
+      [-0.657,3.589,-0.55],
+      [-0.657,3.589,17.847],
+      [-3.559,2.878,12.624],
+      [2.131,4.272,12.701],
+      [-2.096,-4.284,15.264],
+      [-0.74,-3.96,15.326],
+      [0.659,-3.628,17.841],
+      [-2.12,-0.76,15.164],
+      [-2.12,-0.76,13.958],
+      [-2.768,-0.997,12.767],
+      [-2.768,-0.997,15.137],
+      [3.477,-2.959,12.648],
+      [2.199,3.857,12.715],
+      [-1.034,-2.531,15.27],
+    ],
+    faces: [
+      [0,1,5],
+      [6,2,7],
+      [7,3,8],
+      [8,4,0],
+      [7,5,6],
+      [5,7,8],
+      [5,8,0],
+      [3,10,8],
+      [9,8,10],
+      [8,9,11],
+      [11,4,8],
+      [12,2,6],
+      [6,13,12],
+      [13,6,5],
+      [5,14,13],
+      [17,18,16],
+      [15,16,18],
+      [10,3,7],
+      [7,17,10],
+      [17,7,2],
+      [17,12,18],
+      [12,17,2],
+      [19,5,1],
+      [5,19,14],
+      [4,11,0],
+      [20,0,11],
+      [0,20,19],
+      [19,1,0],
+      [15,21,16],
+      [20,11,9],
+      [14,19,9],
+      [20,9,19],
+      [12,13,21],
+      [15,18,21],
+      [12,21,18],
+      [21,13,14],
+      [16,9,10],
+      [10,17,16],
+      [9,21,14],
+      [21,9,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.169,4.28],[-3.535,2.774]],
+    margin: 0.24,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,3.21,0.72],[4.4,6.57,0.65],[7.58,9.75,0.65],[10.76,12.93,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.57,
+    sill: false,
+    ledge: 3.73,
+    top: {"center":2.95,"width":4.82,"peak":18.31,"eave":13.42,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lindengracht-239-amsterdam",
+  name: "Lindengracht 239",
+  description: "De gevel aan de waterzijde is circa 5,9 m breed met tuitgevel. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01738/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

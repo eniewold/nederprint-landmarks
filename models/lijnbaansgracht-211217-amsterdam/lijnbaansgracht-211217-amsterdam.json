@@ -1,0 +1,53 @@
+{
+  "name": "Lijnbaansgracht 211–217",
+  "file": "lijnbaansgracht-211217-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120454.67,
+    486689.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.417,
+  "groundSamplePoints": [
+    [
+      -12.142,
+      1.366
+    ],
+    [
+      -7.737,
+      -8.439
+    ],
+    [
+      -16.547,
+      11.171
+    ],
+    [
+      -2.785,
+      -19.055
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169615"
+  ],
+  "description": "De gevel aan de waterzijde is circa 46,87 m breed met een uitstekende daklijst. Het model heeft 21 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.427,
+    "highestPointM": 17.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01859/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=120431,486665,120480,486717&WIDTH=98&HEIGHT=104&FORMAT=GeoTIFF"
+  ],
+  "attribution": "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  "printFiles": [
+    "lijnbaansgracht-211217-amsterdam-1-1000.stl"
+  ]
+}

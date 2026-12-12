@@ -1,0 +1,55 @@
+{
+  "name": "Da Costakade 170",
+  "file": "da-costakade-170-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119975.8,
+    486763.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.363,
+  "groundSamplePoints": [
+    [
+      8.454,
+      5.001
+    ],
+    [
+      7.038,
+      8.412
+    ],
+    [
+      9.871,
+      1.589
+    ],
+    [
+      9.424,
+      5.403
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012236441"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,78 m breed. Het model heeft 7 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.373,
+    "highestPointM": 18.29
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_10-53-44_00668/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012236441"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "da-costakade-170-amsterdam-1-1000.stl"
+  ]
+}

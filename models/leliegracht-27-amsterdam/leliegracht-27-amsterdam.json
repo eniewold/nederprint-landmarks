@@ -1,0 +1,55 @@
+{
+  "name": "Leliegracht 27",
+  "file": "leliegracht-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120884.85,
+    487584.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.278,
+  "groundSamplePoints": [
+    [
+      3.873,
+      6.738
+    ],
+    [
+      4.873,
+      6.15
+    ],
+    [
+      2.873,
+      7.325
+    ],
+    [
+      4.405,
+      7.643
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571489"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,64 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.288,
+    "highestPointM": 16.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01510/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012571489"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leliegracht-27-amsterdam-1-1000.stl"
+  ]
+}

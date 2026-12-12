@@ -1,0 +1,51 @@
+{
+  "name": "Zeeburgerpad 19",
+  "file": "zeeburgerpad-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123900.33,
+    486662.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.685,
+  "groundSamplePoints": [
+    [
+      -0.129,
+      11.622
+    ],
+    [
+      -3.347,
+      11.589
+    ],
+    [
+      3.088,
+      11.656
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180829"
+  ],
+  "description": "De gevel aan de waterzijde is circa 12,87 m breed met een uitstekende daklijst. Het model heeft 9 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.695,
+    "highestPointM": 7.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001983/pano_0001_000176/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180829"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeeburgerpad-19-amsterdam-1-1000.stl"
+  ]
+}

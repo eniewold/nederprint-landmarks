@@ -1,0 +1,55 @@
+{
+  "name": "Krom Boomssloot 29",
+  "file": "krom-boomssloot-29-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122006.28,
+    487233.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.705,
+  "groundSamplePoints": [
+    [
+      -3.646,
+      2.168
+    ],
+    [
+      -4.243,
+      0.383
+    ],
+    [
+      -3.048,
+      3.953
+    ],
+    [
+      -4.641,
+      2.501
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182798"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,53 m breed. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.715,
+    "highestPointM": 13.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_01119/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182798"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "krom-boomssloot-29-amsterdam-1-1000.stl"
+  ]
+}

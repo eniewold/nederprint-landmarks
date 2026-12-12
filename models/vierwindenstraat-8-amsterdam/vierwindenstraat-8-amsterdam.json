@@ -1,0 +1,47 @@
+{
+  "name": "Vierwindenstraat 8",
+  "file": "vierwindenstraat-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120958.54,
+    489006.15
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.941,
+  "groundSamplePoints": [
+    [
+      4.527,
+      11.929
+    ],
+    [
+      5.575,
+      11.999
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176999"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,13 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.049,
+    "highestPointM": 7.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/21/TMX7316010203-001973/pano_0000_000130/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176999"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vierwindenstraat-8-amsterdam-1-1000.stl"
+  ]
+}

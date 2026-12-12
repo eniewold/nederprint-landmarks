@@ -1,0 +1,107 @@
+// Prinsengracht 357 · pand 173595 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173595",
+  origin: [120686.97,487237.51],
+  groundHeight: 43.506,
+  groundSamplePoints: [[-10.827,0.686],[-10.726,2.041],[-10.928,-0.67],[-11.874,0.764]],
+  groundNapM: 0.516,
+  courts: 0,
+  voids: "Delen binnen de BAG-omtrek zonder bevestigd dak zijn opengelaten. Dit betreft circa 12 m².",
+  parts: [
+  {
+    vertices: [
+      [8.688,-0.537,-0.55],
+      [9.508,-0.28,-0.55],
+      [9.284,-3.281,-0.55],
+      [-9.681,-2.112,-0.55],
+      [-9.278,3.311,-0.55],
+      [3.782,2.506,-0.55],
+      [3.568,-0.14,-0.55],
+      [3.547,-2.928,-0.55],
+      [-9.459,0.871,-0.55],
+      [3.547,-2.928,6.593],
+      [9.284,-3.281,6.56],
+      [-9.681,-2.112,12.686],
+      [3.547,-2.928,13.056],
+      [3.782,2.506,13.764],
+      [-9.278,3.311,13.976],
+      [-9.459,0.871,17.155],
+      [3.568,-0.14,17.211],
+      [3.568,-0.14,6.633],
+      [8.688,-0.537,6.602],
+      [3.51,-0.844,6.623],
+      [3.51,-0.844,16.154],
+      [9.508,-0.28,6.602],
+    ],
+    faces: [
+      [0,1,2],
+      [6,3,8],
+      [6,4,5],
+      [7,0,2],
+      [3,6,7],
+      [4,6,8],
+      [0,7,6],
+      [10,7,2],
+      [7,10,9],
+      [9,3,7],
+      [9,12,11],
+      [3,9,11],
+      [4,14,13],
+      [13,5,4],
+      [11,8,3],
+      [8,11,15],
+      [14,4,8],
+      [8,15,14],
+      [5,13,17],
+      [17,6,5],
+      [16,17,13],
+      [6,17,18],
+      [18,0,6],
+      [19,20,12],
+      [12,9,19],
+      [1,21,10],
+      [10,2,1],
+      [17,16,20],
+      [20,19,17],
+      [0,18,21],
+      [21,1,0],
+      [13,14,16],
+      [15,16,14],
+      [20,16,15],
+      [20,11,12],
+      [11,20,15],
+      [9,10,18],
+      [17,19,18],
+      [21,18,10],
+      [9,18,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-9.279,3.297],[-9.683,-2.126]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,4.19,0.72],[4.71,6.97,0.58],[7.87,10.14,0.58],[11.04,13.3,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.22,
+    sill: true,
+    ledge: 4.43,
+    top: {"center":2.72,"width":4.36,"peak":16.81,"eave":14.07,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-357-12173595-amsterdam",
+  name: "Prinsengracht 357 · pand 173595",
+  description: "De gevel aan de waterzijde is circa 5,44 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02852/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

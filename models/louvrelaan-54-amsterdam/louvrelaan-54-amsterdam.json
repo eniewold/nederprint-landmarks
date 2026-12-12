@@ -1,0 +1,55 @@
+{
+  "name": "Louvrelaan 54",
+  "file": "louvrelaan-54-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    117067.01,
+    486855.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.307,
+  "groundSamplePoints": [
+    [
+      -0.081,
+      6.283
+    ],
+    [
+      1.306,
+      6.299
+    ],
+    [
+      -1.468,
+      6.267
+    ],
+    [
+      -0.093,
+      7.333
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012100671"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,55 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.683,
+    "highestPointM": 8.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_25_07_10_15_00795/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012100671"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "louvrelaan-54-amsterdam-1-1000.stl"
+  ]
+}

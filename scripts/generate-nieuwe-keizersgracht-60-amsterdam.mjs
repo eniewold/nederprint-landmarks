@@ -1,0 +1,105 @@
+// Nieuwe Keizersgracht 60 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169737",
+  origin: [122150.7,486427.61],
+  groundHeight: 43.718,
+  groundSamplePoints: [[-3.457,10.204],[-4.814,9.807],[-2.1,10.6],[-3.752,11.212]],
+  groundNapM: 0.728,
+  parts: [
+  {
+    vertices: [
+      [-5.791,8.129,-0.55],
+      [-0.393,9.812,-0.55],
+      [6.105,-11.285,-0.55],
+      [3.338,-12.138,-0.55],
+      [0.847,-4.053,-0.55],
+      [-1.828,-4.878,-0.55],
+      [3.659,-3.346,-0.55],
+      [0.896,-4.212,-0.55],
+      [-2.954,9.014,-0.55],
+      [-5.791,8.129,12.483],
+      [-1.828,-4.878,12.447],
+      [0.847,-4.053,17.276],
+      [0.896,-4.212,9.463],
+      [3.338,-12.138,9.312],
+      [6.105,-11.285,9.32],
+      [-2.954,9.014,17.607],
+      [0.896,-4.212,17.276],
+      [1.116,-4.143,9.464],
+      [1.116,-4.143,17.673],
+      [3.659,-3.346,9.471],
+      [3.659,-3.346,13.371],
+      [-0.393,9.812,13.279],
+    ],
+    faces: [
+      [4,5,0],
+      [4,8,1],
+      [7,2,3],
+      [8,4,0],
+      [2,7,6],
+      [6,4,1],
+      [4,6,7],
+      [10,0,5],
+      [0,10,9],
+      [10,5,4],
+      [4,11,10],
+      [13,7,3],
+      [7,13,12],
+      [13,3,2],
+      [2,14,13],
+      [0,9,8],
+      [15,8,9],
+      [12,4,7],
+      [12,16,11],
+      [4,12,11],
+      [16,12,17],
+      [17,18,16],
+      [20,17,19],
+      [17,20,18],
+      [6,19,14],
+      [14,2,6],
+      [1,21,19],
+      [19,6,1],
+      [20,19,21],
+      [8,15,21],
+      [21,1,8],
+      [12,13,17],
+      [19,17,14],
+      [14,17,13],
+      [11,15,9],
+      [9,10,11],
+      [11,16,18],
+      [15,11,18],
+      [18,20,15],
+      [21,15,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.365,9.701],[-5.792,8.115]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.81,4.15,0.72],[5.23,7.47,0.58],[8.37,10.6,0.58],[11.5,13.74,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.1,
+    sill: true,
+    ledge: 4.39,
+    top: {"center":2.83,"width":4.57,"peak":20.28,"eave":13.95,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-keizersgracht-60-amsterdam",
+  name: "Nieuwe Keizersgracht 60",
+  description: "De gevel aan de waterzijde is circa 5,65 m breed met halsgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02627/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

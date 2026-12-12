@@ -1,0 +1,55 @@
+{
+  "name": "Herengracht 90",
+  "file": "herengracht-90-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121087.22,
+    487770.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.224,
+  "groundSamplePoints": [
+    [
+      11.379,
+      -6.353
+    ],
+    [
+      10.658,
+      -7.592
+    ],
+    [
+      12.099,
+      -5.114
+    ],
+    [
+      12.286,
+      -6.881
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175701"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,73 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.234,
+    "highestPointM": 16.83
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_0939_Track01_Sphere_00626/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175701"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herengracht-90-amsterdam-1-1000.stl"
+  ]
+}

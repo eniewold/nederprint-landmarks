@@ -1,0 +1,55 @@
+{
+  "name": "Honthorststraat 25–27",
+  "file": "honthorststraat-2527-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120850.07,
+    485681.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.649,
+  "groundSamplePoints": [
+    [
+      19.607,
+      3.733
+    ],
+    [
+      19.775,
+      5.269
+    ],
+    [
+      20.45,
+      4.36
+    ],
+    [
+      18.932,
+      4.643
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012162222"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,36 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.659,
+    "highestPointM": 15.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_08-09-56_01629/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012162222"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "honthorststraat-2527-amsterdam-1-1000.stl"
+  ]
+}

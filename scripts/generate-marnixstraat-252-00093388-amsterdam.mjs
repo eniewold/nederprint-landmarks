@@ -1,0 +1,105 @@
+// Marnixstraat 252 · pand 093388 in Amsterdam. RD-assen, lokale meters.
+// Gemeente Amsterdam, panoramabeeld 2025-07-03. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100100093388",
+  origin: [120288.95,486918.85],
+  groundHeight: 44.369,
+  groundSamplePoints: [[2.42,0.95],[2.833,-0.109],[2.006,2.01],[3.398,1.332]],
+  groundNapM: 1.379,
+  source: "Panorama",
+  sourceUrl: "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00262/equirectangular/panorama_4000.jpg",
+  attribution: "Gemeente Amsterdam, panoramabeeld 2025-07-03. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  sourceNote: "Kroonlijst boven het brede uitgifteloket. De AHN5-meting boven de kiosk ligt rond 3,29 m. Hoogte boven straat visueel geschat op 3.24 m met circa 0.25 m onzekerheid, aan de hand van de gevelprojectie en werkelijke BAG-breedte.",
+  visualHeightM: 3.24,
+  visualUncertaintyM: 0.25,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-0.2605,-2.3867,3.135],
+      [1.8077,-1.5795,3.135],
+      [-1.8127,1.5885,3.135],
+      [-1.8127,1.5885,-0.55],
+      [1.8077,-1.5795,-0.55],
+      [-0.2605,-2.3867,-0.55],
+      [0.2555,2.3966,3.135],
+      [0.2555,2.3966,-0.55],
+      [1.989,-1.659,3.24],
+      [0.2555,2.3966,3.24],
+      [1.8077,-1.5795,3.24],
+      [1.989,-1.659,-0.55],
+      [-1.994,1.668,3.24],
+      [-1.8127,1.5885,3.24],
+      [-1.994,1.668,-0.55],
+      [-0.2605,-2.3867,3.24],
+      [-0.34,-2.568,3.24],
+      [-0.34,-2.568,-0.55],
+      [0.335,2.578,3.24],
+      [0.335,2.578,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [6,2,1],
+      [2,6,13],
+      [13,6,9],
+      [6,1,9],
+      [9,1,10],
+      [1,0,10],
+      [10,0,15],
+      [0,2,15],
+      [15,2,13],
+      [12,15,13],
+      [16,15,12],
+      [16,10,15],
+      [8,10,16],
+      [8,9,10],
+      [8,18,9],
+      [18,12,9],
+      [12,13,9],
+      [18,14,12],
+      [14,17,12],
+      [12,17,16],
+      [17,11,16],
+      [16,11,8],
+      [11,19,8],
+      [8,19,18],
+      [19,14,18],
+      [7,14,19],
+      [7,3,14],
+      [3,5,14],
+      [14,5,17],
+      [5,4,17],
+      [17,4,11],
+      [4,7,11],
+      [7,19,11],
+      [4,3,7],
+      [3,4,5],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.989,-1.659],[0.335,2.578]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.45,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-252-00093388-amsterdam",
+  name: "Marnixstraat 252 · pand 093388",
+  description: "De gevel aan de waterzijde is circa 4,55 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00262/equirectangular/panorama_4000.jpg"],
+});

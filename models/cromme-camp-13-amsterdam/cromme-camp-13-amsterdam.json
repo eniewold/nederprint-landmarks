@@ -1,0 +1,55 @@
+{
+  "name": "Cromme Camp 13",
+  "file": "cromme-camp-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115047.58,
+    485951.44
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.24,
+  "groundSamplePoints": [
+    [
+      1.442,
+      -4.477
+    ],
+    [
+      2.982,
+      -3.983
+    ],
+    [
+      -0.098,
+      -4.972
+    ],
+    [
+      1.763,
+      -5.477
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012064407"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,47 m breed. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.75,
+    "highestPointM": 5.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_23_10_57_25_00978/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012064407"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "cromme-camp-13-amsterdam-1-1000.stl"
+  ]
+}

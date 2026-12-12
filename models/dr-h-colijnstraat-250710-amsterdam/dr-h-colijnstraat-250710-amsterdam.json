@@ -1,0 +1,55 @@
+{
+  "name": "Dr. H. Colijnstraat 250–710",
+  "file": "dr-h-colijnstraat-250710-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115529.96,
+    488330.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.231,
+  "groundSamplePoints": [
+    [
+      1.423,
+      -70.71
+    ],
+    [
+      -7.211,
+      -70.896
+    ],
+    [
+      10.058,
+      -70.524
+    ],
+    [
+      1.446,
+      -71.76
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012078944"
+  ],
+  "description": "De gevel aan de waterzijde is circa 34,54 m breed met een uitstekende daklijst. Het model heeft 12 vensterassen en 11 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.759,
+    "highestPointM": 36.83
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-02_10-16-10_00069/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012078944"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "dr-h-colijnstraat-250710-amsterdam-1-1000.stl"
+  ]
+}

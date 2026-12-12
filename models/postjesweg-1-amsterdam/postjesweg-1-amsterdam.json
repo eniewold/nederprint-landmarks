@@ -1,0 +1,47 @@
+{
+  "name": "Postjesweg 1",
+  "file": "postjesweg-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119016.71,
+    486409.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.877,
+  "groundSamplePoints": [
+    [
+      -2.167,
+      -34.238
+    ],
+    [
+      -1.244,
+      -34.739
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012154874"
+  ],
+  "description": "De gevel aan de waterzijde is circa 39,23 m breed met een uitstekende daklijst. Het model heeft 18 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.113,
+    "highestPointM": 24.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/14/TMX7316010203-001953/pano_0000_000109/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012154874"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "postjesweg-1-amsterdam-1-1000.stl"
+  ]
+}

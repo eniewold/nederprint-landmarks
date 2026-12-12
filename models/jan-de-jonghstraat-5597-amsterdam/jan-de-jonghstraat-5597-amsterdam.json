@@ -1,0 +1,55 @@
+{
+  "name": "Jan de Jonghstraat 55–97",
+  "file": "jan-de-jonghstraat-5597-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    116699.3,
+    488091.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.108,
+  "groundSamplePoints": [
+    [
+      -23.572,
+      5.866
+    ],
+    [
+      -24.438,
+      2.58
+    ],
+    [
+      -22.705,
+      9.153
+    ],
+    [
+      -22.556,
+      5.599
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012080209"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,49 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.118,
+    "highestPointM": 11.01
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20240920_0946_Track59_Sphere_00247/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012080209"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jan-de-jonghstraat-5597-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Weteringschans 207",
+  "file": "weteringschans-207-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121403.68,
+    485863.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.399,
+  "groundSamplePoints": [
+    [
+      -3.259,
+      5.397
+    ],
+    [
+      4.157,
+      4.666
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179519"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,8 m breed met tuitgevel. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.409,
+    "highestPointM": 15.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001974/pano_0000_001242/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179519"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weteringschans-207-amsterdam-1-1000.stl"
+  ]
+}

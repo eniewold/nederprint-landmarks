@@ -1,0 +1,110 @@
+// Bilderdijkpark 1 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012156892",
+  origin: [119788.02,487270.68],
+  groundHeight: 43.406,
+  groundSamplePoints: [[3.72,4.874],[-6.482,1.452]],
+  groundNapM: 0.416,
+  parts: [
+  {
+    vertices: [
+      [3.522,1.397,-0.55],
+      [4.035,1.561,-0.55],
+      [5.47,-2.944,-0.55],
+      [-2.187,-5.448,-0.55],
+      [-3.646,-0.905,-0.55],
+      [-4.138,-1.062,-0.55],
+      [-5.569,2.897,-0.55],
+      [2.091,5.427,-0.55],
+      [3.429,1.658,-0.55],
+      [-3.646,-0.905,4.902],
+      [-2.187,-5.448,4.989],
+      [-3.646,-0.905,6.297],
+      [3.429,1.658,4.889],
+      [3.429,1.658,6.072],
+      [2.091,5.427,3.292],
+      [5.47,-2.944,4.98],
+      [-5.569,2.897,3.373],
+      [-4.138,-1.062,6.299],
+      [4.035,1.561,4.894],
+      [3.522,1.397,4.894],
+    ],
+    faces: [
+      [0,1,2],
+      [0,3,4],
+      [4,5,6],
+      [4,7,8],
+      [3,0,2],
+      [7,4,6],
+      [8,0,4],
+      [9,4,3],
+      [3,10,9],
+      [13,9,12],
+      [9,13,11],
+      [7,14,8],
+      [12,8,14],
+      [13,12,14],
+      [15,3,2],
+      [3,15,10],
+      [16,6,5],
+      [5,17,16],
+      [6,16,14],
+      [14,7,6],
+      [0,19,18],
+      [18,1,0],
+      [1,18,2],
+      [15,2,18],
+      [9,5,4],
+      [9,11,17],
+      [5,9,17],
+      [8,12,0],
+      [19,0,12],
+      [14,16,11],
+      [11,13,14],
+      [17,11,16],
+      [15,18,19],
+      [9,10,19],
+      [19,12,9],
+      [15,19,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.09,5.43],[-5.57,2.9]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.99,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: 3.63,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[5.468,-2.941],[2.09,5.43]],
+    margin: 0.71,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.7,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bilderdijkpark-1-amsterdam",
+  name: "Bilderdijkpark 1",
+  description: "De gevel aan de waterzijde is circa 8,07 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001967/pano_0000_000874/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

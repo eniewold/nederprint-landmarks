@@ -1,0 +1,55 @@
+{
+  "name": "Leliegracht 41",
+  "file": "leliegracht-41-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120793.46,
+    487631
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.373,
+  "groundSamplePoints": [
+    [
+      6.341,
+      11.452
+    ],
+    [
+      5.071,
+      12.17
+    ],
+    [
+      7.611,
+      10.733
+    ],
+    [
+      5.824,
+      10.537
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172361"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,84 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.383,
+    "highestPointM": 16.21
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_03208/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172361"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leliegracht-41-amsterdam-1-1000.stl"
+  ]
+}

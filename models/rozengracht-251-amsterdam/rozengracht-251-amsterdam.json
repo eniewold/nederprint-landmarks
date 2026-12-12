@@ -1,0 +1,55 @@
+{
+  "name": "Rozengracht 251",
+  "file": "rozengracht-251-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120118.38,
+    487225.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.625,
+  "groundSamplePoints": [
+    [
+      -4.522,
+      -1.248
+    ],
+    [
+      -3.674,
+      -4.507
+    ],
+    [
+      -5.37,
+      2.01
+    ],
+    [
+      -5.538,
+      -1.513
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169816"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,47 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.635,
+    "highestPointM": 15.11
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/06/28/TMX7316010203-002637/pano_0001_000001/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169816"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-251-amsterdam-1-1000.stl"
+  ]
+}

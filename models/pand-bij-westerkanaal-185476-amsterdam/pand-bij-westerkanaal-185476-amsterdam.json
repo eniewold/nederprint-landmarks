@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Westerkanaal (185476)",
+  "file": "pand-bij-westerkanaal-185476-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120831.68,
+    489113.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.423,
+  "groundSamplePoints": [
+    [
+      -3.859,
+      0.446
+    ],
+    [
+      -3.52,
+      1.646
+    ],
+    [
+      -4.199,
+      -0.755
+    ],
+    [
+      -4.87,
+      0.731
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185476"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,99 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.433,
+    "highestPointM": 3.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_10-48-55_00158/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185476"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-westerkanaal-185476-amsterdam-1-1000.stl"
+  ]
+}

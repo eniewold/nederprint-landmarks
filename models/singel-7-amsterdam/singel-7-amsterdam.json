@@ -1,0 +1,52 @@
+{
+  "name": "Singel 7",
+  "file": "singel-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121405.882,
+    487933.61
+  ],
+  "xAxis": [
+    -0.57637317,
+    -0.817186618
+  ],
+  "groundHeight": 43.796,
+  "groundSamplePoints": [
+    [
+      0.507,
+      -1.35
+    ],
+    [
+      0.253,
+      -1.35
+    ],
+    [
+      0.76,
+      -1.35
+    ],
+    [
+      0.507,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179413"
+  ],
+  "description": "De volledige Singelgevel is circa 1,01 m breed. De deur, het bovenlicht en het venster zitten vóór de uitwaaierende bouwmassa. Aan de Jeroenensteeg staat de brede klokgevel met drie assen en een poort. Een dunne hoge meetstrook van de buurmuur is teruggebracht tot het niveau van het eigen dak.",
+  "realWorld": {
+    "groundNapM": 0.806,
+    "highestPointM": 13.54
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179413",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01176/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-7-amsterdam-1-1000.stl"
+  ]
+}

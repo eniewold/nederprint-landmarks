@@ -1,0 +1,55 @@
+{
+  "name": "Reguliersgracht 104",
+  "file": "reguliersgracht-104-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121497.37,
+    486037.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.727,
+  "groundSamplePoints": [
+    [
+      36.597,
+      -18.415
+    ],
+    [
+      36.472,
+      -14.851
+    ],
+    [
+      36.721,
+      -21.979
+    ],
+    [
+      37.646,
+      -18.378
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169076"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,26 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.737,
+    "highestPointM": 22.71
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00760/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169076"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersgracht-104-amsterdam-1-1000.stl"
+  ]
+}

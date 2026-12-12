@@ -1,0 +1,55 @@
+{
+  "name": "Wethouder Van Wijckstraat 70–74",
+  "file": "wethouder-van-wijckstraat-7074-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128132.26,
+    478622.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.132,
+  "groundSamplePoints": [
+    [
+      -0.139,
+      -7.397
+    ],
+    [
+      -2.273,
+      -7.397
+    ],
+    [
+      1.995,
+      -7.397
+    ],
+    [
+      -0.139,
+      -8.447
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012112762"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,7 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.858,
+    "highestPointM": 5.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_12-30-50_00329/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012112762"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wethouder-van-wijckstraat-7074-amsterdam-1-1000.stl"
+  ]
+}

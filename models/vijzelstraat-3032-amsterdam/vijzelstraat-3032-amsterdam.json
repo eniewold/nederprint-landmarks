@@ -1,0 +1,55 @@
+{
+  "name": "Vijzelstraat 30–32",
+  "file": "vijzelstraat-3032-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121286.03,
+    486414.25
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.251,
+  "groundSamplePoints": [
+    [
+      8.613,
+      51.623
+    ],
+    [
+      1.295,
+      53.264
+    ],
+    [
+      15.931,
+      49.981
+    ],
+    [
+      8.843,
+      52.647
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165077"
+  ],
+  "description": "De gevel aan de waterzijde is circa 30,0 m breed met een uitstekende daklijst. Het model heeft 14 vensterassen en 9 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.261,
+    "highestPointM": 40.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00445/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165077"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vijzelstraat-3032-amsterdam-1-1000.stl"
+  ]
+}

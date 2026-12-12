@@ -1,0 +1,55 @@
+{
+  "name": "Lijnbaansgracht 150–152",
+  "file": "lijnbaansgracht-150152-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120268.22,
+    487132.22
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.092,
+  "groundSamplePoints": [
+    [
+      -8.777,
+      -5.748
+    ],
+    [
+      -10.475,
+      -1.722
+    ],
+    [
+      -7.08,
+      -9.774
+    ],
+    [
+      -9.79,
+      -3.023
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174294"
+  ],
+  "description": "De gevel aan de waterzijde is circa 17,48 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.102,
+    "highestPointM": 14.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01315/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174294"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lijnbaansgracht-150152-amsterdam-1-1000.stl"
+  ]
+}

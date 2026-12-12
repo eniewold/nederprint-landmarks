@@ -1,0 +1,55 @@
+{
+  "name": "Mauritskade 111",
+  "file": "mauritskade-111-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123611.34,
+    486493.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.203,
+  "groundSamplePoints": [
+    [
+      -4.95,
+      5.698
+    ],
+    [
+      -6.105,
+      4.706
+    ],
+    [
+      -3.795,
+      6.691
+    ],
+    [
+      -5.634,
+      6.495
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012159450"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,09 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.213,
+    "highestPointM": 16.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00770/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012159450"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "mauritskade-111-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Stoutenburggracht 11–17",
+  "file": "stoutenburggracht-1117-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127467.02,
+    478551.92
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.964,
+  "groundSamplePoints": [
+    [
+      -1.158,
+      8.46
+    ],
+    [
+      -1.158,
+      9.51
+    ],
+    [
+      -4.133,
+      8.462
+    ],
+    [
+      1.817,
+      8.459
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012143835"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,32 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.026,
+    "highestPointM": 10.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-12_07-40-24_00468/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012143835"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "stoutenburggracht-1117-amsterdam-1-1000.stl"
+  ]
+}

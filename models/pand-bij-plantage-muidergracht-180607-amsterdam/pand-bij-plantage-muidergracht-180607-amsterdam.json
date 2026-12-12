@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Plantage Muidergracht (180607)",
+  "file": "pand-bij-plantage-muidergracht-180607-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123121.39,
+    486379.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.666,
+  "groundSamplePoints": [
+    [
+      0.534,
+      -6.162
+    ],
+    [
+      -3.016,
+      -8.516
+    ],
+    [
+      4.083,
+      -3.808
+    ],
+    [
+      1.114,
+      -7.037
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180607"
+  ],
+  "description": "De gevel aan de waterzijde is circa 29,19 m breed met een uitstekende daklijst. Het model heeft 13 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.676,
+    "highestPointM": 10.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000834/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180607"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-plantage-muidergracht-180607-amsterdam-1-1000.stl"
+  ]
+}

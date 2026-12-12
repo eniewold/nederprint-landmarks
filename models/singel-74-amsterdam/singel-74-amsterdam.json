@@ -1,0 +1,56 @@
+{
+  "name": "Singel 74",
+  "file": "singel-74-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121280.989,
+    487838.16
+  ],
+  "xAxis": [
+    0.560015379,
+    0.828482212
+  ],
+  "groundHeight": 43.918,
+  "groundSamplePoints": [
+    [
+      2.643,
+      -1.3493
+    ],
+    [
+      1.3214,
+      -1.3495
+    ],
+    [
+      3.9637,
+      -1.3498
+    ],
+    [
+      2.643,
+      -2.3994
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167989"
+  ],
+  "description": "Halsgevel met opgaande schouders, centrale zolderopening, een brede pui, rechterdeur en een overstek boven de bel-etage.",
+  "realWorld": {
+    "groundNapM": 0.928,
+    "facadeWidthM": 5.2856,
+    "highestPointM": 19.5
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00936/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167989",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-74-amsterdam-1-1000.stl"
+  ]
+}

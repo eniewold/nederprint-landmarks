@@ -1,0 +1,55 @@
+{
+  "name": "Hoekenes 80",
+  "file": "hoekenes-80-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115140.47,
+    485214.5
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.492,
+  "groundSamplePoints": [
+    [
+      -6.581,
+      -4.138
+    ],
+    [
+      -6.428,
+      -4.619
+    ],
+    [
+      -6.735,
+      -3.658
+    ],
+    [
+      -7.581,
+      -4.458
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012131795"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,38 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.498,
+    "highestPointM": 5.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/15/TMX7316010203-001958/pano_0000_000291/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012131795"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hoekenes-80-amsterdam-1-1000.stl"
+  ]
+}

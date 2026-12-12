@@ -1,0 +1,52 @@
+{
+  "name": "Singel 17",
+  "file": "singel-17-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121375.479,
+    487888.309
+  ],
+  "xAxis": [
+    -0.568481019,
+    -0.822696378
+  ],
+  "groundHeight": 43.793,
+  "groundSamplePoints": [
+    [
+      6.886,
+      -1.35
+    ],
+    [
+      3.443,
+      -1.35
+    ],
+    [
+      6.886,
+      -2.4
+    ],
+    [
+      10.329,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179407"
+  ],
+  "description": "Drie geveldelen met afzonderlijke kroonlijsten. De linker gevel heeft drie assen met markiezen, het smallere middendeel heeft twee assen en de rechter hotelingang brede vensters met balkons. Luifels en de stoep zijn massief afgeschuind.",
+  "realWorld": {
+    "groundNapM": 0.803,
+    "highestPointM": 15.12
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179407",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01152/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-17-amsterdam-1-1000.stl"
+  ]
+}

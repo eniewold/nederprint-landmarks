@@ -1,0 +1,56 @@
+{
+  "name": "Singel 6",
+  "file": "singel-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121434.855,
+    488062.31
+  ],
+  "xAxis": [
+    0.57137639,
+    0.820688138
+  ],
+  "groundHeight": 45.564,
+  "groundSamplePoints": [
+    [
+      2.8177,
+      -1.3501
+    ],
+    [
+      4.2264,
+      -1.3503
+    ],
+    [
+      1.409,
+      -1.35
+    ],
+    [
+      2.8178,
+      -2.4004
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178167"
+  ],
+  "description": "Halsgevel met ronde bekroning, twee smallere vensterassen naast de middenas en een driedelige hoge cafépui.",
+  "realWorld": {
+    "groundNapM": 2.574,
+    "facadeWidthM": 5.6355,
+    "highestPointM": 17.97
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01226/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178167",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-6-amsterdam-1-1000.stl"
+  ]
+}

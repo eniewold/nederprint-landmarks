@@ -1,0 +1,55 @@
+{
+  "name": "Seranggracht 8",
+  "file": "seranggracht-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124049.53,
+    487885.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.501,
+  "groundSamplePoints": [
+    [
+      6.673,
+      -1.948
+    ],
+    [
+      6.993,
+      -0.853
+    ],
+    [
+      6.354,
+      -3.042
+    ],
+    [
+      7.681,
+      -2.242
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012135503"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,56 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.511,
+    "highestPointM": 13.13
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_08-26-12_02984/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012135503"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "seranggracht-8-amsterdam-1-1000.stl"
+  ]
+}

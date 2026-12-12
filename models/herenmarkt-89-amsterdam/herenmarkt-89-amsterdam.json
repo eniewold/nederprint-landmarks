@@ -1,0 +1,53 @@
+{
+  "name": "Herenmarkt 89",
+  "file": "herenmarkt-89-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121267.75,
+    488093.15
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.772,
+  "groundSamplePoints": [
+    [
+      -0.9,
+      -2.202
+    ],
+    [
+      -0.304,
+      -2.446
+    ],
+    [
+      -1.496,
+      -1.958
+    ],
+    [
+      -1.297,
+      -3.174
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571025"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,57 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.782,
+    "highestPointM": 2.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02602/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02602/equirectangular/panorama_4000.jpg"
+  ],
+  "attribution": "Gemeente Amsterdam, panoramabeeld 2025-06-16. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  "printFiles": [
+    "herenmarkt-89-amsterdam-1-1000.stl"
+  ]
+}

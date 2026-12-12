@@ -1,0 +1,55 @@
+{
+  "name": "Prins Hendrikkade 190–194",
+  "file": "prins-hendrikkade-190194-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122623.92,
+    487124.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.606,
+  "groundSamplePoints": [
+    [
+      15.362,
+      -14.205
+    ],
+    [
+      12.516,
+      -17.116
+    ],
+    [
+      18.208,
+      -11.295
+    ],
+    [
+      16.113,
+      -14.939
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181563"
+  ],
+  "description": "De gevel aan de waterzijde is circa 18,81 m breed met een uitstekende daklijst. Het model heeft 9 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.616,
+    "highestPointM": 21.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01558/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181563"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prins-hendrikkade-190194-amsterdam-1-1000.stl"
+  ]
+}

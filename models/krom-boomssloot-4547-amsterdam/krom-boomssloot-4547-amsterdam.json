@@ -1,0 +1,55 @@
+{
+  "name": "Krom Boomssloot 45–47",
+  "file": "krom-boomssloot-4547-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121997.49,
+    487174.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.789,
+  "groundSamplePoints": [
+    [
+      -10.864,
+      8.922
+    ],
+    [
+      -11.662,
+      6.313
+    ],
+    [
+      -10.065,
+      11.53
+    ],
+    [
+      -11.868,
+      9.229
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182683"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,91 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.799,
+    "highestPointM": 17.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track02_Sphere_00257/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182683"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "krom-boomssloot-4547-amsterdam-1-1000.stl"
+  ]
+}

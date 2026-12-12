@@ -1,0 +1,55 @@
+{
+  "name": "Bilderdijkkade 31",
+  "file": "bilderdijkkade-31-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119800.75,
+    486836.46
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.091,
+  "groundSamplePoints": [
+    [
+      -9.054,
+      -3.446
+    ],
+    [
+      -8.366,
+      -5.111
+    ],
+    [
+      -9.741,
+      -1.781
+    ],
+    [
+      -10.024,
+      -3.847
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012216752"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,21 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.101,
+    "highestPointM": 16.97
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_08-46-40_01753/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012216752"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bilderdijkkade-31-amsterdam-1-1000.stl"
+  ]
+}

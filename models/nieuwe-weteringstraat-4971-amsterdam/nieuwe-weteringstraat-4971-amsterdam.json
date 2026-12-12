@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Weteringstraat 49–71",
+  "file": "nieuwe-weteringstraat-4971-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121083.18,
+    485999.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.862,
+  "groundSamplePoints": [
+    [
+      -1.5,
+      -6.665
+    ],
+    [
+      7.059,
+      -8.34
+    ],
+    [
+      -10.059,
+      -4.989
+    ],
+    [
+      -1.702,
+      -7.695
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175085"
+  ],
+  "description": "De gevel aan de waterzijde is circa 34,89 m breed met een uitstekende daklijst. Het model heeft 12 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.872,
+    "highestPointM": 14.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00587/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175085"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-weteringstraat-4971-amsterdam-1-1000.stl"
+  ]
+}

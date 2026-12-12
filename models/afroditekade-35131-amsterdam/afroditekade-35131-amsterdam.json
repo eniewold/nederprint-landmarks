@@ -1,0 +1,55 @@
+{
+  "name": "Afroditekade 35–131",
+  "file": "afroditekade-35131-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118738.17,
+    484411.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.099,
+  "groundSamplePoints": [
+    [
+      -7.784,
+      35.223
+    ],
+    [
+      -8.257,
+      35.252
+    ],
+    [
+      -29.876,
+      30.581
+    ],
+    [
+      14.308,
+      39.865
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012099796"
+  ],
+  "description": "De gevel aan de waterzijde is circa 89,39 m breed met een uitstekende daklijst. Het model heeft 30 vensterassen en 6 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.109,
+    "highestPointM": 23.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-30_07-40-42_00069/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012099796"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "afroditekade-35131-amsterdam-1-1000.stl"
+  ]
+}

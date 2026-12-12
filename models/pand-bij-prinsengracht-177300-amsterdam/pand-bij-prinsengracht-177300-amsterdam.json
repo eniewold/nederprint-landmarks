@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Prinsengracht (177300)",
+  "file": "pand-bij-prinsengracht-177300-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120926.51,
+    488093.93
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.582,
+  "groundSamplePoints": [
+    [
+      3.045,
+      -1.927
+    ],
+    [
+      3.412,
+      -1.345
+    ],
+    [
+      2.678,
+      -2.509
+    ],
+    [
+      3.933,
+      -2.487
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177300"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,75 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.592,
+    "highestPointM": 3.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00570/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177300"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-prinsengracht-177300-amsterdam-1-1000.stl"
+  ]
+}

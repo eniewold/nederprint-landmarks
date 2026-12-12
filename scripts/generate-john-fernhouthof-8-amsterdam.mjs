@@ -1,0 +1,80 @@
+// John Fernhouthof 8 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012246413",
+  origin: [128400.42,485699.76],
+  groundHeight: 43.839,
+  groundSamplePoints: [[-4.251,-4.843],[-3.124,-5.833],[-5.379,-3.853],[-4.944,-5.632]],
+  groundNapM: 0.849,
+  parts: [
+  {
+    vertices: [
+      [1.11,5.804,-0.55],
+      [5.619,1.846,-0.55],
+      [-1.105,-5.813,-0.55],
+      [-5.614,-1.853,-0.55],
+      [-3.319,0.761,-0.55],
+      [1.326,-3.044,-0.55],
+      [1.11,5.804,9.694],
+      [-3.319,0.761,6.553],
+      [-3.319,0.761,9.672],
+      [1.326,-3.044,6.532],
+      [1.326,-3.044,9.71],
+      [-5.614,-1.853,6.677],
+      [5.619,1.846,9.732],
+      [-1.105,-5.813,6.664],
+    ],
+    faces: [
+      [5,0,1],
+      [4,5,2],
+      [2,3,4],
+      [0,5,4],
+      [7,0,4],
+      [7,8,6],
+      [0,7,6],
+      [8,7,9],
+      [9,10,8],
+      [7,4,3],
+      [3,11,7],
+      [0,6,1],
+      [12,1,6],
+      [13,3,2],
+      [3,13,11],
+      [1,12,9],
+      [9,5,1],
+      [10,9,12],
+      [5,9,2],
+      [13,2,9],
+      [6,8,10],
+      [10,12,6],
+      [7,11,13],
+      [13,9,7],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.615,-1.849],[-1.106,-5.809]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.03,0.72],[4.22,5.98,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 6.62,
+    sill: false,
+    ledge: 3.55,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "john-fernhouthof-8-amsterdam",
+  name: "John Fernhouthof 8",
+  description: "De gevel aan de waterzijde is circa 6,0 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000561/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

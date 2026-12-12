@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 584",
+  "file": "prinsengracht-584-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121037.25,
+    486167.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.914,
+  "groundSamplePoints": [
+    [
+      2.561,
+      7.171
+    ],
+    [
+      2.235,
+      7.247
+    ],
+    [
+      2.888,
+      7.095
+    ],
+    [
+      2.799,
+      8.193
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177158"
+  ],
+  "description": "De gevel aan de waterzijde is circa 1,83 m breed. Het model heeft 1 vensteras en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.924,
+    "highestPointM": 10.86
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02520/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177158"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-584-amsterdam-1-1000.stl"
+  ]
+}

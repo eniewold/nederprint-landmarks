@@ -1,0 +1,55 @@
+{
+  "name": "Ben van Meerendonkstraat 58",
+  "file": "ben-van-meerendonkstraat-58-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129121.48,
+    484886.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.971,
+  "groundSamplePoints": [
+    [
+      -4.196,
+      -4.79
+    ],
+    [
+      -3.295,
+      -5.581
+    ],
+    [
+      -5.097,
+      -3.999
+    ],
+    [
+      -4.888,
+      -5.579
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012077666"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,8 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.981,
+    "highestPointM": 9.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-19_11-04-07_04942/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012077666"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ben-van-meerendonkstraat-58-amsterdam-1-1000.stl"
+  ]
+}

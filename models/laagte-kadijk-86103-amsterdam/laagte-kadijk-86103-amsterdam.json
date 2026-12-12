@@ -1,0 +1,55 @@
+{
+  "name": "Laagte Kadijk 86–103",
+  "file": "laagte-kadijk-86103-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123079.47,
+    486760
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.172,
+  "groundSamplePoints": [
+    [
+      6.968,
+      -4.044
+    ],
+    [
+      4.247,
+      -8.724
+    ],
+    [
+      9.688,
+      0.636
+    ],
+    [
+      7.875,
+      -4.572
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170339"
+  ],
+  "description": "De gevel aan de waterzijde is circa 21,65 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.182,
+    "highestPointM": 14.44
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2018/05/14/TMX7316010203-000719/pano_0000_001533/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170339"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "laagte-kadijk-86103-amsterdam-1-1000.stl"
+  ]
+}

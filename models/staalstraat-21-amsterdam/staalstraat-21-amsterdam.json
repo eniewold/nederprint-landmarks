@@ -1,0 +1,55 @@
+{
+  "name": "Staalstraat 21",
+  "file": "staalstraat-21-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121721.12,
+    486817.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.501,
+  "groundSamplePoints": [
+    [
+      -0.887,
+      -3.341
+    ],
+    [
+      -3.464,
+      -3.041
+    ],
+    [
+      1.689,
+      -3.64
+    ],
+    [
+      -1.009,
+      -4.383
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178624"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,75 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.511,
+    "highestPointM": 15.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03728/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178624"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "staalstraat-21-amsterdam-1-1000.stl"
+  ]
+}

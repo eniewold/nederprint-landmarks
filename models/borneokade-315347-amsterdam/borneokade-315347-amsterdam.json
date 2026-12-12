@@ -1,0 +1,55 @@
+{
+  "name": "Borneokade 315–347",
+  "file": "borneokade-315347-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    125258.1,
+    487190.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.505,
+  "groundSamplePoints": [
+    [
+      -2.558,
+      14.472
+    ],
+    [
+      28.638,
+      19.939
+    ],
+    [
+      -33.753,
+      9.006
+    ],
+    [
+      -2.739,
+      15.507
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012070284"
+  ],
+  "description": "De gevel aan de waterzijde is circa 126,68 m breed met een uitstekende daklijst. Het model heeft 30 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.515,
+    "highestPointM": 12.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_10-53-53_02690/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012070284"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "borneokade-315347-amsterdam-1-1000.stl"
+  ]
+}

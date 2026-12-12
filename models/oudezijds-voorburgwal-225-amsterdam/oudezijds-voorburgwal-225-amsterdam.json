@@ -1,0 +1,55 @@
+{
+  "name": "Oudezijds Voorburgwal 225",
+  "file": "oudezijds-voorburgwal-225-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121476.6,
+    487026.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.701,
+  "groundSamplePoints": [
+    [
+      -10.669,
+      2.2
+    ],
+    [
+      -10.151,
+      4.73
+    ],
+    [
+      -11.186,
+      -0.33
+    ],
+    [
+      -11.697,
+      2.41
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179863"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,33 m breed met tuitgevel. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.711,
+    "highestPointM": 15.27
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02204/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179863"
+  ],
+  "attribution": "© 3DBAG door tudelft3d en 3DGI, https://docs.3dbag.nl/nl/copyright/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "oudezijds-voorburgwal-225-amsterdam-1-1000.stl"
+  ]
+}

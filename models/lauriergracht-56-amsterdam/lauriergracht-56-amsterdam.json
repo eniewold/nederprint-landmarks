@@ -1,0 +1,55 @@
+{
+  "name": "Lauriergracht 56",
+  "file": "lauriergracht-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120557.25,
+    487216.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.364,
+  "groundSamplePoints": [
+    [
+      2.139,
+      -4.667
+    ],
+    [
+      1.366,
+      -5.004
+    ],
+    [
+      2.911,
+      -4.33
+    ],
+    [
+      2.558,
+      -5.63
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173920"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,37 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.374,
+    "highestPointM": 11.43
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01681/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173920"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lauriergracht-56-amsterdam-1-1000.stl"
+  ]
+}

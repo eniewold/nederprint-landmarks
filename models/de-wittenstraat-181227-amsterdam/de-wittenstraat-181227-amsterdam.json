@@ -1,0 +1,55 @@
+{
+  "name": "De Wittenstraat 181–227",
+  "file": "de-wittenstraat-181227-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120211.86,
+    488307.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.619,
+  "groundSamplePoints": [
+    [
+      6.614,
+      -7.498
+    ],
+    [
+      9.948,
+      -6.225
+    ],
+    [
+      3.281,
+      -8.77
+    ],
+    [
+      -0.312,
+      -10.346
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012075296"
+  ],
+  "description": "De gevel aan de waterzijde is circa 21,78 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.629,
+    "highestPointM": 13.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_07-44-47_02072/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012075296"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-wittenstraat-181227-amsterdam-1-1000.stl"
+  ]
+}

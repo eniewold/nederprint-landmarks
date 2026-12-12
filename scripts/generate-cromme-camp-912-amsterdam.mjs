@@ -1,0 +1,111 @@
+// Cromme Camp 9–12 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012143200",
+  origin: [115028.71,485945.82],
+  groundHeight: 42.141,
+  groundSamplePoints: [[3.567,-10.562],[6.04,-10.306],[4.106,-11.463],[7.974,-9.149]],
+  groundNapM: -0.849,
+  parts: [
+  {
+    vertices: [
+      [0.941,-10.555,-0.55],
+      [-8.828,5.845,-0.55],
+      [-1.095,10.475,-0.55],
+      [3.01,3.584,-0.55],
+      [4.167,4.04,-0.55],
+      [5.342,2.063,-0.55],
+      [4.392,1.265,-0.55],
+      [8.676,-5.926,-0.55],
+      [4.837,-8.223,-0.55],
+      [-4.906,8.193,-0.55],
+      [5.342,2.063,13.666],
+      [4.167,4.04,13.665],
+      [4.392,1.265,14.473],
+      [3.01,3.584,14.473],
+      [-1.095,10.475,14.473],
+      [-4.906,8.193,17.4],
+      [-8.828,5.845,14.359],
+      [0.941,-10.555,14.399],
+      [8.676,-5.926,14.473],
+      [4.837,-8.223,17.42],
+    ],
+    faces: [
+      [6,0,1],
+      [9,2,3],
+      [3,4,5],
+      [6,7,8],
+      [3,1,9],
+      [6,3,5],
+      [0,6,8],
+      [1,3,6],
+      [4,11,5],
+      [10,5,11],
+      [10,6,5],
+      [6,10,12],
+      [3,13,11],
+      [11,4,3],
+      [2,14,13],
+      [13,3,2],
+      [9,15,14],
+      [14,2,9],
+      [16,1,0],
+      [0,17,16],
+      [6,12,18],
+      [18,7,6],
+      [1,16,9],
+      [15,9,16],
+      [17,0,8],
+      [8,19,17],
+      [18,8,7],
+      [8,18,19],
+      [16,17,19],
+      [19,15,16],
+      [13,14,15],
+      [10,11,13],
+      [19,18,12],
+      [13,15,12],
+      [12,10,13],
+      [19,12,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.94,-10.561],[8.675,-5.932]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.83,0.72],[4.02,5.85,0.65],[6.86,8.68,0.65],[9.69,11.52,0.65],[12.53,14.35,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.99,
+    sill: false,
+    ledge: 3.35,
+    top: {"center":4.51,"width":7.93,"peak":17.38,"eave":14.84,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-8.829,5.838],[0.94,-10.561]],
+    margin: 0.71,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,2.77,0.65],[3.96,5.72,0.65],[6.73,8.49,0.65],[9.5,11.26,0.65],[12.27,14.04,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "cromme-camp-912-amsterdam",
+  name: "Cromme Camp 9–12",
+  description: "De gevel aan de waterzijde is circa 9,01 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/15/TMX7316010203-001958/pano_0000_000374/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

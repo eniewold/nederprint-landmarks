@@ -1,0 +1,47 @@
+{
+  "name": "Dubbeleworststeeg 2",
+  "file": "dubbeleworststeeg-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120951.6,
+    486837.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.741,
+  "groundSamplePoints": [
+    [
+      -3.228,
+      -5.84
+    ],
+    [
+      5.644,
+      -1.362
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171807"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,74 m breed met tuitgevel. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.751,
+    "highestPointM": 13.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_0939_Track01_Sphere_00238/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171807"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "dubbeleworststeeg-2-amsterdam-1-1000.stl"
+  ]
+}

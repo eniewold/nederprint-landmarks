@@ -1,0 +1,105 @@
+// Prinsengracht 899 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167550",
+  origin: [121148.36,486196.0],
+  groundHeight: 43.797,
+  groundSamplePoints: [[2.068,-4.68],[0.863,-4.399],[3.273,-4.961],[1.829,-5.703]],
+  groundNapM: 0.807,
+  parts: [
+  {
+    vertices: [
+      [-0.035,-2.791,-0.55],
+      [-0.304,-3.929,-0.55],
+      [-0.555,-3.871,-0.55],
+      [-1.979,-3.534,-0.55],
+      [-1.713,-2.405,-0.55],
+      [-5.999,-1.388,-0.55],
+      [-4.699,4.142,-0.55],
+      [6.038,1.619,-0.55],
+      [4.785,-3.916,-0.55],
+      [-5.341,1.411,-0.55],
+      [5.431,-1.063,-0.55],
+      [-5.341,1.411,13.238],
+      [-5.999,-1.388,9.31],
+      [-4.699,4.142,9.419],
+      [-1.713,-2.405,9.283],
+      [-1.979,-3.534,7.698],
+      [-0.555,-3.871,7.692],
+      [6.038,1.619,9.54],
+      [-0.304,-3.929,7.691],
+      [-0.035,-2.791,9.29],
+      [4.785,-3.916,9.285],
+      [5.431,-1.063,13.281],
+    ],
+    faces: [
+      [0,1,2],
+      [2,3,4],
+      [4,5,9],
+      [0,6,7],
+      [0,10,8],
+      [0,2,4],
+      [6,4,9],
+      [10,0,7],
+      [6,0,4],
+      [12,9,5],
+      [9,12,11],
+      [13,6,9],
+      [9,11,13],
+      [15,4,3],
+      [4,15,14],
+      [16,3,2],
+      [3,16,15],
+      [6,13,7],
+      [17,7,13],
+      [14,5,4],
+      [5,14,12],
+      [0,19,18],
+      [18,1,0],
+      [18,2,1],
+      [2,18,16],
+      [20,0,8],
+      [0,20,19],
+      [10,21,20],
+      [20,8,10],
+      [7,17,10],
+      [21,10,17],
+      [14,11,12],
+      [14,15,16],
+      [16,18,19],
+      [19,20,21],
+      [19,11,14],
+      [14,16,19],
+      [11,19,21],
+      [17,13,21],
+      [11,21,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.963,-1.42],[4.746,-3.919]],
+    margin: 0.24,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.58,0.72],[4.66,6.54,0.58],[7.44,9.31,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 9.95,
+    sill: true,
+    ledge: 4.1,
+    step: 0.83,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-899-amsterdam",
+  name: "Prinsengracht 899",
+  description: "De gevel aan de waterzijde is circa 11,0 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02591/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

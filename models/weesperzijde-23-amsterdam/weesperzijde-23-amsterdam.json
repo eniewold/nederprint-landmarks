@@ -1,0 +1,55 @@
+{
+  "name": "Weesperzijde 2–3",
+  "file": "weesperzijde-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122235.36,
+    485767.5
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.535,
+  "groundSamplePoints": [
+    [
+      -2.34,
+      9.091
+    ],
+    [
+      -1.886,
+      9.441
+    ],
+    [
+      -5.129,
+      8.123
+    ],
+    [
+      0.45,
+      10.059
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012068146"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,14 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.545,
+    "highestPointM": 15.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-20_12-01-53_00693/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012068146"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weesperzijde-23-amsterdam-1-1000.stl"
+  ]
+}

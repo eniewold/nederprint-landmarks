@@ -1,0 +1,107 @@
+// Grote Bickersstraat 49 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176115",
+  origin: [121076.93,488675.18],
+  groundHeight: 44.676,
+  groundSamplePoints: [[-11.672,-0.006],[-11.578,-0.703],[-11.766,0.691],[-11.441,-0.454]],
+  groundNapM: 1.686,
+  parts: [
+  {
+    vertices: [
+      [-10.078,-0.333,-0.55],
+      [-10.617,0.284,-0.55],
+      [-10.522,1.572,-0.55],
+      [-9.89,2.09,-0.55],
+      [-9.825,2.952,-0.55],
+      [10.439,1.188,-0.55],
+      [10.099,-2.949,-0.55],
+      [-10.147,-1.217,-0.55],
+      [2.465,-2.296,-0.55],
+      [1.91,1.931,-0.55],
+      [-10.617,0.284,11.598],
+      [-10.078,-0.333,11.603],
+      [-10.522,1.572,11.564],
+      [-9.89,2.09,11.539],
+      [2.465,-2.296,11.406],
+      [2.465,-2.296,11.164],
+      [2.412,-1.891,11.397],
+      [1.91,1.931,13.59],
+      [1.91,1.931,11.311],
+      [-9.825,2.952,11.516],
+      [-10.147,-1.217,11.627],
+      [10.099,-2.949,11.148],
+      [10.439,1.188,13.564],
+    ],
+    faces: [
+      [5,6,8],
+      [8,7,0],
+      [3,1,2],
+      [3,4,9],
+      [9,5,8],
+      [1,3,0],
+      [0,3,9],
+      [0,9,8],
+      [10,1,0],
+      [0,11,10],
+      [12,2,1],
+      [1,10,12],
+      [2,12,13],
+      [13,3,2],
+      [15,16,14],
+      [17,18,16],
+      [19,4,3],
+      [3,13,19],
+      [11,0,7],
+      [7,20,11],
+      [5,22,21],
+      [21,6,5],
+      [18,17,22],
+      [5,9,18],
+      [18,22,5],
+      [4,19,18],
+      [18,9,4],
+      [15,7,8],
+      [15,14,20],
+      [7,15,20],
+      [21,8,6],
+      [8,21,15],
+      [12,10,13],
+      [18,19,13],
+      [14,16,20],
+      [11,20,16],
+      [11,13,10],
+      [16,18,11],
+      [13,11,18],
+      [22,17,16],
+      [15,21,16],
+      [22,16,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-9.825,2.95],[-10.146,-1.22]],
+    margin: 0.24,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.69,0.72],[3.88,5.53,0.65],[6.54,8.19,0.65],[9.2,10.86,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.5,
+    sill: false,
+    ledge: 3.21,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "grote-bickersstraat-49-amsterdam",
+  name: "Grote Bickersstraat 49",
+  description: "De gevel aan de waterzijde is circa 4,18 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/06/27/TMX7316010203-002633/pano_0005_000019/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Wamelplein 190–200",
+  "file": "wamelplein-190200-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    127795.05,
+    479042.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.943,
+  "groundSamplePoints": [
+    [
+      1.895,
+      -12.146
+    ],
+    [
+      -1.085,
+      -12.146
+    ],
+    [
+      4.874,
+      -12.147
+    ],
+    [
+      1.895,
+      -13.196
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012073474"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,92 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -1.047,
+    "highestPointM": 11.9
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-11_13-45-30_00408/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012073474"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wamelplein-190200-amsterdam-1-1000.stl"
+  ]
+}

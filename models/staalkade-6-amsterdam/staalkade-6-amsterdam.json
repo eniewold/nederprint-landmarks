@@ -1,0 +1,55 @@
+{
+  "name": "Staalkade 6",
+  "file": "staalkade-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121680.72,
+    486769.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.441,
+  "groundSamplePoints": [
+    [
+      -2.546,
+      -10.679
+    ],
+    [
+      -4.11,
+      -10.371
+    ],
+    [
+      -0.983,
+      -10.987
+    ],
+    [
+      -2.749,
+      -11.709
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178365"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,38 m breed met halsgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.451,
+    "highestPointM": 15.43
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03742/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178365"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "staalkade-6-amsterdam-1-1000.stl"
+  ]
+}

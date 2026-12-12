@@ -1,0 +1,105 @@
+// Nassaukade 309 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012156555",
+  origin: [120110.14,486944.03],
+  groundHeight: 43.57,
+  groundSamplePoints: [[9.08,3.778],[8.523,5.265],[9.637,2.291],[10.064,4.146]],
+  groundNapM: 0.58,
+  parts: [
+  {
+    vertices: [
+      [-6.376,0.848,-0.55],
+      [-6.419,0.948,-0.55],
+      [-6.067,1.084,-0.55],
+      [6.704,6.268,-0.55],
+      [8.931,0.318,-0.55],
+      [-7.582,-6.601,-0.55],
+      [-8.419,-4.404,-0.55],
+      [-6.842,-3.802,-0.55],
+      [-8.348,0.052,-0.55],
+      [-3.872,-5.046,-0.55],
+      [-3.872,-5.046,18.316],
+      [-3.872,-5.046,16.243],
+      [8.931,0.318,18.742],
+      [-7.582,-6.601,15.815],
+      [-8.419,-4.404,15.625],
+      [-6.842,-3.802,15.809],
+      [6.704,6.268,18.677],
+      [-6.067,1.084,18.252],
+      [-6.419,0.948,18.24],
+      [-8.348,0.052,15.471],
+      [-6.376,0.848,15.699],
+      [-6.376,0.848,18.241],
+    ],
+    faces: [
+      [0,1,2],
+      [2,3,4],
+      [7,9,5],
+      [5,6,7],
+      [7,8,0],
+      [9,2,4],
+      [0,9,7],
+      [9,0,2],
+      [11,9,4],
+      [11,12,10],
+      [12,11,4],
+      [13,5,9],
+      [9,11,13],
+      [14,6,5],
+      [5,13,14],
+      [6,14,7],
+      [15,7,14],
+      [3,16,4],
+      [12,4,16],
+      [2,17,3],
+      [16,3,17],
+      [1,18,2],
+      [17,2,18],
+      [19,8,7],
+      [7,15,19],
+      [8,19,0],
+      [20,0,19],
+      [21,20,11],
+      [11,10,21],
+      [20,1,0],
+      [20,21,18],
+      [1,20,18],
+      [14,13,15],
+      [20,19,15],
+      [11,15,13],
+      [11,20,15],
+      [12,16,17],
+      [21,10,17],
+      [17,18,21],
+      [12,17,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[8.93,0.33],[6.702,6.279]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.39,0.72],[4.47,6.45,0.58],[7.35,9.34,0.58],[10.24,12.23,0.58],[13.13,15.11,0.58],[16.01,18.0,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 18.64,
+    sill: true,
+    ledge: 3.91,
+    top: {"center":3.18,"width":5.27,"peak":21.03,"eave":18.49,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nassaukade-309-amsterdam",
+  name: "Nassaukade 309",
+  description: "De gevel aan de waterzijde is circa 6,35 m breed met halsgevel. Het model heeft 3 vensterassen en 6 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-58-37_00413/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

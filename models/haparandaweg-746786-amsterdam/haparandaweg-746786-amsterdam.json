@@ -1,0 +1,55 @@
+{
+  "name": "Haparandaweg 746–786",
+  "file": "haparandaweg-746786-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120307.86,
+    489771.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.57,
+  "groundSamplePoints": [
+    [
+      14.013,
+      -16.753
+    ],
+    [
+      17.12,
+      -14.15
+    ],
+    [
+      10.905,
+      -19.355
+    ],
+    [
+      14.687,
+      -17.557
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012242477"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,21 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.58,
+    "highestPointM": 31.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_29_07_20_07_00896/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012242477"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haparandaweg-746786-amsterdam-1-1000.stl"
+  ]
+}

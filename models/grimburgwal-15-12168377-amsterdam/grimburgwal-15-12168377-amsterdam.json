@@ -1,0 +1,55 @@
+{
+  "name": "Grimburgwal 15 · pand 168377",
+  "file": "grimburgwal-15-12168377-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121400.5,
+    486947.52
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.045,
+  "groundSamplePoints": [
+    [
+      -0.459,
+      -3.793
+    ],
+    [
+      -1.879,
+      -3.696
+    ],
+    [
+      0.961,
+      -3.89
+    ],
+    [
+      -0.531,
+      -4.84
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168377"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,69 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.055,
+    "highestPointM": 15.77
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01343/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168377"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "grimburgwal-15-12168377-amsterdam-1-1000.stl"
+  ]
+}

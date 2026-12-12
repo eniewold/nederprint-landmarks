@@ -1,0 +1,108 @@
+// Lauriergracht 9 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173930",
+  origin: [120608.74,487198.95],
+  groundHeight: 43.379,
+  groundSamplePoints: [[-2.852,6.818],[-3.911,6.379],[-1.793,7.258],[-2.45,5.848]],
+  groundNapM: 0.389,
+  parts: [
+  {
+    vertices: [
+      [-0.175,-5.465,-0.55],
+      [-4.048,3.737,-0.55],
+      [-1.867,4.642,-0.55],
+      [-1.813,4.527,-0.55],
+      [0.187,5.495,-0.55],
+      [4.044,-3.694,-0.55],
+      [-0.045,5.399,-0.55],
+      [2.436,-4.37,-0.55],
+      [-1.11,-3.244,-0.55],
+      [-1.867,4.642,10.542],
+      [-4.048,3.737,8.753],
+      [-1.813,4.527,10.541],
+      [-0.045,5.399,9.34],
+      [2.436,-4.37,10.515],
+      [2.436,-4.37,6.571],
+      [4.044,-3.694,9.452],
+      [0.187,5.495,9.188],
+      [-0.175,-5.465,8.963],
+      [1.401,-2.203,10.521],
+      [1.401,-2.203,6.408],
+      [-1.11,-3.244,8.463],
+      [-0.971,-3.186,8.576],
+      [-1.11,-3.244,8.703],
+    ],
+    faces: [
+      [1,2,3],
+      [5,6,4],
+      [8,5,7],
+      [7,0,8],
+      [8,1,3],
+      [5,8,6],
+      [6,8,3],
+      [1,10,2],
+      [9,2,10],
+      [2,9,11],
+      [11,3,2],
+      [3,11,12],
+      [12,6,3],
+      [14,7,5],
+      [14,15,13],
+      [15,14,5],
+      [4,16,5],
+      [15,5,16],
+      [14,0,7],
+      [0,14,17],
+      [18,19,14],
+      [14,13,18],
+      [20,1,8],
+      [1,20,10],
+      [6,12,16],
+      [16,4,6],
+      [19,18,21],
+      [22,21,20],
+      [20,8,0],
+      [20,17,22],
+      [17,20,0],
+      [13,15,18],
+      [11,18,12],
+      [15,16,18],
+      [12,18,16],
+      [9,10,11],
+      [21,18,11],
+      [20,21,10],
+      [21,11,10],
+      [19,21,14],
+      [17,14,21],
+      [22,17,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.185,5.48],[-4.05,3.723]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.35,0.72],[4.43,6.16,0.58],[7.06,8.78,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 9.42,
+    sill: true,
+    ledge: 3.87,
+    top: {"center":2.29,"width":3.51,"peak":12.12,"eave":9.27,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lauriergracht-9-amsterdam",
+  name: "Lauriergracht 9",
+  description: "De gevel aan de waterzijde is circa 4,59 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01655/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

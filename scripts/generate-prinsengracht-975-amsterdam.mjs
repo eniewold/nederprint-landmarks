@@ -1,0 +1,105 @@
+// Prinsengracht 975 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180183",
+  origin: [121335.34,486158.1],
+  groundHeight: 43.766,
+  groundSamplePoints: [[-1.78,-8.83],[-0.547,-9.112],[-2.014,-9.853],[-0.782,-10.136]],
+  groundNapM: 0.776,
+  parts: [
+  {
+    vertices: [
+      [-3.942,-6.937,-0.55],
+      [-0.111,9.787,-0.55],
+      [2.765,9.129,-0.55],
+      [1.474,3.5,-0.55],
+      [3.53,3.03,-0.55],
+      [0.987,-8.066,-0.55],
+      [-1.294,4.626,-0.55],
+      [1.537,3.774,-0.55],
+      [-1.478,-7.501,-0.55],
+      [3.53,3.03,8.864],
+      [1.474,3.5,12.234],
+      [-0.111,9.787,2.153],
+      [-1.294,4.626,2.228],
+      [0.987,-8.066,9.039],
+      [-1.478,-7.501,13.082],
+      [2.765,9.129,2.042],
+      [1.537,3.774,2.121],
+      [1.537,3.774,12.23],
+      [1.039,3.924,2.14],
+      [1.039,3.924,13.059],
+      [-3.942,-6.937,8.841],
+      [-1.294,4.626,8.983],
+    ],
+    faces: [
+      [6,1,2],
+      [6,7,3],
+      [3,4,5],
+      [3,0,6],
+      [7,6,2],
+      [3,5,8],
+      [0,3,8],
+      [3,10,9],
+      [9,4,3],
+      [11,1,6],
+      [6,12,11],
+      [4,9,5],
+      [13,5,9],
+      [13,8,5],
+      [8,13,14],
+      [1,11,15],
+      [15,2,1],
+      [2,15,7],
+      [16,7,15],
+      [18,19,17],
+      [17,16,18],
+      [16,17,10],
+      [3,7,16],
+      [16,10,3],
+      [20,0,8],
+      [8,14,20],
+      [12,21,18],
+      [19,18,21],
+      [12,6,0],
+      [12,20,21],
+      [20,12,0],
+      [10,17,19],
+      [13,9,14],
+      [19,14,10],
+      [10,14,9],
+      [15,11,18],
+      [18,16,15],
+      [12,18,11],
+      [19,20,14],
+      [20,19,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.943,-6.949],[0.987,-8.079]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.52,0.72],[4.6,6.44,0.58],[7.34,9.18,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 9.82,
+    sill: true,
+    ledge: 4.04,
+    top: {"center":2.53,"width":3.98,"peak":13.07,"eave":9.67,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-975-amsterdam",
+  name: "Prinsengracht 975",
+  description: "De gevel aan de waterzijde is circa 5,06 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01559/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

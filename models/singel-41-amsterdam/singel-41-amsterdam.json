@@ -1,0 +1,52 @@
+{
+  "name": "Singel 41",
+  "file": "singel-41-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121321.1,
+    487808.489
+  ],
+  "xAxis": [
+    -0.576479278,
+    -0.817111769
+  ],
+  "groundHeight": 44.028,
+  "groundSamplePoints": [
+    [
+      1.733,
+      -1.35
+    ],
+    [
+      0.867,
+      -1.35
+    ],
+    [
+      2.6,
+      -1.35
+    ],
+    [
+      1.733,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175250"
+  ],
+  "description": "Twee assen onder de zware kroonlijst. Een verdiept middenvenster en een ronde verhoging onderbreken de lijst. Links ligt de stoep naast het kelderluik. Boven het bovenlicht staat een breed, driedelig tussenraam.",
+  "realWorld": {
+    "groundNapM": 1.038,
+    "highestPointM": 16.67
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175250",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01133/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-41-amsterdam-1-1000.stl"
+  ]
+}

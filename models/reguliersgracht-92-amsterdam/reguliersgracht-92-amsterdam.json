@@ -1,0 +1,55 @@
+{
+  "name": "Reguliersgracht 92",
+  "file": "reguliersgracht-92-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121525.69,
+    486107.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.277,
+  "groundSamplePoints": [
+    [
+      5.133,
+      0.098
+    ],
+    [
+      5.094,
+      1.163
+    ],
+    [
+      5.171,
+      -0.968
+    ],
+    [
+      6.182,
+      0.136
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179770"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,12 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.287,
+    "highestPointM": 10.1
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01995/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179770"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersgracht-92-amsterdam-1-1000.stl"
+  ]
+}

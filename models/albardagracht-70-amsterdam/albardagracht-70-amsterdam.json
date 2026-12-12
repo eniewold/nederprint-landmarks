@@ -1,0 +1,55 @@
+{
+  "name": "Albardagracht 70",
+  "file": "albardagracht-70-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115353.85,
+    488244.25
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.611,
+  "groundSamplePoints": [
+    [
+      0.133,
+      -5.999
+    ],
+    [
+      -1.222,
+      -6.028
+    ],
+    [
+      1.487,
+      -5.97
+    ],
+    [
+      0.155,
+      -7.049
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012240146"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,42 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.379,
+    "highestPointM": 9.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-17_06-04-09_02182/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012240146"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "albardagracht-70-amsterdam-1-1000.stl"
+  ]
+}

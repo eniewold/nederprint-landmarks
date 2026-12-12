@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Prinsengracht 77",
+  "file": "nieuwe-prinsengracht-77-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122314.17,
+    486335.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.699,
+  "groundSamplePoints": [
+    [
+      2.53,
+      -9.666
+    ],
+    [
+      1.329,
+      -10.016
+    ],
+    [
+      3.731,
+      -9.315
+    ],
+    [
+      2.824,
+      -10.673
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182925"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,0 m breed met tuitgevel. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.709,
+    "highestPointM": 20.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_00118/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182925"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-prinsengracht-77-amsterdam-1-1000.stl"
+  ]
+}

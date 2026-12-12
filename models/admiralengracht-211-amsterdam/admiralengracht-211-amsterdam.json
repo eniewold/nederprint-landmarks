@@ -1,0 +1,55 @@
+{
+  "name": "Admiralengracht 211",
+  "file": "admiralengracht-211-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118837.69,
+    487094.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.791,
+  "groundSamplePoints": [
+    [
+      5.823,
+      1.05
+    ],
+    [
+      6.125,
+      -0.622
+    ],
+    [
+      5.522,
+      2.723
+    ],
+    [
+      6.857,
+      1.237
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012104890"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,8 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.801,
+    "highestPointM": 14.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_26_10_36_44_00159/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012104890"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "admiralengracht-211-amsterdam-1-1000.stl"
+  ]
+}

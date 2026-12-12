@@ -1,0 +1,55 @@
+{
+  "name": "Diemerparklaan 10–14",
+  "file": "diemerparklaan-1014-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128223.06,
+    485221.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.112,
+  "groundSamplePoints": [
+    [
+      7.811,
+      9.042
+    ],
+    [
+      6.845,
+      9.89
+    ],
+    [
+      8.777,
+      8.194
+    ],
+    [
+      8.504,
+      9.831
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012095935"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,14 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.122,
+    "highestPointM": 11.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_12-28-12_00906/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012095935"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "diemerparklaan-1014-amsterdam-1-1000.stl"
+  ]
+}

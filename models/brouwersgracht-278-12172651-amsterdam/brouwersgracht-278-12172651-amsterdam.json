@@ -1,0 +1,55 @@
+{
+  "name": "Brouwersgracht 278 · pand 172651",
+  "file": "brouwersgracht-278-12172651-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120772.66,
+    488484.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.149,
+  "groundSamplePoints": [
+    [
+      -9.582,
+      -10.207
+    ],
+    [
+      -12.201,
+      -7.867
+    ],
+    [
+      -6.963,
+      -12.547
+    ],
+    [
+      -10.282,
+      -10.99
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172651"
+  ],
+  "description": "De gevel aan de waterzijde is circa 14,05 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.159,
+    "highestPointM": 16.04
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00339/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172651"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brouwersgracht-278-12172651-amsterdam-1-1000.stl"
+  ]
+}

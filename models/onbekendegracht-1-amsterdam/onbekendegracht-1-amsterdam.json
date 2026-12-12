@@ -1,0 +1,55 @@
+{
+  "name": "Onbekendegracht 1",
+  "file": "onbekendegracht-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122155.59,
+    486211.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.417,
+  "groundSamplePoints": [
+    [
+      -6.56,
+      -1.882
+    ],
+    [
+      -7.206,
+      0.293
+    ],
+    [
+      -5.913,
+      -4.056
+    ],
+    [
+      -7.566,
+      -2.181
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170840"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,07 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.427,
+    "highestPointM": 19.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00415/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170840"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "onbekendegracht-1-amsterdam-1-1000.stl"
+  ]
+}

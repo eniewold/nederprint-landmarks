@@ -1,0 +1,107 @@
+// Egelantiersgracht 107–145 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169898",
+  origin: [120478.65,487642.83],
+  groundHeight: 43.769,
+  groundSamplePoints: [[-1.428,3.98],[3.083,5.579],[-5.94,2.381],[-1.779,4.97]],
+  groundNapM: 0.779,
+  parts: [
+  {
+    vertices: [
+      [-9.997,-0.501,-0.55],
+      [-3.13,2.02,-0.55],
+      [8.049,5.895,-0.55],
+      [9.956,0.353,-0.55],
+      [8.56,-0.108,-0.55],
+      [-2.991,-4.126,-0.55],
+      [-7.993,-5.962,-0.55],
+      [-7.358,-5.729,-0.55],
+      [-9.696,-0.39,-0.55],
+      [8.928,3.339,-0.55],
+      [-9.997,-0.501,9.116],
+      [-7.993,-5.962,8.953],
+      [8.049,5.895,9.09],
+      [-3.13,2.02,9.224],
+      [8.56,-0.108,8.658],
+      [9.956,0.353,8.591],
+      [8.928,3.339,11.878],
+      [-7.358,-5.729,9.077],
+      [-7.358,-5.729,9.625],
+      [-7.564,-5.264,9.606],
+      [-9.696,-0.39,9.434],
+      [-2.991,-4.126,9.022],
+      [-6.041,-2.007,12.213],
+    ],
+    faces: [
+      [8,7,6],
+      [6,0,8],
+      [9,1,2],
+      [9,3,4],
+      [7,8,5],
+      [4,1,9],
+      [1,4,5],
+      [1,5,8],
+      [11,0,6],
+      [0,11,10],
+      [1,13,12],
+      [12,2,1],
+      [15,4,3],
+      [4,15,14],
+      [9,16,15],
+      [15,3,9],
+      [2,12,9],
+      [16,9,12],
+      [11,6,7],
+      [17,18,11],
+      [11,7,17],
+      [17,19,18],
+      [8,20,13],
+      [13,1,8],
+      [21,7,5],
+      [7,21,17],
+      [0,10,8],
+      [20,8,10],
+      [14,5,4],
+      [5,14,21],
+      [13,20,22],
+      [16,12,13],
+      [13,22,16],
+      [11,18,19],
+      [20,10,19],
+      [19,22,20],
+      [11,19,10],
+      [19,17,21],
+      [14,16,21],
+      [14,15,16],
+      [19,21,22],
+      [22,21,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[8.045,5.905],[-10.0,-0.49]],
+    margin: 0.24,
+    bays: 9,
+    entrance: 4,
+    storeys: [[0.53,3.44,0.72],[4.52,6.31,0.58],[7.21,8.99,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 9.63,
+    sill: false,
+    ledge: 3.96,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "egelantiersgracht-107145-amsterdam",
+  name: "Egelantiersgracht 107–145",
+  description: "De gevel aan de waterzijde is circa 19,14 m breed met een uitstekende daklijst. Het model heeft 9 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/12/31/TMX7316010203-002923/pano_0001_000172/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

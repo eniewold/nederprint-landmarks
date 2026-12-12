@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Kattensloot (208954)",
+  "file": "pand-bij-kattensloot-208954-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120099.45,
+    488159.06
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.343,
+  "groundSamplePoints": [
+    [
+      -0.886,
+      2.971
+    ],
+    [
+      -2.346,
+      2.531
+    ],
+    [
+      0.574,
+      3.411
+    ],
+    [
+      -1.189,
+      3.976
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012208954"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,1 m breed. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.353,
+    "highestPointM": 3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-11_10-02-32_00626/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012208954"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-kattensloot-208954-amsterdam-1-1000.stl"
+  ]
+}

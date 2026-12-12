@@ -1,0 +1,55 @@
+{
+  "name": "Binnenkant 24",
+  "file": "binnenkant-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122143.63,
+    487414.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.627,
+  "groundSamplePoints": [
+    [
+      -11.167,
+      -12.392
+    ],
+    [
+      -9.947,
+      -13.497
+    ],
+    [
+      -12.387,
+      -11.287
+    ],
+    [
+      -11.872,
+      -13.17
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170447"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,58 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.637,
+    "highestPointM": 20.42
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03991/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170447"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "binnenkant-24-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Spinozastraat 37",
+  "file": "spinozastraat-37-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122539.01,
+    486024.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.758,
+  "groundSamplePoints": [
+    [
+      2.306,
+      -6.973
+    ],
+    [
+      0.814,
+      -7.463
+    ],
+    [
+      3.799,
+      -6.483
+    ],
+    [
+      2.634,
+      -7.97
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180997"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,28 m breed met halsgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.768,
+    "highestPointM": 18.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_03472/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180997"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spinozastraat-37-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Amsterdam Rijnkanaalkade 1 · pand 254293",
+  "file": "amsterdam-rijnkanaalkade-1-12254293-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    125484.32,
+    486733.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.968,
+  "groundSamplePoints": [
+    [
+      0.045,
+      -7.601
+    ],
+    [
+      4.691,
+      -7.571
+    ],
+    [
+      -4.602,
+      -7.632
+    ],
+    [
+      0.052,
+      -8.651
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012254293"
+  ],
+  "description": "De gevel aan de waterzijde is circa 18,59 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 7 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.978,
+    "highestPointM": 25.44
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001983/pano_0001_000346/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012254293"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amsterdam-rijnkanaalkade-1-12254293-amsterdam-1-1000.stl"
+  ]
+}

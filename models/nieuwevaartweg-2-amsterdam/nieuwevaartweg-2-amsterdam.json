@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwevaartweg 2",
+  "file": "nieuwevaartweg-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    125443.81,
+    486758.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.843,
+  "groundSamplePoints": [
+    [
+      5.295,
+      -36.053
+    ],
+    [
+      9.988,
+      -36.068
+    ],
+    [
+      0.602,
+      -36.039
+    ],
+    [
+      5.292,
+      -37.103
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252530"
+  ],
+  "description": "De gevel aan de waterzijde is circa 18,77 m breed. Het model heeft 6 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.853,
+    "highestPointM": 22.35
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001983/pano_0001_000342/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252530"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwevaartweg-2-amsterdam-1-1000.stl"
+  ]
+}

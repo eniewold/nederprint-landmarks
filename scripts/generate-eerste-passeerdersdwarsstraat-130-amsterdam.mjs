@@ -1,0 +1,107 @@
+// Eerste Passeerdersdwarsstraat 130 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168824",
+  origin: [120546.92,486718.21],
+  groundHeight: 43.309,
+  groundSamplePoints: [[1.019,-3.092],[3.658,-1.737],[-1.62,-4.447],[1.499,-4.026]],
+  groundNapM: 0.319,
+  parts: [
+  {
+    vertices: [
+      [-4.875,-4.606,-0.55],
+      [-5.772,-2.853,-0.55],
+      [-3.841,-1.866,-0.55],
+      [-4.72,-0.146,-0.55],
+      [3.914,4.268,-0.55],
+      [5.681,0.815,-0.55],
+      [4.702,2.728,-0.55],
+      [-3.025,-3.557,-0.55],
+      [-3.949,-1.656,-0.55],
+      [-4.72,-0.146,6.835],
+      [-3.949,-1.656,5.841],
+      [-3.949,-1.656,9.636],
+      [-3.841,-1.866,5.835],
+      [-5.772,-2.853,5.744],
+      [-4.875,-4.606,5.691],
+      [-3.781,-1.587,5.848],
+      [-3.781,-1.587,9.66],
+      [-3.781,-1.587,9.728],
+      [4.702,2.728,9.637],
+      [3.914,4.268,6.779],
+      [-3.025,-3.557,6.602],
+      [-3.025,-3.557,5.783],
+      [5.681,0.815,6.433],
+    ],
+    faces: [
+      [8,4,6],
+      [2,5,7],
+      [7,0,1],
+      [4,8,3],
+      [7,1,2],
+      [8,6,2],
+      [5,2,6],
+      [10,3,8],
+      [10,11,9],
+      [3,10,9],
+      [1,13,2],
+      [12,2,13],
+      [12,8,2],
+      [8,12,10],
+      [14,1,0],
+      [1,14,13],
+      [11,10,15],
+      [15,16,11],
+      [17,18,16],
+      [4,19,6],
+      [18,6,19],
+      [3,9,19],
+      [19,4,3],
+      [21,7,5],
+      [21,22,20],
+      [22,21,5],
+      [14,0,7],
+      [7,21,14],
+      [6,18,22],
+      [22,5,6],
+      [20,15,21],
+      [16,20,17],
+      [15,20,16],
+      [16,18,19],
+      [9,11,16],
+      [16,19,9],
+      [13,14,21],
+      [15,10,12],
+      [12,13,21],
+      [21,15,12],
+      [18,20,22],
+      [20,18,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.875,-4.601],[5.68,0.819]],
+    margin: 0.24,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.22,0.72],[4.3,5.55,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 6.19,
+    sill: true,
+    ledge: 3.74,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "eerste-passeerdersdwarsstraat-130-amsterdam",
+  name: "Eerste Passeerdersdwarsstraat 130",
+  description: "De gevel aan de waterzijde is circa 11,87 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00028/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

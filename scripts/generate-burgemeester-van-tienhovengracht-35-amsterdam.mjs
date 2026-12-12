@@ -1,0 +1,105 @@
+// Burgemeester Van Tienhovengracht 35 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012146144",
+  origin: [116920.23,487851.19],
+  groundHeight: 43.529,
+  groundSamplePoints: [[2.126,6.435],[3.275,6.132],[0.978,6.738],[-0.769,5.804]],
+  groundNapM: 0.539,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [1.413,-5.602,-0.55],
+      [-4.196,-4.125,-0.55],
+      [-2.14,3.694,-0.55],
+      [-1.125,3.427,-0.55],
+      [-0.514,5.746,-0.55],
+      [4.081,4.534,-0.55],
+      [-1.05,3.71,-0.55],
+      [3.479,2.248,-0.55],
+      [2.471,-1.58,-0.55],
+      [-3.14,-0.109,-0.55],
+      [1.413,-5.602,5.584],
+      [2.471,-1.58,7.87],
+      [-0.514,5.746,1.153],
+      [-1.05,3.71,1.132],
+      [4.081,4.534,1.114],
+      [-1.125,3.427,5.721],
+      [-2.14,3.694,5.725],
+      [-1.05,3.71,5.559],
+      [-4.196,-4.125,5.61],
+      [-3.14,-0.109,7.894],
+      [3.479,2.248,1.09],
+      [3.479,2.248,5.687],
+    ],
+    faces: [
+      [9,0,1],
+      [3,9,2],
+      [6,4,5],
+      [0,9,8],
+      [6,7,3],
+      [7,6,5],
+      [3,8,9],
+      [8,3,7],
+      [8,11,10],
+      [10,0,8],
+      [13,4,6],
+      [4,13,12],
+      [4,12,14],
+      [14,5,4],
+      [2,16,15],
+      [15,3,2],
+      [13,6,3],
+      [13,15,17],
+      [15,13,3],
+      [10,1,0],
+      [1,10,18],
+      [18,9,1],
+      [9,18,19],
+      [16,2,9],
+      [9,19,16],
+      [5,14,20],
+      [20,7,5],
+      [20,21,8],
+      [8,7,20],
+      [11,8,21],
+      [13,17,20],
+      [21,20,17],
+      [10,11,19],
+      [19,18,10],
+      [19,11,15],
+      [15,16,19],
+      [21,17,15],
+      [21,15,11],
+      [14,12,13],
+      [13,20,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.512,-5.225],[3.982,4.157]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.86,0.72],[4.05,5.63,0.65]],
+    depth: 0.12,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "burgemeester-van-tienhovengracht-35-amsterdam",
+  name: "Burgemeester Van Tienhovengracht 35",
+  description: "De gevel aan de waterzijde is circa 9,7 m breed. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_12-13-00_00835/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

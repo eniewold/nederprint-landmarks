@@ -1,0 +1,55 @@
+{
+  "name": "Brouwersgracht 266",
+  "file": "brouwersgracht-266-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120813.45,
+    488449.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.978,
+  "groundSamplePoints": [
+    [
+      -10.714,
+      -11.536
+    ],
+    [
+      -9.836,
+      -12.384
+    ],
+    [
+      -11.591,
+      -10.688
+    ],
+    [
+      -11.443,
+      -12.291
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169326"
+  ],
+  "description": "De gevel aan de waterzijde is circa 4,88 m breed met tuitgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.988,
+    "highestPointM": 14.44
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00350/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169326"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brouwersgracht-266-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Zwanebloemlaan 314",
+  "file": "zwanebloemlaan-314-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128542.67,
+    484947.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.541,
+  "groundSamplePoints": [
+    [
+      4.521,
+      5.153
+    ],
+    [
+      5.5,
+      4.294
+    ],
+    [
+      3.543,
+      6.011
+    ],
+    [
+      5.214,
+      5.942
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012098382"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,21 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.551,
+    "highestPointM": 8.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_12-28-12_00990/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012098382"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zwanebloemlaan-314-amsterdam-1-1000.stl"
+  ]
+}

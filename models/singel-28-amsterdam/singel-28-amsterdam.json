@@ -1,0 +1,56 @@
+{
+  "name": "Singel 28",
+  "file": "singel-28-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121362.54,
+    487957.816
+  ],
+  "xAxis": [
+    0.572975474,
+    0.819572514
+  ],
+  "groundHeight": 43.856,
+  "groundSamplePoints": [
+    [
+      2.8265,
+      -1.3501
+    ],
+    [
+      4.2397,
+      -1.3504
+    ],
+    [
+      1.4134,
+      -1.3497
+    ],
+    [
+      2.8259,
+      -2.3998
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171111"
+  ],
+  "description": "Halsgevel met gebogen bekroning, centrale hijsvensters met geopende luiken en een verhoogde voordeur naast de kelderingang.",
+  "realWorld": {
+    "groundNapM": 0.866,
+    "facadeWidthM": 5.6529,
+    "highestPointM": 18.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00907/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171111",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-28-amsterdam-1-1000.stl"
+  ]
+}

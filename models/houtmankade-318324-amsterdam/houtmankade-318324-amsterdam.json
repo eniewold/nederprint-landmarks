@@ -1,0 +1,55 @@
+{
+  "name": "Houtmankade 318–324",
+  "file": "houtmankade-318324-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120662.02,
+    488870.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.359,
+  "groundSamplePoints": [
+    [
+      6.283,
+      -1.789
+    ],
+    [
+      5.658,
+      -3.276
+    ],
+    [
+      6.907,
+      -0.301
+    ],
+    [
+      7.251,
+      -2.195
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012104517"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,45 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.369,
+    "highestPointM": 16.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_10-48-55_00752/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012104517"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "houtmankade-318324-amsterdam-1-1000.stl"
+  ]
+}

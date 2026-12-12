@@ -1,0 +1,55 @@
+{
+  "name": "Merdekagracht 276",
+  "file": "merdekagracht-276-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129759.5,
+    484942.72
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.996,
+  "groundSamplePoints": [
+    [
+      6.249,
+      3.333
+    ],
+    [
+      4.383,
+      6.592
+    ],
+    [
+      8.115,
+      0.075
+    ],
+    [
+      7.16,
+      3.855
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012254382"
+  ],
+  "description": "De gevel aan de waterzijde is circa 15,02 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.006,
+    "highestPointM": 13.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-19_10-33-35_00162/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012254382"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "merdekagracht-276-amsterdam-1-1000.stl"
+  ]
+}

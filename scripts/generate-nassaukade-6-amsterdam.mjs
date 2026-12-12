@@ -1,0 +1,107 @@
+// Nassaukade 6 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012158621",
+  origin: [120533.23,488603.51],
+  groundHeight: 43.489,
+  groundSamplePoints: [[6.888,-2.753],[6.303,-4.178],[7.473,-1.328],[7.859,-3.151]],
+  groundNapM: 0.499,
+  parts: [
+  {
+    vertices: [
+      [-4.464,5.092,-0.55],
+      [6.809,0.609,-0.55],
+      [6.648,0.479,-0.55],
+      [4.469,-5.09,-0.55],
+      [-6.74,-0.632,-0.55],
+      [3.54,-4.721,-0.55],
+      [-5.615,2.198,-0.55],
+      [5.888,0.976,-0.55],
+      [6.809,0.609,13.559],
+      [5.888,0.976,15.116],
+      [-5.615,2.198,16.171],
+      [-6.74,-0.632,15.2],
+      [5.505,-2.208,16.058],
+      [5.505,-2.208,13.838],
+      [5.201,-0.097,15.501],
+      [5.161,-2.072,16.062],
+      [5.161,-2.072,14.42],
+      [-4.464,5.092,15.217],
+      [3.54,-4.721,15.261],
+      [3.54,-4.721,15.091],
+      [4.469,-5.09,13.69],
+      [3.692,-4.473,15.182],
+      [6.648,0.479,13.717],
+    ],
+    faces: [
+      [2,3,5],
+      [5,4,6],
+      [6,0,7],
+      [7,1,2],
+      [7,5,6],
+      [5,7,2],
+      [7,9,8],
+      [8,1,7],
+      [11,6,4],
+      [6,11,10],
+      [13,14,12],
+      [12,16,13],
+      [16,12,15],
+      [17,0,6],
+      [6,10,17],
+      [0,17,9],
+      [9,7,0],
+      [20,5,3],
+      [19,20,18],
+      [5,20,19],
+      [19,4,5],
+      [4,19,11],
+      [15,21,16],
+      [19,18,21],
+      [2,22,20],
+      [20,3,2],
+      [8,2,1],
+      [2,8,22],
+      [15,12,14],
+      [17,10,14],
+      [14,9,17],
+      [15,14,10],
+      [10,11,21],
+      [21,15,10],
+      [19,21,11],
+      [21,18,20],
+      [13,16,21],
+      [9,14,22],
+      [22,8,9],
+      [13,21,20],
+      [13,22,14],
+      [13,20,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.469,-5.09],[6.809,0.61]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.96,0.72],[5.04,7.34,0.58],[8.24,10.54,0.58],[11.44,13.74,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 14.38,
+    sill: true,
+    ledge: 4.48,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nassaukade-6-amsterdam",
+  name: "Nassaukade 6",
+  description: "De gevel aan de waterzijde is circa 6,16 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_01244/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

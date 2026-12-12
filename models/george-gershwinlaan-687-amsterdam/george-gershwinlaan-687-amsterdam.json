@@ -1,0 +1,51 @@
+{
+  "name": "George Gershwinlaan 687",
+  "file": "george-gershwinlaan-687-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119710.76,
+    483211.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.344,
+  "groundSamplePoints": [
+    [
+      -15.968,
+      -20.732
+    ],
+    [
+      -17.018,
+      -20.734
+    ],
+    [
+      -15.969,
+      -20.237
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012246472"
+  ],
+  "description": "De gevel aan de waterzijde is circa 28,92 m breed met een uitstekende daklijst. Het model heeft 10 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.646,
+    "highestPointM": 40.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-29_16-00-26_00460/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012246472"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "george-gershwinlaan-687-amsterdam-1-1000.stl"
+  ]
+}

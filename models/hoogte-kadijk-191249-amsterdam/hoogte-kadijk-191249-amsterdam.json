@@ -1,0 +1,55 @@
+{
+  "name": "Hoogte Kadijk 191–249",
+  "file": "hoogte-kadijk-191249-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123311.65,
+    486716.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.602,
+  "groundSamplePoints": [
+    [
+      33.07,
+      23.302
+    ],
+    [
+      34.698,
+      22.612
+    ],
+    [
+      31.442,
+      23.991
+    ],
+    [
+      33.48,
+      24.269
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169284"
+  ],
+  "description": "De gevel aan de waterzijde is circa 32,86 m breed. Het model heeft 11 vensterassen en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.612,
+    "highestPointM": 29.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00561/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169284"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hoogte-kadijk-191249-amsterdam-1-1000.stl"
+  ]
+}

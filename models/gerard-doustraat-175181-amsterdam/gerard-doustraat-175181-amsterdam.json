@@ -1,0 +1,55 @@
+{
+  "name": "Gerard Doustraat 175–181",
+  "file": "gerard-doustraat-175181-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121627.29,
+    485606.31
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.55,
+  "groundSamplePoints": [
+    [
+      13.427,
+      24.555
+    ],
+    [
+      -5.867,
+      26.549
+    ],
+    [
+      32.722,
+      22.562
+    ],
+    [
+      13.535,
+      25.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012137448"
+  ],
+  "description": "De gevel aan de waterzijde is circa 77,59 m breed met een uitstekende daklijst. Het model heeft 30 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.56,
+    "highestPointM": 18.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_00972/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012137448"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "gerard-doustraat-175181-amsterdam-1-1000.stl"
+  ]
+}

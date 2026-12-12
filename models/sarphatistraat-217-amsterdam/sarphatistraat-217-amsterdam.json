@@ -1,0 +1,55 @@
+{
+  "name": "Sarphatistraat 217",
+  "file": "sarphatistraat-217-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123219.91,
+    486538.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.922,
+  "groundSamplePoints": [
+    [
+      26.587,
+      -19.421
+    ],
+    [
+      27.535,
+      -17.775
+    ],
+    [
+      25.638,
+      -21.066
+    ],
+    [
+      27.496,
+      -19.945
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170865"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,6 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.932,
+    "highestPointM": 8.08
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000814/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170865"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sarphatistraat-217-amsterdam-1-1000.stl"
+  ]
+}

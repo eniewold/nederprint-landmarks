@@ -1,0 +1,105 @@
+// Weesperzijde 2–3 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012068146",
+  origin: [122235.36,485767.5],
+  groundHeight: 43.535,
+  groundSamplePoints: [[-2.34,9.091],[-1.886,9.441],[-5.129,8.123],[0.45,10.059]],
+  groundNapM: 0.545,
+  parts: [
+  {
+    vertices: [
+      [-3.212,7.614,-0.55],
+      [3.678,9.747,-0.55],
+      [6.306,1.24,-0.55],
+      [4.74,0.756,-0.55],
+      [6.818,-7.106,-0.55],
+      [-3.344,-9.749,-0.55],
+      [-7.478,5.876,-0.55],
+      [-3.08,7.143,-0.55],
+      [-5.326,-2.259,-0.55],
+      [4.807,0.5,-0.55],
+      [3.678,9.747,15.61],
+      [-3.212,7.614,15.628],
+      [-3.08,7.143,15.628],
+      [6.306,1.24,15.605],
+      [-7.478,5.876,15.639],
+      [4.74,0.756,15.609],
+      [-3.344,-9.749,14.203],
+      [6.818,-7.106,14.181],
+      [-5.326,-2.259,14.206],
+      [4.807,0.5,15.609],
+      [4.807,0.5,14.183],
+      [-5.326,-2.259,15.636],
+    ],
+    faces: [
+      [4,5,8],
+      [8,6,7],
+      [7,0,1],
+      [1,2,3],
+      [9,4,8],
+      [3,7,1],
+      [3,9,8],
+      [7,3,8],
+      [0,11,10],
+      [10,1,0],
+      [11,0,7],
+      [7,12,11],
+      [1,10,13],
+      [13,2,1],
+      [6,14,12],
+      [12,7,6],
+      [13,3,2],
+      [3,13,15],
+      [17,5,4],
+      [5,17,16],
+      [16,8,5],
+      [8,16,18],
+      [3,15,20],
+      [20,9,3],
+      [19,20,15],
+      [18,6,8],
+      [18,21,14],
+      [6,18,14],
+      [9,20,17],
+      [17,4,9],
+      [19,18,20],
+      [18,19,21],
+      [16,17,18],
+      [20,18,17],
+      [12,14,21],
+      [10,11,12],
+      [15,13,10],
+      [21,19,15],
+      [10,12,15],
+      [21,15,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.817,9.134],[-3.04,7.158]],
+    margin: 0.24,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,2.95,0.72],[4.14,6.08,0.65],[7.09,9.03,0.65],[10.04,11.98,0.65],[12.99,14.93,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 15.57,
+    sill: false,
+    ledge: 3.47,
+    step: 0.83,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "weesperzijde-23-amsterdam",
+  name: "Weesperzijde 2–3",
+  description: "De gevel aan de waterzijde is circa 7,14 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 5 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-20_12-01-53_00693/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

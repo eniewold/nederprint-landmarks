@@ -1,0 +1,55 @@
+{
+  "name": "Nicolaas Witsenkade 32",
+  "file": "nicolaas-witsenkade-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121584.99,
+    485715.49
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.706,
+  "groundSamplePoints": [
+    [
+      -0.945,
+      -8.784
+    ],
+    [
+      0.872,
+      -8.973
+    ],
+    [
+      -2.763,
+      -8.596
+    ],
+    [
+      -1.053,
+      -9.829
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178940"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,31 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.716,
+    "highestPointM": 19.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_01212/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178940"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nicolaas-witsenkade-32-amsterdam-1-1000.stl"
+  ]
+}

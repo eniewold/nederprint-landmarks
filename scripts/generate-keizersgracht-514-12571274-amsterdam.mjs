@@ -1,0 +1,105 @@
+// Keizersgracht 514 · pand 571274 in Amsterdam. RD-assen, lokale meters.
+// Gemeente Amsterdam, panoramabeeld 2025-06-16. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012571274",
+  origin: [120901.95,486541.81],
+  groundHeight: 43.89,
+  groundSamplePoints: [[1.596,-1.937],[2.351,-2.666],[1.794,-1.732],[2.549,-2.461]],
+  groundNapM: 0.9,
+  source: "Panorama",
+  sourceUrl: "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00174/equirectangular/panorama_4000.jpg",
+  attribution: "Gemeente Amsterdam, panoramabeeld 2025-06-16. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  sourceNote: "Rechte kroonlijst boven twee gesloten loketten. Hoogte boven straat visueel geschat op 2.80 m met circa 0.25 m onzekerheid, aan de hand van de gevelprojectie en werkelijke BAG-breedte.",
+  visualHeightM: 2.8,
+  visualUncertaintyM: 0.25,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [1.02,-0.3876,2.695],
+      [-0.4154,0.997,2.695],
+      [0.4224,-1.007,2.695],
+      [0.4224,-1.007,-0.55],
+      [-0.4154,0.997,-0.55],
+      [1.02,-0.3876,-0.55],
+      [-1.013,0.3776,2.695],
+      [-1.013,0.3776,-0.55],
+      [-0.419,1.195,2.8],
+      [-1.013,0.3776,2.8],
+      [-0.4154,0.997,2.8],
+      [-0.419,1.195,-0.55],
+      [0.426,-1.205,2.8],
+      [0.4224,-1.007,2.8],
+      [0.426,-1.205,-0.55],
+      [1.02,-0.3876,2.8],
+      [-1.211,0.374,2.8],
+      [-1.211,0.374,-0.55],
+      [1.218,-0.384,2.8],
+      [1.218,-0.384,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [6,2,1],
+      [2,6,13],
+      [13,6,9],
+      [6,1,9],
+      [9,1,10],
+      [1,0,10],
+      [10,0,15],
+      [0,2,15],
+      [15,2,13],
+      [12,15,13],
+      [18,15,12],
+      [18,8,15],
+      [8,10,15],
+      [8,9,10],
+      [9,8,16],
+      [8,17,16],
+      [17,14,16],
+      [16,14,12],
+      [14,19,12],
+      [12,19,18],
+      [19,11,18],
+      [18,11,8],
+      [11,17,8],
+      [17,11,7],
+      [4,7,11],
+      [4,3,7],
+      [7,3,14],
+      [3,5,14],
+      [14,5,19],
+      [5,11,19],
+      [5,4,11],
+      [3,4,5],
+      [7,14,17],
+      [16,12,9],
+      [12,13,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.218,-0.384],[-0.419,1.195]],
+    margin: 0.18,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,2.29,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "keizersgracht-514-12571274-amsterdam",
+  name: "Keizersgracht 514 · pand 571274",
+  description: "De gevel aan de waterzijde is circa 2,27 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00174/equirectangular/panorama_4000.jpg"],
+});

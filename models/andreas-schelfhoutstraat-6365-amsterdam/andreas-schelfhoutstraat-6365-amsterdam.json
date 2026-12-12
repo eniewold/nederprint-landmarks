@@ -1,0 +1,55 @@
+{
+  "name": "Andreas Schelfhoutstraat 63–65",
+  "file": "andreas-schelfhoutstraat-6365-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118378,
+    485597.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.59,
+  "groundSamplePoints": [
+    [
+      -7.963,
+      -0.405
+    ],
+    [
+      -7.971,
+      2.915
+    ],
+    [
+      -7.955,
+      -3.726
+    ],
+    [
+      -9.013,
+      -0.408
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012152064"
+  ],
+  "description": "De gevel aan de waterzijde is circa 13,28 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.6,
+    "highestPointM": 18.7
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_10_01_06_47_55_00709/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012152064"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "andreas-schelfhoutstraat-6365-amsterdam-1-1000.stl"
+  ]
+}

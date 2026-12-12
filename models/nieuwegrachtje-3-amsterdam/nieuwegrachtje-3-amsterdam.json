@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwegrachtje 3",
+  "file": "nieuwegrachtje-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122387.92,
+    487091.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.409,
+  "groundSamplePoints": [
+    [
+      4.262,
+      4.161
+    ],
+    [
+      5.325,
+      3.212
+    ],
+    [
+      3.198,
+      5.11
+    ],
+    [
+      4.961,
+      4.945
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181209"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,7 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.419,
+    "highestPointM": 16.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04095/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181209"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwegrachtje-3-amsterdam-1-1000.stl"
+  ]
+}

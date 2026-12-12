@@ -1,0 +1,56 @@
+{
+  "name": "Singel 58",
+  "file": "singel-58-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121307.179,
+    487876.579
+  ],
+  "xAxis": [
+    0.566271922,
+    0.824218485
+  ],
+  "groundHeight": 43.709,
+  "groundSamplePoints": [
+    [
+      2.8082,
+      -1.3501
+    ],
+    [
+      4.2128,
+      -1.3497
+    ],
+    [
+      1.4044,
+      -1.3501
+    ],
+    [
+      2.809,
+      -2.4003
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175320"
+  ],
+  "description": "Huis met een souterrain en een verhoogde rechterdeur met gebogen omlijsting. De bovenste verdieping heeft drie kleinere vensters onder een brede kroonlijst.",
+  "realWorld": {
+    "groundNapM": 0.719,
+    "facadeWidthM": 5.6174,
+    "highestPointM": 18.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00926/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175320",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-58-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Korte Prinsengracht 40",
+  "file": "korte-prinsengracht-40-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121047.21,
+    488263.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.613,
+  "groundSamplePoints": [
+    [
+      7.762,
+      -4.263
+    ],
+    [
+      7.077,
+      -5.503
+    ],
+    [
+      8.447,
+      -3.023
+    ],
+    [
+      8.681,
+      -4.771
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167773"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,67 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.623,
+    "highestPointM": 16.31
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00103/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167773"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-prinsengracht-40-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Singel 68",
+  "file": "singel-68-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121290.0907,
+    487851.5699
+  ],
+  "xAxis": [
+    0.564676177,
+    0.825312556
+  ],
+  "groundHeight": 43.648,
+  "groundSamplePoints": [
+    [
+      1.0591,
+      -2.4297
+    ],
+    [
+      0.5296,
+      -2.4297
+    ],
+    [
+      1.5886,
+      -2.4297
+    ],
+    [
+      1.0593,
+      -3.4801
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175359"
+  ],
+  "description": "Gevel met verhoogde linkerstoep, een portaal met bovenlicht, smalle middenbalkons op de bovenverdiepingen en een centraal boogmotief.",
+  "realWorld": {
+    "groundNapM": 0.658,
+    "facadeWidthM": 6.0226,
+    "highestPointM": 18.93
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00933/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175359",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-68-amsterdam-1-1000.stl"
+  ]
+}

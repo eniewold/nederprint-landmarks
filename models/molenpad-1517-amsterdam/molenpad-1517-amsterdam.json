@@ -1,0 +1,55 @@
+{
+  "name": "Molenpad 15–17",
+  "file": "molenpad-1517-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120662.64,
+    486654.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.101,
+  "groundSamplePoints": [
+    [
+      -17.926,
+      -11.659
+    ],
+    [
+      -15.896,
+      -15.123
+    ],
+    [
+      -19.955,
+      -8.196
+    ],
+    [
+      -18.832,
+      -12.19
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168821"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,06 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.111,
+    "highestPointM": 15.96
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02149/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168821"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "molenpad-1517-amsterdam-1-1000.stl"
+  ]
+}

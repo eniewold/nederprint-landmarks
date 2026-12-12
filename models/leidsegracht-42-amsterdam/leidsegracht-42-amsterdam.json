@@ -1,0 +1,55 @@
+{
+  "name": "Leidsegracht 42",
+  "file": "leidsegracht-42-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120716.19,
+    486661.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.915,
+  "groundSamplePoints": [
+    [
+      3.264,
+      -6.218
+    ],
+    [
+      1.994,
+      -6.942
+    ],
+    [
+      4.535,
+      -5.494
+    ],
+    [
+      3.784,
+      -7.13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174761"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,85 m breed met tuitgevel. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.925,
+    "highestPointM": 15.46
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02129/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174761"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsegracht-42-amsterdam-1-1000.stl"
+  ]
+}

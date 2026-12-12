@@ -1,0 +1,55 @@
+{
+  "name": "Henri Berssenbruggehof 8",
+  "file": "henri-berssenbruggehof-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    128163.39,
+    485663.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.982,
+  "groundSamplePoints": [
+    [
+      -3.848,
+      -4.791
+    ],
+    [
+      -4.403,
+      -5.422
+    ],
+    [
+      -3.293,
+      -4.16
+    ],
+    [
+      -3.774,
+      -4.412
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012061423"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,0 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.992,
+    "highestPointM": 8.45
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000533/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012061423"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "henri-berssenbruggehof-8-amsterdam-1-1000.stl"
+  ]
+}

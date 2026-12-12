@@ -1,0 +1,55 @@
+{
+  "name": "Abbenesstraat 25–27",
+  "file": "abbenesstraat-2527-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118142.67,
+    484592.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.603,
+  "groundSamplePoints": [
+    [
+      -6.965,
+      -0.024
+    ],
+    [
+      -6.97,
+      1.743
+    ],
+    [
+      -6.959,
+      -1.79
+    ],
+    [
+      -8.015,
+      -0.027
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012078987"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,07 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.613,
+    "highestPointM": 18.17
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-08-01_08-04-28_00120/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012078987"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "abbenesstraat-2527-amsterdam-1-1000.stl"
+  ]
+}

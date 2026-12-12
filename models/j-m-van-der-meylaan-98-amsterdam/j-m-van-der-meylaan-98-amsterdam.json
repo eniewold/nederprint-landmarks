@@ -1,0 +1,53 @@
+{
+  "name": "J.M. van der Meylaan 98",
+  "file": "j-m-van-der-meylaan-98-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124933.17,
+    486760.54
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.654,
+  "groundSamplePoints": [
+    [
+      1.184,
+      -5.219
+    ],
+    [
+      0.599,
+      -5.351
+    ],
+    [
+      1.769,
+      -5.087
+    ],
+    [
+      1.416,
+      -6.243
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100091432"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,4 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.664,
+    "highestPointM": 2.55
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_12-22-09_01218/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_12-22-09_01218/equirectangular/panorama_4000.jpg"
+  ],
+  "attribution": "Gemeente Amsterdam, panoramabeeld 2025-06-16. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  "printFiles": [
+    "j-m-van-der-meylaan-98-amsterdam-1-1000.stl"
+  ]
+}

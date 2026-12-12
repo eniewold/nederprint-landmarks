@@ -1,0 +1,51 @@
+{
+  "name": "Pand bij Entrepotdok (181552)",
+  "file": "pand-bij-entrepotdok-181552-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122792.99,
+    486857.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.465,
+  "groundSamplePoints": [
+    [
+      -1.152,
+      -1.936
+    ],
+    [
+      -0.721,
+      -2.192
+    ],
+    [
+      -1.583,
+      -1.68
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181552"
+  ],
+  "description": "Kleine kast op de kade met een verdiept deurpaneel. De deurindeling is vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 0.475,
+    "highestPointM": 1.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000752/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181552"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-entrepotdok-181552-amsterdam-1-1000.stl"
+  ]
+}

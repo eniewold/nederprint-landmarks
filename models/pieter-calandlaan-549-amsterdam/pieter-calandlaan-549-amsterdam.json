@@ -1,0 +1,55 @@
+{
+  "name": "Pieter Calandlaan 549",
+  "file": "pieter-calandlaan-549-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    115211.6,
+    485111.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.591,
+  "groundSamplePoints": [
+    [
+      -5.48,
+      -1.761
+    ],
+    [
+      -6.128,
+      0.252
+    ],
+    [
+      -4.481,
+      -1.439
+    ],
+    [
+      -3.833,
+      -3.452
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012142828"
+  ],
+  "description": "De gevel aan de waterzijde is circa 8,46 m breed met tuitgevel. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.399,
+    "highestPointM": 8.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_24_09_11_56_00165/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012142828"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pieter-calandlaan-549-amsterdam-1-1000.stl"
+  ]
+}

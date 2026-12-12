@@ -1,0 +1,52 @@
+{
+  "name": "Singel 49",
+  "file": "singel-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121302.37,
+    487780.91
+  ],
+  "xAxis": [
+    -0.57258656,
+    -0.819844272
+  ],
+  "groundHeight": 44.117,
+  "groundSamplePoints": [
+    [
+      2.568,
+      -1.35
+    ],
+    [
+      1.284,
+      -1.35
+    ],
+    [
+      3.852,
+      -1.351
+    ],
+    [
+      2.568,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175282"
+  ],
+  "description": "Drie vensterassen met een breder middenraam, vooruitstekende onderdorpels en gemetselde lateien. Twee smalle deuren naast een groter venster op straatniveau.",
+  "realWorld": {
+    "groundNapM": 1.127,
+    "highestPointM": 14.64
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175282",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track07_Sphere_00016/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-49-amsterdam-1-1000.stl"
+  ]
+}

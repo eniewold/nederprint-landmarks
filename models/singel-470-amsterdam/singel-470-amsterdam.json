@@ -1,0 +1,55 @@
+{
+  "name": "Singel 470",
+  "file": "singel-470-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121097.44,
+    486717.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.932,
+  "groundSamplePoints": [
+    [
+      2.376,
+      1.957
+    ],
+    [
+      1.7,
+      2.767
+    ],
+    [
+      3.052,
+      1.148
+    ],
+    [
+      3.182,
+      2.63
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176251"
+  ],
+  "description": "De gevel aan de waterzijde is circa 2,67 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.942,
+    "highestPointM": 2.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00630/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176251"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "singel-470-amsterdam-1-1000.stl"
+  ]
+}

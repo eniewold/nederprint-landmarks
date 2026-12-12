@@ -1,0 +1,55 @@
+{
+  "name": "Theo Mann-Bouwmeesterhof 7",
+  "file": "theo-mann-bouwmeesterhof-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    116423.67,
+    485079.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.357,
+  "groundSamplePoints": [
+    [
+      -3.466,
+      -3.321
+    ],
+    [
+      -2.707,
+      -5.71
+    ],
+    [
+      -4.225,
+      -0.931
+    ],
+    [
+      -4.467,
+      -3.639
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012121972"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,03 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": -0.633,
+    "highestPointM": 5.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_24_05_30_55_00798/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012121972"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "theo-mann-bouwmeesterhof-7-amsterdam-1-1000.stl"
+  ]
+}

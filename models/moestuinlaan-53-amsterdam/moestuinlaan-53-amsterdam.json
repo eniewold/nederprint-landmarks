@@ -1,0 +1,55 @@
+{
+  "name": "Moestuinlaan 53",
+  "file": "moestuinlaan-53-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121983.4,
+    491543.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.507,
+  "groundSamplePoints": [
+    [
+      -3.081,
+      4.084
+    ],
+    [
+      -4.464,
+      3.039
+    ],
+    [
+      -1.697,
+      5.13
+    ],
+    [
+      -3.714,
+      4.922
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012090261"
+  ],
+  "description": "De gevel aan de waterzijde is circa 6,94 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.517,
+    "highestPointM": 9.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-15_12-05-19_02063/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012090261"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "moestuinlaan-53-amsterdam-1-1000.stl"
+  ]
+}

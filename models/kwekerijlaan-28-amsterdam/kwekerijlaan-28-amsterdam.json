@@ -1,0 +1,55 @@
+{
+  "name": "Kwekerijlaan 28",
+  "file": "kwekerijlaan-28-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121912.79,
+    491221.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.482,
+  "groundSamplePoints": [
+    [
+      -4.11,
+      -4.621
+    ],
+    [
+      -3.358,
+      -5.616
+    ],
+    [
+      -4.861,
+      -3.626
+    ],
+    [
+      -3.272,
+      -3.988
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012065403"
+  ],
+  "description": "De gevel aan de waterzijde is circa 7,5 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.492,
+    "highestPointM": 9.27
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-15_12-05-19_01447/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012065403"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kwekerijlaan-28-amsterdam-1-1000.stl"
+  ]
+}

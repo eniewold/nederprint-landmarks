@@ -1,0 +1,105 @@
+// Nieuwe Keizersgracht 23 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181853",
+  origin: [122229.23,486526.75],
+  groundHeight: 43.884,
+  groundSamplePoints: [[4.388,-14.518],[3.351,-14.843],[5.425,-14.193],[4.702,-15.52]],
+  groundNapM: 0.894,
+  parts: [
+  {
+    vertices: [
+      [-6.068,12.607,-0.55],
+      [-1.904,13.865,-0.55],
+      [6.06,-12.565,-0.55],
+      [1.911,-13.865,-0.55],
+      [-1.868,-1.327,-0.55],
+      [2.393,-0.396,-0.55],
+      [4.015,-13.206,-0.55],
+      [-6.068,12.607,2.41],
+      [-1.868,-1.327,2.437],
+      [0.212,-0.675,15.218],
+      [0.212,-0.675,2.497],
+      [-1.868,-1.327,11.44],
+      [2.393,-0.396,11.851],
+      [2.393,-0.396,2.557],
+      [1.16,-0.531,2.523],
+      [1.16,-0.531,13.743],
+      [1.911,-13.865,12.137],
+      [-1.904,13.865,2.529],
+      [4.015,-13.206,15.959],
+      [1.112,-0.393,2.522],
+      [1.112,-0.393,13.744],
+      [6.06,-12.565,12.609],
+    ],
+    faces: [
+      [4,0,1],
+      [5,2,6],
+      [6,3,4],
+      [4,1,5],
+      [5,6,4],
+      [7,0,4],
+      [4,8,7],
+      [8,11,10],
+      [9,10,11],
+      [14,15,12],
+      [12,13,14],
+      [8,4,3],
+      [8,16,11],
+      [16,8,3],
+      [0,7,1],
+      [17,1,7],
+      [16,3,6],
+      [6,18,16],
+      [20,15,19],
+      [14,19,15],
+      [10,9,20],
+      [20,19,10],
+      [13,12,21],
+      [2,5,13],
+      [13,21,2],
+      [21,6,2],
+      [6,21,18],
+      [1,17,5],
+      [13,5,17],
+      [18,9,11],
+      [11,16,18],
+      [20,9,15],
+      [21,12,15],
+      [15,9,21],
+      [18,21,9],
+      [19,14,13],
+      [7,8,10],
+      [13,17,19],
+      [7,10,17],
+      [19,17,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.91,-13.88],[6.059,-12.58]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.81,3.93,0.72],[5.01,7.08,0.58],[7.98,10.05,0.58],[10.95,13.02,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 13.38,
+    sill: true,
+    ledge: 4.17,
+    top: {"center":2.17,"width":3.27,"peak":17.61,"eave":13.23,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-keizersgracht-23-amsterdam",
+  name: "Nieuwe Keizersgracht 23",
+  description: "De gevel aan de waterzijde is circa 4,35 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02813/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

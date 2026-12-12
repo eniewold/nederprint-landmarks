@@ -1,0 +1,55 @@
+{
+  "name": "Looiersgracht 34–38",
+  "file": "looiersgracht-3438-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120556.63,
+    486884.4
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.518,
+  "groundSamplePoints": [
+    [
+      4.845,
+      -8.912
+    ],
+    [
+      6.015,
+      -8.294
+    ],
+    [
+      3.675,
+      -9.53
+    ],
+    [
+      5.335,
+      -9.841
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173845"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,29 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.528,
+    "highestPointM": 17.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00133/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173845"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "looiersgracht-3438-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 504",
+  "file": "prinsengracht-504-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120841.51,
+    486331.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.802,
+  "groundSamplePoints": [
+    [
+      6.336,
+      5.571
+    ],
+    [
+      5.38,
+      6.626
+    ],
+    [
+      7.293,
+      4.517
+    ],
+    [
+      7.114,
+      6.277
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172387"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,7 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.812,
+    "highestPointM": 14.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02469/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172387"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-504-amsterdam-1-1000.stl"
+  ]
+}

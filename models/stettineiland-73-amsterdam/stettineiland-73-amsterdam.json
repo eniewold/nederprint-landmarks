@@ -1,0 +1,47 @@
+{
+  "name": "Stettineiland 73",
+  "file": "stettineiland-73-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120470.36,
+    489746.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.574,
+  "groundSamplePoints": [
+    [
+      0.754,
+      4.628
+    ],
+    [
+      1.558,
+      5.303
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012247613"
+  ],
+  "description": "De gevel aan de waterzijde is circa 9,75 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.584,
+    "highestPointM": 13.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_29_07_20_07_00963/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012247613"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "stettineiland-73-amsterdam-1-1000.stl"
+  ]
+}

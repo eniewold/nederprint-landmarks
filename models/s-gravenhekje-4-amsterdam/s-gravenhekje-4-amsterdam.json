@@ -1,0 +1,55 @@
+{
+  "name": "'s-Gravenhekje 4",
+  "file": "s-gravenhekje-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122332.42,
+    487244.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.584,
+  "groundSamplePoints": [
+    [
+      -2.226,
+      3.155
+    ],
+    [
+      0.115,
+      4.682
+    ],
+    [
+      -4.567,
+      1.627
+    ],
+    [
+      -2.8,
+      4.034
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182733"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,18 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.594,
+    "highestPointM": 17.31
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04059/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182733"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "s-gravenhekje-4-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Pand bij Singelgracht (162498)",
+  "file": "pand-bij-singelgracht-162498-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120712.47,
+    486062.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.272,
+  "groundSamplePoints": [
+    [
+      5.593,
+      4.785
+    ],
+    [
+      6.253,
+      5.601
+    ],
+    [
+      4.525,
+      5.649
+    ],
+    [
+      3.457,
+      6.514
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012162498"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,5 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.282,
+    "highestPointM": 16.17
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_00757/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012162498"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-bij-singelgracht-162498-amsterdam-1-1000.stl"
+  ]
+}

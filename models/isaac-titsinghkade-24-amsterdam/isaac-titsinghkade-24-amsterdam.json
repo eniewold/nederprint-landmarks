@@ -1,0 +1,53 @@
+{
+  "name": "Isaac Titsinghkade 2–4",
+  "file": "isaac-titsinghkade-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123818.12,
+    487153.25
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.722,
+  "groundSamplePoints": [
+    [
+      -9.59,
+      -9.652
+    ],
+    [
+      -14.637,
+      -4.572
+    ],
+    [
+      -4.543,
+      -14.732
+    ],
+    [
+      -10.334,
+      -10.392
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012570787"
+  ],
+  "description": "De gevel aan de waterzijde is circa 28,64 m breed met een uitstekende daklijst. Het model heeft 10 vensterassen en 7 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.732,
+    "highestPointM": 20.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/06/23/TMX7316010203-002624/pano_0010_000110/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=123796,487131,123841,487176&WIDTH=90&HEIGHT=90&FORMAT=GeoTIFF"
+  ],
+  "attribution": "AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.",
+  "printFiles": [
+    "isaac-titsinghkade-24-amsterdam-1-1000.stl"
+  ]
+}

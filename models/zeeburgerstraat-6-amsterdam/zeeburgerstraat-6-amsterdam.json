@@ -1,0 +1,55 @@
+{
+  "name": "Zeeburgerstraat 6",
+  "file": "zeeburgerstraat-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123528.02,
+    486628.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.181,
+  "groundSamplePoints": [
+    [
+      11.308,
+      13.944
+    ],
+    [
+      12.192,
+      13.059
+    ],
+    [
+      10.425,
+      14.829
+    ],
+    [
+      12.052,
+      14.686
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180767"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,0 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.191,
+    "highestPointM": 12.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-17_08-20-13_00029/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180767"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeeburgerstraat-6-amsterdam-1-1000.stl"
+  ]
+}

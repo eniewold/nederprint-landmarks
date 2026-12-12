@@ -1,0 +1,105 @@
+// Jan Vrijmanstraat 35 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012163886",
+  origin: [128699.14,484834.53],
+  groundHeight: 44.977,
+  groundSamplePoints: [[4.527,5.162],[5.538,4.275],[3.516,6.049],[5.22,5.951]],
+  groundNapM: 1.987,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [-1.594,-5.915,-0.55],
+      [-5.656,-2.348,-0.55],
+      [1.615,5.921,-0.55],
+      [5.659,2.373,-0.55],
+      [0.576,-3.435,-0.55],
+      [3.392,-0.215,-0.55],
+      [1.615,5.921,8.991],
+      [-5.656,-2.348,9.291],
+      [1.844,1.53,11.766],
+      [1.844,1.53,9.068],
+      [2.177,2.331,9.046],
+      [2.177,2.331,11.762],
+      [0.641,3.261,9.06],
+      [0.641,3.261,11.741],
+      [5.659,2.373,8.976],
+      [3.392,-0.215,11.794],
+      [3.392,-0.215,9.069],
+      [0.576,-3.435,11.798],
+      [0.576,-3.435,9.185],
+      [-3.303,-2.131,9.239],
+      [-3.303,-2.131,11.755],
+      [-1.594,-5.915,9.275],
+    ],
+    faces: [
+      [4,0,1],
+      [5,2,3],
+      [5,4,1],
+      [2,5,1],
+      [6,2,1],
+      [1,7,6],
+      [10,11,9],
+      [8,9,11],
+      [12,13,10],
+      [11,10,13],
+      [2,6,14],
+      [14,3,2],
+      [9,8,16],
+      [15,16,8],
+      [16,15,18],
+      [4,5,16],
+      [17,18,15],
+      [18,4,16],
+      [3,14,5],
+      [16,5,14],
+      [13,12,19],
+      [19,20,13],
+      [21,1,0],
+      [1,21,7],
+      [17,19,18],
+      [19,17,20],
+      [4,18,0],
+      [21,0,18],
+      [11,13,8],
+      [17,15,8],
+      [20,8,13],
+      [20,17,8],
+      [16,14,10],
+      [10,9,16],
+      [21,18,19],
+      [6,10,14],
+      [7,21,19],
+      [12,10,6],
+      [7,19,12],
+      [12,6,7],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.658,2.373],[1.615,5.921]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.77,0.72],[3.96,5.63,0.65],[6.64,8.31,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 8.95,
+    sill: false,
+    ledge: 3.29,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "jan-vrijmanstraat-35-amsterdam",
+  name: "Jan Vrijmanstraat 35",
+  description: "De gevel aan de waterzijde is circa 5,38 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/02/04/TMX7316010203-001992/pano_0001_000145/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

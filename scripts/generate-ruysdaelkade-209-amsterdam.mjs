@@ -1,0 +1,107 @@
+// Ruysdaelkade 209 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012155332",
+  origin: [120916.33,484940.99],
+  groundHeight: 43.827,
+  groundSamplePoints: [[-6.656,-1.001],[-6.661,0.293],[-6.651,-2.295],[-7.706,-1.005]],
+  groundNapM: 0.837,
+  parts: [
+  {
+    vertices: [
+      [-4.986,-2.247,-0.55],
+      [-5.023,-1.599,-0.55],
+      [-5.306,-1.085,-0.55],
+      [-5.317,1.578,-0.55],
+      [4.803,3.54,-0.55],
+      [5.79,-1.447,-0.55],
+      [-5.296,-3.596,-0.55],
+      [-5.298,-3.166,-0.55],
+      [-3.573,1.916,-0.55],
+      [-3.956,-3.338,-0.55],
+      [4.803,3.54,15.604],
+      [-3.573,1.916,15.267],
+      [-5.317,1.578,12.568],
+      [-5.306,-1.085,12.141],
+      [5.79,-1.447,15.577],
+      [-5.296,-3.596,11.738],
+      [-3.956,-3.338,15.184],
+      [-4.175,0.141,15.221],
+      [-3.573,1.916,17.052],
+      [-4.175,0.143,15.221],
+      [-5.298,-3.166,11.807],
+      [-4.986,-2.247,12.756],
+      [-5.023,-1.599,12.771],
+    ],
+    faces: [
+      [8,2,3],
+      [8,4,5],
+      [7,9,6],
+      [9,7,0],
+      [2,8,1],
+      [9,8,5],
+      [9,1,8],
+      [1,9,0],
+      [8,11,4],
+      [10,4,11],
+      [13,3,2],
+      [3,13,12],
+      [4,10,14],
+      [14,5,4],
+      [15,6,9],
+      [9,16,15],
+      [16,9,5],
+      [5,14,16],
+      [3,12,8],
+      [11,8,12],
+      [18,11,12],
+      [18,19,11],
+      [15,7,6],
+      [7,15,20],
+      [20,0,7],
+      [0,20,21],
+      [13,2,1],
+      [1,22,13],
+      [21,1,0],
+      [1,21,22],
+      [14,10,11],
+      [17,16,14],
+      [11,19,17],
+      [17,14,11],
+      [21,20,15],
+      [22,16,17],
+      [19,18,12],
+      [17,13,22],
+      [16,21,15],
+      [17,19,12],
+      [16,22,21],
+      [13,17,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.316,1.592],[-5.296,-3.583]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.12,0.72],[4.31,6.39,0.65],[7.4,9.48,0.65],[10.49,12.57,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 13.21,
+    sill: false,
+    ledge: 3.64,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "ruysdaelkade-209-amsterdam",
+  name: "Ruysdaelkade 209",
+  description: "De gevel aan de waterzijde is circa 5,18 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_12-19-22_01468/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

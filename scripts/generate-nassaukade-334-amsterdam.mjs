@@ -1,0 +1,105 @@
+// Nassaukade 334 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012164057",
+  origin: [120201.5,486817.32],
+  groundHeight: 44.011,
+  groundSamplePoints: [[7.177,3.356],[7.875,2.312],[6.479,4.401],[8.05,3.94]],
+  groundNapM: 1.021,
+  parts: [
+  {
+    vertices: [
+      [-7.07,-0.355,-0.55],
+      [4.66,4.691,-0.55],
+      [7.451,0.514,-0.55],
+      [-5.09,-4.816,-0.55],
+      [-2.652,1.576,-0.55],
+      [3.608,4.242,-0.55],
+      [6.45,0.089,-0.55],
+      [-0.645,-2.927,-0.55],
+      [-4.409,-4.525,-0.55],
+      [-6.287,0.027,-0.55],
+      [6.45,0.089,16.295],
+      [7.451,0.514,14.355],
+      [-0.645,-2.927,17.193],
+      [-0.645,-2.927,16.922],
+      [-6.287,0.027,16.288],
+      [-7.07,-0.355,14.61],
+      [4.66,4.691,14.323],
+      [-5.09,-4.816,14.871],
+      [-4.409,-4.525,16.3],
+      [-2.652,1.576,16.889],
+      [-2.652,1.576,17.156],
+      [3.608,4.242,16.363],
+    ],
+    faces: [
+      [6,1,2],
+      [5,7,4],
+      [8,3,0],
+      [8,9,4],
+      [1,6,5],
+      [4,7,8],
+      [9,8,0],
+      [7,5,6],
+      [11,6,2],
+      [6,11,10],
+      [10,7,6],
+      [13,10,12],
+      [7,10,13],
+      [0,15,9],
+      [14,9,15],
+      [1,16,2],
+      [11,2,16],
+      [15,0,3],
+      [3,17,15],
+      [17,3,8],
+      [8,18,17],
+      [9,14,4],
+      [19,4,14],
+      [18,8,7],
+      [7,13,18],
+      [20,19,13],
+      [13,12,20],
+      [5,21,16],
+      [16,1,5],
+      [19,20,21],
+      [5,4,21],
+      [19,21,4],
+      [15,18,14],
+      [18,15,17],
+      [14,18,19],
+      [13,19,18],
+      [11,16,21],
+      [21,10,11],
+      [12,10,21],
+      [21,20,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.45,0.518],[4.659,4.695]],
+    margin: 0.24,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.45,4.11,0.72],[5.0,7.51,0.58],[8.41,10.92,0.58],[11.82,14.33,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 15.25,
+    sill: true,
+    ledge: 4.72,
+    top: {"center":2.51,"width":3.94,"peak":17.64,"eave":15.1,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nassaukade-334-amsterdam",
+  name: "Nassaukade 334",
+  description: "De gevel aan de waterzijde is circa 5,02 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-31_10-53-44_00797/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

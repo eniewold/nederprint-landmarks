@@ -1,0 +1,105 @@
+// Elandsgracht 150 in Amsterdam. RD-assen, lokale meters.
+// Gemeente Amsterdam, panoramabeeld 2025-07-03. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012571031",
+  origin: [120290.05,486912.53],
+  groundHeight: 44.422,
+  groundSamplePoints: [[3.408,1.409],[3.201,1.912],[3.614,0.906],[4.379,1.808]],
+  groundNapM: 1.432,
+  source: "Panorama",
+  sourceUrl: "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00264/equirectangular/panorama_4000.jpg",
+  attribution: "Gemeente Amsterdam, panoramabeeld 2025-07-03. Visuele maatcontrole op BAG-pandgrens en PDOK-maaiveld.",
+  sourceNote: "Reclamefries boven vlakke luiken en de korte kopgevel. Hoogte boven straat visueel geschat op 3.18 m met circa 0.25 m onzekerheid, aan de hand van de gevelprojectie en werkelijke BAG-breedte.",
+  visualHeightM: 3.18,
+  visualUncertaintyM: 0.25,
+  courts: 1,
+  parts: [
+  {
+    vertices: [
+      [-2.4025,0.0238,3.075],
+      [-1.6758,-1.7057,3.075],
+      [1.6699,1.7197,3.075],
+      [1.6699,1.7197,-0.55],
+      [-1.6758,-1.7057,-0.55],
+      [-2.4025,0.0238,-0.55],
+      [2.3894,-0.0337,3.075],
+      [2.3894,-0.0337,-0.55],
+      [-1.751,-1.888,3.18],
+      [2.3894,-0.0337,3.18],
+      [-1.6758,-1.7057,3.18],
+      [-1.751,-1.888,-0.55],
+      [2.572,-0.11,3.18],
+      [1.6699,1.7197,3.18],
+      [2.572,-0.11,-0.55],
+      [-2.586,0.099,3.18],
+      [-2.4025,0.0238,3.18],
+      [-2.586,0.099,-0.55],
+      [1.746,1.903,3.18],
+      [1.746,1.903,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [6,2,1],
+      [2,6,13],
+      [13,6,9],
+      [6,1,9],
+      [9,1,10],
+      [1,0,10],
+      [10,0,16],
+      [0,2,16],
+      [16,2,13],
+      [15,16,13],
+      [15,8,16],
+      [8,10,16],
+      [8,9,10],
+      [12,9,8],
+      [12,13,9],
+      [12,18,13],
+      [18,15,13],
+      [18,17,15],
+      [17,11,15],
+      [15,11,8],
+      [11,14,8],
+      [8,14,12],
+      [14,19,12],
+      [12,19,18],
+      [19,17,18],
+      [3,17,19],
+      [3,5,17],
+      [5,11,17],
+      [5,4,11],
+      [4,7,11],
+      [11,7,14],
+      [7,3,14],
+      [3,19,14],
+      [4,3,7],
+      [3,4,5],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.572,-0.11],[1.746,1.903]],
+    margin: 0.17,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.4,0.72]],
+    depth: 0.36,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "elandsgracht-150-amsterdam",
+  name: "Elandsgracht 150",
+  description: "De gevel aan de waterzijde is circa 2,18 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00264/equirectangular/panorama_4000.jpg"],
+});

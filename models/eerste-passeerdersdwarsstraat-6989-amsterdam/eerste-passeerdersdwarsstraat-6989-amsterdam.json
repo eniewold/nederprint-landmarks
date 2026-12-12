@@ -1,0 +1,55 @@
+{
+  "name": "Eerste Passeerdersdwarsstraat 69–89",
+  "file": "eerste-passeerdersdwarsstraat-6989-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120558.53,
+    486734.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.303,
+  "groundSamplePoints": [
+    [
+      6.101,
+      -11.08
+    ],
+    [
+      3.575,
+      -12.398
+    ],
+    [
+      8.626,
+      -9.762
+    ],
+    [
+      6.586,
+      -12.011
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168834"
+  ],
+  "description": "De gevel aan de waterzijde is circa 11,39 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.313,
+    "highestPointM": 13.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00006/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168834"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-passeerdersdwarsstraat-6989-amsterdam-1-1000.stl"
+  ]
+}

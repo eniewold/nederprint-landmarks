@@ -1,0 +1,52 @@
+{
+  "name": "Singel 1",
+  "file": "singel-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121412.799,
+    487944.679
+  ],
+  "xAxis": [
+    -0.532463638,
+    -0.846452878
+  ],
+  "groundHeight": 43.773,
+  "groundSamplePoints": [
+    [
+      2.769,
+      -1.35
+    ],
+    [
+      1.384,
+      -1.35
+    ],
+    [
+      4.154,
+      -1.351
+    ],
+    [
+      2.769,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179409"
+  ],
+  "description": "Vier bovenverdiepingen met drie vensterassen, een dubbele bedrijfspui met zijdeuren en een zware kroonlijst op klossen. De schuine bocht van het grondvlak en de lage lijst boven de pui zijn gevolgd.",
+  "realWorld": {
+    "groundNapM": 0.783,
+    "highestPointM": 14.93
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179409",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01178/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-1-amsterdam-1-1000.stl"
+  ]
+}

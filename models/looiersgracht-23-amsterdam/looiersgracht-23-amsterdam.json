@@ -1,0 +1,55 @@
+{
+  "name": "Looiersgracht 23",
+  "file": "looiersgracht-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120553.99,
+    486834.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.2,
+  "groundSamplePoints": [
+    [
+      -3.188,
+      6.112
+    ],
+    [
+      -2.012,
+      6.699
+    ],
+    [
+      -4.364,
+      5.526
+    ],
+    [
+      -3.657,
+      7.052
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168860"
+  ],
+  "description": "De gevel aan de waterzijde is circa 5,26 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.21,
+    "highestPointM": 17.1
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track04_Sphere_00094/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168860"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "looiersgracht-23-amsterdam-1-1000.stl"
+  ]
+}

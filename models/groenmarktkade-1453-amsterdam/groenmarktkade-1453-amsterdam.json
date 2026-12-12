@@ -1,0 +1,55 @@
+{
+  "name": "Groenmarktkade 14–53",
+  "file": "groenmarktkade-1453-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120152.5,
+    487135.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.737,
+  "groundSamplePoints": [
+    [
+      -9.6,
+      -14.998
+    ],
+    [
+      -10.852,
+      -10.316
+    ],
+    [
+      -8.347,
+      -19.681
+    ],
+    [
+      -11.353,
+      -7.916
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252153"
+  ],
+  "description": "De gevel aan de waterzijde is circa 31,16 m breed met een uitstekende daklijst. Het model heeft 11 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 0.747,
+    "highestPointM": 18.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/06/28/TMX7316010203-002637/pano_0001_000022/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252153"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "groenmarktkade-1453-amsterdam-1-1000.stl"
+  ]
+}

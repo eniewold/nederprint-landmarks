@@ -1,0 +1,110 @@
+// Bickersgracht 9 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012241976",
+  origin: [121039.52,488609.57],
+  groundHeight: 42.956,
+  groundSamplePoints: [[-8.641,0.8],[-8.9,-0.511],[-8.369,2.173],[-9.671,1.004]],
+  groundNapM: -0.034,
+  parts: [
+  {
+    vertices: [
+      [-7.875,-1.868,-0.55],
+      [-6.72,3.539,-0.55],
+      [-0.897,3.054,-0.55],
+      [-0.923,2.755,-0.55],
+      [0.073,2.666,-0.55],
+      [0.098,2.965,-0.55],
+      [7.22,2.401,-0.55],
+      [7.413,-3.202,-0.55],
+      [7.353,-3.482,-0.55],
+      [-7.861,-2.207,-0.55],
+      [-7.861,-2.207,9.341],
+      [7.353,-3.482,9.344],
+      [7.413,-3.202,9.312],
+      [7.22,2.401,8.683],
+      [0.098,2.965,8.685],
+      [0.073,2.666,8.719],
+      [-0.923,2.755,8.719],
+      [-7.875,-1.868,9.303],
+      [-0.897,3.054,8.685],
+      [-6.72,3.539,8.684],
+    ],
+    faces: [
+      [3,1,2],
+      [4,5,6],
+      [4,7,8],
+      [3,9,0],
+      [1,3,0],
+      [7,4,6],
+      [4,9,3],
+      [9,4,8],
+      [10,9,8],
+      [8,11,10],
+      [6,13,7],
+      [12,7,13],
+      [14,5,4],
+      [4,15,14],
+      [5,14,13],
+      [13,6,5],
+      [3,16,15],
+      [15,4,3],
+      [17,0,9],
+      [9,10,17],
+      [7,12,8],
+      [11,8,12],
+      [1,19,2],
+      [18,2,19],
+      [2,18,3],
+      [16,3,18],
+      [19,1,0],
+      [0,17,19],
+      [16,18,19],
+      [13,14,15],
+      [11,12,15],
+      [17,10,16],
+      [16,19,17],
+      [13,15,12],
+      [16,10,15],
+      [11,15,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.72,3.535],[-7.861,-2.21]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.71,0.72],[3.9,5.51,0.65],[6.52,8.14,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 8.78,
+    sill: false,
+    ledge: 3.23,
+  },
+  {
+    line: [[-0.897,3.05],[-6.72,3.535]],
+    margin: 0.47,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.69,0.65],[3.88,5.47,0.65],[6.48,8.06,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bickersgracht-9-amsterdam",
+  name: "Bickersgracht 9",
+  description: "De gevel aan de waterzijde is circa 5,86 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/21/TMX7316010203-001973/pano_0000_000212/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

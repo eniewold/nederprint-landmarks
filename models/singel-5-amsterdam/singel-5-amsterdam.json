@@ -1,0 +1,52 @@
+{
+  "name": "Singel 5",
+  "file": "singel-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121407.679,
+    487936.699
+  ],
+  "xAxis": [
+    -0.572519735,
+    -0.81989094
+  ],
+  "groundHeight": 43.778,
+  "groundSamplePoints": [
+    [
+      1.78,
+      -1.35
+    ],
+    [
+      2.671,
+      -1.35
+    ],
+    [
+      0.891,
+      -1.35
+    ],
+    [
+      1.781,
+      -2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179414"
+  ],
+  "description": "Witte gevel met twee verdiepingen boven een brede dubbele deur en een smallere zijingang. Midden boven de lijst staat een kleine dakkapel met fronton.",
+  "realWorld": {
+    "groundNapM": 0.788,
+    "highestPointM": 13.33
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179414",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01176/equirectangular/panorama_4000.jpg"
+  ],
+  "printFiles": [
+    "singel-5-amsterdam-1-1000.stl"
+  ]
+}

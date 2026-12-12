@@ -1,0 +1,56 @@
+{
+  "name": "Singel 10",
+  "file": "singel-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121410.42,
+    488027.429
+  ],
+  "xAxis": [
+    0.572814961,
+    0.819684708
+  ],
+  "groundHeight": 45.273,
+  "groundSamplePoints": [
+    [
+      2.593,
+      -1.3502
+    ],
+    [
+      1.296,
+      -1.3501
+    ],
+    [
+      3.8885,
+      -1.3501
+    ],
+    [
+      2.5921,
+      -2.3999
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179481"
+  ],
+  "description": "Drieraamsgevel met getoogde vensters, een stapeling van ondiepe balkons op de middenas en een dakkapel tussen gebogen schouders.",
+  "realWorld": {
+    "groundNapM": 2.283,
+    "facadeWidthM": 5.1849,
+    "highestPointM": 15.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01047/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179481",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-10-amsterdam-1-1000.stl"
+  ]
+}

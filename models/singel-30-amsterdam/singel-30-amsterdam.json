@@ -1,0 +1,56 @@
+{
+  "name": "Singel 30",
+  "file": "singel-30-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121359.529,
+    487953.17
+  ],
+  "xAxis": [
+    0.543857767,
+    0.839177412
+  ],
+  "groundHeight": 43.831,
+  "groundSamplePoints": [
+    [
+      2.7681,
+      -1.3496
+    ],
+    [
+      4.152,
+      -1.35
+    ],
+    [
+      1.384,
+      -1.3505
+    ],
+    [
+      2.7687,
+      -2.4003
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171081"
+  ],
+  "description": "Gevel met hoog hoofdgestel op vier consoles, getoogde vensters, een bordes links en twee souterrainopeningen.",
+  "realWorld": {
+    "groundNapM": 0.841,
+    "facadeWidthM": 5.5364,
+    "highestPointM": 16.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00908/equirectangular/panorama_4000.jpg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171081",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "singel-30-amsterdam-1-1000.stl"
+  ]
+}

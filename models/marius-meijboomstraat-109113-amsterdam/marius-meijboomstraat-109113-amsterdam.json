@@ -1,0 +1,55 @@
+{
+  "name": "Marius Meijboomstraat 109–113",
+  "file": "marius-meijboomstraat-109113-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    129302.7,
+    484902.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.328,
+  "groundSamplePoints": [
+    [
+      9.136,
+      1.403
+    ],
+    [
+      2.074,
+      13.429
+    ],
+    [
+      16.198,
+      -10.623
+    ],
+    [
+      10.042,
+      1.935
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012244434"
+  ],
+  "description": "De gevel aan de waterzijde is circa 55,79 m breed met een uitstekende daklijst. Het model heeft 19 vensterassen en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 2.338,
+    "highestPointM": 15.87
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-25_13-31-04_00229/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012244434"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marius-meijboomstraat-109113-amsterdam-1-1000.stl"
+  ]
+}

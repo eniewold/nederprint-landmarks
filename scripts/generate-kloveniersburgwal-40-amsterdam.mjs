@@ -1,0 +1,105 @@
+// Kloveniersburgwal 40 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178392",
+  origin: [121721.71,487159.21],
+  groundHeight: 43.878,
+  groundSamplePoints: [[7.322,-3.557],[7.8,-2.732],[6.845,-4.382],[8.231,-4.083]],
+  groundNapM: 0.888,
+  parts: [
+  {
+    vertices: [
+      [-7.013,1.171,-0.55],
+      [-5.294,4.56,-0.55],
+      [7.11,-1.232,-0.55],
+      [5.229,-4.452,-0.55],
+      [5.199,-4.531,-0.55],
+      [-1.823,2.939,-0.55],
+      [-3.347,-0.541,-0.55],
+      [6.259,-2.688,-0.55],
+      [-3.123,1.731,14.882],
+      [-3.123,1.731,3.576],
+      [-2.174,1.284,3.59],
+      [-2.174,1.284,14.879],
+      [-3.347,-0.541,3.629],
+      [-3.347,-0.541,10.961],
+      [5.199,-4.531,10.989],
+      [-7.013,1.171,3.576],
+      [-5.294,4.56,3.502],
+      [6.259,-2.688,14.852],
+      [7.11,-1.232,11.773],
+      [5.229,-4.452,11.144],
+      [-1.823,2.939,11.861],
+      [-1.823,2.939,3.552],
+    ],
+    faces: [
+      [5,2,7],
+      [3,4,6],
+      [6,0,1],
+      [6,5,7],
+      [7,3,6],
+      [5,6,1],
+      [8,9,10],
+      [10,11,8],
+      [13,10,12],
+      [10,13,11],
+      [12,6,4],
+      [12,14,13],
+      [14,12,4],
+      [15,0,6],
+      [6,12,15],
+      [16,1,0],
+      [0,15,16],
+      [2,18,7],
+      [17,7,18],
+      [3,19,14],
+      [14,4,3],
+      [9,8,20],
+      [20,21,9],
+      [1,16,5],
+      [21,5,16],
+      [7,17,19],
+      [19,3,7],
+      [21,20,18],
+      [2,5,21],
+      [21,18,2],
+      [12,10,9],
+      [16,15,9],
+      [9,21,16],
+      [12,9,15],
+      [19,17,11],
+      [11,13,14],
+      [14,19,11],
+      [11,17,20],
+      [20,8,11],
+      [18,20,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.199,-4.531],[7.109,-1.231]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.4,0.72],[4.48,6.38,0.58],[7.28,9.17,0.58],[10.07,11.96,0.58]],
+    depth: 0.36,
+    arch: 0,
+    crown: 12.6,
+    sill: true,
+    ledge: 3.92,
+    top: {"center":1.91,"width":2.73,"peak":14.99,"eave":12.45,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kloveniersburgwal-40-amsterdam",
+  name: "Kloveniersburgwal 40",
+  description: "De gevel aan de waterzijde is circa 3,81 m breed met tuitgevel. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02959/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

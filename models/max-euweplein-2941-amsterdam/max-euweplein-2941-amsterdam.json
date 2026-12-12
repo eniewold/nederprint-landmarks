@@ -1,0 +1,55 @@
+{
+  "name": "Max Euweplein 29–41",
+  "file": "max-euweplein-2941-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120677.23,
+    486152.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.09,
+  "groundSamplePoints": [
+    [
+      6.613,
+      -6.42
+    ],
+    [
+      3.559,
+      -9.565
+    ],
+    [
+      9.666,
+      -3.276
+    ],
+    [
+      5.86,
+      -5.689
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168689"
+  ],
+  "description": "De gevel aan de waterzijde is circa 17,53 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 2 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.1,
+    "highestPointM": 13.33
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/18/TMX7316010203-001968/pano_0000_000148/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168689"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "max-euweplein-2941-amsterdam-1-1000.stl"
+  ]
+}

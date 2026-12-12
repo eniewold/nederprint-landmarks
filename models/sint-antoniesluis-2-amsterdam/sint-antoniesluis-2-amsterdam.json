@@ -1,0 +1,55 @@
+{
+  "name": "Sint Antoniesluis 2",
+  "file": "sint-antoniesluis-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121915.46,
+    487018.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.385,
+  "groundSamplePoints": [
+    [
+      3.916,
+      2.193
+    ],
+    [
+      3.58,
+      2.924
+    ],
+    [
+      4.251,
+      1.463
+    ],
+    [
+      4.87,
+      2.632
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182912"
+  ],
+  "description": "De gevel aan de waterzijde is circa 3,22 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 4 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.395,
+    "highestPointM": 14.05
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track08_Sphere_00001/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182912"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-antoniesluis-2-amsterdam-1-1000.stl"
+  ]
+}

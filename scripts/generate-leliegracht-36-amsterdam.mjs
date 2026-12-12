@@ -1,0 +1,111 @@
+// Leliegracht 36 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169069",
+  origin: [120853.88,487649.68],
+  groundHeight: 44.706,
+  groundSamplePoints: [[-3.062,-4.801],[-4.253,-4.145],[-1.872,-5.457],[-3.569,-5.721]],
+  groundNapM: 1.716,
+  parts: [
+  {
+    vertices: [
+      [-4.791,-2.301,-0.55],
+      [-0.541,5.171,-0.55],
+      [4.142,2.506,-0.55],
+      [3.439,1.254,-0.55],
+      [4.433,0.694,-0.55],
+      [2.292,-3.116,-0.55],
+      [1.298,-2.557,-0.55],
+      [-0.029,-4.923,-0.55],
+      [1.623,3.939,-0.55],
+      [-2.58,-3.519,-0.55],
+      [3.439,1.254,10.887],
+      [4.142,2.506,10.888],
+      [4.433,0.694,9.331],
+      [-0.541,5.171,11.389],
+      [-4.791,-2.301,11.354],
+      [-0.029,-4.923,10.882],
+      [1.298,-2.557,10.884],
+      [2.292,-3.116,9.329],
+      [-2.58,-3.519,14.857],
+      [1.623,3.939,14.844],
+    ],
+    faces: [
+      [6,1,8],
+      [8,2,3],
+      [6,4,5],
+      [6,7,9],
+      [1,9,0],
+      [4,6,3],
+      [1,6,9],
+      [3,6,8],
+      [2,11,10],
+      [10,3,2],
+      [3,10,12],
+      [12,4,3],
+      [14,1,0],
+      [1,14,13],
+      [6,16,15],
+      [15,7,6],
+      [17,6,5],
+      [6,17,16],
+      [4,12,17],
+      [17,5,4],
+      [14,0,9],
+      [9,18,14],
+      [15,9,7],
+      [9,15,18],
+      [8,19,11],
+      [11,2,8],
+      [1,13,8],
+      [19,8,13],
+      [14,19,13],
+      [19,14,18],
+      [10,11,19],
+      [17,12,16],
+      [18,15,16],
+      [10,19,18],
+      [10,16,12],
+      [10,18,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.792,-2.307],[-0.03,-4.931]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.37,0.72],[5.45,7.97,0.58],[8.87,11.39,0.58]],
+    depth: 0.36,
+    arch: 0.35,
+    crown: 12.03,
+    sill: true,
+    ledge: 4.89,
+    top: {"center":2.72,"width":4.36,"peak":14.6,"eave":11.88,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-0.03,-4.931],[4.142,2.499]],
+    margin: 0.68,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,4.21,0.58],[5.29,7.66,0.58],[8.56,10.92,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leliegracht-36-amsterdam",
+  name: "Leliegracht 36",
+  description: "De gevel aan de waterzijde is circa 5,44 m breed met tuitgevel. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_03072/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

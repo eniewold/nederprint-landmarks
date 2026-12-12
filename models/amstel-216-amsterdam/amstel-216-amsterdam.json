@@ -1,0 +1,55 @@
+{
+  "name": "Amstel 216",
+  "file": "amstel-216-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121849.36,
+    486475.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.014,
+  "groundSamplePoints": [
+    [
+      12.335,
+      3.897
+    ],
+    [
+      12.355,
+      3.425
+    ],
+    [
+      13.554,
+      -0.13
+    ],
+    [
+      11.117,
+      7.925
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165493"
+  ],
+  "description": "De gevel aan de waterzijde is circa 16,83 m breed met een uitstekende daklijst. Het model heeft 8 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.024,
+    "highestPointM": 20.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00938/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165493"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstel-216-amsterdam-1-1000.stl"
+  ]
+}

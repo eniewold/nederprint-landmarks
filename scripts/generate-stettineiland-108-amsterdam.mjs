@@ -1,0 +1,105 @@
+// Stettineiland 108 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012249596",
+  origin: [120566.27,489798.17],
+  groundHeight: 42.565,
+  groundSamplePoints: [[4.679,-5.59],[5.599,-4.82],[3.759,-6.36],[5.353,-6.395]],
+  groundNapM: -0.425,
+  courts: 0,
+  parts: [
+  {
+    vertices: [
+      [5.651,-3.012,-0.55],
+      [1.972,-6.092,-0.55],
+      [-5.646,3.006,-0.55],
+      [-1.958,6.087,-0.55],
+      [-0.397,4.222,-0.55],
+      [-4.056,1.107,-0.55],
+      [2.819,0.376,-0.55],
+      [-0.869,-2.698,-0.55],
+      [-3.21,5.041,-0.55],
+      [-0.869,-2.698,15.011],
+      [1.972,-6.092,11.009],
+      [5.651,-3.012,11.019],
+      [2.819,0.376,15.011],
+      [-0.397,4.222,8.789],
+      [-0.397,4.222,10.527],
+      [-3.21,5.041,8.103],
+      [-5.646,3.006,8.125],
+      [-4.056,1.107,8.251],
+      [-1.958,6.087,8.925],
+      [-1.251,3.495,10.537],
+      [-1.251,3.495,8.224],
+      [-4.056,1.107,10.571],
+    ],
+    faces: [
+      [6,0,1],
+      [8,5,2],
+      [8,3,4],
+      [7,6,1],
+      [4,5,8],
+      [5,4,6],
+      [5,6,7],
+      [10,7,1],
+      [7,10,9],
+      [10,1,0],
+      [0,11,10],
+      [13,14,12],
+      [6,4,13],
+      [13,12,6],
+      [6,12,11],
+      [11,0,6],
+      [2,16,15],
+      [15,8,2],
+      [16,2,5],
+      [5,17,16],
+      [8,15,3],
+      [18,3,15],
+      [17,21,19],
+      [19,20,17],
+      [17,5,7],
+      [17,9,21],
+      [9,17,7],
+      [20,19,13],
+      [14,13,19],
+      [3,18,13],
+      [13,4,3],
+      [9,10,12],
+      [11,12,10],
+      [15,16,17],
+      [17,20,15],
+      [9,12,19],
+      [19,21,9],
+      [14,19,12],
+      [15,20,18],
+      [13,18,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.973,-6.095],[5.652,-3.015]],
+    margin: 0.24,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.68,0.72],[3.87,5.51,0.65],[6.52,8.16,0.65],[9.17,10.81,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.45,
+    sill: false,
+    ledge: 3.2,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "stettineiland-108-amsterdam",
+  name: "Stettineiland 108",
+  description: "De gevel aan de waterzijde is circa 4,8 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/2025_09_29_07_20_07_00988/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,107 @@
+// Wittenburgergracht 221–227 in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180565",
+  origin: [123176.64,486964.89],
+  groundHeight: 45.042,
+  groundSamplePoints: [[-3.975,-6.715],[-3.261,-7.128],[-4.69,-6.303],[-4.5,-7.625]],
+  groundNapM: 2.052,
+  parts: [
+  {
+    vertices: [
+      [-4.729,-4.71,-0.55],
+      [2.423,6.945,-0.55],
+      [4.486,5.68,-0.55],
+      [3.455,2.319,-0.55],
+      [-1.871,-6.361,-0.55],
+      [0.885,4.438,-0.55],
+      [2.716,2.795,-0.55],
+      [-3.179,-5.605,-0.55],
+      [2.716,2.795,12.502],
+      [2.716,2.795,9.264],
+      [2.232,3.229,9.901],
+      [2.232,3.229,13.454],
+      [4.486,5.68,9.057],
+      [0.885,4.438,11.672],
+      [0.885,4.438,10.672],
+      [1.181,4.172,11.283],
+      [2.423,6.945,11.492],
+      [3.455,2.319,11.192],
+      [-1.871,-6.361,11.171],
+      [-4.729,-4.71,10.811],
+      [-3.179,-5.605,13.42],
+      [-3.179,-5.605,13.602],
+      [-2.259,-4.009,13.499],
+    ],
+    faces: [
+      [5,1,2],
+      [6,3,4],
+      [6,0,5],
+      [5,2,6],
+      [6,4,7],
+      [0,6,7],
+      [10,11,8],
+      [8,9,10],
+      [2,12,6],
+      [9,6,12],
+      [13,14,15],
+      [10,15,11],
+      [14,1,5],
+      [14,13,16],
+      [1,14,16],
+      [9,8,17],
+      [3,6,9],
+      [9,17,3],
+      [1,16,12],
+      [12,2,1],
+      [3,17,18],
+      [18,4,3],
+      [19,0,7],
+      [20,21,19],
+      [19,7,20],
+      [18,7,4],
+      [7,18,20],
+      [20,22,21],
+      [14,5,0],
+      [0,19,14],
+      [10,9,12],
+      [13,15,16],
+      [12,16,15],
+      [10,12,15],
+      [8,11,22],
+      [18,17,22],
+      [22,20,18],
+      [8,22,17],
+      [22,19,21],
+      [19,11,15],
+      [19,15,14],
+      [11,19,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.73,-4.721],[-1.871,-6.371]],
+    margin: 0.24,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.8,0.72],[3.99,5.74,0.65],[6.75,8.51,0.65],[9.52,11.28,0.65]],
+    depth: 0.36,
+    arch: 0,
+    crown: 11.92,
+    sill: false,
+    ledge: 3.32,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "wittenburgergracht-221227-amsterdam",
+  name: "Wittenburgergracht 221–227",
+  description: "De gevel aan de waterzijde is circa 3,3 m breed met een uitstekende daklijst. Het model heeft 1 vensteras en 4 bouwlagen aan deze zijde.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01559/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

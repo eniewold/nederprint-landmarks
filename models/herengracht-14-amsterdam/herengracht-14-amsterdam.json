@@ -1,0 +1,55 @@
+{
+  "name": "Herengracht 14",
+  "file": "herengracht-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121213.81,
+    487998.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.182,
+  "groundSamplePoints": [
+    [
+      14.213,
+      -7.476
+    ],
+    [
+      15.452,
+      -5.3
+    ],
+    [
+      12.973,
+      -9.653
+    ],
+    [
+      15.125,
+      -7.996
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179764"
+  ],
+  "description": "De gevel aan de waterzijde is circa 10,02 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 5 bouwlagen aan deze zijde.",
+  "realWorld": {
+    "groundNapM": 1.192,
+    "highestPointM": 19.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01283/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179764"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herengracht-14-amsterdam-1-1000.stl"
+  ]
+}
