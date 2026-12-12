@@ -1,0 +1,63 @@
+{
+  "name": "Rokin 164–174 en Muntplein 2–4",
+  "file": "rokin-164-174-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121327.37,
+    486742.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.49,
+  "groundSamplePoints": [
+    [
+      33.2,
+      -16.04
+    ],
+    [
+      32,
+      -11.06
+    ],
+    [
+      31.61,
+      -17.97
+    ],
+    [
+      30.02,
+      -19.9
+    ],
+    [
+      29.68,
+      -20.54
+    ],
+    [
+      29.58,
+      -20.27
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165110"
+  ],
+  "description": "Warenhuis V&D met een gerasterde vliesgevel, de hoek aan de Kalvertoren en de gevels van De Nederlanden van 1845 aan het Muntplein.",
+  "realWorld": {
+    "groundNapM": 1.5,
+    "highestPointM": 27.4
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165110"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-164-174-amsterdam-1-1000.stl"
+  ]
+}

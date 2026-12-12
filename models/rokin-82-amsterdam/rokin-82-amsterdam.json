@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 82",
+  "file": "rokin-82-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121283.189,
+    487020.219
+  ],
+  "xAxis": [
+    0.266325099,
+    0.963883261
+  ],
+  "groundHeight": 43.551,
+  "groundSamplePoints": [
+    [
+      1.42,
+      -1.47
+    ],
+    [
+      3.34,
+      -1.51
+    ],
+    [
+      7.59,
+      -1.43
+    ],
+    [
+      10.97,
+      -1.37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175268"
+  ],
+  "description": "Tweede hoge topgevel met vensterdrieling, lange hoektravee en achtkantig torentje op de hoek van de Enge Kapelsteeg.",
+  "realWorld": {
+    "groundNapM": 0.59,
+    "highestPointM": 19.47
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175268",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-82-amsterdam-1-1000.stl"
+  ]
+}

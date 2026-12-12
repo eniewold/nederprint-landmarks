@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 76",
+  "file": "rokin-76-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121289.594,
+    487042.286
+  ],
+  "xAxis": [
+    0.290346403,
+    0.956921609
+  ],
+  "groundHeight": 43.549,
+  "groundSamplePoints": [
+    [
+      0.96,
+      -1.35
+    ],
+    [
+      2.66,
+      -1.35
+    ],
+    [
+      4.36,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571539"
+  ],
+  "description": "Asymmetrische gevel uit 1896 met een spits oplopende top en een smal balkon voor de centrale vensteras.",
+  "realWorld": {
+    "groundNapM": 0.63,
+    "highestPointM": 16.49
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012571539",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-76-amsterdam-1-1000.stl"
+  ]
+}

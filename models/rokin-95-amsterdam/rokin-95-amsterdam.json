@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 95",
+  "file": "rokin-95-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121331.669,
+    487020.343
+  ],
+  "xAxis": [
+    -0.16209462,
+    -0.98677522
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168326"
+  ],
+  "groundSamplePoints": [
+    [
+      1.67,
+      -1.35
+    ],
+    [
+      4.65,
+      -1.35
+    ],
+    [
+      7.62,
+      -1.35
+    ]
+  ],
+  "groundHeight": 43.549,
+  "description": "Klassieke voorgevel met verhoogde entree tussen hoge vensters. De middenpartij heeft een uitstekende lijst en een centrale dakkapel boven de bel-etage.",
+  "realWorld": {
+    "groundNapM": 0.699,
+    "highestPointM": 19.06
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168326",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-95-amsterdam-1-1000.stl"
+  ]
+}

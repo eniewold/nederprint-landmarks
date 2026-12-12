@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 74",
+  "file": "rokin-74-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121291.139,
+    487047.378
+  ],
+  "xAxis": [
+    0.290421692,
+    0.956898762
+  ],
+  "groundHeight": 43.533,
+  "groundSamplePoints": [
+    [
+      1.33,
+      -1.35
+    ],
+    [
+      3.68,
+      -1.35
+    ],
+    [
+      6.04,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571538"
+  ],
+  "description": "Winkelhuis met drie traveeën, een erker, speklagen en brede kapel aan de Wijde Kapelsteeg.",
+  "realWorld": {
+    "groundNapM": 0.6,
+    "highestPointM": 19.92
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012571538",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-74-amsterdam-1-1000.stl"
+  ]
+}

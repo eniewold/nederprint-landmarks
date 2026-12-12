@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 68",
+  "file": "rokin-68-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121299.039,
+    487072.019
+  ],
+  "xAxis": [
+    0.123967024,
+    0.992286338
+  ],
+  "groundHeight": 43.452,
+  "groundSamplePoints": [
+    [
+      0.69,
+      -1.35
+    ],
+    [
+      1.93,
+      -1.35
+    ],
+    [
+      3.17,
+      -1.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175275"
+  ],
+  "description": "Hoge winkelpui, drie traveeën en een halsgevel met gebogen bekroning. De achterbouw loopt door tot de Kalverstraat.",
+  "realWorld": {
+    "groundNapM": 0.46,
+    "highestPointM": 23.21
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175275",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-68-amsterdam-1-1000.stl"
+  ]
+}

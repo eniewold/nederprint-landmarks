@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 17–19",
+  "file": "rokin-17-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121367.09,
+    487244.15
+  ],
+  "xAxis": [
+    -0.1368409,
+    -0.99059304
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179125"
+  ],
+  "groundSamplePoints": [
+    [
+      2.16,
+      -1.36
+    ],
+    [
+      6.02,
+      -1.39
+    ],
+    [
+      9.88,
+      -1.41
+    ]
+  ],
+  "groundHeight": 43.737,
+  "description": "Voormalige drukkerij Blikman & Sartorius met vijf hoge vensterassen, een smalle zijingang, doorlopende sierbanden en een bekroning boven de middelste drie traveeën.",
+  "realWorld": {
+    "groundNapM": 0.887,
+    "highestPointM": 21.03
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179125",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-17-19-amsterdam-1-1000.stl"
+  ]
+}

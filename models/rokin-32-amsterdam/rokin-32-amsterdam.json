@@ -1,0 +1,54 @@
+{
+  "name": "Rokin 32",
+  "file": "rokin-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121317.64,
+    487183.807
+  ],
+  "xAxis": [
+    0.106664121,
+    0.99429511
+  ],
+  "groundHeight": 43.415,
+  "groundSamplePoints": [
+    [
+      1.164,
+      -1.35
+    ],
+    [
+      3.234,
+      -1.35
+    ],
+    [
+      5.305,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175312"
+  ],
+  "description": "Drie assen met brede vensters op de bel-etage, smaller ritme daarboven en een gemarkeerde daklijst.",
+  "realWorld": {
+    "groundNapM": 0.545,
+    "facadeWidthM": 6.4689,
+    "highestPointM": 16.33
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://onsamsterdam.nl/artikelen/rokin-extra-8-tussen-spaarpotsteeg-en-gapersteeg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175312",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-32-amsterdam-1-1000.stl"
+  ]
+}

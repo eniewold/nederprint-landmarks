@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 113",
+  "file": "rokin-113-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121323.432,
+    486968.003
+  ],
+  "xAxis": [
+    -0.17015331,
+    -0.9854176
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175270"
+  ],
+  "groundSamplePoints": [
+    [
+      0.66,
+      -1.47
+    ],
+    [
+      2.85,
+      -1.45
+    ]
+  ],
+  "groundHeight": 43.694,
+  "description": "Hoge, smalle winkelgevel met drie vensterassen en een klokvormige top met zolderlicht. De vensterhoogte neemt per verdieping af.",
+  "realWorld": {
+    "groundNapM": 0.844,
+    "highestPointM": 18.57
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175270",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-113-amsterdam-1-1000.stl"
+  ]
+}

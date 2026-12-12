@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 12–16",
+  "file": "rokin-12-16-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121321.6,
+    487233.317
+  ],
+  "xAxis": [
+    0.053804198,
+    0.998551505
+  ],
+  "groundHeight": 43.739,
+  "groundSamplePoints": [
+    [
+      8.339,
+      -0.897
+    ],
+    [
+      16.663,
+      -0.715
+    ],
+    [
+      25.691,
+      -0.943
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165126"
+  ],
+  "description": "Warenhuis met glazen winkelpuien, verticale stijlen, terugliggende dakverdieping en doorlopende vleugels naar de Kalverstraat.",
+  "realWorld": {
+    "groundNapM": 0.869,
+    "facadeWidthM": 33.0829,
+    "highestPointM": 27.14
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165126",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-12-16-amsterdam-1-1000.stl"
+  ]
+}

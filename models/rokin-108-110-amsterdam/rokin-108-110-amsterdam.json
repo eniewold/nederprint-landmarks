@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 108–110",
+  "file": "rokin-108-110-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121260.39,
+    486915.11
+  ],
+  "xAxis": [
+    0.144673098,
+    0.989479507
+  ],
+  "groundHeight": 43.833,
+  "groundSamplePoints": [
+    [
+      0.84,
+      -1.36
+    ],
+    [
+      3.88,
+      -1.39
+    ],
+    [
+      5.54,
+      -1.04
+    ],
+    [
+      8.79,
+      -1.44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175267"
+  ],
+  "description": "Twee helften van een dwarshuis onder één dwarskap, met dubbele dakkapellen en een zijgevel aan het Spui.",
+  "realWorld": {
+    "groundNapM": 0.91,
+    "highestPointM": 12.95
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175267",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-108-110-amsterdam-1-1000.stl"
+  ]
+}

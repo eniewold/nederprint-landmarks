@@ -1,0 +1,51 @@
+{
+  "name": "Oude Turfmarkt 151",
+  "file": "oude-turfmarkt-151-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121420.91,
+    486779.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.11,
+  "groundSamplePoints": [
+    [
+      -14.23,
+      -6.2
+    ],
+    [
+      -12.24,
+      -8.69
+    ],
+    [
+      -10.24,
+      -11.19
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179473"
+  ],
+  "description": "Dubbel grachtenpand met twee kapvolumes, geprofileerde gootlijst en hoge vensters aan het water.",
+  "realWorld": {
+    "groundNapM": 1.12,
+    "highestPointM": 18.66
+  },
+  "sources": [
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179473"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-turfmarkt-151-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 80",
+  "file": "rokin-80-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121286.356,
+    487031.681
+  ],
+  "xAxis": [
+    0.288041305,
+    0.957617986
+  ],
+  "groundHeight": 43.56,
+  "groundSamplePoints": [
+    [
+      0.22,
+      -1.35
+    ],
+    [
+      0.62,
+      -1.35
+    ],
+    [
+      3.82,
+      -1.35
+    ],
+    [
+      4.57,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168346"
+  ],
+  "description": "Entree met spitse bekroning tussen Rokin 78 en 82, met daarachter de kapel, haar veelhoekige lantaarn en de zijgevels aan de stegen.",
+  "realWorld": {
+    "groundNapM": 0.62,
+    "highestPointM": 32.65
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168346",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-80-amsterdam-1-1000.stl"
+  ]
+}

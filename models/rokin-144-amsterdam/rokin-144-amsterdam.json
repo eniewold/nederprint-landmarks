@@ -1,0 +1,51 @@
+{
+  "name": "Rokin 144 · Kalverstraat 197",
+  "file": "rokin-144-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121292.65,
+    486767.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.11,
+  "groundSamplePoints": [
+    [
+      -7.44,
+      -8.52
+    ],
+    [
+      -8.71,
+      -7.2
+    ],
+    [
+      -9.98,
+      -5.87
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175255"
+  ],
+  "description": "Winkelpand met een tweede gevel aan de Kalverstraat en laag verbindingsdak.",
+  "realWorld": {
+    "groundNapM": 1.12,
+    "highestPointM": 12.09
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175255"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-144-amsterdam-1-1000.stl"
+  ]
+}

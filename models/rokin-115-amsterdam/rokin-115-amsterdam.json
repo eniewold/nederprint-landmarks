@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 115",
+  "file": "rokin-115-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121322.507,
+    486962.646
+  ],
+  "xAxis": [
+    -0.16519215,
+    -0.9862614
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168322"
+  ],
+  "groundSamplePoints": [
+    [
+      1.29,
+      -1.35
+    ],
+    [
+      3.58,
+      -1.35
+    ],
+    [
+      5.87,
+      -1.35
+    ]
+  ],
+  "groundHeight": 43.749,
+  "description": "Station Rokin met een rondboogportaal, smalle benedenvensters en een hoger middendeel. De brede naamband onder het schilddak is in reliëf aangegeven.",
+  "realWorld": {
+    "groundNapM": 0.899,
+    "highestPointM": 23.47
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168322",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-115-amsterdam-1-1000.stl"
+  ]
+}

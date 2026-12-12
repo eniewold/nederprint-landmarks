@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 120",
+  "file": "rokin-120-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121273.314,
+    486862.085
+  ],
+  "xAxis": [
+    -0.342998382,
+    0.939335994
+  ],
+  "groundHeight": 43.448,
+  "groundSamplePoints": [
+    [
+      1.03,
+      -1.35
+    ],
+    [
+      2.5,
+      -1.35
+    ],
+    [
+      3.97,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168058"
+  ],
+  "description": "Geprofileerde gevel met twee brede vensterassen en centraal dakvenster onder een bekroonde kap.",
+  "realWorld": {
+    "groundNapM": 0.38,
+    "highestPointM": 19.94
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168058",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/"
+  ],
+  "printFiles": [
+    "rokin-120-amsterdam-1-1000.stl"
+  ]
+}

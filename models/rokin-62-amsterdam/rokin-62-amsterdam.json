@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 62",
+  "file": "rokin-62-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121301.993,
+    487092.403
+  ],
+  "xAxis": [
+    0.156166767,
+    0.987730703
+  ],
+  "groundHeight": 43.358,
+  "groundSamplePoints": [
+    [
+      0.58,
+      -1.35
+    ],
+    [
+      1.62,
+      -1.35
+    ],
+    [
+      2.66,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175306"
+  ],
+  "description": "Vijf woonlagen boven de hotelpui, de verdiepte middenpartij en een getrapte kroonlijst aan de Duifjessteeg.",
+  "realWorld": {
+    "groundNapM": 0.37,
+    "highestPointM": 27.11
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175306",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-62-amsterdam-1-1000.stl"
+  ]
+}

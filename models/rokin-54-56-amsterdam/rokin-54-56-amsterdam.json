@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 54–56",
+  "file": "rokin-54-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121305.989,
+    487115.779
+  ],
+  "xAxis": [
+    0.167416258,
+    0.9858863
+  ],
+  "groundHeight": 43.356,
+  "groundSamplePoints": [
+    [
+      2.326,
+      -1.348
+    ],
+    [
+      6.01,
+      -1.349
+    ],
+    [
+      9.694,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175273"
+  ],
+  "description": "Twee historische topgevels op een gezamenlijk winkelpand, met een doorlopende pui en twee aparte kappen.",
+  "realWorld": {
+    "groundNapM": 0.486,
+    "facadeWidthM": 11.7671,
+    "highestPointM": 18.56
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175273",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-54-56-amsterdam-1-1000.stl"
+  ]
+}

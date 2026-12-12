@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 104",
+  "file": "rokin-104-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121263.499,
+    486934.65
+  ],
+  "xAxis": [
+    0.226493873,
+    0.97401259
+  ],
+  "groundHeight": 43.757,
+  "groundSamplePoints": [
+    [
+      1.05,
+      -1.35
+    ],
+    [
+      2.78,
+      -1.35
+    ],
+    [
+      5.63,
+      -1.1
+    ],
+    [
+      6.2,
+      -1.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168288"
+  ],
+  "description": "Lijstgevel met drie vensterassen, afgeschuinde entree op de hoek en dakkapellen aan de Taksteeg.",
+  "realWorld": {
+    "groundNapM": 0.84,
+    "highestPointM": 14.87
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168288",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-104-amsterdam-1-1000.stl"
+  ]
+}

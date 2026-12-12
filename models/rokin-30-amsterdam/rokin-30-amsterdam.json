@@ -1,0 +1,54 @@
+{
+  "name": "Rokin 30",
+  "file": "rokin-30-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121318.33,
+    487190.239
+  ],
+  "xAxis": [
+    0.130606111,
+    0.991434337
+  ],
+  "groundHeight": 43.428,
+  "groundSamplePoints": [
+    [
+      1.075,
+      -1.35
+    ],
+    [
+      2.986,
+      -1.35
+    ],
+    [
+      4.897,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175352"
+  ],
+  "description": "Geornamenteerde gevel met hoge vensterpartijen, luifel en een gelede top tegen de voorste kap.",
+  "realWorld": {
+    "groundNapM": 0.558,
+    "facadeWidthM": 5.9722,
+    "highestPointM": 21.62
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://onsamsterdam.nl/artikelen/rokin-extra-8-tussen-spaarpotsteeg-en-gapersteeg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175352",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-30-amsterdam-1-1000.stl"
+  ]
+}

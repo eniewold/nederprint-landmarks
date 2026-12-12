@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 109–111",
+  "file": "rokin-109-111-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121325.217,
+    486979.31
+  ],
+  "xAxis": [
+    -0.15593566,
+    -0.98776721
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168324"
+  ],
+  "groundSamplePoints": [
+    [
+      1.33,
+      -1.35
+    ],
+    [
+      6.06,
+      -1.35
+    ],
+    [
+      8.95,
+      -1.35
+    ]
+  ],
+  "groundHeight": 43.629,
+  "description": "De Tabaksplant met vijf doorlopende pijlerassen, diepe hoge vensters, een terugliggend portaal en een getrapte borstwering met medaillon in het midden.",
+  "realWorld": {
+    "groundNapM": 0.779,
+    "highestPointM": 23.37
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168324",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-109-111-amsterdam-1-1000.stl"
+  ]
+}

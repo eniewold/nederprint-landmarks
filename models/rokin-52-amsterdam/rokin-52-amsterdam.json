@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 52",
+  "file": "rokin-52-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121307.959,
+    487127.38
+  ],
+  "xAxis": [
+    0.160398434,
+    0.98705235
+  ],
+  "groundHeight": 43.356,
+  "groundSamplePoints": [
+    [
+      1.222,
+      -1
+    ],
+    [
+      2.608,
+      -1
+    ],
+    [
+      3.993,
+      -1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175304"
+  ],
+  "description": "Tweevensterhuis met drie woonverdiepingen en een centrale dakkapel tussen de kroonlijst en de terugliggende kap.",
+  "realWorld": {
+    "groundNapM": 0.486,
+    "facadeWidthM": 5.1497,
+    "highestPointM": 18.83
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175304",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-52-amsterdam-1-1000.stl"
+  ]
+}

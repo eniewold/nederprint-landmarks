@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 84–90",
+  "file": "rokin-84-90-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121275.803,
+    486986.509
+  ],
+  "xAxis": [
+    0.222369413,
+    0.974962483
+  ],
+  "groundHeight": 43.531,
+  "groundSamplePoints": [
+    [
+      1.09,
+      -1.37
+    ],
+    [
+      11.73,
+      -1.35
+    ],
+    [
+      19.42,
+      -0.35
+    ],
+    [
+      28.22,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168347"
+  ],
+  "description": "Drie verschillende straatgevels binnen één BAG-pand. De hoek heeft vier traveeën met bogen, een balkon en een verhoogde middenkapel.",
+  "realWorld": {
+    "groundNapM": 0.59,
+    "highestPointM": 21.7
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168347",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-84-90-amsterdam-1-1000.stl"
+  ]
+}

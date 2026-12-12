@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 101",
+  "file": "rokin-101-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121328.551,
+    487001.847
+  ],
+  "xAxis": [
+    -0.14650394,
+    -0.98921009
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253961"
+  ],
+  "groundSamplePoints": [
+    [
+      1.02,
+      -1.35
+    ],
+    [
+      2.84,
+      -1.35
+    ],
+    [
+      4.65,
+      -1.35
+    ]
+  ],
+  "groundHeight": 43.521,
+  "description": "De ondiepe erker met drie geknikte vensterassen loopt door over de verdiepingen. Een driehoekige dakkapel staat terug achter de rechte daklijst.",
+  "realWorld": {
+    "groundNapM": 0.671,
+    "highestPointM": 19.24
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253961",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-101-amsterdam-1-1000.stl"
+  ]
+}

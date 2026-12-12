@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 49",
+  "file": "rokin-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121358.212,
+    487188.091
+  ],
+  "xAxis": [
+    -0.17461889,
+    -0.9846361
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012243483"
+  ],
+  "groundSamplePoints": [
+    [
+      8.02,
+      -1.35
+    ],
+    [
+      18.38,
+      -1.3
+    ],
+    [
+      28.72,
+      -1.35
+    ]
+  ],
+  "groundHeight": 43.63,
+  "description": "Twee vleugels met een fijn verticaal raster naast de geknikte middenentree. De plint en de lichtere bovenbouw hebben verschillende stijlafstanden.",
+  "realWorld": {
+    "groundNapM": 0.78,
+    "highestPointM": 28.9
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012243483",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-49-amsterdam-1-1000.stl"
+  ]
+}

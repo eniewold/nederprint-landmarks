@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 116",
+  "file": "rokin-116-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121269.618,
+    486872.204
+  ],
+  "xAxis": [
+    -0.378475854,
+    0.925611165
+  ],
+  "groundHeight": 43.511,
+  "groundSamplePoints": [
+    [
+      1.07,
+      -1.35
+    ],
+    [
+      2.98,
+      -1.35
+    ],
+    [
+      4.88,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168055"
+  ],
+  "description": "Hoog smal winkelhuis met een zware kroonlijst en drie traveeën boven een doorlopende pui.",
+  "realWorld": {
+    "groundNapM": 0.48,
+    "highestPointM": 19.73
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168055",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/"
+  ],
+  "printFiles": [
+    "rokin-116-amsterdam-1-1000.stl"
+  ]
+}

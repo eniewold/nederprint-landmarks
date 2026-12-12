@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 123",
+  "file": "rokin-123-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121327.83,
+    486934.1
+  ],
+  "xAxis": [
+    0.13756297,
+    -0.99049302
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175261"
+  ],
+  "groundSamplePoints": [
+    [
+      0.86,
+      -1.37
+    ],
+    [
+      2.44,
+      -1.42
+    ],
+    [
+      4.03,
+      -1.46
+    ]
+  ],
+  "groundHeight": 44.227,
+  "description": "The Mill op de smalle hoek. De bovenverdiepingen springen terug ten opzichte van de winkelpui. De korte voorgevel en de steile kap liggen tussen twee uiteenlopende zijgevels.",
+  "realWorld": {
+    "groundNapM": 1.377,
+    "highestPointM": 13.14
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175261",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-123-amsterdam-1-1000.stl"
+  ]
+}

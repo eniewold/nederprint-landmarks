@@ -1,0 +1,63 @@
+{
+  "name": "Rokin 132 en 136",
+  "file": "rokin-132-136-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121252.79,
+    486818.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.4,
+  "groundSamplePoints": [
+    [
+      38.96,
+      5.38
+    ],
+    [
+      38.39,
+      2.1
+    ],
+    [
+      37.79,
+      6.9
+    ],
+    [
+      37.02,
+      1.4
+    ],
+    [
+      36.63,
+      8.43
+    ],
+    [
+      35.66,
+      0.69
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168053"
+  ],
+  "description": "Twee aparte voorhuizen met een gemeenschappelijke achterbouw aan de Kalverstraat. Nummer 134 staat in de uitsparing ertussen.",
+  "realWorld": {
+    "groundNapM": 0.41,
+    "highestPointM": 20.78
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168053"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-132-136-amsterdam-1-1000.stl"
+  ]
+}

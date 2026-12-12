@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 70",
+  "file": "rokin-70-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121297.88,
+    487066.077
+  ],
+  "xAxis": [
+    0.191444381,
+    0.981503463
+  ],
+  "groundHeight": 43.463,
+  "groundSamplePoints": [
+    [
+      2.55,
+      -1.35
+    ],
+    [
+      3.92,
+      -1.35
+    ],
+    [
+      5.28,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175276"
+  ],
+  "description": "Drie vensterassen boven een winkelpui met zijportalen, bandwerk en een middenkapel.",
+  "realWorld": {
+    "groundNapM": 0.52,
+    "highestPointM": 18.77
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175276",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-70-amsterdam-1-1000.stl"
+  ]
+}

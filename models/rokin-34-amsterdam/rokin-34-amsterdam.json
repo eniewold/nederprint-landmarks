@@ -1,0 +1,54 @@
+{
+  "name": "Rokin 34",
+  "file": "rokin-34-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121316.9,
+    487177.64
+  ],
+  "xAxis": [
+    0.119138872,
+    0.9928776
+  ],
+  "groundHeight": 43.4,
+  "groundSamplePoints": [
+    [
+      1.118,
+      -1.35
+    ],
+    [
+      3.106,
+      -1.35
+    ],
+    [
+      5.093,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175311"
+  ],
+  "description": "Hoekpand aan de Gapersteeg met twee rijen hoge vensters en een eigen achterhuis aan de Kalverstraat.",
+  "realWorld": {
+    "groundNapM": 0.53,
+    "facadeWidthM": 6.2112,
+    "highestPointM": 21.49
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://onsamsterdam.nl/artikelen/rokin-extra-8-tussen-spaarpotsteeg-en-gapersteeg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175311",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-34-amsterdam-1-1000.stl"
+  ]
+}

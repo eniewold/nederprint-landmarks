@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 20",
+  "file": "rokin-20-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121321.019,
+    487221.35
+  ],
+  "xAxis": [
+    0.030665505,
+    0.999529703
+  ],
+  "groundHeight": 43.621,
+  "groundSamplePoints": [
+    [
+      1.266,
+      -1.107
+    ],
+    [
+      2.971,
+      -1.161
+    ],
+    [
+      4.676,
+      -1.095
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175343"
+  ],
+  "description": "Hoge lijstgevel met vier verdiepingen boven de winkel, drie vensterassen en een geprofileerde kroonlijst naast de Spaarpotsteeg.",
+  "realWorld": {
+    "groundNapM": 0.751,
+    "facadeWidthM": 6.0328,
+    "highestPointM": 18.53
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175343",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-20-amsterdam-1-1000.stl"
+  ]
+}

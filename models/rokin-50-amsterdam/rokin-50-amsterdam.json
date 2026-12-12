@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 50",
+  "file": "rokin-50-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121308.785,
+    487132.463
+  ],
+  "xAxis": [
+    0.176499459,
+    0.984300737
+  ],
+  "groundHeight": 43.361,
+  "groundSamplePoints": [
+    [
+      1.178,
+      -0.94
+    ],
+    [
+      2.466,
+      -0.934
+    ],
+    [
+      3.755,
+      -0.929
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175300"
+  ],
+  "description": "Muziek en Kunst met smalle versierde pilasters, een hoge winkelpui en een gelede topgevel met oculus.",
+  "realWorld": {
+    "groundNapM": 0.491,
+    "facadeWidthM": 4.9802,
+    "highestPointM": 18.68
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175300",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-50-amsterdam-1-1000.stl"
+  ]
+}

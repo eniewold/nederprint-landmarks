@@ -1,0 +1,63 @@
+{
+  "name": "Rokin 146 · achterhuis",
+  "file": "rokin-146-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121296.03,
+    486784.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.41,
+  "groundSamplePoints": [
+    [
+      4.14,
+      1.62
+    ],
+    [
+      3.44,
+      2.53
+    ],
+    [
+      3.43,
+      -1.4
+    ],
+    [
+      2.74,
+      3.44
+    ],
+    [
+      1.96,
+      -2.46
+    ],
+    [
+      0.5,
+      -3.52
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175257"
+  ],
+  "description": "Klein achterhuis aan de binnenplaats van de bouwstrook achter Rokin 152.",
+  "realWorld": {
+    "groundNapM": 0.42,
+    "highestPointM": 8.38
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175257"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-146-amsterdam-1-1000.stl"
+  ]
+}

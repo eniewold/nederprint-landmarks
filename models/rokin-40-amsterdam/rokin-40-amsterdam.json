@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 40",
+  "file": "rokin-40-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121313.509,
+    487157.63
+  ],
+  "xAxis": [
+    0.174613991,
+    0.984636966
+  ],
+  "groundHeight": 43.392,
+  "groundSamplePoints": [
+    [
+      0.9,
+      -1.34
+    ],
+    [
+      1.75,
+      -1.31
+    ],
+    [
+      2.65,
+      -1.32
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175317"
+  ],
+  "description": "Smal huis met tweedelige vensters en balkons op twee niveaus, met een kleine dakkapel boven de lijst.",
+  "realWorld": {
+    "groundNapM": 0.522,
+    "facadeWidthM": 3.4419,
+    "highestPointM": 20.49
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175317",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-40-amsterdam-1-1000.stl"
+  ]
+}

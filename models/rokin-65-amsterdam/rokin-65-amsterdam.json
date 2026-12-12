@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 65",
+  "file": "rokin-65-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121351.881,
+    487150.316
+  ],
+  "xAxis": [
+    -0.12553727,
+    -0.9920889
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168530"
+  ],
+  "groundSamplePoints": [
+    [
+      4.18,
+      -1.31
+    ],
+    [
+      11.6,
+      -1.23
+    ],
+    [
+      24.23,
+      -1.16
+    ]
+  ],
+  "groundHeight": 43.581,
+  "description": "Voormalige Optiebeurs met glazen vliesgevel, middenportaal en ronde hoek. De bovenbouw springt terug achter twee reeksen verticale gevelstijlen.",
+  "realWorld": {
+    "groundNapM": 0.731,
+    "highestPointM": 25.93
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168530",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-65-amsterdam-1-1000.stl"
+  ]
+}

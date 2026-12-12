@@ -1,0 +1,63 @@
+{
+  "name": "Rokin 142 · Kalverstraat 199",
+  "file": "rokin-142-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121296.24,
+    486763.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.13,
+  "groundSamplePoints": [
+    [
+      -6.87,
+      -8.81
+    ],
+    [
+      -7.1,
+      -8.58
+    ],
+    [
+      -7.32,
+      -8.35
+    ],
+    [
+      -7.99,
+      -7.65
+    ],
+    [
+      -8.91,
+      -6.68
+    ],
+    [
+      -9.84,
+      -5.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175232"
+  ],
+  "description": "Doorlopend winkelpand met een hellende kap aan de Kalverstraat.",
+  "realWorld": {
+    "groundNapM": 1.14,
+    "highestPointM": 15.49
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175232"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-142-amsterdam-1-1000.stl"
+  ]
+}

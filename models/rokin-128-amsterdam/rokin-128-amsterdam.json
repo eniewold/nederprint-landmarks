@@ -1,0 +1,63 @@
+{
+  "name": "Rokin 128",
+  "file": "rokin-128-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121270.44,
+    486837.3
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.39,
+  "groundSamplePoints": [
+    [
+      12.27,
+      5.03
+    ],
+    [
+      12.09,
+      3.58
+    ],
+    [
+      12.03,
+      2.88
+    ],
+    [
+      11.88,
+      3.8
+    ],
+    [
+      11.86,
+      2.67
+    ],
+    [
+      11.84,
+      6.04
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175228"
+  ],
+  "description": "Smalle bakstenen gevel, bovenlichten, houten winkelpui en hoog doorlopende kroonlijst.",
+  "realWorld": {
+    "groundNapM": 0.4,
+    "highestPointM": 18.37
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175228"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-128-amsterdam-1-1000.stl"
+  ]
+}

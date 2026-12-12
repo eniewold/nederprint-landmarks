@@ -1,0 +1,54 @@
+{
+  "name": "Rokin 8",
+  "file": "rokin-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121324.339,
+    487272.755
+  ],
+  "xAxis": [
+    0.120102422,
+    0.992761506
+  ],
+  "groundHeight": 44.152,
+  "groundSamplePoints": [
+    [
+      1.039,
+      -1.227
+    ],
+    [
+      2.138,
+      -1.274
+    ],
+    [
+      3.237,
+      -1.322
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175384"
+  ],
+  "description": "Hoekhuis met een afgeschuinde erker aan de Kromelleboogsteeg, een breed boogvenster en een lage dakopbouw.",
+  "realWorld": {
+    "groundNapM": 1.282,
+    "facadeWidthM": 3.9133,
+    "highestPointM": 18.21
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://onsamsterdam.nl/artikelen/rokin-extra-5-rokin-8-10",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175384",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-8-amsterdam-1-1000.stl"
+  ]
+}

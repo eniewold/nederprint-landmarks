@@ -1,0 +1,54 @@
+{
+  "name": "Rokin 26",
+  "file": "rokin-26-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121319.729,
+    487202.179
+  ],
+  "xAxis": [
+    0.087990714,
+    0.996121295
+  ],
+  "groundHeight": 43.456,
+  "groundSamplePoints": [
+    [
+      1.084,
+      -1.35
+    ],
+    [
+      3.012,
+      -1.35
+    ],
+    [
+      4.939,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253931"
+  ],
+  "description": "Eclectische winkelgevel met een rond bovenlicht boven de linkerdeur, omlijste vensters en geprofileerde verdiepingsbanden.",
+  "realWorld": {
+    "groundNapM": 0.586,
+    "facadeWidthM": 6.0234,
+    "highestPointM": 20.87
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://onsamsterdam.nl/artikelen/rokin-extra-8-tussen-spaarpotsteeg-en-gapersteeg",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253931",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-26-amsterdam-1-1000.stl"
+  ]
+}

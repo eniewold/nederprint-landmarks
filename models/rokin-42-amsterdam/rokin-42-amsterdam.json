@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 42",
+  "file": "rokin-42-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121312.769,
+    487154.219
+  ],
+  "xAxis": [
+    0.191121611,
+    0.981566365
+  ],
+  "groundHeight": 43.378,
+  "groundSamplePoints": [
+    [
+      1.151,
+      -0.712
+    ],
+    [
+      2.04,
+      -0.52
+    ],
+    [
+      2.928,
+      -0.328
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253738"
+  ],
+  "description": "Tweevensterhuis met een rechte gevel, een smalle winkelentree en een geprofileerde kroonlijst.",
+  "realWorld": {
+    "groundNapM": 0.508,
+    "facadeWidthM": 3.5056,
+    "highestPointM": 13.69
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253738",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-42-amsterdam-1-1000.stl"
+  ]
+}

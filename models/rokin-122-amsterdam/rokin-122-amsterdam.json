@@ -1,0 +1,63 @@
+{
+  "name": "Rokin 122",
+  "file": "rokin-122-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121252.25,
+    486851.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.42,
+  "groundSamplePoints": [
+    [
+      24.48,
+      5.31
+    ],
+    [
+      24.03,
+      2.3
+    ],
+    [
+      23.74,
+      2.18
+    ],
+    [
+      23.64,
+      7.43
+    ],
+    [
+      23.44,
+      2.07
+    ],
+    [
+      22.79,
+      9.54
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168057"
+  ],
+  "description": "Hoge, drieassige lijstgevel met brede winkelpui en een gelede achterbouw.",
+  "realWorld": {
+    "groundNapM": 0.43,
+    "highestPointM": 22.27
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168057"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-122-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 18",
+  "file": "rokin-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121321.204,
+    487227.38
+  ],
+  "xAxis": [
+    0.065225832,
+    0.997870528
+  ],
+  "groundHeight": 43.639,
+  "groundSamplePoints": [
+    [
+      1.123,
+      -1.37
+    ],
+    [
+      2.945,
+      -1.373
+    ],
+    [
+      4.767,
+      -1.376
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175344"
+  ],
+  "description": "Trapgevel met zeven sprongen, drie raamassen, gebogen ontlastingsbogen en een centraal zoldervenster.",
+  "realWorld": {
+    "groundNapM": 0.769,
+    "facadeWidthM": 5.9026,
+    "highestPointM": 17.23
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175344",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-18-amsterdam-1-1000.stl"
+  ]
+}

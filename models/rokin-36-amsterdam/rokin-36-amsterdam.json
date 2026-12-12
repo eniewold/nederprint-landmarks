@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 36",
+  "file": "rokin-36-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121315.132,
+    487168.117
+  ],
+  "xAxis": [
+    0.183595675,
+    0.983001845
+  ],
+  "groundHeight": 43.394,
+  "groundSamplePoints": [
+    [
+      1.576,
+      -0.849
+    ],
+    [
+      3.094,
+      -1.349
+    ],
+    [
+      4.539,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175353"
+  ],
+  "description": "Voormalige horlogerie Jullien aan de Gapersteeg met hoge klokgevel, twee brede raamassen en een doorlopende winkelhoek.",
+  "realWorld": {
+    "groundNapM": 0.524,
+    "facadeWidthM": 6.7975,
+    "highestPointM": 23.91
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175353",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-36-amsterdam-1-1000.stl"
+  ]
+}

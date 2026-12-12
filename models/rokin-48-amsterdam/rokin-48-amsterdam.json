@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 48",
+  "file": "rokin-48-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121309.664,
+    487137.365
+  ],
+  "xAxis": [
+    0.181849421,
+    0.983326389
+  ],
+  "groundHeight": 43.365,
+  "groundSamplePoints": [
+    [
+      1.356,
+      -0.964
+    ],
+    [
+      2.151,
+      -1.337
+    ],
+    [
+      4.229,
+      -1.309
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165125"
+  ],
+  "description": "Lijstgevel met twee vensterassen, een breed balkon, een centraal dakvenster en een brede achtervleugel aan de Kalverstraat.",
+  "realWorld": {
+    "groundNapM": 0.495,
+    "facadeWidthM": 4.9272,
+    "highestPointM": 19.86
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165125",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-48-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 78",
+  "file": "rokin-78-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121287.804,
+    487036.495
+  ],
+  "xAxis": [
+    0.311861072,
+    0.950127713
+  ],
+  "groundHeight": 43.55,
+  "groundSamplePoints": [
+    [
+      0.36,
+      -1.34
+    ],
+    [
+      1.48,
+      -1.3
+    ],
+    [
+      4.75,
+      -1.19
+    ],
+    [
+      5.81,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175269"
+  ],
+  "description": "Noordelijke topgevel met vensterdrieling en boogpui, deel van de doorlopende winkelgevel rond de Nieuwezijds Kapel.",
+  "realWorld": {
+    "groundNapM": 0.62,
+    "highestPointM": 18.91
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175269",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-78-amsterdam-1-1000.stl"
+  ]
+}

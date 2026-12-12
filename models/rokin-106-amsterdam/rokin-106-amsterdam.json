@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 106",
+  "file": "rokin-106-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121261.76,
+    486924.48
+  ],
+  "xAxis": [
+    0.127388271,
+    0.991852927
+  ],
+  "groundHeight": 43.82,
+  "groundSamplePoints": [
+    [
+      0.87,
+      -1.35
+    ],
+    [
+      2.42,
+      -1.35
+    ],
+    [
+      3.97,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175266"
+  ],
+  "description": "Smalle lijstgevel met twee vensterassen, schilddak en dakkapel aan het Rokin.",
+  "realWorld": {
+    "groundNapM": 0.88,
+    "highestPointM": 12.85
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175266",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-106-amsterdam-1-1000.stl"
+  ]
+}

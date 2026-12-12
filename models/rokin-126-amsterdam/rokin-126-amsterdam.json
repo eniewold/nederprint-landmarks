@@ -1,0 +1,63 @@
+{
+  "name": "Rokin 126",
+  "file": "rokin-126-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121270.48,
+    486845.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.4,
+  "groundSamplePoints": [
+    [
+      9.84,
+      2.37
+    ],
+    [
+      9.72,
+      -0.02
+    ],
+    [
+      9.6,
+      0.28
+    ],
+    [
+      9.48,
+      0.57
+    ],
+    [
+      9.39,
+      3.52
+    ],
+    [
+      8.94,
+      0.93
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167997"
+  ],
+  "description": "Brede gevel met vier assen, vensterbanken en een centrale dakkapel boven de winkel.",
+  "realWorld": {
+    "groundNapM": 0.41,
+    "highestPointM": 15.65
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167997"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-126-amsterdam-1-1000.stl"
+  ]
+}

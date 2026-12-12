@@ -1,0 +1,51 @@
+{
+  "name": "Rokin 134",
+  "file": "rokin-134-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121275.24,
+    486823.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.41,
+  "groundSamplePoints": [
+    [
+      13.36,
+      4.9
+    ],
+    [
+      12.74,
+      6.41
+    ],
+    [
+      12.13,
+      7.91
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175226"
+  ],
+  "description": "Drie smalle traveeën met verticale lijsten boven een doorlopende winkelpui.",
+  "realWorld": {
+    "groundNapM": 0.42,
+    "highestPointM": 15.05
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175226"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-134-amsterdam-1-1000.stl"
+  ]
+}

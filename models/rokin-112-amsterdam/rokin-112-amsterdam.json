@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 112",
+  "file": "rokin-112-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121264.559,
+    486884.42
+  ],
+  "xAxis": [
+    -0.272491287,
+    0.96215825
+  ],
+  "groundHeight": 43.626,
+  "groundSamplePoints": [
+    [
+      0.7,
+      -1.35
+    ],
+    [
+      6.05,
+      -1.35
+    ],
+    [
+      14.25,
+      -1.35
+    ],
+    [
+      19.66,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165109"
+  ],
+  "description": "Zeven traveeën aan het Rokin, een middenportaal met fronton, pilasters en een lange geleding aan het Spui.",
+  "realWorld": {
+    "groundNapM": 0.7,
+    "highestPointM": 17.21
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165109",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/"
+  ],
+  "printFiles": [
+    "rokin-112-amsterdam-1-1000.stl"
+  ]
+}

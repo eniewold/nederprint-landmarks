@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 21",
+  "file": "rokin-21-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121365.59,
+    487228.508
+  ],
+  "xAxis": [
+    -0.17436887,
+    -0.9846804
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012254471"
+  ],
+  "groundSamplePoints": [
+    [
+      7.52,
+      -1.35
+    ],
+    [
+      23.94,
+      -1.35
+    ],
+    [
+      33.39,
+      -1.35
+    ]
+  ],
+  "groundHeight": 43.507,
+  "description": "Breed warenhuis met een donker kader van acht traveeën. Dubbele vensters en middenstijlen accentueren de grote verdiepingshoogten onder de geknikte kap.",
+  "realWorld": {
+    "groundNapM": 0.657,
+    "highestPointM": 30.87
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012254471",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-21-amsterdam-1-1000.stl"
+  ]
+}

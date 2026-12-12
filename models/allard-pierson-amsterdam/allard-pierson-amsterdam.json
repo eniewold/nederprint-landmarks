@@ -1,0 +1,63 @@
+{
+  "name": "Allard Pierson · Oude Turfmarkt",
+  "file": "allard-pierson-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121377.27,
+    486832.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.79,
+  "groundSamplePoints": [
+    [
+      -44.28,
+      53.68
+    ],
+    [
+      -43.49,
+      57.44
+    ],
+    [
+      -43.37,
+      51.38
+    ],
+    [
+      -43.04,
+      57.61
+    ],
+    [
+      -42.58,
+      57.78
+    ],
+    [
+      -42.47,
+      49.08
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168172"
+  ],
+  "description": "Bankgebouw met fronton en pilasterordes, aangrenzende grachtenhuizen en vleugels rond de binnenplaatsen.",
+  "realWorld": {
+    "groundNapM": 0.8,
+    "highestPointM": 21.78
+  },
+  "sources": [
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168172"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "allard-pierson-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 75–79",
+  "file": "rokin-75-79-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121342.85,
+    487084.84
+  ],
+  "xAxis": [
+    -0.14944805,
+    -0.98876958
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168464"
+  ],
+  "groundSamplePoints": [
+    [
+      1.29,
+      -1.35
+    ],
+    [
+      10.73,
+      -1.35
+    ],
+    [
+      15.16,
+      -1.35
+    ]
+  ],
+  "groundHeight": 43.546,
+  "description": "Brede kantoorfaçade met doorlopende pijlers, portiek aan de noordzijde, grote vensternissen en een getrapt daklandschap boven de kroonlijst.",
+  "realWorld": {
+    "groundNapM": 0.696,
+    "highestPointM": 29.82
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168464",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-75-79-amsterdam-1-1000.stl"
+  ]
+}

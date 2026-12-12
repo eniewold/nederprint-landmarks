@@ -1,0 +1,51 @@
+{
+  "name": "Rokin 130",
+  "file": "rokin-130-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121275.36,
+    486834
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.39,
+  "groundSamplePoints": [
+    [
+      9.61,
+      2.38
+    ],
+    [
+      9.12,
+      3.79
+    ],
+    [
+      8.63,
+      5.19
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175227"
+  ],
+  "description": "Klokgevel met twee ronde nissen, centraal zoldervenster en een brede pui.",
+  "realWorld": {
+    "groundNapM": 0.4,
+    "highestPointM": 16.96
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175227"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-130-amsterdam-1-1000.stl"
+  ]
+}

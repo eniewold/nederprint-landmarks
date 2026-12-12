@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 64",
+  "file": "rokin-64-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121300.709,
+    487083.949
+  ],
+  "xAxis": [
+    0.150158727,
+    0.988661902
+  ],
+  "groundHeight": 43.354,
+  "groundSamplePoints": [
+    [
+      7.14,
+      -1.35
+    ],
+    [
+      8.24,
+      -1.35
+    ],
+    [
+      2.92,
+      -1.35
+    ],
+    [
+      6.5,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175274"
+  ],
+  "description": "Vier vensterassen, een symmetrische lijstgevel en de afgeronde bekroning boven de twee middelste traveeën.",
+  "realWorld": {
+    "groundNapM": 0.39,
+    "highestPointM": 18.29
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175274",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-64-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Lifthuis metrostation Rokin, zuidzijde",
+  "file": "lift-metro-rokin-zuid-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "description": "Glazen lifthuis aan de zijde van het Spui met een naar binnen hellende westwand en een ronde zuil op de noordelijke sokkel.",
+  "origin": [
+    121311.92,
+    486959.22
+  ],
+  "xAxis": [
+    0.990981667,
+    -0.133997521
+  ],
+  "groundSamplePoints": [
+    [
+      2.15,
+      -0.9
+    ],
+    [
+      2.15,
+      0.85
+    ],
+    [
+      0,
+      -2.52
+    ]
+  ],
+  "groundHeight": 43.64,
+  "realWorld": {
+    "groundNapM": 0.72
+  },
+  "sources": [
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://www.benthemcrouwel.com/projects/north-south-metro-line",
+    "https://over.gvb.nl/nieuws/een-inkijkje-in-de-stationsingangen/",
+    "https://over.gvb.nl/content/uploads/2018/07/stationsingangen-6419.jpg"
+  ],
+  "printFiles": [
+    "lift-metro-rokin-zuid-amsterdam-1-100.stl"
+  ]
+}

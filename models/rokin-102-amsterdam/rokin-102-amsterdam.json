@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 102",
+  "file": "rokin-102-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121265.261,
+    486942.232
+  ],
+  "xAxis": [
+    0.22465156,
+    0.97443916
+  ],
+  "groundHeight": 43.662,
+  "groundSamplePoints": [
+    [
+      0.14,
+      -1.35
+    ],
+    [
+      2.54,
+      -0.9
+    ],
+    [
+      8.59,
+      -1.36
+    ],
+    [
+      13.02,
+      -1.37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168349"
+  ],
+  "description": "Asymmetrische bekroning aan de Watersteeg, een hoog risaliet, drie brede rondbogen boven het balkon en gekoppelde bovenvensters.",
+  "realWorld": {
+    "groundNapM": 0.77,
+    "highestPointM": 23.18
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168349",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/"
+  ],
+  "printFiles": [
+    "rokin-102-amsterdam-1-1000.stl"
+  ]
+}

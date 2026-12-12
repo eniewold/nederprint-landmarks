@@ -1,0 +1,48 @@
+{
+  "name": "Rokin 114",
+  "file": "rokin-114-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121267.365,
+    486877.714
+  ],
+  "xAxis": [
+    -0.385840595,
+    0.922565464
+  ],
+  "groundHeight": 43.565,
+  "groundSamplePoints": [
+    [
+      1.29,
+      -1.35
+    ],
+    [
+      3.59,
+      -1.35
+    ],
+    [
+      5.89,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168056"
+  ],
+  "description": "Drie traveeën met een hoge middenverdieping, kleinere bovenramen en een rechte kroonlijst.",
+  "realWorld": {
+    "groundNapM": 0.57,
+    "highestPointM": 14.57
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168056",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/"
+  ],
+  "printFiles": [
+    "rokin-114-amsterdam-1-1000.stl"
+  ]
+}

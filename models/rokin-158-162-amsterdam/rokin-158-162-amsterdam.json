@@ -1,0 +1,63 @@
+{
+  "name": "Rokin 158–162",
+  "file": "rokin-158-162-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121312.84,
+    486767.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.36,
+  "groundSamplePoints": [
+    [
+      14.51,
+      8.38
+    ],
+    [
+      14.28,
+      3.93
+    ],
+    [
+      12.41,
+      11.24
+    ],
+    [
+      12.15,
+      2.15
+    ],
+    [
+      10.3,
+      14.11
+    ],
+    [
+      10.02,
+      0.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100092603"
+  ],
+  "description": "Twee pakhuisgevels met tuiten en een lager hoekpand aan de Sint Jorissteeg.",
+  "realWorld": {
+    "groundNapM": 0.37,
+    "highestPointM": 18.09
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-2/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100100092603"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rokin-158-162-amsterdam-1-1000.stl"
+  ]
+}

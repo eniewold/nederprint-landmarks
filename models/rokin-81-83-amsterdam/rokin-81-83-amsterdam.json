@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 81–83",
+  "file": "rokin-81-83-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121339.87,
+    487065.61
+  ],
+  "xAxis": [
+    -0.18921383,
+    -0.98193591
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168527"
+  ],
+  "groundSamplePoints": [
+    [
+      1.84,
+      -1.34
+    ],
+    [
+      5.9,
+      -1.32
+    ],
+    [
+      9.72,
+      -1.34
+    ]
+  ],
+  "groundHeight": 43.53,
+  "description": "De smalle topgevel links en de bredere lijstgevel rechts hebben afzonderlijke puien en een eigen verdiepingshoogte. Het diepe achterhuis volgt de knik in het perceel.",
+  "realWorld": {
+    "groundNapM": 0.68,
+    "highestPointM": 17.84
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168527",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-81-83-amsterdam-1-1000.stl"
+  ]
+}

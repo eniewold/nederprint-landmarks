@@ -1,0 +1,54 @@
+{
+  "name": "Rokin 10",
+  "file": "rokin-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121323.369,
+    487266.305
+  ],
+  "xAxis": [
+    0.148715295,
+    0.988880054
+  ],
+  "groundHeight": 44.064,
+  "groundSamplePoints": [
+    [
+      1.197,
+      -1.34
+    ],
+    [
+      3.259,
+      -1.35
+    ],
+    [
+      5.322,
+      -1.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175381"
+  ],
+  "description": "Winkelhuis met drie assen, gedecoreerde penanten, een middenbalkon en een fronton boven de lijstgevel.",
+  "realWorld": {
+    "groundNapM": 1.194,
+    "facadeWidthM": 6.5225,
+    "highestPointM": 17.79
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://onsamsterdam.nl/artikelen/rokin-extra-5-rokin-8-10",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175381",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-10-amsterdam-1-1000.stl"
+  ]
+}

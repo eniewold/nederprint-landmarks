@@ -1,0 +1,53 @@
+{
+  "name": "Rokin 46",
+  "file": "rokin-46-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121310.56,
+    487142.21
+  ],
+  "xAxis": [
+    0.168766792,
+    0.98565601
+  ],
+  "groundHeight": 43.372,
+  "groundSamplePoints": [
+    [
+      1.436,
+      -0.688
+    ],
+    [
+      3.452,
+      -1.173
+    ],
+    [
+      5.459,
+      -0.659
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165124"
+  ],
+  "description": "Voormalige kunsthandel met drie brede raamassen, gedrongen zolderverdieping en een terugliggend schuin daklicht.",
+  "realWorld": {
+    "groundNapM": 0.502,
+    "facadeWidthM": 6.903,
+    "highestPointM": 20.51
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/de-westkant-van-het-rokin-deel-1/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165124",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "rokin-46-amsterdam-1-1000.stl"
+  ]
+}

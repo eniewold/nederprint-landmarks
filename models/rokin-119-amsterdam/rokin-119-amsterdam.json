@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 119",
+  "file": "rokin-119-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121320.019,
+    486949.092
+  ],
+  "xAxis": [
+    -0.15011318,
+    -0.98866882
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168319"
+  ],
+  "groundSamplePoints": [
+    [
+      1.08,
+      -1.37
+    ],
+    [
+      2.49,
+      -1.36
+    ],
+    [
+      3.29,
+      -1.36
+    ]
+  ],
+  "groundHeight": 43.868,
+  "description": "Hoekpand met twee geknikte winkelgevels, een dakkapel per straatvlak en een hoger halsgeveltje aan de kant van de steeg. De kruisende kappen volgen de schuine perceelsgrens.",
+  "realWorld": {
+    "groundNapM": 1.018,
+    "highestPointM": 15.53
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168319",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-119-amsterdam-1-1000.stl"
+  ]
+}

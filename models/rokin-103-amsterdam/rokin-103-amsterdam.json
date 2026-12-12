@@ -1,0 +1,52 @@
+{
+  "name": "Rokin 103",
+  "file": "rokin-103-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121327.709,
+    486996.189
+  ],
+  "xAxis": [
+    -0.14667583,
+    -0.98918461
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175272"
+  ],
+  "groundSamplePoints": [
+    [
+      1.03,
+      -1.35
+    ],
+    [
+      2.85,
+      -1.35
+    ],
+    [
+      4.67,
+      -1.35
+    ]
+  ],
+  "groundHeight": 43.539,
+  "description": "Drie traveeën met een portaal links, doorlopende banden en een brede lijstgevel. De dakkapel in het midden krijgt een fronton.",
+  "realWorld": {
+    "groundNapM": 0.689,
+    "highestPointM": 18.33
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175272",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://mforamsterdam.com/the-east-side-of-rokin/",
+    "https://amsterdamopdekaart.nl/1850-1940/Rokin"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "rokin-103-amsterdam-1-1000.stl"
+  ]
+}
