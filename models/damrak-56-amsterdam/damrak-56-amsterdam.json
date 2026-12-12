@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 56",
+  "file": "damrak-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121504.82,
+    487595.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.26,
+  "groundSamplePoints": [
+    [
+      11.21,
+      -3.36
+    ],
+    [
+      10.38,
+      -4.45
+    ],
+    [
+      9.56,
+      -5.54
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179640"
+  ],
+  "description": "Smalle lijstgevel met drie vensterassen, een diepe winkelpui en een lagere achterbouw.",
+  "realWorld": {
+    "groundNapM": 1.27,
+    "highestPointM": 15.9
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179640"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-56-amsterdam-1-1000.stl"
+  ]
+}

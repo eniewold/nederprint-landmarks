@@ -1,0 +1,53 @@
+{
+  "name": "De Utrecht – Damrak 26",
+  "file": "damrak-26-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121611.759,
+    487709.799
+  ],
+  "xAxis": [
+    0.660010591,
+    0.751256295
+  ],
+  "groundHeight": 44.168,
+  "groundSamplePoints": [
+    [
+      1.775,
+      -1.35
+    ],
+    [
+      4.932,
+      -1.35
+    ],
+    [
+      8.088,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178317"
+  ],
+  "description": "Natuurstenen hoekgevel met een steile punt, drie doorlopende glasstroken, een rij van drie zolderramen en een boogvenster in de top. De zijwand volgt de Karnemelksteeg. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.178,
+    "facadeWidthM": 9.8635,
+    "highestPointM": 28.56
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178317",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-26-amsterdam-1-1000.stl"
+  ]
+}

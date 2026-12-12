@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 34",
+  "file": "damrak-34-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121583.739,
+    487678.469
+  ],
+  "xAxis": [
+    0.636007882,
+    0.771682561
+  ],
+  "groundHeight": 44.281,
+  "groundSamplePoints": [
+    [
+      1.03,
+      -1.35
+    ],
+    [
+      2.86,
+      -1.35
+    ],
+    [
+      4.68,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178309"
+  ],
+  "description": "Hotel met brede erker, doorlopende balkonrand en dakkapel in het korte voordak boven de lijstgevel. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.29,
+    "highestPointM": 17.12
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178309",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/damrak/"
+  ],
+  "printFiles": [
+    "damrak-34-amsterdam-1-1000.stl"
+  ]
+}

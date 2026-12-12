@@ -1,0 +1,56 @@
+{
+  "name": "Damrak 62 · Allert de Lange",
+  "file": "damrak-62-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121483.15,
+    487566.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.3,
+  "groundSamplePoints": [
+    [
+      10.37,
+      -4.09
+    ],
+    [
+      9.29,
+      -5.54
+    ],
+    [
+      8.22,
+      -6.99
+    ],
+    [
+      3.91,
+      -7.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179707"
+  ],
+  "description": "Voormalige boekhandel met een hoge neorenaissancegevel, boogvelden, middenportaal en een oplopende geveltop.",
+  "realWorld": {
+    "groundNapM": 1.31,
+    "highestPointM": 22.12
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179707"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-62-amsterdam-1-1000.stl"
+  ]
+}

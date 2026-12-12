@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 53",
+  "file": "damrak-53-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121519.149,
+    487598.164
+  ],
+  "xAxis": [
+    0.586141553,
+    0.810208664
+  ],
+  "groundHeight": 44.272,
+  "groundSamplePoints": [
+    [
+      1.07,
+      -1.27
+    ],
+    [
+      2.9,
+      -1.3
+    ],
+    [
+      4.72,
+      -1.33
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179701"
+  ],
+  "description": "Winkelhuis met brede vensterpartijen en een klokgevel met klein zoldervenster. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.33,
+    "highestPointM": 16.36
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179701",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://bookmaster.humanities.uva.nl/cloppenburgh/huizenonderzoek.htm"
+  ],
+  "printFiles": [
+    "damrak-53-amsterdam-1-1000.stl"
+  ]
+}

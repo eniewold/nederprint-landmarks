@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 37–38",
+  "file": "damrak-37-38-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121570.961,
+    487664.313
+  ],
+  "xAxis": [
+    0.657843627,
+    0.753154541
+  ],
+  "groundHeight": 44.323,
+  "groundSamplePoints": [
+    [
+      1.69,
+      -1.41
+    ],
+    [
+      4.38,
+      -1.39
+    ],
+    [
+      7.07,
+      -1.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178237"
+  ],
+  "description": "Asymmetrische art-nouveaugevel met een hoge winkelboog, drie gekoppelde rondbogen, een erker, een verhoogde top en twee puntige dakkapellen. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.43,
+    "highestPointM": 21.48
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178237",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/damrak/"
+  ],
+  "printFiles": [
+    "damrak-37-38-amsterdam-1-1000.stl"
+  ]
+}

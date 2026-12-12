@@ -1,0 +1,64 @@
+{
+  "name": "Damrak 22 · Steigerhuis",
+  "file": "damrak-22-steiger-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121675.64,
+    487706.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.94,
+  "groundSamplePoints": [
+    [
+      5.28,
+      -3.05
+    ],
+    [
+      4.62,
+      -3.85
+    ],
+    [
+      3.95,
+      -4.64
+    ],
+    [
+      4.19,
+      0.37
+    ],
+    [
+      3.2,
+      -1.32
+    ],
+    [
+      2.54,
+      -2.12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178821"
+  ],
+  "description": "Paviljoen met een loket aan de kadezijde, lage borstwering, zijdeur en een opbouw midden op het dak.",
+  "realWorld": {
+    "groundNapM": -0.05,
+    "highestPointM": 4.39
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://rederijplas.nl/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178821"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-22-steiger-amsterdam-1-100.stl"
+  ]
+}

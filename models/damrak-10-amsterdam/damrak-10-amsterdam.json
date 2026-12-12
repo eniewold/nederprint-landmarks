@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 10",
+  "file": "damrak-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121660.212,
+    487768.978
+  ],
+  "xAxis": [
+    0.650791373,
+    0.759256602
+  ],
+  "groundHeight": 44.312,
+  "groundSamplePoints": [
+    [
+      0.99,
+      -1.35
+    ],
+    [
+      2.11,
+      -1.35
+    ],
+    [
+      3.33,
+      -1.39
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170955"
+  ],
+  "description": "Winkelhuis met terugliggende portiek, een drietal gekoppelde raampartijen en een recht afgesloten dakopbouw. De achtervleugel loopt naar de Haringpakkerssteeg. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.322,
+    "facadeWidthM": 4.4069,
+    "highestPointM": 15.56
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170955",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-10-amsterdam-1-1000.stl"
+  ]
+}

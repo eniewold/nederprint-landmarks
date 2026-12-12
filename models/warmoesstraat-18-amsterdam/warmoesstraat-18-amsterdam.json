@@ -1,0 +1,53 @@
+{
+  "name": "Warmoesstraat 18",
+  "file": "warmoesstraat-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121733.109,
+    487700.109
+  ],
+  "xAxis": [
+    -0.66960707,
+    -0.74271554
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165094"
+  ],
+  "groundSamplePoints": [
+    [
+      4.94,
+      -1.35
+    ],
+    [
+      3.01,
+      -1.35
+    ],
+    [
+      1.08,
+      -1.35
+    ]
+  ],
+  "groundHeight": 42.938,
+  "description": "De achtergevel aan het Damrak heeft drie vensterassen, een dubbele laaddeur en een verhoogde sierlijst. De herplaatste geveltop is vereenvoudigd tot een gebogen kuif met een stenen middenstuk.",
+  "realWorld": {
+    "groundNapM": -0.037,
+    "highestPointM": 19.43
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165094",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=2123",
+    "https://www.amsterdamsebinnenstad.nl/binnenstad/216/warmoesstraat18.php",
+    "https://www.flyingpig.nl/travel-blog/30-most-instagrammable-places-in-amsterdam-you-cant-miss/"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "warmoesstraat-18-amsterdam-1-1000.stl"
+  ]
+}

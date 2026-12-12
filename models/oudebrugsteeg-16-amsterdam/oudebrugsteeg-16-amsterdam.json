@@ -1,0 +1,53 @@
+{
+  "name": "Oudebrugsteeg 16",
+  "file": "oudebrugsteeg-16-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121652.989,
+    487631.42
+  ],
+  "xAxis": [
+    -0.5543895,
+    -0.83225734
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172031"
+  ],
+  "groundSamplePoints": [
+    [
+      -1.35,
+      5.84
+    ],
+    [
+      -1.35,
+      3.56
+    ],
+    [
+      6.34,
+      -1.35
+    ]
+  ],
+  "groundHeight": 42.94,
+  "description": "Het brede gevelvlak aan het zuideinde van het Damrak kijkt over het water. Onder het schilddak loopt een zware lijst rondom de hoek. De korte kopgevel staat haaks op de watergevel.",
+  "realWorld": {
+    "groundNapM": -0.035,
+    "highestPointM": 18.42
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172031",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6488",
+    "https://www.mr-amsterdam.de/sehenswuerdigkeiten-tanzende-haeuser-amsterdam.htm",
+    "https://nomadsfix.com/5-days-in-amsterdam-for-the-first-timers/"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "oudebrugsteeg-16-amsterdam-1-1000.stl"
+  ]
+}

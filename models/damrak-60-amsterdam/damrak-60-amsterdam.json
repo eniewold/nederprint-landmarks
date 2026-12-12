@@ -1,0 +1,64 @@
+{
+  "name": "Damrak 60 · Huis met torentje",
+  "file": "damrak-60-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121483.88,
+    487578.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.28,
+  "groundSamplePoints": [
+    [
+      16.56,
+      -7.29
+    ],
+    [
+      15.76,
+      -8.33
+    ],
+    [
+      17.08,
+      -4.97
+    ],
+    [
+      14.96,
+      -9.36
+    ],
+    [
+      17.01,
+      -4.71
+    ],
+    [
+      16.95,
+      -4.44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180396"
+  ],
+  "description": "Hoekhuis met een uitstekende middentravee, achtkantige toren en spitse bekroning naast de Onze Lieve Vrouwesteeg.",
+  "realWorld": {
+    "groundNapM": 1.29,
+    "highestPointM": 22.53
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180396"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-60-amsterdam-1-1000.stl"
+  ]
+}

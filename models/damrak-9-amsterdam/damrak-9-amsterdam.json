@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 9",
+  "file": "damrak-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121663.08,
+    487772.324
+  ],
+  "xAxis": [
+    0.598739624,
+    0.800943732
+  ],
+  "groundHeight": 44.358,
+  "groundSamplePoints": [
+    [
+      0.869,
+      -1.35
+    ],
+    [
+      2.413,
+      -1.35
+    ],
+    [
+      3.958,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170965"
+  ],
+  "description": "Smalle winkel met een lage luifel, twee verdiepingen met brede vensters en een doorlopende daklijst voor de kap. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.368,
+    "facadeWidthM": 4.8268,
+    "highestPointM": 13.08
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170965",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-9-amsterdam-1-1000.stl"
+  ]
+}

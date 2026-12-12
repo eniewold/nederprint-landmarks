@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 68 · Naast de Beurspassage",
+  "file": "damrak-68-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121461.3,
+    487544.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.31,
+  "groundSamplePoints": [
+    [
+      13.69,
+      -6.35
+    ],
+    [
+      12.97,
+      -7.25
+    ],
+    [
+      12.24,
+      -8.16
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170986"
+  ],
+  "description": "Smalle gevel naast de passage met gelede winkelpui, kleine middenvensters en een hoog terugliggend dakvolume.",
+  "realWorld": {
+    "groundNapM": 1.32,
+    "highestPointM": 24.79
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170986"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-68-amsterdam-1-1000.stl"
+  ]
+}

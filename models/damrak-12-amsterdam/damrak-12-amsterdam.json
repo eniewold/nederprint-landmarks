@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 12",
+  "file": "damrak-12-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121654.43,
+    487762.579
+  ],
+  "xAxis": [
+    0.645606955,
+    0.763669863
+  ],
+  "groundHeight": 44.222,
+  "groundSamplePoints": [
+    [
+      0.794,
+      -1.35
+    ],
+    [
+      2.206,
+      -1.35
+    ],
+    [
+      3.619,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170963"
+  ],
+  "description": "Hoekhuis aan de Haringpakkerssteeg met puntgevel, omlijste toognis in de zolder en drie lagen dubbele vensters. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.232,
+    "facadeWidthM": 4.4129,
+    "highestPointM": 17.11
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170963",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-12-amsterdam-1-1000.stl"
+  ]
+}

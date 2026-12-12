@@ -1,0 +1,53 @@
+{
+  "name": "Warmoesstraat 44–50",
+  "file": "warmoesstraat-44-50-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121692.399,
+    487652.529
+  ],
+  "xAxis": [
+    -0.68533794,
+    -0.72822517
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165091"
+  ],
+  "groundSamplePoints": [
+    [
+      4.2,
+      -1.35
+    ],
+    [
+      11.66,
+      -1.35
+    ],
+    [
+      19.12,
+      -1.35
+    ]
+  ],
+  "groundHeight": 42.941,
+  "description": "Vier achtergevels aan het Damrak delen één BAG-pand. Van links naar rechts staan een donkere tuitgevel, een rood pakhuis met hoge boogopeningen, een verhoogde lijstgevel en een lager huis met een driehoekige top. De vier straatgevels en twee binnenplaatsen zijn afzonderlijk gemodelleerd.",
+  "realWorld": {
+    "groundNapM": -0.034,
+    "highestPointM": 21.09
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165091",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=51",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=384",
+    "https://nomadsfix.com/5-days-in-amsterdam-for-the-first-timers/"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "warmoesstraat-44-50-amsterdam-1-1000.stl"
+  ]
+}

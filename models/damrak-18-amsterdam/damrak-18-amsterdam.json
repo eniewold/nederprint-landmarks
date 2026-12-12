@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 18",
+  "file": "damrak-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121640.559,
+    487743.959
+  ],
+  "xAxis": [
+    0.611968141,
+    0.790882415
+  ],
+  "groundHeight": 44.178,
+  "groundSamplePoints": [
+    [
+      0.885,
+      -1.35
+    ],
+    [
+      2.459,
+      -1.35
+    ],
+    [
+      4.033,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170952"
+  ],
+  "description": "Gevel van het Sexmuseum met drie vensterassen, dubbele winkelentree, middenboog en ronde bekroning boven twee lage zoldervensters. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.188,
+    "facadeWidthM": 4.9186,
+    "highestPointM": 16.49
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170952",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-18-amsterdam-1-1000.stl"
+  ]
+}

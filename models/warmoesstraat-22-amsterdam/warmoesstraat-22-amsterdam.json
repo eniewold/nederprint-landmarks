@@ -1,0 +1,52 @@
+{
+  "name": "Warmoesstraat 22",
+  "file": "warmoesstraat-22-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121729.079,
+    487695.639
+  ],
+  "xAxis": [
+    -0.62749246,
+    -0.77862263
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171421"
+  ],
+  "groundSamplePoints": [
+    [
+      2.06,
+      -1.27
+    ],
+    [
+      0.78,
+      -1.32
+    ],
+    [
+      3.35,
+      -1.21
+    ]
+  ],
+  "groundHeight": 42.937,
+  "description": "De achterzijde aan het Damrak bestaat uit twee smalle huizen. Links is een puntgevel met twee vensterassen te zien. Rechts steken een brede dakkapel en een middenvenster boven de doorlopende lijst uit.",
+  "realWorld": {
+    "groundNapM": -0.038,
+    "highestPointM": 18.19
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171421",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=11405",
+    "https://www.flyingpig.nl/travel-blog/30-most-instagrammable-places-in-amsterdam-you-cant-miss/"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "warmoesstraat-22-amsterdam-1-1000.stl"
+  ]
+}

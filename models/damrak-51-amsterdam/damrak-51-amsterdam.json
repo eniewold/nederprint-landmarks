@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 51",
+  "file": "damrak-51-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121525.66,
+    487606.519
+  ],
+  "xAxis": [
+    0.601509513,
+    0.798865637
+  ],
+  "groundHeight": 44.286,
+  "groundSamplePoints": [
+    [
+      0.81,
+      -1.35
+    ],
+    [
+      2.25,
+      -1.35
+    ],
+    [
+      3.7,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180397"
+  ],
+  "description": "Vier smalle verticale lichtstroken naast drie brede middenvensters en twee opstaande gevelpenanten. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.37,
+    "highestPointM": 17.65
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180397",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02533/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "damrak-51-amsterdam-1-1000.stl"
+  ]
+}

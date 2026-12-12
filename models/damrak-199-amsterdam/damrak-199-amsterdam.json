@@ -1,0 +1,63 @@
+{
+  "name": "Damrak 199 · Kadepaviljoen",
+  "file": "damrak-199-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121614.85,
+    487662.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.02,
+  "groundSamplePoints": [
+    [
+      2.79,
+      2.67
+    ],
+    [
+      2.27,
+      3.1
+    ],
+    [
+      1.76,
+      3.53
+    ],
+    [
+      -1.01,
+      2.92
+    ],
+    [
+      -2.03,
+      1.7
+    ],
+    [
+      -3.05,
+      0.48
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012248843"
+  ],
+  "description": "Rechthoekige kiosk aan de kade met drie panelen in de langsgevel en een breed loket onder de luifel.",
+  "realWorld": {
+    "groundNapM": 1.03,
+    "highestPointM": 3.18
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012248843"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-199-amsterdam-1-100.stl"
+  ]
+}

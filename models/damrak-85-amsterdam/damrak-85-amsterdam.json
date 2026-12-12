@@ -1,0 +1,64 @@
+{
+  "name": "Damrak 85 · Zoutsteeg",
+  "file": "damrak-85-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121416.72,
+    487471
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.25,
+  "groundSamplePoints": [
+    [
+      6.03,
+      -1.15
+    ],
+    [
+      5.81,
+      -1.45
+    ],
+    [
+      5.6,
+      -1.75
+    ],
+    [
+      5.17,
+      -2.34
+    ],
+    [
+      4.63,
+      -3.1
+    ],
+    [
+      4.09,
+      -3.86
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179227"
+  ],
+  "description": "Slank hoekhuis met twee vensterassen, halsgevel, zoldervenster en een lage winkelpui om de hoek.",
+  "realWorld": {
+    "groundNapM": 1.26,
+    "highestPointM": 17.41
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179227"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-85-amsterdam-1-1000.stl"
+  ]
+}

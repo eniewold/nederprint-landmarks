@@ -1,0 +1,64 @@
+{
+  "name": "Damrak 16 · Steigerhuis",
+  "file": "damrak-16-steiger-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121686.16,
+    487718.39
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.94,
+  "groundSamplePoints": [
+    [
+      5.34,
+      -2.99
+    ],
+    [
+      4.65,
+      -3.82
+    ],
+    [
+      3.97,
+      -4.65
+    ],
+    [
+      4.23,
+      0.44
+    ],
+    [
+      3.25,
+      -1.28
+    ],
+    [
+      2.57,
+      -2.11
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178822"
+  ],
+  "description": "Langgerekt rondvaartpaviljoen met een brede kopgevel, vijf vensterassen en een doorlopende dakrand.",
+  "realWorld": {
+    "groundNapM": -0.05,
+    "highestPointM": 3.17
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://www.stromma.com/nl-nl/amsterdam/klantenservice/ticket-shops-vertreklocaties/damrak/",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178822"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-16-steiger-amsterdam-1-100.stl"
+  ]
+}

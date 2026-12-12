@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 33",
+  "file": "damrak-33-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121587.372,
+    487682.877
+  ],
+  "xAxis": [
+    0.675287284,
+    0.737554801
+  ],
+  "groundHeight": 44.268,
+  "groundSamplePoints": [
+    [
+      0.91,
+      -1.35
+    ],
+    [
+      2.54,
+      -1.35
+    ],
+    [
+      4.16,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178310"
+  ],
+  "description": "Rechte kroonlijst met eindconsoles boven drie regelmatig verdeelde vensterassen en één brede getoogde toegang. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.28,
+    "highestPointM": 14.84
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178310",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/damrak/"
+  ],
+  "printFiles": [
+    "damrak-33-amsterdam-1-1000.stl"
+  ]
+}

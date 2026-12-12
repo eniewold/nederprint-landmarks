@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 49",
+  "file": "damrak-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121532.447,
+    487615.531
+  ],
+  "xAxis": [
+    0.604102102,
+    0.796906927
+  ],
+  "groundHeight": 44.259,
+  "groundSamplePoints": [
+    [
+      0.84,
+      -4.46
+    ],
+    [
+      3.79,
+      -4.48
+    ],
+    [
+      5.95,
+      -0.53
+    ],
+    [
+      6.26,
+      -1.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179893"
+  ],
+  "description": "Verticale middenpartij met smalle lichtsleuven, diepe zijpenanten en terugliggende vensters boven de pui. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.36,
+    "highestPointM": 21.62
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179893",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02532/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "damrak-49-amsterdam-1-1000.stl"
+  ]
+}

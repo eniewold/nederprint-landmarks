@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 25",
+  "file": "damrak-25-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121618.269,
+    487717.209
+  ],
+  "xAxis": [
+    0.639420191,
+    0.768857477
+  ],
+  "groundHeight": 44.225,
+  "groundSamplePoints": [
+    [
+      1.006,
+      -1.356
+    ],
+    [
+      2.809,
+      -1.368
+    ],
+    [
+      4.613,
+      -1.379
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178241"
+  ],
+  "description": "Hoog bakstenen winkelhuis met een getrapte top, licht omlijste kruisvensters en een rondboog boven de zolderverdieping. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.235,
+    "facadeWidthM": 5.7943,
+    "highestPointM": 23.9
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178241",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-25-amsterdam-1-1000.stl"
+  ]
+}

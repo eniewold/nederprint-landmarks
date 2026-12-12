@@ -1,0 +1,64 @@
+{
+  "name": "Damrak 91 · Nieuwendijk",
+  "file": "damrak-91-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121369.22,
+    487463.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.23,
+  "groundSamplePoints": [
+    [
+      34.41,
+      -17.9
+    ],
+    [
+      32.75,
+      -19.7
+    ],
+    [
+      31.1,
+      -21.5
+    ],
+    [
+      12.55,
+      20.26
+    ],
+    [
+      9.63,
+      20.73
+    ],
+    [
+      6.72,
+      21.21
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168117"
+  ],
+  "description": "Winkelcomplex met drie vensterassen en een dakkapel aan het Damrak. De achtervleugels komen uit aan de Nieuwendijk en Zoutsteeg.",
+  "realWorld": {
+    "groundNapM": 1.24,
+    "highestPointM": 20.7
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168117"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-91-amsterdam-1-1000.stl"
+  ]
+}

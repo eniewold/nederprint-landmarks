@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 28–30",
+  "file": "damrak-28-30-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121599.421,
+    487695.855
+  ],
+  "xAxis": [
+    0.67539956,
+    0.737451988
+  ],
+  "groundHeight": 44.214,
+  "groundSamplePoints": [
+    [
+      0.51,
+      -1.35
+    ],
+    [
+      5.04,
+      -0.93
+    ],
+    [
+      9.06,
+      -0.93
+    ],
+    [
+      13.24,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178236"
+  ],
+  "description": "Kantoorpand met twee grote puiopeningen, verticale gevelstijlen, een dubbele afgeknotte geveltop en de vierkante hoektoren aan de Karnemelksteeg. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.29,
+    "highestPointM": 35.01
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178236",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02511/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "damrak-28-30-amsterdam-1-1000.stl"
+  ]
+}

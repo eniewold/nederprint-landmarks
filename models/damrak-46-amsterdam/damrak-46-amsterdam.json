@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 46",
+  "file": "damrak-46-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121541.839,
+    487627.824
+  ],
+  "xAxis": [
+    0.597463533,
+    0.801896082
+  ],
+  "groundHeight": 44.312,
+  "groundSamplePoints": [
+    [
+      1.36,
+      -1.38
+    ],
+    [
+      3.32,
+      -1.37
+    ],
+    [
+      5.28,
+      -1.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179636"
+  ],
+  "description": "Drie vensterassen over vier verdiepingen, een zware lijst en een opengewerkte dakrand aan de Mandenmakerssteeg. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.38,
+    "highestPointM": 17.98
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179636",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/damrak/"
+  ],
+  "printFiles": [
+    "damrak-46-amsterdam-1-1000.stl"
+  ]
+}

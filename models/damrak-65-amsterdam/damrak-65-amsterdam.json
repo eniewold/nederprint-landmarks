@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 65",
+  "file": "damrak-65-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121473.24,
+    487553.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.29,
+  "groundSamplePoints": [
+    [
+      9.92,
+      -4.42
+    ],
+    [
+      9.11,
+      -5.52
+    ],
+    [
+      8.3,
+      -6.61
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170990"
+  ],
+  "description": "Smalle donkere gevel met winkelportaal, brede etalageband, gekoppelde vensters en een rechte kroonlijst.",
+  "realWorld": {
+    "groundNapM": 1.3,
+    "highestPointM": 14.53
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170990"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-65-amsterdam-1-1000.stl"
+  ]
+}

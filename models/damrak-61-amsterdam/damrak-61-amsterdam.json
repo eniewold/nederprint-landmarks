@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 61",
+  "file": "damrak-61-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121487.2,
+    487571.03
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.31,
+  "groundSamplePoints": [
+    [
+      10.17,
+      -3.38
+    ],
+    [
+      9,
+      -4.9
+    ],
+    [
+      7.84,
+      -6.41
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179709"
+  ],
+  "description": "Drieassig winkelhuis met een brede kap, zolderluik en een lage klassieke gevelbekroning.",
+  "realWorld": {
+    "groundNapM": 1.32,
+    "highestPointM": 15.52
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179709"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-61-amsterdam-1-1000.stl"
+  ]
+}

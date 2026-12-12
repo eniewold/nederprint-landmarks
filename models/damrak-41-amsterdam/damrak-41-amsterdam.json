@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 41",
+  "file": "damrak-41-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121561.82,
+    487653.509
+  ],
+  "xAxis": [
+    0.647211104,
+    0.762310821
+  ],
+  "groundHeight": 44.329,
+  "groundSamplePoints": [
+    [
+      0.8,
+      -1.35
+    ],
+    [
+      2.22,
+      -1.35
+    ],
+    [
+      3.65,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178315"
+  ],
+  "description": "Rij van drie vensters op elke verdieping en een geprofileerde kroonlijst voor de hoge steile kap. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.34,
+    "highestPointM": 20.04
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178315",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/damrak/"
+  ],
+  "printFiles": [
+    "damrak-41-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Victoria Hotel – Damrak 1–7",
+  "file": "victoria-hotel-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121670.29,
+    487781.47
+  ],
+  "xAxis": [
+    0.639671401,
+    0.768648488
+  ],
+  "groundHeight": 44.626,
+  "groundSamplePoints": [
+    [
+      6.848,
+      -1.004
+    ],
+    [
+      14.865,
+      -1.35
+    ],
+    [
+      23.983,
+      -1.333
+    ]
+  ],
+  "description": "Hoekhotel met een achtkantige koepel, gebogen entree, mansardekappen en dakkapellen aan Damrak en Prins Hendrikkade. Ook de twee lagere winkelhuizen op Damrak 6 en 7 liggen in dit BAG-pand. De aangrenzende risaliet en de ingesloten huizen aan de kade zijn afzonderlijke modellen. De oorsprong ligt links aan de voorgevel van het pand, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6844",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177706",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185508",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185508",
+    "NL.IMBAG.Pand.0363100012177706"
+  ],
+  "realWorld": {
+    "groundNapM": 1.636,
+    "facadeWidthM": 32.03,
+    "highestPointM": 30.87
+  },
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "victoria-hotel-amsterdam-1-1000.stl"
+  ]
+}

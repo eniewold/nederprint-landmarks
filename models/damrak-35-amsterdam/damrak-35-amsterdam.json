@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 35",
+  "file": "damrak-35-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121579.386,
+    487673.798
+  ],
+  "xAxis": [
+    0.681765608,
+    0.731570677
+  ],
+  "groundHeight": 44.298,
+  "groundSamplePoints": [
+    [
+      1.15,
+      -1.35
+    ],
+    [
+      3.19,
+      -1.35
+    ],
+    [
+      5.24,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165087"
+  ],
+  "description": "Het terugliggende winkelhuis met twee brede vensters onder een smalle halsgevel is verbonden met een dieper achterhuis aan de Nieuwendijk. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.37,
+    "highestPointM": 16.8
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165087",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/damrak/"
+  ],
+  "printFiles": [
+    "damrak-35-amsterdam-1-1000.stl"
+  ]
+}

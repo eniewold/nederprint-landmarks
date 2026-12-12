@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 66 · Glaspui",
+  "file": "damrak-66-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121467.14,
+    487549.38
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.29,
+  "groundSamplePoints": [
+    [
+      13,
+      -4.25
+    ],
+    [
+      11.32,
+      -6.5
+    ],
+    [
+      9.65,
+      -8.76
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170987"
+  ],
+  "description": "Hoge glazen vliesgevel met vijf verticale vakken, doorlopende horizontale profielen en een terugliggende bovenbouw.",
+  "realWorld": {
+    "groundNapM": 1.3,
+    "highestPointM": 25.61
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170987"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-66-amsterdam-1-1000.stl"
+  ]
+}

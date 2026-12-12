@@ -1,0 +1,64 @@
+{
+  "name": "Damrak 97 · Valkensteeg",
+  "file": "damrak-97-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121356.88,
+    487409.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.56,
+  "groundSamplePoints": [
+    [
+      8.11,
+      -3.45
+    ],
+    [
+      7.4,
+      -4.22
+    ],
+    [
+      6.7,
+      -4.99
+    ],
+    [
+      6.11,
+      -5.63
+    ],
+    [
+      5.77,
+      -6
+    ],
+    [
+      5.43,
+      -6.37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253823"
+  ],
+  "description": "Smal bakstenen pand met een hoge puntgevel, drie gekoppelde raamassen, zolderraam en een boogvormige toegang aan de Valkensteeg.",
+  "realWorld": {
+    "groundNapM": 1.57,
+    "highestPointM": 21.78
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253823"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-97-amsterdam-1-1000.stl"
+  ]
+}

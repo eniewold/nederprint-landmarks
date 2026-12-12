@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 15 – Haringpakkerssteeg",
+  "file": "damrak-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121646.223,
+    487751.372
+  ],
+  "xAxis": [
+    0.600794143,
+    0.799403777
+  ],
+  "groundHeight": 44.176,
+  "groundSamplePoints": [
+    [
+      2.814,
+      -1.353
+    ],
+    [
+      4.703,
+      -1.074
+    ],
+    [
+      6.949,
+      -1.074
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170950"
+  ],
+  "description": "Afgeschuind hoekpand met twee getoogde portalen, een risaliet met topgevel, twee dakkapellen aan het Damrak en vensters in de steeg. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.186,
+    "facadeWidthM": 9.4658,
+    "highestPointM": 18.39
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170950",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-15-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Damrak 84 · Zoutsteeg",
+  "file": "damrak-84-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121419.09,
+    487479.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.28,
+  "groundSamplePoints": [
+    [
+      9.5,
+      -0.89
+    ],
+    [
+      8.53,
+      -2.29
+    ],
+    [
+      7.56,
+      -3.7
+    ],
+    [
+      6.88,
+      -4.69
+    ],
+    [
+      6.62,
+      -5.06
+    ],
+    [
+      6.37,
+      -5.43
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179228"
+  ],
+  "description": "Forse puntgevel op de hoek van de Zoutsteeg met vier vensterassen, een zolderraam en een kleine rondboogopening hoog in de kap.",
+  "realWorld": {
+    "groundNapM": 1.29,
+    "highestPointM": 23.23
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179228"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-84-amsterdam-1-1000.stl"
+  ]
+}

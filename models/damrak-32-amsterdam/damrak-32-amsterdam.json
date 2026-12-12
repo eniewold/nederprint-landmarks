@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 32",
+  "file": "damrak-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121591.439,
+    487687.13
+  ],
+  "xAxis": [
+    0.648597324,
+    0.761131731
+  ],
+  "groundHeight": 44.259,
+  "groundSamplePoints": [
+    [
+      0.97,
+      -1.35
+    ],
+    [
+      2.71,
+      -1.35
+    ],
+    [
+      4.44,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178311"
+  ],
+  "description": "Drie traveeën met getoogde vensters, een balkon op de middenas en een opstaande borstwering tussen twee kleine topstukken. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.25,
+    "highestPointM": 15.84
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178311",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02511/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "damrak-32-amsterdam-1-1000.stl"
+  ]
+}

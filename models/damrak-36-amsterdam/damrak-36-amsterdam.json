@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 36",
+  "file": "damrak-36-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121576.6,
+    487670.769
+  ],
+  "xAxis": [
+    0.676967037,
+    0.736013336
+  ],
+  "groundHeight": 44.318,
+  "groundSamplePoints": [
+    [
+      0.74,
+      -1.35
+    ],
+    [
+      2.06,
+      -1.35
+    ],
+    [
+      3.37,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178318"
+  ],
+  "description": "Smalle, hoge drieassige gevel met een middenbalkon, doorlopende schouders en een afgeronde top boven de hals. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.41,
+    "highestPointM": 17.13
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178318",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://mforamsterdam.com/nl/damrak/"
+  ],
+  "printFiles": [
+    "damrak-36-amsterdam-1-1000.stl"
+  ]
+}

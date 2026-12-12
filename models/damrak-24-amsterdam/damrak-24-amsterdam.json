@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 24",
+  "file": "damrak-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121621.974,
+    487721.664
+  ],
+  "xAxis": [
+    0.646303653,
+    0.763080329
+  ],
+  "groundHeight": 44.217,
+  "groundSamplePoints": [
+    [
+      1.328,
+      -1.32
+    ],
+    [
+      3.42,
+      -1.332
+    ],
+    [
+      5.512,
+      -1.343
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178242"
+  ],
+  "description": "Diep winkelpand tot aan Nieuwendijk 101 met vier vensterlagen, een brede witte kroonlijst en lage zolderopening. De achtergevel en de eigen kap aan de Nieuwendijk volgen de gemeten dakvlakken. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.227,
+    "facadeWidthM": 6.6965,
+    "highestPointM": 18.37
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178242",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-24-amsterdam-1-1000.stl"
+  ]
+}

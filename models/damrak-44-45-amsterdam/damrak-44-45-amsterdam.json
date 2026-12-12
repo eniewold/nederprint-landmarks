@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 44–45",
+  "file": "damrak-44-45-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121546.981,
+    487634.288
+  ],
+  "xAxis": [
+    0.598015403,
+    0.801484609
+  ],
+  "groundHeight": 44.284,
+  "groundSamplePoints": [
+    [
+      0.9,
+      -4.27
+    ],
+    [
+      4.14,
+      -4.27
+    ],
+    [
+      6.41,
+      -0.53
+    ],
+    [
+      9.83,
+      -1.36
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171954"
+  ],
+  "description": "Twee verschillende voorhuizen, links de hoek met een erker en gebogen bekroning, rechts een lijstgevel met brede middenas. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.35,
+    "highestPointM": 16.7
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171954",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02525/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "damrak-44-45-amsterdam-1-1000.stl"
+  ]
+}

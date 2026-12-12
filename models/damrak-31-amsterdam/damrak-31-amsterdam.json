@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 31",
+  "file": "damrak-31-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121594.949,
+    487691.249
+  ],
+  "xAxis": [
+    0.684231345,
+    0.729265018
+  ],
+  "groundHeight": 44.26,
+  "groundSamplePoints": [
+    [
+      1.16,
+      -1.35
+    ],
+    [
+      3.21,
+      -1.35
+    ],
+    [
+      5.26,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178319"
+  ],
+  "description": "Na de winkelpui volgen vier vensterlagen met afwisselend brede en smalle vensters en een strakke rechte dakrand. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.26,
+    "highestPointM": 20.74
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178319",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02511/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "damrak-31-amsterdam-1-1000.stl"
+  ]
+}

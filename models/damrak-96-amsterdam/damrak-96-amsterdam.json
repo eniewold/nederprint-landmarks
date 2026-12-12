@@ -1,0 +1,64 @@
+{
+  "name": "Damrak 96 · Swissôtel",
+  "file": "damrak-96-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121348.45,
+    487425.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.48,
+  "groundSamplePoints": [
+    [
+      25.75,
+      -10.23
+    ],
+    [
+      24.22,
+      -11.8
+    ],
+    [
+      22.69,
+      -13.36
+    ],
+    [
+      20.86,
+      -15.23
+    ],
+    [
+      19.33,
+      -16.79
+    ],
+    [
+      17.81,
+      -18.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168113"
+  ],
+  "description": "Twee ritmisch gelede hotelgevels, een terugliggende bovenverdieping, een hoge middenas en een brede achtervleugel langs de Nieuwendijk.",
+  "realWorld": {
+    "groundNapM": 1.49,
+    "highestPointM": 25.29
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168113"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-96-amsterdam-1-1000.stl"
+  ]
+}

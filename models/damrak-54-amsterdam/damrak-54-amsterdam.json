@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 54",
+  "file": "damrak-54-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121494.135,
+    487597.289
+  ],
+  "xAxis": [
+    0.346702832,
+    0.937975024
+  ],
+  "groundHeight": 44.465,
+  "groundSamplePoints": [
+    [
+      0.75,
+      -1.35
+    ],
+    [
+      2.08,
+      -1.35
+    ],
+    [
+      5.18,
+      -1.35
+    ],
+    [
+      8.79,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179710"
+  ],
+  "description": "L-vormig achterhuis met een hoger middendak en lagere bouwdelen aan het binnenhof. De X-as ligt langs de oostgevel van het achterhuis. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.21,
+    "highestPointM": 14.03
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179710",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://www.pdok.nl/introductie/-/article/luchtfotografie"
+  ],
+  "printFiles": [
+    "damrak-54-amsterdam-1-1000.stl"
+  ]
+}

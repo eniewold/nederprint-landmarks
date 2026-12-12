@@ -1,0 +1,53 @@
+{
+  "name": "Hotel Neutraal – Damrak 8",
+  "file": "damrak-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121665.926,
+    487776.223
+  ],
+  "xAxis": [
+    0.635039344,
+    0.772479793
+  ],
+  "groundHeight": 44.415,
+  "groundSamplePoints": [
+    [
+      1.228,
+      -1.35
+    ],
+    [
+      3.412,
+      -1.35
+    ],
+    [
+      5.596,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170966"
+  ],
+  "description": "Hotel Neutraal met drie vensterassen, een halsgevel met gebogen bekroning, twee schouders en afzonderlijke hotel- en winkelentrees. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.425,
+    "facadeWidthM": 6.8248,
+    "highestPointM": 21.78
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170966",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-8-amsterdam-1-1000.stl"
+  ]
+}

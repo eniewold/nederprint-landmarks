@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 55",
+  "file": "damrak-55-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121515.549,
+    487593.444
+  ],
+  "xAxis": [
+    0.619285666,
+    0.785165755
+  ],
+  "groundHeight": 44.264,
+  "groundSamplePoints": [
+    [
+      1.15,
+      -1.43
+    ],
+    [
+      3,
+      -1.4
+    ],
+    [
+      4.86,
+      -1.37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179702"
+  ],
+  "description": "Drie vensterassen met een lijst boven de winkelpui, schouders met voluten en een gebogen bekroning. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.17,
+    "highestPointM": 15.78
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179702",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://bookmaster.humanities.uva.nl/cloppenburgh/huizenonderzoek.htm"
+  ],
+  "printFiles": [
+    "damrak-55-amsterdam-1-1000.stl"
+  ]
+}

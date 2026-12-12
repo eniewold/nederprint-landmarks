@@ -1,0 +1,53 @@
+{
+  "name": "Warmoesstraat 36",
+  "file": "warmoesstraat-36-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121706.489,
+    487669.529
+  ],
+  "xAxis": [
+    -0.57999103,
+    -0.81462286
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171339"
+  ],
+  "groundSamplePoints": [
+    [
+      4.17,
+      -1.35
+    ],
+    [
+      2.54,
+      -1.35
+    ],
+    [
+      0.92,
+      -1.35
+    ]
+  ],
+  "groundHeight": 42.938,
+  "description": "De uitzonderlijk lage achterbouw aan het Damrak heeft een gesloten sokkel met twee grote ramen erboven. De brede terraslijst en de lage borstwering laten het hogere voorhuis aan de Warmoesstraat zichtbaar.",
+  "realWorld": {
+    "groundNapM": -0.037,
+    "highestPointM": 16.21
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171339",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=51",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=384",
+    "https://nomadsfix.com/5-days-in-amsterdam-for-the-first-timers/"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0. Bewerkt met aangepaste gevels en dakdetails.",
+  "printFiles": [
+    "warmoesstraat-36-amsterdam-1-1000.stl"
+  ]
+}

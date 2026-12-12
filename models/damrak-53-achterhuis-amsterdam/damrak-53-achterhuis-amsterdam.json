@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 53 achterhuis",
+  "file": "damrak-53-achterhuis-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121500.098,
+    487606.703
+  ],
+  "xAxis": [
+    0.36472503,
+    0.931115274
+  ],
+  "groundHeight": 44.615,
+  "groundSamplePoints": [
+    [
+      0.81,
+      -1.35
+    ],
+    [
+      3.68,
+      -1.33
+    ],
+    [
+      5.93,
+      -1.32
+    ],
+    [
+      8.8,
+      -1.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179637"
+  ],
+  "description": "Ingesloten bouwdeel achter het voorhuis, met een geknikte plattegrond, schuin dak en een hoger volume aan het binnenhof. De X-as ligt langs de oostgevel van het achterhuis. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.34,
+    "highestPointM": 13.88
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179637",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://www.pdok.nl/introductie/-/article/luchtfotografie"
+  ],
+  "printFiles": [
+    "damrak-53-achterhuis-amsterdam-1-1000.stl"
+  ]
+}

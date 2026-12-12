@@ -1,0 +1,63 @@
+{
+  "name": "Damrak · Steiger bij de Beurs",
+  "file": "damrak-steiger-beurs-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121631.26,
+    487657.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.94,
+  "groundSamplePoints": [
+    [
+      5.41,
+      -3.16
+    ],
+    [
+      4.8,
+      -3.9
+    ],
+    [
+      4.19,
+      -4.65
+    ],
+    [
+      4.21,
+      0.26
+    ],
+    [
+      3.33,
+      -1.45
+    ],
+    [
+      2.72,
+      -2.19
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252174"
+  ],
+  "description": "Laag langwerpig steigergebouw bij de zuidelijke aanlegplaats met een gesloten plint en doorlopende vensterstroken.",
+  "realWorld": {
+    "groundNapM": -0.05,
+    "highestPointM": 3.88
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252174"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-steiger-beurs-amsterdam-1-100.stl"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Damrak 201 · Kadepaviljoen",
+  "file": "damrak-201-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121611.78,
+    487658.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.08,
+  "groundSamplePoints": [
+    [
+      -1.97,
+      -2.35
+    ],
+    [
+      -2.47,
+      -1.93
+    ],
+    [
+      -2.97,
+      -1.51
+    ],
+    [
+      -1.57,
+      2.79
+    ],
+    [
+      -2.28,
+      1.95
+    ],
+    [
+      -3,
+      1.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252170"
+  ],
+  "description": "Kleine vierkante kiosk naast nummer 199 met een geprofileerde dakrand, terugliggende toegang en gekoppelde vensters.",
+  "realWorld": {
+    "groundNapM": 1.09,
+    "highestPointM": 3.2
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252170"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-201-amsterdam-1-100.stl"
+  ]
+}

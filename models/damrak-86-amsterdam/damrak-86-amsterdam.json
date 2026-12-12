@@ -1,0 +1,52 @@
+{
+  "name": "Damrak 86",
+  "file": "damrak-86-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121414.59,
+    487467.84
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.24,
+  "groundSamplePoints": [
+    [
+      5.43,
+      -1.78
+    ],
+    [
+      4.59,
+      -2.9
+    ],
+    [
+      3.75,
+      -4.02
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179225"
+  ],
+  "description": "Donkere lijstgevel met hoge winkelpui, drie smalle assen en een kleine bekroning boven de lijst.",
+  "realWorld": {
+    "groundNapM": 1.25,
+    "highestPointM": 17.42
+  },
+  "sources": [
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179225"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damrak-86-amsterdam-1-1000.stl"
+  ]
+}

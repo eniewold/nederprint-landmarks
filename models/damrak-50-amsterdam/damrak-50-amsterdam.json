@@ -1,0 +1,48 @@
+{
+  "name": "Damrak 50",
+  "file": "damrak-50-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121528.371,
+    487610.12
+  ],
+  "xAxis": [
+    0.601675579,
+    0.798740569
+  ],
+  "groundHeight": 44.252,
+  "groundSamplePoints": [
+    [
+      1.21,
+      -4.39
+    ],
+    [
+      3.38,
+      -4.42
+    ],
+    [
+      5.55,
+      -4.44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179892"
+  ],
+  "description": "Drie hoge vensterlagen en een smalle hals met een rond bekroond topvenster boven de pui. De X-as volgt het Damrak richting het Centraal Station. De oorsprong ligt bij de zuidhoek op straatpeil.",
+  "realWorld": {
+    "groundNapM": 1.39,
+    "highestPointM": 17.56
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179892",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02532/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "damrak-50-amsterdam-1-1000.stl"
+  ]
+}

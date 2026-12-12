@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 20–21",
+  "file": "damrak-20-21-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121629.424,
+    487730.476
+  ],
+  "xAxis": [
+    0.636758022,
+    0.771063695
+  ],
+  "groundHeight": 44.214,
+  "groundSamplePoints": [
+    [
+      1.758,
+      -1.35
+    ],
+    [
+      4.884,
+      -1.35
+    ],
+    [
+      9.957,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170948"
+  ],
+  "description": "Brede winkelgevel met drie traveeën, zes boogvensters en een terugliggende bovenlaag tussen twee achtkantige torentjes. De torenkappen zijn afgeleid uit de gevelbeelden en de AHN-pieken. De oorsprong ligt links aan de voorgevel van het pand, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.224,
+    "facadeWidthM": 11.9355,
+    "highestPointM": 22.55
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170948",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-20-21-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Damrak 17",
+  "file": "damrak-17-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121642.877,
+    487748.802
+  ],
+  "xAxis": [
+    0.606812108,
+    0.794845309
+  ],
+  "groundHeight": 44.2,
+  "groundSamplePoints": [
+    [
+      0.733,
+      -1.35
+    ],
+    [
+      2.037,
+      -1.35
+    ],
+    [
+      3.34,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170954"
+  ],
+  "description": "Smalle winkelgevel met drie verdiepingen dubbele vensters, twee Franse balkons en een brede kroonlijst met een licht oplopend voorstuk. De oorsprong ligt links aan de voorgevel aan Damrak, de lokale X-as wijst naar het noordoosten. Fijne ornamenten zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 1.21,
+    "facadeWidthM": 4.0737,
+    "highestPointM": 14.04
+  },
+  "sources": [
+    "https://www.straatfoto-amsterdam.nl/d/damrak.htm",
+    "https://mforamsterdam.com/nl/damrak/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170954",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "damrak-17-amsterdam-1-1000.stl"
+  ]
+}
