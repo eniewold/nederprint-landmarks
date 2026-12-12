@@ -1,0 +1,41 @@
+{
+  "name": "Gereformeerde Kerk Werkendam (1913-1945)",
+  "file": "gereformeerde-kerk-werkendam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121021.6,
+    425221.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundOffsetMetres": -0.3,
+  "description": "Verdwenen gebouw: in april 1945 opgeblazen, op dezelfde plek staat sinds 1956 de Maranathakerk (BAG-pand 0870100000023348), die dit model niet vervangt. GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt het hart van de kerkzaal op maaiveld in de oorsprong, X naar het oosten, Y naar het noorden (Sasdijk), toren en ingang op de zuidwesthoek richting -Y. RD = origin + x*xAxis + y*yAxis met yAxis = xAxis 90 graden linksom.",
+  "printFiles": [
+    "gereformeerde-kerk-werkendam-1-1000.stl"
+  ],
+  "buildYear": 1913,
+  "demolishedYear": 1945,
+  "realWorld": {
+    "hallWidthM": 20,
+    "hallDepthM": 15,
+    "eaveHeightM": 9.3,
+    "ridgeHeightM": 16.1,
+    "gableApexM": 11.31,
+    "towerWidthM": 5,
+    "towerShaftM": 19.5,
+    "spireTipM": 37.5,
+    "architect": "H.J. Tiemens Jr., Arnhem"
+  },
+  "sources": [
+    "https://www.reliwiki.nl/index.php/Werkendam,_Hoogstraat_-_Gereformeerde_Kerk_(1912_-_1945)",
+    "https://gereformeerdekerken.info/2020/11/12/de-gereformeerde-kerk-te-werkendam-2/",
+    "Kadastraal minuutplan Werkendam sectie O blad 1, dienstjaar 1949 (omtrek van de verwoeste kerk op perceel 2111)",
+    "RAF-luchtfoto 4/1698 nr. 3080, 3 februari 1945, schaal 1:7600",
+    "Ansichtkaarten 'Sasdijk, Werkendam' en 'Werkendam, Geref. Kerk' (voor 1945)",
+    "PDOK BAG en Kadastrale Kaart voor het inpassen van het minuutplan, EPSG:28992"
+  ]
+}

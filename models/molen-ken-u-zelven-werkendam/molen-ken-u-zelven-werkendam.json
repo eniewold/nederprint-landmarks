@@ -1,0 +1,38 @@
+{
+  "name": "Korenmolen Ken U Zelven Werkendam (1865-1945)",
+  "file": "molen-ken-u-zelven-werkendam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120855.7,
+    425040.4
+  ],
+  "xAxis": [
+    0.99305,
+    -0.11771
+  ],
+  "groundOffsetMetres": -0.3,
+  "description": "Verdwenen gebouw: stellingmolen, op 18 april 1945 opgeblazen; nu het Molenplein. GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt het hart van de vierkante onderbouw in de oorsprong, X en Y langs de zijden van de onderbouw, de inrijdeur in de zijde richting -Y (zuidzuidwest). Vierkante taps gemetselde onderbouw, stelling met dichte kraag op 11,2 m, ronde bovenromp, kap, staart en verdikte wieken in X-stand; asrichting zoals op de luchtfoto van 3 februari 1945 (westnoordwest). RD = origin + x*xAxis + y*yAxis met yAxis = xAxis 90 graden linksom.",
+  "printFiles": [
+    "molen-ken-u-zelven-werkendam-1-1000.stl"
+  ],
+  "buildYear": 1865,
+  "demolishedYear": 1945,
+  "realWorld": {
+    "baseSideM": 8.2,
+    "stageM": 11.2,
+    "stageDiameterM": 13.7,
+    "rompTopM": 22.6,
+    "capM": 26,
+    "axleM": 24.3,
+    "flightM": 24.8
+  },
+  "sources": [
+    "https://www.molendatabase.nl/molens/ten-bruggencate-nr-01201",
+    "Kadastraal minuutplan Werkendam, dienstjaar 1949 (dunne vierkante omtrek op perceel 267)",
+    "RAF-luchtfoto 4/1698 nr. 3080, 3 februari 1945 (stellingring en wiekenkruis in bovenaanzicht)",
+    "Ansichtkaarten 'Werkendam Panorama', 'Werkendam, Koren Molen' en een foto vanuit het zuidwesten (voor 1945)",
+    "PDOK BAG voor het inpassen van minuutplan en luchtfoto, EPSG:28992"
+  ]
+}

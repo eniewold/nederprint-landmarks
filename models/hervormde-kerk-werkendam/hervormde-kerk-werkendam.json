@@ -1,0 +1,40 @@
+{
+  "name": "Hervormde Kerk Werkendam (15e eeuw-1945)",
+  "file": "hervormde-kerk-werkendam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121166.5,
+    425075.5
+  ],
+  "xAxis": [
+    0.98325,
+    0.18224
+  ],
+  "groundOffsetMetres": -0.3,
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0870100000112796"
+  ],
+  "demolishedYear": 1945,
+  "description": "Verdwenen gebouw: in april 1945 opgeblazen, op dezelfde plek staat sinds 1952 de Dorpskerk. Het model staat alleen op de kaart bij een peiljaar tot en met 1944. GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt het hart van de kruising op maaiveld in de oorsprong, X langs de nok van het schip naar het oosten (10,5 graden linksom in RD), toren aan -X, transept aan -Y. RD = origin + x*xAxis + y*yAxis met yAxis = xAxis 90 graden linksom.",
+  "printFiles": [
+    "hervormde-kerk-werkendam-1-1000.stl"
+  ],
+  "realWorld": {
+    "naveLengthM": 21.9,
+    "naveWidthM": 16,
+    "transeptWidthM": 11.1,
+    "eaveHeightM": 6.6,
+    "ridgeHeightM": 14.6,
+    "towerWidthM": 7.6,
+    "towerGalleryM": 20.5,
+    "spireTipM": 34.8
+  },
+  "sources": [
+    "https://reliwiki.nl/index.php/Werkendam,_Kerkstraat_5_-_Hervormde_Kerk_(15e_-_1945)",
+    "Kadastraal minuutplan Werkendam sectie O blad 1, dienstjaar 1949 (omtrek van de verwoeste kerk op perceel 1344)",
+    "Ansichtkaarten 'Ned. Herv. Kerk', 'Laantje met Ned. Herv. Kerk', 'Herv. Kerk met Herv. Christ. School' en 'Hervormde Kerk en School' (voor 1945)",
+    "PDOK BAG voor het inpassen van het minuutplan, EPSG:28992"
+  ]
+}
