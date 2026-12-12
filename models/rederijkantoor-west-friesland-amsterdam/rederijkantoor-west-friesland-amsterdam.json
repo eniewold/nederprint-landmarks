@@ -1,0 +1,61 @@
+{
+  "name": "Rederijkantoor West-Friesland · De Ruijterkade 35",
+  "file": "rederijkantoor-west-friesland-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121829.33,
+    488187.65
+  ],
+  "xAxis": [
+    0.51508397,
+    0.85713973
+  ],
+  "groundHeight": 43.81,
+  "groundSamplePoints": [
+    [
+      -9.23,
+      2.4
+    ],
+    [
+      3.39,
+      -4.88
+    ],
+    [
+      -3.25,
+      -4.87
+    ],
+    [
+      -6.03,
+      4.56
+    ],
+    [
+      -9.22,
+      0.95
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177894"
+  ],
+  "description": "Het kleine rederijkantoor aan de IJboulevard heeft een lage rechthoekige vleugel en een hogere, halfronde glazen kop. De oorsprong ligt bij het zwaartepunt van de BAG-contour. De lokale X-as wijst langs de kade-uitbouw naar de ronde kop aan het IJ.",
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_09-10-34_02680/equirectangular/panorama_2000.jpg",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518410",
+    "https://amsterdamopdekaart.nl/1850-1940/De_Ruijterkade/35",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177894",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, CC BY 4.0.",
+  "realWorld": {
+    "groundNapM": 0.81,
+    "highestPointNapM": 4.81
+  },
+  "printFiles": [
+    "rederijkantoor-west-friesland-amsterdam-1-100.stl"
+  ]
+}

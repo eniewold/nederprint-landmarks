@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 22",
+  "file": "prins-hendrikkade-22-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121580.719,
+    487957.249
+  ],
+  "xAxis": [
+    -0.71216439,
+    0.702012736
+  ],
+  "groundHeight": 44.944,
+  "groundSamplePoints": [
+    [
+      1.046,
+      -1.35
+    ],
+    [
+      2.906,
+      -1.35
+    ],
+    [
+      4.766,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170975"
+  ],
+  "description": "Terugliggende pui met drie hoge openingen, bakstenen gevel met twee zware speklagen en een gebogen middenstuk op de daklijst.",
+  "realWorld": {
+    "groundNapM": 1.954,
+    "facadeWidthM": 5.8119,
+    "highestPointM": 18.24
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_00534/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170975",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-22-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 87",
+  "file": "prins-hendrikkade-87-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121949.11,
+    487766.239
+  ],
+  "xAxis": [
+    -0.967872138,
+    -0.251442883
+  ],
+  "groundHeight": 45.559,
+  "groundSamplePoints": [
+    [
+      0.41,
+      -1.35
+    ],
+    [
+      1.15,
+      -1.36
+    ],
+    [
+      1.9,
+      -1.37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170903"
+  ],
+  "description": "Twee smalle vensterassen boven een hoge winkelpui. De korte ingezwenkte hals heeft een centraal zoldervenster.",
+  "realWorld": {
+    "groundNapM": 2.5,
+    "highestPointM": 13.05
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170903",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03753/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-87-amsterdam-1-1000.stl"
+  ]
+}

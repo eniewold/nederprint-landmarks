@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 69",
+  "file": "prins-hendrikkade-69-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121867.319,
+    487743.964
+  ],
+  "xAxis": [
+    -0.915724531,
+    -0.40180665
+  ],
+  "groundHeight": 45.21,
+  "groundSamplePoints": [
+    [
+      1.1,
+      -1.3
+    ],
+    [
+      2.84,
+      -1.32
+    ],
+    [
+      4.58,
+      -1.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182719"
+  ],
+  "description": "Historisch huisnummer 69 bij het Barbizon Palace. Verdiepte dubbele onderpui, drie smalle assen en zadeldak met dakkapel.",
+  "realWorld": {
+    "groundNapM": 2.3,
+    "highestPointM": 16.18
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182719",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03799/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-69-amsterdam-1-1000.stl"
+  ]
+}

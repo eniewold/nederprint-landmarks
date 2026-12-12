@@ -1,0 +1,63 @@
+{
+  "name": "De Ruijterkade · Diensthuis bij het Havengebouw",
+  "file": "de-ruijterkade-diensthuis-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121475.36,
+    488313.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.75,
+  "groundSamplePoints": [
+    [
+      4.83,
+      -4.11
+    ],
+    [
+      3.72,
+      -4.94
+    ],
+    [
+      2.6,
+      -5.78
+    ],
+    [
+      5.22,
+      0.05
+    ],
+    [
+      3.35,
+      2.52
+    ],
+    [
+      -1.49,
+      -5
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179690"
+  ],
+  "description": "Laag rechthoekig bijgebouw aan de westzijde van het station, met een vlakke dakrand en verdiept aangebrachte toegang.",
+  "realWorld": {
+    "groundNapM": 0.76,
+    "highestPointM": 3.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_09-10-34_01731/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179690"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-diensthuis-amsterdam-1-100.stl"
+  ]
+}

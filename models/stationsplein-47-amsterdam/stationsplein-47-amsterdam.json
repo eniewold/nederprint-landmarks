@@ -1,0 +1,55 @@
+{
+  "name": "Stationsplein 47 · Westvleugel",
+  "file": "stationsplein-47-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121670.99,
+    488051.37
+  ],
+  "xAxis": [
+    0.8559893,
+    -0.51699354
+  ],
+  "groundHeight": 44.9,
+  "groundSamplePoints": [
+    [
+      -17.18,
+      -5.56
+    ],
+    [
+      -27.98,
+      -4.03
+    ],
+    [
+      -27.98,
+      -3.72
+    ],
+    [
+      26.2,
+      5.03
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170977"
+  ],
+  "description": "De lage, langgerekte stationsvleugel tussen het hotel en het hoofdgebouw. De vensterband boven de plint loopt in treden af naar het oosten. De oorsprong ligt bij het zwaartepunt van de BAG-contour. De lokale X-as wijst langs het Stationsplein naar de stationsentree.",
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02305/equirectangular/panorama_2000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170977",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, CC BY 4.0.",
+  "realWorld": {
+    "groundNapM": 1.9,
+    "highestPointNapM": 9.25
+  },
+  "printFiles": [
+    "stationsplein-47-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 93",
+  "file": "prins-hendrikkade-93-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121968.489,
+    487747.15
+  ],
+  "xAxis": [
+    -0.533450438,
+    0.845831325
+  ],
+  "groundHeight": 45.756,
+  "groundSamplePoints": [
+    [
+      0.61,
+      -1.35
+    ],
+    [
+      1.69,
+      -1.34
+    ],
+    [
+      3.5,
+      -1.34
+    ],
+    [
+      4,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170905"
+  ],
+  "description": "Hoekgevel met brede glaspui, twee gepaarde vensterlagen en twee centrale ramen onder de sterk uitstekende daklijst. Aan de waterzijde is de ondiepe uitbouw in het perceel gevolgd.",
+  "realWorld": {
+    "groundNapM": 2.77,
+    "highestPointM": 14.62
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170905",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03745/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-93-amsterdam-1-1000.stl"
+  ]
+}

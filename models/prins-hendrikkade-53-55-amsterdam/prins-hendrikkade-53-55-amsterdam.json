@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 53–55",
+  "file": "prins-hendrikkade-53-55-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121807.293,
+    487733.351
+  ],
+  "xAxis": [
+    -0.66812049,
+    0.744053097
+  ],
+  "groundHeight": 45.241,
+  "groundSamplePoints": [
+    [
+      1.58,
+      -1.43
+    ],
+    [
+      4.16,
+      -1.43
+    ],
+    [
+      9.34,
+      -1.36
+    ],
+    [
+      12.89,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177890"
+  ],
+  "description": "Drie verschillende hotelgevels binnen één BAG-pand met twee rechte kroonlijsten, een hoge glazen middenpui en een trapgevel boven de entree met luifel.",
+  "realWorld": {
+    "groundNapM": 2.23,
+    "highestPointM": 17.08
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177890",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03786/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-53-55-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 49–51",
+  "file": "prins-hendrikkade-49-51-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121794.444,
+    487747.809
+  ],
+  "xAxis": [
+    -0.704881092,
+    0.709325487
+  ],
+  "groundHeight": 45.393,
+  "groundSamplePoints": [
+    [
+      1.06,
+      -1.33
+    ],
+    [
+      2.84,
+      -1.34
+    ],
+    [
+      4.62,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171653"
+  ],
+  "description": "Afgeschuinde hoek met een hoge doorgang, drie vensterassen aan de kade, horizontale speklagen en een lange zijgevel aan de Nieuwebrugsteeg. De doorgang is als diepe boognis weergegeven.",
+  "realWorld": {
+    "groundNapM": 2.46,
+    "highestPointM": 19.49
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171653",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03783/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-49-51-amsterdam-1-1000.stl"
+  ]
+}

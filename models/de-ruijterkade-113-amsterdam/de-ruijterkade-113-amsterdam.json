@@ -1,0 +1,63 @@
+{
+  "name": "De Ruijterkade 113",
+  "file": "de-ruijterkade-113-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122235.22,
+    487863.09
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.31,
+  "groundSamplePoints": [
+    [
+      11.92,
+      11.12
+    ],
+    [
+      10.98,
+      11.33
+    ],
+    [
+      10.03,
+      11.54
+    ],
+    [
+      8.31,
+      11.79
+    ],
+    [
+      6.23,
+      12.26
+    ],
+    [
+      4.15,
+      12.73
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170251"
+  ],
+  "description": "Symmetrisch kantoorpand met vijf grote vensterassen, een brede inrit, een zijdeur en geprofileerde lijsten tussen de verdiepingen.",
+  "realWorld": {
+    "groundNapM": 1.32,
+    "highestPointM": 20.83
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track05_Sphere_00166/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170251"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-113-amsterdam-1-1000.stl"
+  ]
+}

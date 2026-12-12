@@ -1,0 +1,52 @@
+{
+  "name": "De Ruijterkade 107",
+  "file": "de-ruijterkade-107-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122193.6,
+    487871.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.43,
+  "groundSamplePoints": [
+    [
+      7.65,
+      12.59
+    ],
+    [
+      3,
+      13.62
+    ],
+    [
+      -1.65,
+      14.66
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181958"
+  ],
+  "description": "Kantoorgebouw met een hoge, regelmatig ingedeelde kadegevel, gekoppelde vensters tussen brede stijlen en een terugliggende bovenbouw.",
+  "realWorld": {
+    "groundNapM": 1.44,
+    "highestPointM": 28.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-12-23_09-14-39_16149/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track05_Sphere_00174/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181958"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-107-amsterdam-1-1000.stl"
+  ]
+}

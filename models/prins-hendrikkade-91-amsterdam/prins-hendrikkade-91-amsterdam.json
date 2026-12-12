@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 91",
+  "file": "prins-hendrikkade-91-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121964.133,
+    487754.042
+  ],
+  "xAxis": [
+    -0.571674882,
+    0.820480243
+  ],
+  "groundHeight": 45.689,
+  "groundSamplePoints": [
+    [
+      0.72,
+      -1.35
+    ],
+    [
+      1.99,
+      -1.35
+    ],
+    [
+      3.27,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170908"
+  ],
+  "description": "Twee brede raampartijen per bouwlaag onder een rechte lijst met een klein centraal zolderlicht. De pui heeft een brede deur en een smaller zijvak.",
+  "realWorld": {
+    "groundNapM": 2.66,
+    "highestPointM": 13.93
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170908",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03747/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-91-amsterdam-1-1000.stl"
+  ]
+}

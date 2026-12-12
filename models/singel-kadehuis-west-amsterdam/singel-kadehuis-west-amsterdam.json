@@ -1,0 +1,63 @@
+{
+  "name": "Singel · Westelijk kadehuis",
+  "file": "singel-kadehuis-west-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121425.86,
+    488024.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.47,
+  "groundSamplePoints": [
+    [
+      2.9,
+      2
+    ],
+    [
+      2.05,
+      2.66
+    ],
+    [
+      -1.19,
+      -3.32
+    ],
+    [
+      1.2,
+      3.31
+    ],
+    [
+      -2.04,
+      -2.67
+    ],
+    [
+      -2.89,
+      -2.01
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179483"
+  ],
+  "description": "Klein huisje naast de brug met licht hellend dak en een terugliggende deur en luik aan de kade.",
+  "realWorld": {
+    "groundNapM": 2.48,
+    "highestPointM": 2.62
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_001513/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179483"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "singel-kadehuis-west-amsterdam-1-100.stl"
+  ]
+}

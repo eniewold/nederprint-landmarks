@@ -1,0 +1,46 @@
+{
+  "name": "Prins Hendrikkade 38 · Steigerhuisje",
+  "file": "prins-hendrikkade-38-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121701.51,
+    487859.78
+  ],
+  "xAxis": [
+    0.58826,
+    0.80867
+  ],
+  "groundHeight": 42.86,
+  "groundSamplePoints": [
+    [
+      -1.6,
+      0
+    ],
+    [
+      1.6,
+      0
+    ],
+    [
+      0,
+      -1.45
+    ],
+    [
+      0,
+      1.45
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571271"
+  ],
+  "description": "Klein loket bij de opstapplaats aan de Prins Hendrikkade. De hoogte van circa drie meter boven de steiger en de gevelindeling zijn geschat.",
+  "sources": [
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track28_Sphere_00198/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-38-amsterdam-1-100.stl"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Zeedijk 7",
+  "file": "zeedijk-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121841.144,
+    487700.049
+  ],
+  "xAxis": [
+    0.566148045,
+    -0.82430358
+  ],
+  "groundHeight": 45.475,
+  "groundSamplePoints": [
+    [
+      0.97,
+      -1.36
+    ],
+    [
+      2.5,
+      -1.37
+    ],
+    [
+      4.03,
+      -1.37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165688"
+  ],
+  "description": "De ingang aan de Zeedijk draagt nummer 7. De BAG koppelt dit pand aan Prins Hendrikkade 59. Drie traveeën boven een winkelpui met zijdeur en een hoog opgaande topgevel.",
+  "realWorld": {
+    "groundNapM": 2.57,
+    "highestPointM": 16.41
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165688",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track08_Sphere_00122/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "zeedijk-7-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 68",
+  "file": "prins-hendrikkade-68-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121862.214,
+    487741.724
+  ],
+  "xAxis": [
+    -0.918277218,
+    -0.395938064
+  ],
+  "groundHeight": 45.213,
+  "groundSamplePoints": [
+    [
+      1.18,
+      -1.35
+    ],
+    [
+      2.91,
+      -1.35
+    ],
+    [
+      4.64,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182720"
+  ],
+  "description": "Historisch huisnummer 68 bij het Barbizon Palace. Smalle geprofileerde toegang links naast twee winkelvensters en een vooruitspringende rechte kroonlijst.",
+  "realWorld": {
+    "groundNapM": 2.31,
+    "highestPointM": 15.7
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182720",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03798/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-68-amsterdam-1-1000.stl"
+  ]
+}

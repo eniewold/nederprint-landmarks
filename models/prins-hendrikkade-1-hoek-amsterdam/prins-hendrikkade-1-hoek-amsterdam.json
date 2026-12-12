@@ -1,0 +1,53 @@
+{
+  "name": "Prins Hendrikkade 1 / Nieuwendijk 1",
+  "file": "prins-hendrikkade-1-hoek-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121475.863,
+    488010.646
+  ],
+  "xAxis": [
+    -0.898119998,
+    -0.439750463
+  ],
+  "groundHeight": 45.354,
+  "groundSamplePoints": [
+    [
+      2.845,
+      -1.395
+    ],
+    [
+      4.815,
+      -1.392
+    ],
+    [
+      7.159,
+      -1.388
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179080"
+  ],
+  "description": "Hoekhuis met dwarskap, asymmetrische kadegevel, ronde lichtopeningen, hoge winkelpui op de hoek en een dakkapel.",
+  "realWorld": {
+    "groundNapM": 2.364,
+    "facadeWidthM": 9.9898,
+    "highestPointM": 15.64
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_01197/?format=json",
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_06-42-40_02586/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179080",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-1-hoek-amsterdam-1-1000.stl"
+  ]
+}

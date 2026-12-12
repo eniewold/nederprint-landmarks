@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 89",
+  "file": "prins-hendrikkade-89-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121959.699,
+    487760.759
+  ],
+  "xAxis": [
+    -0.534683143,
+    0.845052623
+  ],
+  "groundHeight": 45.644,
+  "groundSamplePoints": [
+    [
+      0.7,
+      -1.35
+    ],
+    [
+      1.93,
+      -1.35
+    ],
+    [
+      3.17,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170909"
+  ],
+  "description": "Smalle gevel met twee assen, drie verdiepingen en een lage zolderverdieping. De uitstekende kap van de winkelpui loopt bijna over de gehele breedte.",
+  "realWorld": {
+    "groundNapM": 2.72,
+    "highestPointM": 14.63
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170909",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03748/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-89-amsterdam-1-1000.stl"
+  ]
+}

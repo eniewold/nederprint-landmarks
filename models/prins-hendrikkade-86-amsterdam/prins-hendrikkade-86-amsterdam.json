@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 86",
+  "file": "prins-hendrikkade-86-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121945.407,
+    487765.277
+  ],
+  "xAxis": [
+    -0.976687349,
+    -0.214666772
+  ],
+  "groundHeight": 45.472,
+  "groundSamplePoints": [
+    [
+      1.15,
+      -1.32
+    ],
+    [
+      3.09,
+      -1.33
+    ],
+    [
+      6.41,
+      -1.34
+    ],
+    [
+      7.5,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170902"
+  ],
+  "description": "Geprofileerde lateien en een hoge begane grond met vier glasvakken. De klassieke kaplijst ligt voor een schilddak met langgerekte nok.",
+  "realWorld": {
+    "groundNapM": 2.43,
+    "highestPointM": 17.43
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170902",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03754/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-86-amsterdam-1-1000.stl"
+  ]
+}

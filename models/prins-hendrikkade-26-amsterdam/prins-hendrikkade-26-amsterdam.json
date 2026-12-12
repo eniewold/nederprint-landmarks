@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 26",
+  "file": "prins-hendrikkade-26-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121597.805,
+    487936.48
+  ],
+  "xAxis": [
+    -0.559151633,
+    0.829065409
+  ],
+  "groundHeight": 44.906,
+  "groundSamplePoints": [
+    [
+      1.513,
+      -1.369
+    ],
+    [
+      4.054,
+      -1.361
+    ],
+    [
+      6.596,
+      -1.354
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170972"
+  ],
+  "description": "Breed huis met drie rijen hoge vensters, winkelpui met middeningang, afgedekte dakrand en een rond middenmotief.",
+  "realWorld": {
+    "groundNapM": 1.916,
+    "facadeWidthM": 8.0211,
+    "highestPointM": 15.91
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_00540/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170972",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-26-amsterdam-1-1000.stl"
+  ]
+}

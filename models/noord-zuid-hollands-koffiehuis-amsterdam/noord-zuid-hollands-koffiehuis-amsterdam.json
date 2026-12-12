@@ -1,0 +1,64 @@
+{
+  "name": "Noord-Zuid Hollands Koffiehuis · Stationsplein",
+  "file": "noord-zuid-hollands-koffiehuis-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121856.16,
+    487856.6
+  ],
+  "xAxis": [
+    0.97573805,
+    -0.21894122
+  ],
+  "groundHeight": 43.03,
+  "groundSamplePoints": [
+    [
+      -16.36,
+      -12.91
+    ],
+    [
+      -14.67,
+      -12.89
+    ],
+    [
+      -33.71,
+      -8.08
+    ],
+    [
+      -36.84,
+      -0.98
+    ],
+    [
+      -29.4,
+      -10
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182895"
+  ],
+  "description": "Het koffiehuis aan de havenkom met zijn verhoogde middenpaviljoen, geknikte vleugels, schilddaken, galerij en een afzonderlijk topgeveltje aan de stationszijde. De oorsprong ligt bij het zwaartepunt van de BAG-contour. De lokale X-as wijst langs de voorgevel aan de haven naar het oosten.",
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02696/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02757/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02703/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02694/equirectangular/panorama_2000.jpg",
+    "https://data.amsterdam.nl/monumenten/3234dca4-bc30-4870-8bf2-56d66ed01c80",
+    "https://www.commissiemer.nl/projectdocumenten/00006788.pdf",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182895",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, CC BY 4.0.",
+  "realWorld": {
+    "groundNapM": 0.03,
+    "highestPointNapM": 15.34
+  },
+  "printFiles": [
+    "noord-zuid-hollands-koffiehuis-amsterdam-1-1000.stl"
+  ]
+}

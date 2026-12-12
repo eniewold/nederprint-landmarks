@@ -1,0 +1,63 @@
+{
+  "name": "De Ruijterkade 6",
+  "file": "de-ruijterkade-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121499.35,
+    488344.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.8,
+  "groundSamplePoints": [
+    [
+      18.78,
+      -6.44
+    ],
+    [
+      18.02,
+      -7.71
+    ],
+    [
+      17.26,
+      -8.99
+    ],
+    [
+      14.76,
+      -13.18
+    ],
+    [
+      18.54,
+      -3.52
+    ],
+    [
+      11.08,
+      -19.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165120"
+  ],
+  "description": "De twee gevels van dit haakvormige kantoorpand komen onder een stompe hoek samen. Horizontale banden en lange reeksen glasvakken volgen de IJ-kade.",
+  "realWorld": {
+    "groundNapM": 0.81,
+    "highestPointM": 27.36
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_09-10-34_01731/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165120"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-6-amsterdam-1-1000.stl"
+  ]
+}

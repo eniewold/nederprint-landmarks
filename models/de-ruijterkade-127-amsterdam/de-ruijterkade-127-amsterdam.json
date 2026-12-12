@@ -1,0 +1,63 @@
+{
+  "name": "De Ruijterkade 127",
+  "file": "de-ruijterkade-127-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122293.83,
+    487850.09
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.27,
+  "groundSamplePoints": [
+    [
+      10.36,
+      11.15
+    ],
+    [
+      7.2,
+      11.87
+    ],
+    [
+      4.04,
+      12.6
+    ],
+    [
+      3.05,
+      11.45
+    ],
+    [
+      3.1,
+      11.68
+    ],
+    [
+      3.15,
+      11.91
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012243514"
+  ],
+  "description": "Samengestelde voorgevel met een glaspartij links en een breder middendeel met gekoppelde vensters, boogportaal en terugliggende opbouw.",
+  "realWorld": {
+    "groundNapM": 1.28,
+    "highestPointM": 25.41
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_09-52-43_01989/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012243514"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-127-amsterdam-1-1000.stl"
+  ]
+}

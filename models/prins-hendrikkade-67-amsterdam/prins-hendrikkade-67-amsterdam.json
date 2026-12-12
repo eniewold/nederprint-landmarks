@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 67",
+  "file": "prins-hendrikkade-67-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121857.056,
+    487739.5
+  ],
+  "xAxis": [
+    -0.902381513,
+    -0.430938051
+  ],
+  "groundHeight": 45.211,
+  "groundSamplePoints": [
+    [
+      1.25,
+      -1.36
+    ],
+    [
+      2.74,
+      -1.36
+    ],
+    [
+      4.23,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182718"
+  ],
+  "description": "Historisch huisnummer 67 bij het Barbizon Palace. Brede rechte lijst, slanke schuifvensters en drie hoge glasvlakken op straatniveau.",
+  "realWorld": {
+    "groundNapM": 2.31,
+    "highestPointM": 15.73
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182718",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03796/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-67-amsterdam-1-1000.stl"
+  ]
+}

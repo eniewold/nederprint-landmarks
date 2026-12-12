@@ -1,0 +1,52 @@
+{
+  "name": "Zeedijk 1 (In 't Aepjen)",
+  "file": "zeedijk-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121829.527,
+    487716.801
+  ],
+  "xAxis": [
+    0.578533626,
+    -0.815658534
+  ],
+  "groundHeight": 45.37,
+  "groundSamplePoints": [
+    [
+      0.88,
+      -1.34
+    ],
+    [
+      3.94,
+      -1.31
+    ],
+    [
+      5.7,
+      -1.09
+    ],
+    [
+      6.6,
+      -1.28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177880"
+  ],
+  "description": "Houten huis bij de monding van de Zeedijk. Trapsgewijs uitkragende verdiepingen met borstweringen, een brede pui met smalle zijdeur en een hoge kap onder een topgevel.",
+  "realWorld": {
+    "groundNapM": 2.45,
+    "highestPointM": 15.92
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177880",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01845/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "zeedijk-1-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Zeedijk 5",
+  "file": "zeedijk-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121838.806,
+    487703.561
+  ],
+  "xAxis": [
+    0.554153107,
+    -0.832414761
+  ],
+  "groundHeight": 45.451,
+  "groundSamplePoints": [
+    [
+      0.74,
+      -1.35
+    ],
+    [
+      2.06,
+      -1.35
+    ],
+    [
+      3.37,
+      -1.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171655"
+  ],
+  "description": "Dubbele deur naast de etalage, hoge houten pui en drie smalle vensterassen in de bovenbouw. De kap loopt in de lengterichting van het perceel.",
+  "realWorld": {
+    "groundNapM": 2.54,
+    "highestPointM": 14.46
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171655",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track08_Sphere_00123/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "zeedijk-5-amsterdam-1-1000.stl"
+  ]
+}

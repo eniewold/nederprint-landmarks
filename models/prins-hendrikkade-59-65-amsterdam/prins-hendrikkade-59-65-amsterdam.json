@@ -1,0 +1,40 @@
+{
+  "name": "Prins Hendrikkade 59–65 (Barbizon Palace)",
+  "file": "prins-hendrikkade-59-65-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121848.943,
+    487735.584
+  ],
+  "xAxis": [
+    -0.900533861,
+    -0.434785884
+  ],
+  "groundHeight": 45.269,
+  "groundSamplePoints": [
+    [
+      17.95,
+      -1.33
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165693"
+  ],
+  "description": "Hotelcomplex met de ingang aan de Prins Hendrikkade en BAG-adres Zeedijk 11. Vijf erkers met gekoppelde vensters, afgeronde luifel met vier kolommen, zadeldaken en binnenvolumes. De luifel is onderaan afgeschuind voor steunvrij printen. De vijf smallere buurpanden zijn afzonderlijke modellen.",
+  "realWorld": {
+    "groundNapM": 2.37,
+    "highestPointM": 22.9
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165693",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03793/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-59-65-amsterdam-1-1000.stl"
+  ]
+}

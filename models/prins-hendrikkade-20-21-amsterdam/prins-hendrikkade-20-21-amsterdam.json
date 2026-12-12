@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 20–21",
+  "file": "prins-hendrikkade-20-21-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121576.769,
+    487961.509
+  ],
+  "xAxis": [
+    -0.713012637,
+    0.701151182
+  ],
+  "groundHeight": 44.831,
+  "groundSamplePoints": [
+    [
+      1.474,
+      -1.272
+    ],
+    [
+      7.653,
+      -1.089
+    ],
+    [
+      11.655,
+      -1.166
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170968"
+  ],
+  "description": "Monumentaal breed pand tot aan de Nieuwendijk, met drie paar rondbogen boven de plint, een diepe poortnis, doorgaande pilasters, twee middenbalkons en een bekroning boven de middenas.",
+  "realWorld": {
+    "groundNapM": 1.841,
+    "facadeWidthM": 15.0909,
+    "highestPointM": 25.78
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_00532/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170968",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-20-21-amsterdam-1-1000.stl"
+  ]
+}

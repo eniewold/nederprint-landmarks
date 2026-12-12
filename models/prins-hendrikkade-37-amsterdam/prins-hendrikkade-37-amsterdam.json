@@ -1,0 +1,56 @@
+{
+  "name": "Prins Hendrikkade 37 · Rondvaartsteiger",
+  "file": "prins-hendrikkade-37-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121815.74,
+    487788.14
+  ],
+  "xAxis": [
+    0.99014853,
+    0.140021
+  ],
+  "groundHeight": 42.94,
+  "groundSamplePoints": [
+    [
+      13.08,
+      1.87
+    ],
+    [
+      -10.27,
+      4.29
+    ],
+    [
+      9.91,
+      4.29
+    ],
+    [
+      7.1,
+      -4.3
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252703"
+  ],
+  "description": "Laag steigerhuis van de rondvaart bij het Stationsplein met een flauw zadeldak, een reeks kleine vensters en brede loketten aan de waterkant. De oorsprong ligt bij het zwaartepunt van de BAG-contour. De lokale X-as wijst langs de nok naar het oosten.",
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02757/equirectangular/panorama_2000.jpg",
+    "https://www.stromma.com/en-nl/amsterdam/customer-service/ticket-shops-departure-points/central-station/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252703",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, CC BY 4.0.",
+  "realWorld": {
+    "groundNapM": -0.06,
+    "highestPointNapM": 4.28
+  },
+  "printFiles": [
+    "prins-hendrikkade-37-amsterdam-1-100.stl"
+  ]
+}

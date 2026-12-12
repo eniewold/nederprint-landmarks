@@ -1,0 +1,65 @@
+{
+  "name": "Prins Hendrikkade 36 · Hasselaerssteeg",
+  "file": "prins-hendrikkade-36-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121628.12,
+    487826.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.45,
+  "groundSamplePoints": [
+    [
+      28.64,
+      16.94
+    ],
+    [
+      26.89,
+      15.6
+    ],
+    [
+      25.13,
+      14.26
+    ],
+    [
+      0.82,
+      -38.7
+    ],
+    [
+      23.31,
+      13.23
+    ],
+    [
+      27.28,
+      22.27
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185594"
+  ],
+  "description": "Samengesteld bouwblok met een moderne winkelpui en verdiepte raamvakken aan het Open Havenfront. De vleugels lopen langs de steeg door tot de Nieuwendijk.",
+  "realWorld": {
+    "groundNapM": 1.46,
+    "highestPointM": 30.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track01_Sphere_00018/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track01_Sphere_00022/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02469/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185594"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prins-hendrikkade-36-amsterdam-1-1000.stl"
+  ]
+}

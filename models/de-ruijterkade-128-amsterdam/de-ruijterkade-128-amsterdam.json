@@ -1,0 +1,52 @@
+{
+  "name": "De Ruijterkade 128",
+  "file": "de-ruijterkade-128-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122311.52,
+    487845.93
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.26,
+  "groundSamplePoints": [
+    [
+      7.32,
+      12.01
+    ],
+    [
+      2.29,
+      13.14
+    ],
+    [
+      -2.74,
+      14.27
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170693"
+  ],
+  "description": "Hoekpand met brede rechthoekige vensters, een hoge begane grond en een terugliggende kap. De zijgevel volgt de verspringing in de steeg.",
+  "realWorld": {
+    "groundNapM": 1.27,
+    "highestPointM": 19.45
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_09-52-43_01982/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track05_Sphere_00150/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170693"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-128-amsterdam-1-1000.stl"
+  ]
+}

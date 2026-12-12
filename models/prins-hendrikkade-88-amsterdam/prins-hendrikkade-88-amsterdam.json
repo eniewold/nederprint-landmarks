@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 88",
+  "file": "prins-hendrikkade-88-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121955.249,
+    487767.745
+  ],
+  "xAxis": [
+    -0.971203247,
+    -0.238252499
+  ],
+  "groundHeight": 45.582,
+  "groundSamplePoints": [
+    [
+      0.16,
+      -1.35
+    ],
+    [
+      0.44,
+      -1.35
+    ],
+    [
+      1.82,
+      -1.35
+    ],
+    [
+      5.15,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170910"
+  ],
+  "description": "Brede hoek met twee assen en drie aflopende raamlagen. De grote getoogde winkelruit ligt naast een smalle deur, met vensters in de korte zijgevel.",
+  "realWorld": {
+    "groundNapM": 2.56,
+    "highestPointM": 16.81
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170910",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03752/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-88-amsterdam-1-1000.stl"
+  ]
+}

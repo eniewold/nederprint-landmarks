@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 83",
+  "file": "prins-hendrikkade-83-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121928.89,
+    487761.785
+  ],
+  "xAxis": [
+    -0.988349845,
+    -0.152199158
+  ],
+  "groundHeight": 45.394,
+  "groundSamplePoints": [
+    [
+      0.92,
+      -1.37
+    ],
+    [
+      2.4,
+      -1.35
+    ],
+    [
+      3.88,
+      -1.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170904"
+  ],
+  "description": "Smalle op de kade gerichte gevel boven een sterk schuin doorlopend perceel. De pui en drie vensterlagen zijn indicatief wegens bouwsteigers op het panorama.",
+  "realWorld": {
+    "groundNapM": 2.35,
+    "highestPointM": 15.14
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170904",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03757/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-83-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Droogbak 1 · Wachthuisje",
+  "file": "droogbak-1-kiosk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121477.6,
+    488127.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.13,
+  "groundSamplePoints": [
+    [
+      2.92,
+      -1.13
+    ],
+    [
+      2.4,
+      -1.82
+    ],
+    [
+      1.88,
+      -2.52
+    ],
+    [
+      2.48,
+      1.51
+    ],
+    [
+      1.64,
+      2.16
+    ],
+    [
+      -0.78,
+      -2.81
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179621"
+  ],
+  "description": "Klein vrijstaand huisje op de hoek bij de rijbaan, met vensterstroken en een plat afgedekt dak.",
+  "realWorld": {
+    "groundNapM": 2.14,
+    "highestPointM": 2.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_02795/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179621"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "droogbak-1-kiosk-amsterdam-1-100.stl"
+  ]
+}

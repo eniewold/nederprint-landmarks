@@ -1,0 +1,51 @@
+{
+  "name": "Hasselaerssteeg · Binnenhuis",
+  "file": "hasselaerssteeg-binnenplaats-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121623.48,
+    487810.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.04,
+  "groundSamplePoints": [
+    [
+      -1.3,
+      3.75
+    ],
+    [
+      -2.53,
+      2.95
+    ],
+    [
+      -3.75,
+      2.14
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178329"
+  ],
+  "description": "Klein zelfstandig geregistreerd bouwdeel tussen de vleugels aan de Hasselaerssteeg. Smalle vensters liggen aan het binnenhof.",
+  "realWorld": {
+    "groundNapM": 2.05,
+    "highestPointM": 11.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track01_Sphere_00016/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178329"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hasselaerssteeg-binnenplaats-amsterdam-1-100.stl"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Prins Hendrikkade 16–19",
+  "file": "prins-hendrikkade-16-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121565.88,
+    487972.049
+  ],
+  "xAxis": [
+    -0.729396335,
+    0.684091358
+  ],
+  "groundHeight": 44.412,
+  "groundSamplePoints": [
+    [
+      6.239,
+      -1.317
+    ],
+    [
+      15.403,
+      -1.368
+    ],
+    [
+      22.35,
+      -1.372
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170969"
+  ],
+  "description": "Vier gevels op één BAG-pand. Afwisselende kroonlijsten, een centrale boog in de tweede gevel, een balkon met vensteromlijsting in de derde en lagere vensters boven de laatste pui.",
+  "realWorld": {
+    "groundNapM": 1.422,
+    "facadeWidthM": 29.0034,
+    "highestPointM": 19.16
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_00528/?format=json",
+    "https://api.data.amsterdam.nl/panorama/panoramas/TMX7316010203-002537_pano_0001_001056/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170969",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-16-19-amsterdam-1-1000.stl"
+  ]
+}

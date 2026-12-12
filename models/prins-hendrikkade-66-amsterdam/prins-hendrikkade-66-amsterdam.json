@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 66",
+  "file": "prins-hendrikkade-66-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121852.489,
+    487737.319
+  ],
+  "xAxis": [
+    -0.898244383,
+    -0.439496335
+  ],
+  "groundHeight": 45.215,
+  "groundSamplePoints": [
+    [
+      0.71,
+      -1.35
+    ],
+    [
+      1.97,
+      -1.35
+    ],
+    [
+      3.24,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171455"
+  ],
+  "description": "Historisch huisnummer 66 bij het Barbizon Palace. Smalle gevel met gedeelde onderpui, drie traveeën en een korte verhoging onder de kap.",
+  "realWorld": {
+    "groundNapM": 2.35,
+    "highestPointM": 15.37
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171455",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03796/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-66-amsterdam-1-1000.stl"
+  ]
+}

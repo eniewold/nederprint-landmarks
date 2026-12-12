@@ -1,0 +1,59 @@
+{
+  "name": "Ibis Amsterdam Centre · Stationsplein 49",
+  "file": "ibis-stationsplein-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121632.01,
+    488094.42
+  ],
+  "xAxis": [
+    0.8559893,
+    -0.51699354
+  ],
+  "groundHeight": 44.21,
+  "groundSamplePoints": [
+    [
+      -21.69,
+      -21.13
+    ],
+    [
+      -8.48,
+      -21.13
+    ],
+    [
+      12.74,
+      -22.31
+    ],
+    [
+      13.76,
+      -22.31
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178504"
+  ],
+  "description": "Twee hotelvleugels naast de Wagons-Litstoren. De gevel aan het plein golft boven de glazen plint. Twee verbindingen steken de open tussenruimte over naar de vleugel boven het spoor. De oorsprong ligt bij het zwaartepunt van de BAG-contour. De lokale X-as wijst langs het spoor naar de stationsentree.",
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02295/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02305/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02289/equirectangular/panorama_2000.jpg",
+    "https://www.architectuur.org/bouwwerk/663/Ibis_hotel_en_Wagon_Lits_kantoor.html",
+    "https://www.breeam.nl/projecten/ibis-amsterdam-centre-10848",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178504",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, CC BY 4.0.",
+  "realWorld": {
+    "groundNapM": 1.21,
+    "highestPointNapM": 32.33
+  },
+  "printFiles": [
+    "ibis-stationsplein-amsterdam-1-1000.stl"
+  ]
+}

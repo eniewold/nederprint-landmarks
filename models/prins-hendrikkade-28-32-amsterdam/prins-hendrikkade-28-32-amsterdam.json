@@ -1,0 +1,54 @@
+{
+  "name": "Prins Hendrikkade 28–32 · De Karpershoek",
+  "file": "prins-hendrikkade-28-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121609.29,
+    487918.214
+  ],
+  "xAxis": [
+    -0.524349676,
+    0.851503034
+  ],
+  "groundHeight": 45.022,
+  "groundSamplePoints": [
+    [
+      3.948,
+      -1.338
+    ],
+    [
+      6.471,
+      -1.33
+    ],
+    [
+      10.794,
+      -1.338
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178492"
+  ],
+  "description": "Hoekhuis aan de Martelaarsgracht met tweelaagse cafépui, onregelmatige vensterverdeling aan de kade, ronde lichtopeningen, schilddak en dakkapellen aan beide straten.",
+  "realWorld": {
+    "groundNapM": 2.032,
+    "facadeWidthM": 13.7122,
+    "highestPointM": 16.11
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_00545/?format=json",
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_00551/?format=json",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/3684",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178492",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-28-32-amsterdam-1-1000.stl"
+  ]
+}

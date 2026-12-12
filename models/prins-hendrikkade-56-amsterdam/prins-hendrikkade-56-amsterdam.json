@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 56",
+  "file": "prins-hendrikkade-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121811.029,
+    487728.692
+  ],
+  "xAxis": [
+    -0.625593146,
+    0.780149483
+  ],
+  "groundHeight": 45.246,
+  "groundSamplePoints": [
+    [
+      1.07,
+      -1.33
+    ],
+    [
+      2.93,
+      -1.31
+    ],
+    [
+      4.79,
+      -1.28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178053"
+  ],
+  "description": "Lage pui met dubbele deur, twee bouwlagen met drie assen en een kleine bekroning boven de centrale dakkapel.",
+  "realWorld": {
+    "groundNapM": 2.14,
+    "highestPointM": 13.54
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178053",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03788/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-56-amsterdam-1-1000.stl"
+  ]
+}

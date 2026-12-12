@@ -1,0 +1,63 @@
+{
+  "name": "De Ruijterkade 105–106",
+  "file": "de-ruijterkade-105-106-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122181.29,
+    487877.31
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.56,
+  "groundSamplePoints": [
+    [
+      6.63,
+      10.04
+    ],
+    [
+      5.46,
+      10.3
+    ],
+    [
+      4.29,
+      10.57
+    ],
+    [
+      2.83,
+      10.9
+    ],
+    [
+      2.5,
+      10.98
+    ],
+    [
+      2.17,
+      11.05
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181960"
+  ],
+  "description": "Het hoekpand heeft een afgeschuinde entree, brede rondboogvensters op de verdieping, horizontale banden en een kleine dakkapel.",
+  "realWorld": {
+    "groundNapM": 1.57,
+    "highestPointM": 15.84
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_09-52-43_02012/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181960"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-105-106-amsterdam-1-1000.stl"
+  ]
+}

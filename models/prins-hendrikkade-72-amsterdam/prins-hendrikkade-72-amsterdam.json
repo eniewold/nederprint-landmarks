@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 72",
+  "file": "prins-hendrikkade-72-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121872.519,
+    487746.419
+  ],
+  "xAxis": [
+    -0.904285947,
+    -0.426927308
+  ],
+  "groundHeight": 45.205,
+  "groundSamplePoints": [
+    [
+      0.3,
+      -1.36
+    ],
+    [
+      0.89,
+      -1.37
+    ],
+    [
+      2.49,
+      -1.31
+    ],
+    [
+      4.9,
+      -1.38
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182721"
+  ],
+  "description": "Historisch huisnummer 72, direct naast de al afzonderlijk gemodelleerde pastorie. Gelede pui, drie vensterassen, twee kleine zijlichten en een hoge gevelhals onder een segmentvormig fronton.",
+  "realWorld": {
+    "groundNapM": 2.19,
+    "highestPointM": 17.88
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182721",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03800/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-72-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 8",
+  "file": "prins-hendrikkade-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121506.789,
+    488017.029
+  ],
+  "xAxis": [
+    -0.998915308,
+    -0.046564021
+  ],
+  "groundHeight": 45.176,
+  "groundSamplePoints": [
+    [
+      0.692,
+      -1.35
+    ],
+    [
+      1.922,
+      -1.35
+    ],
+    [
+      3.152,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179616"
+  ],
+  "description": "Licht hoekpand met brede vensterstroken, geprofileerde borstweringen, uitkragende kroonlijst en middenkapel.",
+  "realWorld": {
+    "groundNapM": 2.186,
+    "facadeWidthM": 3.8442,
+    "highestPointM": 17.31
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_02753/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179616",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-8-amsterdam-1-1000.stl"
+  ]
+}

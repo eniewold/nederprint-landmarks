@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 84–85 (Batavia)",
+  "file": "prins-hendrikkade-84-85-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121936.999,
+    487763.429
+  ],
+  "xAxis": [
+    -0.980061299,
+    -0.198695372
+  ],
+  "groundHeight": 45.42,
+  "groundSamplePoints": [
+    [
+      5.93,
+      -1.29
+    ],
+    [
+      6.81,
+      -1.3
+    ],
+    [
+      7.69,
+      -1.31
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171926"
+  ],
+  "description": "Expressionistische voorgevel met vijf smalle vensterassen, verticale muurdammen en de hogere zijtravee met een enkele reeks vensters. De diepe portiek en het uitspringende metselwerk zijn als reliëf uitgevoerd.",
+  "realWorld": {
+    "groundNapM": 2.4,
+    "highestPointM": 21.47
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171926",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03756/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-84-85-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Sint Olofskapel",
+  "file": "sint-olofskapel-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121838.522,
+    487693.39
+  ],
+  "xAxis": [
+    -0.528761259,
+    0.8487706
+  ],
+  "groundHeight": 45.374,
+  "groundSamplePoints": [
+    [
+      0.54,
+      -1.34
+    ],
+    [
+      1.45,
+      -1.32
+    ],
+    [
+      9.49,
+      -1.29
+    ],
+    [
+      20.34,
+      -1.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177887"
+  ],
+  "description": "Driebeukige Sint Olofskapel met drie evenwijdige kappen, verbindend dwarsdak, achtkantige dakruiter en twee grote boogvensters aan de Zeedijk. De lasertriangulatie trok een dakvlak door tot een onjuiste hoge punt aan de achterzijde. De noklijnen en positie van de dakruiter zijn daarom herbouwd naar AHN op de doorsnede van het pand. De portalen met frontons en de lage voorbouw met luiken zijn vereenvoudigd.",
+  "realWorld": {
+    "groundNapM": 2.51,
+    "highestPointM": 26.24
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177887",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track08_Sphere_00124/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "sint-olofskapel-amsterdam-1-1000.stl"
+  ]
+}

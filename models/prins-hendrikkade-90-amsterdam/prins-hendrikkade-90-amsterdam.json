@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 90",
+  "file": "prins-hendrikkade-90-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121961.856,
+    487757.31
+  ],
+  "xAxis": [
+    -0.53024198,
+    0.847846356
+  ],
+  "groundHeight": 45.662,
+  "groundSamplePoints": [
+    [
+      3.07,
+      -1.35
+    ],
+    [
+      3.46,
+      -1.35
+    ],
+    [
+      3.85,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182602"
+  ],
+  "description": "Drie smalle traveeën met vier vensterlagen en een luifel boven de glazen winkelpui. De onderdorpels van de bovenste ramen lopen door.",
+  "realWorld": {
+    "groundNapM": 2.65,
+    "highestPointM": 14.69
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182602",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03747/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-90-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Prins Hendrikkade 14 · In den Vergulden Harinckton",
+  "file": "prins-hendrikkade-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121539.559,
+    487995.92
+  ],
+  "xAxis": [
+    -0.796627878,
+    0.604470035
+  ],
+  "groundHeight": 44.59,
+  "groundSamplePoints": [
+    [
+      1.386,
+      -1.459
+    ],
+    [
+      3.586,
+      -1.421
+    ],
+    [
+      5.786,
+      -1.382
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179073"
+  ],
+  "description": "Rijk gelede klokgevel met forse schouderstukken, zoldervenster, middentravee en een doorlopende gevelband boven de eerste verdieping.",
+  "realWorld": {
+    "groundNapM": 1.6,
+    "facadeWidthM": 7.0723,
+    "highestPointM": 17.97
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_06-42-40_02609/?format=json",
+    "https://www.broersma.nl/bedrijven/object/prins-hendrikkade-14-amsterdam-2/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179073",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-14-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "De Droogbak · Spoorwegkantoor",
+  "file": "droogbak-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121410.54,
+    488172.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.99,
+  "groundSamplePoints": [
+    [
+      35.57,
+      4.39
+    ],
+    [
+      33.7,
+      1.84
+    ],
+    [
+      31.82,
+      -0.72
+    ],
+    [
+      29.4,
+      -3.16
+    ],
+    [
+      27.69,
+      -5.48
+    ],
+    [
+      25.16,
+      -10.13
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171155"
+  ],
+  "description": "Voormalig administratiegebouw van de Hollandsche IJzeren Spoorweg-Maatschappij. De vier vleugels omsluiten de overdekte binnenplaats. Het hoofdportaal is bekroond met een eigen topgevel.",
+  "realWorld": {
+    "groundNapM": 2,
+    "highestPointM": 29.25
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518416",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02719/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00046/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171155"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "droogbak-1-amsterdam-1-1000.stl"
+  ]
+}

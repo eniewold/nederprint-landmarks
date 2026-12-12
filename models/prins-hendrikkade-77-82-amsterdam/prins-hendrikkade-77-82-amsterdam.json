@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 77–82",
+  "file": "prins-hendrikkade-77-82-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121924.182,
+    487761.06
+  ],
+  "xAxis": [
+    -0.973371942,
+    -0.229231462
+  ],
+  "groundHeight": 45.277,
+  "groundSamplePoints": [
+    [
+      2.38,
+      -1.45
+    ],
+    [
+      10.76,
+      -1.72
+    ],
+    [
+      17.47,
+      -2.03
+    ],
+    [
+      22.39,
+      -1.58
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171925"
+  ],
+  "description": "Hofcomplex tussen de basiliek en nummer 83 met drie hoge erkers aan de kade, oudere gevels rechts en de lagere en hogere trapgevels van de Vettewinkelfabriek aan de Oudezijds Kolk. De strook van de basiliek in de laserdata boven het rechter voorhuis en het bovenste deel van de lagere fabrieksvleugel zijn naar AHN gecorrigeerd.",
+  "realWorld": {
+    "groundNapM": 2.25,
+    "highestPointM": 22.02
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171925",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03760/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-77-82-amsterdam-1-1000.stl"
+  ]
+}

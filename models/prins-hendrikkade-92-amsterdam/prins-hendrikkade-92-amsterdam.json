@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 92",
+  "file": "prins-hendrikkade-92-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121966.269,
+    487750.67
+  ],
+  "xAxis": [
+    -0.535123601,
+    0.844773775
+  ],
+  "groundHeight": 45.723,
+  "groundSamplePoints": [
+    [
+      0.72,
+      -1.35
+    ],
+    [
+      2,
+      -1.35
+    ],
+    [
+      3.27,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170906"
+  ],
+  "description": "Vier opeenvolgende raamlagen in drie assen. De bovenste reeks ligt dicht onder de uitstekende kroonlijst, met een smalle cordonlijst tussen de lagere verdiepingen.",
+  "realWorld": {
+    "groundNapM": 2.75,
+    "highestPointM": 14.21
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170906",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03746/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-92-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 5",
+  "file": "prins-hendrikkade-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121496.501,
+    488013.266
+  ],
+  "xAxis": [
+    -0.897724663,
+    -0.440556953
+  ],
+  "groundHeight": 44.713,
+  "groundSamplePoints": [
+    [
+      1.126,
+      -1.35
+    ],
+    [
+      1.847,
+      -1.35
+    ],
+    [
+      2.932,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179613"
+  ],
+  "description": "Smalle trapgevel met twee vensterassen, een zolderlicht, getrapte dekstenen en een hoge winkelpui.",
+  "realWorld": {
+    "groundNapM": 1.723,
+    "facadeWidthM": 4.0335,
+    "highestPointM": 13.5
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_01201/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179613",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-5-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 6–7",
+  "file": "prins-hendrikkade-6-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121502.96,
+    488016.819
+  ],
+  "xAxis": [
+    -0.879301502,
+    -0.476265543
+  ],
+  "groundHeight": 45.18,
+  "groundSamplePoints": [
+    [
+      1.279,
+      -1.117
+    ],
+    [
+      4.135,
+      -1.322
+    ],
+    [
+      5.845,
+      -1.337
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179614"
+  ],
+  "description": "Brede pui met centrale ingang, drie lagen met twee vensterparen en twee dakkapellen in het afgeschuinde dak.",
+  "realWorld": {
+    "groundNapM": 2.19,
+    "facadeWidthM": 7.3194,
+    "highestPointM": 17.5
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_01202/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179614",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-6-7-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "De Ruijterkade 120",
+  "file": "de-ruijterkade-120-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122255.88,
+    487858.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.3,
+  "groundSamplePoints": [
+    [
+      13.42,
+      10.44
+    ],
+    [
+      12.25,
+      9.45
+    ],
+    [
+      12.32,
+      9.71
+    ],
+    [
+      12.38,
+      9.97
+    ],
+    [
+      12.55,
+      10.63
+    ],
+    [
+      11.69,
+      10.83
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170287"
+  ],
+  "description": "Dubbel bedrijfspand met twee brede erkers boven de poorten, een hoger bekroonde linkerhelft en een doorlopende verdiepingslijst.",
+  "realWorld": {
+    "groundNapM": 1.31,
+    "highestPointM": 19.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-12-23_09-14-39_16160/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track05_Sphere_00162/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170287"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-120-amsterdam-1-1000.stl"
+  ]
+}

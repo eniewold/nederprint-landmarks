@@ -1,0 +1,48 @@
+{
+  "name": "Prins Hendrikkade 52",
+  "file": "prins-hendrikkade-52-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121798.019,
+    487743.679
+  ],
+  "xAxis": [
+    -0.654477391,
+    0.756081573
+  ],
+  "groundHeight": 45.325,
+  "groundSamplePoints": [
+    [
+      0.96,
+      -1.36
+    ],
+    [
+      2.69,
+      -1.37
+    ],
+    [
+      4.41,
+      -1.38
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178052"
+  ],
+  "description": "Drie brede vensterassen met een aflopende verdiepingshoogte boven het café aan de kade. Doorlopende kaplijst, een ondiepe luifel en een versmallende achterbouw.",
+  "realWorld": {
+    "groundNapM": 2.38,
+    "highestPointM": 15.02
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178052",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03784/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-52-amsterdam-1-1000.stl"
+  ]
+}

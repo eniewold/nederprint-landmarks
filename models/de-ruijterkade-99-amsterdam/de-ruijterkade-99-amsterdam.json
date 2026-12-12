@@ -1,0 +1,65 @@
+{
+  "name": "De Ruijterkade 99 · Kantoor aan het IJ",
+  "file": "de-ruijterkade-99-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122196.45,
+    487979.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.21,
+  "groundSamplePoints": [
+    [
+      1.09,
+      -11.07
+    ],
+    [
+      0.73,
+      -10.98
+    ],
+    [
+      0.3,
+      -11.35
+    ],
+    [
+      0.36,
+      -10.9
+    ],
+    [
+      -0.6,
+      -11.65
+    ],
+    [
+      -1.49,
+      -11.96
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012570001"
+  ],
+  "description": "Een smal gebouw aan de aanlegplaats met steil zadeldak, een venster in de kop en lange reeksen gekoppelde ramen aan weerszijden.",
+  "realWorld": {
+    "groundNapM": 1.22,
+    "highestPointM": 9.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track08_Sphere_00118/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_09-10-34_02539/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_09-10-34_02545/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012570001"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-99-amsterdam-1-100.stl"
+  ]
+}

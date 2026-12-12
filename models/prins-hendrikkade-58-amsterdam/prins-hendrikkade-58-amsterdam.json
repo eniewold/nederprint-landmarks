@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 58",
+  "file": "prins-hendrikkade-58-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121829.07,
+    487725.995
+  ],
+  "xAxis": [
+    -0.840558312,
+    -0.541721076
+  ],
+  "groundHeight": 45.28,
+  "groundSamplePoints": [
+    [
+      1.74,
+      -1.39
+    ],
+    [
+      2.25,
+      -1.38
+    ],
+    [
+      3.05,
+      -1.27
+    ],
+    [
+      4.5,
+      -1.35
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177879"
+  ],
+  "description": "Hoekhuis met drie verdiepingen in een vooruitgeschoven middenpartij, korte borstweringen, een afgeschuinde luifel en kleine vensters aan de Zeedijk.",
+  "realWorld": {
+    "groundNapM": 2.36,
+    "highestPointM": 14.89
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177879",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03790/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-58-amsterdam-1-1000.stl"
+  ]
+}

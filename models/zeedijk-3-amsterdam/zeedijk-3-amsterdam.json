@@ -1,0 +1,52 @@
+{
+  "name": "Zeedijk 3",
+  "file": "zeedijk-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121833.847,
+    487711.234
+  ],
+  "xAxis": [
+    0.542797353,
+    -0.8398637
+  ],
+  "groundHeight": 45.413,
+  "groundSamplePoints": [
+    [
+      0.26,
+      -1.34
+    ],
+    [
+      0.61,
+      -1.32
+    ],
+    [
+      2.52,
+      -1.55
+    ],
+    [
+      7.33,
+      -1.37
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171654"
+  ],
+  "description": "De dubbele pui met smalle zijdeuren draagt een gelede lijst. Vier brede vensterassen onder een dwarskap. Huisnummer op basis van de zichtbare ingang, dit pand heeft geen eigen adres in de BAG-inventaris.",
+  "realWorld": {
+    "groundNapM": 2.51,
+    "highestPointM": 17.73
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171654",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track08_Sphere_00125/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "zeedijk-3-amsterdam-1-1000.stl"
+  ]
+}

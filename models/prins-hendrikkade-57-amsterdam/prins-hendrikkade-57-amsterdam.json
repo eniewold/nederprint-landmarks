@@ -1,0 +1,52 @@
+{
+  "name": "Prins Hendrikkade 57",
+  "file": "prins-hendrikkade-57-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121818.229,
+    487720.759
+  ],
+  "xAxis": [
+    -0.643064702,
+    0.76581185
+  ],
+  "groundHeight": 45.26,
+  "groundSamplePoints": [
+    [
+      0.75,
+      -1.25
+    ],
+    [
+      3.41,
+      -1.25
+    ],
+    [
+      5.95,
+      -1.25
+    ],
+    [
+      8.52,
+      -1.25
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178042"
+  ],
+  "description": "Vijf assen, een hoge pui met bovenlichten, pilasters en een zware kroonlijst. Aan de smalle zijde loopt de raampartij om de hoek door.",
+  "realWorld": {
+    "groundNapM": 2.34,
+    "highestPointM": 14.55
+  },
+  "sources": [
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178042",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01846/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "prins-hendrikkade-57-amsterdam-1-1000.stl"
+  ]
+}

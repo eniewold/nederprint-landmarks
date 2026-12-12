@@ -1,0 +1,51 @@
+{
+  "name": "De Ruijterkade 124",
+  "file": "de-ruijterkade-124-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122270.37,
+    487855.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.29,
+  "groundSamplePoints": [
+    [
+      5.02,
+      12.44
+    ],
+    [
+      2.84,
+      12.94
+    ],
+    [
+      0.65,
+      13.43
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170252"
+  ],
+  "description": "Laag tussenpand met brede boogvormige inrijpoort, gekoppelde ramen op de verdieping en een horizontale dakrand.",
+  "realWorld": {
+    "groundNapM": 1.3,
+    "highestPointM": 11.14
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track05_Sphere_00159/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170252"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-124-amsterdam-1-1000.stl"
+  ]
+}

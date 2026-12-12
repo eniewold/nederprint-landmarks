@@ -1,0 +1,64 @@
+{
+  "name": "De Ruijterkade 125",
+  "file": "de-ruijterkade-125-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122279.51,
+    487853.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.29,
+  "groundSamplePoints": [
+    [
+      7,
+      11.54
+    ],
+    [
+      5.52,
+      11.88
+    ],
+    [
+      4.05,
+      12.21
+    ],
+    [
+      2.15,
+      12.85
+    ],
+    [
+      0.18,
+      13.29
+    ],
+    [
+      -1.79,
+      13.72
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170286"
+  ],
+  "description": "Gevel met drie vensterassen, geprofileerde banden en een brede driehoekige top boven de middenas. De inspringing van het achterhuis is behouden.",
+  "realWorld": {
+    "groundNapM": 1.3,
+    "highestPointM": 17.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_08-26-12_00213/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track05_Sphere_00157/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170286"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "de-ruijterkade-125-amsterdam-1-1000.stl"
+  ]
+}

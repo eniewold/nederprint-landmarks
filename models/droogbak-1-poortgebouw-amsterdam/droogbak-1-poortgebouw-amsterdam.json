@@ -1,0 +1,65 @@
+{
+  "name": "Droogbak 1 · Gebouw bij de Westertoegang",
+  "file": "droogbak-1-poortgebouw-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121487.28,
+    488163.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.37,
+  "groundSamplePoints": [
+    [
+      14.67,
+      -4.22
+    ],
+    [
+      13.08,
+      -6.41
+    ],
+    [
+      11.48,
+      -8.59
+    ],
+    [
+      7.8,
+      -10.06
+    ],
+    [
+      7.97,
+      -9.63
+    ],
+    [
+      7.49,
+      -10.28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179685"
+  ],
+  "description": "Het vrijstaande pand aan de toegang heeft drie brede venstergroepen per laag, een hogere dakstrook en een smalle terugliggende kopgevel.",
+  "realWorld": {
+    "groundNapM": 1.38,
+    "highestPointM": 16.72
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241121_1354_Track01_Sphere_00282/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00488/equirectangular/panorama_2000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241121_1354_Track01_Sphere_00275/equirectangular/panorama_2000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179685"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "droogbak-1-poortgebouw-amsterdam-1-1000.stl"
+  ]
+}

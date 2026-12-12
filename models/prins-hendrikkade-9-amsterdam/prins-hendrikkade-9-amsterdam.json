@@ -1,0 +1,53 @@
+{
+  "name": "Prins Hendrikkade 9",
+  "file": "prins-hendrikkade-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121513.665,
+    488014.835
+  ],
+  "xAxis": [
+    -0.961746967,
+    0.273939356
+  ],
+  "groundHeight": 45.103,
+  "groundSamplePoints": [
+    [
+      1.742,
+      -2.036
+    ],
+    [
+      3.598,
+      -2.369
+    ],
+    [
+      5.094,
+      -2.1
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179617"
+  ],
+  "description": "Driehoekig hoekpand met geknikte gevel, rondbogen en een centraal fronton geflankeerd door twee dakkapellen. De boogvensters volgen het straatbeeld uit 2022 van vóór de steigerbouw.",
+  "realWorld": {
+    "groundNapM": 2.113,
+    "facadeWidthM": 7.0965,
+    "highestPointM": 16.48
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/panorama/panoramas/recording_2025-06-16_03-46-32_02754/?format=json",
+    "https://api.data.amsterdam.nl/panorama/panoramas/TMX7316010203-002537_pano_0001_001044/?format=json",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179617",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "© 3DBAG by tudelft3d and 3DGI, CC BY 4.0, bewerkte geometrie",
+  "printFiles": [
+    "prins-hendrikkade-9-amsterdam-1-1000.stl"
+  ]
+}

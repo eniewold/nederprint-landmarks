@@ -1,0 +1,48 @@
+{
+  "name": "Ticketloket Open Havenfront",
+  "file": "ticketloket-open-havenfront-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121761.019,
+    487827.457
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.933,
+  "groundSamplePoints": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      -4
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  "replacesBuildings": [],
+  "description": "Vierkant kaartverkooppunt met loketramen, omgaande luifel en verhoogde reclameband op de rondvaartsteiger bij de Prins Hendrikkade. De basis reikt tot onder het PDOK-waterpeil.",
+  "realWorld": {
+    "highestPointM": 3.72,
+    "deckNapM": 0.27,
+    "canopyWidthM": 3.71,
+    "canopyDepthM": 3.74
+  },
+  "sources": [
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/overigbouwwerk",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/gebouwinstallatie",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02671/equirectangular/panorama_2000.jpg"
+  ],
+  "printFiles": [
+    "ticketloket-open-havenfront-amsterdam-1-1000.stl"
+  ]
+}
