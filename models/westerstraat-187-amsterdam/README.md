@@ -1,15 +1,24 @@
-# Voormalige school Westerstraat, Amsterdam
+# Voormalige school Westerstraat (Amsterdam)
 
-Dit model vervangt `NL.IMBAG.Pand.0363100012253827` in stadsdeel Centrum. Het lokale nulpunt ligt op RD (120597.01, 487901.7). X wijst naar het oosten en Y naar het noorden. De plaatsing gebruikt grondmetingen van de 3D Basisvoorziening, met een lokaal peil van circa NAP +0.87 m.
+Aan de Westerstraat staan de brede schoolramen naast een reeks smallere vensters en een verhoogde entree met ronde bekroning. De achtervleugel, het dwarsdak en de lichtstraten volgen de binnenplaats.
 
-## Model
+## Plaats en opbouw
 
-Het dak en de gevelvlakken volgen 3DBAG. De school heeft een lange gevel langs de Westerstraat met een smalle hogere travee, een haakse vleugel en drie dakopbouwen op de gemeten nokken. Het gemeentelijke straatbeeld is als referentie gebruikt. Bij onvoldoende zicht of contrast is de raamverdeling geschat uit de gevelmaten en het bouwjaar. Er zijn 7 gevelvlakken uitgewerkt. Het eerste vlak is 57.62 m breed en heeft 4 lagen met 18 raamassen. De ramen zijn blinde nissen met afgeschuinde bovendorpels. Fijne roeden, ornamenten en andere details onder de printmaat zijn weggelaten.
+Het model vervangt `NL.IMBAG.Pand.0363100012253827`. Het nulpunt is RD (120597.01, 487901.7) op maaiveld (circa NAP 0.867 m). De generator werkt in lokale gevelassen en draait de geometrie -163.6° om de verticale as. Na export wijst X naar het oosten en Y naar het noorden. De meetpunten voor de kaart zijn behouden. Het hoogste punt ligt op 25.93 m boven het lokale peil. De voet steekt 0,55 m in de ondergrond.
 
-## Controle
+## Aannames en weggelaten onderdelen
 
-`node scripts/generate-westerstraat-187-amsterdam.mjs` genereert de GLB, het catalogusbestand en `westerstraat-187-amsterdam-1-1000.stl` zonder netwerkverzoeken. Het model meet op 1:1000 circa 58.6 × 47.9 × 26.8 mm. De STL telt 6548 driehoeken. De twee exports zijn vergeleken op reproduceerbaarheid en gecontroleerd op gesloten randen en overhang. Manifold geeft `NoError`.
+De portiek, de ronde bekroning en de consoles zijn vereenvoudigd. De vensters aan de binnenzijde zijn verdeeld aan de hand van de beschikbare gevelbreedte. Glas, raamroeden, opschriften en interieur zijn niet afzonderlijk uitgevoerd. Raamdiepten en de profilering van de lijsten zijn geschat voor schaal 1:1000. De schuine dagkanten beperken de overhang.
+
+## Bestanden en controle
+
+Voer `node scripts/generate-westerstraat-187-amsterdam.mjs` uit vanuit de hoofdmap. De generator gebruikt de lokale bouwstenen uit `amsterdam-gevels.mjs` en `efteling-kit.mjs`. De invoer bestaat uit vaste maten. De uitvoer is offline reproduceerbaar.
+
+- [Kaartmodel](westerstraat-187-amsterdam.glb), [catalogus en bronlinks](westerstraat-187-amsterdam.json) en [printbestand](westerstraat-187-amsterdam-1-1000.stl).
+- Op schaal 1:1000 meet de STL 58,8 × 48,3 × 26,5 mm. De geometrie telt 9102 driehoeken en vormt één gesloten volume met genus 0. Manifold geeft `NoError`.
+- De grondcontour is op de luchtfoto gecontroleerd. De vier schuine aanzichten zijn vergeleken met het vorige landmark en de PDOK-reconstructie. De straatbeelden tonen de bereikbare gevels.
+- Beide exports zijn gecontroleerd op gesloten randen en overhang tot 45° ten opzichte van de verticale as. Twee runs leverden bytegelijke bestanden. Bambu Studio heeft de STL gesneden.
 
 ## Bronnen
 
-Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De BAG, de PDOK-luchtfoto en het AHN zijn gebruikt voor de ruimtelijke controle. De specifieke bronlinks staan in [westerstraat-187-amsterdam.json](westerstraat-187-amsterdam.json).
+Bewerkte grondcontour © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De reconstructie gebruikt de BAG-contour, het AHN voor de hoogtes en de PDOK-luchtfoto voor de dakvormen. Panoramafoto’s van de gemeente Amsterdam dienden als visuele referentie.
