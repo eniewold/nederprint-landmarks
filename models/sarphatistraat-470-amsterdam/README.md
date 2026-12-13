@@ -1,23 +1,21 @@
-# Sarphatistraat 470 (Amsterdam)
+# Amsterdamse Cavaleriekazerne (Amsterdam)
 
-De gevel aan de waterzijde is circa 14,13 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 2 bouwlagen aan deze zijde. Ook de tweede zichtbare gevel heeft vensternissen.
+Twee reeksen gekoppelde rondboogvensters flankeren de middenpoort met driehoekig fronton. De lagere stalvleugels, de binnengevels en de afzonderlijke oostelijke hal hebben elk hun eigen raamritme. Het nulpunt ligt op de BAG-centroïde. De assen wijzen naar het RD-oosten en -noorden. Raamdetails en ornamenten zijn vereenvoudigd voor 1:1000.
 
-## Positie en vorm
+## Ligging en detaillering
 
-Het model vervangt `NL.IMBAG.Pand.0363100012165748`. De oorsprong is RD 123045.95 / 486198.83. De lokale X-as wijst oostwaarts, de Y-as noordwaarts. De straat ligt op 43.154 m in het PDOK-hoogtestelsel. De voet steekt 0,55 m in het terrein.
+Het model vervangt `NL.IMBAG.Pand.0363100012165748` bij RD 123045.95, 486198.83. De 61 gevelmetingen volgen de buitenmuren en waar aanwezig de binnenplaats. De raamverdeling is geschat waar bomen of andere gebouwen het zicht beperken. De nissen sluiten met een schuine bovendorpel.
 
-De bouwmassa bestaat uit bewerkte [3DBAG-vlakken](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165748) met 1 bouwdeel. De BAG-contour bepaalt de plaatsing. De hoogste vijf procent van het bemonsterde AHN-dak ligt vanaf 17.03 m boven het gekozen maaiveld.
+## Printcontrole
 
-## Gevel en aannames
+Op 1:1000 meet de print 121.3 × 98.3 × 22.5 mm. De STL telt 34196 driehoeken. De twee exports zijn identiek. GLB en STL zijn gesloten en gecontroleerd op overhang tot 45 graden. Manifold geeft `NoError`.
 
-De gevelverdeling is een benadering op basis van de gemeten gevelbreedte, het dakprofiel en een automatisch geprojecteerd [gemeentelijk panorama](https://t1.data.amsterdam.nl/panorama/2021/01/26/TMX7316010203-001984/pano_0000_000256/equirectangular/panorama_4000.jpg) van 2021-01-26. Onzekere aantallen zijn geschat uit de maatvoering. De diepte van de vensters, de positie van de deur en de lijstprofielen zijn vereenvoudigd voor de print.
+## Bronnen
 
-## Weggelaten en controle
+Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De [gebouwbeschrijving](https://monumentenregister.cultureelerfgoed.nl/monumenten/518468) is vergeleken met BAG, PDOK-luchtfoto en AHN. Zie het [catalogusitem](sarphatistraat-470-amsterdam.json) voor de bronlinks.
 
-Fijne raamroeden, opschriften en losse stoepobjecten vallen weg op printschaal. Blinde en gedeelde muren blijven vlak. Onduidelijke details aan de achterzijde zijn niet afzonderlijk uitgewerkt. Bij de geometriecontrole zijn de voet, de gesloten randen en de overhang van de GLB en STL getoetst. De controle op herhaalbaarheid vergelijkt de bestanden byte voor byte.
+## Bestanden
 
-## Genereren
-
-`node scripts/generate-sarphatistraat-470-amsterdam.mjs` bouwt met `grachtenpand.mjs`, `rokin-zuid.mjs` en `efteling-kit.mjs` de bestanden `sarphatistraat-470-amsterdam.glb`, `sarphatistraat-470-amsterdam.json` en `sarphatistraat-470-amsterdam-1-1000.stl`. De STL op schaal 1:1000 meet 120.8 × 98.2 × 22.5 mm en bevat 1932 driehoeken. Manifold-status is `NoError`.
-
-Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De overige bronnen zijn de BAG, de PDOK-luchtfoto, het AHN en de panoramabeelden van Amsterdam. De bronlinks staan in het catalogusbestand.
+- [sarphatistraat-470-amsterdam.glb](sarphatistraat-470-amsterdam.glb) voor de kaart
+- [sarphatistraat-470-amsterdam-1-1000.stl](sarphatistraat-470-amsterdam-1-1000.stl) voor de print
+- [Generator](../../scripts/generate-sarphatistraat-470-amsterdam.mjs)

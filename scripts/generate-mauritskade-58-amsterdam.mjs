@@ -1,6 +1,8 @@
-// Mauritskade 58 in Amsterdam. RD-assen, lokale meters.
+// Metis Montessori Lyceum · historische HBS in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
+import { closeRoofContacts } from "./stationsomgeving.mjs";
+import { dome, hull } from "./efteling-kit.mjs";
 
 const survey = {
   id: "0363100012155611",
@@ -1091,22 +1093,259 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[17.389,24.279],[-14.134,13.869]],
-    margin: 0.24,
-    bays: 15,
-    entrance: 7,
-    storeys: [[0.53,2.8,0.72],[3.99,5.79,0.65],[6.8,8.61,0.65],[9.62,11.42,0.65],[12.43,14.24,0.65],[15.25,17.05,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 17.69,
-    sill: false,
-    ledge: 3.32,
+    line: [[17.4,24.3],[9.54,21.68]],
+    margin: 0.5,
+    bays: 3,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.64,3,0.76],[6.87,10.34,0.64,3,0.76],[11.48,15.47,0.64,3,0.76]],
+    depth: 0.49,
+    bands: [6.42,11.04,16.84],
+    pilasters: 0,
+  },
+  {
+    line: [[14.94,23.638],[11.905,22.626]],
+    margin: 0.41,
+    bays: 1,
+    entrance: -1,
+    storeys: [[17.67,19.67,0.62,1,0.91]],
+    depth: 0.49,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-3.3,17.4],[-11.25,14.91]],
+    margin: 0.5,
+    bays: 3,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.64,3,0.76],[6.87,10.34,0.64,3,0.76],[11.48,15.47,0.64,3,0.76]],
+    depth: 0.49,
+    bands: [6.42,11.04,16.84],
+    pilasters: 0,
+  },
+  {
+    line: [[-5.793,16.776],[-8.847,15.82]],
+    margin: 0.41,
+    bays: 1,
+    entrance: -1,
+    storeys: [[17.67,19.67,0.62,1,0.91]],
+    depth: 0.49,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-19.0,4.3],[-15.44,-3.63]],
+    margin: 0.5,
+    bays: 3,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.64,3,0.76],[6.87,10.34,0.64,3,0.76],[11.48,15.47,0.64,3,0.76]],
+    depth: 0.49,
+    bands: [6.42,11.04,16.84],
+    pilasters: 0,
+  },
+  {
+    line: [[-18.012,1.733],[-16.702,-1.186]],
+    margin: 0.41,
+    bays: 1,
+    entrance: -1,
+    storeys: [[17.67,19.67,0.62,1,0.91]],
+    depth: 0.49,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-6.98,-22.46],[-3.6,-30.0]],
+    margin: 0.5,
+    bays: 3,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.64,3,0.76],[6.87,10.34,0.64,3,0.76],[11.48,15.47,0.64,3,0.76]],
+    depth: 0.49,
+    bands: [6.42,11.04,16.84],
+    pilasters: 0,
+  },
+  {
+    line: [[-6.081,-24.831],[-4.772,-27.751]],
+    margin: 0.41,
+    bays: 1,
+    entrance: -1,
+    storeys: [[17.67,19.67,0.62,1,0.91]],
+    depth: 0.49,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[9.54,21.68],[-3.3,17.4]],
+    margin: 0.5,
+    bays: 4,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.7,4,0.64],[6.87,10.34,0.7,4,0.64],[11.48,15.47,0.7,4,0.64]],
+    depth: 0.49,
+    bands: [6.42,11.04,16.84],
+    pilasters: 4,
+  },
+  {
+    line: [[-15.44,-3.63],[-6.98,-22.46]],
+    margin: 0.5,
+    bays: 6,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.68,6,0.64],[6.87,10.34,0.68,6,0.64],[11.48,15.47,0.68,6,0.64]],
+    depth: 0.49,
+    bands: [6.42,11.04,16.84],
+    pilasters: 6,
+  },
+  {
+    line: [[-3.6,-30.0],[13.0,-22.6]],
+    margin: 0.36,
+    bays: 6,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,6,0.63],[6.87,10.34,0.61,6,0.63],[11.48,15.47,0.61,6,0.63]],
+    depth: 0.46,
+    bands: [16.05],
+    pilasters: 0,
+  },
+  {
+    line: [[13.0,-22.6],[9.5,-14.9]],
+    margin: 0.36,
+    bays: 3,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,3,0.63],[6.87,10.34,0.61,3,0.63],[11.48,15.47,0.61,3,0.63]],
+    depth: 0.46,
+    bands: [16.05],
+    pilasters: 0,
+  },
+  {
+    line: [[7.7,-15.7],[5.4,-10.3]],
+    margin: 0.36,
+    bays: 2,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,2,0.63],[6.87,10.34,0.61,2,0.63]],
+    depth: 0.46,
+    bands: [10.92],
+    pilasters: 0,
+  },
+  {
+    line: [[3.1,-9.4],[-1.0,-11.0]],
+    margin: 0.36,
+    bays: 1,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,1,0.63],[6.87,10.34,0.61,1,0.63],[11.48,15.47,0.61,1,0.63]],
+    depth: 0.46,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-1.0,-11.0],[-5.7,-0.3]],
+    margin: 0.36,
+    bays: 4,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,4,0.63],[6.87,10.34,0.61,4,0.63],[11.48,15.47,0.61,4,0.63]],
+    depth: 0.46,
+    bands: [16.05],
+    pilasters: 0,
+  },
+  {
+    line: [[-2.3,0.1],[-0.5,3.7]],
+    margin: 0.36,
+    bays: 1,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,1,0.63],[6.87,10.34,0.61,1,0.63]],
+    depth: 0.46,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-1.9,6.9],[7.0,9.8]],
+    margin: 0.36,
+    bays: 3,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,3,0.63],[6.87,10.34,0.61,3,0.63],[11.48,15.47,0.61,3,0.63]],
+    depth: 0.46,
+    bands: [16.05],
+    pilasters: 0,
+  },
+  {
+    line: [[7.0,9.8],[8.0,6.7]],
+    margin: 0.36,
+    bays: 1,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,1,0.63],[6.87,10.34,0.61,1,0.63]],
+    depth: 0.46,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[9.9,5.6],[15.3,7.4]],
+    margin: 0.36,
+    bays: 2,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,2,0.63],[6.87,10.34,0.61,2,0.63]],
+    depth: 0.46,
+    bands: [10.92],
+    pilasters: 0,
+  },
+  {
+    line: [[16.1,5.1],[22.9,7.3]],
+    margin: 0.36,
+    bays: 2,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,2,0.63],[6.87,10.34,0.61,2,0.63],[11.48,15.47,0.61,2,0.63]],
+    depth: 0.46,
+    bands: [16.05],
+    pilasters: 0,
+  },
+  {
+    line: [[22.9,7.3],[17.4,24.3]],
+    margin: 0.36,
+    bays: 6,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,6,0.63],[6.87,10.34,0.61,6,0.63],[11.48,15.47,0.61,6,0.63]],
+    depth: 0.46,
+    bands: [16.05],
+    pilasters: 0,
+  },
+  {
+    line: [[-16.7,13.1],[-18.2,9.0]],
+    margin: 0.36,
+    bays: 1,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,1,0.63],[6.87,10.34,0.61,1,0.63],[11.48,15.47,0.61,1,0.63]],
+    depth: 0.46,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-18.2,9.0],[-19.7,6.5]],
+    margin: 0.36,
+    bays: 1,
+    entrance: -1,
+    storeys: [[1.28,5.73,0.61,1,0.63],[6.87,10.34,0.61,1,0.63],[11.48,15.47,0.61,1,0.63]],
+    depth: 0.46,
+    bands: [],
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+const additions = [];
+// Geveltoppen met natuurstenen schouders en verdikte bekroningen.
+additions.push(hull([[15.69,23.066,9.45],[11.649,21.719,9.45],[11.971,20.751,9.45],[16.012,22.098,9.45],[17.385,24.464,12.6],[9.454,21.82,12.6],[10.276,19.353,12.6],[18.207,21.997,12.6],[17.385,24.464,18.07],[9.454,21.82,18.07],[10.276,19.353,18.07],[18.207,21.997,18.07],[14.586,23.499,22.34],[12.271,22.728,22.34],[13.075,20.318,22.34],[15.39,21.089,22.34]]));
+additions.push(dome([13.830499653259194,21.908501040222415], [[0.83,20],[0.83,22.57],[0.52,23.92]], 8));
+additions.push(dome([17.245759526241045,23.04692099788303], [[0.55,15],[0.55,18.78],[0.48,19.47]], 8));
+additions.push(dome([10.415239780277345,20.7700810825618], [[0.55,15],[0.55,18.78],[0.48,19.47]], 8));
+additions.push(hull([[-5.054,16.19,9.45],[-9.119,14.917,9.45],[-8.814,13.944,9.45],[-4.749,15.217,9.45],[-3.334,17.557,12.6],[-11.312,15.058,12.6],[-10.535,12.577,12.6],[-2.557,15.076,12.6],[-3.334,17.557,18.07],[-11.312,15.058,18.07],[-10.535,12.577,18.07],[-2.557,15.076,18.07],[-6.15,16.644,22.34],[-8.478,15.914,22.34],[-7.719,13.491,22.34],[-5.39,14.22,22.34]]));
+additions.push(dome([-6.934265327989175,15.067112191772665], [[0.83,20],[0.83,22.57],[0.52,23.92]], 8));
+additions.push(dome([-3.49883014411338,16.14311641917527], [[0.55,15],[0.55,18.78],[0.48,19.47]], 8));
+additions.push(dome([-10.36970051186497,13.991107964370059], [[0.55,15],[0.55,18.78],[0.48,19.47]], 8));
+additions.push(hull([[-17.518,2.536,9.45],[-15.773,-1.35,9.45],[-14.842,-0.932,9.45],[-16.587,2.954,9.45],[-19.078,4.083,12.6],[-15.654,-3.544,12.6],[-13.282,-2.479,12.6],[-16.706,5.148,12.6],[-19.078,4.083,18.07],[-15.654,-3.544,18.07],[-13.282,-2.479,18.07],[-16.706,5.148,18.07],[-17.838,1.395,22.34],[-16.839,-0.831,22.34],[-14.522,0.209,22.34],[-15.521,2.435,22.34]]));
+additions.push(dome([-16.179992730823393,0.8018885092394342], [[0.83,20],[0.83,22.57],[0.52,23.92]], 8));
+additions.push(dome([-17.65437749684266,4.086121990849765], [[0.55,15],[0.55,18.78],[0.48,19.47]], 8));
+additions.push(dome([-14.705607964804127,-2.482344972370897], [[0.55,15],[0.55,18.78],[0.48,19.47]], 8));
+additions.push(hull([[-5.586,-24.029,9.45],[-3.844,-27.916,9.45],[-2.913,-27.499,9.45],[-4.656,-23.611,9.45],[-7.146,-22.481,12.6],[-3.726,-30.11,12.6],[-1.354,-29.046,12.6],[-4.773,-21.418,12.6],[-7.146,-22.481,18.07],[-3.726,-30.11,18.07],[-1.354,-29.046,18.07],[-4.773,-21.418,18.07],[-5.908,-25.17,22.34],[-4.91,-27.396,22.34],[-2.592,-26.357,22.34],[-3.59,-24.131,22.34]]));
+additions.push(dome([-4.249739370052955,-25.763676269334084], [[0.83,20],[0.83,22.57],[0.52,23.92]], 8));
+additions.push(dome([-5.722340624787429,-22.47864270108026], [[0.55,15],[0.55,18.78],[0.48,19.47]], 8));
+additions.push(dome([-2.7771381153184818,-29.048709837587907], [[0.55,15],[0.55,18.78],[0.48,19.47]], 8));
+
+await cityBlock(closeRoofContacts(survey, additions), facades, [], {
   slug: "mauritskade-58-amsterdam",
-  name: "Mauritskade 58",
-  description: "De gevel aan de waterzijde is circa 33,2 m breed met een uitstekende daklijst. Het model heeft 15 vensterassen en 6 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-30_11-08-39_00136/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  name: "Metis Montessori Lyceum · historische HBS",
+  description: "De twee bekroonde geveltoppen omkaderen de middenpartij met vier brede vensterassen. Aan de zijgevel keert de top terug. De traveeën hebben per verdieping een eigen boog en borstwering. Het nulpunt ligt op de BAG-centroïde. De assen wijzen naar het RD-oosten en -noorden. Raamdetails en ornamenten zijn vereenvoudigd voor 1:1000.",
+  references: ["https://www.gevelreclames.nl/Amsterdam_350.jaar.schoolgebouwen.htm","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-30_11-08-39_00136/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-20_10-43-25_02763/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });
