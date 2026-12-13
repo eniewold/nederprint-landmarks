@@ -1,0 +1,110 @@
+// Kerkstraat 409 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178140",
+  origin: [121804.44,486259.76],
+  groundHeight: 44.518,
+  groundSamplePoints: [[2.361,-7.681],[3.288,-7.414],[1.433,-7.947],[2.651,-8.69]],
+  groundNapM: 1.528,
+  parts: [
+  {
+    vertices: [
+      [3.844,-5.85,-0.55],
+      [0.133,-6.915,-0.55],
+      [-3.934,5.609,-0.55],
+      [0.047,6.825,-0.55],
+      [-3.473,4.19,-0.55],
+      [-0.835,6.555,-0.55],
+      [2.181,-6.327,-0.55],
+      [-0.835,6.555,3.255],
+      [-3.934,5.609,3.155],
+      [-3.473,4.19,3.389],
+      [-1.349,5.162,12.875],
+      [-1.349,5.162,3.412],
+      [-3.473,4.19,10.294],
+      [3.844,-5.85,10.757],
+      [0.047,6.825,10.86],
+      [-0.835,6.555,11.89],
+      [0.133,-6.915,10.319],
+      [2.181,-6.327,12.687],
+      [-0.51,5.546,11.857],
+      [-0.51,5.546,3.421],
+    ],
+    faces: [
+      [6,1,4],
+      [4,2,5],
+      [4,3,0],
+      [0,6,4],
+      [3,4,5],
+      [2,8,5],
+      [7,5,8],
+      [8,2,4],
+      [4,9,8],
+      [9,12,11],
+      [10,11,12],
+      [3,14,13],
+      [13,0,3],
+      [7,15,14],
+      [3,5,7],
+      [7,14,3],
+      [16,1,6],
+      [6,17,16],
+      [9,4,1],
+      [9,16,12],
+      [16,9,1],
+      [13,6,0],
+      [6,13,17],
+      [11,10,18],
+      [18,19,11],
+      [15,7,19],
+      [19,18,15],
+      [9,11,8],
+      [7,8,11],
+      [19,7,11],
+      [17,10,12],
+      [12,16,17],
+      [13,14,18],
+      [10,17,13],
+      [15,18,14],
+      [18,10,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.133,-6.916],[3.843,-5.85]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.11,0.72],[5.19,7.46,0.58],[8.36,10.62,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.26,
+    sill: true,
+    ledge: 4.63,
+  },
+  {
+    line: [[0.047,6.824],[-3.934,5.609]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.59,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-409-amsterdam",
+  name: "Kerkstraat 409 (Amsterdam)",
+  description: "Kerkstraat 409 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01315/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

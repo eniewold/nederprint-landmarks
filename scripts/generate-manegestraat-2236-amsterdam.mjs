@@ -1,0 +1,110 @@
+// Manegestraat 22–36 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182996",
+  origin: [122328.18,486356.14],
+  groundHeight: 43.976,
+  groundSamplePoints: [[8.006,2.127],[7.697,3.176],[8.314,1.078],[9.013,2.423]],
+  groundNapM: 0.986,
+  parts: [
+  {
+    vertices: [
+      [6.09,3.845,-0.55],
+      [7.325,-0.349,-0.55],
+      [-3.228,-3.41,-0.55],
+      [-3.823,-1.36,-0.55],
+      [-8.434,-2.698,-0.55],
+      [-9.058,-0.548,-0.55],
+      [-4.309,0.83,-0.55],
+      [-3.806,-1.417,-0.55],
+      [6.09,3.845,14.849],
+      [-4.309,0.83,11.867],
+      [-4.309,0.83,14.641],
+      [-3.676,-1.39,11.817],
+      [-3.676,-1.39,14.643],
+      [-9.058,-0.548,12.185],
+      [-8.434,-2.698,12.136],
+      [-3.823,-1.36,11.827],
+      [7.325,-0.349,14.855],
+      [-3.228,-3.41,14.644],
+      [-3.806,-1.417,11.826],
+      [-3.806,-1.417,14.641],
+    ],
+    faces: [
+      [3,0,1],
+      [1,2,7],
+      [3,4,5],
+      [0,3,6],
+      [1,7,3],
+      [6,3,5],
+      [9,10,8],
+      [0,6,9],
+      [9,8,0],
+      [12,9,11],
+      [9,12,10],
+      [14,5,4],
+      [5,14,13],
+      [15,4,3],
+      [4,15,14],
+      [0,8,1],
+      [16,1,8],
+      [5,13,9],
+      [9,6,5],
+      [17,2,1],
+      [1,16,17],
+      [18,3,7],
+      [3,18,15],
+      [18,19,12],
+      [12,11,18],
+      [18,7,2],
+      [18,17,19],
+      [17,18,2],
+      [13,14,15],
+      [18,11,15],
+      [9,13,15],
+      [9,15,11],
+      [8,10,12],
+      [17,16,12],
+      [12,19,17],
+      [8,12,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.328,-0.352],[6.093,3.843]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.09,0.72],[5.17,7.57,0.58],[8.47,10.87,0.58],[11.77,14.17,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 14.81,
+    sill: true,
+    ledge: 4.61,
+  },
+  {
+    line: [[-8.431,-2.7],[-3.82,-1.363]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.31,0.521],[5.39,7.86,0.521],[8.76,11.22,0.521]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "manegestraat-2236-amsterdam",
+  name: "Manegestraat 22–36 (Amsterdam)",
+  description: "Manegestraat 22–36 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004252?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Utrechtsedwarsstraat 13 (Amsterdam)",
+  "file": "utrechtsedwarsstraat-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121615.78,
+    486037.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.16,
+  "groundSamplePoints": [
+    [
+      2.695,
+      -9.297
+    ],
+    [
+      7.241,
+      -7.946
+    ],
+    [
+      -1.851,
+      -10.647
+    ],
+    [
+      2.994,
+      -10.303
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178552"
+  ],
+  "description": "Utrechtsedwarsstraat 13 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.17,
+    "highestPointM": 16.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track05_Sphere_00023/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005178?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178552"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsedwarsstraat-13-amsterdam-1-1000.stl"
+  ]
+}

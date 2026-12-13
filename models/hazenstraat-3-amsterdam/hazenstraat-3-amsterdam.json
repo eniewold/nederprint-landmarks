@@ -1,0 +1,56 @@
+{
+  "name": "Hazenstraat 3 (Amsterdam)",
+  "file": "hazenstraat-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120448.82,
+    487119.06
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.978,
+  "groundSamplePoints": [
+    [
+      -3.741,
+      -1.595
+    ],
+    [
+      -4.094,
+      -0.711
+    ],
+    [
+      -3.388,
+      -2.478
+    ],
+    [
+      -4.716,
+      -1.985
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168982"
+  ],
+  "description": "Hazenstraat 3 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.988,
+    "highestPointM": 12.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00555/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003353?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168982"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hazenstraat-3-amsterdam-1-1000.stl"
+  ]
+}

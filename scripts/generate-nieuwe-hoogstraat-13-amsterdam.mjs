@@ -1,0 +1,110 @@
+// Nieuwe Hoogstraat 13 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182331",
+  origin: [121797.39,487109.77],
+  groundHeight: 44.347,
+  groundSamplePoints: [[3.193,7.935],[4.549,7.349],[1.836,8.521],[3.609,8.899]],
+  groundNapM: 1.357,
+  parts: [
+  {
+    vertices: [
+      [-5.408,-5.006,-0.55],
+      [-5.587,-4.943,-0.55],
+      [-0.056,7.869,-0.55],
+      [5.511,5.471,-0.55],
+      [0.39,-7.785,-0.55],
+      [-5.507,-5.231,-0.55],
+      [-5.408,-5.006,14.801],
+      [-5.507,-5.231,14.801],
+      [1.63,7.143,-0.55],
+      [4.686,3.336,-0.55],
+      [-5.587,-4.943,14.802],
+      [5.511,5.471,3.995],
+      [1.63,7.143,3.9],
+      [2.893,3.771,14.789],
+      [2.893,3.771,3.96],
+      [1.63,7.143,14.794],
+      [-0.056,7.869,14.797],
+      [0.39,-7.785,14.788],
+      [4.686,3.336,14.786],
+      [4.686,3.336,4.001],
+    ],
+    faces: [
+      [8,3,9],
+      [0,4,5],
+      [0,1,2],
+      [2,8,9],
+      [4,0,9],
+      [0,2,9],
+      [5,6,0],
+      [6,5,7],
+      [8,12,3],
+      [11,3,12],
+      [12,15,14],
+      [13,14,15],
+      [2,16,12],
+      [12,8,2],
+      [15,12,16],
+      [16,2,1],
+      [1,10,16],
+      [17,5,4],
+      [5,17,7],
+      [14,13,19],
+      [18,19,13],
+      [19,18,17],
+      [4,9,19],
+      [19,17,4],
+      [3,11,9],
+      [19,9,11],
+      [6,1,0],
+      [1,6,10],
+      [12,14,11],
+      [19,11,14],
+      [15,16,13],
+      [17,18,13],
+      [6,7,17],
+      [16,10,13],
+      [17,13,6],
+      [6,13,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.68,-5.157],[0.389,-7.786]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.79,0.672],[3.98,5.75,0.65],[6.76,8.54,0.65],[9.55,11.32,0.65],[12.33,14.11,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.75,
+    sill: false,
+    ledge: 3.31,
+  },
+  {
+    line: [[5.371,5.524],[-0.056,7.868]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.3,0.626]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-hoogstraat-13-amsterdam",
+  name: "Nieuwe Hoogstraat 13 (Amsterdam)",
+  description: "Nieuwe Hoogstraat 13 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03151/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003908?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

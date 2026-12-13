@@ -1,0 +1,57 @@
+{
+  "name": "ARTIS, Groote Museum (Amsterdam)",
+  "file": "plantage-middenlaan-41-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122709.87,
+    486582.08
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.074,
+  "groundSamplePoints": [
+    [
+      -14.48,
+      16.202
+    ],
+    [
+      -20.978,
+      19.936
+    ],
+    [
+      -7.982,
+      12.469
+    ],
+    [
+      -3.603,
+      9.75
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165614"
+  ],
+  "description": "ARTIS, Groote Museum, Plantage Middenlaan 41 in Amsterdam. De lange museumgevel heeft twee hoge bouwlagen met een smalle tussenstrook. De eindpartijen en de halfronde uitbouw aan de tuin zijn geleed, met een eigen kap op de uitbouw.",
+  "realWorld": {
+    "groundNapM": 1.084,
+    "highestPointM": 19.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00983/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00975/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00979/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165614"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-middenlaan-41-amsterdam-1-1000.stl"
+  ]
+}

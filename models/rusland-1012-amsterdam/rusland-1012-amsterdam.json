@@ -1,0 +1,56 @@
+{
+  "name": "Rusland 10–12 (Amsterdam)",
+  "file": "rusland-1012-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121561.69,
+    487018.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.835,
+  "groundSamplePoints": [
+    [
+      1.747,
+      5.425
+    ],
+    [
+      0.054,
+      5.954
+    ],
+    [
+      3.439,
+      4.896
+    ],
+    [
+      2.06,
+      6.427
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177869"
+  ],
+  "description": "Rusland 10–12 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.845,
+    "highestPointM": 12.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00103/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004432?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177869"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rusland-1012-amsterdam-1-1000.stl"
+  ]
+}

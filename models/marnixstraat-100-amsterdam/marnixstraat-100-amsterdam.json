@@ -1,0 +1,56 @@
+{
+  "name": "Marnixstraat 100 (Amsterdam)",
+  "file": "marnixstraat-100-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120406.99,
+    488018.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.386,
+  "groundSamplePoints": [
+    [
+      -2.03,
+      -3.968
+    ],
+    [
+      -5.276,
+      -2.679
+    ],
+    [
+      1.215,
+      -5.256
+    ],
+    [
+      -2.418,
+      -4.944
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173505"
+  ],
+  "description": "Marnixstraat 100 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.396,
+    "highestPointM": 18.42
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00143/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173505"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-100-amsterdam-1-1000.stl"
+  ]
+}

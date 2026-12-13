@@ -1,0 +1,47 @@
+{
+  "name": "Waterlooplein 31–123 (Amsterdam)",
+  "file": "waterlooplein-31123-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121941.18,
+    486888.5
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.675,
+  "groundSamplePoints": [
+    [
+      -19.042,
+      -8.829
+    ],
+    [
+      -19.633,
+      -9.697
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165554"
+  ],
+  "description": "Waterlooplein 31–123 in Amsterdam. 7 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.685,
+    "highestPointM": 27.92
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03751/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001658/pano_0000_001081/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004822?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "waterlooplein-31123-amsterdam-1-1000.stl"
+  ]
+}

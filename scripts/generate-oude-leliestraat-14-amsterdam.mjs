@@ -1,0 +1,105 @@
+// Oude Leliestraat 14 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167662",
+  origin: [121043.1,487551.97],
+  groundHeight: 44.468,
+  groundSamplePoints: [[-3.325,-6.337],[-4.252,-5.949],[-2.399,-6.726],[-3.732,-7.306]],
+  groundNapM: 1.478,
+  parts: [
+  {
+    vertices: [
+      [0.96,5.887,-0.55],
+      [4.652,4.309,-0.55],
+      [-0.949,-5.862,-0.55],
+      [-4.655,-4.307,-0.55],
+      [-0.257,3.678,-0.55],
+      [3.263,4.903,-0.55],
+      [3.358,1.958,-0.55],
+      [-2.613,-5.163,-0.55],
+      [3.263,4.903,1.257],
+      [0.96,5.887,1.222],
+      [-0.257,3.678,10.037],
+      [-0.257,3.678,1.218],
+      [-4.655,-4.307,10.452],
+      [-2.613,-5.163,14.011],
+      [-0.949,-5.862,10.739],
+      [1.938,2.634,13.965],
+      [1.938,2.634,9.319],
+      [1.938,2.634,1.252],
+      [3.263,4.903,9.331],
+      [3.358,1.958,9.346],
+      [4.652,4.309,9.358],
+      [3.358,1.958,11.1],
+    ],
+    faces: [
+      [6,2,7],
+      [7,3,4],
+      [4,0,5],
+      [5,1,6],
+      [6,7,4],
+      [4,5,6],
+      [0,9,5],
+      [8,5,9],
+      [11,4,3],
+      [11,12,10],
+      [12,11,3],
+      [11,0,4],
+      [0,11,9],
+      [12,3,7],
+      [7,13,12],
+      [14,7,2],
+      [7,14,13],
+      [11,10,16],
+      [16,17,11],
+      [15,16,10],
+      [16,8,17],
+      [8,16,18],
+      [1,20,19],
+      [19,6,1],
+      [8,18,20],
+      [1,5,8],
+      [8,20,1],
+      [19,21,14],
+      [2,6,19],
+      [19,14,2],
+      [16,15,21],
+      [21,19,16],
+      [9,11,17],
+      [17,8,9],
+      [12,15,10],
+      [15,12,13],
+      [13,14,21],
+      [21,15,13],
+      [20,18,19],
+      [16,19,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.656,-4.315],[-0.95,-5.87]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.27,0.72],[5.35,7.78,0.58],[8.68,11.11,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.75,
+    sill: true,
+    ledge: 4.79,
+    top: {"center":2.01,"width":2.94,"peak":14.14,"eave":11.6,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oude-leliestraat-14-amsterdam",
+  name: "Oude Leliestraat 14 (Amsterdam)",
+  description: "Oude Leliestraat 14 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track11_Sphere_00014/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004762?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

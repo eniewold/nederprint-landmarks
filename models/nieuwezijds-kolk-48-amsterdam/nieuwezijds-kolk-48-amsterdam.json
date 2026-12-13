@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwezijds Kolk 4–8 (Amsterdam)",
+  "file": "nieuwezijds-kolk-48-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121484.7,
+    487727.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.222,
+  "groundSamplePoints": [
+    [
+      -1,
+      -8.336
+    ],
+    [
+      -5.407,
+      -8.165
+    ],
+    [
+      3.406,
+      -8.507
+    ],
+    [
+      -1.041,
+      -9.385
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179962"
+  ],
+  "description": "Nieuwezijds Kolk 4–8 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.232,
+    "highestPointM": 15.39
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004689?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179962"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-kolk-48-amsterdam-1-1000.stl"
+  ]
+}

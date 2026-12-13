@@ -1,0 +1,57 @@
+{
+  "name": "Kerkstraat 405 (Amsterdam)",
+  "file": "kerkstraat-405-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121794.5,
+    486259.58
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.578,
+  "groundSamplePoints": [
+    [
+      3.222,
+      -10.188
+    ],
+    [
+      1.403,
+      -10.729
+    ],
+    [
+      5.041,
+      -9.646
+    ],
+    [
+      3.522,
+      -11.194
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170923"
+  ],
+  "description": "Kerkstraat 405 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.588,
+    "highestPointM": 18.35
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track09_Sphere_00032/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170923"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-405-amsterdam-1-1000.stl"
+  ]
+}

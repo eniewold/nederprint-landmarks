@@ -1,0 +1,107 @@
+// Buiten Brouwersstraat 4 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167532",
+  origin: [121239.99,488250.65],
+  groundHeight: 44.99,
+  groundSamplePoints: [[4.448,-2.754],[3.967,-3.538],[4.929,-1.97],[5.343,-3.304]],
+  groundNapM: 2.0,
+  parts: [
+  {
+    vertices: [
+      [4.261,-0.486,-0.55],
+      [2.337,-3.623,-0.55],
+      [-3.378,-0.619,-0.55],
+      [-2.184,1.098,-0.55],
+      [-4.265,2.518,-0.55],
+      [-2.973,3.89,-0.55],
+      [-2.561,1.356,-0.55],
+      [-0.946,2.664,-0.55],
+      [3.433,-1.836,-0.55],
+      [2.337,-3.623,10.957],
+      [3.433,-1.836,14.483],
+      [-4.265,2.518,9.965],
+      [-2.561,1.356,9.931],
+      [-0.946,2.664,9.964],
+      [-2.973,3.89,10.0],
+      [-2.184,1.098,14.091],
+      [-3.378,-0.619,10.585],
+      [4.261,-0.486,11.844],
+      [-0.946,2.664,11.812],
+      [-2.561,1.356,14.153],
+      [-2.317,1.544,14.587],
+      [-2.317,1.544,14.632],
+      [-2.317,1.544,9.935],
+    ],
+    faces: [
+      [6,4,5],
+      [8,7,0],
+      [3,1,2],
+      [7,6,5],
+      [3,7,8],
+      [1,3,8],
+      [6,7,3],
+      [8,10,9],
+      [9,1,8],
+      [12,4,6],
+      [4,12,11],
+      [5,14,13],
+      [13,7,5],
+      [11,5,4],
+      [5,11,14],
+      [16,3,2],
+      [3,16,15],
+      [16,2,1],
+      [1,9,16],
+      [0,17,8],
+      [10,8,17],
+      [13,18,17],
+      [0,7,13],
+      [13,17,0],
+      [12,6,3],
+      [12,15,19],
+      [15,12,3],
+      [21,10,20],
+      [22,20,18],
+      [18,13,22],
+      [12,19,22],
+      [20,22,19],
+      [21,20,19],
+      [10,17,18],
+      [18,20,10],
+      [14,11,22],
+      [22,13,14],
+      [12,22,11],
+      [21,19,15],
+      [15,16,9],
+      [15,10,21],
+      [10,15,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.335,-3.616],[4.26,-0.48]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.37,3.75,0.72],[4.82,7.64,0.65],[8.65,11.46,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.38,
+    sill: false,
+    ledge: 4.43,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "buiten-brouwersstraat-4-amsterdam",
+  name: "Buiten Brouwersstraat 4 (Amsterdam)",
+  description: "Buiten Brouwersstraat 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02529/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003034?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

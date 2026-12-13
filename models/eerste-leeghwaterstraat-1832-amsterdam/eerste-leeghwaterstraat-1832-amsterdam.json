@@ -1,0 +1,55 @@
+{
+  "name": "Eerste Leeghwaterstraat 18–32 (Amsterdam)",
+  "file": "eerste-leeghwaterstraat-1832-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123826.16,
+    486982.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.799,
+  "groundSamplePoints": [
+    [
+      3.247,
+      3.213
+    ],
+    [
+      7.492,
+      -1.067
+    ],
+    [
+      -0.997,
+      7.493
+    ],
+    [
+      3.993,
+      3.952
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185676"
+  ],
+  "description": "Eerste Leeghwaterstraat 18–32 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.809,
+    "highestPointM": 11.55
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002549?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185676"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-leeghwaterstraat-1832-amsterdam-1-1000.stl"
+  ]
+}

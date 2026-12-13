@@ -1,0 +1,56 @@
+{
+  "name": "Elandsstraat 125 (Amsterdam)",
+  "file": "elandsstraat-125-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120457.84,
+    487039.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.478,
+  "groundSamplePoints": [
+    [
+      -3.958,
+      8.662
+    ],
+    [
+      -2.883,
+      9.183
+    ],
+    [
+      -5.032,
+      8.141
+    ],
+    [
+      -4.416,
+      9.606
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170133"
+  ],
+  "description": "Elandsstraat 125 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.488,
+    "highestPointM": 11.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00020/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002819?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170133"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsstraat-125-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Korte Keizersstraat 8 (Amsterdam)",
+  "file": "korte-keizersstraat-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121997.59,
+    487151.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.844,
+  "groundSamplePoints": [
+    [
+      4.484,
+      4.222
+    ],
+    [
+      3.529,
+      5.103
+    ],
+    [
+      5.44,
+      3.342
+    ],
+    [
+      5.196,
+      4.994
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171393"
+  ],
+  "description": "Korte Keizersstraat 8 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.854,
+    "highestPointM": 15.01
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00946/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004074?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171393"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-keizersstraat-8-amsterdam-1-1000.stl"
+  ]
+}

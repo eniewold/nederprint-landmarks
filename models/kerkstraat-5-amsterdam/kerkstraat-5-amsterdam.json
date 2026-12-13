@@ -1,0 +1,55 @@
+{
+  "name": "Kerkstraat 5 (Amsterdam)",
+  "file": "kerkstraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120743.45,
+    486602.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.692,
+  "groundSamplePoints": [
+    [
+      2.465,
+      2.548
+    ],
+    [
+      1.567,
+      3.468
+    ],
+    [
+      3.362,
+      1.629
+    ],
+    [
+      3.216,
+      3.282
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174675"
+  ],
+  "description": "Kerkstraat 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.702,
+    "highestPointM": 9.81
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174675"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-5-amsterdam-1-1000.stl"
+  ]
+}

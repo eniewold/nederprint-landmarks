@@ -1,0 +1,110 @@
+// Prinsengracht 617 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174755",
+  origin: [120683.3,486745.09],
+  groundHeight: 43.506,
+  groundSamplePoints: [[-0.261,-5.351],[-3.624,-5.116],[3.103,-5.587],[-0.334,-6.399]],
+  groundNapM: 0.516,
+  parts: [
+  {
+    vertices: [
+      [6.561,-4.49,-0.55],
+      [-6.893,-3.55,-0.55],
+      [-6.496,4.428,-0.55],
+      [6.751,3.612,-0.55],
+      [6.672,0.249,-0.55],
+      [-1.713,-3.912,-0.55],
+      [-0.962,4.088,-0.55],
+      [-0.962,4.088,7.209],
+      [-0.962,4.088,6.838],
+      [-6.496,4.428,7.336],
+      [6.751,3.612,6.832],
+      [-6.893,-3.55,7.289],
+      [-1.713,-3.912,5.258],
+      [-1.713,-3.912,7.169],
+      [-1.276,0.745,10.906],
+      [-1.276,0.745,7.192],
+      [-1.565,-2.33,7.177],
+      [6.561,-4.49,5.185],
+      [6.672,0.249,10.908],
+      [-0.991,3.784,7.208],
+    ],
+    faces: [
+      [4,0,5],
+      [5,1,2],
+      [4,6,3],
+      [6,4,5],
+      [6,5,2],
+      [2,9,8],
+      [8,6,2],
+      [7,8,9],
+      [6,8,10],
+      [10,3,6],
+      [12,1,5],
+      [12,13,11],
+      [1,12,11],
+      [14,15,16],
+      [12,16,13],
+      [11,2,1],
+      [2,11,9],
+      [17,5,0],
+      [5,17,12],
+      [3,10,4],
+      [18,4,10],
+      [15,14,19],
+      [7,19,8],
+      [4,18,17],
+      [17,0,4],
+      [11,13,16],
+      [7,9,19],
+      [16,15,11],
+      [19,9,15],
+      [11,15,9],
+      [18,10,19],
+      [19,14,18],
+      [8,19,10],
+      [16,18,14],
+      [17,16,12],
+      [18,16,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.893,-3.534],[6.56,-4.475]],
+    margin: 0.44,
+    bays: 6,
+    entrance: 0,
+    storeys: [[0.53,2.99,0.553],[4.07,5.18,0.553]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 5.82,
+    sill: true,
+    ledge: 3.51,
+  },
+  {
+    line: [[6.75,3.628],[-6.497,4.444]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,3.9,0.545],[4.98,6.63,0.545]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-617-amsterdam",
+  name: "Prinsengracht 617 (Amsterdam)",
+  description: "Prinsengracht 617 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

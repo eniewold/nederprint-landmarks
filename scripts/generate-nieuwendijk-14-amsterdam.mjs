@@ -1,0 +1,110 @@
+// Nieuwendijk 14 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179605",
+  origin: [121478.99,487970.48],
+  groundHeight: 44.717,
+  groundSamplePoints: [[-1.841,2.639],[-3.708,1.581],[0.026,3.696],[-2.358,3.552]],
+  groundNapM: 1.727,
+  parts: [
+  {
+    vertices: [
+      [-4.91,-0.656,-0.55],
+      [1.562,3.009,-0.55],
+      [1.815,2.912,-0.55],
+      [2.699,3.406,-0.55],
+      [5.209,0.395,-0.55],
+      [-3.556,-3.555,-0.55],
+      [4.221,1.58,-0.55],
+      [-4.242,-2.086,-0.55],
+      [-4.386,-1.777,-0.55],
+      [3.402,2.562,-0.55],
+      [-4.242,-2.086,15.276],
+      [-3.556,-3.555,12.647],
+      [5.209,0.395,12.812],
+      [3.402,2.562,15.215],
+      [2.699,3.406,13.337],
+      [1.815,2.912,13.346],
+      [4.221,1.58,15.216],
+      [-4.386,-1.777,15.275],
+      [-4.91,-0.656,13.127],
+      [1.562,3.009,12.987],
+    ],
+    faces: [
+      [6,4,5],
+      [1,7,8],
+      [8,0,1],
+      [2,3,9],
+      [2,6,5],
+      [7,1,5],
+      [6,2,9],
+      [5,1,2],
+      [11,7,5],
+      [7,11,10],
+      [11,5,4],
+      [4,12,11],
+      [3,14,9],
+      [13,9,14],
+      [2,15,14],
+      [14,3,2],
+      [6,16,12],
+      [12,4,6],
+      [9,13,6],
+      [16,6,13],
+      [17,8,7],
+      [7,10,17],
+      [18,0,8],
+      [8,17,18],
+      [1,19,2],
+      [15,2,19],
+      [0,18,19],
+      [19,1,0],
+      [11,16,10],
+      [16,11,12],
+      [19,18,17],
+      [13,14,15],
+      [15,19,17],
+      [17,13,15],
+      [10,16,13],
+      [13,17,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.209,0.4],[2.559,3.579]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.84,0.72],[4.92,7.12,0.58],[8.02,10.23,0.58],[11.13,13.33,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.97,
+    sill: true,
+    ledge: 4.36,
+  },
+  {
+    line: [[2.559,3.579],[-4.91,-0.651]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,3.8,0.512],[4.88,7.06,0.512],[7.96,10.15,0.512],[11.05,13.23,0.512]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwendijk-14-amsterdam",
+  name: "Nieuwendijk 14 (Amsterdam)",
+  description: "Nieuwendijk 14 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02580/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

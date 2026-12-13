@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 219 (Amsterdam)",
+  "file": "kerkstraat-219-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121212.25,
+    486259.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.716,
+  "groundSamplePoints": [
+    [
+      -2.213,
+      -9.646
+    ],
+    [
+      -3.14,
+      -9.44
+    ],
+    [
+      -1.286,
+      -9.852
+    ],
+    [
+      -2.441,
+      -10.671
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175661"
+  ],
+  "description": "Kerkstraat 219 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.726,
+    "highestPointM": 12.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00327/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175661"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-219-amsterdam-1-1000.stl"
+  ]
+}

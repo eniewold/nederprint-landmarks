@@ -1,0 +1,55 @@
+{
+  "name": "Verversstraat 131 (Amsterdam)",
+  "file": "verversstraat-131-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121728.13,
+    486854.03
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.245,
+  "groundSamplePoints": [
+    [
+      -3.585,
+      2.405
+    ],
+    [
+      -4.393,
+      1.242
+    ],
+    [
+      -2.778,
+      3.567
+    ],
+    [
+      -4.448,
+      3.004
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178985"
+  ],
+  "description": "Verversstraat 131 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.255,
+    "highestPointM": 11.51
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005281?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178985"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "verversstraat-131-amsterdam-1-1000.stl"
+  ]
+}

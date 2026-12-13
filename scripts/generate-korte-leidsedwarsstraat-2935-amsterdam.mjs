@@ -1,0 +1,110 @@
+// Korte Leidsedwarsstraat 29–35 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173773",
+  origin: [120610.87,486474.2],
+  groundHeight: 44.101,
+  groundSamplePoints: [[-5.745,-4.859],[-1.726,-9.496],[-9.764,-0.221],[-6.538,-5.546]],
+  groundNapM: 1.111,
+  parts: [
+  {
+    vertices: [
+      [12.005,-5.908,-0.55],
+      [3.313,-13.263,-0.55],
+      [-12.761,5.286,-0.55],
+      [-3.903,12.708,-0.55],
+      [5.029,-11.812,-0.55],
+      [-11.092,6.685,-0.55],
+      [5.029,-11.812,13.774],
+      [5.029,-11.812,11.27],
+      [12.005,-5.908,13.838],
+      [4.331,-11.011,13.774],
+      [4.331,-11.011,11.264],
+      [-11.092,6.685,11.124],
+      [-12.761,5.286,11.175],
+      [3.313,-13.263,11.323],
+      [-3.903,12.708,13.839],
+      [-11.092,6.685,13.773],
+      [-1.479,-4.344,11.211],
+      [-1.479,-4.344,13.774],
+      [-2.045,-6.009,11.252],
+      [-2.045,-6.009,13.763],
+    ],
+    faces: [
+      [5,4,1],
+      [1,2,5],
+      [4,3,0],
+      [3,4,5],
+      [7,4,0],
+      [7,8,6],
+      [8,7,0],
+      [9,10,7],
+      [7,6,9],
+      [2,12,11],
+      [11,5,2],
+      [12,2,1],
+      [1,13,12],
+      [7,1,4],
+      [1,7,13],
+      [3,14,8],
+      [8,0,3],
+      [11,15,14],
+      [3,5,11],
+      [11,14,3],
+      [15,11,16],
+      [16,17,15],
+      [17,16,18],
+      [18,19,17],
+      [19,18,10],
+      [10,9,19],
+      [14,15,17],
+      [6,8,9],
+      [17,19,9],
+      [9,8,17],
+      [14,17,8],
+      [13,7,10],
+      [16,11,12],
+      [13,10,18],
+      [18,16,12],
+      [12,13,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-12.762,5.3],[3.313,-13.249]],
+    margin: 0.44,
+    bays: 8,
+    entrance: 4,
+    storeys: [[0.53,2.61,0.682],[3.8,5.36,0.65],[6.37,7.94,0.65],[8.95,10.51,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.15,
+    sill: false,
+    ledge: 3.13,
+  },
+  {
+    line: [[12.005,-5.908],[-3.903,12.708]],
+    margin: 0.44,
+    bays: 8,
+    entrance: -1,
+    storeys: [[0.53,3.27,0.681],[4.46,6.68,0.65],[7.69,9.92,0.65],[10.93,13.16,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korte-leidsedwarsstraat-2935-amsterdam",
+  name: "Korte Leidsedwarsstraat 29–35 (Amsterdam)",
+  description: "Korte Leidsedwarsstraat 29–35 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004079?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand"],
+});

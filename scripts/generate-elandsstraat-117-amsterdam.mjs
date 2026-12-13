@@ -1,0 +1,113 @@
+// Elandsstraat 117 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168959",
+  origin: [120482.2,487052.77],
+  groundHeight: 43.708,
+  groundSamplePoints: [[-3.434,7.367],[-2.648,7.714],[-4.22,7.021],[-3.857,8.328]],
+  groundNapM: 0.718,
+  parts: [
+  {
+    vertices: [
+      [4.851,-6.558,-0.55],
+      [3.131,-7.314,-0.55],
+      [1.769,-4.222,-0.55],
+      [0.057,-4.974,-0.55],
+      [-0.445,-3.691,-0.55],
+      [-4.46,5.427,-0.55],
+      [-1.08,6.914,-0.55],
+      [0.47,-4.793,-0.55],
+      [3.428,-3.327,-0.55],
+      [-4.46,5.427,11.217],
+      [-0.445,-3.691,11.336],
+      [-1.08,6.914,15.011],
+      [3.131,-7.314,11.926],
+      [4.851,-6.558,11.854],
+      [1.769,-4.222,11.754],
+      [0.057,-4.974,11.292],
+      [0.47,-4.793,11.755],
+      [0.47,-4.793,11.808],
+      [0.514,-4.771,11.806],
+      [3.428,-3.327,11.675],
+      [3.428,-3.327,15.142],
+    ],
+    faces: [
+      [0,1,2],
+      [4,7,3],
+      [4,5,6],
+      [8,0,2],
+      [7,4,2],
+      [4,6,8],
+      [8,2,4],
+      [9,5,4],
+      [4,10,9],
+      [5,9,6],
+      [11,6,9],
+      [13,1,0],
+      [1,13,12],
+      [14,2,1],
+      [1,12,14],
+      [15,4,3],
+      [4,15,10],
+      [17,18,16],
+      [19,20,18],
+      [6,11,19],
+      [19,8,6],
+      [20,19,11],
+      [8,19,0],
+      [13,0,19],
+      [14,7,2],
+      [16,14,17],
+      [7,14,16],
+      [15,3,7],
+      [7,16,15],
+      [19,18,14],
+      [12,13,14],
+      [17,14,18],
+      [19,14,13],
+      [11,9,10],
+      [18,20,10],
+      [15,16,10],
+      [11,10,20],
+      [18,10,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.317,6.825],[-4.461,5.439]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.37,0.72],[5.45,7.97,0.58],[8.87,11.39,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.03,
+    sill: true,
+    ledge: 4.89,
+  },
+  {
+    line: [[1.645,-4.263],[2.994,-7.351]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,4.27,0.72],[5.35,7.78,0.58],[8.68,11.11,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "elandsstraat-117-amsterdam",
+  name: "Elandsstraat 117 (Amsterdam)",
+  description: "Elandsstraat 117 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002819?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

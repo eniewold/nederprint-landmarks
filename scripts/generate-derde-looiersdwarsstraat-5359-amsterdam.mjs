@@ -1,0 +1,116 @@
+// Derde Looiersdwarsstraat 53–59 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174548",
+  origin: [120422.32,486865.29],
+  groundHeight: 43.507,
+  groundSamplePoints: [[-6.524,-3.539],[-5.758,-5.183],[-7.289,-1.894],[-7.476,-3.982]],
+  groundNapM: 0.517,
+  parts: [
+  {
+    vertices: [
+      [-6.83,0.317,-0.55],
+      [5.162,6.461,-0.55],
+      [6.634,3.296,-0.55],
+      [3.987,1.938,-0.55],
+      [5.574,-1.472,-0.55],
+      [-3.769,-6.262,-0.55],
+      [-5.895,0.796,-0.55],
+      [-2.306,-5.513,-0.55],
+      [5.162,6.461,11.148],
+      [-5.895,0.796,8.418],
+      [-5.895,0.796,11.16],
+      [-2.306,-5.513,8.472],
+      [-2.306,-5.513,11.138],
+      [3.987,1.938,11.141],
+      [6.634,3.296,11.138],
+      [-6.83,0.317,8.304],
+      [-3.769,-6.262,8.293],
+      [5.574,-1.472,11.129],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,7],
+      [6,5,0],
+      [1,3,6],
+      [5,6,7],
+      [7,6,3],
+      [9,10,8],
+      [1,6,9],
+      [9,8,1],
+      [10,9,11],
+      [11,12,10],
+      [14,3,2],
+      [3,14,13],
+      [1,8,14],
+      [14,2,1],
+      [16,0,5],
+      [0,16,15],
+      [3,13,17],
+      [17,4,3],
+      [11,7,4],
+      [11,17,12],
+      [17,11,4],
+      [16,5,7],
+      [7,11,16],
+      [0,15,6],
+      [9,6,15],
+      [8,10,13],
+      [13,14,8],
+      [12,17,13],
+      [12,13,10],
+      [16,11,9],
+      [9,15,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.831,0.32],[-3.769,-6.258]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.56,0.705],[3.75,5.21,0.65],[6.22,7.67,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.31,
+    sill: false,
+    ledge: 3.08,
+  },
+  {
+    line: [[5.574,-1.469],[3.986,1.943]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.59,0.72],[3.78,5.33,0.65],[6.34,7.89,0.65],[8.9,10.45,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[6.634,3.3],[5.161,6.466]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.59,0.72],[3.78,5.34,0.65],[6.35,7.9,0.65],[8.91,10.46,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "derde-looiersdwarsstraat-5359-amsterdam",
+  name: "Derde Looiersdwarsstraat 53–59 (Amsterdam)",
+  description: "Derde Looiersdwarsstraat 53–59 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00189/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002610?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

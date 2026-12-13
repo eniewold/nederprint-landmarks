@@ -1,0 +1,110 @@
+// Plantage Doklaan 36 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181141",
+  origin: [122670.53,486803.52],
+  groundHeight: 44.01,
+  groundSamplePoints: [[3.946,6.459],[2.871,7.079],[5.02,5.838],[4.47,7.368]],
+  groundNapM: 1.02,
+  parts: [
+  {
+    vertices: [
+      [1.12,6.528,-0.55],
+      [5.417,4.048,-0.55],
+      [0.275,-4.868,-0.55],
+      [-1.936,-3.597,-0.55],
+      [-3.811,-6.905,-0.55],
+      [-5.907,-5.702,-0.55],
+      [2.931,-0.263,-0.55],
+      [-2.261,-4.171,-0.55],
+      [-4.343,-2.979,-0.55],
+      [-1.352,2.227,-0.55],
+      [5.417,4.048,12.138],
+      [1.12,6.528,12.14],
+      [-1.352,2.227,15.782],
+      [-2.261,-4.171,11.477],
+      [-1.936,-3.597,11.952],
+      [2.931,-0.263,15.792],
+      [0.275,-4.868,11.967],
+      [-5.907,-5.702,11.478],
+      [-3.811,-6.905,11.494],
+      [-4.343,-2.979,11.461],
+    ],
+    faces: [
+      [9,1,6],
+      [6,2,3],
+      [5,7,4],
+      [7,5,8],
+      [1,9,0],
+      [9,6,3],
+      [7,8,3],
+      [9,3,8],
+      [0,11,10],
+      [10,1,0],
+      [11,0,9],
+      [9,12,11],
+      [3,14,13],
+      [13,7,3],
+      [1,10,6],
+      [15,6,10],
+      [14,3,2],
+      [2,16,14],
+      [6,15,16],
+      [16,2,6],
+      [17,5,4],
+      [4,18,17],
+      [7,13,4],
+      [18,4,13],
+      [19,9,8],
+      [9,19,12],
+      [19,8,5],
+      [5,17,19],
+      [11,12,10],
+      [15,10,12],
+      [15,12,14],
+      [14,16,15],
+      [19,13,14],
+      [19,14,12],
+      [18,13,17],
+      [19,17,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.419,4.049],[1.122,6.53]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.37,0.539],[4.45,6.31,0.539],[7.21,9.08,0.539],[9.98,11.85,0.539]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 12.49,
+    sill: true,
+    ledge: 3.89,
+  },
+  {
+    line: [[-3.809,-6.903],[-1.933,-3.596]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,4.17,0.72],[5.25,7.58,0.58],[8.48,10.8,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "plantage-doklaan-36-amsterdam",
+  name: "Plantage Doklaan 36 (Amsterdam)",
+  description: "Plantage Doklaan 36 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track23_Sphere_00012/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004536?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

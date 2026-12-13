@@ -1,0 +1,56 @@
+{
+  "name": "Zeedijk 33–35 (Amsterdam)",
+  "file": "zeedijk-3335-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121898.91,
+    487634.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.449,
+  "groundSamplePoints": [
+    [
+      -8.215,
+      -4.681
+    ],
+    [
+      -6.911,
+      -6.762
+    ],
+    [
+      -9.52,
+      -2.599
+    ],
+    [
+      -9.105,
+      -5.238
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182538"
+  ],
+  "description": "Zeedijk 33–35 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.459,
+    "highestPointM": 17.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/12/27/TMX7316010203-002356/pano_0003_000136/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182538"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-3335-amsterdam-1-1000.stl"
+  ]
+}

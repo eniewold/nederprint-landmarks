@@ -1,0 +1,55 @@
+{
+  "name": "Anjeliersstraat 428–434 (Amsterdam)",
+  "file": "anjeliersstraat-428434-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120458.71,
+    487832.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.794,
+  "groundSamplePoints": [
+    [
+      -1.34,
+      3.757
+    ],
+    [
+      0.961,
+      4.539
+    ],
+    [
+      -3.642,
+      2.976
+    ],
+    [
+      -1.678,
+      4.752
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170171"
+  ],
+  "description": "Anjeliersstraat 428–434 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.804,
+    "highestPointM": 16.23
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002718?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170171"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "anjeliersstraat-428434-amsterdam-1-1000.stl"
+  ]
+}

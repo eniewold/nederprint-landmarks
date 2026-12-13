@@ -1,0 +1,56 @@
+{
+  "name": "Noorderstraat 13 (Amsterdam)",
+  "file": "noorderstraat-13-12179915-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121283.01,
+    486075.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.972,
+  "groundSamplePoints": [
+    [
+      -1.387,
+      -7.094
+    ],
+    [
+      -0.357,
+      -7.324
+    ],
+    [
+      -2.418,
+      -6.864
+    ],
+    [
+      -1.616,
+      -8.118
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179915"
+  ],
+  "description": "Noorderstraat 13 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.982,
+    "highestPointM": 11.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01124/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003892?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179915"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "noorderstraat-13-12179915-amsterdam-1-1000.stl"
+  ]
+}

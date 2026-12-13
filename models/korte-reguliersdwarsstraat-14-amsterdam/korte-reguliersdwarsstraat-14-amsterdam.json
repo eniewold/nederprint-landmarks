@@ -1,0 +1,55 @@
+{
+  "name": "Korte Reguliersdwarsstraat 14 (Amsterdam)",
+  "file": "korte-reguliersdwarsstraat-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121468.51,
+    486573.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.673,
+  "groundSamplePoints": [
+    [
+      1.207,
+      -2.718
+    ],
+    [
+      3.304,
+      -1.84
+    ],
+    [
+      -0.889,
+      -3.597
+    ],
+    [
+      1.613,
+      -3.687
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180150"
+  ],
+  "description": "Korte Reguliersdwarsstraat 14 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.683,
+    "highestPointM": 13.68
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004088?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180150"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-reguliersdwarsstraat-14-amsterdam-1-1000.stl"
+  ]
+}

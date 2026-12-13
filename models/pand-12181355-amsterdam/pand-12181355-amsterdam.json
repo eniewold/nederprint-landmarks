@@ -1,0 +1,54 @@
+{
+  "name": "Pand 12181355 (Amsterdam)",
+  "file": "pand-12181355-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122478.01,
+    486616.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.557,
+  "groundSamplePoints": [
+    [
+      -2.237,
+      -3.915
+    ],
+    [
+      -6.739,
+      -1.34
+    ],
+    [
+      2.266,
+      -6.49
+    ],
+    [
+      -2.758,
+      -4.826
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181355"
+  ],
+  "description": "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.567,
+    "highestPointM": 4.07
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181355"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12181355-amsterdam-1-1000.stl"
+  ]
+}

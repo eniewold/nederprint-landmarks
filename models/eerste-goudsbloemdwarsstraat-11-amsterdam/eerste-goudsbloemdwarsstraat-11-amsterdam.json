@@ -1,0 +1,55 @@
+{
+  "name": "Eerste Goudsbloemdwarsstraat 11 (Amsterdam)",
+  "file": "eerste-goudsbloemdwarsstraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120848.74,
+    488250.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.256,
+  "groundSamplePoints": [
+    [
+      -4.178,
+      -0.983
+    ],
+    [
+      -4.453,
+      0.185
+    ],
+    [
+      -3.902,
+      -2.151
+    ],
+    [
+      -5.2,
+      -1.224
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169120"
+  ],
+  "description": "Eerste Goudsbloemdwarsstraat 11 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.266,
+    "highestPointM": 12.23
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002540?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169120"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-goudsbloemdwarsstraat-11-amsterdam-1-1000.stl"
+  ]
+}

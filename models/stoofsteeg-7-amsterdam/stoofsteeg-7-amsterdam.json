@@ -1,0 +1,55 @@
+{
+  "name": "Stoofsteeg 7 (Amsterdam)",
+  "file": "stoofsteeg-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121648.98,
+    487296.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.947,
+  "groundSamplePoints": [
+    [
+      2.033,
+      3.75
+    ],
+    [
+      2.887,
+      3.297
+    ],
+    [
+      1.18,
+      4.204
+    ],
+    [
+      2.526,
+      4.677
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165375"
+  ],
+  "description": "Stoofsteeg 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.957,
+    "highestPointM": 11.23
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005053?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165375"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "stoofsteeg-7-amsterdam-1-1000.stl"
+  ]
+}

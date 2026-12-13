@@ -1,0 +1,55 @@
+{
+  "name": "Compagniestraat 41–55 (Amsterdam)",
+  "file": "compagniestraat-4155-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123486.73,
+    486961.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.162,
+  "groundSamplePoints": [
+    [
+      -5.258,
+      5.157
+    ],
+    [
+      -2.803,
+      7.6
+    ],
+    [
+      -7.713,
+      2.713
+    ],
+    [
+      -5.999,
+      5.901
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180783"
+  ],
+  "description": "Compagniestraat 41–55 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.172,
+    "highestPointM": 11.4
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005805?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180783"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "compagniestraat-4155-amsterdam-1-1000.stl"
+  ]
+}

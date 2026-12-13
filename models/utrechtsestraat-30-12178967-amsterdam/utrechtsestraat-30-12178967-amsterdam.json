@@ -1,0 +1,56 @@
+{
+  "name": "Utrechtsestraat 30 (Amsterdam)",
+  "file": "utrechtsestraat-30-12178967-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121665.17,
+    486398.44
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.517,
+  "groundSamplePoints": [
+    [
+      12.256,
+      3.082
+    ],
+    [
+      11.835,
+      4.881
+    ],
+    [
+      12.677,
+      1.283
+    ],
+    [
+      13.278,
+      3.322
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178967"
+  ],
+  "description": "Utrechtsestraat 30 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.527,
+    "highestPointM": 16.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02338/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178967"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsestraat-30-12178967-amsterdam-1-1000.stl"
+  ]
+}

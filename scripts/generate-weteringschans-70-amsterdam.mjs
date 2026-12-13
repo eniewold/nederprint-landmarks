@@ -1,0 +1,110 @@
+// Weteringschans 70 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179445",
+  origin: [121367.1,485830.58],
+  groundHeight: 44.317,
+  groundSamplePoints: [[0.636,7.47],[2.132,7.327],[-0.861,7.614],[0.736,8.516]],
+  groundNapM: 1.327,
+  parts: [
+  {
+    vertices: [
+      [-2.485,6.416,-0.55],
+      [3.501,5.843,-0.55],
+      [2.171,-7.384,-0.55],
+      [-0.308,-7.135,-0.55],
+      [-0.127,-5.334,-0.55],
+      [-3.632,-4.981,-0.55],
+      [3.501,5.843,15.892],
+      [-3.256,-5.019,-0.55],
+      [2.349,-5.607,-0.55],
+      [-3.632,-4.981,15.792],
+      [-3.256,-5.019,1.333],
+      [-3.256,-5.019,15.793],
+      [-3.249,-4.925,1.333],
+      [-3.249,-4.925,15.794],
+      [2.171,-7.384,2.11],
+      [2.349,-5.607,2.121],
+      [-0.308,-7.135,2.012],
+      [-2.485,6.416,15.872],
+      [-0.127,-5.334,2.023],
+      [2.349,-5.607,15.811],
+    ],
+    faces: [
+      [7,5,0],
+      [4,1,8],
+      [8,2,3],
+      [4,7,0],
+      [8,3,4],
+      [1,4,0],
+      [10,5,7],
+      [10,11,9],
+      [5,10,9],
+      [12,13,11],
+      [11,10,12],
+      [8,15,14],
+      [14,2,8],
+      [16,3,2],
+      [2,14,16],
+      [9,0,5],
+      [0,9,17],
+      [0,17,1],
+      [6,1,17],
+      [10,7,4],
+      [4,18,10],
+      [16,4,3],
+      [4,16,18],
+      [1,6,15],
+      [15,8,1],
+      [19,15,6],
+      [13,12,15],
+      [15,19,13],
+      [16,14,15],
+      [12,10,18],
+      [18,16,15],
+      [15,12,18],
+      [9,11,13],
+      [6,17,13],
+      [13,19,6],
+      [9,13,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.5,5.84],[-2.486,6.413]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.45,0.634],[4.53,6.52,0.58],[7.42,9.41,0.58],[10.31,12.3,0.58],[13.2,15.19,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 15.83,
+    sill: true,
+    ledge: 3.97,
+  },
+  {
+    line: [[-3.632,-4.984],[-0.127,-5.336]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.43,0.72],[4.51,6.49,0.58],[7.39,9.36,0.58],[10.26,12.24,0.58],[13.14,15.12,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "weteringschans-70-amsterdam",
+  name: "Weteringschans 70 (Amsterdam)",
+  description: "Weteringschans 70 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_01381/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004862?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

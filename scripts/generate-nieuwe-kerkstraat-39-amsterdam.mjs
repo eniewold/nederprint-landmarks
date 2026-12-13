@@ -1,0 +1,110 @@
+// Nieuwe Kerkstraat 39 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181966",
+  origin: [122133.47,486358.66],
+  groundHeight: 44.966,
+  groundSamplePoints: [[-2.456,8.27],[-3.605,7.929],[-1.306,8.611],[-2.755,9.277]],
+  groundNapM: 1.976,
+  parts: [
+  {
+    vertices: [
+      [-4.375,6.297,-0.55],
+      [0.224,7.661,-0.55],
+      [4.323,-6.093,-0.55],
+      [3.816,-6.244,-0.55],
+      [3.879,-6.455,-0.55],
+      [-0.214,-7.665,-0.55],
+      [-0.9,-5.364,-0.55],
+      [3.817,-4.393,-0.55],
+      [-4.375,6.297,15.129],
+      [-0.9,-5.364,12.234],
+      [-0.9,-5.364,15.222],
+      [1.681,-4.594,12.229],
+      [1.681,-4.594,15.213],
+      [-0.214,-7.665,12.144],
+      [3.879,-6.455,12.135],
+      [3.816,-6.244,12.143],
+      [0.224,7.661,15.113],
+      [4.323,-6.093,12.142],
+      [3.817,-4.393,12.209],
+      [3.817,-4.393,15.21],
+    ],
+    faces: [
+      [6,0,1],
+      [3,7,2],
+      [3,4,5],
+      [7,6,1],
+      [6,7,3],
+      [6,3,5],
+      [9,0,6],
+      [9,10,8],
+      [0,9,8],
+      [12,9,11],
+      [9,12,10],
+      [14,5,4],
+      [5,14,13],
+      [3,15,14],
+      [14,4,3],
+      [0,8,16],
+      [16,1,0],
+      [13,6,5],
+      [6,13,9],
+      [17,3,2],
+      [3,17,15],
+      [19,11,18],
+      [11,19,12],
+      [7,18,17],
+      [17,2,7],
+      [1,16,18],
+      [18,7,1],
+      [19,18,16],
+      [13,14,15],
+      [11,9,13],
+      [17,18,15],
+      [11,13,15],
+      [11,15,18],
+      [8,10,12],
+      [19,16,12],
+      [8,12,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.211,-7.668],[3.882,-6.458]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.85,0.72],[4.04,5.84,0.65],[6.85,8.66,0.65],[9.67,11.48,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.12,
+    sill: false,
+    ledge: 3.37,
+  },
+  {
+    line: [[0.227,7.658],[-4.371,6.294]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.85,0.52],[4.04,5.88,0.52],[6.89,8.74,0.52],[9.75,11.59,0.52],[12.6,14.44,0.52]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-kerkstraat-39-amsterdam",
+  name: "Nieuwe Kerkstraat 39 (Amsterdam)",
+  description: "Nieuwe Kerkstraat 39 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02555/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003911?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

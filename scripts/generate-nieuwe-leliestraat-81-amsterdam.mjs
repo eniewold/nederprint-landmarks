@@ -1,0 +1,105 @@
+// Nieuwe Leliestraat 81 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169904",
+  origin: [120528.53,487604.12],
+  groundHeight: 43.694,
+  groundSamplePoints: [[-2.238,6.836],[-3.36,6.458],[-1.115,7.214],[-2.573,7.831]],
+  groundNapM: 0.704,
+  parts: [
+  {
+    vertices: [
+      [-0.412,-4.76,-0.55],
+      [-1.227,-5.072,-0.55],
+      [-3.153,-0.039,-0.55],
+      [-2.329,0.274,-0.55],
+      [-4.048,4.79,-0.55],
+      [0.377,6.229,-0.55],
+      [0.442,6.302,-0.55],
+      [4.291,-4.443,-0.55],
+      [0.045,-5.964,-0.55],
+      [2.272,-5.165,-0.55],
+      [-1.974,5.464,-0.55],
+      [-1.974,5.464,13.567],
+      [-4.048,4.79,9.358],
+      [-1.227,-5.072,7.552],
+      [-0.412,-4.76,9.239],
+      [-2.329,0.274,9.302],
+      [-3.153,-0.039,7.598],
+      [0.045,-5.964,9.222],
+      [2.272,-5.165,13.796],
+      [0.442,6.302,8.725],
+      [0.377,6.229,8.891],
+      [4.291,-4.443,9.734],
+    ],
+    faces: [
+      [5,6,7],
+      [9,8,0],
+      [3,1,2],
+      [3,4,10],
+      [3,5,7],
+      [3,9,0],
+      [1,3,0],
+      [5,3,10],
+      [9,3,7],
+      [4,12,10],
+      [11,10,12],
+      [13,1,0],
+      [0,14,13],
+      [15,4,3],
+      [4,15,12],
+      [2,16,3],
+      [15,3,16],
+      [13,2,1],
+      [2,13,16],
+      [17,0,8],
+      [0,17,14],
+      [17,8,9],
+      [9,18,17],
+      [19,6,5],
+      [5,20,19],
+      [6,19,7],
+      [21,7,19],
+      [10,11,20],
+      [20,5,10],
+      [21,9,7],
+      [9,21,18],
+      [15,11,12],
+      [14,16,13],
+      [14,17,18],
+      [11,15,18],
+      [16,14,15],
+      [14,18,15],
+      [21,19,20],
+      [11,18,21],
+      [21,20,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.438,6.313],[-4.051,4.8]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,2.67,0.513],[3.86,5.21,0.513],[6.22,7.57,0.513],[8.58,9.94,0.513]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.3,
+    sill: false,
+    ledge: 2.91,
+    top: {"center":2.37,"width":3.66,"peak":14.83,"eave":10.15,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-81-amsterdam",
+  name: "Nieuwe Leliestraat 81 (Amsterdam)",
+  description: "Nieuwe Leliestraat 81 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00074/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

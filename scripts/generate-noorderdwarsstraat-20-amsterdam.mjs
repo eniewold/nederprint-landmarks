@@ -1,0 +1,110 @@
+// Noorderdwarsstraat 20 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168248",
+  origin: [121384.67,486047.65],
+  groundHeight: 43.921,
+  groundSamplePoints: [[-0.753,-3.22],[-2.923,-2.719],[1.418,-3.722],[-0.989,-4.243]],
+  groundNapM: 0.931,
+  parts: [
+  {
+    vertices: [
+      [-3.947,2.897,-0.55],
+      [4.793,0.953,-0.55],
+      [3.891,-2.894,-0.55],
+      [-4.791,-0.889,-0.55],
+      [3.737,-2.859,-0.55],
+      [-4.495,0.439,-0.55],
+      [-4.176,1.867,-0.55],
+      [4.775,0.878,-0.55],
+      [3.504,0.113,11.732],
+      [4.775,0.878,9.836],
+      [4.793,0.953,9.694],
+      [-4.495,0.439,12.335],
+      [-4.791,-0.889,10.114],
+      [-3.947,2.897,9.832],
+      [2.874,-1.205,12.282],
+      [3.891,-2.894,9.812],
+      [-4.176,1.867,11.772],
+      [3.737,-2.859,9.944],
+      [3.737,-2.859,10.095],
+      [3.724,-2.707,10.182],
+    ],
+    faces: [
+      [5,4,3],
+      [0,7,6],
+      [7,0,1],
+      [4,7,2],
+      [6,7,5],
+      [4,5,7],
+      [1,10,7],
+      [9,7,10],
+      [12,5,3],
+      [5,12,11],
+      [0,13,10],
+      [10,1,0],
+      [7,9,15],
+      [15,2,7],
+      [13,0,6],
+      [6,16,13],
+      [16,6,5],
+      [5,11,16],
+      [17,3,4],
+      [3,17,12],
+      [15,4,2],
+      [17,15,18],
+      [4,15,17],
+      [17,18,19],
+      [10,13,8],
+      [8,9,10],
+      [16,8,13],
+      [8,16,14],
+      [11,14,16],
+      [8,14,19],
+      [15,9,19],
+      [19,18,15],
+      [8,19,9],
+      [17,19,14],
+      [14,11,12],
+      [12,17,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.892,-2.908],[4.779,0.883]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.36,0.72],[4.55,6.81,0.65],[7.82,10.08,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.72,
+    sill: false,
+    ledge: 3.88,
+  },
+  {
+    line: [[-4.79,-0.902],[3.892,-2.908]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,3.38,0.532],[4.57,6.85,0.532],[7.86,10.13,0.532]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "noorderdwarsstraat-20-amsterdam",
+  name: "Noorderdwarsstraat 20 (Amsterdam)",
+  description: "Noorderdwarsstraat 20 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01051/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003888?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

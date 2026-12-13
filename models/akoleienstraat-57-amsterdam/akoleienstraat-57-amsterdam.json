@@ -1,0 +1,56 @@
+{
+  "name": "Akoleienstraat 5–7 (Amsterdam)",
+  "file": "akoleienstraat-57-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120344.83,
+    487379.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.405,
+  "groundSamplePoints": [
+    [
+      -6.694,
+      -2.466
+    ],
+    [
+      -7.483,
+      -0.364
+    ],
+    [
+      -5.906,
+      -4.568
+    ],
+    [
+      -7.678,
+      -2.835
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167879"
+  ],
+  "description": "Akoleienstraat 5–7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.415,
+    "highestPointM": 11.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track24_Sphere_00008/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002665?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167879"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "akoleienstraat-57-amsterdam-1-1000.stl"
+  ]
+}

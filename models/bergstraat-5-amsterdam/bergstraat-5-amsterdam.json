@@ -1,0 +1,55 @@
+{
+  "name": "Bergstraat 5 (Amsterdam)",
+  "file": "bergstraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121087.58,
+    487605.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.565,
+  "groundSamplePoints": [
+    [
+      15.223,
+      20.472
+    ],
+    [
+      16.173,
+      19.857
+    ],
+    [
+      14.273,
+      21.087
+    ],
+    [
+      15.794,
+      21.354
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176012"
+  ],
+  "description": "Bergstraat 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.575,
+    "highestPointM": 14.2
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002518?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176012"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bergstraat-5-amsterdam-1-1000.stl"
+  ]
+}

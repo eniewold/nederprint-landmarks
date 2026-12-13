@@ -1,0 +1,56 @@
+{
+  "name": "Houtmanstraat 24 (Amsterdam)",
+  "file": "houtmanstraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120772.3,
+    488912.3
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.538,
+  "groundSamplePoints": [
+    [
+      3.955,
+      -1.668
+    ],
+    [
+      5.01,
+      0.845
+    ],
+    [
+      2.901,
+      -4.181
+    ],
+    [
+      4.924,
+      -2.074
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172625"
+  ],
+  "description": "Houtmanstraat 24 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.548,
+    "highestPointM": 16.62
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/31/TMX7316010203-001900/pano_0000_000312/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003603?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172625"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "houtmanstraat-24-amsterdam-1-1000.stl"
+  ]
+}

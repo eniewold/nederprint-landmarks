@@ -1,0 +1,56 @@
+{
+  "name": "Taksteeg 10–22 (Amsterdam)",
+  "file": "taksteeg-1022-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121228.53,
+    486945.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.375,
+  "groundSamplePoints": [
+    [
+      -15.932,
+      3.261
+    ],
+    [
+      -15.088,
+      5.951
+    ],
+    [
+      -16.775,
+      0.571
+    ],
+    [
+      -16.934,
+      3.575
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168195"
+  ],
+  "description": "Taksteeg 10–22 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.385,
+    "highestPointM": 15.63
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001658/pano_0000_002672/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005074?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168195"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "taksteeg-1022-amsterdam-1-1000.stl"
+  ]
+}

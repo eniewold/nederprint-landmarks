@@ -1,0 +1,110 @@
+// Marnixstraat 388 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168522",
+  origin: [120469.99,486446.73],
+  groundHeight: 44.911,
+  groundSamplePoints: [[7.287,3.571],[7.954,2.316],[6.62,4.826],[8.214,4.063]],
+  groundNapM: 1.921,
+  parts: [
+  {
+    vertices: [
+      [4.761,5.445,-0.55],
+      [7.429,0.425,-0.55],
+      [-4.676,-5.429,-0.55],
+      [-7.502,-0.487,-0.55],
+      [-6.03,0.225,-0.55],
+      [6.382,2.396,-0.55],
+      [6.879,0.158,-0.55],
+      [-2.426,-4.341,-0.55],
+      [7.429,0.425,16.089],
+      [6.382,2.396,16.123],
+      [6.879,0.158,18.728],
+      [6.879,0.158,16.192],
+      [6.382,2.396,18.784],
+      [-6.03,0.225,18.975],
+      [-6.03,0.225,16.436],
+      [-2.426,-4.341,16.541],
+      [-2.426,-4.341,18.812],
+      [-4.676,-5.429,16.073],
+      [-7.502,-0.487,16.13],
+      [4.761,5.445,18.878],
+    ],
+    faces: [
+      [7,0,5],
+      [5,1,6],
+      [4,2,3],
+      [0,7,4],
+      [5,6,7],
+      [2,4,7],
+      [5,9,8],
+      [8,1,5],
+      [9,12,11],
+      [10,11,12],
+      [8,6,1],
+      [6,8,11],
+      [16,14,15],
+      [14,16,13],
+      [17,2,7],
+      [7,15,17],
+      [11,7,6],
+      [15,10,16],
+      [7,11,15],
+      [10,15,11],
+      [3,18,4],
+      [14,4,18],
+      [17,3,2],
+      [3,17,18],
+      [0,19,9],
+      [9,5,0],
+      [12,9,19],
+      [14,13,19],
+      [0,4,14],
+      [14,19,0],
+      [8,9,11],
+      [15,14,17],
+      [18,17,14],
+      [10,12,16],
+      [13,16,19],
+      [12,19,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.429,0.427],[4.761,5.447]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.4,0.609],[4.48,6.48,0.58],[7.38,9.38,0.58],[10.28,12.28,0.58],[13.18,15.18,0.58],[16.08,18.08,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 18.72,
+    sill: true,
+    ledge: 3.92,
+  },
+  {
+    line: [[-7.503,-0.485],[-4.677,-5.427]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.53,0.609],[4.61,6.65,0.58],[7.55,9.6,0.58],[10.5,12.55,0.58],[13.45,15.5,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-388-amsterdam",
+  name: "Marnixstraat 388 (Amsterdam)",
+  description: "Marnixstraat 388 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01885/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

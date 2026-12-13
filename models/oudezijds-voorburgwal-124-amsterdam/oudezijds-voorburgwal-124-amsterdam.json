@@ -1,0 +1,56 @@
+{
+  "name": "Oudezijds Voorburgwal 124 (Amsterdam)",
+  "file": "oudezijds-voorburgwal-124-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121607.02,
+    487392.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.978,
+  "groundSamplePoints": [
+    [
+      2.056,
+      4.134
+    ],
+    [
+      0.257,
+      5.004
+    ],
+    [
+      3.856,
+      3.264
+    ],
+    [
+      2.513,
+      5.08
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179027"
+  ],
+  "description": "Oudezijds Voorburgwal 124 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.988,
+    "highestPointM": 14.07
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004696?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179027"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudezijds-voorburgwal-124-amsterdam-1-1000.stl"
+  ]
+}

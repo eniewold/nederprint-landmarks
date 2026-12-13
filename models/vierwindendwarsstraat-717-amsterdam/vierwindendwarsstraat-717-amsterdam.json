@@ -1,0 +1,56 @@
+{
+  "name": "Vierwindendwarsstraat 7–17 (Amsterdam)",
+  "file": "vierwindendwarsstraat-717-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120950.9,
+    488949.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.223,
+  "groundSamplePoints": [
+    [
+      7.664,
+      0.77
+    ],
+    [
+      8.024,
+      -3.61
+    ],
+    [
+      7.305,
+      5.15
+    ],
+    [
+      8.711,
+      0.856
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171273"
+  ],
+  "description": "Vierwindendwarsstraat 7–17 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.233,
+    "highestPointM": 13.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/31/TMX7316010203-001899/pano_0000_001569/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005288?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171273"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vierwindendwarsstraat-717-amsterdam-1-1000.stl"
+  ]
+}

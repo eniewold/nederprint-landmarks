@@ -1,0 +1,56 @@
+{
+  "name": "Haarlemmerdijk 128 (Amsterdam)",
+  "file": "haarlemmerdijk-128-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120874.83,
+    488521.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.286,
+  "groundSamplePoints": [
+    [
+      -5.149,
+      -5.383
+    ],
+    [
+      -4.441,
+      -6.045
+    ],
+    [
+      -5.858,
+      -4.72
+    ],
+    [
+      -5.867,
+      -6.149
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176572"
+  ],
+  "description": "Haarlemmerdijk 128 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.296,
+    "highestPointM": 16.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00268/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003780?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176572"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerdijk-128-amsterdam-1-1000.stl"
+  ]
+}

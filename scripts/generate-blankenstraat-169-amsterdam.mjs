@@ -1,0 +1,108 @@
+// Blankenstraat 169 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170776",
+  origin: [123950.17,487094.24],
+  groundHeight: 43.874,
+  groundSamplePoints: [[3.979,-3.917],[4.835,-3.077],[3.123,-4.758],[4.715,-4.667]],
+  groundNapM: 0.884,
+  parts: [
+  {
+    vertices: [
+      [1.321,-4.633,-0.55],
+      [-5.061,1.783,-0.55],
+      [-3.634,3.184,-0.55],
+      [-2.892,2.44,-0.55],
+      [-0.895,4.401,-0.55],
+      [4.746,-1.271,-0.55],
+      [-2.937,2.484,-0.55],
+      [-2.484,2.84,-0.55],
+      [3.132,-2.857,-0.55],
+      [-3.986,0.702,-0.55],
+      [-2.937,2.484,16.042],
+      [-2.937,2.484,13.309],
+      [-3.968,0.734,13.388],
+      [-3.986,0.702,13.39],
+      [-3.986,0.702,13.34],
+      [1.321,-4.633,13.295],
+      [3.132,-2.857,16.716],
+      [-0.895,4.401,13.754],
+      [-2.484,2.84,16.813],
+      [4.746,-1.271,13.609],
+      [-5.061,1.783,13.235],
+      [-3.634,3.184,13.209],
+      [-2.892,2.44,16.042],
+    ],
+    faces: [
+      [1,2,6],
+      [8,4,5],
+      [9,8,0],
+      [6,9,1],
+      [9,6,3],
+      [4,8,7],
+      [3,8,9],
+      [7,8,3],
+      [10,11,12],
+      [14,12,13],
+      [15,0,8],
+      [8,16,15],
+      [7,18,17],
+      [17,4,7],
+      [4,17,19],
+      [19,5,4],
+      [19,8,5],
+      [8,19,16],
+      [20,1,9],
+      [14,13,20],
+      [20,9,14],
+      [15,9,0],
+      [9,15,14],
+      [2,21,6],
+      [11,6,21],
+      [1,20,21],
+      [21,2,1],
+      [11,10,22],
+      [3,6,11],
+      [11,22,3],
+      [3,22,7],
+      [18,7,22],
+      [17,18,16],
+      [16,19,17],
+      [12,11,20],
+      [20,13,12],
+      [21,20,11],
+      [15,16,12],
+      [12,14,15],
+      [22,10,12],
+      [18,22,16],
+      [22,12,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.321,-4.635],[4.746,-1.273]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.93,0.52],[5.01,7.29,0.52],[8.19,10.47,0.52],[11.37,13.65,0.52]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 14.29,
+    sill: true,
+    ledge: 4.45,
+    top: {"center":2.4,"width":3.72,"peak":16.68,"eave":14.14,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "blankenstraat-169-amsterdam",
+  name: "Blankenstraat 169 (Amsterdam)",
+  description: "Blankenstraat 169 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00022/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

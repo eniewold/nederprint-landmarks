@@ -1,0 +1,110 @@
+// Bethaniënstraat 33–35 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178379",
+  origin: [121724.56,487203.73],
+  groundHeight: 43.403,
+  groundSamplePoints: [[2.49,4.598],[3.455,4.071],[1.524,5.125],[2.993,5.52]],
+  groundNapM: 0.413,
+  parts: [
+  {
+    vertices: [
+      [-0.087,4.466,-0.55],
+      [3.775,2.359,-0.55],
+      [0.123,-4.439,-0.55],
+      [-2.556,-2.567,-0.55],
+      [-2.749,-2.93,-0.55],
+      [-3.773,-2.391,-0.55],
+      [-1.705,1.457,-0.55],
+      [0.902,3.926,-0.55],
+      [0.902,3.926,14.269],
+      [0.902,3.926,12.034],
+      [-0.087,4.466,14.315],
+      [3.775,2.359,11.98],
+      [-3.773,-2.391,13.952],
+      [-2.749,-2.93,12.111],
+      [-2.556,-2.567,12.107],
+      [0.123,-4.439,12.057],
+      [-0.333,1.607,14.346],
+      [-0.333,1.607,12.06],
+      [-1.705,1.457,13.882],
+      [-1.705,1.457,14.415],
+    ],
+    faces: [
+      [6,0,7],
+      [6,2,3],
+      [3,4,5],
+      [1,6,7],
+      [2,6,1],
+      [6,3,5],
+      [0,10,9],
+      [9,7,0],
+      [8,9,10],
+      [7,9,11],
+      [11,1,7],
+      [13,5,4],
+      [5,13,12],
+      [3,14,4],
+      [13,4,14],
+      [1,11,2],
+      [15,2,11],
+      [15,3,2],
+      [3,15,14],
+      [9,8,17],
+      [16,17,8],
+      [18,6,5],
+      [5,12,18],
+      [18,0,6],
+      [18,19,10],
+      [0,18,10],
+      [16,18,17],
+      [18,16,19],
+      [12,13,14],
+      [17,18,14],
+      [12,14,18],
+      [8,10,16],
+      [19,16,10],
+      [11,9,17],
+      [14,15,17],
+      [11,17,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.773,-2.391],[0.122,-4.438]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.37,0.72],[5.45,7.97,0.58],[8.87,11.39,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 12.03,
+    sill: true,
+    ledge: 4.89,
+  },
+  {
+    line: [[3.774,2.359],[-0.088,4.467]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,4.34,0.72],[5.42,7.92,0.58],[8.82,11.32,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bethanienstraat-3335-amsterdam",
+  name: "Bethaniënstraat 33–35 (Amsterdam)",
+  description: "Bethaniënstraat 33–35 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001662/pano_0000_000197/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002919?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

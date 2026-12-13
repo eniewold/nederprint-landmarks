@@ -1,0 +1,110 @@
+// Weteringschans 112–114 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179104",
+  origin: [121533.81,485813.53],
+  groundHeight: 44.304,
+  groundSamplePoints: [[0.79,7.861],[-2.558,8.194],[4.138,7.528],[0.894,8.906]],
+  groundNapM: 1.314,
+  parts: [
+  {
+    vertices: [
+      [6.04,-7.199,-0.55],
+      [-7.349,-5.854,-0.55],
+      [-6.038,7.186,-0.55],
+      [0.823,6.523,-0.55],
+      [7.352,5.854,-0.55],
+      [1.258,6.479,-0.55],
+      [0.268,6.577,-0.55],
+      [6.04,-7.199,19.782],
+      [7.352,5.854,19.616],
+      [0.268,6.577,19.616],
+      [0.268,6.577,16.47],
+      [-6.038,7.186,19.617],
+      [0.823,6.523,16.544],
+      [1.258,6.479,16.603],
+      [1.258,6.479,19.616],
+      [-7.349,-5.854,19.783],
+      [0.04,5.034,19.636],
+      [0.04,5.034,16.414],
+      [1.19,5.224,16.574],
+      [1.19,5.224,19.632],
+    ],
+    faces: [
+      [0,5,4],
+      [3,1,6],
+      [1,2,6],
+      [0,3,5],
+      [1,3,0],
+      [4,8,0],
+      [7,0,8],
+      [2,11,10],
+      [10,6,2],
+      [9,10,11],
+      [6,10,3],
+      [12,3,10],
+      [13,14,8],
+      [4,5,13],
+      [13,8,4],
+      [11,2,1],
+      [1,15,11],
+      [7,1,0],
+      [1,7,15],
+      [10,9,16],
+      [16,17,10],
+      [19,13,18],
+      [13,19,14],
+      [3,12,5],
+      [13,5,12],
+      [17,16,18],
+      [19,18,16],
+      [8,14,19],
+      [15,7,16],
+      [9,11,16],
+      [8,19,7],
+      [15,16,11],
+      [16,7,19],
+      [12,10,17],
+      [18,13,12],
+      [12,17,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.352,5.852],[-6.039,7.184]],
+    margin: 0.44,
+    bays: 6,
+    entrance: 3,
+    storeys: [[0.53,3.58,0.552],[4.66,6.8,0.552],[7.7,9.84,0.552],[10.74,12.87,0.552],[13.77,15.91,0.552],[16.81,18.94,0.552]],
+    depth: 0.41,
+    arch: 0,
+    crown: 19.58,
+    sill: false,
+    ledge: 4.1,
+  },
+  {
+    line: [[-7.35,-5.856],[6.04,-7.202]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,3.62,0.552],[4.7,6.86,0.552],[7.76,9.92,0.552],[10.82,12.98,0.552],[13.88,16.04,0.552],[16.94,19.1,0.552]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "weteringschans-112114-amsterdam",
+  name: "Weteringschans 112–114 (Amsterdam)",
+  description: "Weteringschans 112–114 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00614/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004862?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

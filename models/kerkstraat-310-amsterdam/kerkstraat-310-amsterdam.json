@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 310 (Amsterdam)",
+  "file": "kerkstraat-310-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121447.29,
+    486176.97
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.379,
+  "groundSamplePoints": [
+    [
+      5.838,
+      9.502
+    ],
+    [
+      9.415,
+      8.672
+    ],
+    [
+      2.262,
+      10.331
+    ],
+    [
+      6.076,
+      10.524
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167474"
+  ],
+  "description": "Kerkstraat 310 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.389,
+    "highestPointM": 18.45
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250115_1329_Track11_Sphere_00019/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167474"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-310-amsterdam-1-1000.stl"
+  ]
+}

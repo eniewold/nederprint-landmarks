@@ -1,0 +1,56 @@
+{
+  "name": "Peperstraat 2 (Amsterdam)",
+  "file": "peperstraat-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122366.92,
+    487235.2
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.45,
+  "groundSamplePoints": [
+    [
+      6.602,
+      -5.685
+    ],
+    [
+      7.274,
+      -4.932
+    ],
+    [
+      5.929,
+      -6.437
+    ],
+    [
+      7.385,
+      -6.384
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181291"
+  ],
+  "description": "Peperstraat 2 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.46,
+    "highestPointM": 17.09
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04032/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004348?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181291"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "peperstraat-2-amsterdam-1-1000.stl"
+  ]
+}

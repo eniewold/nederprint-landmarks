@@ -1,0 +1,56 @@
+{
+  "name": "Elandsgracht 120 (Amsterdam)",
+  "file": "elandsgracht-120-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120399.06,
+    486947.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.655,
+  "groundSamplePoints": [
+    [
+      3.13,
+      -5.931
+    ],
+    [
+      1.602,
+      -6.737
+    ],
+    [
+      4.658,
+      -5.125
+    ],
+    [
+      3.62,
+      -6.86
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168926"
+  ],
+  "description": "Elandsgracht 120 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.665,
+    "highestPointM": 20.13
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00182/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002818?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168926"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsgracht-120-amsterdam-1-1000.stl"
+  ]
+}

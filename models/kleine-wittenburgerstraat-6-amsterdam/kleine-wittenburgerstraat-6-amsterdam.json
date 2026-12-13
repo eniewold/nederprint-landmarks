@@ -1,0 +1,55 @@
+{
+  "name": "Kleine Wittenburgerstraat 6 (Amsterdam)",
+  "file": "kleine-wittenburgerstraat-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123159.35,
+    486987.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.03,
+  "groundSamplePoints": [
+    [
+      -5.448,
+      4.836
+    ],
+    [
+      -6.317,
+      3.962
+    ],
+    [
+      -4.58,
+      5.71
+    ],
+    [
+      -6.193,
+      5.576
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180699"
+  ],
+  "description": "Kleine Wittenburgerstraat 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.04,
+    "highestPointM": 12.17
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004004?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180699"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kleine-wittenburgerstraat-6-amsterdam-1-1000.stl"
+  ]
+}

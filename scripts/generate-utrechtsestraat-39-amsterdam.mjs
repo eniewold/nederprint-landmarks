@@ -1,0 +1,110 @@
+// Utrechtsestraat 39 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178880",
+  origin: [121692.69,486402.79],
+  groundHeight: 44.405,
+  groundSamplePoints: [[6.275,1.444],[6.486,0.605],[6.065,2.283],[7.294,1.699]],
+  groundNapM: 1.415,
+  parts: [
+  {
+    vertices: [
+      [5.387,-0.575,-0.55],
+      [-4.609,-2.793,-0.55],
+      [-5.388,0.527,-0.55],
+      [4.545,2.782,-0.55],
+      [4.915,1.308,-0.55],
+      [5.282,-0.152,-0.55],
+      [-2.086,-2.233,-0.55],
+      [-5.024,-1.028,-0.55],
+      [-5.024,-1.028,12.274],
+      [-4.609,-2.793,9.193],
+      [-2.556,-2.073,13.361],
+      [-2.556,-2.073,9.566],
+      [-2.086,-2.233,9.115],
+      [-2.086,-2.233,13.263],
+      [5.282,-0.152,12.835],
+      [5.282,-0.152,9.626],
+      [5.387,-0.575,12.719],
+      [4.915,1.308,12.185],
+      [4.545,2.782,9.497],
+      [-5.388,0.527,9.45],
+    ],
+    faces: [
+      [6,5,0],
+      [6,1,7],
+      [6,2,3],
+      [5,6,4],
+      [2,6,7],
+      [6,3,4],
+      [9,7,1],
+      [7,9,8],
+      [13,11,12],
+      [11,13,10],
+      [11,10,14],
+      [14,15,11],
+      [12,6,0],
+      [12,16,13],
+      [16,12,0],
+      [12,1,6],
+      [1,12,9],
+      [15,14,16],
+      [0,5,15],
+      [15,16,0],
+      [4,17,15],
+      [15,5,4],
+      [2,19,3],
+      [18,3,19],
+      [19,2,7],
+      [7,8,19],
+      [3,18,4],
+      [17,4,18],
+      [10,13,14],
+      [16,14,13],
+      [18,19,8],
+      [8,17,18],
+      [11,8,9],
+      [9,12,11],
+      [11,15,17],
+      [8,11,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.389,0.538],[-4.61,-2.781]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.72,0.72],[4.8,6.78,0.58],[7.68,9.67,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.31,
+    sill: true,
+    ledge: 4.24,
+  },
+  {
+    line: [[5.387,-0.563],[4.545,2.794]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.7,0.72],[4.78,6.75,0.58],[7.65,9.61,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "utrechtsestraat-39-amsterdam",
+  name: "Utrechtsestraat 39 (Amsterdam)",
+  description: "Utrechtsestraat 39 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02338/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

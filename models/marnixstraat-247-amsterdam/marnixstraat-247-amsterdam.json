@@ -1,0 +1,56 @@
+{
+  "name": "Marnixstraat 247 (Amsterdam)",
+  "file": "marnixstraat-247-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120297.89,
+    487669.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.294,
+  "groundSamplePoints": [
+    [
+      -4.045,
+      1.599
+    ],
+    [
+      -4.99,
+      -0.818
+    ],
+    [
+      -3.1,
+      4.016
+    ],
+    [
+      -5.023,
+      1.981
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173517"
+  ],
+  "description": "Marnixstraat 247 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.304,
+    "highestPointM": 17.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_02155/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173517"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-247-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Eerste Looiersdwarsstraat 29 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168831",
+  origin: [120549.61,486880.24],
+  groundHeight: 43.665,
+  groundSamplePoints: [[-5.761,-2.75],[-6.175,-1.722],[-5.348,-3.777],[-6.735,-3.142]],
+  groundNapM: 0.675,
+  parts: [
+  {
+    vertices: [
+      [-3.681,-4.304,-0.55],
+      [-5.336,-0.195,-0.55],
+      [1.879,3.6,-0.55],
+      [2.43,2.591,-0.55],
+      [4.315,3.583,-0.55],
+      [5.876,0.725,-0.55],
+      [3.864,-0.334,-0.55],
+      [-4.606,-2.008,-0.55],
+      [4.69,2.895,-0.55],
+      [-5.336,-0.195,6.961],
+      [-4.606,-2.008,9.868],
+      [2.714,1.854,9.882],
+      [2.714,1.854,6.281],
+      [4.69,2.895,6.353],
+      [4.69,2.895,9.886],
+      [2.43,2.591,8.708],
+      [1.879,3.6,6.987],
+      [3.864,-0.334,7.113],
+      [3.864,-0.334,6.279],
+      [-3.681,-4.304,7.108],
+      [5.876,0.725,6.352],
+      [4.315,3.583,8.714],
+    ],
+    faces: [
+      [6,0,7],
+      [3,1,2],
+      [3,4,8],
+      [8,5,6],
+      [1,3,7],
+      [3,8,6],
+      [7,3,6],
+      [9,1,7],
+      [7,10,9],
+      [11,12,13],
+      [13,14,11],
+      [2,16,3],
+      [15,3,16],
+      [1,9,2],
+      [16,2,9],
+      [12,11,17],
+      [17,18,12],
+      [19,7,0],
+      [7,19,10],
+      [18,0,6],
+      [18,17,19],
+      [0,18,19],
+      [18,6,5],
+      [5,20,18],
+      [8,13,20],
+      [20,5,8],
+      [4,21,13],
+      [13,8,4],
+      [14,13,21],
+      [3,15,4],
+      [21,4,15],
+      [11,10,17],
+      [19,17,10],
+      [12,18,13],
+      [20,13,18],
+      [11,14,21],
+      [9,10,16],
+      [15,16,10],
+      [11,21,15],
+      [11,15,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.336,-0.191],[-3.682,-4.3]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.55,2.67,0.72],[4.02,5.26,0.58],[6.16,7.41,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 7.77,
+    sill: true,
+    ledge: 3.18,
+    top: {"center":2.21,"width":3.35,"peak":10.16,"eave":7.62,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "eerste-looiersdwarsstraat-29-amsterdam",
+  name: "Eerste Looiersdwarsstraat 29 (Amsterdam)",
+  description: "Eerste Looiersdwarsstraat 29 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00503/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002552?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

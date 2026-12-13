@@ -1,0 +1,56 @@
+{
+  "name": "Zandhoek 11 (Amsterdam)",
+  "file": "zandhoek-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121146.89,
+    489017.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.491,
+  "groundSamplePoints": [
+    [
+      8.306,
+      0.466
+    ],
+    [
+      8.413,
+      1.814
+    ],
+    [
+      8.199,
+      -0.882
+    ],
+    [
+      7.259,
+      0.549
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167595"
+  ],
+  "description": "Zandhoek 11 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.501,
+    "highestPointM": 14.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00569/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005549?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167595"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zandhoek-11-amsterdam-1-1000.stl"
+  ]
+}

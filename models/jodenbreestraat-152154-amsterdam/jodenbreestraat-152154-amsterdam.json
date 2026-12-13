@@ -1,0 +1,56 @@
+{
+  "name": "Jodenbreestraat 152–154 (Amsterdam)",
+  "file": "jodenbreestraat-152154-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122016.74,
+    486857.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.25,
+  "groundSamplePoints": [
+    [
+      5.666,
+      8.302
+    ],
+    [
+      4.142,
+      9.334
+    ],
+    [
+      7.191,
+      7.269
+    ],
+    [
+      6.255,
+      9.171
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171993"
+  ],
+  "description": "Jodenbreestraat 152–154 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.26,
+    "highestPointM": 20.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/03/08/TMX7316010203-002031/pano_0001_001878/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003480?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171993"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jodenbreestraat-152154-amsterdam-1-1000.stl"
+  ]
+}

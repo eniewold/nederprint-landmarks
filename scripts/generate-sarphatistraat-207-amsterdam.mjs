@@ -1,0 +1,111 @@
+// Sarphatistraat 207 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181351",
+  origin: [122863.89,486219.15],
+  groundHeight: 44.418,
+  groundSamplePoints: [[2.538,-7.694],[1.003,-8.2],[4.072,-7.187],[2.867,-8.691]],
+  groundNapM: 1.428,
+  parts: [
+  {
+    vertices: [
+      [-5.182,5.399,-0.55],
+      [0.956,7.421,-0.55],
+      [5.18,-5.399,-0.55],
+      [-0.956,-7.424,-0.55],
+      [1.34,6.255,-0.55],
+      [-4.842,4.368,-0.55],
+      [4.544,-3.468,-0.55],
+      [1.748,-6.532,-0.55],
+      [1.748,-6.532,17.216],
+      [1.748,-6.532,14.108],
+      [1.982,-4.29,17.187],
+      [-0.956,-7.424,17.238],
+      [0.956,7.421,14.019],
+      [-5.182,5.399,14.075],
+      [-4.842,4.368,13.983],
+      [-4.842,4.368,17.107],
+      [5.18,-5.399,14.123],
+      [4.544,-3.468,17.166],
+      [1.34,6.255,13.915],
+      [1.34,6.255,17.057],
+    ],
+    faces: [
+      [5,1,4],
+      [7,6,2],
+      [5,7,3],
+      [1,5,0],
+      [7,5,6],
+      [6,5,4],
+      [9,10,8],
+      [9,3,7],
+      [9,8,11],
+      [3,9,11],
+      [0,13,12],
+      [12,1,0],
+      [14,0,5],
+      [0,14,13],
+      [14,5,3],
+      [14,11,15],
+      [11,14,3],
+      [6,17,16],
+      [16,2,6],
+      [9,7,2],
+      [2,16,9],
+      [1,12,18],
+      [18,4,1],
+      [14,15,19],
+      [19,18,14],
+      [18,19,17],
+      [6,4,18],
+      [18,17,6],
+      [12,13,14],
+      [14,18,12],
+      [11,8,10],
+      [19,15,10],
+      [10,17,19],
+      [11,10,15],
+      [17,10,9],
+      [9,16,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.954,-7.424],[5.183,-5.399]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.81,0.663],[4.0,5.8,0.65],[6.81,8.61,0.65],[9.62,11.42,0.65],[12.43,14.23,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.87,
+    sill: false,
+    ledge: 3.33,
+    top: {"center":3.23,"width":5.38,"peak":17.26,"eave":14.72,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[0.959,7.421],[-5.179,5.399]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.31,0.663],[4.5,6.77,0.65],[7.78,10.05,0.65],[11.06,13.33,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sarphatistraat-207-amsterdam",
+  name: "Sarphatistraat 207 (Amsterdam)",
+  description: "Sarphatistraat 207 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00169/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004461?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

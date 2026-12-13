@@ -1,0 +1,57 @@
+{
+  "name": "Karthuizersstraat 11 (Amsterdam)",
+  "file": "karthuizersstraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120631.11,
+    488008.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.032,
+  "groundSamplePoints": [
+    [
+      -1.705,
+      9.42
+    ],
+    [
+      -2.707,
+      9.225
+    ],
+    [
+      -0.702,
+      9.616
+    ],
+    [
+      -1.504,
+      8.39
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173438"
+  ],
+  "description": "Karthuizersstraat 11 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.042,
+    "highestPointM": 12.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00055/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003970?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173438"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "karthuizersstraat-11-amsterdam-1-1000.stl"
+  ]
+}

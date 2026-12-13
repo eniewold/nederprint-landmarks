@@ -1,0 +1,56 @@
+{
+  "name": "Oude Looiersstraat 36 (Amsterdam)",
+  "file": "oude-looiersstraat-36-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120544.08,
+    486947.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.952,
+  "groundSamplePoints": [
+    [
+      -3.7,
+      7.152
+    ],
+    [
+      -2.464,
+      7.809
+    ],
+    [
+      -4.937,
+      6.496
+    ],
+    [
+      -4.193,
+      8.08
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168879"
+  ],
+  "description": "Oude Looiersstraat 36 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.962,
+    "highestPointM": 14.77
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track22_Sphere_00017/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004763?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168879"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-looiersstraat-36-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Koerierstersplein 5–14 (Amsterdam)",
+  "file": "koerierstersplein-514-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122333.9,
+    486962.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.931,
+  "groundSamplePoints": [
+    [
+      -4.012,
+      6.286
+    ],
+    [
+      -0.576,
+      8.377
+    ],
+    [
+      -7.447,
+      4.196
+    ],
+    [
+      -4.558,
+      7.183
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182649"
+  ],
+  "description": "Koerierstersplein 5–14 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.941,
+    "highestPointM": 21.54
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001123?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182649"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "koerierstersplein-514-amsterdam-1-1000.stl"
+  ]
+}

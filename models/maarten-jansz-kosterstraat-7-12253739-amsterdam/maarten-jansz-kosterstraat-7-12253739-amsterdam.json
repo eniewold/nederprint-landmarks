@@ -1,0 +1,56 @@
+{
+  "name": "Maarten Jansz. Kosterstraat 7 (Amsterdam)",
+  "file": "maarten-jansz-kosterstraat-7-12253739-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121912.27,
+    485938.49
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.469,
+  "groundSamplePoints": [
+    [
+      -1.595,
+      6.387
+    ],
+    [
+      0.544,
+      6.956
+    ],
+    [
+      -3.734,
+      5.818
+    ],
+    [
+      -1.865,
+      7.402
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253739"
+  ],
+  "description": "Maarten Jansz. Kosterstraat 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.479,
+    "highestPointM": 23.49
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00124/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004233?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253739"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "maarten-jansz-kosterstraat-7-12253739-amsterdam-1-1000.stl"
+  ]
+}

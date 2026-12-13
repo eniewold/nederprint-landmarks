@@ -1,0 +1,55 @@
+{
+  "name": "Koestraat 14 (Amsterdam)",
+  "file": "koestraat-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121713.73,
+    487225.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.722,
+  "groundSamplePoints": [
+    [
+      5.41,
+      9.706
+    ],
+    [
+      4.38,
+      10.274
+    ],
+    [
+      6.44,
+      9.139
+    ],
+    [
+      5.917,
+      10.626
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178461"
+  ],
+  "description": "Koestraat 14 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.732,
+    "highestPointM": 12.23
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004023?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178461"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "koestraat-14-amsterdam-1-1000.stl"
+  ]
+}

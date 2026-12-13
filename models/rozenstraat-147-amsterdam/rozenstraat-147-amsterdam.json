@@ -1,0 +1,56 @@
+{
+  "name": "Rozenstraat 147 (Amsterdam)",
+  "file": "rozenstraat-147-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120368.98,
+    487252.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.699,
+  "groundSamplePoints": [
+    [
+      3.284,
+      -8.539
+    ],
+    [
+      4.312,
+      -8.147
+    ],
+    [
+      2.255,
+      -8.931
+    ],
+    [
+      3.657,
+      -9.52
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168995"
+  ],
+  "description": "Rozenstraat 147 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.709,
+    "highestPointM": 13.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track19_Sphere_00062/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168995"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-147-amsterdam-1-1000.stl"
+  ]
+}

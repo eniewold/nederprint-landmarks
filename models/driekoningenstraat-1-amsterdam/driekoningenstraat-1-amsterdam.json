@@ -1,0 +1,56 @@
+{
+  "name": "Driekoningenstraat 1 (Amsterdam)",
+  "file": "driekoningenstraat-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121027.12,
+    487446.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.718,
+  "groundSamplePoints": [
+    [
+      2.314,
+      6.848
+    ],
+    [
+      1.677,
+      6.983
+    ],
+    [
+      2.951,
+      6.714
+    ],
+    [
+      2.531,
+      7.876
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167635"
+  ],
+  "description": "Driekoningenstraat 1 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.728,
+    "highestPointM": 15.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2023/01/16/TMX7316010203-002936/pano_0004_000009/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003310?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167635"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "driekoningenstraat-1-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,130 @@
+// Alexanderstraat 3 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012180654",
+  origin: [123222.92,486338.36],
+  groundHeight: 44.405,
+  groundSamplePoints: [[-5.441,-3.562],[-6.322,-2.214],[-4.561,-4.911],[-6.321,-4.136]],
+  groundNapM: 1.415,
+  parts: [
+  {
+    vertices: [
+      [2.535,5.529,-0.55],
+      [6.072,0.148,-0.55],
+      [-2.553,-5.521,-0.55],
+      [-2.593,-5.48,-0.55],
+      [-6.076,-0.128,-0.55],
+      [-4.661,-2.302,-0.55],
+      [-5.332,0.361,-0.55],
+      [-0.424,3.585,-0.55],
+      [1.878,5.097,-0.55],
+      [5.26,-0.386,-0.55],
+      [3.044,-1.842,-0.55],
+      [6.072,0.148,12.411],
+      [2.535,5.529,12.951],
+      [1.878,5.097,14.947],
+      [-2.593,-5.48,14.805],
+      [-2.553,-5.521,14.806],
+      [3.044,-1.842,15.321],
+      [3.044,-1.842,15.611],
+      [-0.424,3.585,15.412],
+      [-0.424,3.585,15.695],
+      [5.26,-0.386,14.872],
+      [-6.076,-0.128,12.712],
+      [-4.661,-2.302,12.728],
+      [-4.661,-2.302,14.851],
+      [-4.512,-0.921,14.97],
+      [-5.332,0.361,14.99],
+    ],
+    faces: [
+      [5,4,6],
+      [9,8,1],
+      [8,0,1],
+      [5,10,3],
+      [10,2,3],
+      [7,5,6],
+      [8,9,7],
+      [10,7,9],
+      [10,5,7],
+      [0,12,11],
+      [11,1,0],
+      [8,13,12],
+      [12,0,8],
+      [14,3,2],
+      [2,15,14],
+      [15,2,10],
+      [16,17,15],
+      [15,10,16],
+      [18,19,17],
+      [17,16,18],
+      [7,18,13],
+      [13,8,7],
+      [11,9,1],
+      [9,11,20],
+      [20,10,9],
+      [10,20,16],
+      [21,4,5],
+      [5,22,21],
+      [22,23,24],
+      [6,25,7],
+      [18,7,25],
+      [19,18,25],
+      [22,5,3],
+      [22,14,23],
+      [14,22,3],
+      [4,21,6],
+      [25,6,21],
+      [12,13,11],
+      [20,11,13],
+      [13,18,20],
+      [16,20,18],
+      [17,19,24],
+      [14,15,17],
+      [24,23,17],
+      [25,24,19],
+      [14,17,23],
+      [24,21,22],
+      [21,24,25],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.076,-0.128],[-2.553,-5.521]],
+    bays: 3,
+    margin: 0.42,
+    entrance: 1,
+    storeys: [[0.81,3.91,0.57,3,0.37],[4.93,7.36,0.57,3,0],[8.38,10.8,0.57,3,0],[11.82,14.24,0.57,3,0]],
+    depth: 0.41,
+    bands: [4.5,14.74],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[6.072,0.148],[2.535,5.529]],
+    bays: 3,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.59,0.57,3,0.37],[4.61,6.78,0.57,3,0],[7.8,9.98,0.57,3,0],[11.0,13.18,0.57,3,0]],
+    depth: 0.41,
+    bands: [4.18,13.68],
+    sill: true,
+    pilasters: 0,
+  },
+];
+
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "alexanderstraat-3-amsterdam",
+  name: "Alexanderstraat 3 (Amsterdam)",
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002685?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2022/12/14/TMX7316010203-002857/pano_0010_000028/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00462/equirectangular/panorama_4000.jpg"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Haarlemmerdijk 67–71 (Amsterdam)",
+  "file": "haarlemmerdijk-6771-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120953.58,
+    488413.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.341,
+  "groundSamplePoints": [
+    [
+      8.42,
+      4.501
+    ],
+    [
+      6.083,
+      6.639
+    ],
+    [
+      9.128,
+      5.276
+    ],
+    [
+      6.792,
+      7.413
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167808"
+  ],
+  "description": "Haarlemmerdijk 67–71 in Amsterdam. 5 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.351,
+    "highestPointM": 15.65
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003780?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167808"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerdijk-6771-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwezijds Voorburgwal 288–292 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-288292-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121116.18,
+    487107.18
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.452,
+  "groundSamplePoints": [
+    [
+      -25.363,
+      -4.222
+    ],
+    [
+      -25.143,
+      -2.499
+    ],
+    [
+      -25.583,
+      -5.944
+    ],
+    [
+      -26.405,
+      -4.089
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175671"
+  ],
+  "description": "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.462,
+    "highestPointM": 19.52
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175671"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-288292-amsterdam-1-1000.stl"
+  ]
+}

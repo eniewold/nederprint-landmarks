@@ -1,0 +1,56 @@
+{
+  "name": "Barndesteeg 33–37 (Amsterdam)",
+  "file": "barndesteeg-3337-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121779.75,
+    487262.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.154,
+  "groundSamplePoints": [
+    [
+      -1.772,
+      -3.459
+    ],
+    [
+      -3.272,
+      -2.649
+    ],
+    [
+      -0.272,
+      -4.269
+    ],
+    [
+      -2.271,
+      -4.383
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182844"
+  ],
+  "description": "Barndesteeg 33–37 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.164,
+    "highestPointM": 18.84
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02938/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002478?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182844"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "barndesteeg-3337-amsterdam-1-1000.stl"
+  ]
+}

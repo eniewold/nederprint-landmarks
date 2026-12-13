@@ -1,0 +1,56 @@
+{
+  "name": "Walenpleintje 165 (Amsterdam)",
+  "file": "walenpleintje-165-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121606.8,
+    487131.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.879,
+  "groundSamplePoints": [
+    [
+      2.118,
+      4.676
+    ],
+    [
+      1.28,
+      5.061
+    ],
+    [
+      2.955,
+      4.291
+    ],
+    [
+      2.556,
+      5.63
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178643"
+  ],
+  "description": "Walenpleintje 165 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.889,
+    "highestPointM": 15.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01460/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005537?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178643"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "walenpleintje-165-amsterdam-1-1000.stl"
+  ]
+}

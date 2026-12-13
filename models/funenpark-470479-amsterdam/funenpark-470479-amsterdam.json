@@ -1,0 +1,56 @@
+{
+  "name": "Funenpark 470–479 (Amsterdam)",
+  "file": "funenpark-470479-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123923.52,
+    486817.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.955,
+  "groundSamplePoints": [
+    [
+      16.89,
+      0.32
+    ],
+    [
+      16.755,
+      7.243
+    ],
+    [
+      17.024,
+      -6.602
+    ],
+    [
+      17.939,
+      0.341
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180834"
+  ],
+  "description": "Funenpark 470–479 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.965,
+    "highestPointM": 9.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/09/07/TMX7316010203-001908/pano_0000_003301/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000000896?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180834"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "funenpark-470479-amsterdam-1-1000.stl"
+  ]
+}

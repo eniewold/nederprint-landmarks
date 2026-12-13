@@ -1,0 +1,55 @@
+{
+  "name": "Jan Witheijnstraat 46–66 (Amsterdam)",
+  "file": "jan-witheijnstraat-4666-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123393.95,
+    487307.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.484,
+  "groundSamplePoints": [
+    [
+      -5.574,
+      -5.8
+    ],
+    [
+      -4.303,
+      -8.122
+    ],
+    [
+      -6.846,
+      -3.478
+    ],
+    [
+      -8.196,
+      -1.155
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181603"
+  ],
+  "description": "Jan Witheijnstraat 46–66 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.494,
+    "highestPointM": 13.67
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001565?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181603"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jan-witheijnstraat-4666-amsterdam-1-1000.stl"
+  ]
+}

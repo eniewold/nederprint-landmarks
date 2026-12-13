@@ -1,0 +1,111 @@
+// Spuistraat 279 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175591",
+  origin: [121079.05,486994.55],
+  groundHeight: 43.554,
+  groundSamplePoints: [[0.463,-4.043],[3.508,-3.218],[-2.582,-4.868],[0.738,-5.057]],
+  groundNapM: 0.564,
+  parts: [
+  {
+    vertices: [
+      [6.201,-1.074,-0.55],
+      [2.82,-1.995,-0.55],
+      [2.811,-1.914,-0.55],
+      [-5.79,-4.34,-0.55],
+      [-5.801,-4.405,-0.55],
+      [-5.98,-4.375,-0.55],
+      [-4.93,1.755,-0.55],
+      [4.964,4.144,-0.55],
+      [-5.415,-1.081,-0.55],
+      [5.52,1.797,-0.55],
+      [-5.801,-4.405,11.316],
+      [-5.79,-4.34,11.411],
+      [-5.98,-4.375,11.436],
+      [-5.415,-1.081,16.189],
+      [-4.93,1.755,11.689],
+      [2.82,-1.995,11.41],
+      [6.201,-1.074,11.408],
+      [2.811,-1.914,11.535],
+      [5.52,1.797,16.036],
+      [4.964,4.144,11.907],
+    ],
+    faces: [
+      [0,1,2],
+      [3,4,5],
+      [2,6,7],
+      [9,0,2],
+      [8,3,5],
+      [6,2,8],
+      [7,9,2],
+      [8,2,3],
+      [3,11,10],
+      [10,4,3],
+      [10,5,4],
+      [5,10,12],
+      [12,8,5],
+      [8,12,13],
+      [14,6,8],
+      [8,13,14],
+      [16,1,0],
+      [1,16,15],
+      [15,2,1],
+      [2,15,17],
+      [7,19,9],
+      [18,9,19],
+      [6,14,7],
+      [19,7,14],
+      [9,18,16],
+      [16,0,9],
+      [11,3,2],
+      [2,17,11],
+      [19,14,13],
+      [13,18,19],
+      [17,15,16],
+      [17,18,13],
+      [11,12,10],
+      [18,17,16],
+      [12,11,13],
+      [11,17,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.935,1.785],[-5.98,-4.39]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.46,0.651],[4.54,6.47,0.58],[7.37,9.3,0.58],[10.2,12.13,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 12.77,
+    sill: true,
+    ledge: 3.98,
+    top: {"center":3.13,"width":5.18,"peak":16.03,"eave":12.62,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-5.98,-4.39],[6.2,-1.09]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,3.27,0.52],[4.35,6.15,0.52],[7.05,8.84,0.52],[9.74,11.54,0.52]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "spuistraat-279-amsterdam",
+  name: "Spuistraat 279 (Amsterdam)",
+  description: "Spuistraat 279 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2023/01/13/TMX7316010203-002932/pano_0001_000209/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

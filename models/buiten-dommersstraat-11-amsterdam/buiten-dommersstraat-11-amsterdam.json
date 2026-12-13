@@ -1,0 +1,56 @@
+{
+  "name": "Buiten Dommersstraat 11 (Amsterdam)",
+  "file": "buiten-dommersstraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120906.36,
+    488520.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.974,
+  "groundSamplePoints": [
+    [
+      -4.887,
+      4.794
+    ],
+    [
+      -4.304,
+      5.441
+    ],
+    [
+      -5.469,
+      4.146
+    ],
+    [
+      -5.667,
+      5.496
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176644"
+  ],
+  "description": "Buiten Dommersstraat 11 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.984,
+    "highestPointM": 9.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track07_Sphere_00034/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003035?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176644"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "buiten-dommersstraat-11-amsterdam-1-1000.stl"
+  ]
+}

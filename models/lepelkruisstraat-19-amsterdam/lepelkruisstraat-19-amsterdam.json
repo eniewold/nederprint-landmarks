@@ -1,0 +1,56 @@
+{
+  "name": "Lepelkruisstraat 1–9 (Amsterdam)",
+  "file": "lepelkruisstraat-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122405.29,
+    486257.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.022,
+  "groundSamplePoints": [
+    [
+      -6.632,
+      -2.115
+    ],
+    [
+      -9.732,
+      8.085
+    ],
+    [
+      -3.532,
+      -12.314
+    ],
+    [
+      -7.636,
+      -2.42
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170304"
+  ],
+  "description": "Lepelkruisstraat 1–9 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 14 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.032,
+    "highestPointM": 14.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02437/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004165?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170304"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lepelkruisstraat-19-amsterdam-1-1000.stl"
+  ]
+}

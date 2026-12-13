@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Leliedwarsstraat 15 (Amsterdam)",
+  "file": "eerste-leliedwarsstraat-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120657.73,
+    487645.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.493,
+  "groundSamplePoints": [
+    [
+      -3.931,
+      -1.464
+    ],
+    [
+      -3.606,
+      -2.302
+    ],
+    [
+      -4.255,
+      -0.627
+    ],
+    [
+      -4.91,
+      -1.844
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174412"
+  ],
+  "description": "Eerste Leliedwarsstraat 15 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.503,
+    "highestPointM": 12.14
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track17_Sphere_00023/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002550?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174412"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-leliedwarsstraat-15-amsterdam-1-1000.stl"
+  ]
+}

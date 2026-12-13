@@ -1,0 +1,105 @@
+// Noorderkerkstraat 14 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176953",
+  origin: [120863.1,488124.74],
+  groundHeight: 43.718,
+  groundSamplePoints: [[6.943,1.903],[7.209,0.899],[6.678,2.908],[7.958,2.171]],
+  groundNapM: 0.728,
+  parts: [
+  {
+    vertices: [
+      [-6.186,0.448,-0.55],
+      [5.107,3.579,-0.55],
+      [6.168,-0.438,-0.55],
+      [-5.074,-3.553,-0.55],
+      [-3.907,1.081,-0.55],
+      [-2.722,-2.901,-0.55],
+      [-5.609,-1.629,-0.55],
+      [5.606,1.69,-0.55],
+      [-3.907,1.081,10.592],
+      [-3.907,1.081,2.341],
+      [-3.303,-0.948,2.977],
+      [-3.303,-0.948,4.843],
+      [-3.303,-0.948,14.487],
+      [-5.609,-1.629,2.926],
+      [-5.609,-1.629,4.876],
+      [-6.186,0.448,2.279],
+      [-5.074,-3.553,4.903],
+      [-2.722,-2.901,4.87],
+      [-2.722,-2.901,10.813],
+      [6.168,-0.438,10.35],
+      [5.606,1.69,14.315],
+      [5.107,3.579,10.716],
+    ],
+    faces: [
+      [6,0,4],
+      [4,1,7],
+      [7,2,5],
+      [5,3,6],
+      [5,4,7],
+      [4,5,6],
+      [11,9,10],
+      [11,12,8],
+      [9,11,8],
+      [13,14,10],
+      [11,10,14],
+      [0,15,4],
+      [9,4,15],
+      [17,3,5],
+      [3,17,16],
+      [18,11,17],
+      [11,18,12],
+      [17,5,2],
+      [17,19,18],
+      [19,17,2],
+      [15,0,6],
+      [6,13,15],
+      [13,6,3],
+      [13,16,14],
+      [16,13,3],
+      [1,21,7],
+      [20,7,21],
+      [9,8,21],
+      [1,4,9],
+      [9,21,1],
+      [7,20,19],
+      [19,2,7],
+      [10,9,13],
+      [15,13,9],
+      [17,11,16],
+      [14,16,11],
+      [20,12,18],
+      [18,19,20],
+      [21,8,12],
+      [12,20,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.169,-0.451],[5.107,3.567]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.24,0.72],[5.32,7.71,0.58],[8.61,11.0,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.64,
+    sill: true,
+    ledge: 4.76,
+    top: {"center":2.08,"width":3.08,"peak":14.17,"eave":11.49,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "noorderkerkstraat-14-amsterdam",
+  name: "Noorderkerkstraat 14 (Amsterdam)",
+  description: "Noorderkerkstraat 14 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00541/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003889?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

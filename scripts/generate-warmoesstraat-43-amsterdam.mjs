@@ -1,0 +1,105 @@
+// Warmoesstraat 43 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178816",
+  origin: [121725.11,487623.27],
+  groundHeight: 45.108,
+  groundSamplePoints: [[-7.709,4.704],[-6.956,5.577],[-8.461,3.83],[-8.504,5.389]],
+  groundNapM: 2.118,
+  parts: [
+  {
+    vertices: [
+      [7.833,-1.841,-0.55],
+      [5.621,-5.756,-0.55],
+      [-8.19,2.078,-0.55],
+      [-5.18,5.574,-0.55],
+      [-6.163,4.432,-0.55],
+      [-2.82,4.229,-0.55],
+      [6.151,-0.882,-0.55],
+      [5.008,-5.407,-0.55],
+      [-5.18,5.574,11.835],
+      [-6.163,4.432,11.985],
+      [-4.799,2.692,14.605],
+      [-4.799,2.692,12.152],
+      [-6.163,4.432,14.605],
+      [-8.19,2.078,14.6],
+      [5.008,-5.407,11.975],
+      [5.008,-5.407,14.607],
+      [5.621,-5.756,11.982],
+      [7.833,-1.841,11.992],
+      [-2.82,4.229,14.609],
+      [-2.82,4.229,11.936],
+      [6.151,-0.882,14.614],
+      [6.151,-0.882,11.973],
+    ],
+    faces: [
+      [4,3,5],
+      [7,6,0],
+      [0,1,7],
+      [5,2,4],
+      [7,5,6],
+      [2,5,7],
+      [8,3,4],
+      [4,9,8],
+      [9,12,11],
+      [10,11,12],
+      [14,2,7],
+      [14,15,13],
+      [2,14,13],
+      [14,7,1],
+      [1,16,14],
+      [0,17,16],
+      [16,1,0],
+      [11,10,18],
+      [18,19,11],
+      [3,8,5],
+      [19,5,8],
+      [9,4,2],
+      [9,13,12],
+      [13,9,2],
+      [19,18,21],
+      [6,5,19],
+      [20,21,18],
+      [21,6,19],
+      [21,20,15],
+      [15,14,21],
+      [6,21,0],
+      [17,0,21],
+      [9,11,8],
+      [19,8,11],
+      [10,12,13],
+      [20,18,10],
+      [13,15,10],
+      [20,10,15],
+      [14,16,17],
+      [17,21,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.181,5.57],[-8.191,2.075]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.8,0.72],[3.99,5.75,0.65],[6.76,8.51,0.65],[9.52,11.28,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.92,
+    sill: false,
+    ledge: 3.32,
+    top: {"center":2.31,"width":3.53,"peak":14.6,"eave":11.77,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "warmoesstraat-43-amsterdam",
+  name: "Warmoesstraat 43 (Amsterdam)",
+  description: "Warmoesstraat 43 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004817?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

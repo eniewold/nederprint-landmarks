@@ -1,0 +1,116 @@
+// Nieuwe Hoogstraat 8 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182323",
+  origin: [121777.39,487093.81],
+  groundHeight: 44.469,
+  groundSamplePoints: [[3.724,8.04],[4.812,7.543],[2.637,8.536],[4.16,8.995]],
+  groundNapM: 1.479,
+  parts: [
+  {
+    vertices: [
+      [-2.554,-5.835,-0.55],
+      [-3.92,-9.146,-0.55],
+      [-4.997,-8.721,-0.55],
+      [-3.284,-4.569,-0.55],
+      [-5.051,-3.637,-0.55],
+      [0.99,7.805,-0.55],
+      [1.05,7.79,-0.55],
+      [5.339,5.82,-0.55],
+      [0.08,-6.922,-0.55],
+      [1.05,7.79,13.602],
+      [0.99,7.805,13.604],
+      [-5.051,-3.637,13.339],
+      [-3.284,-4.569,13.283],
+      [5.339,5.82,13.477],
+      [-4.997,-8.721,13.18],
+      [-3.92,-9.146,13.151],
+      [-2.554,-5.835,13.233],
+      [0.08,-6.922,13.16],
+    ],
+    faces: [
+      [0,1,2],
+      [3,4,5],
+      [3,6,7],
+      [3,8,0],
+      [0,2,3],
+      [6,3,5],
+      [8,3,7],
+      [5,10,9],
+      [9,6,5],
+      [11,5,4],
+      [5,11,10],
+      [12,4,3],
+      [4,12,11],
+      [6,9,13],
+      [13,7,6],
+      [14,3,2],
+      [3,14,12],
+      [0,16,15],
+      [15,1,0],
+      [15,2,1],
+      [2,15,14],
+      [17,0,8],
+      [0,17,16],
+      [7,13,17],
+      [17,8,7],
+      [14,15,16],
+      [10,11,12],
+      [13,9,12],
+      [16,17,12],
+      [12,14,16],
+      [10,12,9],
+      [13,12,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.339,5.819],[0.989,7.804]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.67,0.518],[4.75,6.84,0.518],[7.74,9.83,0.518],[10.73,12.82,0.518]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 13.46,
+    sill: true,
+    ledge: 4.19,
+  },
+  {
+    line: [[-3.285,-4.57],[-4.998,-8.721]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.58,0.72],[4.66,6.68,0.58],[7.58,9.6,0.58],[10.5,12.52,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-3.921,-9.147],[-2.555,-5.836]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.57,0.72],[4.65,6.67,0.58],[7.57,9.59,0.58],[10.49,12.5,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-hoogstraat-8-amsterdam",
+  name: "Nieuwe Hoogstraat 8 (Amsterdam)",
+  description: "Nieuwe Hoogstraat 8 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03154/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003908?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

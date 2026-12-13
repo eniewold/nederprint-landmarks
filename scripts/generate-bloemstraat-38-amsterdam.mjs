@@ -1,0 +1,110 @@
+// Bloemstraat 38 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174034",
+  origin: [120577.04,487506.58],
+  groundHeight: 43.486,
+  groundSamplePoints: [[3.216,-8.743],[1.857,-9.215],[4.576,-8.271],[3.561,-9.735]],
+  groundNapM: 0.496,
+  parts: [
+  {
+    vertices: [
+      [-5.469,6.483,-0.55],
+      [-0.039,8.395,-0.55],
+      [5.497,-6.535,-0.55],
+      [5.41,-6.522,-0.55],
+      [0.174,-8.367,-0.55],
+      [0.057,-8.423,-0.55],
+      [0.461,7.044,-0.55],
+      [-4.833,6.707,-0.55],
+      [0.461,7.044,12.256],
+      [0.461,7.044,9.545],
+      [-4.697,6.318,9.427],
+      [-4.697,6.318,12.187],
+      [0.057,-8.423,12.265],
+      [0.174,-8.367,12.267],
+      [-0.039,8.395,9.382],
+      [-4.833,6.707,9.38],
+      [-4.833,6.707,12.184],
+      [-5.469,6.483,12.176],
+      [5.41,-6.522,12.336],
+      [5.497,-6.535,12.338],
+    ],
+    faces: [
+      [6,2,3],
+      [4,5,0],
+      [6,7,1],
+      [4,6,3],
+      [7,4,0],
+      [6,4,7],
+      [10,11,9],
+      [8,9,11],
+      [12,5,4],
+      [4,13,12],
+      [7,15,1],
+      [14,1,15],
+      [15,16,10],
+      [11,10,16],
+      [17,0,5],
+      [5,12,17],
+      [13,4,3],
+      [3,18,13],
+      [0,17,15],
+      [15,7,0],
+      [16,15,17],
+      [18,3,2],
+      [2,19,18],
+      [9,8,19],
+      [2,6,9],
+      [9,19,2],
+      [1,14,6],
+      [9,6,14],
+      [17,12,11],
+      [11,16,17],
+      [19,8,18],
+      [13,11,12],
+      [18,8,13],
+      [11,13,8],
+      [15,10,14],
+      [9,14,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.054,-8.412],[5.493,-6.524]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.88,0.615],[4.07,5.9,0.615],[6.91,8.75,0.615],[9.76,11.6,0.615]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.24,
+    sill: false,
+    ledge: 3.4,
+  },
+  {
+    line: [[-0.043,8.405],[-5.473,6.493]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.92,0.615],[4.11,5.93,0.615],[6.94,8.76,0.615]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bloemstraat-38-amsterdam",
+  name: "Bloemstraat 38 (Amsterdam)",
+  description: "Bloemstraat 38 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01163/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002959?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

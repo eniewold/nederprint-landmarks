@@ -1,0 +1,56 @@
+{
+  "name": "Bickersgracht 2–4 (Amsterdam)",
+  "file": "bickersgracht-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121062.46,
+    488580.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.94,
+  "groundSamplePoints": [
+    [
+      -5.182,
+      0.564
+    ],
+    [
+      -5.661,
+      -4.893
+    ],
+    [
+      -4.704,
+      6.02
+    ],
+    [
+      -6.228,
+      0.656
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175770"
+  ],
+  "description": "Bickersgracht 2–4 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.95,
+    "highestPointM": 19.63
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00095/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002930?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175770"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bickersgracht-24-amsterdam-1-1000.stl"
+  ]
+}

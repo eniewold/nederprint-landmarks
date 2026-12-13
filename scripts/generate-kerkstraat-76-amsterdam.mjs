@@ -1,0 +1,113 @@
+// Kerkstraat 76 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177146",
+  origin: [120881.34,486434.05],
+  groundHeight: 44.583,
+  groundSamplePoints: [[5.432,5.037],[4.859,5.621],[6.005,4.453],[6.182,5.772]],
+  groundNapM: 1.593,
+  parts: [
+  {
+    vertices: [
+      [3.322,5.246,-0.55],
+      [5.615,2.909,-0.55],
+      [-3.339,-5.285,-0.55],
+      [-5.609,-2.946,-0.55],
+      [4.616,3.927,-0.55],
+      [-1.427,-3.535,-0.55],
+      [-3.18,-0.718,-0.55],
+      [5.615,2.909,9.299],
+      [4.616,3.927,12.152],
+      [3.322,5.246,8.929],
+      [-3.18,-0.718,9.018],
+      [-3.18,-0.718,9.341],
+      [-3.053,-0.838,9.323],
+      [-1.879,-1.952,9.16],
+      [-1.879,-1.952,12.139],
+      [-5.609,-2.946,9.475],
+      [-3.339,-5.285,9.151],
+      [-2.161,-2.207,9.176],
+      [-2.161,-2.207,12.138],
+      [-1.427,-3.535,9.179],
+      [-1.427,-3.535,9.045],
+    ],
+    faces: [
+      [4,1,5],
+      [5,2,3],
+      [6,0,4],
+      [6,5,3],
+      [5,6,4],
+      [4,8,7],
+      [7,1,4],
+      [6,10,9],
+      [9,0,6],
+      [11,12,10],
+      [13,14,12],
+      [3,15,10],
+      [10,6,3],
+      [11,10,15],
+      [16,3,2],
+      [3,16,15],
+      [0,9,4],
+      [8,4,9],
+      [17,18,14],
+      [14,13,17],
+      [20,5,1],
+      [20,7,19],
+      [7,20,1],
+      [19,17,20],
+      [17,19,18],
+      [20,2,5],
+      [2,20,16],
+      [12,14,9],
+      [9,10,12],
+      [8,9,14],
+      [8,19,7],
+      [19,8,14],
+      [19,14,18],
+      [11,15,12],
+      [13,12,17],
+      [16,20,17],
+      [17,12,15],
+      [16,17,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.615,2.923],[3.322,5.26]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.22,0.72],[4.41,6.53,0.65],[7.54,9.65,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.29,
+    sill: false,
+    ledge: 3.74,
+  },
+  {
+    line: [[-5.609,-2.931],[-3.338,-5.271]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.85,0.72],[4.04,5.78,0.65],[6.79,8.54,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-76-amsterdam",
+  name: "Kerkstraat 76 (Amsterdam)",
+  description: "Kerkstraat 76 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_0954_Track17_Sphere_00024/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

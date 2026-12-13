@@ -1,0 +1,56 @@
+{
+  "name": "Spuistraat 73 (Amsterdam)",
+  "file": "spuistraat-73-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121266.71,
+    487628.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.512,
+  "groundSamplePoints": [
+    [
+      -4.247,
+      3.084
+    ],
+    [
+      -3.115,
+      4.456
+    ],
+    [
+      -5.379,
+      1.711
+    ],
+    [
+      -5.057,
+      3.752
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253870"
+  ],
+  "description": "Spuistraat 73 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.522,
+    "highestPointM": 9.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00260/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253870"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spuistraat-73-amsterdam-1-1000.stl"
+  ]
+}

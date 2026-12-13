@@ -1,0 +1,56 @@
+{
+  "name": "Tweede Boomdwarsstraat 16–18 (Amsterdam)",
+  "file": "tweede-boomdwarsstraat-1618-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120671.87,
+    487978.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.47,
+  "groundSamplePoints": [
+    [
+      4.009,
+      1.26
+    ],
+    [
+      3.32,
+      3.283
+    ],
+    [
+      4.698,
+      -0.763
+    ],
+    [
+      5.003,
+      1.599
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173581"
+  ],
+  "description": "Tweede Boomdwarsstraat 16–18 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.48,
+    "highestPointM": 16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00177/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002571?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173581"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-boomdwarsstraat-1618-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Conradstraat 40–52 (Amsterdam)",
+  "file": "conradstraat-4052-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123761.84,
+    486990.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.736,
+  "groundSamplePoints": [
+    [
+      -3.804,
+      4.573
+    ],
+    [
+      -0.106,
+      8.233
+    ],
+    [
+      -7.502,
+      0.914
+    ],
+    [
+      -4.543,
+      5.32
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185588"
+  ],
+  "description": "Conradstraat 40–52 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.746,
+    "highestPointM": 11.28
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003128?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185588"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "conradstraat-4052-amsterdam-1-1000.stl"
+  ]
+}

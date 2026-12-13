@@ -1,0 +1,55 @@
+{
+  "name": "Commelinstraat 15–17 (Amsterdam)",
+  "file": "commelinstraat-15-17-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123489.24,
+    486284.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.631,
+  "groundSamplePoints": [
+    [
+      2.079,
+      -7.957
+    ],
+    [
+      2.417,
+      -8.951
+    ],
+    [
+      2.411,
+      -7.844
+    ],
+    [
+      2.748,
+      -8.839
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012236370"
+  ],
+  "description": "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.641,
+    "highestPointM": 17.55
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_09-39-19_01437/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012236370"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "commelinstraat-15-17-amsterdam-1-1000.stl"
+  ]
+}

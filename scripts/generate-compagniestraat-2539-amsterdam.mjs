@@ -1,0 +1,110 @@
+// Compagniestraat 25–39 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170587",
+  origin: [123477.43,486951.35],
+  groundHeight: 44.97,
+  groundSamplePoints: [[5.631,-5.543],[8.091,-3.101],[3.172,-7.986],[6.371,-6.288]],
+  groundNapM: 1.98,
+  parts: [
+  {
+    vertices: [
+      [0.084,9.643,-0.55],
+      [8.686,1.232,-0.55],
+      [9.599,0.311,-0.55],
+      [-0.239,-9.461,-0.55],
+      [-8.718,-1.171,-0.55],
+      [-5.625,1.836,-0.55],
+      [-5.321,3.737,-0.55],
+      [-4.654,3.065,-0.55],
+      [-2.939,4.773,-0.55],
+      [-3.869,5.709,-0.55],
+      [8.686,1.232,12.952],
+      [0.084,9.643,12.935],
+      [-3.869,5.709,12.934],
+      [-2.939,4.773,12.936],
+      [-4.654,3.065,12.936],
+      [9.599,0.311,12.953],
+      [-0.239,-9.461,12.953],
+      [-5.625,1.836,12.936],
+      [-8.718,-1.171,12.936],
+      [-5.321,3.737,12.935],
+    ],
+    faces: [
+      [3,1,2],
+      [5,3,4],
+      [5,6,7],
+      [8,9,0],
+      [7,3,5],
+      [1,7,8],
+      [1,8,0],
+      [7,1,3],
+      [0,11,1],
+      [10,1,11],
+      [9,12,0],
+      [11,0,12],
+      [12,9,8],
+      [8,13,12],
+      [7,14,13],
+      [13,8,7],
+      [1,10,2],
+      [15,2,10],
+      [16,3,2],
+      [2,15,16],
+      [4,18,17],
+      [17,5,4],
+      [19,6,5],
+      [5,17,19],
+      [6,19,7],
+      [14,7,19],
+      [18,4,3],
+      [3,16,18],
+      [14,19,17],
+      [11,12,13],
+      [15,10,16],
+      [18,16,17],
+      [13,14,10],
+      [11,13,10],
+      [17,16,14],
+      [14,16,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.239,-9.471],[9.599,0.3]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.05,0.638],[4.24,6.24,0.638],[7.25,9.26,0.638],[10.27,12.27,0.638]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.91,
+    sill: false,
+    ledge: 3.57,
+  },
+  {
+    line: [[-4.683,3.027],[-8.788,-1.056]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.04,0.617],[4.23,6.23,0.617],[7.24,9.24,0.617],[10.25,12.26,0.617]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "compagniestraat-2539-amsterdam",
+  name: "Compagniestraat 25–39 (Amsterdam)",
+  description: "Compagniestraat 25–39 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_08-46-57_01312/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005805?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

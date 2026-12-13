@@ -1,0 +1,110 @@
+// Eerste Boomdwarsstraat 31–37 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172742",
+  origin: [120792.56,488031.13],
+  groundHeight: 43.26,
+  groundSamplePoints: [[-3.668,-3.984],[-2.968,-6.555],[-4.368,-1.413],[-4.681,-4.26]],
+  groundNapM: 0.27,
+  parts: [
+  {
+    vertices: [
+      [-0.041,9.848,-0.55],
+      [3.797,-3.427,-0.55],
+      [4.445,-3.24,-0.55],
+      [5.499,-6.891,-0.55],
+      [-0.964,-8.76,-0.55],
+      [-3.764,1.523,-0.55],
+      [-2.658,1.829,-0.55],
+      [-4.542,8.41,-0.55],
+      [-3.904,8.569,-0.55],
+      [-3.934,8.764,-0.55],
+      [-3.764,1.523,12.075],
+      [-0.964,-8.76,12.061],
+      [-2.658,1.829,12.075],
+      [4.445,-3.24,12.067],
+      [3.797,-3.427,12.067],
+      [5.499,-6.891,12.061],
+      [-0.041,9.848,12.085],
+      [-3.934,8.764,12.085],
+      [-3.904,8.569,12.085],
+      [-4.542,8.41,12.085],
+    ],
+    faces: [
+      [1,2,3],
+      [6,4,5],
+      [6,7,8],
+      [8,9,0],
+      [4,1,3],
+      [6,8,0],
+      [4,6,1],
+      [6,0,1],
+      [11,5,4],
+      [5,11,10],
+      [10,12,5],
+      [6,5,12],
+      [1,14,13],
+      [13,2,1],
+      [2,13,15],
+      [15,3,2],
+      [9,17,16],
+      [16,0,9],
+      [17,9,8],
+      [8,18,17],
+      [11,4,3],
+      [3,15,11],
+      [12,7,6],
+      [7,12,19],
+      [7,19,18],
+      [18,8,7],
+      [0,16,14],
+      [14,1,0],
+      [15,13,14],
+      [10,11,12],
+      [18,19,12],
+      [16,17,18],
+      [15,14,11],
+      [16,18,12],
+      [14,12,11],
+      [14,16,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.591,8.569],[-2.659,1.817]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.83,0.694],[4.02,5.8,0.65],[6.81,8.6,0.65],[9.61,11.4,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.04,
+    sill: false,
+    ledge: 3.35,
+  },
+  {
+    line: [[-0.041,9.836],[-4.591,8.569]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.83,0.511],[4.02,5.81,0.511],[6.82,8.61,0.511],[9.62,11.4,0.511]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "eerste-boomdwarsstraat-3137-amsterdam",
+  name: "Eerste Boomdwarsstraat 31–37 (Amsterdam)",
+  description: "Eerste Boomdwarsstraat 31–37 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002533?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Westerdokstraat 74–88 (Amsterdam)",
+  "file": "nieuwe-westerdokstraat-7488-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121329.71,
+    488236.44
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.64,
+  "groundSamplePoints": [
+    [
+      3.317,
+      6.383
+    ],
+    [
+      0.117,
+      8.046
+    ],
+    [
+      6.517,
+      4.721
+    ],
+    [
+      3.801,
+      7.315
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175134"
+  ],
+  "description": "Nieuwe Westerdokstraat 74–88 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.65,
+    "highestPointM": 13.32
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001665?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175134"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-westerdokstraat-7488-amsterdam-1-1000.stl"
+  ]
+}

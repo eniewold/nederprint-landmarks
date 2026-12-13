@@ -1,0 +1,56 @@
+{
+  "name": "Lindengracht 88 (Amsterdam)",
+  "file": "lindengracht-88-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120861.42,
+    488195.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.398,
+  "groundSamplePoints": [
+    [
+      -3.476,
+      -0.85
+    ],
+    [
+      -2.902,
+      -3.182
+    ],
+    [
+      -4.049,
+      1.481
+    ],
+    [
+      -4.495,
+      -1.101
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176375"
+  ],
+  "description": "Lindengracht 88 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.408,
+    "highestPointM": 16.11
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01635/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176375"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-88-amsterdam-1-1000.stl"
+  ]
+}

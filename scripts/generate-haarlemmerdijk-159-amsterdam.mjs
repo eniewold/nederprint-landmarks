@@ -1,0 +1,105 @@
+// Haarlemmerdijk 159 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172951",
+  origin: [120783.63,488570.52],
+  groundHeight: 45.27,
+  groundSamplePoints: [[6.7,7.309],[5.986,8.006],[7.413,6.611],[7.434,8.059]],
+  groundNapM: 2.28,
+  parts: [
+  {
+    vertices: [
+      [4.329,7.743,-0.55],
+      [7.183,4.952,-0.55],
+      [-3.66,-6.907,-0.55],
+      [-4.33,-7.742,-0.55],
+      [-7.24,-5.117,-0.55],
+      [-0.807,-3.787,-0.55],
+      [-3.609,-1.081,-0.55],
+      [5.87,6.236,-0.55],
+      [5.87,6.236,10.94],
+      [4.329,7.743,7.68],
+      [7.183,4.952,7.713],
+      [-3.609,-1.081,2.747],
+      [-7.24,-5.117,2.738],
+      [-3.609,-1.081,7.946],
+      [-4.33,-7.742,2.579],
+      [-3.66,-6.907,2.583],
+      [-1.927,-2.116,10.879],
+      [-1.927,-2.116,2.669],
+      [-0.807,-3.787,2.589],
+      [-0.807,-3.787,7.438],
+      [-2.274,-1.597,2.693],
+      [-2.274,-1.597,9.957],
+    ],
+    faces: [
+      [2,3,4],
+      [6,0,7],
+      [7,1,5],
+      [6,2,4],
+      [5,6,7],
+      [2,6,5],
+      [0,9,7],
+      [8,7,9],
+      [7,8,10],
+      [10,1,7],
+      [12,6,4],
+      [6,12,11],
+      [11,0,6],
+      [11,13,9],
+      [0,11,9],
+      [14,4,3],
+      [4,14,12],
+      [2,15,14],
+      [14,3,2],
+      [19,17,18],
+      [17,19,16],
+      [1,10,18],
+      [18,5,1],
+      [19,18,10],
+      [5,18,15],
+      [15,2,5],
+      [13,11,20],
+      [20,21,13],
+      [21,20,17],
+      [17,16,21],
+      [15,18,17],
+      [12,14,15],
+      [20,11,17],
+      [15,17,11],
+      [12,15,11],
+      [13,8,9],
+      [8,13,21],
+      [8,21,16],
+      [19,10,16],
+      [8,16,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.183,4.948],[4.329,7.739]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.59,0.72],[5.67,7.96,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.6,
+    sill: true,
+    ledge: 5.11,
+    top: {"center":2.0,"width":2.91,"peak":11.54,"eave":8.45,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "haarlemmerdijk-159-amsterdam",
+  name: "Haarlemmerdijk 159 (Amsterdam)",
+  description: "Haarlemmerdijk 159 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00289/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003780?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

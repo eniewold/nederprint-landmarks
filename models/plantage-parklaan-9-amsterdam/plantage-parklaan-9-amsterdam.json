@@ -1,0 +1,56 @@
+{
+  "name": "Plantage Parklaan 9 (Amsterdam)",
+  "file": "plantage-parklaan-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122446.26,
+    486657.3
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.668,
+  "groundSamplePoints": [
+    [
+      -6.43,
+      5.134
+    ],
+    [
+      -5.037,
+      7.588
+    ],
+    [
+      -7.822,
+      2.68
+    ],
+    [
+      -7.343,
+      5.652
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170495"
+  ],
+  "description": "De raamassen volgen de huizenrij, met een afzonderlijk geplaatste entree en verdiepinglijsten. Het model heeft 3 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.678,
+    "highestPointM": 14.64
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004541?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02125/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170495"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-parklaan-9-amsterdam-1-1000.stl"
+  ]
+}

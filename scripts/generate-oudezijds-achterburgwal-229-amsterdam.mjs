@@ -1,6 +1,6 @@
 // Oudezijds Achterburgwal 229 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180206",
@@ -171,21 +171,35 @@ const survey = {
 const facades = [
   {
     line: [[-3.12,4.51],[-6.069,-1.666]],
-    margin: 0.24,
     bays: 3,
-    entrance: 1,
-    storeys: [[0.53,3.28,0.72],[4.36,6.16,0.58],[7.06,8.86,0.58],[9.76,11.56,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 12.2,
+    margin: 0.42,
+    entrance: 0,
+    storeys: [[0.84,4.34,0.61,3,0.32],[5.36,7.96,0.61,3,0],[8.98,11.58,0.61,3,0]],
+    depth: 0.48,
+    bands: [4.93,12.08],
     sill: true,
-    ledge: 3.8,
+    pilasters: 0,
+  },
+  {
+    line: [[5.433,1.884],[-1.851,3.425]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.45,0.61,2,0.34],[5.47,8.16,0.61,2,0],[9.18,11.88,0.61,2,0]],
+    depth: 0.36,
+    bands: [12.38],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "oudezijds-achterburgwal-229-amsterdam",
   name: "Oudezijds Achterburgwal 229",
-  description: "De gevel aan de waterzijde is circa 6,84 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01361/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

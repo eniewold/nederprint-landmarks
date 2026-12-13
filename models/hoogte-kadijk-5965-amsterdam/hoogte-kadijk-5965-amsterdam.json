@@ -1,0 +1,56 @@
+{
+  "name": "Hoogte Kadijk 59–65 (Amsterdam)",
+  "file": "hoogte-kadijk-5965-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122905.94,
+    486925.2
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.527,
+  "groundSamplePoints": [
+    [
+      -4.581,
+      -7.219
+    ],
+    [
+      -8.696,
+      -4.77
+    ],
+    [
+      -0.467,
+      -9.667
+    ],
+    [
+      -5.118,
+      -8.121
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181252"
+  ],
+  "description": "Hoogte Kadijk 59–65 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.537,
+    "highestPointM": 17.06
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track08_Sphere_00015/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181252"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hoogte-kadijk-5965-amsterdam-1-1000.stl"
+  ]
+}

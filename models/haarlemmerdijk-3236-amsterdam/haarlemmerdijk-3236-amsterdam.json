@@ -1,0 +1,56 @@
+{
+  "name": "Haarlemmerdijk 32–36 (Amsterdam)",
+  "file": "haarlemmerdijk-3236-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121042.05,
+    488370.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.352,
+  "groundSamplePoints": [
+    [
+      -6.877,
+      -7.752
+    ],
+    [
+      -9.667,
+      -5.168
+    ],
+    [
+      -4.087,
+      -10.336
+    ],
+    [
+      -7.59,
+      -8.523
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167801"
+  ],
+  "description": "Haarlemmerdijk 32–36 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.362,
+    "highestPointM": 14.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/31/TMX7316010203-001900/pano_0000_000495/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003780?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167801"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerdijk-3236-amsterdam-1-1000.stl"
+  ]
+}

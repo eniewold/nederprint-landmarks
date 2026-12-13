@@ -1,6 +1,6 @@
 // Alexanderkade 182–187 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012169755",
@@ -59,22 +59,47 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-2.081,-11.011],[11.924,0.28]],
-    margin: 0.24,
+    line: [[-3.29,-9.85],[10.84,1.62]],
     bays: 6,
-    entrance: 3,
-    storeys: [[0.53,3.11,0.72]],
-    depth: 0.36,
-    arch: 0,
-    crown: 3.75,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[4.75,6.93,0.71,6,0]],
+    depth: 0.38,
+    bands: [],
     sill: false,
-    ledge: null,
+    pilasters: 0,
+  },
+  {
+    line: [[2.969,11.405],[-12.482,-1.025]],
+    bays: 6,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.0,0.74,6,0],[4.02,5.64,0.74,6,0],[6.66,8.28,0.74,6,0]],
+    depth: 0.41,
+    bands: [3.59,8.78],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-2.085,-11.013],[11.921,0.278]],
+    bays: 6,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.57,0.74,6,0]],
+    depth: 0.41,
+    bands: [4.07],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verspringende bouwdelen rond het hof zijn per gevelvlak ingedeeld. Hoeken en doorlopende gevels volgen de eigen verdiepinghoogten.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "alexanderkade-182187-amsterdam",
   name: "Alexanderkade 182–187",
-  description: "De gevel aan de waterzijde is circa 17,99 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 1 bouwlaag aan deze zijde.",
+  description: "De verspringende bouwdelen rond het hof zijn per gevelvlak ingedeeld. Hoeken en doorlopende gevels volgen de eigen verdiepinghoogten. Het model heeft 3 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00633/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

@@ -1,0 +1,56 @@
+{
+  "name": "Funenpark 270–281 (Amsterdam)",
+  "file": "funenpark-270281-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124006.36,
+    486935.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.956,
+  "groundSamplePoints": [
+    [
+      9.099,
+      0.171
+    ],
+    [
+      9.23,
+      -6.754
+    ],
+    [
+      8.969,
+      7.096
+    ],
+    [
+      10.149,
+      0.191
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180795"
+  ],
+  "description": "Funenpark 270–281 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.966,
+    "highestPointM": 13.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/09/07/TMX7316010203-001908/pano_0000_003437/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000000896?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180795"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "funenpark-270281-amsterdam-1-1000.stl"
+  ]
+}

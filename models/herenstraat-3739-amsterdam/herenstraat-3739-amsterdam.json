@@ -1,0 +1,56 @@
+{
+  "name": "Herenstraat 37–39 (Amsterdam)",
+  "file": "herenstraat-3739-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121025.58,
+    487829.15
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.603,
+  "groundSamplePoints": [
+    [
+      3.564,
+      6.146
+    ],
+    [
+      5.151,
+      5.156
+    ],
+    [
+      1.976,
+      7.136
+    ],
+    [
+      4.119,
+      7.036
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177533"
+  ],
+  "description": "Herenstraat 37–39 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.613,
+    "highestPointM": 10.65
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01722/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003535?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177533"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herenstraat-3739-amsterdam-1-1000.stl"
+  ]
+}

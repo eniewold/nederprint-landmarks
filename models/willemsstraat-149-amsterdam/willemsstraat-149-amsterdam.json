@@ -1,0 +1,56 @@
+{
+  "name": "Willemsstraat 149 (Amsterdam)",
+  "file": "willemsstraat-149-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120604.06,
+    488221.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.143,
+  "groundSamplePoints": [
+    [
+      -0.947,
+      3.983
+    ],
+    [
+      -2.188,
+      3.688
+    ],
+    [
+      0.293,
+      4.279
+    ],
+    [
+      -1.191,
+      5.005
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172762"
+  ],
+  "description": "Willemsstraat 149 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.153,
+    "highestPointM": 11.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00207/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004915?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172762"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willemsstraat-149-amsterdam-1-1000.stl"
+  ]
+}

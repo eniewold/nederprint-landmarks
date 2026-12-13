@@ -1,0 +1,55 @@
+{
+  "name": "Lijnbaansstraat 2 (Amsterdam)",
+  "file": "lijnbaansstraat-2-12241681-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120454.1,
+    487012.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.68,
+  "groundSamplePoints": [
+    [
+      -2.678,
+      5.758
+    ],
+    [
+      -1.269,
+      6.487
+    ],
+    [
+      -4.086,
+      5.028
+    ],
+    [
+      -3.161,
+      6.69
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012241681"
+  ],
+  "description": "Lijnbaansstraat 2 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.69,
+    "highestPointM": 7
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004181?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012241681"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lijnbaansstraat-2-12241681-amsterdam-1-1000.stl"
+  ]
+}

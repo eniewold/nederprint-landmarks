@@ -1,0 +1,55 @@
+{
+  "name": "Uilenburgerwerf 16–30 (Amsterdam)",
+  "file": "uilenburgerwerf-1630-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122131.21,
+    487013.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.713,
+  "groundSamplePoints": [
+    [
+      -8.165,
+      -5.541
+    ],
+    [
+      -6.197,
+      -8.435
+    ],
+    [
+      -10.133,
+      -2.646
+    ],
+    [
+      -9.033,
+      -6.131
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182046"
+  ],
+  "description": "Uilenburgerwerf 16–30 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.723,
+    "highestPointM": 16.65
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001029?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182046"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "uilenburgerwerf-1630-amsterdam-1-1000.stl"
+  ]
+}

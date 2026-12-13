@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Passeerdersdwarsstraat 126 (Amsterdam)",
+  "file": "eerste-passeerdersdwarsstraat-126-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120543.43,
+    486725.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.274,
+  "groundSamplePoints": [
+    [
+      5.958,
+      3.146
+    ],
+    [
+      6.399,
+      2.283
+    ],
+    [
+      5.516,
+      4.009
+    ],
+    [
+      6.893,
+      3.624
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169938"
+  ],
+  "description": "Eerste Passeerdersdwarsstraat 126 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.284,
+    "highestPointM": 9.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track16_Sphere_00010/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002556?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169938"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-passeerdersdwarsstraat-126-amsterdam-1-1000.stl"
+  ]
+}

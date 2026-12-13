@@ -1,0 +1,56 @@
+{
+  "name": "Kalverstraat 102 (Amsterdam)",
+  "file": "kalverstraat-102-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121224.64,
+    487042.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.867,
+  "groundSamplePoints": [
+    [
+      9.77,
+      0.152
+    ],
+    [
+      8.74,
+      -3.904
+    ],
+    [
+      10.8,
+      4.209
+    ],
+    [
+      10.788,
+      -0.106
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100093416"
+  ],
+  "description": "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het model heeft 1 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.877,
+    "highestPointM": 15.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01024/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003948?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121211,487030,121239,487055&WIDTH=56&HEIGHT=50&FORMAT=GeoTIFF",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121211,487030,121239,487055&WIDTH=56&HEIGHT=50&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "kalverstraat-102-amsterdam-1-1000.stl"
+  ]
+}

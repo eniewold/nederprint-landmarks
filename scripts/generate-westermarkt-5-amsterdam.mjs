@@ -1,0 +1,107 @@
+// Westermarkt 5 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169512",
+  origin: [120765.47,487447.59],
+  groundHeight: 44.475,
+  groundSamplePoints: [[0.415,7.156],[1.472,7.1],[-0.643,7.211],[0.47,8.204]],
+  groundNapM: 1.485,
+  parts: [
+  {
+    vertices: [
+      [-1.769,5.927,-0.55],
+      [2.46,5.704,-0.55],
+      [1.762,-5.922,-0.55],
+      [-2.464,-5.67,-0.55],
+      [-1.793,5.535,-0.55],
+      [2.206,5.717,-0.55],
+      [-0.556,-5.784,-0.55],
+      [-2.349,-3.737,-0.55],
+      [1.762,-5.922,12.17],
+      [2.46,5.704,11.826],
+      [-2.349,-3.737,11.294],
+      [-2.464,-5.67,11.265],
+      [-0.556,-5.784,11.238],
+      [-1.769,5.927,12.093],
+      [-1.793,5.535,12.672],
+      [-0.556,-5.784,16.017],
+      [-0.448,-3.678,15.986],
+      [-0.448,-3.678,11.27],
+      [-2.349,-3.737,12.666],
+      [2.206,5.717,12.056],
+      [2.206,5.717,12.247],
+      [2.2,5.587,12.247],
+      [-0.094,3.247,15.883],
+    ],
+    faces: [
+      [4,0,5],
+      [7,1,2],
+      [6,3,7],
+      [7,4,5],
+      [7,2,6],
+      [1,7,5],
+      [1,9,2],
+      [8,2,9],
+      [11,7,3],
+      [7,11,10],
+      [12,3,6],
+      [3,12,11],
+      [13,0,4],
+      [4,14,13],
+      [12,6,2],
+      [12,8,15],
+      [8,12,2],
+      [15,17,12],
+      [17,15,16],
+      [18,10,17],
+      [17,16,18],
+      [10,4,7],
+      [10,18,14],
+      [4,10,14],
+      [19,20,9],
+      [1,5,9],
+      [19,9,5],
+      [20,19,21],
+      [0,13,19],
+      [19,5,0],
+      [11,12,10],
+      [17,10,12],
+      [22,14,18],
+      [18,16,22],
+      [8,9,21],
+      [16,15,8],
+      [21,22,8],
+      [20,21,9],
+      [16,8,22],
+      [22,21,14],
+      [13,14,21],
+      [19,13,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.458,5.696],[-1.771,5.919]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.75,2.91,0.72],[4.05,5.47,0.58],[6.37,7.8,0.58],[8.7,10.12,0.58],[11.02,12.45,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.81,
+    sill: true,
+    ledge: 3.21,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "westermarkt-5-amsterdam",
+  name: "Westermarkt 5 (Amsterdam)",
+  description: "Westermarkt 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01002/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004853?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

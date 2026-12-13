@@ -1,0 +1,110 @@
+// Nieuwe Spiegelstraat 37 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176072",
+  origin: [121069.52,486305.79],
+  groundHeight: 44.043,
+  groundSamplePoints: [[-8.827,5.064],[-7.838,6.76],[-9.815,3.367],[-9.734,5.592]],
+  groundNapM: 1.053,
+  parts: [
+  {
+    vertices: [
+      [9.635,-0.997,-0.55],
+      [5.683,-7.781,-0.55],
+      [-9.636,0.987,-0.55],
+      [-5.684,7.771,-0.55],
+      [-7.769,4.191,-0.55],
+      [-6.665,6.088,-0.55],
+      [-3.961,6.784,-0.55],
+      [7.741,-4.25,-0.55],
+      [7.741,-4.25,13.122],
+      [9.635,-0.997,7.806],
+      [-3.961,6.784,9.861],
+      [-3.961,6.784,7.172],
+      [-5.684,7.771,9.886],
+      [-6.665,6.088,9.843],
+      [-7.769,4.191,12.942],
+      [-4.407,5.495,9.076],
+      [-4.407,5.495,9.828],
+      [-5.669,5.565,9.829],
+      [5.683,-7.781,6.935],
+      [-9.636,0.987,7.326],
+    ],
+    faces: [
+      [6,5,3],
+      [6,0,7],
+      [4,1,2],
+      [5,6,4],
+      [1,6,7],
+      [1,4,6],
+      [0,9,7],
+      [8,7,9],
+      [3,12,11],
+      [11,6,3],
+      [10,11,12],
+      [6,11,0],
+      [9,0,11],
+      [13,5,4],
+      [4,14,13],
+      [13,3,5],
+      [3,13,12],
+      [15,16,17],
+      [11,10,15],
+      [16,15,10],
+      [7,8,18],
+      [18,1,7],
+      [19,4,2],
+      [4,19,14],
+      [18,2,1],
+      [2,18,19],
+      [13,17,12],
+      [10,12,17],
+      [16,10,17],
+      [17,13,14],
+      [9,11,8],
+      [14,8,15],
+      [15,17,14],
+      [15,8,11],
+      [14,18,8],
+      [18,14,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.684,7.776],[-9.636,0.992]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 0,
+    storeys: [[0.53,3.4,0.595],[4.48,6.23,0.58],[7.13,8.89,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.53,
+    sill: true,
+    ledge: 3.92,
+  },
+  {
+    line: [[5.684,-7.776],[9.636,-0.992]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,4.59,0.595],[5.67,7.95,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-spiegelstraat-37-amsterdam",
+  name: "Nieuwe Spiegelstraat 37 (Amsterdam)",
+  description: "Nieuwe Spiegelstraat 37 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00366/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004680?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

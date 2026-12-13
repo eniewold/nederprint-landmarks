@@ -1,0 +1,110 @@
+// Haarlemmer Houttuinen 139–153 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012253922",
+  origin: [121185.9,488300.44],
+  groundHeight: 44.793,
+  groundSamplePoints: [[5.7,6.146],[4.55,7.196],[6.85,5.095],[6.408,6.921]],
+  groundNapM: 1.803,
+  parts: [
+  {
+    vertices: [
+      [-2.53,-7.288,-0.55],
+      [-7.06,-3.004,-0.55],
+      [2.49,7.243,-0.55],
+      [7.089,3.042,-0.55],
+      [-5.059,-4.896,-0.55],
+      [-4.047,0.23,-0.55],
+      [0.322,-4.225,-0.55],
+      [-4.047,0.23,11.357],
+      [-4.047,0.23,9.213],
+      [-2.801,-1.04,11.402],
+      [-2.09,-1.766,12.653],
+      [-2.09,-1.766,11.427],
+      [2.49,7.243,11.375],
+      [-7.06,-3.004,9.333],
+      [-5.059,-4.896,12.724],
+      [7.089,3.042,11.532],
+      [-2.53,-7.288,8.893],
+      [0.322,-4.225,8.866],
+      [0.322,-4.225,11.514],
+      [-1.328,-2.544,11.455],
+    ],
+    faces: [
+      [4,1,5],
+      [5,2,3],
+      [6,0,4],
+      [6,5,3],
+      [5,6,4],
+      [7,8,9],
+      [11,9,10],
+      [8,2,5],
+      [8,7,12],
+      [2,8,12],
+      [8,5,1],
+      [1,13,8],
+      [13,1,4],
+      [4,14,13],
+      [2,12,3],
+      [15,3,12],
+      [6,17,0],
+      [16,0,17],
+      [3,15,17],
+      [17,6,3],
+      [18,17,15],
+      [16,4,0],
+      [4,16,14],
+      [17,18,19],
+      [10,19,11],
+      [8,13,9],
+      [10,9,14],
+      [13,14,9],
+      [14,16,19],
+      [19,10,14],
+      [17,19,16],
+      [12,7,9],
+      [18,15,19],
+      [11,19,15],
+      [12,9,11],
+      [12,11,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.089,3.048],[2.49,7.25]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,4.14,0.649],[5.22,7.52,0.58],[8.42,10.72,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.36,
+    sill: true,
+    ledge: 4.66,
+  },
+  {
+    line: [[-7.061,-2.997],[-2.532,-7.281]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.56,0.649],[4.64,6.51,0.58],[7.41,9.28,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "haarlemmer-houttuinen-139153-amsterdam",
+  name: "Haarlemmer Houttuinen 139–153 (Amsterdam)",
+  description: "Haarlemmer Houttuinen 139–153 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003779?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

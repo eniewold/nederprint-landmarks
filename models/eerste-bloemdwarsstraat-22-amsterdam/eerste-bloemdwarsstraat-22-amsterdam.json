@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Bloemdwarsstraat 22 (Amsterdam)",
+  "file": "eerste-bloemdwarsstraat-22-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120573.43,
+    487450.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.415,
+  "groundSamplePoints": [
+    [
+      3.091,
+      1.243
+    ],
+    [
+      4.45,
+      -2.286
+    ],
+    [
+      1.733,
+      4.771
+    ],
+    [
+      4.071,
+      1.62
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168648"
+  ],
+  "description": "Eerste Bloemdwarsstraat 22 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.425,
+    "highestPointM": 13.91
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00016/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002531?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168648"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-bloemdwarsstraat-22-amsterdam-1-1000.stl"
+  ]
+}

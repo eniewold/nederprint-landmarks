@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Lindendwarsstraat 6–10 (Amsterdam)",
+  "file": "eerste-lindendwarsstraat-610-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120756.5,
+    488115.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.471,
+  "groundSamplePoints": [
+    [
+      1.082,
+      -3.989
+    ],
+    [
+      -1.31,
+      -4.685
+    ],
+    [
+      3.474,
+      -3.293
+    ],
+    [
+      1.375,
+      -4.997
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172746"
+  ],
+  "description": "Eerste Lindendwarsstraat 6–10 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.481,
+    "highestPointM": 13.97
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241121_1354_Track02_Sphere_00356/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002551?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172746"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-lindendwarsstraat-610-amsterdam-1-1000.stl"
+  ]
+}

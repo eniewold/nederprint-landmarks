@@ -1,0 +1,55 @@
+{
+  "name": "Montelbaanstraat 15 (Amsterdam)",
+  "file": "montelbaanstraat-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122073.8,
+    487276.5
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.429,
+  "groundSamplePoints": [
+    [
+      -4.167,
+      3.24
+    ],
+    [
+      -5.686,
+      1.51
+    ],
+    [
+      -2.648,
+      4.97
+    ],
+    [
+      -4.957,
+      3.933
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182148"
+  ],
+  "description": "Montelbaanstraat 15 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.439,
+    "highestPointM": 18.03
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003810?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182148"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "montelbaanstraat-15-amsterdam-1-1000.stl"
+  ]
+}

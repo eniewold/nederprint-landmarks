@@ -1,0 +1,55 @@
+{
+  "name": "Jonge Roelensteeg 16 (Amsterdam)",
+  "file": "jonge-roelensteeg-16-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121212.17,
+    487243.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.639,
+  "groundSamplePoints": [
+    [
+      1.43,
+      -3.967
+    ],
+    [
+      2.213,
+      -3.7
+    ],
+    [
+      0.647,
+      -4.233
+    ],
+    [
+      1.768,
+      -4.961
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175960"
+  ],
+  "description": "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 1 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.649,
+    "highestPointM": 12.7
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003922?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175960"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jonge-roelensteeg-16-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Nes 35 (Amsterdam)",
+  "file": "nes-35-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121404.13,
+    487200.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.002,
+  "groundSamplePoints": [
+    [
+      -13.735,
+      3.414
+    ],
+    [
+      -13.546,
+      4.541
+    ],
+    [
+      -13.923,
+      2.288
+    ],
+    [
+      -14.77,
+      3.588
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179135"
+  ],
+  "description": "Nes 35 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.012,
+    "highestPointM": 14.34
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003847?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179135"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nes-35-amsterdam-1-1000.stl"
+  ]
+}

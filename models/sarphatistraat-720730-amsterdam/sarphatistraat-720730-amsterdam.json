@@ -1,0 +1,58 @@
+{
+  "name": "Sarphatistraat 720–730 (Amsterdam)",
+  "file": "sarphatistraat-720730-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123513.31,
+    486623.31
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.158,
+  "groundSamplePoints": [
+    [
+      -11.292,
+      8.867
+    ],
+    [
+      -7.746,
+      11.65
+    ],
+    [
+      -14.838,
+      6.084
+    ],
+    [
+      -11.941,
+      9.693
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180766"
+  ],
+  "description": "De verspringende bouwdelen rond het hof zijn per gevelvlak ingedeeld. Hoeken en doorlopende gevels volgen de eigen verdiepinghoogten. Het model heeft 5 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 2.168,
+    "highestPointM": 11.5
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00422/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004461?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00716/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00705/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180766"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sarphatistraat-720730-amsterdam-1-1000.stl"
+  ]
+}

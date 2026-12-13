@@ -1,0 +1,56 @@
+{
+  "name": "Alexanderstraat 18–31 (Amsterdam)",
+  "file": "alexanderstraat-1831-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123230.84,
+    486329.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.303,
+  "groundSamplePoints": [
+    [
+      -7.007,
+      -4.927
+    ],
+    [
+      -4.71,
+      -8.473
+    ],
+    [
+      -9.305,
+      -1.381
+    ],
+    [
+      -7.889,
+      -5.498
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180653"
+  ],
+  "description": "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 5 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.313,
+    "highestPointM": 14.56
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002685?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2017/03/23/TMX7316010203-000220/pano_0001_000323/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180653"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "alexanderstraat-1831-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,6 +1,6 @@
 // Kloveniersburgwal 100–112 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012171156",
@@ -168,21 +168,35 @@ const survey = {
 const facades = [
   {
     line: [[3.167,-7.339],[7.899,0.61]],
-    margin: 0.24,
-    bays: 4,
-    entrance: 2,
-    storeys: [[0.53,2.65,0.72],[3.84,5.47,0.65],[6.48,8.12,0.65],[9.13,10.77,0.65],[11.78,13.41,0.65]],
+    bays: 3,
+    margin: 0.42,
+    entrance: 0,
+    storeys: [[0.84,3.74,0.74,3,0],[4.76,7.05,0.74,3,0],[8.07,10.37,0.74,3,0],[11.39,13.68,0.74,3,0]],
+    depth: 0.48,
+    bands: [4.33,14.18],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-3.21,7.292],[-7.91,-0.526]],
+    bays: 3,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.02,0.61,3,0],[5.04,7.4,0.61,3,0],[8.42,10.78,0.61,3,0]],
     depth: 0.36,
-    arch: 0,
-    crown: 14.05,
+    bands: [11.28],
     sill: false,
-    ledge: 3.17,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "kloveniersburgwal-100112-amsterdam",
   name: "Kloveniersburgwal 100–112",
-  description: "De gevel aan de waterzijde is circa 9,25 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03271/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

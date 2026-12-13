@@ -1,0 +1,56 @@
+{
+  "name": "Hartenstraat 2–4 (Amsterdam)",
+  "file": "hartenstraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120903.26,
+    487283.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.72,
+  "groundSamplePoints": [
+    [
+      -0.208,
+      -5.575
+    ],
+    [
+      -2.324,
+      -5.42
+    ],
+    [
+      1.908,
+      -5.73
+    ],
+    [
+      -0.285,
+      -6.622
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177219"
+  ],
+  "description": "Hartenstraat 2–4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.73,
+    "highestPointM": 14.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01111/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003346?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177219"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hartenstraat-24-amsterdam-1-1000.stl"
+  ]
+}

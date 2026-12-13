@@ -1,0 +1,55 @@
+{
+  "name": "Haarlemmer Houttuinen 151–157 (Amsterdam)",
+  "file": "haarlemmer-houttuinen-151157-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121181.44,
+    488304.58
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.935,
+  "groundSamplePoints": [
+    [
+      -3.043,
+      3.04
+    ],
+    [
+      -5.502,
+      0.496
+    ],
+    [
+      -0.584,
+      5.584
+    ],
+    [
+      -3.798,
+      3.77
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253923"
+  ],
+  "description": "Haarlemmer Houttuinen 151–157 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.945,
+    "highestPointM": 12.1
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003779?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253923"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmer-houttuinen-151157-amsterdam-1-1000.stl"
+  ]
+}

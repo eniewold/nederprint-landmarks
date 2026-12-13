@@ -1,0 +1,55 @@
+{
+  "name": "Derde Leliedwarsstraat 6–8 (Amsterdam)",
+  "file": "derde-leliedwarsstraat-68-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120374.76,
+    487581.3
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.2,
+  "groundSamplePoints": [
+    [
+      5.112,
+      7.203
+    ],
+    [
+      5.385,
+      6.81
+    ],
+    [
+      4.839,
+      7.596
+    ],
+    [
+      5.974,
+      7.802
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174432"
+  ],
+  "description": "Derde Leliedwarsstraat 6–8 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.21,
+    "highestPointM": 11.07
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002609?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174432"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "derde-leliedwarsstraat-68-amsterdam-1-1000.stl"
+  ]
+}

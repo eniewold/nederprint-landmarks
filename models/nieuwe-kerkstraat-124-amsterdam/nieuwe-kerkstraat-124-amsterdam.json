@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Kerkstraat 124 (Amsterdam)",
+  "file": "nieuwe-kerkstraat-124-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122347.69,
+    486397.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.338,
+  "groundSamplePoints": [
+    [
+      1.119,
+      -6.096
+    ],
+    [
+      3.454,
+      -5.425
+    ],
+    [
+      -1.217,
+      -6.768
+    ],
+    [
+      1.409,
+      -7.106
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170363"
+  ],
+  "description": "Nieuwe Kerkstraat 124 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.348,
+    "highestPointM": 13.74
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02744/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003911?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170363"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-kerkstraat-124-amsterdam-1-1000.stl"
+  ]
+}

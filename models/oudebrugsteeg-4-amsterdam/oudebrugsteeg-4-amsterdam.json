@@ -1,0 +1,56 @@
+{
+  "name": "Oudebrugsteeg 4 (Amsterdam)",
+  "file": "oudebrugsteeg-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121670.12,
+    487601.58
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.053,
+  "groundSamplePoints": [
+    [
+      -2.508,
+      -3.659
+    ],
+    [
+      -1.63,
+      -4.226
+    ],
+    [
+      -3.385,
+      -3.092
+    ],
+    [
+      -3.078,
+      -4.541
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178621"
+  ],
+  "description": "Oudebrugsteeg 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.063,
+    "highestPointM": 16.71
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02749/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004769?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178621"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudebrugsteeg-4-amsterdam-1-1000.stl"
+  ]
+}

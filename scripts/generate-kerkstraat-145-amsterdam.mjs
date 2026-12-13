@@ -1,0 +1,110 @@
+// Kerkstraat 145 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177086",
+  origin: [121024.72,486321.81],
+  groundHeight: 44.311,
+  groundSamplePoints: [[-6.559,-6.841],[-7.322,-6.08],[-5.796,-7.602],[-5.817,-6.098]],
+  groundNapM: 1.321,
+  parts: [
+  {
+    vertices: [
+      [-3.339,-6.671,-0.55],
+      [-6.389,-3.627,-0.55],
+      [3.355,6.67,-0.55],
+      [6.375,3.593,-0.55],
+      [-2.037,-5.296,-0.55],
+      [-4.908,-2.06,-0.55],
+      [4.858,5.138,-0.55],
+      [-4.908,-2.06,9.921],
+      [-4.908,-2.06,11.183],
+      [-4.14,-2.927,11.185],
+      [-3.562,-3.578,11.186],
+      [-3.562,-3.578,12.135],
+      [6.375,3.593,10.129],
+      [4.858,5.138,12.389],
+      [-2.037,-5.296,11.189],
+      [-2.037,-5.296,9.739],
+      [-2.959,-4.258,11.187],
+      [-6.389,-3.627,11.099],
+      [-3.339,-6.671,11.115],
+      [3.355,6.67,10.037],
+    ],
+    faces: [
+      [4,0,1],
+      [6,5,2],
+      [6,3,4],
+      [5,4,1],
+      [5,6,4],
+      [8,9,7],
+      [10,11,9],
+      [6,13,12],
+      [12,3,6],
+      [15,16,14],
+      [11,10,16],
+      [3,12,15],
+      [15,4,3],
+      [17,1,0],
+      [0,18,17],
+      [2,19,6],
+      [13,6,19],
+      [7,2,5],
+      [2,7,19],
+      [7,5,1],
+      [7,17,8],
+      [17,7,1],
+      [15,14,18],
+      [0,4,15],
+      [15,18,0],
+      [11,16,12],
+      [12,13,11],
+      [15,12,16],
+      [11,13,9],
+      [7,9,13],
+      [19,7,13],
+      [8,17,9],
+      [16,10,18],
+      [18,14,16],
+      [9,17,10],
+      [18,10,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.389,-3.62],[-3.338,-6.665]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,4.33,0.72],[5.01,7.21,0.58],[7.96,10.16,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.08,
+    sill: true,
+    ledge: 4.57,
+  },
+  {
+    line: [[6.375,3.599],[3.356,6.675]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.86,0.72],[4.94,7.02,0.58],[7.92,10.0,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-145-amsterdam",
+  name: "Kerkstraat 145 (Amsterdam)",
+  description: "Kerkstraat 145 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00229/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,110 @@
+// Utrechtsestraat 118 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171775",
+  origin: [121742.8,486081.53],
+  groundHeight: 44.278,
+  groundSamplePoints: [[8.149,1.722],[7.905,2.744],[8.393,0.699],[9.17,1.965]],
+  groundNapM: 1.288,
+  parts: [
+  {
+    vertices: [
+      [-8.67,0.017,-0.55],
+      [6.348,3.456,-0.55],
+      [7.324,-0.635,-0.55],
+      [-3.417,-3.161,-0.55],
+      [-3.821,-1.439,-0.55],
+      [-8.088,-2.364,-0.55],
+      [-4.552,0.96,-0.55],
+      [-3.787,-1.584,-0.55],
+      [6.965,0.871,-0.55],
+      [-4.552,0.96,8.157],
+      [-8.67,0.017,8.153],
+      [6.348,3.456,9.841],
+      [-4.552,0.96,9.749],
+      [-8.088,-2.364,8.104],
+      [-3.821,-1.439,8.108],
+      [-3.787,-1.584,13.605],
+      [-3.417,-3.161,10.629],
+      [-3.821,-1.439,13.387],
+      [7.324,-0.635,10.86],
+      [6.965,0.871,13.706],
+    ],
+    faces: [
+      [8,7,4],
+      [6,5,0],
+      [4,6,1],
+      [3,8,2],
+      [8,3,7],
+      [5,6,4],
+      [8,4,1],
+      [0,10,6],
+      [9,6,10],
+      [9,12,11],
+      [1,6,9],
+      [9,11,1],
+      [13,5,4],
+      [4,14,13],
+      [16,7,3],
+      [7,16,15],
+      [13,0,5],
+      [0,13,10],
+      [12,9,14],
+      [14,17,12],
+      [14,4,7],
+      [14,15,17],
+      [15,14,7],
+      [8,19,18],
+      [18,2,8],
+      [16,3,2],
+      [2,18,16],
+      [1,11,8],
+      [19,8,11],
+      [10,13,9],
+      [14,9,13],
+      [16,18,19],
+      [19,15,16],
+      [17,15,19],
+      [11,12,17],
+      [17,19,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.324,-0.637],[6.348,3.454]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.34,3.88,0.72],[4.87,7.09,0.58],[7.99,10.21,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.13,
+    sill: true,
+    ledge: 4.59,
+  },
+  {
+    line: [[-8.089,-2.365],[-3.822,-1.44]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,4.33,0.72],[5.41,7.44,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "utrechtsestraat-118-amsterdam",
+  name: "Utrechtsestraat 118 (Amsterdam)",
+  description: "Utrechtsestraat 118 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01156/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

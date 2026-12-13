@@ -1,0 +1,105 @@
+// Tweede Goudsbloemdwarsstraat 20 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172490",
+  origin: [120737.54,488195.4],
+  groundHeight: 43.462,
+  groundSamplePoints: [[5.254,1.204],[5.0,2.323],[5.508,0.085],[6.278,1.436]],
+  groundNapM: 0.472,
+  parts: [
+  {
+    vertices: [
+      [-4.44,1.351,-0.55],
+      [3.431,3.155,-0.55],
+      [4.446,-1.322,-0.55],
+      [-3.422,-3.126,-0.55],
+      [-3.105,1.658,-0.55],
+      [-1.979,-2.795,-0.55],
+      [-3.913,-0.967,-0.55],
+      [3.932,0.944,-0.55],
+      [-3.105,1.658,6.14],
+      [-4.44,1.351,6.223],
+      [3.431,3.155,8.934],
+      [-3.105,1.658,8.827],
+      [-3.913,-0.967,6.127],
+      [-3.913,-0.967,3.35],
+      [-2.527,-0.629,3.561],
+      [-2.527,-0.629,6.041],
+      [-2.527,-0.629,12.81],
+      [-1.979,-2.795,3.592],
+      [-1.979,-2.795,9.148],
+      [-3.422,-3.126,3.373],
+      [4.446,-1.322,8.952],
+      [3.932,0.944,12.762],
+    ],
+    faces: [
+      [6,0,4],
+      [4,1,7],
+      [7,2,5],
+      [5,3,6],
+      [5,4,7],
+      [4,5,6],
+      [0,9,8],
+      [8,4,0],
+      [8,11,10],
+      [1,4,8],
+      [8,10,1],
+      [12,13,14],
+      [14,15,12],
+      [11,8,15],
+      [15,16,11],
+      [15,14,17],
+      [15,18,16],
+      [18,15,17],
+      [13,0,6],
+      [13,12,9],
+      [0,13,9],
+      [19,3,5],
+      [5,17,19],
+      [17,5,2],
+      [17,20,18],
+      [20,17,2],
+      [13,6,3],
+      [3,19,13],
+      [7,21,20],
+      [20,2,7],
+      [1,10,7],
+      [21,7,10],
+      [15,8,12],
+      [9,12,8],
+      [17,14,19],
+      [13,19,14],
+      [18,21,16],
+      [21,18,20],
+      [11,16,10],
+      [21,10,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.445,-1.333],[3.43,3.144]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.05,0.72],[4.24,6.19,0.65],[7.2,9.14,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.78,
+    sill: false,
+    ledge: 3.57,
+    top: {"center":2.3,"width":3.51,"peak":12.74,"eave":9.63,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-goudsbloemdwarsstraat-20-amsterdam",
+  name: "Tweede Goudsbloemdwarsstraat 20 (Amsterdam)",
+  description: "Tweede Goudsbloemdwarsstraat 20 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01219/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002577?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

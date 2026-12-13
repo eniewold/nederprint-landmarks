@@ -1,0 +1,55 @@
+{
+  "name": "Tweede Weteringplantsoen 3–7 (Amsterdam)",
+  "file": "tweede-weteringplantsoen-37-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121343.07,
+    485822.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.973,
+  "groundSamplePoints": [
+    [
+      -7.308,
+      0.883
+    ],
+    [
+      -7.809,
+      -3.786
+    ],
+    [
+      -6.807,
+      5.551
+    ],
+    [
+      -8.352,
+      0.995
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180096"
+  ],
+  "description": "Tweede Weteringplantsoen 3–7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.983,
+    "highestPointM": 16.17
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002602?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180096"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-weteringplantsoen-37-amsterdam-1-1000.stl"
+  ]
+}

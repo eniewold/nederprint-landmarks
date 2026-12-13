@@ -1,0 +1,56 @@
+{
+  "name": "Funenpark 220 (Amsterdam)",
+  "file": "funenpark-220-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123996.75,
+    487054.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.983,
+  "groundSamplePoints": [
+    [
+      -2.035,
+      -8.244
+    ],
+    [
+      -4.724,
+      -10.886
+    ],
+    [
+      0.654,
+      -5.601
+    ],
+    [
+      -1.299,
+      -8.993
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012244598"
+  ],
+  "description": "Funenpark 220 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.993,
+    "highestPointM": 8.13
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/09/07/TMX7316010203-001908/pano_0000_002859/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000000896?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012244598"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "funenpark-220-amsterdam-1-1000.stl"
+  ]
+}

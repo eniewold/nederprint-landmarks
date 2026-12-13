@@ -1,0 +1,107 @@
+// Gietersstraat 4 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173064",
+  origin: [120512.09,488007.78],
+  groundHeight: 43.559,
+  groundSamplePoints: [[1.244,-6.558],[0.071,-6.766],[2.418,-6.35],[1.428,-7.592]],
+  groundNapM: 0.569,
+  parts: [
+  {
+    vertices: [
+      [3.356,-4.811,-0.55],
+      [-1.339,-5.644,-0.55],
+      [-3.011,3.791,-0.55],
+      [-1.233,4.112,-0.55],
+      [-1.641,6.373,-0.55],
+      [0.536,6.676,-0.55],
+      [1.82,1.443,-0.55],
+      [0.924,-5.243,-0.55],
+      [-2.471,0.742,-0.55],
+      [-1.641,6.373,5.911],
+      [-1.233,4.112,5.877],
+      [0.536,6.676,5.844],
+      [-3.011,3.791,5.931],
+      [-2.471,0.742,5.426],
+      [-2.471,0.742,5.884],
+      [1.82,1.443,5.755],
+      [1.82,1.443,5.752],
+      [-0.152,0.997,5.812],
+      [-0.152,0.997,8.848],
+      [0.924,-5.243,8.991],
+      [3.356,-4.811,5.211],
+      [-1.339,-5.644,5.616],
+      [-2.167,0.776,5.875],
+    ],
+    faces: [
+      [6,0,7],
+      [7,1,8],
+      [8,2,3],
+      [3,4,5],
+      [8,6,7],
+      [6,8,3],
+      [6,3,5],
+      [10,4,3],
+      [4,10,9],
+      [4,9,11],
+      [11,5,4],
+      [2,12,10],
+      [10,3,2],
+      [13,2,8],
+      [13,14,12],
+      [2,13,12],
+      [17,18,15],
+      [15,16,17],
+      [20,7,0],
+      [7,20,19],
+      [16,15,20],
+      [0,6,20],
+      [16,20,6],
+      [21,1,7],
+      [7,19,21],
+      [14,13,22],
+      [17,22,18],
+      [13,8,1],
+      [1,21,13],
+      [5,11,16],
+      [16,6,5],
+      [18,19,20],
+      [20,15,18],
+      [22,21,19],
+      [19,18,22],
+      [21,22,13],
+      [22,17,10],
+      [12,14,22],
+      [11,9,10],
+      [17,16,10],
+      [10,12,22],
+      [11,10,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.339,-5.645],[3.356,-4.812]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,2.89,0.517],[4.08,5.69,0.517]],
+    depth: 0.41,
+    arch: 0,
+    crown: 6.33,
+    sill: false,
+    ledge: 3.41,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "gietersstraat-4-amsterdam",
+  name: "Gietersstraat 4 (Amsterdam)",
+  description: "Gietersstraat 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00030/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003712?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

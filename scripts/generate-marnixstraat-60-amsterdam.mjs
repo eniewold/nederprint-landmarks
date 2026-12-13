@@ -1,0 +1,110 @@
+// Marnixstraat 60 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173370",
+  origin: [120473.41,488174.34],
+  groundHeight: 44.346,
+  groundSamplePoints: [[4.321,-1.718],[5.404,1.023],[3.238,-4.459],[5.297,-2.104]],
+  groundNapM: 1.356,
+  parts: [
+  {
+    vertices: [
+      [3.635,-0.117,-0.55],
+      [2.684,-2.485,-0.55],
+      [2.581,-2.443,-0.55],
+      [0.898,-6.704,-0.55],
+      [-5.268,-4.22,-0.55],
+      [-0.944,6.689,-0.55],
+      [5.231,4.26,-0.55],
+      [3.533,-0.077,-0.55],
+      [2.273,5.423,-0.55],
+      [-2.067,-5.508,-0.55],
+      [3.533,-0.077,9.972],
+      [5.231,4.26,9.992],
+      [3.635,-0.117,9.854],
+      [-0.944,6.689,9.812],
+      [-5.268,-4.22,9.833],
+      [2.273,5.423,13.401],
+      [0.898,-6.704,9.985],
+      [2.581,-2.443,9.987],
+      [2.684,-2.485,9.869],
+      [-2.067,-5.508,13.415],
+    ],
+    faces: [
+      [8,6,7],
+      [7,0,1],
+      [2,3,9],
+      [7,4,5],
+      [5,8,7],
+      [7,1,2],
+      [4,2,9],
+      [4,7,2],
+      [6,11,10],
+      [10,7,6],
+      [7,10,12],
+      [12,0,7],
+      [13,5,4],
+      [4,14,13],
+      [8,15,11],
+      [11,6,8],
+      [2,17,16],
+      [16,3,2],
+      [18,2,1],
+      [2,18,17],
+      [0,12,1],
+      [18,1,12],
+      [14,4,9],
+      [9,19,14],
+      [16,9,3],
+      [9,16,19],
+      [5,13,8],
+      [15,8,13],
+      [10,11,15],
+      [18,12,10],
+      [19,16,17],
+      [10,15,19],
+      [17,18,10],
+      [10,19,17],
+      [13,14,15],
+      [19,15,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.899,-6.704],[5.231,4.26]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.25,3.53,0.569],[4.61,6.65,0.569],[7.55,9.59,0.569]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.51,
+    sill: true,
+    ledge: 4.33,
+  },
+  {
+    line: [[-0.944,6.688],[-5.267,-4.221]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,3.73,0.567],[4.81,6.8,0.567],[7.7,9.69,0.567]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-60-amsterdam",
+  name: "Marnixstraat 60 (Amsterdam)",
+  description: "Marnixstraat 60 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00175/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

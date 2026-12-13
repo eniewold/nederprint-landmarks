@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Jonkerstraat 5 (Amsterdam)",
+  "file": "nieuwe-jonkerstraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121943.86,
+    487446.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.078,
+  "groundSamplePoints": [
+    [
+      3.673,
+      4.391
+    ],
+    [
+      2.883,
+      4.944
+    ],
+    [
+      4.463,
+      3.839
+    ],
+    [
+      4.275,
+      5.252
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171488"
+  ],
+  "description": "Nieuwe Jonkerstraat 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.088,
+    "highestPointM": 13.52
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003909?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171488"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-jonkerstraat-5-amsterdam-1-1000.stl"
+  ]
+}

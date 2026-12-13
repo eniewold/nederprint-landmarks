@@ -1,0 +1,56 @@
+{
+  "name": "Rapenburgerstraat 93–101 (Amsterdam)",
+  "file": "rapenburgerstraat-93101-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122340.59,
+    486884.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.323,
+  "groundSamplePoints": [
+    [
+      -3.877,
+      6.644
+    ],
+    [
+      1.566,
+      10.155
+    ],
+    [
+      -9.32,
+      3.134
+    ],
+    [
+      -4.446,
+      7.527
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170555"
+  ],
+  "description": "Rapenburgerstraat 93–101 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.333,
+    "highestPointM": 19.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_00759/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004617?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170555"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rapenburgerstraat-93101-amsterdam-1-1000.stl"
+  ]
+}

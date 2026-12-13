@@ -1,0 +1,110 @@
+// Raadhuisstraat 39 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176347",
+  origin: [120864.9,487411.79],
+  groundHeight: 44.75,
+  groundSamplePoints: [[4.72,5.169],[5.834,4.139],[3.606,6.198],[5.433,5.94]],
+  groundNapM: 1.76,
+  parts: [
+  {
+    vertices: [
+      [1.619,6.07,-0.55],
+      [5.853,2.149,-0.55],
+      [5.921,2.223,-0.55],
+      [6.032,2.125,-0.55],
+      [-2.061,-6.516,-0.55],
+      [-3.935,-4.761,-0.55],
+      [-3.17,-3.944,-0.55],
+      [-5.724,-1.55,-0.55],
+      [1.577,6.245,-0.55],
+      [1.687,6.143,-0.55],
+      [5.853,2.149,17.267],
+      [1.619,6.07,17.222],
+      [5.921,2.223,17.271],
+      [6.032,2.125,17.272],
+      [1.687,6.143,17.225],
+      [1.577,6.245,17.224],
+      [-5.724,-1.55,16.864],
+      [-3.935,-4.761,16.853],
+      [-2.061,-6.516,16.873],
+      [-3.17,-3.944,16.891],
+    ],
+    faces: [
+      [1,2,3],
+      [6,4,5],
+      [0,7,8],
+      [8,9,0],
+      [4,1,3],
+      [7,0,6],
+      [4,6,1],
+      [6,0,1],
+      [0,11,1],
+      [10,1,11],
+      [10,2,1],
+      [2,10,12],
+      [2,12,3],
+      [13,3,12],
+      [8,15,9],
+      [14,9,15],
+      [9,14,11],
+      [11,0,9],
+      [16,8,7],
+      [8,16,15],
+      [17,5,4],
+      [4,18,17],
+      [17,6,5],
+      [6,17,19],
+      [16,7,6],
+      [6,19,16],
+      [3,13,18],
+      [18,4,3],
+      [19,17,18],
+      [15,16,11],
+      [11,14,15],
+      [13,12,10],
+      [19,18,10],
+      [19,11,16],
+      [13,10,18],
+      [10,11,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.031,2.118],[1.576,6.237]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.79,0.638],[4.87,7.11,0.58],[8.01,10.26,0.58],[11.16,13.4,0.58],[14.3,16.54,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 17.18,
+    sill: true,
+    ledge: 4.31,
+  },
+  {
+    line: [[-5.724,-1.559],[-3.17,-3.951]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.7,0.72],[4.78,6.96,0.58],[7.86,10.05,0.58],[10.95,13.13,0.58],[14.03,16.21,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "raadhuisstraat-39-amsterdam",
+  name: "Raadhuisstraat 39 (Amsterdam)",
+  description: "Raadhuisstraat 39 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01465/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004604?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwendijk 57–59 (Amsterdam)",
+  "file": "nieuwendijk-5759-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121592.84,
+    487848.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.315,
+  "groundSamplePoints": [
+    [
+      -10.582,
+      -6.02
+    ],
+    [
+      -11.996,
+      -3.604
+    ],
+    [
+      -9.167,
+      -8.437
+    ],
+    [
+      -11.488,
+      -6.551
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170960"
+  ],
+  "description": "Nieuwendijk 57–59 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.325,
+    "highestPointM": 17.13
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track01_Sphere_00010/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170960"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-5759-amsterdam-1-1000.stl"
+  ]
+}

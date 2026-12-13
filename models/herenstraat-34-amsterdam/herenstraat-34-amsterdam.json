@@ -1,0 +1,56 @@
+{
+  "name": "Herenstraat 34 (Amsterdam)",
+  "file": "herenstraat-34-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121040.59,
+    487843.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.565,
+  "groundSamplePoints": [
+    [
+      -3.491,
+      -6.27
+    ],
+    [
+      -4.389,
+      -5.754
+    ],
+    [
+      -2.592,
+      -6.785
+    ],
+    [
+      -4.013,
+      -7.18
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167702"
+  ],
+  "description": "Herenstraat 34 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.575,
+    "highestPointM": 10.26
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track09_Sphere_00025/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003535?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167702"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herenstraat-34-amsterdam-1-1000.stl"
+  ]
+}

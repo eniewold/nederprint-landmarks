@@ -1,0 +1,107 @@
+// Binnen Oranjestraat 1 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177673",
+  origin: [120968.23,488387.63],
+  groundHeight: 44.565,
+  groundSamplePoints: [[-3.481,3.338],[-4.217,2.566],[-2.744,4.109],[-4.24,4.062]],
+  groundNapM: 1.575,
+  parts: [
+  {
+    vertices: [
+      [-3.977,0.873,-0.55],
+      [-1.03,3.961,-0.55],
+      [3.984,-0.848,-0.55],
+      [1.03,-3.929,-0.55],
+      [2.512,-2.383,-0.55],
+      [-0.732,-2.239,-0.55],
+      [2.389,0.681,-0.55],
+      [-0.732,-2.239,8.597],
+      [-0.732,-2.239,6.016],
+      [0.125,-1.438,8.562],
+      [0.818,-0.789,10.622],
+      [0.818,-0.789,8.533],
+      [-1.03,3.961,8.446],
+      [-3.977,0.873,8.575],
+      [1.03,-3.929,5.991],
+      [2.389,0.681,5.692],
+      [2.389,0.681,8.469],
+      [1.492,-0.158,8.506],
+      [3.984,-0.848,5.764],
+      [2.512,-2.383,10.646],
+      [-0.882,0.81,8.523],
+      [-0.882,0.81,10.598],
+      [-0.223,1.447,8.495],
+    ],
+    faces: [
+      [4,3,5],
+      [5,0,1],
+      [6,2,4],
+      [6,5,1],
+      [5,6,4],
+      [7,8,9],
+      [11,9,10],
+      [12,1,0],
+      [0,13,12],
+      [14,5,3],
+      [5,14,8],
+      [15,16,17],
+      [6,15,2],
+      [18,2,15],
+      [4,19,14],
+      [14,3,4],
+      [2,18,4],
+      [19,4,18],
+      [8,0,5],
+      [8,7,13],
+      [0,8,13],
+      [21,22,20],
+      [21,20,11],
+      [11,10,21],
+      [1,12,15],
+      [15,6,1],
+      [16,15,12],
+      [9,19,10],
+      [9,8,14],
+      [19,9,14],
+      [17,22,10],
+      [18,15,17],
+      [10,19,17],
+      [21,10,22],
+      [18,17,19],
+      [22,17,16],
+      [9,11,20],
+      [13,7,20],
+      [22,16,12],
+      [9,20,7],
+      [22,12,20],
+      [13,20,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.031,3.949],[-3.977,0.862]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.6,0.72],[3.79,5.29,0.65],[6.3,7.8,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.44,
+    sill: false,
+    ledge: 3.12,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "binnen-oranjestraat-1-amsterdam",
+  name: "Binnen Oranjestraat 1 (Amsterdam)",
+  description: "Binnen Oranjestraat 1 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/06/22/TMX7316010203-002619/pano_0039_000030/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002942?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

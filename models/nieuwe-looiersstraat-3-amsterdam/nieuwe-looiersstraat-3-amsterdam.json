@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Looiersstraat 3 (Amsterdam)",
+  "file": "nieuwe-looiersstraat-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121256.92,
+    486006.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.874,
+  "groundSamplePoints": [
+    [
+      -1.433,
+      -7.101
+    ],
+    [
+      -3.45,
+      -6.719
+    ],
+    [
+      0.584,
+      -7.484
+    ],
+    [
+      -1.629,
+      -8.133
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179902"
+  ],
+  "description": "Nieuwe Looiersstraat 3 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.884,
+    "highestPointM": 12.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00870/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003914?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179902"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-looiersstraat-3-amsterdam-1-1000.stl"
+  ]
+}

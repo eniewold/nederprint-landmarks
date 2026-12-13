@@ -1,5 +1,5 @@
 {
-  "name": "Pand bij Plantage Muidergracht (180606)",
+  "name": "ARTIS · Klein gebouw aan de oostkade (Amsterdam)",
   "file": "pand-bij-plantage-muidergracht-180606-amsterdam.glb",
   "unitsPerMetre": 1,
   "className": "building",
@@ -34,13 +34,19 @@
   "replacesBuildings": [
     "NL.IMBAG.Pand.0363100012180606"
   ],
-  "description": "De gevel aan de waterzijde is circa 3,3 m breed. Het model heeft 1 vensteras en 1 bouwlaag aan deze zijde.",
+  "description": "ARTIS · Klein gebouw aan de oostkade in Amsterdam. De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.",
   "realWorld": {
     "groundNapM": 0.663,
     "highestPointM": 4.21
   },
   "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/complexen/518277",
+    "https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf",
     "https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000832/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=123130,486382,123151,486402&WIDTH=42&HEIGHT=40&FORMAT=GeoTIFF",
     "https://service.pdok.nl/lv/bag/wfs/v2_0",
     "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
     "https://service.pdok.nl/rws/ahn/wcs/v1_0",

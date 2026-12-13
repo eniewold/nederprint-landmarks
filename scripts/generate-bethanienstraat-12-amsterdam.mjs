@@ -1,0 +1,105 @@
+// Bethaniënstraat 12 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178531",
+  origin: [121708.12,487197.2],
+  groundHeight: 43.552,
+  groundSamplePoints: [[2.573,4.73],[1.541,5.263],[3.605,4.197],[3.055,5.663]],
+  groundNapM: 0.562,
+  parts: [
+  {
+    vertices: [
+      [-0.111,4.596,-0.55],
+      [4.019,2.464,-0.55],
+      [0.647,-4.014,-0.55],
+      [-1.689,-2.801,-0.55],
+      [-2.425,-4.243,-0.55],
+      [-4.2,-3.321,-0.55],
+      [-3.206,-1.398,-0.55],
+      [-1.228,-3.041,-0.55],
+      [2.133,3.438,-0.55],
+      [-1.122,-2.836,10.491],
+      [-1.122,-2.836,1.36],
+      [-1.228,-3.041,2.005],
+      [-1.228,-3.041,10.492],
+      [-1.689,-2.801,2.325],
+      [-4.2,-3.321,3.79],
+      [-2.425,-4.243,2.559],
+      [4.019,2.464,7.059],
+      [2.133,3.438,10.458],
+      [-3.206,-1.398,6.581],
+      [-3.206,-1.398,3.47],
+      [0.647,-4.014,7.108],
+      [-0.111,4.596,6.529],
+    ],
+    faces: [
+      [8,2,7],
+      [3,4,5],
+      [6,0,8],
+      [2,8,1],
+      [3,5,6],
+      [3,8,7],
+      [8,3,6],
+      [9,10,11],
+      [11,12,9],
+      [11,3,7],
+      [3,11,13],
+      [15,5,4],
+      [5,15,14],
+      [3,13,4],
+      [15,4,13],
+      [8,17,16],
+      [16,1,8],
+      [18,19,10],
+      [10,9,18],
+      [11,7,2],
+      [11,20,12],
+      [20,11,2],
+      [1,16,2],
+      [20,2,16],
+      [19,0,6],
+      [19,18,21],
+      [0,19,21],
+      [19,6,5],
+      [5,14,19],
+      [0,21,8],
+      [17,8,21],
+      [9,12,20],
+      [16,17,9],
+      [9,20,16],
+      [11,10,13],
+      [14,15,13],
+      [19,13,10],
+      [19,14,13],
+      [17,21,18],
+      [18,9,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.018,2.464],[-0.111,4.597]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.65,0.72],[4.84,7.21,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 7.85,
+    sill: false,
+    ledge: 4.17,
+    top: {"center":2.32,"width":3.57,"peak":10.24,"eave":7.7,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bethanienstraat-12-amsterdam",
+  name: "Bethaniënstraat 12 (Amsterdam)",
+  description: "Bethaniënstraat 12 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001662/pano_0000_000195/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002919?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

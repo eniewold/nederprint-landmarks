@@ -1,0 +1,55 @@
+{
+  "name": "Sint Nicolaasstraat 47 (Amsterdam)",
+  "file": "sint-nicolaasstraat-47-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121292.4,
+    487544.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.464,
+  "groundSamplePoints": [
+    [
+      1.745,
+      -6.929
+    ],
+    [
+      0.481,
+      -7.224
+    ],
+    [
+      3.008,
+      -6.634
+    ],
+    [
+      1.984,
+      -7.952
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168468"
+  ],
+  "description": "Sint Nicolaasstraat 47 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.474,
+    "highestPointM": 12.48
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005017?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168468"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-nicolaasstraat-47-amsterdam-1-1000.stl"
+  ]
+}

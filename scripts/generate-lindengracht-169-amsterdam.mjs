@@ -1,0 +1,110 @@
+// Lindengracht 169 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173659",
+  origin: [120677.0,488114.04],
+  groundHeight: 42.71,
+  groundSamplePoints: [[1.596,-6.492],[2.871,-6.194],[0.322,-6.791],[1.836,-7.515]],
+  groundNapM: -0.28,
+  parts: [
+  {
+    vertices: [
+      [3.838,-4.568,-0.55],
+      [-1.26,-5.763,-0.55],
+      [-3.571,4.083,-0.55],
+      [-3.445,4.109,-0.55],
+      [-3.706,5.318,-0.55],
+      [-1.469,5.826,-0.55],
+      [-1.194,4.615,-0.55],
+      [1.538,5.237,-0.55],
+      [-0.887,4.686,-0.55],
+      [1.389,-5.142,-0.55],
+      [-1.194,4.615,15.428],
+      [-1.469,5.826,15.426],
+      [-0.887,4.686,15.862],
+      [-3.706,5.318,12.265],
+      [-3.445,4.109,12.247],
+      [-3.571,4.083,12.069],
+      [-1.26,-5.763,12.17],
+      [1.538,5.237,12.42],
+      [3.838,-4.568,12.438],
+      [1.389,-5.142,15.921],
+    ],
+    faces: [
+      [6,4,5],
+      [9,8,7],
+      [7,0,9],
+      [3,1,2],
+      [4,6,3],
+      [8,9,6],
+      [6,1,3],
+      [1,6,9],
+      [5,11,6],
+      [10,6,11],
+      [6,10,8],
+      [12,8,10],
+      [14,4,3],
+      [4,14,13],
+      [4,13,5],
+      [11,5,13],
+      [2,15,3],
+      [14,3,15],
+      [15,2,1],
+      [1,16,15],
+      [8,12,17],
+      [17,7,8],
+      [7,17,0],
+      [18,0,17],
+      [16,1,9],
+      [9,19,16],
+      [18,9,0],
+      [9,18,19],
+      [10,19,12],
+      [10,11,13],
+      [14,15,16],
+      [14,19,10],
+      [10,13,14],
+      [19,14,16],
+      [17,12,18],
+      [19,18,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.537,5.226],[-1.194,4.603]],
+    margin: 0.42,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.17,0.72],[4.36,6.49,0.65],[7.5,9.63,0.65],[10.64,12.77,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.41,
+    sill: false,
+    ledge: 3.69,
+  },
+  {
+    line: [[-1.261,-5.775],[3.838,-4.581]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.1,0.569],[4.29,6.34,0.569],[7.35,9.41,0.569],[10.42,12.48,0.569]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lindengracht-169-amsterdam",
+  name: "Lindengracht 169 (Amsterdam)",
+  description: "Lindengracht 169 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

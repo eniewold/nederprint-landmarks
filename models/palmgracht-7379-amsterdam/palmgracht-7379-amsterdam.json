@@ -1,0 +1,55 @@
+{
+  "name": "Palmgracht 73–79 (Amsterdam)",
+  "file": "palmgracht-7379-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120633.99,
+    488329.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.356,
+  "groundSamplePoints": [
+    [
+      1.175,
+      5.917
+    ],
+    [
+      1.817,
+      6.062
+    ],
+    [
+      0.533,
+      5.773
+    ],
+    [
+      0.945,
+      6.941
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172068"
+  ],
+  "description": "Palmgracht 73–79 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.366,
+    "highestPointM": 12.03
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004798?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172068"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "palmgracht-7379-amsterdam-1-1000.stl"
+  ]
+}

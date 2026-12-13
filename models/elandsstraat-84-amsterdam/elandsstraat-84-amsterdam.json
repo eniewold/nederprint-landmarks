@@ -1,0 +1,55 @@
+{
+  "name": "Elandsstraat 84 (Amsterdam)",
+  "file": "elandsstraat-84-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120475.47,
+    487085.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.69,
+  "groundSamplePoints": [
+    [
+      7.495,
+      -16.989
+    ],
+    [
+      10.439,
+      -15.604
+    ],
+    [
+      4.55,
+      -18.373
+    ],
+    [
+      7.941,
+      -17.939
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169878"
+  ],
+  "description": "Elandsstraat 84 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.7,
+    "highestPointM": 17.31
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002819?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169878"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsstraat-84-amsterdam-1-1000.stl"
+  ]
+}

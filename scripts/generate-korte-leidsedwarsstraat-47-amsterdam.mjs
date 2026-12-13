@@ -1,0 +1,107 @@
+// Korte Leidsedwarsstraat 47 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173771",
+  origin: [120625.64,486459.05],
+  groundHeight: 44.269,
+  groundSamplePoints: [[-6.73,-5.616],[-7.677,-4.522],[-5.783,-6.709],[-7.523,-6.303]],
+  groundNapM: 1.279,
+  parts: [
+  {
+    vertices: [
+      [3.687,7.006,-0.55],
+      [7.528,2.208,-0.55],
+      [-3.815,-6.932,-0.55],
+      [-7.604,-2.559,-0.55],
+      [6.251,1.179,-0.55],
+      [-4.337,-6.329,-0.55],
+      [-7.349,-2.854,-0.55],
+      [1.396,5.064,-0.55],
+      [-7.349,-2.854,10.043],
+      [-4.337,-6.329,10.15],
+      [7.528,2.208,9.124],
+      [3.687,7.006,9.201],
+      [6.251,1.179,9.084],
+      [-4.337,-6.329,10.544],
+      [-3.815,-6.932,9.636],
+      [1.396,5.064,9.126],
+      [3.712,3.211,12.798],
+      [3.712,3.211,9.106],
+      [1.396,5.064,9.665],
+      [6.251,1.179,9.16],
+      [-4.081,-6.12,10.535],
+      [-7.604,-2.559,9.624],
+      [-3.876,-3.291,12.824],
+    ],
+    faces: [
+      [4,2,5],
+      [7,6,3],
+      [4,0,1],
+      [7,4,5],
+      [6,7,5],
+      [0,4,7],
+      [8,6,5],
+      [5,9,8],
+      [0,11,10],
+      [10,1,0],
+      [12,4,1],
+      [1,10,12],
+      [14,5,2],
+      [9,14,13],
+      [5,14,9],
+      [7,15,0],
+      [11,0,15],
+      [15,18,17],
+      [16,17,18],
+      [17,16,19],
+      [19,12,17],
+      [13,20,9],
+      [12,2,4],
+      [12,19,14],
+      [2,12,14],
+      [3,21,15],
+      [15,7,3],
+      [18,15,21],
+      [21,3,6],
+      [6,8,21],
+      [11,15,17],
+      [12,10,17],
+      [11,17,10],
+      [20,13,14],
+      [16,22,19],
+      [14,19,22],
+      [20,14,22],
+      [18,21,22],
+      [22,16,18],
+      [8,22,21],
+      [9,20,22],
+      [22,8,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-7.604,-2.545],[-3.815,-6.918]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.25,3.4,0.617],[4.85,6.81,0.58],[7.46,9.42,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.2,
+    sill: true,
+    ledge: 4.2,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korte-leidsedwarsstraat-47-amsterdam",
+  name: "Korte Leidsedwarsstraat 47 (Amsterdam)",
+  description: "Korte Leidsedwarsstraat 47 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01611/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004079?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

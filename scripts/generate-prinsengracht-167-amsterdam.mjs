@@ -1,0 +1,110 @@
+// Prinsengracht 167 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177246",
+  origin: [120954.59,487921.36],
+  groundHeight: 44.25,
+  groundSamplePoints: [[-2.493,-4.419],[-3.234,-4.002],[-1.753,-4.836],[-3.009,-5.334]],
+  groundNapM: 1.26,
+  parts: [
+  {
+    vertices: [
+      [-0.331,-4.034,-0.55],
+      [-0.868,-3.655,-0.55],
+      [-0.947,-3.729,-0.55],
+      [-3.312,-2.395,-0.55],
+      [0.36,4.113,-0.55],
+      [3.303,2.41,-0.55],
+      [-1.781,0.318,-0.55],
+      [-1.235,1.286,-0.55],
+      [1.737,-0.367,-0.55],
+      [1.202,-1.315,-0.55],
+      [1.737,-0.367,14.199],
+      [3.303,2.41,9.242],
+      [-1.235,1.286,14.165],
+      [-1.781,0.318,14.109],
+      [0.36,4.113,9.117],
+      [-3.312,-2.395,9.41],
+      [1.202,-1.315,14.144],
+      [-0.331,-4.034,9.436],
+      [-0.947,-3.729,9.386],
+      [-0.868,-3.655,9.542],
+    ],
+    faces: [
+      [1,2,3],
+      [5,7,4],
+      [7,5,8],
+      [9,0,1],
+      [1,3,6],
+      [9,7,8],
+      [6,9,1],
+      [7,9,6],
+      [5,11,8],
+      [10,8,11],
+      [13,7,6],
+      [7,13,12],
+      [14,4,7],
+      [7,12,14],
+      [4,14,5],
+      [11,5,14],
+      [15,6,3],
+      [6,15,13],
+      [8,10,16],
+      [16,9,8],
+      [9,16,17],
+      [17,0,9],
+      [18,3,2],
+      [3,18,15],
+      [17,1,0],
+      [1,17,19],
+      [18,2,1],
+      [1,19,18],
+      [12,10,14],
+      [11,14,10],
+      [10,12,16],
+      [13,16,12],
+      [19,17,16],
+      [19,13,15],
+      [15,18,19],
+      [13,19,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.311,-2.408],[-0.349,-4.078]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.65,0.72],[4.73,6.66,0.58],[7.56,9.49,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.13,
+    sill: true,
+    ledge: 4.17,
+  },
+  {
+    line: [[3.303,2.398],[0.36,4.102]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.57,0.72],[4.65,6.53,0.58],[7.43,9.31,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-167-amsterdam",
+  name: "Prinsengracht 167 (Amsterdam)",
+  description: "Prinsengracht 167 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

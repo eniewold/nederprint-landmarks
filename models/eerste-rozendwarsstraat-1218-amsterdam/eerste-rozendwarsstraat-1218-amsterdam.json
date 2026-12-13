@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Rozendwarsstraat 12–18 (Amsterdam)",
+  "file": "eerste-rozendwarsstraat-1218-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120482.11,
+    487338.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.537,
+  "groundSamplePoints": [
+    [
+      7.796,
+      3.446
+    ],
+    [
+      9.212,
+      0.006
+    ],
+    [
+      6.38,
+      6.887
+    ],
+    [
+      8.767,
+      3.846
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169962"
+  ],
+  "description": "Eerste Rozendwarsstraat 12–18 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.547,
+    "highestPointM": 11.68
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track23_Sphere_00020/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169962"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-rozendwarsstraat-1218-amsterdam-1-1000.stl"
+  ]
+}

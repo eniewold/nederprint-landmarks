@@ -1,0 +1,110 @@
+// Nieuwegrachtje 8 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181204",
+  origin: [122405.74,487075.1],
+  groundHeight: 44.941,
+  groundSamplePoints: [[4.222,4.432],[3.036,5.494],[5.407,3.37],[4.922,5.214]],
+  groundNapM: 1.951,
+  parts: [
+  {
+    vertices: [
+      [0.951,5.537,-0.55],
+      [5.693,1.289,-0.55],
+      [-0.985,-5.563,-0.55],
+      [-4.112,-2.782,-0.55],
+      [-5.59,-1.175,-0.55],
+      [-4.451,-0.006,-0.55],
+      [0.614,-3.923,-0.55],
+      [-1.381,3.144,-0.55],
+      [3.404,-1.06,-0.55],
+      [0.951,5.537,13.32],
+      [-1.381,3.144,19.114],
+      [5.693,1.289,13.417],
+      [3.404,-1.06,19.106],
+      [-5.59,-1.175,13.116],
+      [-4.112,-2.782,13.112],
+      [-0.985,-5.563,13.123],
+      [0.614,-3.923,15.732],
+      [0.614,-3.923,13.225],
+      [-4.451,-0.006,13.189],
+      [-4.451,-0.006,15.4],
+    ],
+    faces: [
+      [8,0,1],
+      [5,6,3],
+      [6,2,3],
+      [3,4,5],
+      [0,8,7],
+      [7,6,5],
+      [6,7,8],
+      [9,0,7],
+      [7,10,9],
+      [0,9,1],
+      [11,1,9],
+      [1,11,8],
+      [12,8,11],
+      [14,4,3],
+      [4,14,13],
+      [14,3,2],
+      [2,15,14],
+      [8,12,17],
+      [17,6,8],
+      [16,17,12],
+      [13,5,4],
+      [5,13,18],
+      [18,7,5],
+      [18,19,10],
+      [7,18,10],
+      [19,18,17],
+      [17,16,19],
+      [6,17,15],
+      [15,2,6],
+      [9,10,12],
+      [12,11,9],
+      [12,10,16],
+      [19,16,10],
+      [13,14,18],
+      [17,18,14],
+      [15,17,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.692,1.302],[0.95,5.55]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.68,0.657],[3.87,5.53,0.65],[6.54,8.21,0.65],[9.22,10.89,0.65],[11.9,13.56,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.2,
+    sill: false,
+    ledge: 3.2,
+  },
+  {
+    line: [[-5.59,-1.161],[-0.985,-5.55]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.09,0.657],[4.28,6.34,0.65],[7.35,9.4,0.65],[10.41,12.46,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwegrachtje-8-amsterdam",
+  name: "Nieuwegrachtje 8 (Amsterdam)",
+  description: "Nieuwegrachtje 8 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241218_1119_Track05_Sphere_00002/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003869?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

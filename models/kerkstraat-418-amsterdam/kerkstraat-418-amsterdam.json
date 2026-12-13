@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 418 (Amsterdam)",
+  "file": "kerkstraat-418-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121911.25,
+    486271.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.168,
+  "groundSamplePoints": [
+    [
+      -1.076,
+      3.278
+    ],
+    [
+      0.499,
+      3.786
+    ],
+    [
+      -2.652,
+      2.769
+    ],
+    [
+      -1.399,
+      4.277
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182621"
+  ],
+  "description": "Kerkstraat 418 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.178,
+    "highestPointM": 9.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01293/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182621"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-418-amsterdam-1-1000.stl"
+  ]
+}

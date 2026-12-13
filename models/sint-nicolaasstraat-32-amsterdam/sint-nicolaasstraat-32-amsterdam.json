@@ -1,0 +1,55 @@
+{
+  "name": "Sint Nicolaasstraat 32 (Amsterdam)",
+  "file": "sint-nicolaasstraat-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121344.62,
+    487574.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.037,
+  "groundSamplePoints": [
+    [
+      1.307,
+      -7.615
+    ],
+    [
+      0.02,
+      -7.902
+    ],
+    [
+      2.595,
+      -7.329
+    ],
+    [
+      1.535,
+      -8.64
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168259"
+  ],
+  "description": "Sint Nicolaasstraat 32 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.047,
+    "highestPointM": 13.37
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/12/29/TMX7316010203-002360/pano_0001_000040/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005017?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168259"
+  ],
+  "attribution": "3DBAG, TU Delft en 3DGI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "sint-nicolaasstraat-32-amsterdam-1-1000.stl"
+  ]
+}

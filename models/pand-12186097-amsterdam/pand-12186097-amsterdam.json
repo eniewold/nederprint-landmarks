@@ -1,0 +1,53 @@
+{
+  "name": "Pand 12186097 (Amsterdam)",
+  "file": "pand-12186097-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121854.28,
+    487051.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.89,
+  "groundSamplePoints": [
+    [
+      26.577,
+      6.878
+    ],
+    [
+      26.373,
+      9.445
+    ],
+    [
+      25.122,
+      11.929
+    ],
+    [
+      26.169,
+      12.012
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012186097"
+  ],
+  "description": "Pand 12186097 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.9,
+    "highestPointM": 4.18
+  },
+  "sources": [
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "pand-12186097-amsterdam-1-1000.stl"
+  ]
+}

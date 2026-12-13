@@ -1,0 +1,55 @@
+{
+  "name": "Kattengat 2 (Amsterdam)",
+  "file": "kattengat-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121401.99,
+    487868.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.267,
+  "groundSamplePoints": [
+    [
+      2.819,
+      -7.938
+    ],
+    [
+      5.737,
+      -7.018
+    ],
+    [
+      -0.099,
+      -8.857
+    ],
+    [
+      3.134,
+      -8.939
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179416"
+  ],
+  "description": "Kattengat 2 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.277,
+    "highestPointM": 19.09
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003978?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179416"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kattengat-2-amsterdam-1-1000.stl"
+  ]
+}

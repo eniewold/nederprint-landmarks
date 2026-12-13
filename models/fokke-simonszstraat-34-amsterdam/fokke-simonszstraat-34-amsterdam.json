@@ -1,0 +1,56 @@
+{
+  "name": "Fokke Simonszstraat 34 (Amsterdam)",
+  "file": "fokke-simonszstraat-34-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121324.89,
+    485935.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.363,
+  "groundSamplePoints": [
+    [
+      0.61,
+      6.203
+    ],
+    [
+      1.59,
+      6.068
+    ],
+    [
+      -0.371,
+      6.339
+    ],
+    [
+      0.754,
+      7.243
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179743"
+  ],
+  "description": "Fokke Simonszstraat 34 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.373,
+    "highestPointM": 16.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00833/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002892?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179743"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "fokke-simonszstraat-34-amsterdam-1-1000.stl"
+  ]
+}

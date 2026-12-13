@@ -1,0 +1,55 @@
+{
+  "name": "Roomolenstraat 7 (Amsterdam)",
+  "file": "roomolenstraat-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121297.56,
+    487933.08
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.632,
+  "groundSamplePoints": [
+    [
+      3.282,
+      4.871
+    ],
+    [
+      4.126,
+      4.249
+    ],
+    [
+      2.437,
+      5.493
+    ],
+    [
+      3.904,
+      5.716
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175331"
+  ],
+  "description": "Roomolenstraat 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.642,
+    "highestPointM": 17.06
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004414?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175331"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "roomolenstraat-7-amsterdam-1-1000.stl"
+  ]
+}

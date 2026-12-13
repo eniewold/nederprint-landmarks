@@ -1,0 +1,55 @@
+{
+  "name": "Trompetterssteeg 1 (Amsterdam)",
+  "file": "trompetterssteeg-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121645.44,
+    487442.92
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.669,
+  "groundSamplePoints": [
+    [
+      -1.594,
+      -3.293
+    ],
+    [
+      -0.63,
+      -3.742
+    ],
+    [
+      -2.557,
+      -2.844
+    ],
+    [
+      -2.037,
+      -4.244
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179018"
+  ],
+  "description": "Trompetterssteeg 1 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.679,
+    "highestPointM": 8.09
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005155?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179018"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "trompetterssteeg-1-amsterdam-1-1000.stl"
+  ]
+}

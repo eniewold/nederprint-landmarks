@@ -1,0 +1,56 @@
+{
+  "name": "Laagte Kadijk 7 (Amsterdam)",
+  "file": "laagte-kadijk-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122675.71,
+    487006.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.603,
+  "groundSamplePoints": [
+    [
+      -3.332,
+      -6.164
+    ],
+    [
+      -4.225,
+      -5.646
+    ],
+    [
+      -3.859,
+      -7.072
+    ],
+    [
+      -4.751,
+      -6.555
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181237"
+  ],
+  "description": "Laagte Kadijk 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.613,
+    "highestPointM": 10.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track09_Sphere_00073/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004114?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181237"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "laagte-kadijk-7-amsterdam-1-1000.stl"
+  ]
+}

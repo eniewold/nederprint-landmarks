@@ -1,0 +1,56 @@
+{
+  "name": "Anjeliersstraat 42–44 (Amsterdam)",
+  "file": "anjeliersstraat-4244-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120778.08,
+    487928.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.482,
+  "groundSamplePoints": [
+    [
+      -3.813,
+      3.851
+    ],
+    [
+      -3.018,
+      1.468
+    ],
+    [
+      -4.608,
+      6.233
+    ],
+    [
+      -2.696,
+      1.458
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173201"
+  ],
+  "description": "Anjeliersstraat 42–44 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.492,
+    "highestPointM": 9.91
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_01323/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002718?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173201"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "anjeliersstraat-4244-amsterdam-1-1000.stl"
+  ]
+}

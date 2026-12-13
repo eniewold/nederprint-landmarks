@@ -1,0 +1,55 @@
+{
+  "name": "Kleine Wittenburgerstraat 317–365 (Amsterdam)",
+  "file": "kleine-wittenburgerstraat-317365-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123395.6,
+    487265.45
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.222,
+  "groundSamplePoints": [
+    [
+      -25.804,
+      -9.85
+    ],
+    [
+      -2.939,
+      13.06
+    ],
+    [
+      -19.414,
+      -1.954
+    ],
+    [
+      -2.444,
+      13.058
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170653"
+  ],
+  "description": "Kleine Wittenburgerstraat 317–365 in Amsterdam. 8 uitgewerkte gevels. De eerste gevel heeft 14 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.232,
+    "highestPointM": 13.95
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004004?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170653"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kleine-wittenburgerstraat-317365-amsterdam-1-1000.stl"
+  ]
+}

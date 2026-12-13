@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Nieuwstraat 23 (Amsterdam)",
+  "file": "nieuwe-nieuwstraat-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121361.47,
+    487600.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.726,
+  "groundSamplePoints": [
+    [
+      0.84,
+      -6.604
+    ],
+    [
+      2.138,
+      -6.441
+    ],
+    [
+      -0.458,
+      -6.767
+    ],
+    [
+      0.971,
+      -7.646
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179271"
+  ],
+  "description": "Nieuwe Nieuwstraat 23 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.736,
+    "highestPointM": 15.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track01_Sphere_00087/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003916?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179271"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-nieuwstraat-23-amsterdam-1-1000.stl"
+  ]
+}

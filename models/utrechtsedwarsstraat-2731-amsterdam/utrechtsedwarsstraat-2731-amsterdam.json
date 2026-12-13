@@ -1,0 +1,56 @@
+{
+  "name": "Utrechtsedwarsstraat 27–31 (Amsterdam)",
+  "file": "utrechtsedwarsstraat-2731-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121658.96,
+    486049.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.252,
+  "groundSamplePoints": [
+    [
+      2.483,
+      -7.997
+    ],
+    [
+      5.324,
+      -7.079
+    ],
+    [
+      -0.359,
+      -8.915
+    ],
+    [
+      2.806,
+      -8.996
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171010"
+  ],
+  "description": "Utrechtsedwarsstraat 27–31 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.262,
+    "highestPointM": 18.26
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01434/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005178?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171010"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsedwarsstraat-2731-amsterdam-1-1000.stl"
+  ]
+}

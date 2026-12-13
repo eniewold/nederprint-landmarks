@@ -1,0 +1,56 @@
+{
+  "name": "Haarlemmerstraat 79 (Amsterdam)",
+  "file": "haarlemmerstraat-79-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121245.94,
+    488160.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.607,
+  "groundSamplePoints": [
+    [
+      3.599,
+      8.198
+    ],
+    [
+      2.312,
+      8.768
+    ],
+    [
+      4.886,
+      7.628
+    ],
+    [
+      4.024,
+      9.158
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168426"
+  ],
+  "description": "Haarlemmerstraat 79 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.617,
+    "highestPointM": 15.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02170/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168426"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerstraat-79-amsterdam-1-1000.stl"
+  ]
+}

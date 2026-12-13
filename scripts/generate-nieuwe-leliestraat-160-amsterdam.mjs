@@ -1,0 +1,111 @@
+// Nieuwe Leliestraat 160 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169845",
+  origin: [120360.56,487568.78],
+  groundHeight: 43.715,
+  groundSamplePoints: [[-3.374,9.54],[-2.415,9.877],[-4.334,9.204],[-3.722,10.531]],
+  groundNapM: 0.725,
+  parts: [
+  {
+    vertices: [
+      [0.926,-8.881,-0.55],
+      [-4.843,7.584,-0.55],
+      [-1.005,8.929,-0.55],
+      [0.308,5.219,-0.55],
+      [4.883,-7.462,-0.55],
+      [-1.896,-0.826,-0.55],
+      [2.045,0.404,-0.55],
+      [2.936,-8.16,-0.55],
+      [-4.843,7.584,3.227],
+      [-1.896,-0.826,3.152],
+      [-1.005,8.929,3.268],
+      [0.308,5.219,3.235],
+      [2.936,-8.16,7.62],
+      [4.883,-7.462,4.379],
+      [2.045,0.404,3.192],
+      [0.926,-8.881,4.229],
+      [0.043,-0.221,7.62],
+      [0.043,-0.221,3.172],
+      [-1.896,-0.826,4.396],
+      [2.045,0.404,4.336],
+    ],
+    faces: [
+      [3,1,2],
+      [6,4,7],
+      [7,0,5],
+      [1,3,5],
+      [5,6,7],
+      [6,5,3],
+      [9,1,5],
+      [1,9,8],
+      [1,8,2],
+      [10,2,8],
+      [2,10,11],
+      [11,3,2],
+      [13,7,4],
+      [7,13,12],
+      [3,11,14],
+      [14,6,3],
+      [15,0,7],
+      [7,12,15],
+      [9,18,17],
+      [16,17,18],
+      [9,5,0],
+      [9,15,18],
+      [15,9,0],
+      [17,16,19],
+      [19,14,17],
+      [14,19,13],
+      [4,6,14],
+      [14,13,4],
+      [8,9,11],
+      [11,10,8],
+      [17,14,11],
+      [17,11,9],
+      [12,16,18],
+      [18,15,12],
+      [16,12,13],
+      [13,19,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.923,-8.871],[4.879,-7.453]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.51,0.72]],
+    depth: 0.41,
+    arch: 0,
+    crown: 5.15,
+    sill: true,
+    ledge: null,
+    top: {"center":2.1,"width":3.12,"peak":7.58,"eave":5.0,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-1.009,8.939],[-4.847,7.594]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.55,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-160-amsterdam",
+  name: "Nieuwe Leliestraat 160 (Amsterdam)",
+  description: "Nieuwe Leliestraat 160 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track06_Sphere_00019/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

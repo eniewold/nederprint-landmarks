@@ -1,0 +1,110 @@
+// Elandsgracht 51 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169621",
+  origin: [120502.5,486956.21],
+  groundHeight: 43.428,
+  groundSamplePoints: [[4.082,1.21],[5.335,-1.948],[2.828,4.368],[5.058,1.597]],
+  groundNapM: 0.438,
+  parts: [
+  {
+    vertices: [
+      [-5.659,4.874,-0.55],
+      [-0.879,7.497,-0.55],
+      [0.32,7.017,-0.55],
+      [4.275,-2.778,-0.55],
+      [4.201,-2.808,-0.55],
+      [5.335,-5.618,-0.55],
+      [0.711,-8.015,-0.55],
+      [4.66,-3.947,-0.55],
+      [-0.16,-6.254,-0.55],
+      [0.711,-8.015,9.4],
+      [5.335,-5.618,9.686],
+      [4.66,-3.947,12.165],
+      [4.66,-3.947,10.963],
+      [-0.16,-6.254,11.146],
+      [-0.16,-6.254,12.107],
+      [4.275,-2.778,10.957],
+      [0.32,7.017,10.926],
+      [-5.659,4.874,11.142],
+      [-0.879,7.497,10.956],
+      [4.201,-2.808,10.96],
+    ],
+    faces: [
+      [8,5,6],
+      [4,0,2],
+      [0,1,2],
+      [2,3,4],
+      [5,8,7],
+      [0,4,8],
+      [7,8,4],
+      [9,6,5],
+      [5,10,9],
+      [13,14,11],
+      [11,12,13],
+      [2,16,3],
+      [15,3,16],
+      [17,0,8],
+      [8,13,17],
+      [1,18,16],
+      [16,2,1],
+      [0,17,18],
+      [18,1,0],
+      [9,8,6],
+      [13,9,14],
+      [8,9,13],
+      [12,11,10],
+      [5,7,10],
+      [12,10,7],
+      [4,19,7],
+      [12,7,19],
+      [15,4,3],
+      [4,15,19],
+      [9,11,14],
+      [11,9,10],
+      [13,12,19],
+      [18,17,16],
+      [15,16,19],
+      [13,19,17],
+      [19,16,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.88,7.509],[-5.659,4.886]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.25,3.71,0.589],[4.79,6.96,0.58],[7.86,10.03,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.95,
+    sill: true,
+    ledge: 4.51,
+  },
+  {
+    line: [[5.334,-5.605],[0.32,7.029]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,3.98,0.556],[5.06,7.21,0.556],[8.11,10.27,0.556]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "elandsgracht-51-amsterdam",
+  name: "Elandsgracht 51 (Amsterdam)",
+  description: "Elandsgracht 51 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00594/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002818?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

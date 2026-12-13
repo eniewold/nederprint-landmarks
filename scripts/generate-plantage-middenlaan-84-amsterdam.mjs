@@ -1,0 +1,110 @@
+// Plantage Middenlaan 84 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170228",
+  origin: [123019.83,486356.32],
+  groundHeight: 43.729,
+  groundSamplePoints: [[4.181,7.153],[2.773,7.983],[5.59,6.324],[4.714,8.058]],
+  groundNapM: 0.739,
+  parts: [
+  {
+    vertices: [
+      [-0.66,-7.633,-0.55],
+      [-6.311,-4.339,-0.55],
+      [0.676,7.648,-0.55],
+      [6.31,4.33,-0.55],
+      [0.157,-6.23,-0.55],
+      [-4.71,-1.592,-0.55],
+      [3.572,5.943,-0.55],
+      [3.572,5.943,19.621],
+      [0.676,7.648,18.266],
+      [6.31,4.33,18.388],
+      [-4.71,-1.592,8.161],
+      [-6.311,-4.339,6.182],
+      [-4.71,-1.592,18.354],
+      [-1.892,-3.589,19.743],
+      [-1.892,-3.589,7.817],
+      [0.157,-6.23,6.902],
+      [0.157,-6.23,18.556],
+      [-2.5,-4.65,19.756],
+      [-2.5,-4.65,7.056],
+      [-0.66,-7.633,5.892],
+    ],
+    faces: [
+      [4,0,1],
+      [6,5,2],
+      [4,6,3],
+      [5,4,1],
+      [6,4,5],
+      [2,8,6],
+      [7,6,8],
+      [6,7,9],
+      [9,3,6],
+      [11,5,1],
+      [5,11,10],
+      [10,2,5],
+      [10,12,8],
+      [2,10,8],
+      [16,14,15],
+      [14,16,13],
+      [14,13,17],
+      [17,18,14],
+      [3,9,15],
+      [15,4,3],
+      [16,15,9],
+      [12,10,18],
+      [18,17,12],
+      [19,1,0],
+      [1,19,11],
+      [4,15,19],
+      [19,0,4],
+      [16,9,13],
+      [7,13,9],
+      [12,17,13],
+      [7,8,12],
+      [12,13,7],
+      [10,11,18],
+      [15,14,18],
+      [19,18,11],
+      [19,15,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.313,4.331],[0.679,7.649]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.94,0.668],[4.13,6.08,0.65],[7.09,9.04,0.65],[10.05,12.0,0.65],[13.01,14.96,0.65],[15.97,17.92,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 18.56,
+    sill: false,
+    ledge: 3.46,
+  },
+  {
+    line: [[-6.309,-4.339],[-0.658,-7.633]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.84,0.668],[4.03,5.59,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "plantage-middenlaan-84-amsterdam",
+  name: "Plantage Middenlaan 84 (Amsterdam)",
+  description: "Plantage Middenlaan 84 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00898/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004539?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

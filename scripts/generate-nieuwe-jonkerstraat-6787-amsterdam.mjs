@@ -1,0 +1,110 @@
+// Nieuwe Jonkerstraat 67–87 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182159",
+  origin: [122078.39,487325.28],
+  groundHeight: 44.757,
+  groundSamplePoints: [[-3.473,-3.775],[-0.968,-6.025],[-5.978,-1.525],[-4.175,-4.557]],
+  groundNapM: 1.767,
+  parts: [
+  {
+    vertices: [
+      [7.625,-1.586,-0.55],
+      [2.439,-7.272,-0.55],
+      [-7.581,1.728,-0.55],
+      [-2.629,7.241,-0.55],
+      [-4.367,-1.158,-0.55],
+      [-5.194,-0.416,-0.55],
+      [-0.027,5.002,-0.55],
+      [0.609,4.454,-0.55],
+      [5.351,-4.079,-0.55],
+      [-5.194,-0.416,14.634],
+      [-4.367,-1.158,11.37],
+      [0.609,4.454,11.282],
+      [0.609,4.454,12.185],
+      [-1.548,2.022,11.832],
+      [-0.027,5.002,14.647],
+      [2.439,-7.272,11.419],
+      [7.625,-1.586,11.319],
+      [5.351,-4.079,11.889],
+      [-2.629,7.241,14.643],
+      [-7.581,1.728,14.63],
+    ],
+    faces: [
+      [3,5,2],
+      [5,3,6],
+      [7,0,8],
+      [8,1,4],
+      [5,6,4],
+      [4,7,8],
+      [7,4,6],
+      [10,5,4],
+      [5,10,9],
+      [12,13,11],
+      [6,14,11],
+      [11,7,6],
+      [12,11,14],
+      [10,4,1],
+      [1,15,10],
+      [7,11,0],
+      [16,0,11],
+      [0,16,8],
+      [17,8,16],
+      [8,17,15],
+      [15,1,8],
+      [19,3,2],
+      [3,19,18],
+      [19,2,5],
+      [5,9,19],
+      [3,18,6],
+      [14,6,18],
+      [16,11,17],
+      [13,17,11],
+      [13,10,15],
+      [15,17,13],
+      [18,19,9],
+      [9,14,18],
+      [13,12,14],
+      [9,10,13],
+      [13,14,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-7.581,1.729],[2.439,-7.271]],
+    margin: 0.44,
+    bays: 6,
+    entrance: 0,
+    storeys: [[0.53,4.17,0.552],[5.25,7.57,0.552],[8.47,10.79,0.552]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 11.43,
+    sill: true,
+    ledge: 4.69,
+  },
+  {
+    line: [[-2.629,7.242],[-7.581,1.729]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,4.03,0.568],[5.11,7.46,0.568],[8.36,10.71,0.568],[11.61,13.95,0.568]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-jonkerstraat-6787-amsterdam",
+  name: "Nieuwe Jonkerstraat 67–87 (Amsterdam)",
+  description: "Nieuwe Jonkerstraat 67–87 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003909?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

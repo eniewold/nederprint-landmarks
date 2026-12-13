@@ -1,0 +1,111 @@
+// Haarlemmerdijk 25 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177502",
+  origin: [121036.32,488342.44],
+  groundHeight: 45.522,
+  groundSamplePoints: [[3.232,3.517],[3.962,2.875],[2.502,4.16],[3.926,4.306]],
+  groundNapM: 2.532,
+  parts: [
+  {
+    vertices: [
+      [0.88,3.799,-0.55],
+      [3.799,1.23,-0.55],
+      [-0.921,-3.813,-0.55],
+      [-3.759,-1.155,-0.55],
+      [0.749,-2.03,-0.55],
+      [-1.351,-3.41,-0.55],
+      [-2.513,-2.323,-0.55],
+      [2.068,2.753,-0.55],
+      [-0.101,-1.855,5.833],
+      [-0.101,-1.855,5.217],
+      [-1.351,-3.41,5.047],
+      [-1.351,-3.41,6.181],
+      [-2.513,-2.323,7.617],
+      [3.799,1.23,3.845],
+      [2.068,2.753,7.573],
+      [-0.921,-3.813,7.386],
+      [0.749,-2.03,7.333],
+      [0.749,-2.03,4.005],
+      [0.88,3.799,5.218],
+      [-3.759,-1.155,5.077],
+    ],
+    faces: [
+      [4,2,5],
+      [4,6,3],
+      [4,0,7],
+      [7,1,4],
+      [6,4,5],
+      [0,4,3],
+      [8,9,10],
+      [10,11,8],
+      [10,6,5],
+      [6,10,12],
+      [7,14,13],
+      [13,1,7],
+      [10,5,2],
+      [10,15,11],
+      [15,10,2],
+      [9,8,17],
+      [16,17,8],
+      [17,16,15],
+      [2,4,17],
+      [17,15,2],
+      [1,13,4],
+      [17,4,13],
+      [19,0,3],
+      [0,19,18],
+      [19,3,6],
+      [6,12,19],
+      [0,18,7],
+      [14,7,18],
+      [11,16,8],
+      [16,11,15],
+      [19,14,18],
+      [14,19,12],
+      [17,13,9],
+      [12,10,9],
+      [14,9,13],
+      [14,12,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.8,1.219],[0.88,3.789]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.32,0.72],[3.46,4.56,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 5.2,
+    sill: false,
+    ledge: 2.84,
+    top: {"center":1.94,"width":2.81,"peak":7.59,"eave":5.05,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-3.759,-1.166],[-0.92,-3.824]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.64,0.72],[3.83,5.19,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "haarlemmerdijk-25-amsterdam",
+  name: "Haarlemmerdijk 25 (Amsterdam)",
+  description: "Haarlemmerdijk 25 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track12_Sphere_00652/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003780?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

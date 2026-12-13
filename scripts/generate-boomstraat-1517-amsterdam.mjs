@@ -1,0 +1,110 @@
+// Boomstraat 15–17 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012239569",
+  origin: [120837.0,488047.47],
+  groundHeight: 43.715,
+  groundSamplePoints: [[-2.064,7.059],[0.567,7.834],[-4.695,6.283],[-2.361,8.066]],
+  groundNapM: 0.725,
+  parts: [
+  {
+    vertices: [
+      [-6.945,4.225,-0.55],
+      [3.581,7.328,-0.55],
+      [6.992,-4.157,-0.55],
+      [-3.611,-7.308,-0.55],
+      [6.688,-3.137,-0.55],
+      [-3.891,-6.337,-0.55],
+      [-3.159,5.341,-0.55],
+      [0.132,6.311,-0.55],
+      [6.688,-3.137,12.994],
+      [3.581,7.328,13.023],
+      [-3.891,-6.337,12.967],
+      [-3.611,-7.308,10.471],
+      [-6.945,4.225,12.996],
+      [0.132,6.311,9.183],
+      [-3.159,5.341,9.264],
+      [0.132,6.311,13.014],
+      [6.992,-4.157,10.365],
+      [0.182,4.98,13.01],
+      [-3.159,5.341,13.006],
+      [-1.894,4.388,13.005],
+    ],
+    faces: [
+      [5,2,3],
+      [5,0,6],
+      [7,1,4],
+      [2,5,4],
+      [4,6,7],
+      [6,4,5],
+      [1,9,8],
+      [8,4,1],
+      [11,5,3],
+      [5,11,10],
+      [10,0,5],
+      [0,10,12],
+      [6,14,13],
+      [13,7,6],
+      [13,15,9],
+      [1,7,13],
+      [13,9,1],
+      [16,3,2],
+      [3,16,11],
+      [4,8,16],
+      [16,2,4],
+      [15,13,17],
+      [18,19,14],
+      [0,12,14],
+      [14,6,0],
+      [18,14,12],
+      [11,8,10],
+      [8,11,16],
+      [17,13,19],
+      [14,19,13],
+      [9,15,17],
+      [10,8,19],
+      [18,12,19],
+      [9,17,8],
+      [10,19,12],
+      [17,19,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.58,7.315],[-6.945,4.213]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.32,3.9,0.627],[5.02,8.02,0.627],[9.03,12.04,0.627]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.96,
+    sill: false,
+    ledge: 4.63,
+  },
+  {
+    line: [[-3.611,-7.32],[6.992,-4.17]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,2.72,0.631],[3.91,5.6,0.631],[6.61,8.29,0.631],[9.3,10.98,0.631]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "boomstraat-1517-amsterdam",
+  name: "Boomstraat 15–17 (Amsterdam)",
+  description: "Boomstraat 15–17 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00479/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002982?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

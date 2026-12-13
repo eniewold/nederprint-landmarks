@@ -1,0 +1,110 @@
+// Marnixstraat 68 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173256",
+  origin: [120455.95,488130.43],
+  groundHeight: 44.309,
+  groundSamplePoints: [[4.375,-1.708],[5.469,1.057],[3.28,-4.473],[5.351,-2.095]],
+  groundNapM: 1.319,
+  parts: [
+  {
+    vertices: [
+      [3.655,-0.154,-0.55],
+      [2.717,-2.524,-0.55],
+      [2.616,-2.481,-0.55],
+      [0.929,-6.741,-0.55],
+      [-5.338,-4.28,-0.55],
+      [-0.92,6.765,-0.55],
+      [5.308,4.32,-0.55],
+      [3.553,-0.111,-0.55],
+      [2.319,5.493,-0.55],
+      [-2.049,-5.571,-0.55],
+      [3.553,-0.111,10.009],
+      [5.308,4.32,10.003],
+      [3.655,-0.154,9.891],
+      [2.319,5.493,13.449],
+      [0.929,-6.741,10.017],
+      [2.616,-2.481,10.012],
+      [2.717,-2.524,9.894],
+      [-5.338,-4.28,9.798],
+      [-2.049,-5.571,13.452],
+      [-0.92,6.765,9.851],
+    ],
+    faces: [
+      [7,5,8],
+      [8,6,7],
+      [2,0,1],
+      [2,3,9],
+      [7,4,5],
+      [0,2,7],
+      [4,2,9],
+      [4,7,2],
+      [6,11,7],
+      [10,7,11],
+      [7,10,12],
+      [12,0,7],
+      [8,13,11],
+      [11,6,8],
+      [2,15,3],
+      [14,3,15],
+      [16,2,1],
+      [2,16,15],
+      [0,12,1],
+      [16,1,12],
+      [17,4,9],
+      [9,18,17],
+      [14,9,3],
+      [9,14,18],
+      [5,19,8],
+      [13,8,19],
+      [17,5,4],
+      [5,17,19],
+      [19,17,18],
+      [18,13,19],
+      [10,11,13],
+      [16,12,15],
+      [18,14,15],
+      [10,13,18],
+      [10,15,12],
+      [10,18,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.93,-6.741],[5.309,4.319]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.25,3.54,0.573],[4.62,6.67,0.573],[7.57,9.61,0.573]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.53,
+    sill: true,
+    ledge: 4.34,
+  },
+  {
+    line: [[-0.919,6.764],[-5.338,-4.28]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,3.73,0.573],[4.81,6.79,0.573],[7.69,9.67,0.573]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-68-amsterdam",
+  name: "Marnixstraat 68 (Amsterdam)",
+  description: "Marnixstraat 68 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00164/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

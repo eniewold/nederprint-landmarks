@@ -1,0 +1,56 @@
+{
+  "name": "Oostenburgerpark 92–112 (Amsterdam)",
+  "file": "oostenburgerpark-92112-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123549.96,
+    486852.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.548,
+  "groundSamplePoints": [
+    [
+      3.364,
+      6.543
+    ],
+    [
+      0.141,
+      8.199
+    ],
+    [
+      6.587,
+      4.888
+    ],
+    [
+      3.844,
+      7.477
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169761"
+  ],
+  "description": "Oostenburgerpark 92–112 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.558,
+    "highestPointM": 15.04
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241204_1003_Track43_Sphere_00018/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001667?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169761"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oostenburgerpark-92112-amsterdam-1-1000.stl"
+  ]
+}

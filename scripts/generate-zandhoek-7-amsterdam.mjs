@@ -1,0 +1,111 @@
+// Zandhoek 7 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167596",
+  origin: [121144.31,488987.59],
+  groundHeight: 44.606,
+  groundSamplePoints: [[-0.611,3.579],[-3.757,3.296],[2.534,3.862],[-0.705,4.625]],
+  groundNapM: 1.616,
+  parts: [
+  {
+    vertices: [
+      [-6.782,1.672,-0.55],
+      [5.799,2.804,-0.55],
+      [5.318,-2.178,-0.55],
+      [-4.256,-2.89,-0.55],
+      [-6.566,-0.728,-0.55],
+      [5.562,0.349,-0.55],
+      [-4.424,-0.515,-0.55],
+      [-4.782,1.852,-0.55],
+      [-4.782,1.852,9.475],
+      [-4.782,1.852,8.367],
+      [-4.327,-0.507,8.265],
+      [-4.327,-0.507,13.061],
+      [-6.566,-0.728,8.181],
+      [-4.424,-0.515,8.261],
+      [-6.782,1.672,8.293],
+      [5.799,2.804,9.559],
+      [-4.256,-2.89,9.29],
+      [5.318,-2.178,9.231],
+      [-4.424,-0.515,13.06],
+      [5.562,0.349,13.189],
+    ],
+    faces: [
+      [6,2,3],
+      [7,4,0],
+      [5,7,1],
+      [2,6,5],
+      [4,7,6],
+      [7,5,6],
+      [8,9,10],
+      [10,11,8],
+      [12,4,6],
+      [6,13,12],
+      [12,0,4],
+      [0,12,14],
+      [9,8,15],
+      [1,7,9],
+      [9,15,1],
+      [17,3,2],
+      [3,17,16],
+      [0,14,7],
+      [9,7,14],
+      [13,6,3],
+      [13,16,18],
+      [16,13,3],
+      [13,18,10],
+      [11,10,18],
+      [5,19,17],
+      [17,2,5],
+      [1,15,5],
+      [19,5,15],
+      [14,12,9],
+      [10,9,13],
+      [13,9,12],
+      [17,19,11],
+      [11,18,16],
+      [16,17,11],
+      [8,11,15],
+      [19,15,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.319,-2.181],[5.8,2.8]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.69,0.544],[4.77,6.72,0.544],[7.62,9.58,0.544]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.22,
+    sill: true,
+    ledge: 4.21,
+    top: {"center":2.5,"width":3.92,"peak":13.06,"eave":10.07,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[5.8,2.8],[-6.781,1.669]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,3.67,0.52],[4.75,6.69,0.52],[7.59,9.54,0.52]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "zandhoek-7-amsterdam",
+  name: "Zandhoek 7 (Amsterdam)",
+  description: "Zandhoek 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00573/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005549?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

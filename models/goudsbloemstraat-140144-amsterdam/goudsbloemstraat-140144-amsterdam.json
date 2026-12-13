@@ -1,0 +1,55 @@
+{
+  "name": "Goudsbloemstraat 140–144 (Amsterdam)",
+  "file": "goudsbloemstraat-140144-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120599.74,
+    488187.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.355,
+  "groundSamplePoints": [
+    [
+      -2.484,
+      -9.815
+    ],
+    [
+      -4.665,
+      -10.305
+    ],
+    [
+      -0.303,
+      -9.324
+    ],
+    [
+      2.284,
+      -8.567
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172782"
+  ],
+  "description": "Goudsbloemstraat 140–144 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.365,
+    "highestPointM": 11.76
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003730?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172782"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "goudsbloemstraat-140144-amsterdam-1-1000.stl"
+  ]
+}

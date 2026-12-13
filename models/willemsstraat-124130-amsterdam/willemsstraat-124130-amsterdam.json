@@ -1,0 +1,56 @@
+{
+  "name": "Willemsstraat 124–130 (Amsterdam)",
+  "file": "willemsstraat-124130-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120759.44,
+    488279.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.198,
+  "groundSamplePoints": [
+    [
+      1.492,
+      -7.01
+    ],
+    [
+      -1.055,
+      -7.608
+    ],
+    [
+      4.04,
+      -6.413
+    ],
+    [
+      1.732,
+      -8.033
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173088"
+  ],
+  "description": "Willemsstraat 124–130 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.208,
+    "highestPointM": 11.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00240/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004915?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173088"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willemsstraat-124130-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Binnen Brouwersstraat 31 (Amsterdam)",
+  "file": "binnen-brouwersstraat-31-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121190.15,
+    488120.97
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.672,
+  "groundSamplePoints": [
+    [
+      1.632,
+      3.601
+    ],
+    [
+      -1.463,
+      4.8
+    ],
+    [
+      4.728,
+      2.401
+    ],
+    [
+      2.012,
+      4.58
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179929"
+  ],
+  "description": "Binnen Brouwersstraat 31 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.682,
+    "highestPointM": 14.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02557/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002940?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179929"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "binnen-brouwersstraat-31-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Molsteeg 6 (Amsterdam)",
+  "file": "molsteeg-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121191.76,
+    487494.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.253,
+  "groundSamplePoints": [
+    [
+      -2.716,
+      -4.793
+    ],
+    [
+      -3.45,
+      -4.33
+    ],
+    [
+      -1.981,
+      -5.255
+    ],
+    [
+      -3.275,
+      -5.681
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175581"
+  ],
+  "description": "Molsteeg 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.263,
+    "highestPointM": 10.27
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003804?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175581"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "molsteeg-6-amsterdam-1-1000.stl"
+  ]
+}

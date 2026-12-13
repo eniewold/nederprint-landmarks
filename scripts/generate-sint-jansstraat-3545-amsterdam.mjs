@@ -1,0 +1,105 @@
+// Sint Jansstraat 35–45 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171803",
+  origin: [121555.19,487351.97],
+  groundHeight: 44.147,
+  groundSamplePoints: [[-3.574,-7.061],[-2.519,-7.603],[-4.628,-6.519],[-4.054,-7.995]],
+  groundNapM: 1.157,
+  parts: [
+  {
+    vertices: [
+      [-0.852,-6.956,-0.55],
+      [-5.069,-4.788,-0.55],
+      [0.664,6.835,-0.55],
+      [5.178,4.54,-0.55],
+      [4.135,2.324,-0.55],
+      [3.931,2.432,-0.55],
+      [-0.329,4.822,-0.55],
+      [3.546,1.677,-0.55],
+      [-3.022,-5.84,-0.55],
+      [5.178,4.54,2.451],
+      [0.664,6.835,2.549],
+      [3.931,2.432,2.396],
+      [4.135,2.324,2.392],
+      [3.546,1.677,2.377],
+      [-5.069,-4.788,7.501],
+      [-3.022,-5.84,11.278],
+      [3.546,1.677,7.644],
+      [1.644,3.22,2.435],
+      [1.644,3.22,11.538],
+      [-0.329,4.822,2.496],
+      [-0.329,4.822,7.469],
+      [-0.852,-6.956,7.328],
+    ],
+    faces: [
+      [8,1,6],
+      [5,2,3],
+      [3,4,5],
+      [7,0,8],
+      [2,5,6],
+      [6,7,8],
+      [7,6,5],
+      [2,10,9],
+      [9,3,2],
+      [12,5,4],
+      [5,12,11],
+      [5,11,13],
+      [13,7,5],
+      [3,9,12],
+      [12,4,3],
+      [14,1,8],
+      [8,15,14],
+      [17,18,16],
+      [16,13,17],
+      [19,2,6],
+      [2,19,10],
+      [19,20,17],
+      [18,17,20],
+      [21,8,0],
+      [8,21,15],
+      [13,16,21],
+      [0,7,13],
+      [13,21,0],
+      [19,6,1],
+      [19,14,20],
+      [14,19,1],
+      [9,10,17],
+      [11,12,9],
+      [17,13,11],
+      [19,17,10],
+      [17,11,9],
+      [18,15,16],
+      [21,16,15],
+      [18,14,15],
+      [14,18,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.066,-4.777],[-0.848,-6.944]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.56,0.513],[3.75,5.21,0.513],[6.22,7.68,0.513]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.32,
+    sill: false,
+    ledge: 3.08,
+    top: {"center":2.37,"width":3.66,"peak":11.21,"eave":8.17,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sint-jansstraat-3545-amsterdam",
+  name: "Sint Jansstraat 35–45 (Amsterdam)",
+  description: "Sint Jansstraat 35–45 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005014?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

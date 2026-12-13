@@ -1,0 +1,56 @@
+{
+  "name": "Conradstraat 154 (Amsterdam)",
+  "file": "conradstraat-154-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123951.85,
+    487179.9
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.879,
+  "groundSamplePoints": [
+    [
+      -3.935,
+      4.059
+    ],
+    [
+      -3.181,
+      4.815
+    ],
+    [
+      -4.689,
+      3.303
+    ],
+    [
+      -4.678,
+      4.801
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170791"
+  ],
+  "description": "Conradstraat 154 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.889,
+    "highestPointM": 17.04
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_08-46-57_01897/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003128?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170791"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "conradstraat-154-amsterdam-1-1000.stl"
+  ]
+}

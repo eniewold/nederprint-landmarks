@@ -1,0 +1,55 @@
+{
+  "name": "Jeroenensteeg 2 (Amsterdam)",
+  "file": "jeroenensteeg-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121415.6,
+    487927.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.558,
+  "groundSamplePoints": [
+    [
+      1.966,
+      -3.799
+    ],
+    [
+      0.738,
+      -4.266
+    ],
+    [
+      3.194,
+      -3.332
+    ],
+    [
+      2.339,
+      -4.78
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179412"
+  ],
+  "description": "Jeroenensteeg 2 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.568,
+    "highestPointM": 15.62
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003474?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179412"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jeroenensteeg-2-amsterdam-1-1000.stl"
+  ]
+}

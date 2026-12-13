@@ -1,0 +1,56 @@
+{
+  "name": "Runstraat 19–23 (Amsterdam)",
+  "file": "runstraat-1923-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120680.88,
+    486881.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.897,
+  "groundSamplePoints": [
+    [
+      -1.049,
+      -15.659
+    ],
+    [
+      1.722,
+      -15.871
+    ],
+    [
+      -3.819,
+      -15.447
+    ],
+    [
+      -1.129,
+      -16.706
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174944"
+  ],
+  "description": "Runstraat 19–23 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.907,
+    "highestPointM": 14.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250109_1300_Track07_Sphere_00017/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004431?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174944"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "runstraat-1923-amsterdam-1-1000.stl"
+  ]
+}

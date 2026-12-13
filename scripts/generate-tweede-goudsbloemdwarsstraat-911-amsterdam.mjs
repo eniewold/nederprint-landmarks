@@ -1,0 +1,111 @@
+// Tweede Goudsbloemdwarsstraat 9–11 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172472",
+  origin: [120744.15,488225.77],
+  groundHeight: 43.501,
+  groundSamplePoints: [[4.31,1.011],[4.029,2.208],[4.591,-0.186],[5.333,1.251]],
+  groundNapM: 0.511,
+  parts: [
+  {
+    vertices: [
+      [3.559,-1.679,-0.55],
+      [-2.358,-3.096,-0.55],
+      [-3.6,1.692,-0.55],
+      [2.435,3.107,-0.55],
+      [-3.188,0.106,-0.55],
+      [3.083,0.345,-0.55],
+      [-2.797,-1.406,-0.55],
+      [-2.797,-1.406,12.069],
+      [-2.358,-3.096,9.108],
+      [2.435,3.107,9.077],
+      [-3.6,1.692,9.073],
+      [3.559,-1.679,8.997],
+      [3.083,0.345,14.337],
+      [3.083,0.345,12.526],
+      [-3.188,0.106,12.11],
+      [2.193,0.022,11.975],
+      [2.193,0.022,12.36],
+      [2.193,0.022,14.544],
+      [1.702,1.307,12.015],
+      [0.299,-0.667,12.008],
+    ],
+    faces: [
+      [4,2,3],
+      [6,0,1],
+      [5,6,4],
+      [4,3,5],
+      [0,6,5],
+      [8,6,1],
+      [6,8,7],
+      [2,10,3],
+      [9,3,10],
+      [11,1,0],
+      [1,11,8],
+      [3,9,5],
+      [13,5,9],
+      [12,13,9],
+      [5,13,11],
+      [11,0,5],
+      [7,4,6],
+      [4,7,14],
+      [10,2,4],
+      [4,14,10],
+      [16,17,18],
+      [18,15,16],
+      [12,16,13],
+      [16,12,17],
+      [15,19,16],
+      [9,10,18],
+      [17,12,18],
+      [14,18,10],
+      [9,18,12],
+      [19,7,8],
+      [16,11,13],
+      [11,19,8],
+      [19,11,16],
+      [19,15,18],
+      [14,7,19],
+      [19,18,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.6,1.68],[-2.359,-3.107]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.12,0.538],[4.31,6.33,0.538],[7.34,9.37,0.538]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.01,
+    sill: false,
+    ledge: 3.64,
+    top: {"center":2.47,"width":3.87,"peak":13.28,"eave":9.86,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[3.558,-1.691],[2.434,3.096]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.13,0.534],[4.32,6.34,0.534],[7.35,9.38,0.534]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-goudsbloemdwarsstraat-911-amsterdam",
+  name: "Tweede Goudsbloemdwarsstraat 9–11 (Amsterdam)",
+  description: "Tweede Goudsbloemdwarsstraat 9–11 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01213/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002577?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

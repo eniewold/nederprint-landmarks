@@ -1,0 +1,56 @@
+{
+  "name": "Kalverstraat 84 (Amsterdam)",
+  "file": "kalverstraat-84-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121239.24,
+    487083.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.452,
+  "groundSamplePoints": [
+    [
+      9.332,
+      1.683
+    ],
+    [
+      9.011,
+      0.5
+    ],
+    [
+      9.653,
+      2.866
+    ],
+    [
+      10.345,
+      1.408
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175890"
+  ],
+  "description": "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.462,
+    "highestPointM": 9.43
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01033/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003948?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175890"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kalverstraat-84-amsterdam-1-1000.stl"
+  ]
+}

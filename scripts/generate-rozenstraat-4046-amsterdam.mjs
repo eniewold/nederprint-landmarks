@@ -1,0 +1,116 @@
+// Rozenstraat 40–46 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173997",
+  origin: [120580.83,487366.99],
+  groundHeight: 43.524,
+  groundSamplePoints: [[6.344,2.555],[8.054,-1.738],[4.633,6.848],[7.319,2.944]],
+  groundNapM: 0.534,
+  parts: [
+  {
+    vertices: [
+      [8.346,-6.132,-0.55],
+      [8.119,-6.22,-0.55],
+      [8.282,-6.64,-0.55],
+      [-1.4,-10.744,-0.55],
+      [-8.671,6.419,-0.55],
+      [1.67,10.629,-0.55],
+      [-6.15,0.466,-0.55],
+      [4.0,4.78,-0.55],
+      [-1.4,-10.744,9.798],
+      [8.282,-6.64,9.688],
+      [8.119,-6.22,9.682],
+      [1.67,10.629,3.124],
+      [-8.671,6.419,3.28],
+      [4.0,4.78,9.508],
+      [4.0,4.78,3.07],
+      [-6.15,0.466,3.223],
+      [-6.15,0.466,9.623],
+      [8.346,-6.132,9.679],
+    ],
+    faces: [
+      [1,2,3],
+      [7,6,4],
+      [4,5,7],
+      [7,0,1],
+      [6,1,3],
+      [6,7,1],
+      [9,3,2],
+      [3,9,8],
+      [1,10,2],
+      [9,2,10],
+      [4,12,11],
+      [11,5,4],
+      [15,16,13],
+      [13,14,15],
+      [15,4,6],
+      [4,15,12],
+      [15,6,3],
+      [15,8,16],
+      [8,15,3],
+      [14,13,17],
+      [0,7,14],
+      [14,17,0],
+      [5,11,14],
+      [14,7,5],
+      [17,1,0],
+      [1,17,10],
+      [12,15,14],
+      [14,11,12],
+      [8,9,10],
+      [13,16,10],
+      [10,17,13],
+      [8,10,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.401,-10.731],[8.51,-6.531]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.01,0.524],[4.2,6.1,0.524],[7.11,9.02,0.524]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.66,
+    sill: false,
+    ledge: 3.53,
+  },
+  {
+    line: [[8.51,-6.531],[1.669,10.642]],
+    margin: 0.44,
+    bays: 8,
+    entrance: -1,
+    storeys: [[0.53,2.44,0.573]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[1.669,10.642],[-8.672,6.431]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,2.47,0.543]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "rozenstraat-4046-amsterdam",
+  name: "Rozenstraat 40–46 (Amsterdam)",
+  description: "Rozenstraat 40–46 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01220/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

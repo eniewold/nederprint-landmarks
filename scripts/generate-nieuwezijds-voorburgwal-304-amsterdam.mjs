@@ -1,0 +1,133 @@
+// Nieuwezijds Voorburgwal 304 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012175680",
+  origin: [121113.27,487058.94],
+  groundHeight: 44.183,
+  groundSamplePoints: [[-0.733,4.072],[-3.358,3.296],[1.892,4.848],[-1.03,5.079]],
+  groundNapM: 1.193,
+  parts: [
+  {
+    vertices: [
+      [4.227,-1.78,-0.55],
+      [-4.723,-4.567,-0.55],
+      [-5.602,1.215,-0.55],
+      [-5.483,1.23,-0.55],
+      [4.898,4.318,-0.55],
+      [5.967,3.119,-0.55],
+      [-1.791,-3.654,-0.55],
+      [-5.546,0.841,-0.55],
+      [5.483,1.756,-0.55],
+      [-4.698,0.599,9.709],
+      [-4.698,0.599,8.602],
+      [-4.222,-0.339,8.437],
+      [-4.222,-0.339,11.457],
+      [5.483,1.756,12.159],
+      [5.967,3.119,10.122],
+      [4.898,4.318,7.688],
+      [-5.483,1.23,8.334],
+      [-5.602,1.215,8.307],
+      [-4.723,-4.567,9.873],
+      [-1.791,-3.654,7.234],
+      [4.227,-1.78,7.397],
+      [-5.546,0.841,9.243],
+      [-5.546,0.841,8.947],
+      [-5.367,0.79,9.108],
+      [-4.171,-0.905,8.531],
+      [-4.171,-0.905,12.412],
+      [-3.966,-3.175,8.912],
+    ],
+    faces: [
+      [6,1,7],
+      [7,2,3],
+      [8,4,5],
+      [6,3,0],
+      [3,6,7],
+      [8,3,4],
+      [0,3,8],
+      [9,10,11],
+      [11,12,9],
+      [5,14,8],
+      [13,8,14],
+      [4,15,5],
+      [14,5,15],
+      [2,17,3],
+      [16,3,17],
+      [3,16,15],
+      [15,4,3],
+      [19,1,6],
+      [1,19,18],
+      [8,13,20],
+      [20,0,8],
+      [22,7,1],
+      [22,18,21],
+      [18,22,1],
+      [19,6,0],
+      [0,20,19],
+      [17,2,7],
+      [7,22,17],
+      [21,23,22],
+      [10,9,23],
+      [12,11,24],
+      [24,25,12],
+      [25,24,26],
+      [19,25,26],
+      [13,19,20],
+      [25,19,13],
+      [18,19,26],
+      [11,23,24],
+      [11,10,23],
+      [18,26,24],
+      [21,24,23],
+      [18,24,21],
+      [22,23,16],
+      [16,17,22],
+      [14,15,13],
+      [25,13,12],
+      [9,16,23],
+      [12,13,15],
+      [16,9,15],
+      [9,12,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.23,-1.77],[5.963,3.113]],
+    bays: 2,
+    margin: 0.42,
+    entrance: 0,
+    storeys: [[0.84,3.45,0.61,2,0.32],[4.47,6.41,0.61,2,0],[7.43,9.38,0.61,2,0]],
+    depth: 0.48,
+    bands: [4.04,9.88],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[4.9,4.329],[-5.6,1.225]],
+    bays: 4,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.63,0.61,4,0.34],[5.65,8.08,0.61,4,0]],
+    depth: 0.36,
+    bands: [8.58],
+    sill: false,
+    pilasters: 0,
+  },
+];
+
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "nieuwezijds-voorburgwal-304-amsterdam",
+  name: "Nieuwezijds Voorburgwal 304 (Amsterdam)",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250109_1300_Track10_Sphere_00006/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

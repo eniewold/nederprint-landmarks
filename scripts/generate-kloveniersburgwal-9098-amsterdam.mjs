@@ -1,6 +1,6 @@
 // Kloveniersburgwal 90–98 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012171162",
@@ -204,21 +204,35 @@ const survey = {
 const facades = [
   {
     line: [[3.059,-7.46],[8.026,0.788]],
-    margin: 0.24,
+    bays: 3,
+    margin: 0.42,
+    entrance: 0,
+    storeys: [[0.84,3.28,0.74,3,0],[4.3,6.13,0.74,3,0],[7.15,8.98,0.74,3,0]],
+    depth: 0.48,
+    bands: [3.87,9.48],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-3.09,7.476],[-8.05,-0.778]],
     bays: 4,
-    entrance: 2,
-    storeys: [[0.53,2.99,0.72],[4.18,6.07,0.65],[7.08,8.97,0.65]],
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.43,0.61,4,0],[5.45,7.68,0.61,4,0]],
     depth: 0.36,
-    arch: 0,
-    crown: 9.61,
+    bands: [8.18],
     sill: false,
-    ledge: 3.51,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "kloveniersburgwal-9098-amsterdam",
   name: "Kloveniersburgwal 90–98",
-  description: "De gevel aan de waterzijde is circa 9,63 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03269/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

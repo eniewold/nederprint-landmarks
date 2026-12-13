@@ -1,0 +1,55 @@
+{
+  "name": "Eerste Weteringdwarsstraat 66 (Amsterdam)",
+  "file": "eerste-weteringdwarsstraat-66-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121181.63,
+    486077.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.9,
+  "groundSamplePoints": [
+    [
+      1.57,
+      7.134
+    ],
+    [
+      3.133,
+      6.773
+    ],
+    [
+      0.008,
+      7.495
+    ],
+    [
+      1.807,
+      8.157
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176044"
+  ],
+  "description": "Eerste Weteringdwarsstraat 66 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.91,
+    "highestPointM": 13.62
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002565?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176044"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-weteringdwarsstraat-66-amsterdam-1-1000.stl"
+  ]
+}

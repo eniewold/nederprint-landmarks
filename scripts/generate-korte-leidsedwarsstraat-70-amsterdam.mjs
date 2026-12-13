@@ -1,0 +1,105 @@
+// Korte Leidsedwarsstraat 70 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172206",
+  origin: [120790.62,486236.74],
+  groundHeight: 43.966,
+  groundSamplePoints: [[4.811,4.577],[5.487,3.81],[4.135,5.345],[5.599,5.271]],
+  groundNapM: 0.976,
+  parts: [
+  {
+    vertices: [
+      [2.447,5.215,-0.55],
+      [5.15,2.145,-0.55],
+      [-0.997,-4.141,-0.55],
+      [-2.327,-2.841,-0.55],
+      [-4.217,-4.773,-0.55],
+      [-5.805,-3.221,-0.55],
+      [-3.701,-1.07,-0.55],
+      [3.85,3.621,-0.55],
+      [-0.614,-3.749,-0.55],
+      [-5.805,-3.221,7.263],
+      [-4.217,-4.773,7.263],
+      [-2.327,-2.841,7.286],
+      [-0.997,-4.141,7.286],
+      [-0.614,-3.749,7.291],
+      [-3.701,-1.07,7.289],
+      [-2.159,-2.408,11.067],
+      [-2.159,-2.408,7.29],
+      [-0.614,-3.749,7.718],
+      [5.15,2.145,7.813],
+      [3.85,3.621,11.032],
+      [-3.701,-1.07,7.73],
+      [2.447,5.215,7.559],
+    ],
+    faces: [
+      [3,5,6],
+      [6,0,7],
+      [7,1,8],
+      [8,2,3],
+      [5,3,4],
+      [3,7,8],
+      [7,3,6],
+      [9,5,4],
+      [4,10,9],
+      [3,11,10],
+      [10,4,3],
+      [11,3,2],
+      [2,12,11],
+      [8,13,12],
+      [12,2,8],
+      [9,6,5],
+      [6,9,14],
+      [17,16,13],
+      [16,17,15],
+      [1,18,13],
+      [13,8,1],
+      [17,13,18],
+      [7,19,18],
+      [18,1,7],
+      [20,14,16],
+      [16,15,20],
+      [0,21,7],
+      [19,7,21],
+      [14,0,6],
+      [14,20,21],
+      [0,14,21],
+      [17,18,15],
+      [19,15,18],
+      [12,13,11],
+      [9,10,11],
+      [16,14,11],
+      [16,11,13],
+      [9,11,14],
+      [15,19,21],
+      [21,20,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.149,2.15],[2.446,5.221]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.64,0.72],[5.72,8.05,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.69,
+    sill: true,
+    ledge: 5.16,
+    top: {"center":2.05,"width":3.01,"peak":12.61,"eave":8.54,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korte-leidsedwarsstraat-70-amsterdam",
+  name: "Korte Leidsedwarsstraat 70 (Amsterdam)",
+  description: "Korte Leidsedwarsstraat 70 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01546/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004079?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

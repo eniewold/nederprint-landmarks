@@ -1,0 +1,105 @@
+// Spuistraat 15 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179349",
+  origin: [121398.53,487777.15],
+  groundHeight: 43.783,
+  groundSamplePoints: [[-4.719,2.854],[-5.706,1.804],[-3.732,3.904],[-5.484,3.573]],
+  groundNapM: 0.793,
+  parts: [
+  {
+    vertices: [
+      [-5.709,-0.186,-0.55],
+      [-1.761,4.014,-0.55],
+      [5.859,-0.102,-0.55],
+      [4.775,-2.258,-0.55],
+      [3.116,-1.361,-0.55],
+      [1.411,-4.034,-0.55],
+      [-3.833,1.811,-0.55],
+      [5.056,0.331,-0.55],
+      [3.525,-1.582,-0.55],
+      [2.831,-1.807,-0.55],
+      [-1.761,4.014,12.783],
+      [-3.833,1.811,17.048],
+      [1.411,-4.034,12.853],
+      [2.831,-1.807,17.024],
+      [3.525,-1.582,16.252],
+      [3.525,-1.582,12.708],
+      [5.056,0.331,12.66],
+      [5.056,0.331,12.736],
+      [-5.709,-0.186,12.853],
+      [3.116,-1.361,16.254],
+      [4.775,-2.258,12.47],
+      [5.859,-0.102,12.507],
+    ],
+    faces: [
+      [4,1,7],
+      [7,2,3],
+      [6,5,0],
+      [1,4,6],
+      [7,3,8],
+      [5,6,9],
+      [7,8,4],
+      [9,6,4],
+      [10,1,6],
+      [6,11,10],
+      [9,13,12],
+      [12,5,9],
+      [16,17,15],
+      [14,15,17],
+      [18,0,5],
+      [5,12,18],
+      [4,19,9],
+      [13,9,19],
+      [15,4,8],
+      [15,14,19],
+      [4,15,19],
+      [18,6,0],
+      [6,18,11],
+      [20,8,3],
+      [8,20,15],
+      [7,16,21],
+      [21,2,7],
+      [2,21,20],
+      [20,3,2],
+      [1,10,16],
+      [16,7,1],
+      [17,16,10],
+      [11,18,12],
+      [12,13,11],
+      [16,15,20],
+      [20,21,16],
+      [19,14,17],
+      [11,13,10],
+      [17,10,19],
+      [19,10,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.761,4.029],[-5.71,-0.171]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.62,3.82,0.615],[4.99,7.13,0.58],[7.99,10.13,0.58],[10.99,13.13,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.65,
+    sill: true,
+    ledge: 4.25,
+    top: {"center":2.88,"width":4.68,"peak":16.92,"eave":13.5,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "spuistraat-15-amsterdam",
+  name: "Spuistraat 15 (Amsterdam)",
+  description: "Spuistraat 15 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01111/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

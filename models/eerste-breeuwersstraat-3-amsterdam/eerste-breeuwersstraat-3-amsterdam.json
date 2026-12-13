@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Breeuwersstraat 3 (Amsterdam)",
+  "file": "eerste-breeuwersstraat-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120830.46,
+    488833.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.322,
+  "groundSamplePoints": [
+    [
+      0.356,
+      4.838
+    ],
+    [
+      -1.012,
+      4.939
+    ],
+    [
+      1.724,
+      4.737
+    ],
+    [
+      0.434,
+      5.885
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173330"
+  ],
+  "description": "Eerste Breeuwersstraat 3 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.332,
+    "highestPointM": 14.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/31/TMX7316010203-001900/pano_0000_000180/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002534?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173330"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-breeuwersstraat-3-amsterdam-1-1000.stl"
+  ]
+}

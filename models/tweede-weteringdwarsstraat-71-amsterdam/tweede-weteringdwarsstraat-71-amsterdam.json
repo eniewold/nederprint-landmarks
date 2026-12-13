@@ -1,0 +1,56 @@
+{
+  "name": "Tweede Weteringdwarsstraat 71 (Amsterdam)",
+  "file": "tweede-weteringdwarsstraat-71-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121179.17,
+    486056.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.655,
+  "groundSamplePoints": [
+    [
+      1.534,
+      7.224
+    ],
+    [
+      2.512,
+      7.01
+    ],
+    [
+      0.556,
+      7.437
+    ],
+    [
+      1.758,
+      8.249
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168494"
+  ],
+  "description": "Tweede Weteringdwarsstraat 71 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.665,
+    "highestPointM": 12.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track21_Sphere_00027/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002601?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168494"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-weteringdwarsstraat-71-amsterdam-1-1000.stl"
+  ]
+}

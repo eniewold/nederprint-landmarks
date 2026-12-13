@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Westerdokstraat 106–200 (Amsterdam)",
+  "file": "nieuwe-westerdokstraat-106200-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121285.16,
+    488256.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.576,
+  "groundSamplePoints": [
+    [
+      17.326,
+      0.958
+    ],
+    [
+      22.846,
+      -1.497
+    ],
+    [
+      11.806,
+      3.412
+    ],
+    [
+      17.753,
+      1.917
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165210"
+  ],
+  "description": "Nieuwe Westerdokstraat 106–200 in Amsterdam. 9 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.586,
+    "highestPointM": 25.63
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001665?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165210"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-westerdokstraat-106200-amsterdam-1-1000.stl"
+  ]
+}

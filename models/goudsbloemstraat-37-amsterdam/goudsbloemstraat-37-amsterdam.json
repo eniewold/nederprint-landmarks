@@ -1,0 +1,56 @@
+{
+  "name": "Goudsbloemstraat 37 (Amsterdam)",
+  "file": "goudsbloemstraat-37-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120873.83,
+    488229.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.569,
+  "groundSamplePoints": [
+    [
+      -1.695,
+      7.192
+    ],
+    [
+      -2.998,
+      6.886
+    ],
+    [
+      -0.392,
+      7.499
+    ],
+    [
+      -1.936,
+      8.214
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177565"
+  ],
+  "description": "Goudsbloemstraat 37 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.579,
+    "highestPointM": 11.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01496/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003730?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177565"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "goudsbloemstraat-37-amsterdam-1-1000.stl"
+  ]
+}

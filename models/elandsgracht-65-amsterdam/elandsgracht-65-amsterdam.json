@@ -1,0 +1,55 @@
+{
+  "name": "Elandsgracht 65 (Amsterdam)",
+  "file": "elandsgracht-65-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120476.82,
+    486938.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.431,
+  "groundSamplePoints": [
+    [
+      -6.583,
+      10.166
+    ],
+    [
+      -7.302,
+      9.771
+    ],
+    [
+      -5.864,
+      10.561
+    ],
+    [
+      -7.089,
+      11.086
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170126"
+  ],
+  "description": "Elandsgracht 65 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.441,
+    "highestPointM": 15.18
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002818?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170126"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsgracht-65-amsterdam-1-1000.stl"
+  ]
+}

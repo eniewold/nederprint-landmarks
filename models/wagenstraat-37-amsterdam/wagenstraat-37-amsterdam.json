@@ -1,0 +1,55 @@
+{
+  "name": "Wagenstraat 3–7 (Amsterdam)",
+  "file": "wagenstraat-37-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121778.57,
+    486624.18
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.497,
+  "groundSamplePoints": [
+    [
+      -8.372,
+      3.253
+    ],
+    [
+      -6.956,
+      7.359
+    ],
+    [
+      -9.789,
+      -0.854
+    ],
+    [
+      -9.365,
+      3.595
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182496"
+  ],
+  "description": "Wagenstraat 3–7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.507,
+    "highestPointM": 14.04
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005347?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182496"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "wagenstraat-37-amsterdam-1-1000.stl"
+  ]
+}

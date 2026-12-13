@@ -1,0 +1,113 @@
+// Pand 12178138 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178138",
+  origin: [121784.87,486268.79],
+  groundHeight: 43.82,
+  groundSamplePoints: [[-1.047,3.523],[0.408,3.962],[-2.501,3.084],[-1.35,4.528]],
+  groundNapM: 0.83,
+  source: "BAG en AHN6",
+  sourceUrl: "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121778,486262,121792,486275&WIDTH=28&HEIGHT=26&FORMAT=GeoTIFF",
+  attribution: "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  parts: [
+  {
+    vertices: [
+      [2.253,3.096,16.368],
+      [2.25,3.111,16.368],
+      [-0.657,2.232,17.582],
+      [-0.657,2.232,-0.55],
+      [2.25,3.111,-0.55],
+      [2.253,3.096,-0.55],
+      [2.895,0.867,16.362],
+      [2.895,0.867,-0.55],
+      [-2.889,-0.879,17.957],
+      [0.018,-0.003,18.361],
+      [0.018,-0.003,-0.55],
+      [-2.889,-0.879,-0.55],
+      [3.534,-1.356,16.834],
+      [3.534,-1.356,-0.55],
+      [0.69,-2.226,16.719],
+      [0.69,-2.226,-0.55],
+      [-3.564,1.356,18.062],
+      [-3.564,1.356,-0.55],
+      [-2.214,-3.114,17.604],
+      [-2.214,-3.114,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [3,4,5],
+      [6,0,2],
+      [3,5,7],
+      [8,9,2],
+      [3,10,11],
+      [6,2,9],
+      [10,3,7],
+      [12,6,9],
+      [10,7,13],
+      [14,12,9],
+      [10,13,15],
+      [8,14,9],
+      [10,15,11],
+      [16,8,2],
+      [3,11,17],
+      [18,14,8],
+      [11,15,19],
+      [5,4,0],
+      [0,4,1],
+      [4,3,1],
+      [1,3,2],
+      [7,5,6],
+      [6,5,0],
+      [13,7,12],
+      [12,7,6],
+      [15,13,14],
+      [14,13,12],
+      [3,17,2],
+      [2,17,16],
+      [17,11,16],
+      [16,11,8],
+      [11,19,8],
+      [8,19,18],
+      [19,15,18],
+      [18,15,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.252,3.108],[-3.566,1.353]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.69,0.638],[4.77,6.94,0.58],[7.84,10.0,0.58],[10.9,13.07,0.58],[13.97,16.14,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-2.217,-3.116],[3.534,-1.357]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.77,0.634],[4.85,7.08,0.58],[7.98,10.21,0.58],[11.11,13.34,0.58],[14.24,16.47,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "pand-12178138-amsterdam",
+  name: "Pand 12178138 (Amsterdam)",
+  description: "Pand 12178138 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand"],
+});

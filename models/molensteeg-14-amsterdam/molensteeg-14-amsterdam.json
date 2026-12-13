@@ -1,0 +1,55 @@
+{
+  "name": "Molensteeg 14 (Amsterdam)",
+  "file": "molensteeg-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121812.64,
+    487396.97
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.514,
+  "groundSamplePoints": [
+    [
+      3.373,
+      10.137
+    ],
+    [
+      4.196,
+      9.817
+    ],
+    [
+      2.55,
+      10.457
+    ],
+    [
+      3.754,
+      11.116
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177908"
+  ],
+  "description": "Molensteeg 14 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.524,
+    "highestPointM": 8.55
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003801?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177908"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "molensteeg-14-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Mozes en Aäronkerk (Amsterdam)",
+  "file": "mozes-en-aaronkerk-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122041.27,
+    486825.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.427,
+  "groundSamplePoints": [
+    [
+      -11.621,
+      -17.15
+    ],
+    [
+      -9.275,
+      -18.738
+    ],
+    [
+      -13.967,
+      -15.562
+    ],
+    [
+      -14.451,
+      -15.507
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253765"
+  ],
+  "description": "Neoclassicistische kerk aan het Waterlooplein, met twee opengewerkte torens, een vierzuilig portiek, schilddak en lagere achterbouw.",
+  "realWorld": {
+    "groundNapM": 1.437,
+    "highestPointM": 39.85
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253765",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/6305",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6501",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04216/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01056/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01051/equirectangular/panorama_4000.jpg"
+  ],
+  "attribution": "Eigen reconstructie uit BAG, PDOK, AHN en gemeentelijke panoramafoto’s. Hoogtecontrole met 3DBAG, TU Delft en 3DGI, CC BY 4.0.",
+  "printFiles": [
+    "mozes-en-aaronkerk-amsterdam-1-1000.stl"
+  ]
+}

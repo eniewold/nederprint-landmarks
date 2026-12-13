@@ -1,0 +1,111 @@
+// Korte Koningsstraat 23 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171407",
+  origin: [122052.74,487191.58],
+  groundHeight: 44.849,
+  groundSamplePoints: [[-2.465,2.832],[-4.402,1.324],[-0.528,4.341],[-3.11,3.661]],
+  groundNapM: 1.859,
+  parts: [
+  {
+    vertices: [
+      [-5.396,-1.366,-0.55],
+      [-4.952,-1.03,-0.55],
+      [-5.064,-0.9,-0.55],
+      [-3.091,0.649,-0.55],
+      [2.238,4.784,-0.55],
+      [5.425,1.25,-0.55],
+      [-1.931,-4.612,-0.55],
+      [-2.061,-4.752,-0.55],
+      [3.825,3.023,-0.55],
+      [-3.722,-3.066,-0.55],
+      [-3.091,0.649,8.931],
+      [-5.064,-0.9,8.943],
+      [-4.952,-1.03,9.181],
+      [-1.931,-4.612,9.336],
+      [5.425,1.25,9.033],
+      [-2.061,-4.752,9.304],
+      [2.238,4.784,8.947],
+      [-5.396,-1.366,9.171],
+      [-3.722,-3.066,12.465],
+      [3.825,3.023,12.233],
+    ],
+    faces: [
+      [1,2,3],
+      [3,4,8],
+      [3,5,6],
+      [6,7,9],
+      [9,0,1],
+      [5,3,8],
+      [3,6,9],
+      [3,9,1],
+      [2,11,10],
+      [10,3,2],
+      [11,2,1],
+      [1,12,11],
+      [14,6,5],
+      [6,14,13],
+      [6,13,15],
+      [15,7,6],
+      [3,10,4],
+      [16,4,10],
+      [17,0,9],
+      [9,18,17],
+      [15,9,7],
+      [9,15,18],
+      [8,19,14],
+      [14,5,8],
+      [4,16,8],
+      [19,8,16],
+      [0,17,1],
+      [12,1,17],
+      [13,18,15],
+      [13,14,19],
+      [18,13,19],
+      [10,11,12],
+      [19,16,18],
+      [17,18,12],
+      [10,18,16],
+      [12,18,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.51,-1.25],[-2.061,-4.751]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.12,0.534],[4.31,6.34,0.534],[7.35,9.37,0.534]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.01,
+    sill: false,
+    ledge: 3.64,
+    top: {"center":2.46,"width":3.83,"peak":12.4,"eave":9.86,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[2.239,4.784],[-5.51,-1.25]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,3.0,0.579],[4.19,6.09,0.579],[7.1,9.0,0.579]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korte-koningsstraat-23-amsterdam",
+  name: "Korte Koningsstraat 23 (Amsterdam)",
+  description: "Korte Koningsstraat 23 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track06_Sphere_00013/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004077?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

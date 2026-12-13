@@ -1,0 +1,56 @@
+{
+  "name": "Tweede Bloemdwarsstraat 9 (Amsterdam)",
+  "file": "tweede-bloemdwarsstraat-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120433.52,
+    487471.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.186,
+  "groundSamplePoints": [
+    [
+      -7.473,
+      -2.347
+    ],
+    [
+      -7.862,
+      -1.207
+    ],
+    [
+      -7.084,
+      -3.487
+    ],
+    [
+      -8.467,
+      -2.686
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174181"
+  ],
+  "description": "Tweede Bloemdwarsstraat 9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.196,
+    "highestPointM": 12.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00598/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002569?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174181"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-bloemdwarsstraat-9-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Utrechtsestraat 89 (Amsterdam)",
+  "file": "utrechtsestraat-89-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121732.21,
+    486236.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.479,
+  "groundSamplePoints": [
+    [
+      -7.428,
+      -1.841
+    ],
+    [
+      -7.169,
+      -2.892
+    ],
+    [
+      -7.686,
+      -0.789
+    ],
+    [
+      -8.447,
+      -2.091
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178614"
+  ],
+  "description": "Utrechtsestraat 89 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.489,
+    "highestPointM": 17.36
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track01_Sphere_00358/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178614"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsestraat-89-amsterdam-1-1000.stl"
+  ]
+}

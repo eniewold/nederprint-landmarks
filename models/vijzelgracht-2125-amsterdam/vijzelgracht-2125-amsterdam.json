@@ -1,0 +1,55 @@
+{
+  "name": "Vijzelgracht 21–25 (Amsterdam)",
+  "file": "vijzelgracht-2125-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121253.52,
+    486054.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.294,
+  "groundSamplePoints": [
+    [
+      11.264,
+      -2.616
+    ],
+    [
+      9.938,
+      -8.525
+    ],
+    [
+      12.59,
+      3.293
+    ],
+    [
+      12.288,
+      -2.846
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252762"
+  ],
+  "description": "Vijzelgracht 21–25 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.304,
+    "highestPointM": 19.4
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005291?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012252762"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vijzelgracht-2125-amsterdam-1-1000.stl"
+  ]
+}

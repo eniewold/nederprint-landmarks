@@ -1,0 +1,56 @@
+{
+  "name": "Oude Looiersstraat 66–70 (Amsterdam)",
+  "file": "oude-looiersstraat-6670-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120483.42,
+    486916.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.582,
+  "groundSamplePoints": [
+    [
+      -4.06,
+      7.607
+    ],
+    [
+      -5.342,
+      6.888
+    ],
+    [
+      -2.778,
+      8.326
+    ],
+    [
+      -4.574,
+      8.523
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170121"
+  ],
+  "description": "Oude Looiersstraat 66–70 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.592,
+    "highestPointM": 11.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track22_Sphere_00031/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004763?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170121"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-looiersstraat-6670-amsterdam-1-1000.stl"
+  ]
+}

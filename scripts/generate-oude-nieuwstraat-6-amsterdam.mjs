@@ -1,0 +1,105 @@
+// Oude Nieuwstraat 6 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175285",
+  origin: [121314.82,487768.31],
+  groundHeight: 43.732,
+  groundSamplePoints: [[3.981,-3.204],[3.191,-4.1],[4.772,-2.309],[4.769,-3.899]],
+  groundNapM: 0.742,
+  parts: [
+  {
+    vertices: [
+      [4.551,-0.535,-0.55],
+      [1.39,-4.117,-0.55],
+      [-4.434,1.6,-0.55],
+      [-2.602,3.808,-0.55],
+      [-3.796,2.37,-0.55],
+      [-1.259,2.992,-0.55],
+      [3.006,-2.286,-0.55],
+      [-2.602,3.808,8.812],
+      [-3.796,2.37,10.149],
+      [1.39,-4.117,9.787],
+      [3.006,-2.286,13.405],
+      [-1.259,2.992,11.946],
+      [-1.259,2.992,8.374],
+      [-1.746,2.731,8.777],
+      [-1.746,2.731,12.772],
+      [4.551,-0.535,9.733],
+      [-3.796,2.37,10.488],
+      [-4.434,1.6,9.011],
+      [-1.746,2.731,13.123],
+      [-0.423,1.215,13.084],
+      [-3.363,1.863,10.114],
+      [-3.363,1.863,10.464],
+    ],
+    faces: [
+      [4,3,5],
+      [5,0,6],
+      [5,1,2],
+      [2,4,5],
+      [1,5,6],
+      [7,3,4],
+      [4,8,7],
+      [6,10,9],
+      [9,1,6],
+      [13,14,11],
+      [11,12,13],
+      [3,7,12],
+      [12,5,3],
+      [0,15,6],
+      [10,6,15],
+      [12,11,15],
+      [0,5,12],
+      [12,15,0],
+      [17,4,2],
+      [8,17,16],
+      [4,17,8],
+      [18,19,14],
+      [20,21,13],
+      [14,13,21],
+      [18,14,21],
+      [8,16,21],
+      [21,20,8],
+      [17,2,1],
+      [1,9,17],
+      [15,11,10],
+      [19,10,11],
+      [14,19,11],
+      [12,7,13],
+      [8,20,7],
+      [13,7,20],
+      [21,9,10],
+      [19,18,21],
+      [21,16,17],
+      [21,10,19],
+      [9,21,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.389,-4.101],[4.55,-0.521]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.81,0.517],[4.89,6.94,0.517],[7.84,9.88,0.517]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.52,
+    sill: true,
+    ledge: 4.33,
+    top: {"center":2.39,"width":3.7,"peak":13.23,"eave":10.37,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oude-nieuwstraat-6-amsterdam",
+  name: "Oude Nieuwstraat 6 (Amsterdam)",
+  description: "Oude Nieuwstraat 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004765?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

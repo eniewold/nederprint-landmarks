@@ -1,0 +1,56 @@
+{
+  "name": "Admiraliteitstraat 74–98 (Amsterdam)",
+  "file": "admiraliteitstraat-7498-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123523.23,
+    486862.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.442,
+  "groundSamplePoints": [
+    [
+      -6.042,
+      4.829
+    ],
+    [
+      -9.06,
+      1.836
+    ],
+    [
+      -3.024,
+      7.822
+    ],
+    [
+      -6.781,
+      5.574
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180778"
+  ],
+  "description": "Admiraliteitstraat 74–98 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.452,
+    "highestPointM": 16.42
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_08-46-57_01362/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001546?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180778"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "admiraliteitstraat-7498-amsterdam-1-1000.stl"
+  ]
+}

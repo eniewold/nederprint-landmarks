@@ -1,0 +1,56 @@
+{
+  "name": "Derde Looiersdwarsstraat 5–9 (Amsterdam)",
+  "file": "derde-looiersdwarsstraat-59-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120418.36,
+    486874.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.45,
+  "groundSamplePoints": [
+    [
+      6.892,
+      3.557
+    ],
+    [
+      5.409,
+      6.798
+    ],
+    [
+      8.374,
+      0.316
+    ],
+    [
+      7.846,
+      3.994
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174547"
+  ],
+  "description": "Derde Looiersdwarsstraat 5–9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.46,
+    "highestPointM": 14.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00191/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002610?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174547"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "derde-looiersdwarsstraat-59-amsterdam-1-1000.stl"
+  ]
+}

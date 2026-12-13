@@ -1,0 +1,57 @@
+{
+  "name": "Kazernestraat 4 (Amsterdam)",
+  "file": "kazernestraat-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123256.96,
+    486367.39
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.218,
+  "groundSamplePoints": [
+    [
+      6.322,
+      6.282
+    ],
+    [
+      5.307,
+      7.304
+    ],
+    [
+      7.337,
+      5.261
+    ],
+    [
+      7.067,
+      7.023
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180522"
+  ],
+  "description": "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.228,
+    "highestPointM": 16.13
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003981?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00594/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00626/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180522"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kazernestraat-4-amsterdam-1-1000.stl"
+  ]
+}

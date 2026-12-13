@@ -1,0 +1,56 @@
+{
+  "name": "Utrechtsestraat 120 (Amsterdam)",
+  "file": "utrechtsestraat-120-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121740.88,
+    486076.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.444,
+  "groundSamplePoints": [
+    [
+      -7.871,
+      1.585
+    ],
+    [
+      -9.354,
+      1.253
+    ],
+    [
+      -6.388,
+      1.917
+    ],
+    [
+      -8.1,
+      2.61
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171774"
+  ],
+  "description": "Utrechtsestraat 120 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.454,
+    "highestPointM": 13.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01156/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171774"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsestraat-120-amsterdam-1-1000.stl"
+  ]
+}

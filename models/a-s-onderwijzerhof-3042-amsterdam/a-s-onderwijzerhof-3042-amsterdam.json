@@ -1,0 +1,55 @@
+{
+  "name": "A.S. Onderwijzerhof 30–42 (Amsterdam)",
+  "file": "a-s-onderwijzerhof-3042-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122084.03,
+    486659.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.259,
+  "groundSamplePoints": [
+    [
+      -3.077,
+      -6.41
+    ],
+    [
+      0.411,
+      -5.155
+    ],
+    [
+      -6.566,
+      -7.665
+    ],
+    [
+      -2.722,
+      -7.398
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182039"
+  ],
+  "description": "A.S. Onderwijzerhof 30–42 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.269,
+    "highestPointM": 12.83
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005801?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182039"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "a-s-onderwijzerhof-3042-amsterdam-1-1000.stl"
+  ]
+}

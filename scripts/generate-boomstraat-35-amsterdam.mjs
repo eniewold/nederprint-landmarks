@@ -1,0 +1,116 @@
+// Boomstraat 35 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172662",
+  origin: [120800.67,488037.81],
+  groundHeight: 43.511,
+  groundSamplePoints: [[-1.603,6.394],[-0.069,6.835],[-3.137,5.954],[-1.893,7.404]],
+  groundNapM: 0.521,
+  parts: [
+  {
+    vertices: [
+      [-4.298,4.227,-0.55],
+      [1.838,5.989,-0.55],
+      [4.286,-2.483,-0.55],
+      [1.17,-3.383,-0.55],
+      [1.986,-6.206,-0.55],
+      [-1.029,-7.079,-0.55],
+      [1.253,-3.673,-0.55],
+      [-1.6,-5.106,-0.55],
+      [1.838,5.989,10.084],
+      [-4.298,4.227,10.012],
+      [-1.6,-5.106,9.892],
+      [-1.6,-5.106,7.028],
+      [1.253,-3.673,6.814],
+      [1.253,-3.673,9.935],
+      [1.986,-6.206,6.889],
+      [1.17,-3.383,9.938],
+      [4.286,-2.483,9.975],
+      [-1.029,-7.079,7.086],
+    ],
+    faces: [
+      [7,4,5],
+      [3,7,0],
+      [3,1,2],
+      [4,7,6],
+      [1,3,0],
+      [6,7,3],
+      [0,9,1],
+      [8,1,9],
+      [13,11,12],
+      [11,13,10],
+      [6,12,4],
+      [14,4,12],
+      [15,3,2],
+      [2,16,15],
+      [1,8,16],
+      [16,2,1],
+      [11,7,5],
+      [5,17,11],
+      [14,5,4],
+      [5,14,17],
+      [11,0,7],
+      [11,10,9],
+      [0,11,9],
+      [3,15,12],
+      [12,6,3],
+      [13,12,15],
+      [12,11,14],
+      [17,14,11],
+      [9,10,15],
+      [16,8,15],
+      [13,15,10],
+      [9,15,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.837,5.978],[-4.298,4.216]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.59,0.658],[4.67,6.55,0.58],[7.45,9.34,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 9.98,
+    sill: true,
+    ledge: 4.11,
+  },
+  {
+    line: [[1.169,-3.395],[4.286,-2.494]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.56,0.72],[4.64,6.51,0.58],[7.41,9.27,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-1.03,-7.09],[1.985,-6.218]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.66,0.72],[4.74,6.25,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "boomstraat-35-amsterdam",
+  name: "Boomstraat 35 (Amsterdam)",
+  description: "Boomstraat 35 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002982?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,54 @@
+{
+  "name": "Kalverstraat 94 (Amsterdam)",
+  "file": "kalverstraat-94-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121229.96,
+    487061.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.457,
+  "groundSamplePoints": [
+    [
+      4.513,
+      4.224
+    ],
+    [
+      1.981,
+      4.296
+    ],
+    [
+      7.045,
+      4.152
+    ],
+    [
+      4.543,
+      5.274
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175885"
+  ],
+  "description": "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het model heeft 3 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.467,
+    "highestPointM": 15.37
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003948?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175885"
+  ],
+  "attribution": "3DBAG, TU Delft en 3DGI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "kalverstraat-94-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Leidsestraat 56 (Amsterdam)",
+  "file": "leidsestraat-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120824.65,
+    486537.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.514,
+  "groundSamplePoints": [
+    [
+      6.442,
+      -8.809
+    ],
+    [
+      7.273,
+      -8.18
+    ],
+    [
+      5.611,
+      -9.438
+    ],
+    [
+      7.075,
+      -9.647
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172446"
+  ],
+  "description": "Leidsestraat 56 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.524,
+    "highestPointM": 12.62
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00031/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004157?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172446"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsestraat-56-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,6 +1,6 @@
 // Pieter Vlamingstraat 16 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012136510",
@@ -158,23 +158,58 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-0.908,6.648],[-6.37,4.86]],
-    margin: 0.24,
-    bays: 3,
+    line: [[-0.911,6.647],[-6.374,4.86]],
+    bays: 2,
+    margin: 0.42,
     entrance: 1,
-    storeys: [[0.58,3.76,0.72],[4.62,7.29,0.65],[8.3,10.97,0.65],[11.98,14.65,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 15.57,
+    storeys: [[0.81,4.14,0.57,2,0.37],[5.16,7.75,0.57,2,0],[8.77,11.37,0.57,2,0],[12.39,14.98,0.57,2,0]],
+    depth: 0.41,
+    bands: [4.73,15.48],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[5.008,-7.142],[2.927,-4.147]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.53,0.57,1,0.37],[4.55,6.68,0.57,1,0],[7.7,9.83,0.57,1,0],[10.85,12.98,0.57,1,0]],
+    depth: 0.29,
+    bands: [13.48],
     sill: false,
-    ledge: 4.23,
-    top: {"center":2.87,"width":4.67,"peak":17.96,"eave":15.42,"form":"tuit","depth":0.17},
+    pilasters: 0,
+  },
+  {
+    line: [[2.927,-4.147],[5.426,-3.312]],
+    bays: 1,
+    margin: 0.39,
+    entrance: -1,
+    storeys: [[0.81,3.28,0.57,1,0.37],[4.3,6.29,0.57,1,0],[7.31,9.31,0.57,1,0],[10.33,12.33,0.57,1,0],[13.35,15.35,0.57,1,0]],
+    depth: 0.29,
+    bands: [15.85],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[2.537,-7.968],[5.008,-7.142]],
+    bays: 1,
+    margin: 0.37,
+    entrance: -1,
+    storeys: [[0.81,3.53,0.57,1,0.37],[4.55,6.68,0.57,1,0],[7.7,9.83,0.57,1,0],[10.85,12.98,0.57,1,0]],
+    depth: 0.29,
+    bands: [13.48],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "pieter-vlamingstraat-16-amsterdam",
   name: "Pieter Vlamingstraat 16",
-  description: "De gevel aan de waterzijde is circa 5,75 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00735/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 4 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00735/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003664/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003669/equirectangular/panorama_4000.jpg"],
 });

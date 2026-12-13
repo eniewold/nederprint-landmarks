@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Amstelstraat 35–55 (Amsterdam)",
+  "file": "nieuwe-amstelstraat-3555-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122019.01,
+    486665.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.222,
+  "groundSamplePoints": [
+    [
+      -3.08,
+      8.276
+    ],
+    [
+      -0.67,
+      9.988
+    ],
+    [
+      -5.491,
+      6.563
+    ],
+    [
+      -3.688,
+      9.132
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182451"
+  ],
+  "description": "Nieuwe Amstelstraat 35–55 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.232,
+    "highestPointM": 14.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04392/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003902?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182451"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-amstelstraat-3555-amsterdam-1-1000.stl"
+  ]
+}

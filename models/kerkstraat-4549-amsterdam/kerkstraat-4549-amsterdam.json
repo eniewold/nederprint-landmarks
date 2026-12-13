@@ -1,0 +1,54 @@
+{
+  "name": "Kerkstraat 45–49 (Amsterdam)",
+  "file": "kerkstraat-4549-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120851.93,
+    486500
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.548,
+  "groundSamplePoints": [
+    [
+      -7.136,
+      -5.753
+    ],
+    [
+      -5.071,
+      -7.862
+    ],
+    [
+      -9.2,
+      -3.643
+    ],
+    [
+      -7.886,
+      -6.487
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169630"
+  ],
+  "description": "Kerkstraat 45–49 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.558,
+    "highestPointM": 22.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00180/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "kerkstraat-4549-amsterdam-1-1000.stl"
+  ]
+}

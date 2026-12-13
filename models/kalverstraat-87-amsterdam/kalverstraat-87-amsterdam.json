@@ -1,0 +1,55 @@
+{
+  "name": "Kalverstraat 87 (Amsterdam)",
+  "file": "kalverstraat-87-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121250.5,
+    487044.92
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.67,
+  "groundSamplePoints": [
+    [
+      -8.162,
+      2.272
+    ],
+    [
+      -10.74,
+      -6.591
+    ],
+    [
+      -5.585,
+      11.134
+    ],
+    [
+      -2.288,
+      22.048
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168348"
+  ],
+  "description": "Kalverstraat 87 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 17 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.68,
+    "highestPointM": 18.6
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003948?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168348"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kalverstraat-87-amsterdam-1-1000.stl"
+  ]
+}

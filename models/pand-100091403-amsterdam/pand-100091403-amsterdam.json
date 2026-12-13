@@ -1,0 +1,53 @@
+{
+  "name": "Pand 100091403 (Amsterdam)",
+  "file": "pand-100091403-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121757.79,
+    487893.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.673,
+  "groundSamplePoints": [
+    [
+      2.204,
+      -1.969
+    ],
+    [
+      1.168,
+      -3.131
+    ],
+    [
+      3.24,
+      -0.806
+    ],
+    [
+      2.988,
+      -2.667
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100091403"
+  ],
+  "description": "Pand 100091403 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.683,
+    "highestPointM": 2.42
+  },
+  "sources": [
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121751,487886,121765,487900&WIDTH=28&HEIGHT=28&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "pand-100091403-amsterdam-1-1000.stl"
+  ]
+}

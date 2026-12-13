@@ -1,0 +1,56 @@
+{
+  "name": "Sarphatistraat 54 (Amsterdam)",
+  "file": "sarphatistraat-54-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122398.6,
+    486019.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.296,
+  "groundSamplePoints": [
+    [
+      -4.604,
+      -1.673
+    ],
+    [
+      -5.498,
+      1.02
+    ],
+    [
+      -3.71,
+      -4.366
+    ],
+    [
+      -5.6,
+      -2.004
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181698"
+  ],
+  "description": "Sarphatistraat 54 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.306,
+    "highestPointM": 16.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241218_1119_Track06_Sphere_00013/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004461?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181698"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sarphatistraat-54-amsterdam-1-1000.stl"
+  ]
+}

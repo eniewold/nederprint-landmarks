@@ -1,0 +1,56 @@
+{
+  "name": "Pieter Pauwstraat 20 (Amsterdam)",
+  "file": "pieter-pauwstraat-20-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121615.36,
+    485738.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.85,
+  "groundSamplePoints": [
+    [
+      -7.752,
+      0.668
+    ],
+    [
+      -7.74,
+      2.088
+    ],
+    [
+      -7.764,
+      -0.752
+    ],
+    [
+      -8.802,
+      0.677
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177755"
+  ],
+  "description": "Pieter Pauwstraat 20 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.86,
+    "highestPointM": 17.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_01144/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004381?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177755"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pieter-pauwstraat-20-amsterdam-1-1000.stl"
+  ]
+}

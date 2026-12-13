@@ -1,0 +1,56 @@
+{
+  "name": "Koningsstraat 37 (Amsterdam)",
+  "file": "koningsstraat-37-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121973.3,
+    487267.25
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.7,
+  "groundSamplePoints": [
+    [
+      -5.709,
+      -6.225
+    ],
+    [
+      -6.426,
+      -5.58
+    ],
+    [
+      -4.991,
+      -6.87
+    ],
+    [
+      -6.41,
+      -7.006
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182957"
+  ],
+  "description": "Koningsstraat 37 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.71,
+    "highestPointM": 15.01
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_01112/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004036?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182957"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "koningsstraat-37-amsterdam-1-1000.stl"
+  ]
+}

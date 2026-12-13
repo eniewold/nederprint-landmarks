@@ -1,0 +1,125 @@
+// Raamsteeg 2 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012171292",
+  origin: [121055.23,487049.9],
+  groundHeight: 44.196,
+  groundSamplePoints: [[1.755,-4.462],[0.511,-4.942],[2.998,-3.982],[2.133,-5.442]],
+  groundNapM: 1.206,
+  parts: [
+  {
+    vertices: [
+      [-1.218,-4.147,-0.55],
+      [-3.686,3.119,-0.55],
+      [1.094,3.65,-0.55],
+      [1.667,2.079,-0.55],
+      [2.12,2.243,-0.55],
+      [3.756,-2.227,-0.55],
+      [-1.899,-2.141,-0.55],
+      [-2.568,-0.173,-0.55],
+      [0.136,3.543,-0.55],
+      [2.263,1.851,-0.55],
+      [2.979,-0.106,-0.55],
+      [1.667,2.079,8.692],
+      [1.094,3.65,8.53],
+      [2.12,2.243,8.7],
+      [3.756,-2.227,6.545],
+      [2.979,-0.106,10.147],
+      [-1.899,-2.141,10.136],
+      [-1.218,-4.147,6.763],
+      [-3.686,3.119,6.579],
+      [-2.568,-0.173,6.699],
+      [2.263,1.851,8.74],
+      [2.263,1.851,6.697],
+      [0.136,3.543,6.615],
+      [0.136,3.543,8.492],
+      [1.668,1.703,6.694],
+      [1.668,1.703,8.724],
+      [1.693,1.612,8.733],
+      [1.693,1.612,6.697],
+    ],
+    faces: [
+      [8,7,1],
+      [8,2,3],
+      [3,4,9],
+      [6,5,0],
+      [3,7,8],
+      [3,9,10],
+      [5,6,10],
+      [10,7,3],
+      [7,10,6],
+      [2,12,3],
+      [11,3,12],
+      [3,11,4],
+      [13,4,11],
+      [10,15,14],
+      [14,5,10],
+      [17,6,0],
+      [6,17,16],
+      [14,0,5],
+      [0,14,17],
+      [18,1,7],
+      [7,19,18],
+      [4,13,21],
+      [21,9,4],
+      [20,21,13],
+      [9,21,10],
+      [15,10,21],
+      [22,23,12],
+      [2,8,22],
+      [22,12,2],
+      [1,18,8],
+      [22,8,18],
+      [23,22,24],
+      [24,25,23],
+      [19,7,6],
+      [6,16,19],
+      [26,27,21],
+      [21,20,26],
+      [25,24,27],
+      [27,26,25],
+      [17,14,15],
+      [15,16,17],
+      [16,15,27],
+      [27,19,16],
+      [21,27,15],
+      [18,19,22],
+      [24,22,19],
+      [27,24,19],
+      [12,23,11],
+      [20,13,11],
+      [25,26,20],
+      [25,11,23],
+      [25,20,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.218,-4.162],[3.755,-2.243]],
+    bays: 2,
+    margin: 0.42,
+    entrance: 1,
+    storeys: [[0.84,3.89,0.61,2,0.32],[4.91,6.78,0.61,2,0]],
+    depth: 0.48,
+    bands: [4.48,7.28],
+    sill: true,
+    pilasters: 0,
+  },
+];
+
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "raamsteeg-2-amsterdam",
+  name: "Raamsteeg 2 (Amsterdam)",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 1 uitgewerkte gevelvlakken.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004608?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

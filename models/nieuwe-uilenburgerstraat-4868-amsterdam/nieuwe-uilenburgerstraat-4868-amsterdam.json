@@ -1,0 +1,57 @@
+{
+  "name": "Nieuwe Uilenburgerstraat 48–68 (Amsterdam)",
+  "file": "nieuwe-uilenburgerstraat-4868-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122192.19,
+    487110.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.725,
+  "groundSamplePoints": [
+    [
+      1.652,
+      -11.914
+    ],
+    [
+      3.207,
+      -10.856
+    ],
+    [
+      0.097,
+      -12.972
+    ],
+    [
+      3.798,
+      -11.724
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181894"
+  ],
+  "description": "Nieuwe Uilenburgerstraat 48–68 in Amsterdam. 13 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.735,
+    "highestPointM": 18.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03830/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03833/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004683?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181894"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-uilenburgerstraat-4868-amsterdam-1-1000.stl"
+  ]
+}

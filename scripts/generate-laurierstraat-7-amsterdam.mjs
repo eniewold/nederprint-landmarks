@@ -1,0 +1,105 @@
+// Laurierstraat 7 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173949",
+  origin: [120616.58,487295.43],
+  groundHeight: 43.834,
+  groundSamplePoints: [[-2.552,5.993],[-3.552,5.594],[-1.552,6.394],[-2.942,6.968]],
+  groundNapM: 0.844,
+  parts: [
+  {
+    vertices: [
+      [-4.05,3.955,-0.55],
+      [-0.048,5.555,-0.55],
+      [4.372,-5.171,-0.55],
+      [3.084,-5.703,-0.55],
+      [2.308,-3.821,-0.55],
+      [-0.386,-4.933,-0.55],
+      [3.578,-3.247,-0.55],
+      [1.711,-4.068,-0.55],
+      [-2.21,4.69,-0.55],
+      [-0.048,5.555,9.904],
+      [-2.21,4.69,13.011],
+      [-0.386,-4.933,8.546],
+      [1.711,-4.068,2.796],
+      [1.711,-4.068,12.866],
+      [2.308,-3.821,2.777],
+      [3.084,-5.703,2.572],
+      [4.372,-5.171,2.53],
+      [-4.05,3.955,9.238],
+      [1.677,-3.992,2.805],
+      [1.677,-3.992,12.868],
+      [3.578,-3.247,2.74],
+      [3.578,-3.247,10.143],
+    ],
+    faces: [
+      [8,7,5],
+      [5,0,8],
+      [4,1,6],
+      [4,2,3],
+      [7,8,4],
+      [2,4,6],
+      [1,4,8],
+      [8,10,9],
+      [9,1,8],
+      [12,5,7],
+      [12,13,11],
+      [5,12,11],
+      [15,4,3],
+      [4,15,14],
+      [16,3,2],
+      [3,16,15],
+      [11,0,5],
+      [0,11,17],
+      [0,17,8],
+      [10,8,17],
+      [18,19,13],
+      [13,12,18],
+      [14,7,4],
+      [7,14,12],
+      [6,20,16],
+      [16,2,6],
+      [1,9,20],
+      [20,6,1],
+      [21,20,9],
+      [21,18,20],
+      [18,21,19],
+      [17,19,10],
+      [19,17,11],
+      [19,11,13],
+      [9,10,21],
+      [19,21,10],
+      [15,16,14],
+      [18,12,14],
+      [20,14,16],
+      [20,18,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.05,5.54],[-4.051,3.94]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.84,0.72],[4.92,6.98,0.58],[7.88,9.94,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.58,
+    sill: true,
+    ledge: 4.36,
+    top: {"center":2.15,"width":3.23,"peak":12.97,"eave":10.43,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "laurierstraat-7-amsterdam",
+  name: "Laurierstraat 7 (Amsterdam)",
+  description: "Laurierstraat 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01489/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004137?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

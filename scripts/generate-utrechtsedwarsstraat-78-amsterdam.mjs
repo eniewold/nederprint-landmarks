@@ -1,0 +1,105 @@
+// Utrechtsedwarsstraat 78 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182676",
+  origin: [121778.56,486066.08],
+  groundHeight: 44.488,
+  groundSamplePoints: [[-1.162,4.582],[-2.256,4.244],[-0.067,4.919],[-1.471,5.585]],
+  groundNapM: 1.498,
+  parts: [
+  {
+    vertices: [
+      [-2.953,2.619,-0.55],
+      [1.425,3.968,-0.55],
+      [3.063,-2.163,-0.55],
+      [0.516,-2.803,-0.55],
+      [0.765,-3.801,-0.55],
+      [-1.275,-4.299,-0.55],
+      [-1.634,-2.817,-0.55],
+      [-0.752,3.297,-0.55],
+      [0.603,-2.781,-0.55],
+      [-0.752,3.297,12.825],
+      [-2.953,2.619,9.292],
+      [1.425,3.968,9.451],
+      [-1.275,-4.299,7.83],
+      [0.765,-3.801,8.111],
+      [0.516,-2.803,8.86],
+      [-1.634,-2.817,9.529],
+      [-1.634,-2.817,8.942],
+      [0.477,-2.214,9.297],
+      [0.477,-2.214,12.902],
+      [3.063,-2.163,9.146],
+      [0.603,-2.781,8.872],
+      [0.603,-2.781,12.91],
+    ],
+    faces: [
+      [6,0,7],
+      [7,1,2],
+      [3,4,5],
+      [3,6,7],
+      [7,2,8],
+      [6,3,5],
+      [7,8,3],
+      [0,10,7],
+      [9,7,10],
+      [7,9,11],
+      [11,1,7],
+      [12,5,4],
+      [4,13,12],
+      [3,14,13],
+      [13,4,3],
+      [15,16,17],
+      [17,18,15],
+      [1,11,19],
+      [19,2,1],
+      [16,0,6],
+      [16,15,10],
+      [0,16,10],
+      [21,17,20],
+      [17,21,18],
+      [14,3,8],
+      [8,20,14],
+      [20,8,2],
+      [20,19,21],
+      [19,20,2],
+      [12,6,5],
+      [6,12,16],
+      [10,15,18],
+      [18,9,10],
+      [11,9,19],
+      [21,19,18],
+      [18,19,9],
+      [20,17,14],
+      [12,13,14],
+      [16,14,17],
+      [16,12,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.425,3.966],[-2.953,2.617]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.66,0.72],[4.74,6.68,0.58],[7.58,9.52,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.16,
+    sill: true,
+    ledge: 4.18,
+    top: {"center":2.29,"width":3.5,"peak":12.78,"eave":10.01,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "utrechtsedwarsstraat-78-amsterdam",
+  name: "Utrechtsedwarsstraat 78 (Amsterdam)",
+  description: "Utrechtsedwarsstraat 78 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track06_Sphere_00054/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005178?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

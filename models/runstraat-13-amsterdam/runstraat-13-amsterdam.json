@@ -1,0 +1,56 @@
+{
+  "name": "Runstraat 13 (Amsterdam)",
+  "file": "runstraat-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120700.92,
+    486883.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.728,
+  "groundSamplePoints": [
+    [
+      -0.908,
+      -12.079
+    ],
+    [
+      0.428,
+      -12.177
+    ],
+    [
+      -2.244,
+      -11.982
+    ],
+    [
+      -0.985,
+      -13.127
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174957"
+  ],
+  "description": "Runstraat 13 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.738,
+    "highestPointM": 16.73
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_03426/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004431?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174957"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "runstraat-13-amsterdam-1-1000.stl"
+  ]
+}

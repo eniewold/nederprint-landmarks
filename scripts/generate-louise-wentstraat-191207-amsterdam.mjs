@@ -1,0 +1,130 @@
+// Louise Wentstraat 191–207 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012170464",
+  origin: [123416.81,486555.86],
+  groundHeight: 44.715,
+  groundSamplePoints: [[-6.485,6.537],[-7.981,5.054],[-4.988,8.021],[-7.224,7.283]],
+  groundNapM: 1.725,
+  parts: [
+  {
+    vertices: [
+      [8.517,-2.613,-0.55],
+      [2.528,-8.547,-0.55],
+      [-8.532,2.611,-0.55],
+      [-2.545,8.543,-0.55],
+      [3.013,2.938,-0.55],
+      [-2.991,-2.978,-0.55],
+      [-2.991,-2.978,18.567],
+      [2.528,-8.547,13.156],
+      [3.013,2.938,18.566],
+      [-2.545,8.543,13.058],
+      [8.517,-2.613,13.171],
+      [-8.532,2.611,13.076],
+      [-4.253,3.724,15.541],
+      [-4.253,3.724,14.617],
+      [-4.547,4.457,14.109],
+      [-4.547,4.457,15.584],
+      [-6.128,3.351,15.333],
+      [-6.128,3.351,13.885],
+      [-5.367,2.365,14.748],
+      [-5.367,2.365,15.308],
+      [-4.406,2.264,15.269],
+      [-4.406,2.264,15.386],
+      [-5.967,4.366,13.459],
+      [-5.967,4.366,15.445],
+      [-5.983,3.428,13.918],
+      [-5.983,3.428,15.354],
+    ],
+    faces: [
+      [5,3,4],
+      [4,0,1],
+      [3,5,2],
+      [4,1,5],
+      [7,5,1],
+      [5,7,6],
+      [3,9,4],
+      [8,4,9],
+      [7,1,0],
+      [0,10,7],
+      [4,8,10],
+      [10,0,4],
+      [11,2,5],
+      [5,6,11],
+      [14,15,13],
+      [12,13,15],
+      [16,17,18],
+      [18,19,16],
+      [19,18,20],
+      [20,21,19],
+      [13,12,20],
+      [21,20,12],
+      [22,23,14],
+      [15,14,23],
+      [23,22,24],
+      [24,25,23],
+      [2,11,9],
+      [9,3,2],
+      [17,16,24],
+      [25,24,16],
+      [6,7,8],
+      [10,8,7],
+      [6,8,20],
+      [17,11,18],
+      [17,24,22],
+      [6,18,11],
+      [11,17,22],
+      [20,18,6],
+      [9,11,22],
+      [20,8,13],
+      [9,22,14],
+      [9,13,8],
+      [9,14,13],
+      [15,23,25],
+      [21,12,19],
+      [16,19,25],
+      [15,25,12],
+      [25,19,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.528,-8.547],[8.517,-2.613]],
+    bays: 3,
+    margin: 0.42,
+    entrance: 1,
+    storeys: [[0.81,4.2,0.57,3,0.52],[5.22,8.63,0.57,3,0],[9.65,12.84,0.57,3,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-2.545,8.543],[-8.532,2.611]],
+    bays: 3,
+    margin: 0.42,
+    entrance: 1,
+    storeys: [[0.81,4.2,0.57,3,0.52],[5.22,8.63,0.57,3,0],[9.65,12.84,0.57,3,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+  },
+];
+
+// De vensterindeling van de voormalige Oranje-Nassaukazerne loopt over de perceelgrenzen door. De gevels aan de Sarphatistraat en de Louise Wentstraat hebben drie lagen met hoge vensters.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "louise-wentstraat-191207-amsterdam",
+  name: "Louise Wentstraat 191–207 (Amsterdam)",
+  description: "De vensterindeling van de voormalige Oranje-Nassaukazerne loopt over de perceelgrenzen door. De gevels aan de Sarphatistraat en de Louise Wentstraat hebben drie lagen met hoge vensters. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001675/pano_0000_000525/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001559?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00515/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00522/equirectangular/panorama_4000.jpg","https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=5868"],
+});

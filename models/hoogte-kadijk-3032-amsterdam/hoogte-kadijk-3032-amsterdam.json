@@ -1,0 +1,55 @@
+{
+  "name": "Hoogte Kadijk 30–32 (Amsterdam)",
+  "file": "hoogte-kadijk-3032-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122720.95,
+    486990.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.618,
+  "groundSamplePoints": [
+    [
+      10.086,
+      14.925
+    ],
+    [
+      12.648,
+      13.425
+    ],
+    [
+      7.523,
+      16.425
+    ],
+    [
+      10.616,
+      15.831
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181146"
+  ],
+  "description": "Hoogte Kadijk 30–32 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.628,
+    "highestPointM": 16.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00283/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181146"
+  ],
+  "attribution": "3DBAG, TU Delft en 3DGI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "hoogte-kadijk-3032-amsterdam-1-1000.stl"
+  ]
+}

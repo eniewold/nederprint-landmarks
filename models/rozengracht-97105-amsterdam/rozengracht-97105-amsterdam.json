@@ -1,0 +1,56 @@
+{
+  "name": "Rozengracht 97–105 (Amsterdam)",
+  "file": "rozengracht-97105-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120449.43,
+    487340.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.682,
+  "groundSamplePoints": [
+    [
+      9.513,
+      3.119
+    ],
+    [
+      9.261,
+      2.949
+    ],
+    [
+      12.799,
+      4.381
+    ],
+    [
+      14.975,
+      5.33
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167939"
+  ],
+  "description": "Rozengracht 97–105 in Amsterdam. 8 uitgewerkte gevels. De eerste gevel heeft 16 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.692,
+    "highestPointM": 16.5
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00051/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167939"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-97105-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Oudezijds Armsteeg 9–19 (Amsterdam)",
+  "file": "oudezijds-armsteeg-919-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121789.47,
+    487646.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.059,
+  "groundSamplePoints": [
+    [
+      -11.544,
+      -3.165
+    ],
+    [
+      -16.22,
+      -0.245
+    ],
+    [
+      -6.868,
+      -6.084
+    ],
+    [
+      -12.1,
+      -4.055
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012238724"
+  ],
+  "description": "Oudezijds Armsteeg 9–19 in Amsterdam. 5 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.069,
+    "highestPointM": 13.58
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004694?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012238724"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudezijds-armsteeg-919-amsterdam-1-1000.stl"
+  ]
+}

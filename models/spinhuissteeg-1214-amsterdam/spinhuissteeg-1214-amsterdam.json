@@ -1,0 +1,55 @@
+{
+  "name": "Spinhuissteeg 12–14 (Amsterdam)",
+  "file": "spinhuissteeg-1214-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121634.46,
+    487039.01
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.645,
+  "groundSamplePoints": [
+    [
+      2.184,
+      5.327
+    ],
+    [
+      3.371,
+      4.837
+    ],
+    [
+      0.996,
+      5.817
+    ],
+    [
+      2.584,
+      6.297
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177875"
+  ],
+  "description": "Spinhuissteeg 12–14 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.655,
+    "highestPointM": 13.63
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004997?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177875"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spinhuissteeg-1214-amsterdam-1-1000.stl"
+  ]
+}

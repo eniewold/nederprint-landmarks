@@ -1,0 +1,56 @@
+{
+  "name": "Plantage Muidergracht 65 (Amsterdam)",
+  "file": "plantage-muidergracht-65-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122534.21,
+    486542.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.381,
+  "groundSamplePoints": [
+    [
+      -4.251,
+      -7.682
+    ],
+    [
+      -5.446,
+      -7.008
+    ],
+    [
+      -3.056,
+      -8.357
+    ],
+    [
+      -4.767,
+      -8.597
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170476"
+  ],
+  "description": "Plantage Muidergracht 65 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.391,
+    "highestPointM": 16.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track24_Sphere_00117/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004540?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170476"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-muidergracht-65-amsterdam-1-1000.stl"
+  ]
+}

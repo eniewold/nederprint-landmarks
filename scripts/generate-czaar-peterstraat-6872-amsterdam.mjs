@@ -1,0 +1,105 @@
+// Czaar Peterstraat 68–72 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012185415",
+  origin: [123756.37,486923.67],
+  groundHeight: 43.869,
+  groundSamplePoints: [[-4.035,4.025],[-3.269,4.762],[-4.801,3.289],[-4.763,4.782]],
+  groundNapM: 0.879,
+  parts: [
+  {
+    vertices: [
+      [-1.567,4.527,-0.55],
+      [4.875,-2.021,-0.55],
+      [3.414,-3.471,-0.55],
+      [2.605,-2.65,-0.55],
+      [1.051,-4.193,-0.55],
+      [-4.631,1.58,-0.55],
+      [-4.444,1.665,-0.55],
+      [1.287,1.626,-0.55],
+      [4.22,-1.356,-0.55],
+      [2.713,-2.759,-0.55],
+      [-1.752,-1.345,-0.55],
+      [-4.444,1.665,13.17],
+      [-4.631,1.58,13.104],
+      [-1.567,4.527,13.142],
+      [1.051,-4.193,12.826],
+      [2.605,-2.65,12.847],
+      [-1.752,-1.345,16.953],
+      [2.713,-2.759,12.689],
+      [3.414,-3.471,12.745],
+      [4.875,-2.021,12.693],
+      [4.22,-1.356,12.64],
+      [1.287,1.626,16.959],
+    ],
+    faces: [
+      [8,1,2],
+      [3,4,10],
+      [10,5,6],
+      [6,0,7],
+      [9,8,2],
+      [7,10,6],
+      [3,8,9],
+      [10,7,3],
+      [8,3,7],
+      [5,12,6],
+      [11,6,12],
+      [6,11,13],
+      [13,0,6],
+      [14,4,3],
+      [3,15,14],
+      [14,10,4],
+      [10,14,16],
+      [12,5,10],
+      [10,16,12],
+      [17,9,2],
+      [2,18,17],
+      [19,2,1],
+      [2,19,18],
+      [8,20,1],
+      [19,1,20],
+      [17,3,9],
+      [3,17,15],
+      [0,13,7],
+      [21,7,13],
+      [7,21,20],
+      [20,8,7],
+      [17,18,20],
+      [19,20,18],
+      [12,16,11],
+      [21,13,11],
+      [21,11,16],
+      [15,17,20],
+      [16,14,15],
+      [20,21,15],
+      [16,15,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.567,4.526],[-4.631,1.579]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.63,3.81,0.72],[4.72,6.84,0.58],[7.52,9.64,0.58],[10.54,12.65,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.57,
+    sill: true,
+    ledge: 4.23,
+    top: {"center":2.13,"width":3.17,"peak":16.44,"eave":13.42,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "czaar-peterstraat-6872-amsterdam",
+  name: "Czaar Peterstraat 68–72 (Amsterdam)",
+  description: "Czaar Peterstraat 68–72 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00292/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003178?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

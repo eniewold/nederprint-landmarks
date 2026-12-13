@@ -1,0 +1,110 @@
+// Noorderstraat 86–88 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180108",
+  origin: [121510.41,486002.31],
+  groundHeight: 43.578,
+  groundSamplePoints: [[1.549,6.662],[-0.478,7.126],[3.575,6.198],[1.783,7.686]],
+  groundNapM: 0.588,
+  parts: [
+  {
+    vertices: [
+      [-2.806,6.287,-0.55],
+      [5.3,4.433,-0.55],
+      [2.786,-6.289,-0.55],
+      [-5.308,-4.391,-0.55],
+      [3.301,-4.09,-0.55],
+      [-4.768,-2.087,-0.55],
+      [-4.174,0.447,-0.55],
+      [-3.489,3.37,-0.55],
+      [4.608,1.48,-0.55],
+      [3.898,-1.545,-0.55],
+      [-2.806,6.287,9.081],
+      [-3.489,3.37,12.607],
+      [5.3,4.433,8.948],
+      [4.608,1.48,12.518],
+      [-5.308,-4.391,8.564],
+      [2.786,-6.289,8.499],
+      [-4.768,-2.087,12.057],
+      [-4.174,0.447,8.319],
+      [3.898,-1.545,8.08],
+      [3.301,-4.09,11.834],
+    ],
+    faces: [
+      [4,2,3],
+      [7,8,6],
+      [8,0,1],
+      [4,5,9],
+      [5,4,3],
+      [0,8,7],
+      [6,9,5],
+      [9,6,8],
+      [10,0,7],
+      [7,11,10],
+      [0,10,12],
+      [12,1,0],
+      [1,12,8],
+      [13,8,12],
+      [15,3,2],
+      [3,15,14],
+      [14,5,3],
+      [5,14,16],
+      [17,7,6],
+      [7,17,11],
+      [8,13,18],
+      [18,9,8],
+      [9,18,4],
+      [19,4,18],
+      [17,6,5],
+      [5,16,17],
+      [4,19,15],
+      [15,2,4],
+      [10,11,13],
+      [13,12,10],
+      [11,18,13],
+      [18,11,17],
+      [19,18,17],
+      [17,16,19],
+      [15,19,16],
+      [16,14,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.301,4.419],[-2.805,6.273]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 0,
+    storeys: [[0.53,3.41,0.621],[4.49,6.26,0.58],[7.16,8.93,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 9.57,
+    sill: true,
+    ledge: 3.93,
+  },
+  {
+    line: [[-5.308,-4.404],[2.786,-6.303]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.27,0.621],[4.35,6.02,0.58],[6.92,8.59,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "noorderstraat-8688-amsterdam",
+  name: "Noorderstraat 86–88 (Amsterdam)",
+  description: "Noorderstraat 86–88 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track11_Sphere_00173/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003892?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

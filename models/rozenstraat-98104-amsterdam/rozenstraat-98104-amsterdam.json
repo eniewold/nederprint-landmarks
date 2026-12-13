@@ -1,0 +1,55 @@
+{
+  "name": "Rozenstraat 98–104 (Amsterdam)",
+  "file": "rozenstraat-98104-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120443.89,
+    487307.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.597,
+  "groundSamplePoints": [
+    [
+      -8.589,
+      5.38
+    ],
+    [
+      -11.765,
+      4.072
+    ],
+    [
+      -5.412,
+      6.688
+    ],
+    [
+      -8.989,
+      6.351
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168548"
+  ],
+  "description": "Rozenstraat 98–104 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.607,
+    "highestPointM": 11.45
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168548"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-98104-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Kerkstraat 112 (Amsterdam)",
+  "file": "nieuwe-kerkstraat-112-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122303.48,
+    486381.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.722,
+  "groundSamplePoints": [
+    [
+      0.967,
+      -8.264
+    ],
+    [
+      0.648,
+      -7.395
+    ],
+    [
+      1.454,
+      -9.853
+    ],
+    [
+      0.481,
+      -6.674
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012183003"
+  ],
+  "description": "Nieuwe Kerkstraat 112 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.732,
+    "highestPointM": 21.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02753/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003911?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012183003"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-kerkstraat-112-amsterdam-1-1000.stl"
+  ]
+}

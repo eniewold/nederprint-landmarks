@@ -1,0 +1,59 @@
+{
+  "name": "Hirschgebouw (Amsterdam)",
+  "file": "leidseplein-2331-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120619.32,
+    486278.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.753,
+  "groundSamplePoints": [
+    [
+      -28.556,
+      10.446
+    ],
+    [
+      -29.414,
+      9.793
+    ],
+    [
+      -27.697,
+      11.1
+    ],
+    [
+      -29.192,
+      11.282
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165488"
+  ],
+  "description": "Hirschgebouw, Leidseplein 23–31 in Amsterdam. De hoek aan het Leidseplein is bekroond met een afzonderlijk gemodelleerde koepel, tamboer en lantaarn. Een booggalerij draagt de bovenbouw met brede vensters en een dubbele kroonlijst.",
+  "realWorld": {
+    "groundNapM": 1.763,
+    "highestPointM": 39.2
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250129_0912_Track04_Sphere_00045/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01998/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01962/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250129_0912_Track04_Sphere_00049/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01988/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165488"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidseplein-2331-amsterdam-1-1000.stl"
+  ]
+}

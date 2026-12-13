@@ -1,0 +1,56 @@
+{
+  "name": "Conradstraat 124–132 (Amsterdam)",
+  "file": "conradstraat-124132-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123905.46,
+    487122.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.772,
+  "groundSamplePoints": [
+    [
+      -9.433,
+      9.539
+    ],
+    [
+      -14.503,
+      4.526
+    ],
+    [
+      -4.363,
+      14.552
+    ],
+    [
+      -10.171,
+      10.286
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185403"
+  ],
+  "description": "Conradstraat 124–132 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.782,
+    "highestPointM": 17.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_08-46-57_01910/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003128?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185403"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "conradstraat-124132-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Zandstraat 15 (Amsterdam)",
+  "file": "zandstraat-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121767.91,
+    487040.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.015,
+  "groundSamplePoints": [
+    [
+      -2.332,
+      -4.688
+    ],
+    [
+      -4.569,
+      -3.846
+    ],
+    [
+      -0.095,
+      -5.529
+    ],
+    [
+      -2.701,
+      -5.67
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178151"
+  ],
+  "description": "Zandstraat 15 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.025,
+    "highestPointM": 17.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03208/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005552?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178151"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zandstraat-15-amsterdam-1-1000.stl"
+  ]
+}

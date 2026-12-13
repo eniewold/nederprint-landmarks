@@ -1,23 +1,19 @@
-# Pand bij Oudezijds Achterburgwal (179788) (Amsterdam)
+# Pand 12179788, Amsterdam
 
-De gevel aan de waterzijde is circa 5,95 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.
+Dit model vervangt `NL.IMBAG.Pand.0363100012179788` in stadsdeel Centrum. Het lokale nulpunt ligt op RD (121503.35, 486962.69). X wijst naar het oosten en Y naar het noorden. De plaatsing gebruikt grondmetingen van de 3D Basisvoorziening, met een lokaal peil van circa NAP +0.33 m.
 
-## Positie en vorm
+## Model
 
-Het model vervangt `NL.IMBAG.Pand.0363100012179788`. De oorsprong is RD 121503.35 / 486962.69. De lokale X-as wijst oostwaarts, de Y-as noordwaarts. De straat ligt op 43.324 m in het PDOK-hoogtestelsel. De voet steekt 0,55 m in het terrein.
+Het dak en de gevelvlakken volgen 3DBAG. De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het bovenste venster ligt in de tuitgevel. Het gemeentelijke straatbeeld is als referentie gebruikt. Bij onvoldoende zicht of contrast is de raamverdeling geschat uit de gevelmaten en het bouwjaar. Er zijn 2 gevelvlakken uitgewerkt. Het eerste vlak is 5.95 m breed en heeft 5 lagen met 3 raamassen. De ramen zijn blinde nissen met afgeschuinde bovendorpels. De geveltop is vereenvoudigd als tuitgevel.
 
-De bouwmassa bestaat uit bewerkte [3DBAG-vlakken](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179788) met 1 bouwdeel. De BAG-contour bepaalt de plaatsing. De hoogste vijf procent van het bemonsterde AHN-dak ligt vanaf 18.77 m boven het gekozen maaiveld.
+## Weggelaten en vereenvoudigd
 
-## Gevel en aannames
+De gevelritmes en de hoogten van de openingen zijn benaderingen op 1:1000. Delen die achter andere panden of bomen liggen, volgen de zichtbare delen en de dakvoet. Fijne roeden, ornamenten en andere details onder de printmaat zijn weggelaten.
 
-De gevelverdeling is een benadering op basis van de gemeten gevelbreedte, het dakprofiel en een automatisch geprojecteerd [gemeentelijk panorama](https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01365/equirectangular/panorama_4000.jpg) van 2025-06-30. Onzekere aantallen zijn geschat uit de maatvoering. De diepte van de vensters, de positie van de deur en de lijstprofielen zijn vereenvoudigd voor de print.
+## Controle
 
-## Weggelaten en controle
+`node scripts/generate-pand-bij-oudezijds-achterburgwal-179788-amsterdam.mjs` genereert de GLB, het catalogusbestand en `pand-bij-oudezijds-achterburgwal-179788-amsterdam-1-1000.stl` zonder netwerkverzoeken. Het model meet op 1:1000 circa 11.4 × 11.4 × 19.6 mm. De STL telt 990 driehoeken. De twee exports zijn vergeleken op reproduceerbaarheid en gecontroleerd op gesloten randen en overhang. Manifold geeft `NoError`.
 
-Fijne raamroeden, opschriften en losse stoepobjecten vallen weg op printschaal. Blinde en gedeelde muren blijven vlak. Onduidelijke details aan de achterzijde zijn niet afzonderlijk uitgewerkt. Bij de geometriecontrole zijn de voet, de gesloten randen en de overhang van de GLB en STL getoetst. De controle op herhaalbaarheid vergelijkt de bestanden byte voor byte.
+## Bronnen
 
-## Genereren
-
-`node scripts/generate-pand-bij-oudezijds-achterburgwal-179788-amsterdam.mjs` bouwt met `grachtenpand.mjs`, `rokin-zuid.mjs` en `efteling-kit.mjs` de bestanden `pand-bij-oudezijds-achterburgwal-179788-amsterdam.glb`, `pand-bij-oudezijds-achterburgwal-179788-amsterdam.json` en `pand-bij-oudezijds-achterburgwal-179788-amsterdam-1-1000.stl`. De STL op schaal 1:1000 meet 11.4 × 11.4 × 19.6 mm en bevat 636 driehoeken. Manifold-status is `NoError`.
-
-Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De overige bronnen zijn de BAG, de PDOK-luchtfoto, het AHN en de panoramabeelden van Amsterdam. De bronlinks staan in het catalogusbestand.
+Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De BAG, de PDOK-luchtfoto en het AHN zijn gebruikt voor de ruimtelijke controle. De specifieke bronlinks staan in [pand-bij-oudezijds-achterburgwal-179788-amsterdam.json](pand-bij-oudezijds-achterburgwal-179788-amsterdam.json).

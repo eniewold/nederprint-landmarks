@@ -1,0 +1,110 @@
+// Lijndenstraat 24 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012185400",
+  origin: [123924.71,487141.89],
+  groundHeight: 43.965,
+  groundSamplePoints: [[4.062,4.043],[4.912,3.189],[3.212,4.897],[4.806,4.784]],
+  groundNapM: 0.975,
+  parts: [
+  {
+    vertices: [
+      [-1.4,-4.796,-0.55],
+      [-4.801,-1.382,-0.55],
+      [1.406,4.799,-0.55],
+      [4.807,1.385,-0.55],
+      [-1.229,2.176,-0.55],
+      [2.187,-1.224,-0.55],
+      [0.328,-3.076,-0.55],
+      [-3.628,-0.214,-0.55],
+      [1.406,4.799,14.582],
+      [-1.229,2.176,17.073],
+      [-3.628,-0.214,13.358],
+      [-3.628,-0.214,14.905],
+      [-4.801,-1.382,13.298],
+      [4.807,1.385,14.583],
+      [-1.4,-4.796,13.312],
+      [2.187,-1.224,17.061],
+      [-1.417,-2.499,13.366],
+      [-1.417,-2.499,14.858],
+      [0.328,-3.076,13.401],
+      [0.328,-3.076,15.381],
+    ],
+    faces: [
+      [5,2,3],
+      [7,6,0],
+      [0,1,7],
+      [2,5,4],
+      [4,6,7],
+      [6,4,5],
+      [4,9,8],
+      [8,2,4],
+      [10,11,9],
+      [4,7,10],
+      [10,9,4],
+      [1,12,7],
+      [10,7,12],
+      [2,8,3],
+      [13,3,8],
+      [12,1,0],
+      [0,14,12],
+      [13,5,3],
+      [5,13,15],
+      [17,10,16],
+      [10,17,11],
+      [17,16,18],
+      [18,19,17],
+      [14,0,6],
+      [6,18,14],
+      [18,6,5],
+      [18,15,19],
+      [15,18,5],
+      [8,9,15],
+      [15,13,8],
+      [10,12,16],
+      [14,18,16],
+      [14,16,12],
+      [11,17,9],
+      [15,9,17],
+      [19,15,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.806,1.383],[1.405,4.798]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.11,0.523],[5.19,7.61,0.523],[8.51,10.94,0.523],[11.84,14.26,0.523]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 14.9,
+    sill: true,
+    ledge: 4.63,
+  },
+  {
+    line: [[-4.801,-1.383],[-1.4,-4.798]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.62,0.523],[4.7,6.74,0.523],[7.64,9.69,0.523],[10.59,12.64,0.523]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lijndenstraat-24-amsterdam",
+  name: "Lijndenstraat 24 (Amsterdam)",
+  description: "Lijndenstraat 24 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241204_1003_Track31_Sphere_00014/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004182?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

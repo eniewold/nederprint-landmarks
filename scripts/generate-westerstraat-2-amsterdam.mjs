@@ -1,0 +1,107 @@
+// Westerstraat 2 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176678",
+  origin: [120878.18,488027.72],
+  groundHeight: 43.418,
+  groundSamplePoints: [[1.199,-4.177],[2.044,-3.937],[0.354,-4.418],[1.487,-5.187]],
+  groundNapM: 0.428,
+  parts: [
+  {
+    vertices: [
+      [0.855,-2.355,-0.55],
+      [0.891,-2.479,-0.55],
+      [-0.956,-3.019,-0.55],
+      [-2.529,2.421,-0.55],
+      [0.857,3.36,-0.55],
+      [2.489,-2.282,-0.55],
+      [1.443,1.335,-0.55],
+      [-2.072,0.843,-0.55],
+      [-0.148,1.108,13.445],
+      [-0.148,1.108,11.679],
+      [-1.776,0.884,11.686],
+      [-2.072,0.843,11.687],
+      [-2.072,0.843,11.365],
+      [1.443,1.335,11.673],
+      [1.443,1.335,11.609],
+      [0.857,3.36,11.777],
+      [-0.148,1.108,13.496],
+      [1.389,1.327,11.673],
+      [-2.529,2.421,11.768],
+      [0.855,-2.355,13.561],
+      [2.489,-2.282,11.681],
+      [-0.956,-3.019,11.493],
+      [0.891,-2.479,13.565],
+    ],
+    faces: [
+      [0,6,5],
+      [0,1,2],
+      [7,3,4],
+      [7,6,0],
+      [0,2,7],
+      [6,7,4],
+      [9,10,8],
+      [11,12,10],
+      [4,15,14],
+      [14,6,4],
+      [13,14,15],
+      [8,16,17],
+      [17,9,8],
+      [14,13,17],
+      [12,3,7],
+      [12,11,18],
+      [3,12,18],
+      [3,18,4],
+      [15,4,18],
+      [16,8,19],
+      [6,14,5],
+      [20,5,14],
+      [20,0,5],
+      [0,20,19],
+      [12,7,2],
+      [2,21,12],
+      [0,19,1],
+      [22,1,19],
+      [21,2,1],
+      [1,22,21],
+      [17,13,15],
+      [10,9,18],
+      [18,11,10],
+      [17,15,9],
+      [18,9,15],
+      [17,16,20],
+      [20,14,17],
+      [19,20,16],
+      [21,22,19],
+      [19,8,10],
+      [10,12,21],
+      [21,19,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.86,-3.36],[2.519,-2.398]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,3.16,0.72],[3.8,5.64,0.65],[6.64,8.48,0.65],[9.64,11.48,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.26,
+    sill: false,
+    ledge: 3.4,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "westerstraat-2-amsterdam",
+  name: "Westerstraat 2 (Amsterdam)",
+  description: "Westerstraat 2 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00591/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004855?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

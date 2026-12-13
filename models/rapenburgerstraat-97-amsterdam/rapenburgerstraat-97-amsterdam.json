@@ -1,0 +1,55 @@
+{
+  "name": "Rapenburgerstraat 97 (Amsterdam)",
+  "file": "rapenburgerstraat-97-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122355.91,
+    486870.97
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.279,
+  "groundSamplePoints": [
+    [
+      -2.556,
+      3.98
+    ],
+    [
+      -5.819,
+      1.887
+    ],
+    [
+      0.708,
+      6.072
+    ],
+    [
+      -3.122,
+      4.863
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170560"
+  ],
+  "description": "Rapenburgerstraat 97 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.289,
+    "highestPointM": 5.7
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004617?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170560"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rapenburgerstraat-97-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwezijds Voorburgwal 31 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-31-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121468.86,
+    487759.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.836,
+  "groundSamplePoints": [
+    [
+      -0.85,
+      5.025
+    ],
+    [
+      -1.576,
+      4.485
+    ],
+    [
+      -0.124,
+      5.564
+    ],
+    [
+      -1.477,
+      5.867
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180362"
+  ],
+  "description": "Nieuwezijds Voorburgwal 31 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.846,
+    "highestPointM": 13.74
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180362"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-31-amsterdam-1-1000.stl"
+  ]
+}

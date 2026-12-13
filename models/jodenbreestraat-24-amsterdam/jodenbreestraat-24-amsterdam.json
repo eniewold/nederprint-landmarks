@@ -1,0 +1,56 @@
+{
+  "name": "Jodenbreestraat 24 (Amsterdam)",
+  "file": "jodenbreestraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121943.51,
+    486908.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.301,
+  "groundSamplePoints": [
+    [
+      5.211,
+      8.038
+    ],
+    [
+      3.805,
+      8.975
+    ],
+    [
+      6.617,
+      7.101
+    ],
+    [
+      5.793,
+      8.911
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165556"
+  ],
+  "description": "Jodenbreestraat 24 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.311,
+    "highestPointM": 15.96
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00413/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003480?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165556"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jodenbreestraat-24-amsterdam-1-1000.stl"
+  ]
+}

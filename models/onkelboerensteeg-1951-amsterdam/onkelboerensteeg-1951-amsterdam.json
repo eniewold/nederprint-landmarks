@@ -1,0 +1,53 @@
+{
+  "name": "Onkelboerensteeg 19–51 (Amsterdam)",
+  "file": "onkelboerensteeg-1951-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121785.66,
+    487086.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.694,
+  "groundSamplePoints": [
+    [
+      -10.448,
+      -11.572
+    ],
+    [
+      -12.811,
+      -10.567
+    ],
+    [
+      -8.084,
+      -12.578
+    ],
+    [
+      -10.859,
+      -12.539
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182579"
+  ],
+  "description": "Onkelboerensteeg 19–51 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.704,
+    "highestPointM": 16.19
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004719?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "onkelboerensteeg-1951-amsterdam-1-1000.stl"
+  ]
+}

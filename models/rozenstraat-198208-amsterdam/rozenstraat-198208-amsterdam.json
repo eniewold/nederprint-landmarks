@@ -1,0 +1,55 @@
+{
+  "name": "Rozenstraat 198–208 (Amsterdam)",
+  "file": "rozenstraat-198208-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120295.85,
+    487245.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.437,
+  "groundSamplePoints": [
+    [
+      2.386,
+      -5.818
+    ],
+    [
+      -5.168,
+      -8.909
+    ],
+    [
+      9.94,
+      -2.727
+    ],
+    [
+      2.783,
+      -6.79
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169717"
+  ],
+  "description": "Rozenstraat 198–208 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.447,
+    "highestPointM": 12.26
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169717"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-198208-amsterdam-1-1000.stl"
+  ]
+}

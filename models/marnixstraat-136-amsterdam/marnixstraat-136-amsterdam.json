@@ -1,0 +1,56 @@
+{
+  "name": "Marnixstraat 136 (Amsterdam)",
+  "file": "marnixstraat-136-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120264.54,
+    487653.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.43,
+  "groundSamplePoints": [
+    [
+      4.97,
+      -1.955
+    ],
+    [
+      6.16,
+      1.066
+    ],
+    [
+      3.779,
+      -4.977
+    ],
+    [
+      5.946,
+      -2.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168510"
+  ],
+  "description": "Marnixstraat 136 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.44,
+    "highestPointM": 16.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_02150/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168510"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-136-amsterdam-1-1000.stl"
+  ]
+}

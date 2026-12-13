@@ -1,0 +1,56 @@
+{
+  "name": "Den Texstraat 39 (Amsterdam)",
+  "file": "den-texstraat-39-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121480.78,
+    485787
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.088,
+  "groundSamplePoints": [
+    [
+      1.6,
+      7.645
+    ],
+    [
+      1.502,
+      6.665
+    ],
+    [
+      1.699,
+      8.626
+    ],
+    [
+      1.228,
+      8.114
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179795"
+  ],
+  "description": "Den Texstraat 39 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.098,
+    "highestPointM": 14.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00873/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003243?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179795"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "den-texstraat-39-amsterdam-1-1000.stl"
+  ]
+}

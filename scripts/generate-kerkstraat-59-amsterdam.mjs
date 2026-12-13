@@ -1,0 +1,110 @@
+// Kerkstraat 59 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177647",
+  origin: [120872.16,486479.31],
+  groundHeight: 44.557,
+  groundSamplePoints: [[-6.392,-6.349],[-5.269,-7.5],[-7.516,-5.198],[-7.143,-7.082]],
+  groundNapM: 1.567,
+  parts: [
+  {
+    vertices: [
+      [-7.674,-3.119,-0.55],
+      [3.274,7.661,-0.55],
+      [7.698,3.169,-0.55],
+      [4.495,0.016,-0.55],
+      [-3.179,-7.722,-0.55],
+      [0.946,5.368,-0.55],
+      [6.299,1.792,-0.55],
+      [7.698,3.169,3.542],
+      [3.274,7.661,3.469],
+      [-7.674,-3.119,13.19],
+      [-3.179,-7.722,13.184],
+      [4.495,0.016,13.156],
+      [6.299,1.792,3.577],
+      [6.299,1.792,13.149],
+      [0.946,5.368,13.158],
+      [0.946,5.368,3.527],
+      [5.418,2.346,13.151],
+      [5.418,2.346,3.569],
+      [4.823,1.677,3.586],
+      [4.823,1.677,13.153],
+    ],
+    faces: [
+      [6,1,2],
+      [3,4,0],
+      [1,6,5],
+      [5,3,0],
+      [3,5,6],
+      [1,8,2],
+      [7,2,8],
+      [10,0,4],
+      [0,10,9],
+      [3,11,4],
+      [10,4,11],
+      [12,3,6],
+      [12,13,11],
+      [3,12,11],
+      [7,6,2],
+      [6,7,12],
+      [0,9,15],
+      [15,5,0],
+      [14,15,9],
+      [16,17,18],
+      [18,19,16],
+      [15,14,18],
+      [19,18,14],
+      [5,15,8],
+      [8,1,5],
+      [17,16,12],
+      [13,12,16],
+      [15,18,17],
+      [7,8,17],
+      [17,12,7],
+      [15,17,8],
+      [9,10,11],
+      [19,14,11],
+      [13,16,19],
+      [9,11,14],
+      [13,19,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-7.673,-3.104],[-3.179,-7.708]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.1,0.661],[4.29,6.36,0.65],[7.37,9.43,0.65],[10.44,12.5,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.14,
+    sill: false,
+    ledge: 3.62,
+  },
+  {
+    line: [[7.698,3.183],[3.275,7.675]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.81,0.653]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-59-amsterdam",
+  name: "Kerkstraat 59 (Amsterdam)",
+  description: "Kerkstraat 59 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00186/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

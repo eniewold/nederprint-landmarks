@@ -1,0 +1,56 @@
+{
+  "name": "Lindengracht 254 (Amsterdam)",
+  "file": "lindengracht-254-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120623.91,
+    488140.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.497,
+  "groundSamplePoints": [
+    [
+      1.262,
+      -6.423
+    ],
+    [
+      2.677,
+      -6.105
+    ],
+    [
+      -0.152,
+      -6.74
+    ],
+    [
+      1.492,
+      -7.447
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172697"
+  ],
+  "description": "Lindengracht 254 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.507,
+    "highestPointM": 16.14
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241121_1354_Track01_Sphere_00679/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172697"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-254-amsterdam-1-1000.stl"
+  ]
+}

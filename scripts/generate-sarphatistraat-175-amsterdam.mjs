@@ -1,0 +1,111 @@
+// Sarphatistraat 175 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181393",
+  origin: [122765.69,486186.77],
+  groundHeight: 43.511,
+  groundSamplePoints: [[-2.542,7.713],[-1.007,8.218],[-4.077,7.207],[-2.871,8.71]],
+  groundNapM: 0.521,
+  parts: [
+  {
+    vertices: [
+      [-5.192,5.419,-0.55],
+      [0.947,7.442,-0.55],
+      [5.184,-5.42,-0.55],
+      [-0.953,-7.445,-0.55],
+      [1.336,6.261,-0.55],
+      [2.523,-6.298,-0.55],
+      [-1.586,-5.521,-0.55],
+      [-4.768,4.135,-0.55],
+      [1.336,6.261,17.906],
+      [1.336,6.261,14.855],
+      [-4.768,4.135,14.822],
+      [-4.768,4.135,17.877],
+      [-1.586,-5.521,18.062],
+      [-0.953,-7.445,14.808],
+      [0.947,7.442,14.911],
+      [-5.192,5.419,14.883],
+      [2.523,-6.298,14.793],
+      [2.523,-6.298,18.116],
+      [1.865,-4.361,18.079],
+      [5.184,-5.42,18.13],
+    ],
+    faces: [
+      [4,2,5],
+      [5,3,6],
+      [4,0,1],
+      [6,4,5],
+      [4,6,7],
+      [0,4,7],
+      [10,11,9],
+      [8,9,11],
+      [13,6,3],
+      [6,13,12],
+      [0,15,1],
+      [14,1,15],
+      [16,3,5],
+      [3,16,13],
+      [16,17,18],
+      [10,0,7],
+      [0,10,15],
+      [1,14,9],
+      [9,4,1],
+      [16,5,2],
+      [16,19,17],
+      [19,16,2],
+      [10,7,6],
+      [10,12,11],
+      [12,10,6],
+      [9,8,19],
+      [2,4,9],
+      [9,19,2],
+      [18,12,13],
+      [13,16,18],
+      [15,10,9],
+      [9,14,15],
+      [18,17,19],
+      [11,12,18],
+      [19,8,18],
+      [11,18,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.95,-7.444],[5.187,-5.419]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.96,0.663],[4.15,6.1,0.65],[7.11,9.06,0.65],[10.07,12.02,0.65],[13.03,14.98,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 15.62,
+    sill: false,
+    ledge: 3.48,
+    top: {"center":3.23,"width":5.38,"peak":18.12,"eave":15.47,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[0.95,7.442],[-5.189,5.419]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.8,0.663],[3.99,5.79,0.65],[6.8,8.59,0.65],[9.6,11.39,0.65],[12.4,14.2,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sarphatistraat-175-amsterdam",
+  name: "Sarphatistraat 175 (Amsterdam)",
+  description: "Sarphatistraat 175 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_0954_Track02_Sphere_00189/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004461?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

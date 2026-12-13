@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwendijk 26 (Amsterdam)",
+  "file": "nieuwendijk-26-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121495.89,
+    487941.44
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.309,
+  "groundSamplePoints": [
+    [
+      8.761,
+      5.209
+    ],
+    [
+      7.786,
+      6.547
+    ],
+    [
+      9.735,
+      3.872
+    ],
+    [
+      9.609,
+      5.828
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180377"
+  ],
+  "description": "Nieuwendijk 26 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.319,
+    "highestPointM": 11.71
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02573/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180377"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-26-amsterdam-1-1000.stl"
+  ]
+}

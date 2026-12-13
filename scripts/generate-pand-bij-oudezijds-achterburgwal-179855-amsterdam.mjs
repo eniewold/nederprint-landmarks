@@ -1,6 +1,6 @@
 // Pand bij Oudezijds Achterburgwal (179855) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012179855",
@@ -138,21 +138,35 @@ const survey = {
 const facades = [
   {
     line: [[-3.708,4.88],[-6.4,0.04]],
-    margin: 0.24,
-    bays: 3,
-    entrance: 1,
-    storeys: [[0.53,3.52,0.72],[4.6,6.64,0.58],[7.54,9.59,0.58],[10.49,12.53,0.58],[13.43,15.48,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 16.12,
+    bays: 2,
+    margin: 0.04,
+    entrance: 0,
+    storeys: [[0.84,3.41,0.61,2,0.32],[4.43,6.52,0.61,2,0],[7.54,9.64,0.61,2,0],[10.66,12.76,0.61,2,0],[13.78,15.88,0.61,2,0]],
+    depth: 0.48,
+    bands: [4.0,16.38],
     sill: true,
-    ledge: 4.04,
+    pilasters: 0,
+  },
+  {
+    line: [[3.748,-5.16],[6.082,0.486]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.77,0.61,2,0.34],[4.79,7.11,0.61,2,0],[8.13,10.44,0.61,2,0],[11.46,13.78,0.61,2,0]],
+    depth: 0.36,
+    bands: [14.28],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "pand-bij-oudezijds-achterburgwal-179855-amsterdam",
   name: "Pand bij Oudezijds Achterburgwal (179855)",
-  description: "De gevel aan de waterzijde is circa 5,54 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01370/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

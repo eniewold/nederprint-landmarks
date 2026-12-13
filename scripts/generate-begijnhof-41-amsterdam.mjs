@@ -1,0 +1,111 @@
+// Begijnhof 41 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168061",
+  origin: [121148.03,486917.28],
+  groundHeight: 44.12,
+  groundSamplePoints: [[2.477,-4.996],[1.18,-5.618],[3.774,-4.375],[2.931,-5.943]],
+  groundNapM: 1.13,
+  parts: [
+  {
+    vertices: [
+      [4.486,-2.547,-0.55],
+      [3.24,-3.143,-0.55],
+      [-0.703,-5.032,-0.55],
+      [-4.414,2.677,-0.55],
+      [0.608,4.963,-0.55],
+      [3.046,-3.236,-0.55],
+      [1.85,-3.809,-0.55],
+      [0.17,-4.614,-0.55],
+      [-3.571,3.06,-0.55],
+      [-1.794,3.869,-0.55],
+      [0.608,4.963,8.827],
+      [-1.794,3.869,12.486],
+      [-4.414,2.677,10.318],
+      [-0.703,-5.032,10.399],
+      [-3.571,3.06,9.63],
+      [4.486,-2.547,8.349],
+      [0.17,-4.614,9.678],
+      [1.85,-3.809,12.402],
+      [3.046,-3.236,10.563],
+      [3.24,-3.143,10.265],
+    ],
+    faces: [
+      [8,7,2],
+      [2,3,8],
+      [1,4,0],
+      [7,9,6],
+      [9,7,8],
+      [5,4,1],
+      [6,9,5],
+      [4,5,9],
+      [9,11,10],
+      [10,4,9],
+      [12,3,2],
+      [2,13,12],
+      [3,12,14],
+      [14,8,3],
+      [4,10,15],
+      [15,0,4],
+      [16,2,7],
+      [2,16,13],
+      [8,14,9],
+      [11,9,14],
+      [18,6,5],
+      [6,18,17],
+      [16,7,6],
+      [6,17,16],
+      [15,1,0],
+      [1,15,19],
+      [19,5,1],
+      [5,19,18],
+      [12,13,14],
+      [16,14,13],
+      [14,17,11],
+      [17,14,16],
+      [11,17,18],
+      [15,10,11],
+      [11,18,19],
+      [19,15,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.61,4.973],[-4.411,2.687]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.06,0.595],[4.25,6.21,0.595],[7.22,9.17,0.595]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.81,
+    sill: false,
+    ledge: 3.58,
+    top: {"center":2.76,"width":4.44,"peak":12.3,"eave":9.66,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-0.7,-5.022],[4.488,-2.536]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.07,0.614],[4.26,6.22,0.614],[7.23,9.2,0.614]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "begijnhof-41-amsterdam",
+  name: "Begijnhof 41 (Amsterdam)",
+  description: "Begijnhof 41 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002499?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

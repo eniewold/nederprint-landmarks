@@ -1,0 +1,56 @@
+{
+  "name": "Lindengracht 214 (Amsterdam)",
+  "file": "lindengracht-214-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120669.43,
+    488151
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.386,
+  "groundSamplePoints": [
+    [
+      1.56,
+      -6.356
+    ],
+    [
+      0.178,
+      -6.683
+    ],
+    [
+      2.941,
+      -6.028
+    ],
+    [
+      1.802,
+      -7.377
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168666"
+  ],
+  "description": "Lindengracht 214 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.396,
+    "highestPointM": 19.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01244/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168666"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-214-amsterdam-1-1000.stl"
+  ]
+}

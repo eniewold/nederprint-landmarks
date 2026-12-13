@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 453 (Amsterdam)",
+  "file": "kerkstraat-453-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121895.23,
+    486284.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.108,
+  "groundSamplePoints": [
+    [
+      1.611,
+      -5.178
+    ],
+    [
+      0.645,
+      -5.453
+    ],
+    [
+      2.576,
+      -4.903
+    ],
+    [
+      1.898,
+      -6.188
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182629"
+  ],
+  "description": "Kerkstraat 453 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.118,
+    "highestPointM": 13.25
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01296/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182629"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-453-amsterdam-1-1000.stl"
+  ]
+}

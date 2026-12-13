@@ -1,0 +1,56 @@
+{
+  "name": "Rozengracht 214 (Amsterdam)",
+  "file": "rozengracht-214-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120247.89,
+    487317.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.074,
+  "groundSamplePoints": [
+    [
+      2.256,
+      -5.648
+    ],
+    [
+      3.29,
+      -5.237
+    ],
+    [
+      1.223,
+      -6.058
+    ],
+    [
+      2.644,
+      -6.623
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168431"
+  ],
+  "description": "Rozengracht 214 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.084,
+    "highestPointM": 16.03
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track18_Sphere_00191/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168431"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-214-amsterdam-1-1000.stl"
+  ]
+}

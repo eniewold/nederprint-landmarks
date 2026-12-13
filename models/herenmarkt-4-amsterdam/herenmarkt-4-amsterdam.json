@@ -1,0 +1,55 @@
+{
+  "name": "Herenmarkt 4 (Amsterdam)",
+  "file": "herenmarkt-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121244.61,
+    488149.5
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.11,
+  "groundSamplePoints": [
+    [
+      6.783,
+      -2.543
+    ],
+    [
+      6.293,
+      -3.897
+    ],
+    [
+      7.272,
+      -1.188
+    ],
+    [
+      7.77,
+      -2.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168420"
+  ],
+  "description": "Herenmarkt 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.12,
+    "highestPointM": 10.2
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003534?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168420"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herenmarkt-4-amsterdam-1-1000.stl"
+  ]
+}

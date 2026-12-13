@@ -1,0 +1,56 @@
+{
+  "name": "Haringpakkerssteeg 2 (Amsterdam)",
+  "file": "haringpakkerssteeg-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121644.61,
+    487776.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.369,
+  "groundSamplePoints": [
+    [
+      -2.46,
+      -2.44
+    ],
+    [
+      -1.618,
+      -3.248
+    ],
+    [
+      -3.302,
+      -1.632
+    ],
+    [
+      -3.187,
+      -3.198
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178325"
+  ],
+  "description": "Haringpakkerssteeg 2 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.379,
+    "highestPointM": 11.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001659/pano_0000_000562/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003338?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178325"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haringpakkerssteeg-2-amsterdam-1-1000.stl"
+  ]
+}

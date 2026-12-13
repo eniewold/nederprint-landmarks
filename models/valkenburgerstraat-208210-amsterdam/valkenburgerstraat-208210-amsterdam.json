@@ -1,0 +1,55 @@
+{
+  "name": "Valkenburgerstraat 208–210 (Amsterdam)",
+  "file": "valkenburgerstraat-208210-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122161.09,
+    486913.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.605,
+  "groundSamplePoints": [
+    [
+      4.711,
+      -6.08
+    ],
+    [
+      7.137,
+      -4.61
+    ],
+    [
+      2.285,
+      -7.549
+    ],
+    [
+      5.255,
+      -6.978
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181884"
+  ],
+  "description": "Valkenburgerstraat 208–210 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.615,
+    "highestPointM": 16.15
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005255?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181884"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "valkenburgerstraat-208210-amsterdam-1-1000.stl"
+  ]
+}

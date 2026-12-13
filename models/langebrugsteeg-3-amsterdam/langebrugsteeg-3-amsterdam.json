@@ -1,0 +1,56 @@
+{
+  "name": "Langebrugsteeg 3 (Amsterdam)",
+  "file": "langebrugsteeg-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121330.16,
+    486942.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.164,
+  "groundSamplePoints": [
+    [
+      0.141,
+      -4.318
+    ],
+    [
+      1.131,
+      -4.169
+    ],
+    [
+      -0.849,
+      -4.467
+    ],
+    [
+      0.297,
+      -5.356
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175258"
+  ],
+  "description": "Langebrugsteeg 3 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.174,
+    "highestPointM": 12.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track05_Sphere_00010/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004125?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175258"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "langebrugsteeg-3-amsterdam-1-1000.stl"
+  ]
+}

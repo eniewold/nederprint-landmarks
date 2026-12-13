@@ -1,0 +1,111 @@
+// Teerketelsteeg 4 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171037",
+  origin: [121351.93,487810.82],
+  groundHeight: 43.501,
+  groundSamplePoints: [[-3.228,-1.796],[-2.236,-4.608],[-4.219,1.015],[-4.218,-2.145]],
+  groundNapM: 0.511,
+  parts: [
+  {
+    vertices: [
+      [-3.936,4.26,-0.55],
+      [0.782,5.921,-0.55],
+      [3.56,-3.495,-0.55],
+      [3.359,-3.571,-0.55],
+      [3.394,-3.66,-0.55],
+      [0.03,-6.985,-0.55],
+      [-0.218,5.568,-0.55],
+      [1.605,-5.429,-0.55],
+      [-2.124,4.899,-0.55],
+      [-0.218,5.568,9.442],
+      [-0.218,5.568,5.697],
+      [-2.124,4.899,12.414],
+      [0.782,5.921,5.163],
+      [-3.936,4.26,9.44],
+      [0.03,-6.985,9.603],
+      [1.605,-5.429,12.691],
+      [3.359,-3.571,9.307],
+      [3.359,-3.571,5.892],
+      [3.56,-3.495,5.783],
+      [3.394,-3.66,9.306],
+    ],
+    faces: [
+      [3,4,7],
+      [7,5,0],
+      [3,6,2],
+      [6,1,2],
+      [3,7,0],
+      [6,3,8],
+      [8,3,0],
+      [8,11,10],
+      [10,6,8],
+      [9,10,11],
+      [6,10,12],
+      [12,1,6],
+      [13,0,5],
+      [5,14,13],
+      [14,5,7],
+      [7,15,14],
+      [10,9,17],
+      [16,17,9],
+      [18,3,2],
+      [3,18,17],
+      [19,7,4],
+      [7,19,15],
+      [1,12,2],
+      [18,2,12],
+      [0,13,8],
+      [11,8,13],
+      [17,16,19],
+      [4,3,17],
+      [17,19,4],
+      [10,17,18],
+      [18,12,10],
+      [15,11,13],
+      [13,14,15],
+      [16,9,11],
+      [15,19,16],
+      [16,11,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.029,-6.97],[3.559,-3.48]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.65,0.54],[4.73,6.66,0.54],[7.56,9.48,0.54]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.12,
+    sill: true,
+    ledge: 4.17,
+    top: {"center":2.48,"width":3.88,"peak":12.54,"eave":9.97,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-3.938,4.276],[0.029,-6.97]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,3.7,0.574],[4.78,6.75,0.574],[7.65,9.61,0.574]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "teerketelsteeg-4-amsterdam",
+  name: "Teerketelsteeg 4 (Amsterdam)",
+  description: "Teerketelsteeg 4 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/04/22/TMX7316010203-002537/pano_0001_001176/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005078?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

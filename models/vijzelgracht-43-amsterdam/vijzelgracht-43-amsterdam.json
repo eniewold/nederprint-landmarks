@@ -1,0 +1,56 @@
+{
+  "name": "Vijzelgracht 43 (Amsterdam)",
+  "file": "vijzelgracht-43-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121231.96,
+    485980.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.238,
+  "groundSamplePoints": [
+    [
+      -6.444,
+      1.358
+    ],
+    [
+      -6.684,
+      0.301
+    ],
+    [
+      -6.204,
+      2.414
+    ],
+    [
+      -7.468,
+      1.59
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175478"
+  ],
+  "description": "Vijzelgracht 43 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.248,
+    "highestPointM": 13.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00129/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005291?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175478"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vijzelgracht-43-amsterdam-1-1000.stl"
+  ]
+}

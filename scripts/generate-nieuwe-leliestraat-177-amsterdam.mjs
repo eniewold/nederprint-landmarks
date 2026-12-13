@@ -1,0 +1,110 @@
+// Nieuwe Leliestraat 177 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174754",
+  origin: [120316.15,487529.68],
+  groundHeight: 43.318,
+  groundSamplePoints: [[-2.136,6.362],[-1.187,6.729],[-3.085,5.996],[-2.515,7.342]],
+  groundNapM: 0.328,
+  parts: [
+  {
+    vertices: [
+      [-3.544,4.36,-0.55],
+      [0.253,5.827,-0.55],
+      [3.206,-2.474,-0.55],
+      [1.417,-3.168,-0.55],
+      [2.475,-6.104,-0.55],
+      [0.434,-6.895,-0.55],
+      [0.434,-6.895,8.974],
+      [2.475,-6.104,8.978],
+      [1.417,-3.168,8.987],
+      [0.253,5.827,9.017],
+      [-3.544,4.36,9.008],
+      [3.206,-2.474,8.992],
+      [-2.112,2.758,11.257],
+      [-2.112,2.758,9.004],
+      [-0.263,-2.342,8.988],
+      [-0.263,-2.342,11.25],
+      [1.948,-1.404,11.292],
+      [1.948,-1.404,8.994],
+      [0.397,2.999,9.008],
+      [0.397,2.999,11.299],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,5],
+      [1,3,0],
+      [3,5,0],
+      [6,5,4],
+      [4,7,6],
+      [3,8,7],
+      [7,4,3],
+      [0,10,1],
+      [9,1,10],
+      [6,0,5],
+      [0,6,10],
+      [8,3,2],
+      [2,11,8],
+      [1,9,11],
+      [11,2,1],
+      [15,13,14],
+      [13,15,12],
+      [18,19,16],
+      [16,17,18],
+      [15,14,17],
+      [17,16,15],
+      [13,12,18],
+      [19,18,12],
+      [6,7,8],
+      [13,10,14],
+      [10,13,9],
+      [6,14,10],
+      [18,9,13],
+      [14,6,8],
+      [9,18,11],
+      [14,8,17],
+      [17,11,18],
+      [11,17,8],
+      [15,16,19],
+      [19,12,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.248,5.836],[-3.548,4.37]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,3.06,0.72],[3.77,5.45,0.65],[6.93,8.61,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.97,
+    sill: false,
+    ledge: 3.3,
+  },
+  {
+    line: [[2.47,-6.094],[1.412,-3.158]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.77,0.72],[3.96,5.62,0.65],[6.63,8.3,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-177-amsterdam",
+  name: "Nieuwe Leliestraat 177 (Amsterdam)",
+  description: "Nieuwe Leliestraat 177 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00120/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

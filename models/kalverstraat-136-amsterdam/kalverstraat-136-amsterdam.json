@@ -1,0 +1,48 @@
+{
+  "name": "Kalverstraat 136 (Amsterdam)",
+  "file": "kalverstraat-136-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121188.19,
+    486941.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.671,
+  "groundSamplePoints": [
+    [
+      -19.039,
+      -2.618
+    ],
+    [
+      -20.061,
+      -2.377
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168145"
+  ],
+  "description": "Kalverstraat 136 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.681,
+    "highestPointM": 13.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01004/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003948?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168145"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kalverstraat-136-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Vinkenstraat 59 (Amsterdam)",
+  "file": "vinkenstraat-59-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120930.05,
+    488374.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.813,
+  "groundSamplePoints": [
+    [
+      5.797,
+      6.205
+    ],
+    [
+      4.747,
+      7.177
+    ],
+    [
+      6.847,
+      5.233
+    ],
+    [
+      6.51,
+      6.975
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176497"
+  ],
+  "description": "Vinkenstraat 59 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.823,
+    "highestPointM": 14.74
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00226/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005294?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176497"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vinkenstraat-59-amsterdam-1-1000.stl"
+  ]
+}

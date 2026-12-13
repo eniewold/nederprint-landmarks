@@ -1,0 +1,110 @@
+// Tweede Leliedwarsstraat 4 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169911",
+  origin: [120499.76,487645.09],
+  groundHeight: 43.859,
+  groundSamplePoints: [[5.421,1.86],[5.118,2.731],[5.725,0.988],[6.413,2.205]],
+  groundNapM: 0.869,
+  parts: [
+  {
+    vertices: [
+      [-3.49,-3.17,-0.55],
+      [-4.468,-0.553,-0.55],
+      [-4.755,0.302,-0.55],
+      [3.543,3.149,-0.55],
+      [4.758,-0.338,-0.55],
+      [-0.97,-2.305,-0.55],
+      [-2.585,1.046,-0.55],
+      [2.991,-0.945,-0.55],
+      [1.74,2.53,-0.55],
+      [4.758,-0.338,8.305],
+      [3.543,3.149,8.206],
+      [2.991,-0.945,12.154],
+      [-4.468,-0.553,4.225],
+      [-3.49,-3.17,4.234],
+      [-0.97,-2.305,4.207],
+      [1.74,2.53,12.134],
+      [-4.755,0.302,4.222],
+      [-0.97,-2.305,12.058],
+      [-2.585,1.046,4.198],
+      [-2.585,1.046,12.03],
+    ],
+    faces: [
+      [3,4,7],
+      [1,5,0],
+      [6,1,2],
+      [8,3,7],
+      [1,6,5],
+      [5,8,7],
+      [8,5,6],
+      [3,10,4],
+      [9,4,10],
+      [9,7,4],
+      [7,9,11],
+      [12,1,0],
+      [0,13,12],
+      [14,0,5],
+      [0,14,13],
+      [8,15,10],
+      [10,3,8],
+      [16,2,1],
+      [1,12,16],
+      [14,5,7],
+      [14,11,17],
+      [11,14,7],
+      [18,19,15],
+      [8,6,18],
+      [18,15,8],
+      [19,18,14],
+      [14,17,19],
+      [2,16,18],
+      [18,6,2],
+      [9,10,15],
+      [15,11,9],
+      [11,15,17],
+      [19,17,15],
+      [13,14,12],
+      [16,12,18],
+      [18,12,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.754,-0.328],[3.539,3.159]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.88,0.72],[4.07,5.85,0.65],[6.86,8.64,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.28,
+    sill: false,
+    ledge: 3.4,
+  },
+  {
+    line: [[-4.759,0.312],[-3.493,-3.159]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.54,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-leliedwarsstraat-4-amsterdam",
+  name: "Tweede Leliedwarsstraat 4 (Amsterdam)",
+  description: "Tweede Leliedwarsstraat 4 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track06_Sphere_00059/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002587?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

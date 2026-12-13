@@ -1,0 +1,56 @@
+{
+  "name": "Piet Heinkade 2 (Amsterdam)",
+  "file": "piet-heinkade-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122612.43,
+    487817.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.006,
+  "groundSamplePoints": [
+    [
+      0.635,
+      7.902
+    ],
+    [
+      3.713,
+      8.355
+    ],
+    [
+      -2.443,
+      7.449
+    ],
+    [
+      0.482,
+      8.941
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012101157"
+  ],
+  "description": "Piet Heinkade 2 in Amsterdam. 5 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.016,
+    "highestPointM": 27.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_00795/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004363?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012101157"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "piet-heinkade-2-amsterdam-1-1000.stl"
+  ]
+}

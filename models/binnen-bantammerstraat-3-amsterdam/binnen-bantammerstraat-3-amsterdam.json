@@ -1,0 +1,56 @@
+{
+  "name": "Binnen Bantammerstraat 3 (Amsterdam)",
+  "file": "binnen-bantammerstraat-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121961.3,
+    487461.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.902,
+  "groundSamplePoints": [
+    [
+      -5.886,
+      -9.966
+    ],
+    [
+      -4.708,
+      -10.753
+    ],
+    [
+      -7.063,
+      -9.18
+    ],
+    [
+      -6.469,
+      -10.839
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012183108"
+  ],
+  "description": "Binnen Bantammerstraat 3 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.912,
+    "highestPointM": 13.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00618/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002939?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012183108"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "binnen-bantammerstraat-3-amsterdam-1-1000.stl"
+  ]
+}

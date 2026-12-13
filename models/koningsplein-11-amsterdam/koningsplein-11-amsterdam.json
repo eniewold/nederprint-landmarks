@@ -1,0 +1,56 @@
+{
+  "name": "Koningsplein 11 (Amsterdam)",
+  "file": "koningsplein-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121072.71,
+    486666.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.369,
+  "groundSamplePoints": [
+    [
+      -6.275,
+      4.968
+    ],
+    [
+      -5.005,
+      5.673
+    ],
+    [
+      -7.544,
+      4.262
+    ],
+    [
+      -6.785,
+      5.886
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176249"
+  ],
+  "description": "Koningsplein 11 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.379,
+    "highestPointM": 21.72
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00644/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004035?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176249"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "koningsplein-11-amsterdam-1-1000.stl"
+  ]
+}

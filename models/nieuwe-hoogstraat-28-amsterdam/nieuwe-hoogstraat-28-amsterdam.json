@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Hoogstraat 28 (Amsterdam)",
+  "file": "nieuwe-hoogstraat-28-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121828.14,
+    487072.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.676,
+  "groundSamplePoints": [
+    [
+      2.761,
+      7.773
+    ],
+    [
+      3.836,
+      7.326
+    ],
+    [
+      1.686,
+      8.221
+    ],
+    [
+      3.164,
+      8.743
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182327"
+  ],
+  "description": "Nieuwe Hoogstraat 28 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.686,
+    "highestPointM": 13.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03143/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003908?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182327"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-hoogstraat-28-amsterdam-1-1000.stl"
+  ]
+}

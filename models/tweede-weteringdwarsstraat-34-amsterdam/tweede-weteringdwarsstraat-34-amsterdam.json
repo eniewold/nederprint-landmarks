@@ -1,0 +1,56 @@
+{
+  "name": "Tweede Weteringdwarsstraat 34 (Amsterdam)",
+  "file": "tweede-weteringdwarsstraat-34-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121065.59,
+    486059.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.952,
+  "groundSamplePoints": [
+    [
+      0.303,
+      6.38
+    ],
+    [
+      2.338,
+      5.978
+    ],
+    [
+      -1.732,
+      6.783
+    ],
+    [
+      0.507,
+      7.41
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175902"
+  ],
+  "description": "Tweede Weteringdwarsstraat 34 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.962,
+    "highestPointM": 14.11
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00525/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002601?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175902"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-weteringdwarsstraat-34-amsterdam-1-1000.stl"
+  ]
+}

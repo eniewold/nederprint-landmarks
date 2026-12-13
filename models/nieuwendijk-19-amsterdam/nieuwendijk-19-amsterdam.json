@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwendijk 19 (Amsterdam)",
+  "file": "nieuwendijk-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121508.73,
+    487966.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.302,
+  "groundSamplePoints": [
+    [
+      -9.687,
+      -4.781
+    ],
+    [
+      -10.595,
+      -3.706
+    ],
+    [
+      -8.779,
+      -5.856
+    ],
+    [
+      -10.489,
+      -5.458
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179069"
+  ],
+  "description": "Nieuwendijk 19 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.312,
+    "highestPointM": 12.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02576/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179069"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-19-amsterdam-1-1000.stl"
+  ]
+}

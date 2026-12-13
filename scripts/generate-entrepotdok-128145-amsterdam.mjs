@@ -1,6 +1,6 @@
 // Entrepotdok 128–145 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180530",
@@ -608,23 +608,124 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-3.107,-9.305],[6.125,-14.813]],
-    margin: 0.24,
-    bays: 4,
-    entrance: 2,
-    storeys: [[0.53,2.79,0.72],[3.98,5.73,0.65],[6.74,8.49,0.65],[9.5,11.25,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 11.89,
-    sill: false,
-    ledge: 3.31,
-    step: 0.83,
+    line: [[6.146,5.761],[2.275,8.291]],
+    bays: 1,
+    margin: 0.42,
+    entrance: 0,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[2.038,-12.378],[5.963,-14.72]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-2.491,-9.676],[1.411,-12.006]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-6.295,-7.369],[-3.111,-9.228]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[15.459,2.317],[12.39,4.151]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[2.331,10.15],[-0.733,11.974]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-2.05,12.748],[-5.112,14.572]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[11.073,4.927],[8.014,6.755]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-15.066,-2.135],[-12.085,-3.906]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-10.667,-4.736],[-7.687,-6.507]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.13,0.79,1,0],[5.15,7.44,0.79,1,0],[8.46,10.71,0.79,1,0],[11.73,14.12,0.79,1,0]],
+    depth: 0.45,
+    bands: [4.83,14.57],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De terugliggende glaspuien aan het Entrepotdok en de kozijnvakken aan de andere zijde volgen de afzonderlijke penanten. De blinde woningscheidende zijwanden blijven dicht.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "entrepotdok-128145-amsterdam",
   name: "Entrepotdok 128–145",
-  description: "De gevel aan de waterzijde is circa 10,75 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track10_Sphere_00125/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De terugliggende glaspuien aan het Entrepotdok en de kozijnvakken aan de andere zijde volgen de afzonderlijke penanten. De blinde woningscheidende zijwanden blijven dicht. Het model heeft 10 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track10_Sphere_00125/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track10_Sphere_00129/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track10_Sphere_00118/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track10_Sphere_00124/equirectangular/panorama_4000.jpg"],
 });

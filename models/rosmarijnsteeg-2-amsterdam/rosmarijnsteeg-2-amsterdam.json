@@ -1,0 +1,56 @@
+{
+  "name": "Rosmarijnsteeg 2 (Amsterdam)",
+  "file": "rosmarijnsteeg-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121112.78,
+    487070.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.198,
+  "groundSamplePoints": [
+    [
+      0.918,
+      -4.016
+    ],
+    [
+      1.981,
+      -3.715
+    ],
+    [
+      -0.144,
+      -4.318
+    ],
+    [
+      1.205,
+      -5.027
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175673"
+  ],
+  "description": "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het model heeft 1 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.208,
+    "highestPointM": 12.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00918/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004419?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175673"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rosmarijnsteeg-2-amsterdam-1-1000.stl"
+  ]
+}

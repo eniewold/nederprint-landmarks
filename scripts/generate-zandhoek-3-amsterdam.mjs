@@ -1,0 +1,111 @@
+// Zandhoek 3 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175611",
+  origin: [121140.92,488969.34],
+  groundHeight: 44.483,
+  groundSamplePoints: [[8.684,0.361],[8.779,1.446],[8.589,-0.724],[9.73,0.27]],
+  groundNapM: 1.493,
+  parts: [
+  {
+    vertices: [
+      [7.148,-1.688,-0.55],
+      [-7.267,-2.573,-0.55],
+      [-7.704,1.4,-0.55],
+      [-3.006,1.895,-0.55],
+      [7.528,2.653,-0.55],
+      [-3.31,1.863,-0.55],
+      [-3.016,-2.312,-0.55],
+      [7.333,0.425,-0.55],
+      [7.148,-1.688,9.416],
+      [7.333,0.425,13.538],
+      [-3.31,1.863,3.018],
+      [-7.704,1.4,2.949],
+      [-3.006,1.895,9.559],
+      [-3.31,1.863,9.573],
+      [7.528,2.653,9.682],
+      [-7.267,-2.573,3.016],
+      [-3.155,-0.33,13.419],
+      [-3.155,-0.33,3.053],
+      [-3.016,-2.312,3.086],
+      [-3.016,-2.312,9.511],
+    ],
+    faces: [
+      [5,1,2],
+      [6,5,3],
+      [3,4,7],
+      [3,0,6],
+      [1,5,6],
+      [0,3,7],
+      [7,9,8],
+      [8,0,7],
+      [2,11,5],
+      [10,5,11],
+      [10,13,12],
+      [3,5,10],
+      [10,12,3],
+      [3,12,4],
+      [14,4,12],
+      [4,14,7],
+      [9,7,14],
+      [11,2,1],
+      [1,15,11],
+      [19,17,18],
+      [17,19,16],
+      [13,10,17],
+      [17,16,13],
+      [15,1,6],
+      [6,18,15],
+      [18,6,0],
+      [18,8,19],
+      [8,18,0],
+      [14,12,9],
+      [16,9,12],
+      [13,16,12],
+      [10,11,17],
+      [18,17,15],
+      [15,17,11],
+      [16,8,9],
+      [8,16,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.149,-1.691],[7.529,2.649]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.82,0.72],[4.9,6.95,0.58],[7.85,9.9,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.54,
+    sill: true,
+    ledge: 4.34,
+    top: {"center":2.18,"width":3.28,"peak":15.5,"eave":10.39,"form":"hals","depth":0.17},
+  },
+  {
+    line: [[-7.703,1.396],[-7.266,-2.577]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.29,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "zandhoek-3-amsterdam",
+  name: "Zandhoek 3 (Amsterdam)",
+  description: "Zandhoek 3 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00580/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005549?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

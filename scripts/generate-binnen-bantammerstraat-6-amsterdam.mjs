@@ -1,0 +1,113 @@
+// Binnen Bantammerstraat 6 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171489",
+  origin: [121946.91,487444.6],
+  groundHeight: 45.029,
+  groundSamplePoints: [[3.793,4.618],[2.986,5.156],[4.601,4.08],[4.375,5.492]],
+  groundNapM: 2.039,
+  parts: [
+  {
+    vertices: [
+      [-4.499,-2.183,-0.55],
+      [1.429,4.574,-0.55],
+      [4.66,2.423,-0.55],
+      [-1.232,-4.297,-0.55],
+      [-1.639,-4.742,-0.55],
+      [-1.281,-4.351,-0.55],
+      [-3.892,-1.491,-0.55],
+      [3.144,3.432,-0.55],
+      [-3.892,-1.491,2.023],
+      [-4.499,-2.183,1.257],
+      [-3.892,-1.491,10.698],
+      [-2.77,-3.283,1.293],
+      [-2.77,-3.283,13.509],
+      [-2.77,-3.283,13.546],
+      [-1.281,-4.351,1.312],
+      [-1.281,-4.351,10.992],
+      [-1.232,-4.297,10.992],
+      [3.144,3.432,13.665],
+      [1.429,4.574,10.819],
+      [4.66,2.423,11.14],
+      [-1.639,-4.742,1.242],
+    ],
+    faces: [
+      [7,6,1],
+      [7,2,3],
+      [0,5,4],
+      [5,0,6],
+      [6,7,3],
+      [6,3,5],
+      [9,6,0],
+      [6,9,8],
+      [10,8,11],
+      [11,12,10],
+      [15,11,14],
+      [12,15,13],
+      [11,15,12],
+      [3,16,14],
+      [14,5,3],
+      [15,14,16],
+      [1,18,7],
+      [17,7,18],
+      [7,17,19],
+      [19,2,7],
+      [20,0,4],
+      [0,20,9],
+      [2,19,16],
+      [16,3,2],
+      [5,14,20],
+      [20,4,5],
+      [12,13,17],
+      [8,1,6],
+      [8,10,18],
+      [1,8,18],
+      [11,8,9],
+      [20,14,11],
+      [11,9,20],
+      [16,19,13],
+      [13,15,16],
+      [17,13,19],
+      [17,10,12],
+      [10,17,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.66,2.419],[1.43,4.57]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.28,0.72],[5.36,7.79,0.58],[8.69,11.13,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.77,
+    sill: true,
+    ledge: 4.8,
+  },
+  {
+    line: [[-4.499,-2.186],[-1.638,-4.746]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,4.31,0.72],[5.39,7.85,0.58],[8.75,11.21,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "binnen-bantammerstraat-6-amsterdam",
+  name: "Binnen Bantammerstraat 6 (Amsterdam)",
+  description: "Binnen Bantammerstraat 6 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00617/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002939?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Verversstraat 38 (Amsterdam)",
+  "file": "verversstraat-38-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121698.7,
+    486832.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.212,
+  "groundSamplePoints": [
+    [
+      4.68,
+      -3.037
+    ],
+    [
+      4.049,
+      -3.95
+    ],
+    [
+      5.311,
+      -2.125
+    ],
+    [
+      5.543,
+      -3.635
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178367"
+  ],
+  "description": "Verversstraat 38 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.222,
+    "highestPointM": 9.89
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005281?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178367"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "verversstraat-38-amsterdam-1-1000.stl"
+  ]
+}

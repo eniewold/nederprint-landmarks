@@ -1,0 +1,110 @@
+// Karthuizersdwarsstraat 18 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173159",
+  origin: [120537.35,488037.61],
+  groundHeight: 43.78,
+  groundSamplePoints: [[5.71,1.072],[5.271,3.787],[6.149,-1.643],[6.747,1.239]],
+  groundNapM: 0.79,
+  parts: [
+  {
+    vertices: [
+      [-5.289,4.253,-0.55],
+      [3.5,6.286,-0.55],
+      [5.255,-4.572,-0.55],
+      [-3.631,-6.008,-0.55],
+      [5.111,-3.682,-0.55],
+      [-1.305,-5.633,-0.55],
+      [-2.335,4.938,-0.55],
+      [-2.335,4.938,12.794],
+      [-2.335,4.938,10.225],
+      [-1.309,-5.581,10.129],
+      [-1.309,-5.581,12.785],
+      [-5.289,4.253,10.335],
+      [5.111,-3.682,14.077],
+      [5.111,-3.682,12.858],
+      [-1.309,-5.581,14.131],
+      [3.5,6.286,12.859],
+      [-3.631,-6.008,10.215],
+      [5.255,-4.572,14.346],
+      [-1.305,-5.633,10.128],
+      [-1.305,-5.633,14.146],
+    ],
+    faces: [
+      [4,2,5],
+      [5,3,0],
+      [4,6,1],
+      [6,4,5],
+      [6,5,0],
+      [10,8,9],
+      [8,10,7],
+      [0,11,8],
+      [8,6,0],
+      [10,14,13],
+      [12,13,14],
+      [8,7,15],
+      [1,6,8],
+      [8,15,1],
+      [1,15,13],
+      [13,4,1],
+      [16,0,3],
+      [0,16,11],
+      [13,12,17],
+      [2,4,13],
+      [13,17,2],
+      [18,3,5],
+      [3,18,16],
+      [10,9,18],
+      [10,19,14],
+      [19,10,18],
+      [18,5,2],
+      [18,17,19],
+      [17,18,2],
+      [7,10,13],
+      [13,15,7],
+      [11,16,9],
+      [9,8,11],
+      [18,9,16],
+      [12,14,17],
+      [19,17,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.255,-4.573],[3.5,6.286]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.53,3.02,0.628],[4.21,6.19,0.628],[7.2,9.18,0.628],[10.19,12.18,0.628]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.82,
+    sill: false,
+    ledge: 3.54,
+  },
+  {
+    line: [[-5.289,4.253],[-3.63,-6.009]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,3.18,0.605],[4.37,6.46,0.605],[7.47,9.55,0.605]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "karthuizersdwarsstraat-18-amsterdam",
+  name: "Karthuizersdwarsstraat 18 (Amsterdam)",
+  description: "Karthuizersdwarsstraat 18 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track45_Sphere_00014/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003968?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Palmdwarsstraat 16–26 (Amsterdam)",
+  "file": "palmdwarsstraat-1626-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120707.24,
+    488302.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.395,
+  "groundSamplePoints": [
+    [
+      -2.841,
+      8.062
+    ],
+    [
+      -6.197,
+      7.218
+    ],
+    [
+      0.514,
+      8.905
+    ],
+    [
+      -3.097,
+      9.08
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172568"
+  ],
+  "description": "Palmdwarsstraat 16–26 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.405,
+    "highestPointM": 13.95
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004797?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172568"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "palmdwarsstraat-1626-amsterdam-1-1000.stl"
+  ]
+}

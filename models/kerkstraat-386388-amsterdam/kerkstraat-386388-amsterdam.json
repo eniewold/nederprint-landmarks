@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 386–388 (Amsterdam)",
+  "file": "kerkstraat-386388-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121844.48,
+    486246.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.47,
+  "groundSamplePoints": [
+    [
+      -2.104,
+      7.045
+    ],
+    [
+      1.373,
+      8.084
+    ],
+    [
+      -5.581,
+      6.006
+    ],
+    [
+      -2.405,
+      8.051
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172019"
+  ],
+  "description": "Kerkstraat 386–388 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.48,
+    "highestPointM": 13.63
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01308/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172019"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-386388-amsterdam-1-1000.stl"
+  ]
+}

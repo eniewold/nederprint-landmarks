@@ -1,0 +1,55 @@
+{
+  "name": "Westerdok 4–318 (Amsterdam)",
+  "file": "westerdok-4318-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121294.04,
+    488559.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 46.357,
+  "groundSamplePoints": [
+    [
+      40.677,
+      -7.506
+    ],
+    [
+      40.596,
+      -8.553
+    ],
+    [
+      3.671,
+      -5.037
+    ],
+    [
+      20.616,
+      -6.406
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012184746"
+  ],
+  "description": "Westerdok 4–318 in Amsterdam. 13 uitgewerkte gevels. De eerste gevel heeft 30 raamassen.",
+  "realWorld": {
+    "groundNapM": 3.367,
+    "highestPointM": 37.03
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002129?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012184746"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerdok-4318-amsterdam-1-1000.stl"
+  ]
+}

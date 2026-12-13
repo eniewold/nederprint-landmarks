@@ -1,0 +1,111 @@
+// Vinkenstraat 119 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173473",
+  origin: [120835.2,488465.68],
+  groundHeight: 43.933,
+  groundSamplePoints: [[3.192,-2.87],[4.9,-0.995],[1.484,-4.746],[3.969,-3.577]],
+  groundNapM: 0.943,
+  parts: [
+  {
+    vertices: [
+      [5.61,1.794,-0.55],
+      [-1.221,-5.71,-0.55],
+      [-5.601,-1.714,-0.55],
+      [1.255,5.697,-0.55],
+      [2.101,4.939,-0.55],
+      [3.438,3.741,-0.55],
+      [4.69,2.619,-0.55],
+      [-2.056,-4.948,-0.55],
+      [-3.34,-3.777,-0.55],
+      [-4.624,-2.605,-0.55],
+      [3.438,3.741,13.402],
+      [2.101,4.939,10.417],
+      [1.255,5.697,10.34],
+      [-5.601,-1.714,10.379],
+      [-2.056,-4.948,10.357],
+      [-1.221,-5.71,10.171],
+      [5.61,1.794,10.294],
+      [4.69,2.619,10.497],
+      [-3.34,-3.777,13.359],
+      [-4.624,-2.605,10.469],
+    ],
+    faces: [
+      [9,3,4],
+      [7,6,0],
+      [0,1,7],
+      [5,9,4],
+      [3,9,2],
+      [8,6,7],
+      [9,5,8],
+      [6,8,5],
+      [4,11,5],
+      [10,5,11],
+      [12,3,2],
+      [2,13,12],
+      [15,7,1],
+      [7,15,14],
+      [0,16,15],
+      [15,1,0],
+      [6,17,16],
+      [16,0,6],
+      [14,8,7],
+      [8,14,18],
+      [5,10,17],
+      [17,6,5],
+      [19,9,8],
+      [8,18,19],
+      [13,2,9],
+      [9,19,13],
+      [3,12,4],
+      [11,4,12],
+      [14,15,16],
+      [16,17,14],
+      [19,10,11],
+      [10,19,18],
+      [14,17,18],
+      [10,18,17],
+      [13,19,12],
+      [11,12,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.61,1.79],[1.255,5.693]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.74,0.622],[4.82,6.81,0.58],[7.71,9.7,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.34,
+    sill: true,
+    ledge: 4.26,
+    top: {"center":2.92,"width":4.77,"peak":13.4,"eave":10.19,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-1.222,-5.713],[5.61,1.79]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,3.7,0.594],[4.78,6.74,0.58],[7.64,9.6,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "vinkenstraat-119-amsterdam",
+  name: "Vinkenstraat 119 (Amsterdam)",
+  description: "Vinkenstraat 119 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track07_Sphere_00020/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005294?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

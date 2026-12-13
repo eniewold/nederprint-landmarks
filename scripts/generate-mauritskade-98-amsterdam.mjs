@@ -1,6 +1,6 @@
 // Mauritskade 98 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012152395",
@@ -53,22 +53,36 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-0.142,7.343],[-7.345,0.354]],
-    margin: 0.24,
-    bays: 5,
+    line: [[-0.145,7.343],[-7.348,0.353]],
+    bays: 4,
+    margin: 0.42,
     entrance: 2,
-    storeys: [[0.53,4.03,0.72],[5.11,7.3,0.58],[8.2,10.39,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 11.03,
+    storeys: [[0.81,3.93,0.57,4,0.37],[4.95,7.25,0.57,4,0],[8.27,10.58,0.57,4,0]],
+    depth: 0.41,
+    bands: [4.52,11.08],
     sill: true,
-    ledge: 4.55,
+    pilasters: 0,
+  },
+  {
+    line: [[0.146,-7.354],[7.342,-0.358]],
+    bays: 4,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.93,0.57,4,0.37],[4.95,7.25,0.57,4,0],[8.27,10.58,0.57,4,0]],
+    depth: 0.41,
+    bands: [4.52,11.08],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "mauritskade-98-amsterdam",
   name: "Mauritskade 98",
-  description: "De gevel aan de waterzijde is circa 10,04 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 3 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00730/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00730/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003660/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003666/equirectangular/panorama_4000.jpg"],
 });

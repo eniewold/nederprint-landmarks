@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 623 (Amsterdam)",
+  "file": "prinsengracht-623-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120661.6,
+    486746.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.938,
+  "groundSamplePoints": [
+    [
+      0.362,
+      5.769
+    ],
+    [
+      -2.047,
+      5.901
+    ],
+    [
+      2.772,
+      5.637
+    ],
+    [
+      0.42,
+      6.817
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168869"
+  ],
+  "description": "Prinsengracht 623 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": -0.052,
+    "highestPointM": 10.59
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168869"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-623-amsterdam-1-1000.stl"
+  ]
+}

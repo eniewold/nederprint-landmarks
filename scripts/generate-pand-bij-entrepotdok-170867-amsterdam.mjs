@@ -1,6 +1,8 @@
-// Pand bij Entrepotdok (170867) in Amsterdam. RD-assen, lokale meters.
+// ARTIS · Bijgebouw aan de kade (Amsterdam) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { rokinBuilding } from "./rokin-zuid.mjs";
+import { closeRoofContacts } from "./stationsomgeving.mjs";
+import { dome, hull, prism } from "./efteling-kit.mjs";
 
 const survey = {
   id: "0363100012170867",
@@ -101,22 +103,75 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[5.339,2.651],[-1.522,5.951]],
-    margin: 0.24,
+    line: [[1.527,-5.948],[5.422,2.848]],
+    storeys: [[0.62,2.3,0.66]],
     bays: 3,
+    arch: 0.22,
     entrance: 1,
-    storeys: [[0.53,2.18,0.72]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: null,
-    sill: false,
-    ledge: null,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-1.355,5.871],[-5.145,-2.961]],
+    storeys: [[0.62,2.18,0.66]],
+    bays: 3,
+    arch: 0.22,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[5.422,2.848],[-1.355,5.871]],
+    storeys: [[0.62,2.37,0.66]],
+    bays: 2,
+    arch: 0.22,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-5.145,-2.961],[1.527,-5.948]],
+    storeys: [[0.62,2.18,0.66]],
+    bays: 2,
+    arch: 0.22,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
-  slug: "pand-bij-entrepotdok-170867-amsterdam",
-  name: "Pand bij Entrepotdok (170867)",
-  description: "De gevel aan de waterzijde is circa 7,61 m breed. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000807/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+// De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.
+const details = [
+];
+const building = rokinBuilding({
+  ...closeRoofContacts(survey, details),
+  ring: facades.flatMap(({ line }) => line),
 });
+facades.forEach((face, i) => {
+  const side = building.wall(2 * i, 2 * i + 1);
+  const { bays, storeys, entrance, margin, depth, bands, arch, pilasters } = face;
+  const pitch = (side.width - 2 * margin) / bays;
+  for (const [j, [low, high, ratio]] of storeys.entries()) {
+    for (let k=0; k<bays; k++) {
+      const door = j === 0 && k === entrance;
+      const x = margin + (k + 0.5) * pitch;
+      side.opening(x, pitch * ratio, door ? 0.12 : low, high, depth, j ? 0 : arch);
+    }
+  }
+  for(const z of bands) side.band(margin, side.width-margin, z-.52, z, .24);
+  if(pilasters) side.pilasters(pilasters, .58, storeys.at(-1)[1]+.23, .62);
+});
+await building.save(
+  "pand-bij-entrepotdok-170867-amsterdam",
+  "ARTIS · Bijgebouw aan de kade (Amsterdam)",
+  "ARTIS · Bijgebouw aan de kade in Amsterdam. De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.",
+  ["https://monumentenregister.cultureelerfgoed.nl/complexen/518277","https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf","https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000807/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://service.pdok.nl/lv/bag/wfs/v2_0","https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0","https://service.pdok.nl/rws/ahn/wcs/v1_0","https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170867"],
+);

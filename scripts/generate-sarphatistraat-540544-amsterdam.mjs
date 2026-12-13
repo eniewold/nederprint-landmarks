@@ -1,6 +1,6 @@
 // Sarphatistraat 540–544 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180669",
@@ -221,23 +221,36 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[0.186,6.567],[-6.09,2.435]],
-    margin: 0.24,
-    bays: 3,
+    line: [[-0.183,-6.561],[6.096,-2.434]],
+    bays: 2,
+    margin: 0.42,
     entrance: 1,
-    storeys: [[0.53,3.01,0.72],[4.2,6.17,0.65],[7.18,9.14,0.65],[10.15,12.12,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 12.76,
-    sill: false,
-    ledge: 3.53,
-    top: {"center":3.76,"width":6.43,"peak":15.15,"eave":12.61,"form":"tuit","depth":0.17},
+    storeys: [[0.81,2.86,0.74,2,0],[3.88,5.56,0.74,2,0],[6.58,8.26,0.74,2,0],[9.28,10.96,0.74,2,0],[11.98,13.66,0.74,2,0]],
+    depth: 0.41,
+    bands: [3.45,14.16],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[0.183,6.566],[-6.093,2.435]],
+    bays: 2,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.25,0.74,2,0],[4.27,6.2,0.74,2,0],[7.22,9.14,0.74,2,0],[10.16,12.08,0.74,2,0]],
+    depth: 0.41,
+    bands: [3.84,12.58],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "sarphatistraat-540544-amsterdam",
   name: "Sarphatistraat 540–544",
-  description: "De gevel aan de waterzijde is circa 7,51 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00463/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00463/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00466/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00460/equirectangular/panorama_4000.jpg"],
 });

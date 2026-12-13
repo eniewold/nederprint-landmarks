@@ -1,0 +1,55 @@
+{
+  "name": "Oosteinde 21 (Amsterdam)",
+  "file": "oosteinde-21-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121934.35,
+    485798
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.825,
+  "groundSamplePoints": [
+    [
+      -8.111,
+      -1.923
+    ],
+    [
+      -7.774,
+      -3.33
+    ],
+    [
+      -8.449,
+      -0.515
+    ],
+    [
+      -9.132,
+      -2.168
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182310"
+  ],
+  "description": "Oosteinde 21 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.835,
+    "highestPointM": 14.8
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004725?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182310"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oosteinde-21-amsterdam-1-1000.stl"
+  ]
+}

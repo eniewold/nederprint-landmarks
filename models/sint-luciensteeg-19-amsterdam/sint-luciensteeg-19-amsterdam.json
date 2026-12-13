@@ -1,0 +1,56 @@
+{
+  "name": "Sint Luciënsteeg 19 (Amsterdam)",
+  "file": "sint-luciensteeg-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121209.72,
+    487084.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.092,
+  "groundSamplePoints": [
+    [
+      0.314,
+      -4.675
+    ],
+    [
+      -0.272,
+      -4.804
+    ],
+    [
+      0.9,
+      -4.545
+    ],
+    [
+      0.374,
+      -4.948
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175957"
+  ],
+  "description": "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.102,
+    "highestPointM": 13.49
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001659/pano_0000_000167/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005016?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175957"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-luciensteeg-19-amsterdam-1-1000.stl"
+  ]
+}

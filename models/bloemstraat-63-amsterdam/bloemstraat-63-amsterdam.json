@@ -1,0 +1,56 @@
+{
+  "name": "Bloemstraat 63 (Amsterdam)",
+  "file": "bloemstraat-63-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120500.65,
+    487455.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.517,
+  "groundSamplePoints": [
+    [
+      -2.491,
+      6.535
+    ],
+    [
+      -1.466,
+      6.919
+    ],
+    [
+      -3.516,
+      6.152
+    ],
+    [
+      -2.859,
+      7.519
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169086"
+  ],
+  "description": "Bloemstraat 63 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.527,
+    "highestPointM": 13.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00879/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002959?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169086"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bloemstraat-63-amsterdam-1-1000.stl"
+  ]
+}

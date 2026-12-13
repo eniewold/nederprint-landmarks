@@ -1,0 +1,56 @@
+{
+  "name": "Langestraat 41 (Amsterdam)",
+  "file": "langestraat-41-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121248.33,
+    487856.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.702,
+  "groundSamplePoints": [
+    [
+      -3.395,
+      2.178
+    ],
+    [
+      -2.603,
+      3.58
+    ],
+    [
+      -4.187,
+      0.775
+    ],
+    [
+      -4.309,
+      2.694
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167936"
+  ],
+  "description": "Langestraat 41 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.712,
+    "highestPointM": 15.44
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00990/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004126?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167936"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "langestraat-41-amsterdam-1-1000.stl"
+  ]
+}

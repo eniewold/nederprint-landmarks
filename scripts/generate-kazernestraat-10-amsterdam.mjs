@@ -1,0 +1,135 @@
+// Kazernestraat 10 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012170862",
+  origin: [123269.83,486356.08],
+  groundHeight: 44.182,
+  groundSamplePoints: [[5.549,5.42],[6.58,4.383],[4.518,6.457],[6.294,6.16]],
+  groundNapM: 1.192,
+  parts: [
+  {
+    vertices: [
+      [2.526,6.542,-0.55],
+      [6.651,2.393,-0.55],
+      [-1.958,-6.172,-0.55],
+      [-3.904,-4.217,-0.55],
+      [-4.754,-5.064,-0.55],
+      [-6.934,-2.874,-0.55],
+      [1.23,5.252,-0.55],
+      [5.442,1.191,-0.55],
+      [-1.751,-5.967,-0.55],
+      [-6.244,-2.186,-0.55],
+      [2.526,6.542,12.751],
+      [1.23,5.252,15.953],
+      [-4.754,-5.064,12.768],
+      [-3.904,-4.217,13.575],
+      [-1.958,-6.172,13.641],
+      [-1.751,-5.967,13.837],
+      [6.651,2.393,12.792],
+      [-6.934,-2.874,12.693],
+      [-6.244,-2.186,13.348],
+      [-6.244,-2.186,16.36],
+      [5.442,1.191,15.898],
+      [5.442,1.191,15.774],
+      [3.474,3.035,15.925],
+      [-1.751,-5.967,16.29],
+    ],
+    faces: [
+      [7,0,1],
+      [3,8,2],
+      [9,4,5],
+      [3,9,6],
+      [0,7,6],
+      [8,3,7],
+      [4,9,3],
+      [6,7,3],
+      [6,11,10],
+      [10,0,6],
+      [12,4,3],
+      [3,13,12],
+      [13,3,2],
+      [2,14,13],
+      [14,2,8],
+      [8,15,14],
+      [0,10,1],
+      [16,1,10],
+      [17,5,4],
+      [4,12,17],
+      [18,19,11],
+      [6,9,18],
+      [18,11,6],
+      [5,17,9],
+      [18,9,17],
+      [21,22,20],
+      [16,7,1],
+      [7,16,21],
+      [15,8,7],
+      [21,20,23],
+      [21,15,7],
+      [15,21,23],
+      [19,18,15],
+      [15,23,19],
+      [11,22,10],
+      [16,10,21],
+      [22,21,10],
+      [13,14,15],
+      [17,12,18],
+      [13,15,18],
+      [13,18,12],
+      [22,11,19],
+      [23,20,22],
+      [22,19,23],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.651,2.393],[2.526,6.542]],
+    bays: 2,
+    margin: 0.42,
+    entrance: 1,
+    storeys: [[0.81,3.53,0.57,2,0.37],[4.55,6.68,0.57,2,0],[7.7,9.83,0.57,2,0],[10.85,12.98,0.57,2,0]],
+    depth: 0.41,
+    bands: [4.12,13.48],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-6.934,-2.874],[-4.754,-5.064]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.34,0.57,1,0.37],[4.37,6.36,0.57,1,0],[7.38,9.37,0.57,1,0],[10.39,12.38,0.57,1,0]],
+    depth: 0.29,
+    bands: [12.88],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[-3.904,-4.217],[-1.958,-6.172]],
+    bays: 1,
+    margin: 0.45,
+    entrance: -1,
+    storeys: [[0.81,3.36,0.57,1,0.37],[4.38,6.44,0.57,1,0],[7.46,9.52,0.57,1,0],[10.54,12.6,0.57,1,0],[13.62,15.68,0.57,1,0]],
+    depth: 0.29,
+    bands: [16.18],
+    sill: false,
+    pilasters: 0,
+  },
+];
+
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "kazernestraat-10-amsterdam",
+  name: "Kazernestraat 10 (Amsterdam)",
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00594/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003981?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00596/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00591/equirectangular/panorama_4000.jpg"],
+});

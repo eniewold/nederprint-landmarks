@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwezijds Voorburgwal 249 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-249-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121262.34,
+    487210.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.351,
+  "groundSamplePoints": [
+    [
+      12.103,
+      2.725
+    ],
+    [
+      12.077,
+      1.453
+    ],
+    [
+      12.129,
+      3.997
+    ],
+    [
+      13.152,
+      2.704
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175315"
+  ],
+  "description": "Nieuwezijds Voorburgwal 249 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.361,
+    "highestPointM": 12.4
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175315"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-249-amsterdam-1-1000.stl"
+  ]
+}

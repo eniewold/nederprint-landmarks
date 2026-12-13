@@ -1,0 +1,128 @@
+// Nieuwezijds Voorburgwal 258 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012175965",
+  origin: [121159.07,487216.84],
+  groundHeight: 43.51,
+  groundSamplePoints: [[9.59,1.924],[9.62,3.231],[9.56,0.616],[10.639,1.9]],
+  groundNapM: 0.52,
+  parts: [
+  {
+    vertices: [
+      [-7.912,-4.248,-0.55],
+      [-8.741,0.721,-0.55],
+      [-5.638,1.581,-0.55],
+      [-5.412,0.761,-0.55],
+      [8.297,4.558,-0.55],
+      [8.177,-0.671,-0.55],
+      [-4.653,0.971,-0.55],
+      [6.917,4.176,-0.55],
+      [7.293,-0.868,-0.55],
+      [-4.088,-3.398,-0.55],
+      [-8.741,0.721,11.366],
+      [-7.912,-4.248,11.2],
+      [-5.412,0.761,11.275],
+      [-5.638,1.581,11.305],
+      [8.177,-0.671,11.199],
+      [8.297,4.558,11.364],
+      [-4.088,-3.398,11.119],
+      [-4.653,0.971,14.531],
+      [-4.653,0.971,11.26],
+      [-4.161,-2.832,11.137],
+      [-4.161,-2.832,13.207],
+      [-4.161,-2.832,14.557],
+      [7.24,-0.16,13.358],
+      [7.24,-0.16,14.404],
+      [6.917,4.176,14.372],
+      [6.917,4.176,14.449],
+      [6.939,3.878,14.374],
+      [7.293,-0.868,13.18],
+      [-4.088,-3.398,13.064],
+    ],
+    faces: [
+      [3,1,2],
+      [5,7,4],
+      [7,5,8],
+      [3,9,0],
+      [1,3,0],
+      [7,8,6],
+      [6,9,3],
+      [9,6,8],
+      [11,1,0],
+      [1,11,10],
+      [2,13,12],
+      [12,3,2],
+      [1,10,13],
+      [13,2,1],
+      [4,15,14],
+      [14,5,4],
+      [16,0,9],
+      [0,16,11],
+      [20,18,19],
+      [20,21,17],
+      [18,20,17],
+      [23,20,22],
+      [20,23,21],
+      [24,25,15],
+      [4,7,15],
+      [24,15,7],
+      [25,24,26],
+      [22,26,23],
+      [14,8,5],
+      [8,14,27],
+      [16,9,8],
+      [16,27,28],
+      [27,16,8],
+      [3,12,18],
+      [18,6,3],
+      [28,19,16],
+      [19,28,20],
+      [18,17,24],
+      [7,6,18],
+      [18,24,7],
+      [15,25,26],
+      [27,14,22],
+      [15,26,22],
+      [15,22,14],
+      [27,22,20],
+      [20,28,27],
+      [10,11,12],
+      [12,13,10],
+      [19,18,12],
+      [16,19,11],
+      [19,12,11],
+      [21,23,17],
+      [24,17,26],
+      [26,17,23],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[8.18,-0.66],[8.3,4.57]],
+    bays: 2,
+    margin: 0.04,
+    entrance: 1,
+    storeys: [[0.48,3.16,0.79,2,0.32],[4.18,6.03,0.61,2,0],[7.05,8.91,0.61,2,0],[9.93,11.78,0.61,2,0]],
+    depth: 0.48,
+    bands: [3.75,12.28],
+    sill: true,
+    pilasters: 0,
+  },
+];
+
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "nieuwezijds-voorburgwal-258-amsterdam",
+  name: "Nieuwezijds Voorburgwal 258 (Amsterdam)",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 1 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00859/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

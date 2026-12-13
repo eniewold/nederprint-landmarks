@@ -1,0 +1,56 @@
+{
+  "name": "Utrechtsestraat 133 (Amsterdam)",
+  "file": "utrechtsestraat-133-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121771.16,
+    486083.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.434,
+  "groundSamplePoints": [
+    [
+      -10.762,
+      -2.805
+    ],
+    [
+      -10.56,
+      -3.736
+    ],
+    [
+      -10.965,
+      -1.874
+    ],
+    [
+      -11.788,
+      -3.028
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182668"
+  ],
+  "description": "Utrechtsestraat 133 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.444,
+    "highestPointM": 13.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01156/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182668"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsestraat-133-amsterdam-1-1000.stl"
+  ]
+}

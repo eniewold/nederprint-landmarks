@@ -1,0 +1,55 @@
+{
+  "name": "Enge Kerksteeg 1 (Amsterdam)",
+  "file": "enge-kerksteeg-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121667.4,
+    487547.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.512,
+  "groundSamplePoints": [
+    [
+      -2.373,
+      -4.794
+    ],
+    [
+      -1.299,
+      -5.365
+    ],
+    [
+      -3.447,
+      -4.224
+    ],
+    [
+      -2.866,
+      -5.721
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172027"
+  ],
+  "description": "Enge Kerksteeg 1 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.522,
+    "highestPointM": 14.07
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002837?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172027"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "enge-kerksteeg-1-amsterdam-1-1000.stl"
+  ]
+}

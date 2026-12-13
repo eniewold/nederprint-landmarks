@@ -1,23 +1,19 @@
-# Geschutswerf 14–26 (Amsterdam)
+# Geschutswerf 14–26, Amsterdam
 
-De gevel aan de waterzijde is circa 30,86 m breed met een uitstekende daklijst. Het model heeft 10 vensterassen en 1 bouwlaag aan deze zijde.
+Dit model vervangt `NL.IMBAG.Pand.0363100012165818` in stadsdeel Centrum. Het lokale nulpunt ligt op RD (123303.26, 486617.15). X wijst naar het oosten en Y naar het noorden. De plaatsing gebruikt grondmetingen van de 3D Basisvoorziening, met een lokaal peil van circa NAP +1.91 m.
 
-## Positie en vorm
+## Model
 
-Het model vervangt `NL.IMBAG.Pand.0363100012165818`. De oorsprong is RD 123303.26 / 486617.15. De lokale X-as wijst oostwaarts, de Y-as noordwaarts. De straat ligt op 44.895 m in het PDOK-hoogtestelsel. De voet steekt 0,55 m in het terrein.
+Het dak en de gevelvlakken volgen AHN. Beide langgerekte loodsen zijn afzonderlijk voorzien van een reeks brede nissen en een eigen indeling op de koppen. Het gemeentelijke straatbeeld is als referentie gebruikt. Bij onvoldoende zicht of contrast is de raamverdeling geschat uit de gevelmaten en het bouwjaar. Er zijn 8 gevelvlakken uitgewerkt. Het eerste vlak is 31.0 m breed en heeft één laag met 8 raamassen. De ramen zijn blinde nissen met afgeschuinde bovendorpels.
 
-De bouwmassa bestaat uit bewerkte [AHN-vlakken](https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=123241,486570,123366,486663&WIDTH=250&HEIGHT=186&FORMAT=GeoTIFF) met 2 bouwdelen. De BAG-contour bepaalt de plaatsing. De hoogste vijf procent van het bemonsterde AHN-dak ligt vanaf 6.5 m boven het gekozen maaiveld. Alleen de twee loodsen met gefaseerde dwarskap en nok op 6,86 m komen boven het erf uit. De 3DBAG-meetstrook langs de achterrand op 15 m behoort aan een belending. AHN6 bevestigt dat de stroken tussen en voor de loodsen open zijn.
+## Weggelaten en vereenvoudigd
 
-## Gevel en aannames
+De gevelritmes en de hoogten van de openingen zijn benaderingen op 1:1000. Delen die achter andere panden of bomen liggen, volgen de zichtbare delen en de dakvoet. Fijne roeden, ornamenten en andere details onder de printmaat zijn weggelaten.
 
-De gevelverdeling is een benadering op basis van de gemeten gevelbreedte, het dakprofiel en een automatisch geprojecteerd [gemeentelijk panorama](https://t1.data.amsterdam.nl/panorama/2016/06/07/TMX7315120208-000070/pano_0000_000286/equirectangular/panorama_4000.jpg) van 2016-06-07. Onzekere aantallen zijn geschat uit de maatvoering. De diepte van de vensters, de positie van de deur en de lijstprofielen zijn vereenvoudigd voor de print.
+## Controle
 
-## Weggelaten en controle
+`node scripts/generate-geschutswerf-1426-amsterdam.mjs` genereert de GLB, het catalogusbestand en `geschutswerf-1426-amsterdam-1-1000.stl` zonder netwerkverzoeken. Het model meet op 1:1000 circa 109.5 × 72 × 7.4 mm. De STL telt 1280 driehoeken. De twee exports zijn vergeleken op reproduceerbaarheid en gecontroleerd op gesloten randen en overhang. Manifold geeft `NoError`.
 
-Fijne raamroeden, opschriften en losse stoepobjecten vallen weg op printschaal. Blinde en gedeelde muren blijven vlak. Onduidelijke details aan de achterzijde zijn niet afzonderlijk uitgewerkt. Bij de geometriecontrole zijn de voet, de gesloten randen en de overhang van de GLB en STL getoetst. De controle op herhaalbaarheid vergelijkt de bestanden byte voor byte.
+## Bronnen
 
-## Genereren
-
-`node scripts/generate-geschutswerf-1426-amsterdam.mjs` bouwt met `grachtenpand.mjs`, `rokin-zuid.mjs` en `efteling-kit.mjs` de bestanden `geschutswerf-1426-amsterdam.glb`, `geschutswerf-1426-amsterdam.json` en `geschutswerf-1426-amsterdam-1-1000.stl`. De STL op schaal 1:1000 meet 109.5 × 72 × 7.4 mm en bevat 246 driehoeken. Manifold-status is `NoError`.
-
-AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour. De overige bronnen zijn de BAG, de PDOK-luchtfoto, het AHN en de panoramabeelden van Amsterdam. De bronlinks staan in het catalogusbestand.
+AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour. De BAG, de PDOK-luchtfoto en het AHN zijn gebruikt voor de ruimtelijke controle. De specifieke bronlinks staan in [geschutswerf-1426-amsterdam.json](geschutswerf-1426-amsterdam.json).

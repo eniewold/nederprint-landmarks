@@ -1,0 +1,56 @@
+{
+  "name": "Frederiksplein 15 (Amsterdam)",
+  "file": "frederiksplein-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121822.57,
+    486047.09
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.567,
+  "groundSamplePoints": [
+    [
+      3.828,
+      -10.279
+    ],
+    [
+      3.36,
+      -11.526
+    ],
+    [
+      2.578,
+      -11.771
+    ],
+    [
+      4.142,
+      -11.281
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171784"
+  ],
+  "description": "Frederiksplein 15 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.577,
+    "highestPointM": 10.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01517/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002909?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171784"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "frederiksplein-15-amsterdam-1-1000.stl"
+  ]
+}

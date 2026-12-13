@@ -1,0 +1,54 @@
+{
+  "name": "Egelantiersstraat 155 (Amsterdam)",
+  "file": "egelantiersstraat-155-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120374.46,
+    487666.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.378,
+  "groundSamplePoints": [
+    [
+      -3.179,
+      9.098
+    ],
+    [
+      -2.076,
+      9.436
+    ],
+    [
+      -4.283,
+      8.76
+    ],
+    [
+      -3.487,
+      10.102
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174622"
+  ],
+  "description": "Egelantiersstraat 155 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.388,
+    "highestPointM": 10.63
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00805/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002804?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "egelantiersstraat-155-amsterdam-1-1000.stl"
+  ]
+}

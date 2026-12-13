@@ -1,0 +1,117 @@
+// Tuinstraat 102 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168847",
+  origin: [120647.45,487828.37],
+  groundHeight: 44.026,
+  groundSamplePoints: [[3.717,1.317],[2.228,5.535],[5.206,-2.9],[4.707,1.667]],
+  groundNapM: 1.036,
+  parts: [
+  {
+    vertices: [
+      [-5.417,7.584,-0.55],
+      [-0.533,9.311,-0.55],
+      [5.423,-7.559,-0.55],
+      [0.54,-9.294,-0.55],
+      [3.12,-8.378,-0.55],
+      [1.012,-9.126,-0.55],
+      [-2.042,-1.977,-0.55],
+      [-2.256,8.702,-0.55],
+      [-2.256,8.702,9.477],
+      [-5.417,7.584,4.794],
+      [-2.042,-1.977,7.376],
+      [-2.042,-1.977,5.298],
+      [0.54,-9.294,6.936],
+      [1.012,-9.126,6.383],
+      [3.12,-8.378,9.508],
+      [-1.644,-0.44,6.471],
+      [5.423,-7.559,6.453],
+      [-0.533,9.311,7.191],
+    ],
+    faces: [
+      [5,3,6],
+      [6,0,7],
+      [6,1,2],
+      [4,5,6],
+      [1,6,7],
+      [2,4,6],
+      [0,9,7],
+      [8,7,9],
+      [11,6,3],
+      [11,12,10],
+      [12,11,3],
+      [13,5,4],
+      [4,14,13],
+      [13,3,5],
+      [3,13,12],
+      [9,0,6],
+      [6,11,9],
+      [11,10,15],
+      [1,17,16],
+      [16,2,1],
+      [7,8,17],
+      [17,1,7],
+      [16,4,2],
+      [4,16,14],
+      [12,13,10],
+      [15,10,13],
+      [16,17,8],
+      [8,14,16],
+      [15,8,9],
+      [9,11,15],
+      [15,13,14],
+      [8,15,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.539,-9.301],[5.422,-7.567]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.26,0.563],[4.45,6.43,0.563]],
+    depth: 0.41,
+    arch: 0,
+    crown: 7.07,
+    sill: false,
+    ledge: 3.78,
+    top: {"center":2.59,"width":4.1,"peak":10.72,"eave":6.92,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[5.422,-7.567],[-0.534,9.303]],
+    margin: 0.44,
+    bays: 8,
+    entrance: -1,
+    storeys: [[0.53,3.33,0.558],[4.52,6.57,0.558]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-0.534,9.303],[-5.419,7.578]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.83,0.563],[4.02,5.58,0.563]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tuinstraat-102-amsterdam",
+  name: "Tuinstraat 102 (Amsterdam)",
+  description: "Tuinstraat 102 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00950/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005159?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

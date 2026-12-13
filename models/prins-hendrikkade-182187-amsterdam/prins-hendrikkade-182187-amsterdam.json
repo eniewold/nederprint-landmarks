@@ -1,0 +1,56 @@
+{
+  "name": "Prins Hendrikkade 182–187 (Amsterdam)",
+  "file": "prins-hendrikkade-182187-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122582.14,
+    487142.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.241,
+  "groundSamplePoints": [
+    [
+      -6.549,
+      3.555
+    ],
+    [
+      -3.501,
+      9.193
+    ],
+    [
+      -9.598,
+      -2.082
+    ],
+    [
+      -7.473,
+      4.054
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170748"
+  ],
+  "description": "Prins Hendrikkade 182–187 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.251,
+    "highestPointM": 20.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_08-30-47_00228/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004577?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170748"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prins-hendrikkade-182187-amsterdam-1-1000.stl"
+  ]
+}

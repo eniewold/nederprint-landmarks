@@ -1,0 +1,56 @@
+{
+  "name": "Reguliersbreestraat 49 (Amsterdam)",
+  "file": "reguliersbreestraat-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121518.59,
+    486622.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.7,
+  "groundSamplePoints": [
+    [
+      -2.338,
+      -7.852
+    ],
+    [
+      -3.785,
+      -7.144
+    ],
+    [
+      -0.89,
+      -8.559
+    ],
+    [
+      -2.799,
+      -8.795
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179876"
+  ],
+  "description": "Reguliersbreestraat 49 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.71,
+    "highestPointM": 12.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01623/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004627?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179876"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersbreestraat-49-amsterdam-1-1000.stl"
+  ]
+}

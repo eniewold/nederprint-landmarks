@@ -1,0 +1,55 @@
+{
+  "name": "Lindengracht 193–197 (Amsterdam)",
+  "file": "lindengracht-193197-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120627.73,
+    488101.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.379,
+  "groundSamplePoints": [
+    [
+      2.559,
+      7.598
+    ],
+    [
+      6.172,
+      8.462
+    ],
+    [
+      -1.055,
+      6.734
+    ],
+    [
+      2.314,
+      8.619
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172698"
+  ],
+  "description": "Lindengracht 193–197 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.389,
+    "highestPointM": 14.6
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172698"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-193197-amsterdam-1-1000.stl"
+  ]
+}

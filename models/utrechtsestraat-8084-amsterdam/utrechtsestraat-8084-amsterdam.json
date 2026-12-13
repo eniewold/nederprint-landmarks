@@ -1,0 +1,55 @@
+{
+  "name": "Utrechtsestraat 80–84 (Amsterdam)",
+  "file": "utrechtsestraat-8084-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121711.47,
+    486202.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.307,
+  "groundSamplePoints": [
+    [
+      11.033,
+      3.175
+    ],
+    [
+      9.834,
+      8.385
+    ],
+    [
+      12.232,
+      -2.035
+    ],
+    [
+      12.056,
+      3.41
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178785"
+  ],
+  "description": "Utrechtsestraat 80–84 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.317,
+    "highestPointM": 15.24
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178785"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsestraat-8084-amsterdam-1-1000.stl"
+  ]
+}

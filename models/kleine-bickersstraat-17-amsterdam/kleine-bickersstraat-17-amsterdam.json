@@ -1,0 +1,56 @@
+{
+  "name": "Kleine Bickersstraat 1–7 (Amsterdam)",
+  "file": "kleine-bickersstraat-17-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121087.86,
+    488740.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.562,
+  "groundSamplePoints": [
+    [
+      0.371,
+      3.929
+    ],
+    [
+      2.898,
+      3.691
+    ],
+    [
+      -2.157,
+      4.166
+    ],
+    [
+      0.469,
+      4.974
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176037"
+  ],
+  "description": "Kleine Bickersstraat 1–7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.572,
+    "highestPointM": 14.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00156/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004002?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176037"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kleine-bickersstraat-17-amsterdam-1-1000.stl"
+  ]
+}

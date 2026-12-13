@@ -1,0 +1,105 @@
+// Oudebrugsteeg 22 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178313",
+  origin: [121560.56,487676.63],
+  groundHeight: 44.555,
+  groundSamplePoints: [[-3.151,-4.888],[-1.969,-5.598],[-4.334,-4.178],[-3.692,-5.788]],
+  groundNapM: 1.565,
+  parts: [
+  {
+    vertices: [
+      [0.433,5.255,-0.55],
+      [4.634,2.258,-0.55],
+      [-0.09,-5.167,-0.55],
+      [-0.141,-5.156,-0.55],
+      [-0.373,-5.014,-0.55],
+      [-0.331,-4.947,-0.55],
+      [-1.231,-4.396,-0.55],
+      [-1.272,-4.464,-0.55],
+      [-4.791,-2.316,-0.55],
+      [2.339,3.895,-0.55],
+      [-2.547,-3.686,-0.55],
+      [4.634,2.258,7.906],
+      [2.339,3.895,12.045],
+      [0.433,5.255,8.335],
+      [-0.373,-5.014,8.209],
+      [-0.141,-5.156,7.809],
+      [-4.791,-2.316,7.782],
+      [-2.547,-3.686,11.953],
+      [-1.272,-4.464,9.758],
+      [-1.231,-4.396,9.761],
+      [-0.331,-4.947,8.212],
+      [-0.09,-5.167,7.74],
+    ],
+    faces: [
+      [5,1,2],
+      [5,3,4],
+      [6,7,10],
+      [10,8,0],
+      [6,1,5],
+      [3,5,2],
+      [9,10,0],
+      [1,6,9],
+      [10,9,6],
+      [9,12,11],
+      [11,1,9],
+      [0,13,9],
+      [12,9,13],
+      [15,4,3],
+      [4,15,14],
+      [16,8,10],
+      [10,17,16],
+      [6,19,18],
+      [18,7,6],
+      [18,10,7],
+      [10,18,17],
+      [20,6,5],
+      [6,20,19],
+      [14,5,4],
+      [5,14,20],
+      [21,3,2],
+      [3,21,15],
+      [16,0,8],
+      [0,16,13],
+      [1,11,21],
+      [21,2,1],
+      [16,12,13],
+      [12,16,17],
+      [21,11,20],
+      [14,15,20],
+      [17,18,19],
+      [21,20,15],
+      [12,17,11],
+      [20,11,19],
+      [19,11,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.822,-2.31],[-0.091,-5.151]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.55,0.595],[5.63,7.87,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 8.51,
+    sill: true,
+    ledge: 5.07,
+    top: {"center":2.76,"width":4.44,"peak":11.88,"eave":8.36,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oudebrugsteeg-22-amsterdam",
+  name: "Oudebrugsteeg 22 (Amsterdam)",
+  description: "Oudebrugsteeg 22 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004769?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

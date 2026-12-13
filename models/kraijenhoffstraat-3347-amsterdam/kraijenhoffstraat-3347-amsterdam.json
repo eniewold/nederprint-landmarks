@@ -1,0 +1,56 @@
+{
+  "name": "Kraijenhoffstraat 33–47 (Amsterdam)",
+  "file": "kraijenhoffstraat-3347-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123733.92,
+    486828.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.958,
+  "groundSamplePoints": [
+    [
+      3.984,
+      -4.018
+    ],
+    [
+      1.893,
+      -6.096
+    ],
+    [
+      6.075,
+      -1.94
+    ],
+    [
+      4.724,
+      -4.763
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180711"
+  ],
+  "description": "Kraijenhoffstraat 33–47 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.968,
+    "highestPointM": 15.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00097/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004056?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180711"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kraijenhoffstraat-3347-amsterdam-1-1000.stl"
+  ]
+}

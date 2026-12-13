@@ -1,0 +1,105 @@
+// Korsjespoortsteeg 20 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167937",
+  origin: [121220.73,487851.43],
+  groundHeight: 43.463,
+  groundSamplePoints: [[-3.724,-6.084],[-4.693,-5.44],[-2.756,-6.728],[-4.306,-6.959]],
+  groundNapM: 0.473,
+  parts: [
+  {
+    vertices: [
+      [1.177,6.272,-0.55],
+      [4.842,3.686,-0.55],
+      [-1.039,-6.263,-0.55],
+      [-4.859,-3.677,-0.55],
+      [3.866,2.034,-0.55],
+      [0.047,4.423,-0.55],
+      [-3.025,-4.917,-0.55],
+      [2.909,5.05,-0.55],
+      [-3.025,-4.917,13.955],
+      [-1.039,-6.263,9.941],
+      [-4.859,-3.677,10.207],
+      [2.909,5.05,5.613],
+      [2.909,5.05,3.868],
+      [1.177,6.272,5.716],
+      [4.842,3.686,3.629],
+      [1.86,3.288,5.51],
+      [1.86,3.288,4.501],
+      [0.047,4.423,5.609],
+      [1.86,3.288,13.833],
+      [0.047,4.423,10.208],
+      [3.866,2.034,9.869],
+      [3.866,2.034,4.22],
+    ],
+    faces: [
+      [6,3,5],
+      [5,0,7],
+      [7,1,4],
+      [4,2,6],
+      [4,5,7],
+      [5,4,6],
+      [9,6,2],
+      [6,9,8],
+      [10,3,6],
+      [6,8,10],
+      [0,13,12],
+      [12,7,0],
+      [11,12,13],
+      [7,12,14],
+      [14,1,7],
+      [12,11,16],
+      [15,16,11],
+      [17,0,5],
+      [0,17,13],
+      [17,19,15],
+      [18,15,19],
+      [17,5,3],
+      [17,10,19],
+      [10,17,3],
+      [15,18,20],
+      [21,16,15],
+      [15,20,21],
+      [1,14,4],
+      [21,4,14],
+      [21,20,9],
+      [2,4,21],
+      [21,9,2],
+      [11,13,17],
+      [17,15,11],
+      [12,16,14],
+      [21,14,16],
+      [10,18,19],
+      [18,10,8],
+      [18,8,20],
+      [9,20,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.914,-3.672],[-1.04,-6.248]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.01,0.72],[5.09,7.28,0.58],[8.18,10.36,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 11.0,
+    sill: true,
+    ledge: 4.53,
+    top: {"center":2.33,"width":3.57,"peak":13.79,"eave":10.85,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korsjespoortsteeg-20-amsterdam",
+  name: "Korsjespoortsteeg 20 (Amsterdam)",
+  description: "Korsjespoortsteeg 20 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004041?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

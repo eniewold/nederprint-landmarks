@@ -1,0 +1,110 @@
+// Sint Jansstraat 37–39 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171798",
+  origin: [121558.68,487348.67],
+  groundHeight: 44.113,
+  groundSamplePoints: [[3.016,5.907],[2.047,6.422],[3.985,5.393],[3.509,6.835]],
+  groundNapM: 1.123,
+  parts: [
+  {
+    vertices: [
+      [0.441,5.732,-0.55],
+      [4.317,3.674,-0.55],
+      [-0.292,-5.492,-0.55],
+      [-0.698,-5.271,-0.55],
+      [-1.099,-5.381,-0.55],
+      [-1.161,-5.018,-0.55],
+      [-2.133,-4.487,-0.55],
+      [-2.281,-4.772,-0.55],
+      [-4.342,-3.656,-0.55],
+      [2.601,4.586,-0.55],
+      [2.601,4.586,11.748],
+      [0.441,5.732,7.887],
+      [4.317,3.674,8.646],
+      [-4.342,-3.656,8.08],
+      [-2.281,-4.772,11.78],
+      [-2.133,-4.487,11.779],
+      [-1.161,-5.018,10.013],
+      [-1.099,-5.381,9.657],
+      [-0.698,-5.271,9.17],
+      [-0.292,-5.492,8.432],
+    ],
+    faces: [
+      [1,2,3],
+      [3,4,5],
+      [6,7,8],
+      [6,0,9],
+      [5,1,3],
+      [0,6,8],
+      [1,5,9],
+      [5,6,9],
+      [0,11,9],
+      [10,9,11],
+      [9,10,12],
+      [12,1,9],
+      [13,8,7],
+      [7,14,13],
+      [6,15,7],
+      [14,7,15],
+      [11,0,8],
+      [8,13,11],
+      [16,6,5],
+      [6,16,15],
+      [17,5,4],
+      [5,17,16],
+      [18,4,3],
+      [4,18,17],
+      [19,3,2],
+      [3,19,18],
+      [1,12,19],
+      [19,2,1],
+      [13,10,11],
+      [15,13,14],
+      [10,13,15],
+      [16,17,18],
+      [10,15,12],
+      [19,12,18],
+      [16,18,12],
+      [16,12,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.338,-3.644],[-0.43,-5.762]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.85,0.72],[4.04,5.8,0.65],[6.81,8.56,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: 9.2,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[4.321,3.686],[0.445,5.744]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.89,0.72],[4.08,5.87,0.65],[6.88,8.68,0.65]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sint-jansstraat-3739-amsterdam",
+  name: "Sint Jansstraat 37–39 (Amsterdam)",
+  description: "Sint Jansstraat 37–39 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005014?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Achter Oosteinde 16 (Amsterdam)",
+  "file": "achter-oosteinde-16-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122014.19,
+    485836.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.722,
+  "groundSamplePoints": [
+    [
+      3.468,
+      0.938
+    ],
+    [
+      2.95,
+      2.725
+    ],
+    [
+      3.986,
+      -0.85
+    ],
+    [
+      4.477,
+      1.23
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182881"
+  ],
+  "description": "Achter Oosteinde 16 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.732,
+    "highestPointM": 2.99
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002635?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182881"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "achter-oosteinde-16-amsterdam-1-1000.stl"
+  ]
+}

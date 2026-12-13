@@ -1,0 +1,56 @@
+{
+  "name": "Fokke Simonszstraat 67 (Amsterdam)",
+  "file": "fokke-simonszstraat-67-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121490.51,
+    485933
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.292,
+  "groundSamplePoints": [
+    [
+      -1.278,
+      -7.451
+    ],
+    [
+      -0.211,
+      -7.619
+    ],
+    [
+      -2.345,
+      -7.283
+    ],
+    [
+      -1.441,
+      -8.488
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179802"
+  ],
+  "description": "Fokke Simonszstraat 67 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.302,
+    "highestPointM": 14.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track11_Sphere_00012/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002892?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179802"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "fokke-simonszstraat-67-amsterdam-1-1000.stl"
+  ]
+}

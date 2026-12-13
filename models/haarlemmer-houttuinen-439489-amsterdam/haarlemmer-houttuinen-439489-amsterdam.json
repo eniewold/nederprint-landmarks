@@ -1,0 +1,55 @@
+{
+  "name": "Haarlemmer Houttuinen 439–489 (Amsterdam)",
+  "file": "haarlemmer-houttuinen-439489-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120986.28,
+    488482.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.147,
+  "groundSamplePoints": [
+    [
+      4.468,
+      8.509
+    ],
+    [
+      2.318,
+      10.503
+    ],
+    [
+      6.618,
+      6.514
+    ],
+    [
+      5.182,
+      9.279
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100093864"
+  ],
+  "description": "Haarlemmer Houttuinen 439–489 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.157,
+    "highestPointM": 31.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_10-48-55_00914/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003779?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=120971,488469,121001,488497&WIDTH=60&HEIGHT=56&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "haarlemmer-houttuinen-439489-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Korsjespoortsteeg 6 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167990",
+  origin: [121251.67,487827.1],
+  groundHeight: 43.757,
+  groundSamplePoints: [[-3.074,-4.242],[-3.986,-3.598],[-2.161,-4.885],[-3.679,-5.1]],
+  groundNapM: 0.767,
+  parts: [
+  {
+    vertices: [
+      [-3.743,-2.131,-0.55],
+      [-3.888,-1.983,-0.55],
+      [-3.833,-1.902,-0.55],
+      [-4.045,-1.749,-0.55],
+      [-0.148,4.34,-0.55],
+      [4.662,1.016,-0.55],
+      [3.633,-0.511,-0.55],
+      [2.671,0.136,-0.55],
+      [-0.469,-4.441,-0.55],
+      [1.971,2.876,-0.55],
+      [-2.171,-3.24,-0.55],
+      [2.671,0.136,13.463],
+      [3.633,-0.511,11.529],
+      [4.662,1.016,11.569],
+      [1.971,2.876,17.027],
+      [-0.148,4.34,12.953],
+      [-2.171,-3.24,16.898],
+      [-0.469,-4.441,13.422],
+      [-3.743,-2.131,13.855],
+      [-4.045,-1.749,13.124],
+      [-3.833,-1.902,13.537],
+      [-3.888,-1.983,13.535],
+    ],
+    faces: [
+      [2,3,4],
+      [7,9,5],
+      [5,6,7],
+      [7,8,10],
+      [2,0,1],
+      [9,2,4],
+      [2,10,0],
+      [9,7,2],
+      [10,2,7],
+      [12,7,6],
+      [7,12,11],
+      [5,13,12],
+      [12,6,5],
+      [4,15,9],
+      [14,9,15],
+      [9,14,13],
+      [13,5,9],
+      [17,10,8],
+      [10,17,16],
+      [7,11,17],
+      [17,8,7],
+      [18,0,10],
+      [10,16,18],
+      [19,3,2],
+      [2,20,19],
+      [15,4,3],
+      [3,19,15],
+      [21,2,1],
+      [2,21,20],
+      [21,1,0],
+      [0,18,21],
+      [19,14,15],
+      [14,19,20],
+      [20,21,18],
+      [14,18,16],
+      [14,20,18],
+      [12,13,11],
+      [16,17,11],
+      [14,11,13],
+      [14,16,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.121,-1.851],[-0.47,-4.426]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.92,0.72],[5.0,7.28,0.58],[8.18,10.45,0.58],[11.35,13.62,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 14.26,
+    sill: true,
+    ledge: 4.44,
+    top: {"center":2.23,"width":3.39,"peak":16.71,"eave":14.11,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korsjespoortsteeg-6-amsterdam",
+  name: "Korsjespoortsteeg 6 (Amsterdam)",
+  description: "Korsjespoortsteeg 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004041?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,108 @@
+// Czaar Peterstraat 172 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170779",
+  origin: [123946.02,487112.01],
+  groundHeight: 43.939,
+  groundSamplePoints: [[-3.883,4.018],[-3.031,4.862],[-4.736,3.174],[-4.622,4.764]],
+  groundNapM: 0.949,
+  parts: [
+  {
+    vertices: [
+      [-4.639,1.371,-0.55],
+      [-1.227,4.748,-0.55],
+      [4.415,-0.924,-0.55],
+      [2.426,-2.894,-0.55],
+      [3.165,-3.638,-0.55],
+      [1.743,-5.045,-0.55],
+      [2.844,-2.479,-0.55],
+      [2.539,-3.008,-0.55],
+      [1.526,-4.826,-0.55],
+      [-2.8,3.192,-0.55],
+      [2.539,-3.008,13.503],
+      [2.539,-3.008,15.914],
+      [1.557,-4.772,13.295],
+      [1.526,-4.826,13.214],
+      [1.526,-4.826,13.289],
+      [-1.227,4.748,13.662],
+      [-2.8,3.192,16.744],
+      [-4.639,1.371,13.256],
+      [4.415,-0.924,13.629],
+      [2.844,-2.479,16.709],
+      [1.743,-5.045,13.156],
+      [3.165,-3.638,13.122],
+      [2.426,-2.894,15.915],
+    ],
+    faces: [
+      [8,4,5],
+      [3,0,9],
+      [6,1,2],
+      [4,8,7],
+      [0,3,8],
+      [1,6,9],
+      [7,8,3],
+      [9,6,3],
+      [11,12,10],
+      [13,14,12],
+      [9,16,15],
+      [15,1,9],
+      [13,0,8],
+      [0,13,17],
+      [0,17,9],
+      [16,9,17],
+      [1,15,18],
+      [18,2,1],
+      [18,6,2],
+      [6,18,19],
+      [20,8,5],
+      [13,20,14],
+      [8,20,13],
+      [21,5,4],
+      [5,21,20],
+      [7,10,21],
+      [21,4,7],
+      [3,22,10],
+      [10,7,3],
+      [11,10,22],
+      [22,3,6],
+      [6,19,22],
+      [15,16,19],
+      [19,18,15],
+      [14,20,12],
+      [21,10,12],
+      [21,12,20],
+      [12,11,22],
+      [17,13,12],
+      [19,16,22],
+      [17,12,22],
+      [17,22,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.228,4.747],[-4.639,1.37]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,3.68,0.52],[4.87,7.24,0.52],[7.76,10.12,0.52],[11.06,13.42,0.52]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.34,
+    sill: false,
+    ledge: 3.92,
+    top: {"center":2.4,"width":3.72,"peak":16.73,"eave":14.19,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "czaar-peterstraat-172-amsterdam",
+  name: "Czaar Peterstraat 172 (Amsterdam)",
+  description: "Czaar Peterstraat 172 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00412/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003178?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

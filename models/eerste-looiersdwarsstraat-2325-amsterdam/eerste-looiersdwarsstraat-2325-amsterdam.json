@@ -1,0 +1,55 @@
+{
+  "name": "Eerste Looiersdwarsstraat 23–25 (Amsterdam)",
+  "file": "eerste-looiersdwarsstraat-2325-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120544.49,
+    486890.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.616,
+  "groundSamplePoints": [
+    [
+      -4.856,
+      -2.386
+    ],
+    [
+      -3.993,
+      -4.567
+    ],
+    [
+      -5.719,
+      -0.205
+    ],
+    [
+      -5.833,
+      -2.773
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170057"
+  ],
+  "description": "Eerste Looiersdwarsstraat 23–25 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.626,
+    "highestPointM": 12.72
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002552?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170057"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-looiersdwarsstraat-2325-amsterdam-1-1000.stl"
+  ]
+}

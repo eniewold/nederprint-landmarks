@@ -1,0 +1,56 @@
+{
+  "name": "Pieter Vlamingstraat 5 (Amsterdam)",
+  "file": "pieter-vlamingstraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123543.37,
+    486433.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.54,
+  "groundSamplePoints": [
+    [
+      0.179,
+      -5.277
+    ],
+    [
+      0.512,
+      -6.273
+    ],
+    [
+      1.602,
+      -4.801
+    ],
+    [
+      1.935,
+      -5.797
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012153459"
+  ],
+  "description": "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 1 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.55,
+    "highestPointM": 15.06
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003681/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00827/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012153459"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pieter-vlamingstraat-5-amsterdam-1-1000.stl"
+  ]
+}

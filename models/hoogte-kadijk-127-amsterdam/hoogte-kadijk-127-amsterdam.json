@@ -1,0 +1,56 @@
+{
+  "name": "Hoogte Kadijk 127 (Amsterdam)",
+  "file": "hoogte-kadijk-127-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123053.32,
+    486837.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.031,
+  "groundSamplePoints": [
+    [
+      3.93,
+      6.719
+    ],
+    [
+      2.738,
+      7.416
+    ],
+    [
+      5.122,
+      6.022
+    ],
+    [
+      4.46,
+      7.625
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170340"
+  ],
+  "description": "Hoogte Kadijk 127 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.041,
+    "highestPointM": 16.08
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track06_Sphere_00052/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170340"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hoogte-kadijk-127-amsterdam-1-1000.stl"
+  ]
+}

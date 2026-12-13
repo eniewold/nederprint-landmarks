@@ -1,0 +1,55 @@
+{
+  "name": "Karthuizersplantsoen 4 (Amsterdam)",
+  "file": "karthuizersplantsoen-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120590.06,
+    488037.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.759,
+  "groundSamplePoints": [
+    [
+      -3.166,
+      -0.661
+    ],
+    [
+      -3.356,
+      0.254
+    ],
+    [
+      -2.977,
+      -1.575
+    ],
+    [
+      -4.195,
+      -0.873
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173443"
+  ],
+  "description": "Karthuizersplantsoen 4 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.769,
+    "highestPointM": 4
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003969?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173443"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "karthuizersplantsoen-4-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Binnen Vissersstraat 23 (Amsterdam)",
+  "file": "binnen-vissersstraat-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121347.09,
+    488064.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.63,
+  "groundSamplePoints": [
+    [
+      -5.075,
+      2.976
+    ],
+    [
+      -4.522,
+      3.95
+    ],
+    [
+      -5.627,
+      2.002
+    ],
+    [
+      -5.988,
+      3.495
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171104"
+  ],
+  "description": "Binnen Vissersstraat 23 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.64,
+    "highestPointM": 18.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02689/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002943?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171104"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "binnen-vissersstraat-23-amsterdam-1-1000.stl"
+  ]
+}

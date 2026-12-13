@@ -1,0 +1,56 @@
+{
+  "name": "Rozenstraat 55–59 (Amsterdam)",
+  "file": "rozenstraat-5559-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120544.22,
+    487319.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.683,
+  "groundSamplePoints": [
+    [
+      -4.03,
+      12.601
+    ],
+    [
+      -0.58,
+      14.026
+    ],
+    [
+      -7.48,
+      11.176
+    ],
+    [
+      -4.431,
+      13.572
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168602"
+  ],
+  "description": "Rozenstraat 55–59 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.693,
+    "highestPointM": 17.09
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01230/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168602"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-5559-amsterdam-1-1000.stl"
+  ]
+}

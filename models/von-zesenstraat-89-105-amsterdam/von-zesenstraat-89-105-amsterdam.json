@@ -1,0 +1,56 @@
+{
+  "name": "Von Zesenstraat 89–105 (Amsterdam)",
+  "file": "von-zesenstraat-89-105-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123452.86,
+    486338.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.622,
+  "groundSamplePoints": [
+    [
+      0.862,
+      -7.306
+    ],
+    [
+      0.772,
+      -8.352
+    ],
+    [
+      1.201,
+      -7.335
+    ],
+    [
+      1.111,
+      -8.381
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012144406"
+  ],
+  "description": "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.632,
+    "highestPointM": 13.8
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00728/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003655/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012144406"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "von-zesenstraat-89-105-amsterdam-1-1000.stl"
+  ]
+}

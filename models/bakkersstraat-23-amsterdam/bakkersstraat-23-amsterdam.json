@@ -1,0 +1,55 @@
+{
+  "name": "Bakkersstraat 23 (Amsterdam)",
+  "file": "bakkersstraat-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121642.48,
+    486629.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.773,
+  "groundSamplePoints": [
+    [
+      -5.763,
+      -0.109
+    ],
+    [
+      -5.564,
+      5.807
+    ],
+    [
+      -5.961,
+      -6.025
+    ],
+    [
+      -6.812,
+      -0.074
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178944"
+  ],
+  "description": "Bakkersstraat 23 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.783,
+    "highestPointM": 22.47
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002462?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178944"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bakkersstraat-23-amsterdam-1-1000.stl"
+  ]
+}

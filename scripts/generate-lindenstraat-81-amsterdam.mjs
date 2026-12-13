@@ -1,0 +1,105 @@
+// Lindenstraat 81 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169182",
+  origin: [120712.4,488055.3],
+  groundHeight: 43.728,
+  groundSamplePoints: [[-1.643,6.127],[-2.636,5.844],[-0.65,6.409],[-1.931,7.136]],
+  groundNapM: 0.738,
+  parts: [
+  {
+    vertices: [
+      [-3.259,4.275,-0.55],
+      [0.713,5.405,-0.55],
+      [3.187,-3.042,-0.55],
+      [0.68,-3.774,-0.55],
+      [1.442,-6.383,-0.55],
+      [-0.014,-6.808,-0.55],
+      [1.218,-3.617,-0.55],
+      [-0.99,-3.473,-0.55],
+      [-1.21,4.859,-0.55],
+      [1.218,-3.617,11.167],
+      [1.218,-3.617,3.102],
+      [3.187,-3.042,8.476],
+      [1.075,-3.117,11.166],
+      [1.075,-3.117,3.124],
+      [-0.014,-6.808,2.919],
+      [1.442,-6.383,2.968],
+      [0.68,-3.774,3.084],
+      [0.713,5.405,8.525],
+      [-1.21,4.859,11.148],
+      [-0.99,-3.473,3.067],
+      [-3.259,4.275,8.26],
+      [-0.99,-3.473,8.342],
+    ],
+    faces: [
+      [7,6,3],
+      [3,4,5],
+      [7,0,8],
+      [6,1,2],
+      [3,5,7],
+      [1,6,8],
+      [8,6,7],
+      [10,6,2],
+      [10,11,9],
+      [11,10,2],
+      [9,13,10],
+      [13,9,12],
+      [14,5,4],
+      [4,15,14],
+      [3,16,15],
+      [15,4,3],
+      [8,18,17],
+      [17,1,8],
+      [14,7,5],
+      [7,14,19],
+      [16,3,6],
+      [6,10,16],
+      [1,17,11],
+      [11,2,1],
+      [0,20,8],
+      [18,8,20],
+      [19,0,7],
+      [19,21,20],
+      [0,19,20],
+      [21,19,13],
+      [13,12,21],
+      [12,9,11],
+      [17,18,11],
+      [12,11,18],
+      [20,12,18],
+      [12,20,21],
+      [16,10,13],
+      [14,15,16],
+      [16,13,19],
+      [19,14,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.712,5.393],[-3.26,4.263]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.25,0.72],[4.33,5.98,0.58],[6.88,8.53,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.17,
+    sill: true,
+    ledge: 3.77,
+    top: {"center":2.06,"width":3.05,"peak":12.01,"eave":9.02,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lindenstraat-81-amsterdam",
+  name: "Lindenstraat 81 (Amsterdam)",
+  description: "Lindenstraat 81 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00076/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004185?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

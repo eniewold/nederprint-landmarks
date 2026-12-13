@@ -1,0 +1,116 @@
+// Haarlemmerplein 31 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176974",
+  origin: [120664.33,488638.86],
+  groundHeight: 45.281,
+  groundSamplePoints: [[3.63,9.582],[2.452,10.07],[4.808,9.094],[4.031,10.552]],
+  groundNapM: 2.291,
+  parts: [
+  {
+    vertices: [
+      [6.251,5.702,-0.55],
+      [0.351,-8.616,-0.55],
+      [-7.421,-5.338,-0.55],
+      [-6.23,-2.34,-0.55],
+      [-7.311,-1.938,-0.55],
+      [-6.966,-1.07,-0.55],
+      [-4.03,-2.209,-0.55],
+      [0.758,9.313,-0.55],
+      [5.47,7.362,-0.55],
+      [-4.03,-2.209,17.738],
+      [-6.966,-1.07,17.943],
+      [0.758,9.313,17.665],
+      [-7.311,-1.938,17.947],
+      [-6.23,-2.34,17.872],
+      [0.351,-8.616,17.343],
+      [6.251,5.702,17.254],
+      [-7.421,-5.338,17.888],
+      [5.47,7.362,17.335],
+    ],
+    faces: [
+      [6,1,2],
+      [3,4,5],
+      [0,7,8],
+      [3,5,6],
+      [7,0,6],
+      [2,3,6],
+      [1,6,0],
+      [5,10,9],
+      [9,6,5],
+      [11,7,6],
+      [6,9,11],
+      [10,5,4],
+      [4,12,10],
+      [13,4,3],
+      [4,13,12],
+      [0,15,1],
+      [14,1,15],
+      [13,3,2],
+      [2,16,13],
+      [14,2,1],
+      [2,14,16],
+      [8,17,15],
+      [15,0,8],
+      [7,11,17],
+      [17,8,7],
+      [14,15,9],
+      [13,16,9],
+      [10,12,13],
+      [17,11,15],
+      [10,13,9],
+      [9,15,11],
+      [14,9,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.469,7.359],[0.757,9.311]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.83,0.555],[4.91,7.19,0.555],[8.09,10.37,0.555],[11.27,13.55,0.555],[14.45,16.72,0.555]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 17.36,
+    sill: true,
+    ledge: 4.35,
+  },
+  {
+    line: [[0.35,-8.619],[6.25,5.699]],
+    margin: 0.44,
+    bays: 7,
+    entrance: -1,
+    storeys: [[0.53,3.81,0.549],[4.89,7.15,0.549],[8.05,10.31,0.549],[11.21,13.47,0.549],[14.37,16.62,0.549]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-6.231,-2.343],[-7.421,-5.341]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.95,0.72],[5.03,7.39,0.58],[8.29,10.65,0.58],[11.55,13.92,0.58],[14.82,17.18,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "haarlemmerplein-31-amsterdam",
+  name: "Haarlemmerplein 31 (Amsterdam)",
+  description: "Haarlemmerplein 31 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_10-48-55_00825/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003782?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

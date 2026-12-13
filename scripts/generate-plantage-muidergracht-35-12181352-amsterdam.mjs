@@ -1,0 +1,122 @@
+// Plantage Muidergracht 35 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181352",
+  origin: [122506.31,486580.63],
+  groundHeight: 43.688,
+  groundSamplePoints: [[3.161,-1.786],[4.714,0.957],[1.609,-4.53],[4.075,-2.303]],
+  groundNapM: 0.698,
+  parts: [
+  {
+    vertices: [
+      [-5.091,-4.345,-0.55],
+      [1.12,6.627,-0.55],
+      [4.996,4.433,-0.55],
+      [4.861,4.192,-0.55],
+      [4.954,4.136,-0.55],
+      [-1.117,-6.593,-0.55],
+      [2.721,5.721,-0.55],
+      [-3.508,-5.241,-0.55],
+      [-3.508,-5.241,6.611],
+      [-1.117,-6.593,4.42],
+      [-5.091,-4.345,5.371],
+      [1.12,6.627,5.535],
+      [2.721,5.721,6.789],
+      [4.954,4.136,4.612],
+      [4.861,4.192,4.698],
+      [4.996,4.433,4.704],
+    ],
+    faces: [
+      [6,2,3],
+      [3,4,5],
+      [1,7,0],
+      [7,1,6],
+      [7,3,5],
+      [3,7,6],
+      [9,7,5],
+      [7,9,8],
+      [10,0,7],
+      [7,8,10],
+      [10,1,0],
+      [1,10,11],
+      [1,11,6],
+      [12,6,11],
+      [4,13,9],
+      [9,5,4],
+      [3,14,13],
+      [13,4,3],
+      [2,15,14],
+      [14,3,2],
+      [6,12,15],
+      [15,2,6],
+      [10,8,11],
+      [12,11,8],
+      [9,13,14],
+      [12,8,14],
+      [14,15,12],
+      [9,14,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.118,-6.608],[5.091,4.365]],
+    margin: 0.44,
+    bays: 6,
+    entrance: 0,
+    storeys: [[0.53,4.19,0.519]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 4.83,
+    sill: true,
+    ledge: null,
+  },
+  {
+    line: [[1.119,6.613],[-5.091,-4.36]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,2.93,0.519],[3.99,5.09,0.519]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[5.091,4.365],[1.119,6.613]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,4.69,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-5.091,-4.36],[-1.118,-6.608]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,4.51,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "plantage-muidergracht-35-12181352-amsterdam",
+  name: "Plantage Muidergracht 35 (Amsterdam)",
+  description: "Plantage Muidergracht 35 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004540?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

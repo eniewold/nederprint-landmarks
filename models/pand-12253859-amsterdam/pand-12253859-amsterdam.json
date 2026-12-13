@@ -1,0 +1,55 @@
+{
+  "name": "Pand 12253859 (Amsterdam)",
+  "file": "pand-12253859-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121088.29,
+    487035.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.825,
+  "groundSamplePoints": [
+    [
+      -8.063,
+      -1.527
+    ],
+    [
+      -7.761,
+      0.146
+    ],
+    [
+      -8.366,
+      -3.201
+    ],
+    [
+      -9.097,
+      -1.341
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253859"
+  ],
+  "description": "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Smalle uitschieters van de dakreconstructie zijn begrensd aan de hand van de lokale hoogten. Het bovenste venster ligt in de tuitgevel. Het model heeft 1 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.835,
+    "highestPointM": 17.92
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01319/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253859"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12253859-amsterdam-1-1000.stl"
+  ]
+}

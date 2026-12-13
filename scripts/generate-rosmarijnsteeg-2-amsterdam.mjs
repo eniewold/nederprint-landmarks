@@ -1,0 +1,125 @@
+// Rosmarijnsteeg 2 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012175673",
+  origin: [121112.78,487070.26],
+  groundHeight: 44.198,
+  groundSamplePoints: [[0.918,-4.016],[1.981,-3.715],[-0.144,-4.318],[1.205,-5.027]],
+  groundNapM: 1.208,
+  parts: [
+  {
+    vertices: [
+      [-2.677,2.059,-0.55],
+      [1.559,3.332,-0.55],
+      [2.672,-2.126,-0.55],
+      [-1.578,-3.331,-0.55],
+      [2.495,-1.257,-0.55],
+      [1.107,-2.569,-0.55],
+      [-0.616,-3.058,-0.55],
+      [-2.574,1.558,-0.55],
+      [2.231,0.042,-0.55],
+      [1.107,-2.569,8.559],
+      [1.107,-2.569,10.275],
+      [1.295,-1.509,10.335],
+      [-0.616,-3.058,8.465],
+      [-0.738,-0.585,12.853],
+      [-0.738,-0.585,12.035],
+      [-0.716,-1.045,12.037],
+      [-0.616,-3.058,12.05],
+      [-1.578,-3.331,11.991],
+      [2.672,-2.126,10.167],
+      [-2.574,1.558,11.915],
+      [-2.574,1.558,9.13],
+      [2.495,-1.257,10.246],
+      [2.231,0.042,12.639],
+      [1.559,3.332,7.457],
+      [-0.782,0.296,11.5],
+      [-0.782,0.296,12.029],
+      [-0.765,-0.05,12.031],
+      [-2.677,2.059,8.34],
+    ],
+    faces: [
+      [4,2,5],
+      [7,6,3],
+      [7,0,1],
+      [5,8,4],
+      [8,5,6],
+      [8,7,1],
+      [6,7,8],
+      [9,10,11],
+      [12,6,5],
+      [5,9,12],
+      [13,14,15],
+      [12,15,16],
+      [12,3,6],
+      [12,16,17],
+      [3,12,17],
+      [9,5,2],
+      [9,18,10],
+      [18,9,2],
+      [20,7,3],
+      [20,17,19],
+      [17,20,3],
+      [8,22,21],
+      [21,4,8],
+      [4,21,18],
+      [18,2,4],
+      [1,23,8],
+      [22,8,23],
+      [25,26,24],
+      [14,13,26],
+      [20,19,24],
+      [25,24,19],
+      [27,0,7],
+      [7,20,27],
+      [0,27,23],
+      [23,1,0],
+      [15,22,13],
+      [11,15,12],
+      [12,9,11],
+      [22,11,21],
+      [22,15,11],
+      [11,10,18],
+      [18,21,11],
+      [17,15,19],
+      [17,16,15],
+      [25,19,26],
+      [14,19,15],
+      [26,19,14],
+      [13,22,26],
+      [24,26,22],
+      [27,20,23],
+      [23,24,22],
+      [24,23,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.575,-3.32],[2.675,-2.115]],
+    bays: 2,
+    margin: 0.35,
+    entrance: 1,
+    storeys: [[0.48,3.2,0.79,2,0.32],[4.22,5.99,0.61,2,0],[7.01,8.78,0.61,2,0]],
+    depth: 0.48,
+    bands: [3.79,9.28],
+    sill: true,
+    pilasters: 0,
+  },
+];
+
+// De pui en de hogere verdiepingen hebben een eigen maatvoering.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "rosmarijnsteeg-2-amsterdam",
+  name: "Rosmarijnsteeg 2 (Amsterdam)",
+  description: "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het model heeft 1 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00918/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004419?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

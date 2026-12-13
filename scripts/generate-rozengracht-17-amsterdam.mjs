@@ -1,0 +1,110 @@
+// Rozengracht 17 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173991",
+  origin: [120604.58,487418.73],
+  groundHeight: 43.814,
+  groundSamplePoints: [[-2.775,6.869],[-3.963,6.376],[-1.587,7.362],[-3.178,7.839]],
+  groundNapM: 0.824,
+  parts: [
+  {
+    vertices: [
+      [-4.633,4.643,-0.55],
+      [0.119,6.616,-0.55],
+      [4.641,-4.656,-0.55],
+      [-0.133,-6.571,-0.55],
+      [-1.033,6.137,-0.55],
+      [3.447,-5.136,-0.55],
+      [0.119,6.616,11.334],
+      [-1.033,6.137,15.168],
+      [-0.565,4.961,15.71],
+      [-0.565,4.961,15.195],
+      [-1.033,6.137,15.701],
+      [-4.633,4.643,15.719],
+      [4.641,-4.656,11.476],
+      [-0.133,-6.571,15.809],
+      [0.336,3.799,15.719],
+      [0.336,3.799,13.969],
+      [0.245,2.923,15.727],
+      [0.245,2.923,15.243],
+      [3.447,-5.136,15.43],
+      [3.447,-5.136,15.792],
+    ],
+    faces: [
+      [4,1,2],
+      [0,5,3],
+      [5,0,4],
+      [5,4,2],
+      [4,7,6],
+      [6,1,4],
+      [7,10,9],
+      [8,9,10],
+      [0,11,7],
+      [7,4,0],
+      [10,7,11],
+      [1,6,2],
+      [12,2,6],
+      [11,0,3],
+      [3,13,11],
+      [9,8,14],
+      [14,15,9],
+      [15,14,17],
+      [16,17,14],
+      [18,3,5],
+      [18,19,13],
+      [3,18,13],
+      [12,5,2],
+      [5,12,18],
+      [17,16,18],
+      [19,18,16],
+      [11,13,16],
+      [8,10,11],
+      [16,14,8],
+      [19,16,13],
+      [16,8,11],
+      [7,9,15],
+      [18,12,17],
+      [15,17,12],
+      [6,7,15],
+      [6,15,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.118,6.608],[-4.634,4.636]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,2.73,0.559],[3.92,5.64,0.559],[6.65,8.36,0.559],[9.37,11.09,0.559],[12.1,13.82,0.559]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.46,
+    sill: false,
+    ledge: 3.25,
+  },
+  {
+    line: [[-0.134,-6.58],[4.64,-4.664]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.76,0.559],[3.95,5.69,0.559],[6.7,8.45,0.559],[9.46,11.21,0.559],[12.22,13.96,0.559]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "rozengracht-17-amsterdam",
+  name: "Rozengracht 17 (Amsterdam)",
+  description: "Rozengracht 17 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01447/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

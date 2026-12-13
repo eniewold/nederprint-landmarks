@@ -1,0 +1,56 @@
+{
+  "name": "Lindenstraat 4 (Amsterdam)",
+  "file": "lindenstraat-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120849.16,
+    488117.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.853,
+  "groundSamplePoints": [
+    [
+      2.573,
+      -9.22
+    ],
+    [
+      5.06,
+      -8.476
+    ],
+    [
+      0.087,
+      -9.963
+    ],
+    [
+      2.874,
+      -10.226
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169659"
+  ],
+  "description": "Lindenstraat 4 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.863,
+    "highestPointM": 13.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track34_Sphere_00030/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004185?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169659"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindenstraat-4-amsterdam-1-1000.stl"
+  ]
+}

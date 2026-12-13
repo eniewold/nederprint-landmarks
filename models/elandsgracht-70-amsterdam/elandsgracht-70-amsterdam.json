@@ -1,0 +1,57 @@
+{
+  "name": "Elandsgracht 70 (Amsterdam)",
+  "file": "elandsgracht-70-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120510.51,
+    487009.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.367,
+  "groundSamplePoints": [
+    [
+      8.751,
+      -6.189
+    ],
+    [
+      3.873,
+      -9.928
+    ],
+    [
+      -1.492,
+      -12.737
+    ],
+    [
+      9.238,
+      -7.12
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170202"
+  ],
+  "description": "Elandsgracht 70 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.377,
+    "highestPointM": 17.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00603/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002818?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170202"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsgracht-70-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,6 +1,6 @@
 // Oudemanhuispoort 1 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012179854",
@@ -204,21 +204,35 @@ const survey = {
 const facades = [
   {
     line: [[-2.28,3.9],[-5.55,-1.18]],
-    margin: 0.24,
-    bays: 4,
+    bays: 2,
+    margin: 0.42,
     entrance: 0,
-    storeys: [[0.53,4.26,0.72],[5.34,7.28,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 7.92,
+    storeys: [[0.84,4.26,0.61,2,0.32],[5.28,7.38,0.61,2,0]],
+    depth: 0.48,
+    bands: [4.85,7.88],
     sill: true,
-    ledge: 4.78,
+    pilasters: 0,
+  },
+  {
+    line: [[-4.07,-0.975],[4.891,-3.096]],
+    bays: 3,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.68,0.61,3,0.34]],
+    depth: 0.36,
+    bands: [5.18],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "oudemanhuispoort-1-amsterdam",
   name: "Oudemanhuispoort 1",
-  description: "De gevel aan de waterzijde is circa 6,04 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 2 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01363/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

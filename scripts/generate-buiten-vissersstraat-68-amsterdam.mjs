@@ -1,0 +1,110 @@
+// Buiten Vissersstraat 6–8 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178171",
+  origin: [121368.68,488129.6],
+  groundHeight: 44.646,
+  groundSamplePoints: [[4.024,-3.13],[4.783,-2.07],[3.266,-4.19],[4.878,-3.741]],
+  groundNapM: 1.656,
+  parts: [
+  {
+    vertices: [
+      [-4.418,0.204,-0.55],
+      [-1.423,4.475,-0.55],
+      [4.327,-0.136,-0.55],
+      [1.159,-4.268,-0.55],
+      [2.785,-2.147,-0.55],
+      [-3.79,-0.301,-0.55],
+      [0.084,3.267,-0.55],
+      [-1.423,4.475,8.623],
+      [-4.418,0.204,8.528],
+      [0.084,3.267,9.224],
+      [0.084,3.267,8.598],
+      [-1.945,1.052,8.548],
+      [-1.945,1.052,13.186],
+      [-3.79,-0.301,10.381],
+      [-3.79,-0.301,8.517],
+      [1.159,-4.268,9.679],
+      [2.785,-2.147,13.159],
+      [4.327,-0.136,9.787],
+      [-2.541,0.401,12.047],
+      [-2.541,0.401,8.533],
+    ],
+    faces: [
+      [4,3,5],
+      [5,0,1],
+      [4,6,2],
+      [6,4,5],
+      [6,5,1],
+      [8,1,0],
+      [1,8,7],
+      [9,10,11],
+      [11,12,9],
+      [1,7,10],
+      [10,6,1],
+      [14,5,3],
+      [14,15,13],
+      [15,14,3],
+      [2,17,4],
+      [16,4,17],
+      [14,0,5],
+      [0,14,8],
+      [14,13,19],
+      [18,19,13],
+      [10,9,17],
+      [2,6,10],
+      [10,17,2],
+      [4,16,15],
+      [15,3,4],
+      [18,11,19],
+      [11,18,12],
+      [12,16,9],
+      [17,9,16],
+      [8,14,19],
+      [10,7,11],
+      [8,19,11],
+      [8,11,7],
+      [18,13,15],
+      [15,16,12],
+      [12,18,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.409,-4.464],[4.444,-0.224]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.78,0.566],[4.86,6.88,0.566],[7.78,9.8,0.566]],
+    depth: 0.26,
+    arch: 0.35,
+    crown: 10.44,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-1.423,4.482],[-4.419,0.21]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.55,0.567],[5.63,7.86,0.567]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "buiten-vissersstraat-68-amsterdam",
+  name: "Buiten Vissersstraat 6–8 (Amsterdam)",
+  description: "Buiten Vissersstraat 6–8 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02715/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003037?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

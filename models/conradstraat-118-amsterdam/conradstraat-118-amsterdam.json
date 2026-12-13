@@ -1,0 +1,55 @@
+{
+  "name": "Conradstraat 118 (Amsterdam)",
+  "file": "conradstraat-118-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123882.38,
+    487110.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.754,
+  "groundSamplePoints": [
+    [
+      -4.023,
+      4
+    ],
+    [
+      -3.28,
+      4.738
+    ],
+    [
+      -4.766,
+      3.262
+    ],
+    [
+      -4.763,
+      4.745
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180885"
+  ],
+  "description": "Conradstraat 118 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.764,
+    "highestPointM": 16.42
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003128?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180885"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "conradstraat-118-amsterdam-1-1000.stl"
+  ]
+}

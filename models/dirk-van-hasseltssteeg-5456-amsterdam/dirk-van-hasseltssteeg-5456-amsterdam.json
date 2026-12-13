@@ -1,0 +1,55 @@
+{
+  "name": "Dirk van Hasseltssteeg 54–56 (Amsterdam)",
+  "file": "dirk-van-hasseltssteeg-5456-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121384.3,
+    487665.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.82,
+  "groundSamplePoints": [
+    [
+      3.461,
+      -7.497
+    ],
+    [
+      1.272,
+      -7.701
+    ],
+    [
+      5.648,
+      -7.292
+    ],
+    [
+      3.558,
+      -8.542
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179323"
+  ],
+  "description": "Dirk van Hasseltssteeg 54–56 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.83,
+    "highestPointM": 16.68
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003271?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179323"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "dirk-van-hasseltssteeg-5456-amsterdam-1-1000.stl"
+  ]
+}

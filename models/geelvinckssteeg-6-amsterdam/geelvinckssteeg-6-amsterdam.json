@@ -1,0 +1,55 @@
+{
+  "name": "Geelvinckssteeg 6 (Amsterdam)",
+  "file": "geelvinckssteeg-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121231.87,
+    486630.45
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.386,
+  "groundSamplePoints": [
+    [
+      -4.567,
+      -2.273
+    ],
+    [
+      -7.197,
+      -1.638
+    ],
+    [
+      -1.938,
+      -2.908
+    ],
+    [
+      -1.482,
+      -2.304
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175627"
+  ],
+  "description": "Geelvinckssteeg 6 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.396,
+    "highestPointM": 17.43
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003683?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175627"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "geelvinckssteeg-6-amsterdam-1-1000.stl"
+  ]
+}

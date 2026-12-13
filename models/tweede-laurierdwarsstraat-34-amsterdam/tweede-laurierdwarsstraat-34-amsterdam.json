@@ -1,0 +1,55 @@
+{
+  "name": "Tweede Laurierdwarsstraat 34 (Amsterdam)",
+  "file": "tweede-laurierdwarsstraat-34-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120375.62,
+    487216.46
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.751,
+  "groundSamplePoints": [
+    [
+      -2.094,
+      5.799
+    ],
+    [
+      -4.302,
+      5.015
+    ],
+    [
+      0.115,
+      6.583
+    ],
+    [
+      -2.445,
+      6.789
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174715"
+  ],
+  "description": "Tweede Laurierdwarsstraat 34 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.761,
+    "highestPointM": 11.19
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002585?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174715"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-laurierdwarsstraat-34-amsterdam-1-1000.stl"
+  ]
+}

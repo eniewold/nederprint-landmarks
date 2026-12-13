@@ -1,0 +1,56 @@
+{
+  "name": "Jonge Roelensteeg 4 (Amsterdam)",
+  "file": "jonge-roelensteeg-4-12167574-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121256.03,
+    487269.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.717,
+  "groundSamplePoints": [
+    [
+      19.251,
+      4.789
+    ],
+    [
+      19.254,
+      6.24
+    ],
+    [
+      19.249,
+      3.339
+    ],
+    [
+      20.302,
+      4.787
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167574"
+  ],
+  "description": "Jonge Roelensteeg 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.727,
+    "highestPointM": 19.68
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01071/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003922?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167574"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jonge-roelensteeg-4-12167574-amsterdam-1-1000.stl"
+  ]
+}

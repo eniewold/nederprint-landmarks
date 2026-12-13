@@ -1,0 +1,54 @@
+{
+  "name": "Sint Nicolaasstraat 64 (Amsterdam)",
+  "file": "sint-nicolaasstraat-64-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121306.45,
+    487564.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.969,
+  "groundSamplePoints": [
+    [
+      -1.677,
+      6.943
+    ],
+    [
+      -0.628,
+      7.197
+    ],
+    [
+      -2.726,
+      6.689
+    ],
+    [
+      -1.924,
+      7.964
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100093080"
+  ],
+  "description": "Sint Nicolaasstraat 64 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.979,
+    "highestPointM": 12.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/12/29/TMX7316010203-002360/pano_0001_000049/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005017?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "sint-nicolaasstraat-64-amsterdam-1-1000.stl"
+  ]
+}

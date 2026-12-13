@@ -1,0 +1,55 @@
+{
+  "name": "Begijnhof 19 (Amsterdam)",
+  "file": "begijnhof-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121138.98,
+    486997.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.111,
+  "groundSamplePoints": [
+    [
+      2.138,
+      -4.461
+    ],
+    [
+      2.995,
+      -4.052
+    ],
+    [
+      1.28,
+      -4.87
+    ],
+    [
+      2.59,
+      -5.409
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175516"
+  ],
+  "description": "Begijnhof 19 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.121,
+    "highestPointM": 14.39
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002499?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175516"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "begijnhof-19-amsterdam-1-1000.stl"
+  ]
+}

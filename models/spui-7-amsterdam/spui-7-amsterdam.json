@@ -1,0 +1,56 @@
+{
+  "name": "Spui 7 (Amsterdam)",
+  "file": "spui-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121198.73,
+    486892.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.159,
+  "groundSamplePoints": [
+    [
+      -0.984,
+      2.815
+    ],
+    [
+      -2.027,
+      2.452
+    ],
+    [
+      0.059,
+      3.178
+    ],
+    [
+      -1.329,
+      3.807
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175732"
+  ],
+  "description": "Spui 7 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.169,
+    "highestPointM": 3.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00993/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005004?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175732"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spui-7-amsterdam-1-1000.stl"
+  ]
+}

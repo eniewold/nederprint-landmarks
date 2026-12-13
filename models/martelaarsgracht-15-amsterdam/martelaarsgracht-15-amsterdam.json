@@ -1,0 +1,56 @@
+{
+  "name": "Martelaarsgracht 15 (Amsterdam)",
+  "file": "martelaarsgracht-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121567.71,
+    487872.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.267,
+  "groundSamplePoints": [
+    [
+      -3.837,
+      -2.827
+    ],
+    [
+      -5.48,
+      -0.447
+    ],
+    [
+      -2.195,
+      -5.207
+    ],
+    [
+      -4.701,
+      -3.423
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178422"
+  ],
+  "description": "Martelaarsgracht 15 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.277,
+    "highestPointM": 18.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02442/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004277?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178422"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "martelaarsgracht-15-amsterdam-1-1000.stl"
+  ]
+}

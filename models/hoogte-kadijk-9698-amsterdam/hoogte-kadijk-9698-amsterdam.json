@@ -1,0 +1,56 @@
+{
+  "name": "Hoogte Kadijk 96–98 (Amsterdam)",
+  "file": "hoogte-kadijk-9698-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122867.14,
+    486918.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.468,
+  "groundSamplePoints": [
+    [
+      3.881,
+      6.638
+    ],
+    [
+      1.829,
+      7.839
+    ],
+    [
+      5.933,
+      5.437
+    ],
+    [
+      3.351,
+      5.732
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181259"
+  ],
+  "description": "Hoogte Kadijk 96–98 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.478,
+    "highestPointM": 11.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track08_Sphere_00021/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181259"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hoogte-kadijk-9698-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Derde Egelantiersdwarsstraat 4 (Amsterdam)",
+  "file": "derde-egelantiersdwarsstraat-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120464.39,
+    487741.92
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.699,
+  "groundSamplePoints": [
+    [
+      5.603,
+      2.199
+    ],
+    [
+      5.235,
+      3.162
+    ],
+    [
+      5.971,
+      1.235
+    ],
+    [
+      6.584,
+      2.574
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170050"
+  ],
+  "description": "Derde Egelantiersdwarsstraat 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.709,
+    "highestPointM": 11.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/29/TMX7316010203-002549/pano_0000_003874/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002604?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170050"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "derde-egelantiersdwarsstraat-4-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Westerstraat 200 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169484",
+  origin: [120554.1,487935.44],
+  groundHeight: 43.37,
+  groundSamplePoints: [[-4.123,-1.459],[-4.952,0.758],[-3.294,-3.677],[-5.106,-1.827]],
+  groundNapM: 0.38,
+  parts: [
+  {
+    vertices: [
+      [-1.201,-5.42,-0.55],
+      [-4.451,3.273,-0.55],
+      [-4.358,3.279,-0.55],
+      [-4.432,3.476,-0.55],
+      [1.544,5.339,-0.55],
+      [4.273,-3.655,-0.55],
+      [2.647,-4.18,-0.55],
+      [1.587,-4.352,-0.55],
+      [1.635,-4.506,-0.55],
+      [-1.139,4.502,-0.55],
+      [2.647,-4.18,7.028],
+      [4.273,-3.655,6.112],
+      [1.587,-4.352,7.599],
+      [1.635,-4.506,7.598],
+      [1.544,5.339,6.132],
+      [-1.139,4.502,7.639],
+      [-4.432,3.476,5.884],
+      [-1.201,-5.42,6.082],
+      [-4.358,3.279,5.889],
+      [-4.451,3.273,5.843],
+    ],
+    faces: [
+      [6,4,5],
+      [9,6,7],
+      [7,8,0],
+      [0,1,2],
+      [2,3,9],
+      [6,9,4],
+      [7,0,2],
+      [2,9,7],
+      [11,6,5],
+      [6,11,10],
+      [10,7,6],
+      [7,10,12],
+      [7,12,13],
+      [13,8,7],
+      [4,14,11],
+      [11,5,4],
+      [9,15,14],
+      [14,4,9],
+      [3,16,9],
+      [15,9,16],
+      [17,0,8],
+      [8,13,17],
+      [16,3,2],
+      [2,18,16],
+      [1,19,2],
+      [18,2,19],
+      [19,1,0],
+      [0,17,19],
+      [10,11,14],
+      [15,12,10],
+      [10,14,15],
+      [15,16,18],
+      [17,13,12],
+      [18,19,17],
+      [12,15,18],
+      [18,17,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.2,-5.421],[4.273,-3.656]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.32,0.614],[4.4,5.72,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 6.36,
+    sill: true,
+    ledge: 3.84,
+  },
+  {
+    line: [[-4.517,3.448],[-1.2,-5.421]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,3.16,0.562],[4.24,5.47,0.562]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "westerstraat-200-amsterdam",
+  name: "Westerstraat 200 (Amsterdam)",
+  description: "Westerstraat 200 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01957/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004855?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

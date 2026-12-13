@@ -1,0 +1,55 @@
+{
+  "name": "Pijlsteeg 4–8 (Amsterdam)",
+  "file": "pijlsteeg-48-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121432.8,
+    487300.58
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.94,
+  "groundSamplePoints": [
+    [
+      1.906,
+      3.018
+    ],
+    [
+      -2.479,
+      5.765
+    ],
+    [
+      6.291,
+      0.27
+    ],
+    [
+      2.463,
+      3.908
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179182"
+  ],
+  "description": "Pijlsteeg 4–8 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.95,
+    "highestPointM": 16.59
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004387?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179182"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pijlsteeg-48-amsterdam-1-1000.stl"
+  ]
+}

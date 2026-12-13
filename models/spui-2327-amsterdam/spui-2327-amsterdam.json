@@ -1,0 +1,56 @@
+{
+  "name": "Spui 23–27 (Amsterdam)",
+  "file": "spui-2327-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121117.42,
+    486855.15
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.198,
+  "groundSamplePoints": [
+    [
+      -6.665,
+      9.262
+    ],
+    [
+      -3.359,
+      10.784
+    ],
+    [
+      -9.97,
+      7.739
+    ],
+    [
+      -7.104,
+      10.215
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168536"
+  ],
+  "description": "Spui 23–27 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.208,
+    "highestPointM": 17.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00974/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005004?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168536"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spui-2327-amsterdam-1-1000.stl"
+  ]
+}

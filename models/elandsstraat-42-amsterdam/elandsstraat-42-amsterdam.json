@@ -1,0 +1,55 @@
+{
+  "name": "Elandsstraat 42 (Amsterdam)",
+  "file": "elandsstraat-42-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120517.53,
+    487096.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.779,
+  "groundSamplePoints": [
+    [
+      4.167,
+      -9.387
+    ],
+    [
+      0.561,
+      -11.089
+    ],
+    [
+      7.772,
+      -7.684
+    ],
+    [
+      4.615,
+      -10.336
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169880"
+  ],
+  "description": "Elandsstraat 42 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.789,
+    "highestPointM": 19.45
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002819?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169880"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsstraat-42-amsterdam-1-1000.stl"
+  ]
+}

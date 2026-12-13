@@ -1,0 +1,55 @@
+{
+  "name": "Staalstraat 7 (Amsterdam)",
+  "file": "staalstraat-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121623.86,
+    486836.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.271,
+  "groundSamplePoints": [
+    [
+      -5.058,
+      -10.297
+    ],
+    [
+      -4.19,
+      -10.382
+    ],
+    [
+      -5.925,
+      -10.212
+    ],
+    [
+      -5.16,
+      -11.342
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177780"
+  ],
+  "description": "Staalstraat 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.281,
+    "highestPointM": 9.59
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005026?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177780"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "staalstraat-7-amsterdam-1-1000.stl"
+  ]
+}

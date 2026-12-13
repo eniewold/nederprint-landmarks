@@ -1,0 +1,56 @@
+{
+  "name": "Rozengracht 66 (Amsterdam)",
+  "file": "rozengracht-66-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120486.41,
+    487425.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.527,
+  "groundSamplePoints": [
+    [
+      -4.357,
+      8.427
+    ],
+    [
+      -5.173,
+      10.652
+    ],
+    [
+      -3.541,
+      6.202
+    ],
+    [
+      -5.714,
+      11.541
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170148"
+  ],
+  "description": "Rozengracht 66 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.537,
+    "highestPointM": 10.58
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00036/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170148"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-66-amsterdam-1-1000.stl"
+  ]
+}

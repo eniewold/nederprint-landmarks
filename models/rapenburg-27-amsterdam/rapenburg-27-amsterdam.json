@@ -1,0 +1,56 @@
+{
+  "name": "Rapenburg 27 (Amsterdam)",
+  "file": "rapenburg-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122370.65,
+    487195.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.389,
+  "groundSamplePoints": [
+    [
+      -4.795,
+      -5.527
+    ],
+    [
+      -4.091,
+      -6.117
+    ],
+    [
+      -5.499,
+      -4.938
+    ],
+    [
+      -5.469,
+      -6.332
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181301"
+  ],
+  "description": "Rapenburg 27 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.399,
+    "highestPointM": 9.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04079/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004615?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181301"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rapenburg-27-amsterdam-1-1000.stl"
+  ]
+}

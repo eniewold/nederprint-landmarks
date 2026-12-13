@@ -1,0 +1,55 @@
+{
+  "name": "Bethaniëndwarsstraat 20 (Amsterdam)",
+  "file": "bethaniendwarsstraat-20-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121670.94,
+    487169.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.129,
+  "groundSamplePoints": [
+    [
+      3.314,
+      -1.638
+    ],
+    [
+      2.85,
+      -2.525
+    ],
+    [
+      3.779,
+      -0.752
+    ],
+    [
+      4.245,
+      -2.125
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178529"
+  ],
+  "description": "Bethaniëndwarsstraat 20 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.139,
+    "highestPointM": 12.43
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002918?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178529"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bethaniendwarsstraat-20-amsterdam-1-1000.stl"
+  ]
+}

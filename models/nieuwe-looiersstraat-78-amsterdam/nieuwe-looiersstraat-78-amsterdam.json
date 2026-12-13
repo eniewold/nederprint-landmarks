@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Looiersstraat 78 (Amsterdam)",
+  "file": "nieuwe-looiersstraat-78-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121360.04,
+    485967.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.854,
+  "groundSamplePoints": [
+    [
+      1.179,
+      6.169
+    ],
+    [
+      2.459,
+      5.872
+    ],
+    [
+      -0.101,
+      6.466
+    ],
+    [
+      1.417,
+      7.192
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180420"
+  ],
+  "description": "Nieuwe Looiersstraat 78 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.864,
+    "highestPointM": 12.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track14_Sphere_00030/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003914?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180420"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-looiersstraat-78-amsterdam-1-1000.stl"
+  ]
+}

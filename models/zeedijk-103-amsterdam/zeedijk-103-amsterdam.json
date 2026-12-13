@@ -1,0 +1,56 @@
+{
+  "name": "Zeedijk 103 (Amsterdam)",
+  "file": "zeedijk-103-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121851.16,
+    487444.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.974,
+  "groundSamplePoints": [
+    [
+      -8.398,
+      3.674
+    ],
+    [
+      -8.833,
+      1.337
+    ],
+    [
+      -7.963,
+      6.01
+    ],
+    [
+      -9.43,
+      3.866
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172014"
+  ],
+  "description": "Zeedijk 103 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.984,
+    "highestPointM": 16.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02860/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172014"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-103-amsterdam-1-1000.stl"
+  ]
+}

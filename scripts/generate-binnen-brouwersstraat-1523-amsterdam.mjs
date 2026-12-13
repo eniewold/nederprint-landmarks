@@ -1,0 +1,111 @@
+// Binnen Brouwersstraat 15–23 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012252743",
+  origin: [121198.41,488136.45],
+  groundHeight: 44.702,
+  groundSamplePoints: [[-6.899,2.92],[-7.597,1.719],[-6.2,4.121],[-7.806,3.448]],
+  groundNapM: 1.712,
+  parts: [
+  {
+    vertices: [
+      [-4.334,4.638,-0.55],
+      [6.798,0.356,-0.55],
+      [4.723,-4.737,-0.55],
+      [-7.128,-0.168,-0.55],
+      [5.832,-2.015,-0.55],
+      [-5.568,2.516,-0.55],
+      [0.33,2.844,-0.55],
+      [3.815,1.504,-0.55],
+      [5.832,-2.015,13.009],
+      [6.798,0.356,10.007],
+      [-4.334,4.638,10.187],
+      [-5.568,2.516,13.033],
+      [0.33,2.844,10.111],
+      [3.815,1.504,10.055],
+      [3.815,1.504,11.193],
+      [3.344,0.632,11.209],
+      [0.33,2.844,11.195],
+      [0.946,1.589,11.21],
+      [4.723,-4.737,9.54],
+      [-7.128,-0.168,9.41],
+    ],
+    faces: [
+      [6,2,3],
+      [6,5,0],
+      [4,7,1],
+      [2,7,4],
+      [5,6,3],
+      [2,6,7],
+      [1,9,4],
+      [8,4,9],
+      [10,0,5],
+      [5,11,10],
+      [0,10,12],
+      [12,6,0],
+      [7,13,9],
+      [9,1,7],
+      [14,15,13],
+      [12,16,14],
+      [7,6,13],
+      [12,14,13],
+      [12,13,6],
+      [16,12,17],
+      [4,8,18],
+      [18,2,4],
+      [19,5,3],
+      [5,19,11],
+      [19,3,2],
+      [2,18,19],
+      [9,13,8],
+      [10,11,17],
+      [17,12,10],
+      [15,8,13],
+      [8,17,11],
+      [8,15,17],
+      [11,18,8],
+      [18,11,19],
+      [14,16,17],
+      [17,15,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.335,4.644],[-7.128,-0.161]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.32,0.598],[4.51,6.73,0.598],[7.74,9.95,0.598]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.59,
+    sill: false,
+    ledge: 3.84,
+    top: {"center":2.78,"width":4.48,"peak":12.98,"eave":10.44,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[4.722,-4.73],[6.797,0.363]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.31,0.593],[4.5,6.71,0.593],[7.72,9.92,0.593]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "binnen-brouwersstraat-1523-amsterdam",
+  name: "Binnen Brouwersstraat 15–23 (Amsterdam)",
+  description: "Binnen Brouwersstraat 15–23 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02553/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002940?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

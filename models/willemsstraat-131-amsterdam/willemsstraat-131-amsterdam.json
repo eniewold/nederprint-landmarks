@@ -1,0 +1,56 @@
+{
+  "name": "Willemsstraat 131 (Amsterdam)",
+  "file": "willemsstraat-131-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120666.38,
+    488231.2
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.224,
+  "groundSamplePoints": [
+    [
+      -2.019,
+      8.474
+    ],
+    [
+      -3.501,
+      8.145
+    ],
+    [
+      -0.538,
+      8.802
+    ],
+    [
+      -2.247,
+      9.499
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172500"
+  ],
+  "description": "Willemsstraat 131 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.234,
+    "highestPointM": 14.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00219/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004915?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172500"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willemsstraat-131-amsterdam-1-1000.stl"
+  ]
+}

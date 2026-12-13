@@ -1,0 +1,56 @@
+{
+  "name": "Tichelstraat 13 (Amsterdam)",
+  "file": "tichelstraat-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120522.41,
+    488037.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.574,
+  "groundSamplePoints": [
+    [
+      -5.907,
+      -1.53
+    ],
+    [
+      -6.207,
+      -0.448
+    ],
+    [
+      -5.608,
+      -2.611
+    ],
+    [
+      -6.919,
+      -1.81
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173162"
+  ],
+  "description": "Tichelstraat 13 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.584,
+    "highestPointM": 9.55
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00274/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005116?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173162"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tichelstraat-13-amsterdam-1-1000.stl"
+  ]
+}

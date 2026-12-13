@@ -1,0 +1,56 @@
+{
+  "name": "Langestraat 9 (Amsterdam)",
+  "file": "langestraat-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121322.28,
+    487979.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.147,
+  "groundSamplePoints": [
+    [
+      6.627,
+      -3.7
+    ],
+    [
+      6.001,
+      -4.693
+    ],
+    [
+      7.252,
+      -2.708
+    ],
+    [
+      7.515,
+      -4.26
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175373"
+  ],
+  "description": "Langestraat 9 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.157,
+    "highestPointM": 14.06
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2023/01/16/TMX7316010203-002936/pano_0005_000048/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004126?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175373"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "langestraat-9-amsterdam-1-1000.stl"
+  ]
+}

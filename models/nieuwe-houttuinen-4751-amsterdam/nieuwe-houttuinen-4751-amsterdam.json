@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Houttuinen 47–51 (Amsterdam)",
+  "file": "nieuwe-houttuinen-4751-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120888.59,
+    488551.01
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.451,
+  "groundSamplePoints": [
+    [
+      4.047,
+      4.62
+    ],
+    [
+      2.037,
+      6.485
+    ],
+    [
+      6.057,
+      2.755
+    ],
+    [
+      4.762,
+      5.39
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171445"
+  ],
+  "description": "Nieuwe Houttuinen 47–51 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.461,
+    "highestPointM": 8.42
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005454?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171445"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-houttuinen-4751-amsterdam-1-1000.stl"
+  ]
+}

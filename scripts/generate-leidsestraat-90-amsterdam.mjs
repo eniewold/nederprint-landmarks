@@ -1,0 +1,105 @@
+// Leidsestraat 90 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169647",
+  origin: [120707.78,486449.35],
+  groundHeight: 44.531,
+  groundSamplePoints: [[7.539,-9.858],[6.902,-10.363],[8.176,-9.354],[6.887,-9.035]],
+  groundNapM: 1.541,
+  parts: [
+  {
+    vertices: [
+      [-7.394,7.245,-0.55],
+      [-5.006,9.092,-0.55],
+      [7.323,-6.981,-0.55],
+      [4.775,-9.0,-0.55],
+      [-1.806,-0.215,-0.55],
+      [0.295,2.181,-0.55],
+      [6.066,-7.978,-0.55],
+      [-7.394,7.245,3.709],
+      [-1.806,-0.215,3.912],
+      [-1.049,0.649,10.905],
+      [-1.049,0.649,3.903],
+      [-1.806,-0.215,9.042],
+      [-5.006,9.092,3.696],
+      [0.295,2.181,3.886],
+      [4.775,-9.0,8.94],
+      [6.066,-7.978,11.669],
+      [0.295,2.181,9.266],
+      [-0.72,1.024,3.898],
+      [-0.72,1.024,11.716],
+      [7.323,-6.981,9.062],
+      [-0.62,0.891,11.715],
+      [-0.62,0.891,3.902],
+    ],
+    faces: [
+      [4,6,3],
+      [5,0,1],
+      [4,2,6],
+      [0,5,4],
+      [2,4,5],
+      [7,0,4],
+      [4,8,7],
+      [11,10,8],
+      [10,11,9],
+      [0,7,12],
+      [12,1,0],
+      [1,12,5],
+      [13,5,12],
+      [8,4,3],
+      [8,14,11],
+      [14,8,3],
+      [14,3,6],
+      [6,15,14],
+      [16,13,17],
+      [17,18,16],
+      [13,16,19],
+      [2,5,13],
+      [13,19,2],
+      [10,9,21],
+      [20,21,9],
+      [18,17,21],
+      [21,20,18],
+      [19,6,2],
+      [6,19,15],
+      [15,9,11],
+      [11,14,15],
+      [9,15,20],
+      [7,8,10],
+      [13,12,7],
+      [10,21,17],
+      [13,7,17],
+      [10,17,7],
+      [16,18,20],
+      [15,19,20],
+      [16,20,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.775,-8.986],[7.323,-6.968]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.49,3.51,0.72],[4.34,6.2,0.58],[7.35,9.21,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.88,
+    sill: true,
+    ledge: 4.06,
+    top: {"center":1.63,"width":2.17,"peak":13.06,"eave":9.73,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leidsestraat-90-amsterdam",
+  name: "Leidsestraat 90 (Amsterdam)",
+  description: "Leidsestraat 90 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01747/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004157?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

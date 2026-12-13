@@ -1,0 +1,56 @@
+{
+  "name": "Rusland 25 (Amsterdam)",
+  "file": "rusland-25-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121617.25,
+    487024.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.892,
+  "groundSamplePoints": [
+    [
+      -1.496,
+      -5.243
+    ],
+    [
+      -0.067,
+      -5.639
+    ],
+    [
+      -2.925,
+      -4.848
+    ],
+    [
+      -1.776,
+      -6.255
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177860"
+  ],
+  "description": "Rusland 25 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.902,
+    "highestPointM": 14.28
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_00095/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004432?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177860"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rusland-25-amsterdam-1-1000.stl"
+  ]
+}

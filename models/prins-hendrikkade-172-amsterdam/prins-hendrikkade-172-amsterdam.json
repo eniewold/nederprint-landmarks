@@ -1,0 +1,54 @@
+{
+  "name": "Prins Hendrikkade 172 (Amsterdam)",
+  "file": "prins-hendrikkade-172-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122468.63,
+    487180.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.583,
+  "groundSamplePoints": [
+    [
+      -6.482,
+      -3.449
+    ],
+    [
+      -12.283,
+      -13.851
+    ],
+    [
+      -12.876,
+      -14.717
+    ],
+    [
+      0.584,
+      9.142
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170690"
+  ],
+  "description": "Prins Hendrikkade 172 in Amsterdam. 5 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.593,
+    "highestPointM": 21.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1041_Track15_Sphere_00002/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004577?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "prins-hendrikkade-172-amsterdam-1-1000.stl"
+  ]
+}

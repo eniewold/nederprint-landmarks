@@ -1,0 +1,55 @@
+{
+  "name": "Westerstraat 353–359 (Amsterdam)",
+  "file": "westerstraat-353359-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120466.97,
+    487845.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.622,
+  "groundSamplePoints": [
+    [
+      -1.785,
+      5.236
+    ],
+    [
+      -4.308,
+      4.377
+    ],
+    [
+      0.739,
+      6.094
+    ],
+    [
+      -2.123,
+      6.23
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168297"
+  ],
+  "description": "Westerstraat 353–359 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.632,
+    "highestPointM": 14.38
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004855?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168297"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerstraat-353359-amsterdam-1-1000.stl"
+  ]
+}

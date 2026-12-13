@@ -1,0 +1,55 @@
+{
+  "name": "Lijnbaanssteeg 5 (Amsterdam)",
+  "file": "lijnbaanssteeg-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121261.64,
+    487695.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.909,
+  "groundSamplePoints": [
+    [
+      2.64,
+      5.021
+    ],
+    [
+      0.697,
+      5.976
+    ],
+    [
+      4.583,
+      4.066
+    ],
+    [
+      3.103,
+      5.963
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175173"
+  ],
+  "description": "Lijnbaanssteeg 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.919,
+    "highestPointM": 14.39
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004180?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175173"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lijnbaanssteeg-5-amsterdam-1-1000.stl"
+  ]
+}

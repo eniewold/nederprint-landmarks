@@ -1,0 +1,57 @@
+{
+  "name": "Voormalige school Westerstraat (Amsterdam)",
+  "file": "westerstraat-187-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120597.01,
+    487901.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.857,
+  "groundSamplePoints": [
+    [
+      10.878,
+      -7.28
+    ],
+    [
+      19.551,
+      -4.741
+    ],
+    [
+      2.205,
+      -9.818
+    ],
+    [
+      11.173,
+      -8.287
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253827"
+  ],
+  "description": "Voormalige school Westerstraat, Westerstraat 187 in Amsterdam. De school heeft een lange gevel langs de Westerstraat met een smalle hogere travee, een haakse vleugel en drie dakopbouwen op de gemeten nokken.",
+  "realWorld": {
+    "groundNapM": 0.867,
+    "highestPointM": 26.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00389/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00384/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00381/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253827"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerstraat-187-amsterdam-1-1000.stl"
+  ]
+}

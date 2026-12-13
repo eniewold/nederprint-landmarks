@@ -1,0 +1,55 @@
+{
+  "name": "Blaeu Erf 5 (Amsterdam)",
+  "file": "blaeu-erf-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121288.6,
+    487525.93
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.132,
+  "groundSamplePoints": [
+    [
+      1.308,
+      -5.856
+    ],
+    [
+      2.243,
+      -5.599
+    ],
+    [
+      0.373,
+      -6.114
+    ],
+    [
+      1.587,
+      -6.869
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175423"
+  ],
+  "description": "Blaeu Erf 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.142,
+    "highestPointM": 13.39
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002949?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175423"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "blaeu-erf-5-amsterdam-1-1000.stl"
+  ]
+}

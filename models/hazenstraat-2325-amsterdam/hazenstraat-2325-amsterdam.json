@@ -1,0 +1,56 @@
+{
+  "name": "Hazenstraat 23–25 (Amsterdam)",
+  "file": "hazenstraat-2325-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120461.32,
+    487090.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.706,
+  "groundSamplePoints": [
+    [
+      -4.572,
+      -1.881
+    ],
+    [
+      -3.74,
+      -3.93
+    ],
+    [
+      -5.405,
+      0.168
+    ],
+    [
+      -5.545,
+      -2.276
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169875"
+  ],
+  "description": "Hazenstraat 23–25 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.716,
+    "highestPointM": 12.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00549/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003353?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169875"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hazenstraat-2325-amsterdam-1-1000.stl"
+  ]
+}

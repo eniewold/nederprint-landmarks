@@ -1,0 +1,56 @@
+{
+  "name": "Gasthuismolensteeg 1 (Amsterdam)",
+  "file": "gasthuismolensteeg-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121000.56,
+    487259.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.592,
+  "groundSamplePoints": [
+    [
+      0.472,
+      3.666
+    ],
+    [
+      -0.72,
+      3.817
+    ],
+    [
+      1.664,
+      3.516
+    ],
+    [
+      0.603,
+      4.708
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177350"
+  ],
+  "description": "Gasthuismolensteeg 1 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.602,
+    "highestPointM": 16.29
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01163/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003680?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177350"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "gasthuismolensteeg-1-amsterdam-1-1000.stl"
+  ]
+}

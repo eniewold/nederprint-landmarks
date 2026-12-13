@@ -1,0 +1,122 @@
+// Overhaalsgang 4–6 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180629",
+  origin: [123057.94,486866.62],
+  groundHeight: 44.676,
+  groundSamplePoints: [[-4.658,-2.928],[-2.081,-4.467],[0.496,-6.007],[-2.619,-5.369]],
+  groundNapM: 1.686,
+  parts: [
+  {
+    vertices: [
+      [-2.748,6.177,-0.55],
+      [5.764,1.14,-0.55],
+      [3.765,-2.208,-0.55],
+      [5.602,-3.305,-0.55],
+      [3.762,-6.388,-0.55],
+      [-5.987,-0.565,-0.55],
+      [-5.899,-0.373,-0.55],
+      [-6.438,-0.052,-0.55],
+      [5.764,1.14,5.618],
+      [-2.748,6.177,5.658],
+      [3.765,-2.208,5.688],
+      [-5.987,-0.565,5.788],
+      [3.762,-6.388,5.743],
+      [5.602,-3.305,5.679],
+      [-5.899,-0.373,5.785],
+      [-6.438,-0.052,5.787],
+    ],
+    faces: [
+      [0,1,2],
+      [2,3,4],
+      [2,5,6],
+      [6,7,0],
+      [5,2,4],
+      [2,6,0],
+      [0,9,8],
+      [8,1,0],
+      [1,8,2],
+      [10,2,8],
+      [12,5,4],
+      [5,12,11],
+      [3,13,4],
+      [12,4,13],
+      [2,10,13],
+      [13,3,2],
+      [14,6,5],
+      [5,11,14],
+      [14,7,6],
+      [7,14,15],
+      [9,0,7],
+      [7,15,9],
+      [10,8,9],
+      [12,13,10],
+      [14,11,10],
+      [9,15,14],
+      [12,10,11],
+      [9,14,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.746,6.178],[-6.542,-0.23]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.54,0.571],[3.73,5.0,0.571]],
+    depth: 0.41,
+    arch: 0,
+    crown: 5.64,
+    sill: false,
+    ledge: 3.06,
+  },
+  {
+    line: [[-6.542,-0.23],[3.765,-6.387]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,2.58,0.662],[3.77,5.07,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[3.767,-2.207],[5.766,1.142]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.52,0.72],[3.71,4.96,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[3.765,-6.387],[5.605,-3.304]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.55,0.72],[3.74,5.02,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "overhaalsgang-46-amsterdam",
+  name: "Overhaalsgang 4–6 (Amsterdam)",
+  description: "Overhaalsgang 4–6 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00692/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005854?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

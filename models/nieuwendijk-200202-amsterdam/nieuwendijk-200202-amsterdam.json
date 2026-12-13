@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwendijk 200–202 (Amsterdam)",
+  "file": "nieuwendijk-200202-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121334.64,
+    487479.4
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.374,
+  "groundSamplePoints": [
+    [
+      24.57,
+      -0.135
+    ],
+    [
+      22.598,
+      -3.078
+    ],
+    [
+      26.542,
+      2.808
+    ],
+    [
+      25.442,
+      -0.719
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168047"
+  ],
+  "description": "Nieuwendijk 200–202 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.384,
+    "highestPointM": 20.42
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168047"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-200202-amsterdam-1-1000.stl"
+  ]
+}

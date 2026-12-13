@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 288 (Amsterdam)",
+  "file": "kerkstraat-288-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121399.52,
+    486192.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.785,
+  "groundSamplePoints": [
+    [
+      2.355,
+      5.679
+    ],
+    [
+      1.625,
+      6.923
+    ],
+    [
+      0.663,
+      7.142
+    ],
+    [
+      2.588,
+      6.703
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179213"
+  ],
+  "description": "Kerkstraat 288 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.795,
+    "highestPointM": 12.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01231/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179213"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-288-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Begijnhof 23 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175518",
+  origin: [121128.43,486984.11],
+  groundHeight: 43.088,
+  groundSamplePoints: [[4.781,-1.976],[4.061,-3.576],[5.501,-0.375],[5.739,-2.407]],
+  groundNapM: 0.098,
+  parts: [
+  {
+    vertices: [
+      [-2.101,4.612,-0.55],
+      [4.996,1.789,-0.55],
+      [2.107,-4.634,-0.55],
+      [-4.999,-1.83,-0.55],
+      [-2.777,3.108,-0.55],
+      [4.379,0.418,-0.55],
+      [3.653,-1.197,-0.55],
+      [2.899,-2.874,-0.55],
+      [-4.285,-0.242,-0.55],
+      [-3.533,1.43,-0.55],
+      [-2.101,4.612,9.712],
+      [-2.777,3.108,12.216],
+      [4.996,1.789,9.837],
+      [4.379,0.418,12.12],
+      [3.653,-1.197,9.516],
+      [-4.285,-0.242,12.16],
+      [-4.999,-1.83,9.441],
+      [2.107,-4.634,9.165],
+      [-3.533,1.43,9.509],
+      [2.899,-2.874,12.176],
+    ],
+    faces: [
+      [5,0,1],
+      [2,8,7],
+      [8,2,3],
+      [6,4,5],
+      [0,5,4],
+      [9,7,8],
+      [4,6,9],
+      [7,9,6],
+      [10,0,4],
+      [4,11,10],
+      [0,10,1],
+      [12,1,10],
+      [1,12,5],
+      [13,5,12],
+      [5,13,14],
+      [14,6,5],
+      [16,8,3],
+      [8,16,15],
+      [17,3,2],
+      [3,17,16],
+      [18,9,8],
+      [8,15,18],
+      [18,4,9],
+      [4,18,11],
+      [6,14,7],
+      [19,7,14],
+      [7,19,17],
+      [17,2,7],
+      [10,11,13],
+      [13,12,10],
+      [11,14,13],
+      [14,11,18],
+      [14,18,19],
+      [15,19,18],
+      [17,19,15],
+      [15,16,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.99,1.779],[-2.098,4.623]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.28,0.583],[4.47,6.66,0.583],[7.67,9.85,0.583]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.49,
+    sill: false,
+    ledge: 3.8,
+  },
+  {
+    line: [[2.11,-4.623],[4.99,1.779]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.31,0.541],[4.5,6.72,0.541],[7.73,9.94,0.541]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "begijnhof-23-amsterdam",
+  name: "Begijnhof 23 (Amsterdam)",
+  description: "Begijnhof 23 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002499?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

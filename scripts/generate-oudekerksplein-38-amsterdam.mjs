@@ -1,0 +1,110 @@
+// Oudekerksplein 38 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177723",
+  origin: [121634.37,487507.84],
+  groundHeight: 44.476,
+  groundSamplePoints: [[2.925,-1.328],[2.295,-2.643],[3.555,-0.013],[3.872,-1.782]],
+  groundNapM: 1.486,
+  parts: [
+  {
+    vertices: [
+      [0.54,-3.256,-0.55],
+      [0.447,-3.37,-0.55],
+      [0.351,-3.418,-0.55],
+      [0.217,-3.422,-0.55],
+      [-2.71,-2.731,-0.55],
+      [-0.751,3.767,-0.55],
+      [2.969,1.888,-0.55],
+      [0.665,-2.992,-0.55],
+      [-2.54,-2.17,-0.55],
+      [0.447,-3.37,9.662],
+      [0.54,-3.256,9.806],
+      [0.217,-3.422,9.561],
+      [0.351,-3.418,9.592],
+      [2.969,1.888,12.368],
+      [-0.751,3.767,11.929],
+      [-2.71,-2.731,9.768],
+      [-2.54,-2.17,11.966],
+      [-2.54,-2.17,10.418],
+      [0.665,-2.992,10.121],
+      [0.665,-2.992,12.315],
+    ],
+    faces: [
+      [1,3,0],
+      [3,1,2],
+      [8,3,4],
+      [7,5,6],
+      [0,3,7],
+      [7,3,8],
+      [5,7,8],
+      [0,10,9],
+      [9,1,0],
+      [11,3,2],
+      [2,12,11],
+      [12,2,1],
+      [1,9,12],
+      [5,14,6],
+      [13,6,14],
+      [11,4,3],
+      [4,11,15],
+      [16,17,18],
+      [18,19,16],
+      [17,5,8],
+      [17,16,14],
+      [5,17,14],
+      [15,8,4],
+      [8,15,17],
+      [7,18,10],
+      [10,0,7],
+      [6,13,18],
+      [18,7,6],
+      [19,18,13],
+      [11,18,17],
+      [17,15,11],
+      [11,12,9],
+      [11,10,18],
+      [10,11,9],
+      [14,16,19],
+      [19,13,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.447,-3.374],[2.968,1.885]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.29,0.62],[4.37,6.19,0.58],[7.09,8.9,0.58],[9.8,11.61,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.25,
+    sill: true,
+    ledge: 3.81,
+  },
+  {
+    line: [[-2.71,-2.735],[0.447,-3.374]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.72,0.72],[4.8,6.78,0.58],[7.68,9.66,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oudekerksplein-38-amsterdam",
+  name: "Oudekerksplein 38 (Amsterdam)",
+  description: "Oudekerksplein 38 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track12_Sphere_00019/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004771?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

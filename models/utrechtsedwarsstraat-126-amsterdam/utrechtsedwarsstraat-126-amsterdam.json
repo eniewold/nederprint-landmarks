@@ -1,0 +1,56 @@
+{
+  "name": "Utrechtsedwarsstraat 126 (Amsterdam)",
+  "file": "utrechtsedwarsstraat-126-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121880.21,
+    486093.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.175,
+  "groundSamplePoints": [
+    [
+      -2.2,
+      6.984
+    ],
+    [
+      -1.19,
+      7.3
+    ],
+    [
+      -3.211,
+      6.668
+    ],
+    [
+      -2.514,
+      7.986
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182386"
+  ],
+  "description": "Utrechtsedwarsstraat 126 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.185,
+    "highestPointM": 12.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00003/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005178?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182386"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsedwarsstraat-126-amsterdam-1-1000.stl"
+  ]
+}

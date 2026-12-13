@@ -1,0 +1,55 @@
+{
+  "name": "Pand 12171520 (Amsterdam)",
+  "file": "pand-12171520-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120793.19,
+    488947.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.439,
+  "groundSamplePoints": [
+    [
+      2.292,
+      -0.867
+    ],
+    [
+      1.779,
+      -2.103
+    ],
+    [
+      2.805,
+      0.368
+    ],
+    [
+      3.262,
+      -1.27
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171520"
+  ],
+  "description": "Pand 12171520 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.449,
+    "highestPointM": 2.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/31/TMX7316010203-001900/pano_0000_000306/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171520"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12171520-amsterdam-1-1000.stl"
+  ]
+}

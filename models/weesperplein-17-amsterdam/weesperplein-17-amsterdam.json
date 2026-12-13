@@ -1,0 +1,55 @@
+{
+  "name": "Weesperplein 17 (Amsterdam)",
+  "file": "weesperplein-17-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122377.18,
+    486110.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.611,
+  "groundSamplePoints": [
+    [
+      -7.076,
+      -2.271
+    ],
+    [
+      -6.734,
+      -3.228
+    ],
+    [
+      -7.419,
+      -1.313
+    ],
+    [
+      -8.065,
+      -2.624
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180449"
+  ],
+  "description": "Weesperplein 17 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.621,
+    "highestPointM": 16.9
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004834?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180449"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weesperplein-17-amsterdam-1-1000.stl"
+  ]
+}

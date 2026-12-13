@@ -1,0 +1,54 @@
+{
+  "name": "Pand 12170407 (Amsterdam)",
+  "file": "pand-12170407-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123000.05,
+    487364.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.963,
+  "groundSamplePoints": [
+    [
+      9.676,
+      10.615
+    ],
+    [
+      4.549,
+      15.608
+    ],
+    [
+      14.803,
+      5.622
+    ],
+    [
+      10.408,
+      11.367
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170407"
+  ],
+  "description": "Pand 12170407 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.973,
+    "highestPointM": 8.02
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170407"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12170407-amsterdam-1-1000.stl"
+  ]
+}

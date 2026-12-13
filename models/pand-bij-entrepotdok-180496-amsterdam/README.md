@@ -1,23 +1,15 @@
-# Pand bij Entrepotdok (180496) (Amsterdam)
+# ARTIS · Gebogen verblijf aan het Entrepotdok, Amsterdam
 
-De gevel aan de waterzijde is circa 13,19 m breed. Het model heeft 6 vensterassen en 1 bouwlaag aan deze zijde.
+Dit model vervangt `NL.IMBAG.Pand.0363100012180496` in stadsdeel Centrum. Het lokale nulpunt ligt op RD (123019.54, 486632.62). X wijst naar het oosten en Y naar het noorden. De plaatsing gebruikt grondmetingen van de 3D Basisvoorziening, met een lokaal peil van circa NAP +0.81 m.
 
-## Positie en vorm
+## Model
 
-Het model vervangt `NL.IMBAG.Pand.0363100012180496`. De oorsprong is RD 123019.54 / 486632.62. De lokale X-as wijst oostwaarts, de Y-as noordwaarts. De straat ligt op 43.798 m in het PDOK-hoogtestelsel. De voet steekt 0,55 m in het terrein.
+Het dak en de gevelvlakken volgen 3DBAG. De vensterindeling volgt de geknikte rooilijn en de lage delen van het verblijf. Brede doorgangen zijn als blinde bogen opgenomen. De gevelverdeling is geschat uit de gemeten gevelbreedte, de dakvoet en het bouwjaar. Er zijn 11 gevelvlakken uitgewerkt. Het eerste vlak is 23.17 m breed en heeft 1 lagen met 6 raamassen. De ramen zijn blinde nissen met afgeschuinde bovendorpels. Fijne roeden, ornamenten en andere details onder de printmaat zijn weggelaten.
 
-De bouwmassa bestaat uit bewerkte [3DBAG-vlakken](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180496) met 1 bouwdeel. De BAG-contour bepaalt de plaatsing. De hoogste vijf procent van het bemonsterde AHN-dak ligt vanaf 4.8 m boven het gekozen maaiveld. Voor ontbrekende dakdelen is de BAG-omtrek aangevuld met een prisma per uitbouw op de lokale mediane AHN-hoogte.
+## Controle
 
-## Gevel en aannames
+`node scripts/generate-pand-bij-entrepotdok-180496-amsterdam.mjs` genereert de GLB, het catalogusbestand en `pand-bij-entrepotdok-180496-amsterdam-1-1000.stl` zonder netwerkverzoeken. Het model meet op 1:1000 circa 31.8 × 26.1 × 5.7 mm. De STL telt 1522 driehoeken. De twee exports zijn vergeleken op reproduceerbaarheid en gecontroleerd op gesloten randen en overhang. Manifold geeft `NoError`.
 
-Er is geen recente opname met voldoende vrij zicht op deze gevel gevonden. De PDOK-luchtfoto geeft een indicatie van de bouwmassa. Halfrond bouwvolume met een begroeid dak, langs het water voorzien van een lichte knik in de rechte zijde. De gevelopbouw en alle raamassen zijn geschat uit de maatvoering van het pand.
+## Bronnen
 
-## Weggelaten en controle
-
-Fijne raamroeden, opschriften en losse stoepobjecten vallen weg op printschaal. Blinde en gedeelde muren blijven vlak. Onduidelijke details aan de achterzijde zijn niet afzonderlijk uitgewerkt. Bij de geometriecontrole zijn de voet, de gesloten randen en de overhang van de GLB en STL getoetst. De controle op herhaalbaarheid vergelijkt de bestanden byte voor byte.
-
-## Genereren
-
-`node scripts/generate-pand-bij-entrepotdok-180496-amsterdam.mjs` bouwt met `grachtenpand.mjs`, `rokin-zuid.mjs` en `efteling-kit.mjs` de bestanden `pand-bij-entrepotdok-180496-amsterdam.glb`, `pand-bij-entrepotdok-180496-amsterdam.json` en `pand-bij-entrepotdok-180496-amsterdam-1-1000.stl`. De STL op schaal 1:1000 meet 31.7 × 25.9 × 5.7 mm en bevat 534 driehoeken. Manifold-status is `NoError`.
-
-Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De overige bronnen zijn de BAG, de PDOK-luchtfoto, het AHN. De bronlinks staan in het catalogusbestand.
+Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De BAG, de PDOK-luchtfoto en het AHN zijn gebruikt voor de ruimtelijke controle. De specifieke bronlinks staan in [pand-bij-entrepotdok-180496-amsterdam.json](pand-bij-entrepotdok-180496-amsterdam.json).

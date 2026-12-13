@@ -1,0 +1,55 @@
+{
+  "name": "Egelantiersstraat 115–117 (Amsterdam)",
+  "file": "egelantiersstraat-115117-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120476.47,
+    487703.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.509,
+  "groundSamplePoints": [
+    [
+      7.421,
+      1.27
+    ],
+    [
+      6.207,
+      4.506
+    ],
+    [
+      8.635,
+      -1.967
+    ],
+    [
+      8.404,
+      1.638
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170095"
+  ],
+  "description": "Egelantiersstraat 115–117 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.519,
+    "highestPointM": 11.22
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002804?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170095"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "egelantiersstraat-115117-amsterdam-1-1000.stl"
+  ]
+}

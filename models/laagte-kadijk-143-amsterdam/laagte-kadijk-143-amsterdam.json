@@ -1,0 +1,56 @@
+{
+  "name": "Laagte Kadijk 143 (Amsterdam)",
+  "file": "laagte-kadijk-143-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122829.44,
+    486882.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.778,
+  "groundSamplePoints": [
+    [
+      3.3,
+      5.7
+    ],
+    [
+      4.609,
+      4.937
+    ],
+    [
+      1.991,
+      6.463
+    ],
+    [
+      3.829,
+      6.607
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181546"
+  ],
+  "description": "Laagte Kadijk 143 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.788,
+    "highestPointM": 15.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01685/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004114?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181546"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "laagte-kadijk-143-amsterdam-1-1000.stl"
+  ]
+}

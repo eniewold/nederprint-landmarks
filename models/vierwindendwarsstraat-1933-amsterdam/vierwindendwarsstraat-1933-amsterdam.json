@@ -1,0 +1,56 @@
+{
+  "name": "Vierwindendwarsstraat 19–33 (Amsterdam)",
+  "file": "vierwindendwarsstraat-1933-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120943.15,
+    488970.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.3,
+  "groundSamplePoints": [
+    [
+      7.494,
+      5.919
+    ],
+    [
+      5.31,
+      5.743
+    ],
+    [
+      9.678,
+      6.095
+    ],
+    [
+      5.536,
+      5.539
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167867"
+  ],
+  "description": "Vierwindendwarsstraat 19–33 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.31,
+    "highestPointM": 14.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00447/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005288?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167867"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vierwindendwarsstraat-1933-amsterdam-1-1000.stl"
+  ]
+}

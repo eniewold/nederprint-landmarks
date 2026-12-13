@@ -1,0 +1,55 @@
+{
+  "name": "Haarlemmerdijk 49 (Amsterdam)",
+  "file": "haarlemmerdijk-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120997.65,
+    488373.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.349,
+  "groundSamplePoints": [
+    [
+      5.586,
+      5.904
+    ],
+    [
+      4.85,
+      6.562
+    ],
+    [
+      6.322,
+      5.247
+    ],
+    [
+      6.285,
+      6.687
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177583"
+  ],
+  "description": "Haarlemmerdijk 49 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.359,
+    "highestPointM": 15.13
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00689/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003780?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177583"
+  ],
+  "attribution": "3DBAG, TU Delft en 3DGI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "haarlemmerdijk-49-amsterdam-1-1000.stl"
+  ]
+}

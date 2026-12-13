@@ -1,0 +1,105 @@
+// Czaar Peterstraat 249–255 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180822",
+  origin: [123979.02,487185.24],
+  groundHeight: 43.94,
+  groundSamplePoints: [[3.938,-4.074],[4.807,-3.211],[3.068,-4.937],[4.678,-4.819]],
+  groundNapM: 0.95,
+  parts: [
+  {
+    vertices: [
+      [4.727,-1.388,-0.55],
+      [1.249,-4.841,-0.55],
+      [-4.415,0.88,-0.55],
+      [-2.895,2.389,-0.55],
+      [-3.598,3.099,-0.55],
+      [-1.639,5.043,-0.55],
+      [-0.718,4.112,-0.55],
+      [3.051,-3.052,-0.55],
+      [-3.913,1.378,-0.55],
+      [-3.598,3.099,12.978],
+      [-2.895,2.389,12.945],
+      [-3.913,1.378,14.959],
+      [-3.913,1.378,12.958],
+      [-4.415,0.88,13.985],
+      [1.249,-4.841,13.898],
+      [3.051,-3.052,17.399],
+      [4.727,-1.388,14.125],
+      [-0.718,4.112,12.91],
+      [-0.718,4.112,13.96],
+      [-1.639,5.043,12.953],
+      [-2.587,2.513,17.358],
+      [-2.587,2.513,12.939],
+    ],
+    faces: [
+      [6,0,7],
+      [8,1,2],
+      [3,4,5],
+      [3,6,7],
+      [1,8,7],
+      [6,3,5],
+      [7,8,3],
+      [10,4,3],
+      [4,10,9],
+      [2,13,12],
+      [12,8,2],
+      [11,12,13],
+      [14,1,7],
+      [7,15,14],
+      [14,2,1],
+      [2,14,13],
+      [17,18,16],
+      [0,6,17],
+      [17,16,0],
+      [16,7,0],
+      [7,16,15],
+      [4,9,19],
+      [19,5,4],
+      [12,11,21],
+      [20,21,11],
+      [8,12,10],
+      [10,3,8],
+      [5,19,17],
+      [17,6,5],
+      [21,20,18],
+      [18,17,21],
+      [10,12,21],
+      [19,9,21],
+      [21,17,19],
+      [10,21,9],
+      [16,18,15],
+      [20,15,18],
+      [13,14,11],
+      [20,11,15],
+      [14,15,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.248,-4.842],[4.726,-1.39]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,4.37,0.532],[4.91,7.31,0.532],[8.19,10.58,0.532],[11.48,13.88,0.532]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.8,
+    sill: true,
+    ledge: 4.61,
+    top: {"center":2.45,"width":3.82,"peak":17.83,"eave":14.65,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "czaar-peterstraat-249255-amsterdam",
+  name: "Czaar Peterstraat 249–255 (Amsterdam)",
+  description: "Czaar Peterstraat 249–255 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00002/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003178?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

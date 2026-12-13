@@ -1,0 +1,55 @@
+{
+  "name": "Gietersstraat 47–49 (Amsterdam)",
+  "file": "gietersstraat-4749-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120477.59,
+    487969.15
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.986,
+  "groundSamplePoints": [
+    [
+      11.391,
+      4.065
+    ],
+    [
+      11.886,
+      0.823
+    ],
+    [
+      10.895,
+      7.308
+    ],
+    [
+      12.429,
+      4.224
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173084"
+  ],
+  "description": "Gietersstraat 47–49 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.996,
+    "highestPointM": 15.06
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003712?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173084"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "gietersstraat-4749-amsterdam-1-1000.stl"
+  ]
+}

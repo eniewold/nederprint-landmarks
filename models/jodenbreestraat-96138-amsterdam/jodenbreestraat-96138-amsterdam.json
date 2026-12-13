@@ -1,0 +1,56 @@
+{
+  "name": "Jodenbreestraat 96–138 (Amsterdam)",
+  "file": "jodenbreestraat-96138-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121981.58,
+    486866.08
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.629,
+  "groundSamplePoints": [
+    [
+      -12.944,
+      -18.859
+    ],
+    [
+      -6.413,
+      -23.363
+    ],
+    [
+      -19.475,
+      -14.355
+    ],
+    [
+      -13.541,
+      -19.724
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171991"
+  ],
+  "description": "Jodenbreestraat 96–138 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.639,
+    "highestPointM": 23.97
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001658/pano_0000_001040/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003480?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171991"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jodenbreestraat-96138-amsterdam-1-1000.stl"
+  ]
+}

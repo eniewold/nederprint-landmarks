@@ -1,0 +1,56 @@
+{
+  "name": "Westerdoksdijk 599–681 (Amsterdam)",
+  "file": "westerdoksdijk-599681-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121293.67,
+    488944.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.59,
+  "groundSamplePoints": [
+    [
+      -8.903,
+      11.493
+    ],
+    [
+      -7.502,
+      28.852
+    ],
+    [
+      -10.304,
+      -5.866
+    ],
+    [
+      -9.95,
+      11.577
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012186002"
+  ],
+  "description": "Westerdoksdijk 599–681 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 18 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.6,
+    "highestPointM": 40.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_09-10-34_02892/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004848?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012186002"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerdoksdijk-599681-amsterdam-1-1000.stl"
+  ]
+}

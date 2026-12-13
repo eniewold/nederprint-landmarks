@@ -1,0 +1,57 @@
+{
+  "name": "Kerkstraat 202 (Amsterdam)",
+  "file": "kerkstraat-202-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121171.67,
+    486244.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.686,
+  "groundSamplePoints": [
+    [
+      1.29,
+      6.005
+    ],
+    [
+      2.322,
+      5.753
+    ],
+    [
+      0.258,
+      6.257
+    ],
+    [
+      1.539,
+      7.024
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176230"
+  ],
+  "description": "Kerkstraat 202 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.696,
+    "highestPointM": 10.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00335/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176230"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-202-amsterdam-1-1000.stl"
+  ]
+}

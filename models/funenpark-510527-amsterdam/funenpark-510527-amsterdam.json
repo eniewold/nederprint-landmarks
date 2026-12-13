@@ -1,0 +1,55 @@
+{
+  "name": "Funenpark 510–527 (Amsterdam)",
+  "file": "funenpark-510527-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123842.85,
+    486810.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.871,
+  "groundSamplePoints": [
+    [
+      3.368,
+      -10.201
+    ],
+    [
+      3.388,
+      -11.251
+    ],
+    [
+      -4.253,
+      -10.347
+    ],
+    [
+      -11.873,
+      -10.493
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170576"
+  ],
+  "description": "Funenpark 510–527 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.881,
+    "highestPointM": 20.26
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000000896?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170576"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "funenpark-510527-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Driehoekstraat 11 (Amsterdam)",
+  "file": "driehoekstraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120704.65,
+    488408.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.769,
+  "groundSamplePoints": [
+    [
+      -9.071,
+      -2.094
+    ],
+    [
+      -8.556,
+      -4.179
+    ],
+    [
+      -9.586,
+      -0.009
+    ],
+    [
+      -10.09,
+      -2.346
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176868"
+  ],
+  "description": "Driehoekstraat 11 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.779,
+    "highestPointM": 6.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00822/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003309?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176868"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "driehoekstraat-11-amsterdam-1-1000.stl"
+  ]
+}

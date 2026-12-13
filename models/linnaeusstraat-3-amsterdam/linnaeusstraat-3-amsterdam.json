@@ -1,0 +1,56 @@
+{
+  "name": "Linnaeusstraat 3 (Amsterdam)",
+  "file": "linnaeusstraat-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123426.29,
+    486291.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.594,
+  "groundSamplePoints": [
+    [
+      1.709,
+      8.284
+    ],
+    [
+      1.378,
+      9.28
+    ],
+    [
+      -1.136,
+      7.339
+    ],
+    [
+      -1.467,
+      8.336
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012090552"
+  ],
+  "description": "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 4 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.604,
+    "highestPointM": 17.16
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_09-39-19_01647/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_09-39-19_01422/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012090552"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "linnaeusstraat-3-amsterdam-1-1000.stl"
+  ]
+}

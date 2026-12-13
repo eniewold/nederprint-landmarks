@@ -1,0 +1,56 @@
+{
+  "name": "Frederiksplein 25 (Amsterdam)",
+  "file": "frederiksplein-25-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121844.1,
+    486053.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.326,
+  "groundSamplePoints": [
+    [
+      3.347,
+      -11.637
+    ],
+    [
+      2.338,
+      -11.952
+    ],
+    [
+      4.357,
+      -11.323
+    ],
+    [
+      3.035,
+      -10.635
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171863"
+  ],
+  "description": "Frederiksplein 25 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.336,
+    "highestPointM": 12.01
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00146/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002909?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171863"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "frederiksplein-25-amsterdam-1-1000.stl"
+  ]
+}

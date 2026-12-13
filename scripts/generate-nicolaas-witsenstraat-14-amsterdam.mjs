@@ -1,0 +1,110 @@
+// Nicolaas Witsenstraat 14 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171191",
+  origin: [121542.25,485750.54],
+  groundHeight: 43.968,
+  groundSamplePoints: [[7.493,-0.917],[7.621,0.333],[7.366,-2.167],[8.538,-1.024]],
+  groundNapM: 0.978,
+  parts: [
+  {
+    vertices: [
+      [-7.427,3.117,-0.55],
+      [6.406,1.722,-0.55],
+      [5.896,-3.278,-0.55],
+      [-4.883,-2.191,-0.55],
+      [-4.606,0.571,-0.55],
+      [-7.654,0.878,-0.55],
+      [-4.068,2.779,-0.55],
+      [-4.892,0.599,-0.55],
+      [-7.654,0.878,16.661],
+      [-4.892,0.599,14.063],
+      [-4.892,0.599,16.66],
+      [-5.27,1.759,14.052],
+      [-5.27,1.759,16.658],
+      [-4.606,0.571,14.07],
+      [-4.883,-2.191,14.067],
+      [5.896,-3.278,14.328],
+      [-7.427,3.117,16.656],
+      [6.406,1.722,14.332],
+      [-4.068,2.779,14.079],
+      [-4.068,2.779,16.655],
+    ],
+    faces: [
+      [4,6,1],
+      [4,2,3],
+      [0,7,5],
+      [7,0,6],
+      [2,4,1],
+      [6,4,7],
+      [9,5,7],
+      [9,10,8],
+      [5,9,8],
+      [11,12,9],
+      [10,9,12],
+      [14,4,3],
+      [4,14,13],
+      [14,3,2],
+      [2,15,14],
+      [16,0,5],
+      [5,8,16],
+      [6,18,1],
+      [17,1,18],
+      [9,7,4],
+      [4,13,9],
+      [1,17,15],
+      [15,2,1],
+      [0,16,18],
+      [18,6,0],
+      [19,18,16],
+      [12,11,18],
+      [18,19,12],
+      [8,10,12],
+      [19,16,12],
+      [8,12,16],
+      [15,17,13],
+      [13,14,15],
+      [11,9,13],
+      [18,13,17],
+      [11,13,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.895,-3.28],[6.406,1.72]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.93,0.547],[5.01,7.29,0.547],[8.19,10.47,0.547],[11.37,13.64,0.547]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 14.28,
+    sill: true,
+    ledge: 4.45,
+  },
+  {
+    line: [[-7.654,0.876],[-4.606,0.568]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.64,0.72],[4.72,6.86,0.58],[7.76,9.9,0.58],[10.8,12.94,0.58],[13.84,15.98,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nicolaas-witsenstraat-14-amsterdam",
+  name: "Nicolaas Witsenstraat 14 (Amsterdam)",
+  description: "Nicolaas Witsenstraat 14 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00855/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003862?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Oosteinde 13 (Amsterdam)",
+  "file": "oosteinde-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121927.42,
+    485826.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.203,
+  "groundSamplePoints": [
+    [
+      8.163,
+      1.872
+    ],
+    [
+      8.651,
+      -0.129
+    ],
+    [
+      7.674,
+      3.872
+    ],
+    [
+      9.182,
+      2.121
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182315"
+  ],
+  "description": "Oosteinde 13 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.213,
+    "highestPointM": 19.38
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004725?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182315"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oosteinde-13-amsterdam-1-1000.stl"
+  ]
+}

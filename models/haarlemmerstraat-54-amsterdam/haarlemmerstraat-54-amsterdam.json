@@ -1,0 +1,56 @@
+{
+  "name": "Haarlemmerstraat 54 (Amsterdam)",
+  "file": "haarlemmerstraat-54-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121320.65,
+    488155.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.434,
+  "groundSamplePoints": [
+    [
+      -3.385,
+      -7.63
+    ],
+    [
+      -2.286,
+      -8.105
+    ],
+    [
+      -4.484,
+      -7.154
+    ],
+    [
+      -3.802,
+      -8.593
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171144"
+  ],
+  "description": "Haarlemmerstraat 54 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.444,
+    "highestPointM": 14.62
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02185/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171144"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerstraat-54-amsterdam-1-1000.stl"
+  ]
+}

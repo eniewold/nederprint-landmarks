@@ -1,0 +1,110 @@
+// Bloemstraat 25 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172583",
+  origin: [120592.04,487484.75],
+  groundHeight: 43.699,
+  groundSamplePoints: [[-3.832,-1.381],[-5.476,3.111],[-2.188,-5.872],[-4.818,-1.742]],
+  groundNapM: 0.709,
+  parts: [
+  {
+    vertices: [
+      [5.851,-8.034,-0.55],
+      [0.726,-9.91,-0.55],
+      [-5.848,8.057,-0.55],
+      [-0.698,9.866,-0.55],
+      [-3.235,8.975,-0.55],
+      [1.201,4.676,-0.55],
+      [4.502,-4.346,-0.55],
+      [3.436,-8.918,-0.55],
+      [-0.698,9.866,10.237],
+      [-3.235,8.975,15.483],
+      [1.201,4.676,10.301],
+      [-5.848,8.057,10.199],
+      [0.726,-9.91,9.973],
+      [4.502,-4.346,12.528],
+      [4.502,-4.346,10.413],
+      [1.201,4.676,12.487],
+      [5.851,-8.034,10.458],
+      [3.436,-8.918,15.477],
+      [0.296,3.899,12.485],
+      [3.454,-4.631,12.524],
+    ],
+    faces: [
+      [4,3,5],
+      [7,6,0],
+      [5,1,2],
+      [2,4,5],
+      [1,6,7],
+      [6,1,5],
+      [4,9,8],
+      [8,3,4],
+      [3,8,5],
+      [10,5,8],
+      [12,2,1],
+      [2,12,11],
+      [10,15,14],
+      [6,5,10],
+      [13,14,15],
+      [14,6,10],
+      [6,14,0],
+      [16,0,14],
+      [16,7,0],
+      [7,16,17],
+      [2,11,4],
+      [9,4,11],
+      [12,1,7],
+      [7,17,12],
+      [10,18,15],
+      [14,13,19],
+      [13,15,18],
+      [18,19,13],
+      [17,9,11],
+      [11,12,17],
+      [10,8,18],
+      [16,14,19],
+      [9,18,8],
+      [17,16,19],
+      [18,9,17],
+      [17,19,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.702,9.875],[-5.852,8.066]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.1,0.589],[5.18,7.44,0.58],[8.34,10.59,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 11.23,
+    sill: true,
+    ledge: 4.62,
+  },
+  {
+    line: [[0.723,-9.9],[5.848,-8.024]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.16,0.589],[5.24,7.56,0.58],[8.46,10.78,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bloemstraat-25-amsterdam",
+  name: "Bloemstraat 25 (Amsterdam)",
+  description: "Bloemstraat 25 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01165/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002959?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

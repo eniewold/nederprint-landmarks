@@ -1,0 +1,56 @@
+{
+  "name": "Langestraat 25 (Amsterdam)",
+  "file": "langestraat-25-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121282.78,
+    487914.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.646,
+  "groundSamplePoints": [
+    [
+      -4.827,
+      2.667
+    ],
+    [
+      -3.429,
+      5.185
+    ],
+    [
+      -6.225,
+      0.148
+    ],
+    [
+      -5.745,
+      3.176
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175330"
+  ],
+  "description": "Langestraat 25 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.656,
+    "highestPointM": 13.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01003/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004126?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175330"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "langestraat-25-amsterdam-1-1000.stl"
+  ]
+}

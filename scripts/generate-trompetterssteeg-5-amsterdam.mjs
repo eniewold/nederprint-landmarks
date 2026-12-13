@@ -1,0 +1,105 @@
+// Trompetterssteeg 5 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178227",
+  origin: [121654.33,487439.36],
+  groundHeight: 43.564,
+  groundSamplePoints: [[-1.697,-3.593],[-2.735,-3.161],[-0.658,-4.025],[-2.1,-4.562]],
+  groundNapM: 0.574,
+  parts: [
+  {
+    vertices: [
+      [-0.937,3.217,-0.55],
+      [3.282,1.461,-0.55],
+      [0.9,-3.207,-0.55],
+      [-3.255,-1.477,-0.55],
+      [-2.375,0.307,-0.55],
+      [-2.35,0.357,-0.55],
+      [-1.25,2.585,-0.55],
+      [-1.625,-2.156,-0.55],
+      [-0.937,3.217,9.723],
+      [-1.25,2.585,5.806],
+      [-1.25,2.585,9.7],
+      [3.282,1.461,9.767],
+      [0.9,-3.207,9.596],
+      [-2.375,0.307,9.617],
+      [-3.255,-1.477,6.529],
+      [-1.625,-2.156,7.375],
+      [-1.625,-2.156,9.569],
+      [-1.452,-0.468,9.617],
+      [-2.35,0.357,9.619],
+      [-1.142,2.551,9.701],
+      [-1.142,2.551,5.855],
+      [-1.372,0.308,9.638],
+    ],
+    faces: [
+      [1,6,0],
+      [7,1,2],
+      [4,7,3],
+      [7,4,5],
+      [1,5,6],
+      [1,7,5],
+      [9,0,6],
+      [9,10,8],
+      [0,9,8],
+      [0,8,1],
+      [11,1,8],
+      [1,11,12],
+      [12,2,1],
+      [14,4,3],
+      [4,14,13],
+      [14,3,7],
+      [7,15,14],
+      [15,16,17],
+      [15,7,2],
+      [15,12,16],
+      [12,15,2],
+      [9,6,5],
+      [5,18,9],
+      [19,20,21],
+      [13,5,4],
+      [5,13,18],
+      [10,9,20],
+      [20,19,10],
+      [18,21,20],
+      [20,9,18],
+      [15,13,14],
+      [13,15,17],
+      [11,8,19],
+      [16,12,17],
+      [18,13,21],
+      [10,19,8],
+      [11,17,12],
+      [17,21,13],
+      [11,19,21],
+      [21,17,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.256,-1.482],[0.9,-3.211]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.17,0.72],[5.25,7.11,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 7.75,
+    sill: true,
+    ledge: 4.69,
+    top: {"center":2.25,"width":3.42,"peak":10.14,"eave":7.6,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "trompetterssteeg-5-amsterdam",
+  name: "Trompetterssteeg 5 (Amsterdam)",
+  description: "Trompetterssteeg 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005155?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Westermarkt 80 (Amsterdam)",
+  "file": "westermarkt-80-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120726.48,
+    487488.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.686,
+  "groundSamplePoints": [
+    [
+      -0.192,
+      -3.247
+    ],
+    [
+      -1.321,
+      -3.181
+    ],
+    [
+      0.937,
+      -3.313
+    ],
+    [
+      -0.253,
+      -4.295
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174407"
+  ],
+  "description": "Westermarkt 80 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.696,
+    "highestPointM": 2.91
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track31_Sphere_00102/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004853?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174407"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westermarkt-80-amsterdam-1-1000.stl"
+  ]
+}

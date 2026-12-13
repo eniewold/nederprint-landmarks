@@ -1,0 +1,110 @@
+// Herengracht 310 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169204",
+  origin: [120850.31,487028.71],
+  groundHeight: 43.781,
+  groundSamplePoints: [[3.331,-0.215],[3.5,2.382],[3.163,-2.812],[4.379,-0.283]],
+  groundNapM: 0.791,
+  parts: [
+  {
+    vertices: [
+      [-1.654,5.339,-0.55],
+      [2.322,5.081,-0.55],
+      [1.647,-5.306,-0.55],
+      [-2.327,-5.047,-0.55],
+      [-0.075,5.236,-0.55],
+      [1.484,5.136,-0.55],
+      [1.879,-1.74,-0.55],
+      [-0.944,-5.137,-0.55],
+      [-0.944,-5.137,4.522],
+      [1.647,-5.306,4.579],
+      [2.322,5.081,3.131],
+      [1.484,5.136,4.582],
+      [1.879,-1.74,4.586],
+      [1.879,-1.74,2.884],
+      [1.285,-1.801,3.897],
+      [1.285,-1.801,4.573],
+      [-0.075,5.236,4.547],
+      [-1.654,5.339,2.02],
+      [-2.327,-5.047,2.306],
+      [1.178,1.52,4.573],
+    ],
+    faces: [
+      [6,5,1],
+      [7,6,2],
+      [6,3,0],
+      [6,4,5],
+      [6,0,4],
+      [3,6,7],
+      [8,7,2],
+      [2,9,8],
+      [5,11,10],
+      [10,1,5],
+      [14,15,12],
+      [12,13,14],
+      [13,12,9],
+      [2,6,13],
+      [13,9,2],
+      [1,10,13],
+      [13,6,1],
+      [4,16,5],
+      [11,5,16],
+      [17,0,3],
+      [3,18,17],
+      [18,3,7],
+      [7,8,18],
+      [0,17,4],
+      [16,4,17],
+      [14,19,15],
+      [18,16,17],
+      [16,18,8],
+      [9,12,15],
+      [16,8,19],
+      [19,11,16],
+      [9,15,8],
+      [15,19,8],
+      [10,11,19],
+      [14,13,19],
+      [10,19,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.647,-5.321],[2.321,5.066]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.3,0.507]],
+    depth: 0.41,
+    arch: 0,
+    crown: 3.94,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-2.328,-5.063],[1.647,-5.321]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.03,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "herengracht-310-amsterdam",
+  name: "Herengracht 310 (Amsterdam)",
+  description: "Herengracht 310 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003533?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,105 @@
+// Eerste Laurierdwarsstraat 11 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170012",
+  origin: [120521.15,487296.37],
+  groundHeight: 43.661,
+  groundSamplePoints: [[-6.534,-2.617],[-6.984,-1.609],[-6.084,-3.624],[-7.492,-3.045]],
+  groundNapM: 0.671,
+  parts: [
+  {
+    vertices: [
+      [-4.4,-4.095,-0.55],
+      [-6.201,-0.064,-0.55],
+      [3.403,3.876,-0.55],
+      [4.293,1.715,-0.55],
+      [6.232,2.514,-0.55],
+      [6.962,0.566,-0.55],
+      [4.567,-0.416,-0.55],
+      [4.551,1.822,-0.55],
+      [-5.293,-2.095,-0.55],
+      [4.21,1.915,-0.55],
+      [6.962,0.566,6.206],
+      [6.232,2.514,6.118],
+      [4.21,1.915,13.572],
+      [3.403,3.876,9.599],
+      [-6.201,-0.064,9.454],
+      [-5.293,-2.095,13.621],
+      [-4.4,-4.095,9.544],
+      [4.567,-0.416,6.089],
+      [4.567,-0.416,9.315],
+      [4.551,1.822,13.164],
+      [4.551,1.822,6.036],
+      [4.293,1.715,13.17],
+    ],
+    faces: [
+      [7,5,6],
+      [6,0,8],
+      [8,1,2],
+      [5,7,4],
+      [9,8,2],
+      [3,7,6],
+      [8,9,6],
+      [9,3,6],
+      [4,11,5],
+      [10,5,11],
+      [2,13,9],
+      [12,9,13],
+      [14,1,8],
+      [8,15,14],
+      [1,14,2],
+      [13,2,14],
+      [17,0,6],
+      [17,18,16],
+      [0,17,16],
+      [16,8,0],
+      [8,16,15],
+      [3,21,20],
+      [20,7,3],
+      [19,20,21],
+      [20,19,18],
+      [18,17,20],
+      [7,20,4],
+      [11,4,20],
+      [17,6,5],
+      [5,10,17],
+      [9,12,21],
+      [21,3,9],
+      [15,12,13],
+      [13,14,15],
+      [11,20,10],
+      [17,10,20],
+      [16,12,15],
+      [21,16,18],
+      [18,19,21],
+      [12,16,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.201,-0.051],[-4.401,-4.081]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.81,0.72],[4.89,6.93,0.58],[7.83,9.87,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.51,
+    sill: true,
+    ledge: 4.33,
+    top: {"center":2.21,"width":3.33,"peak":13.54,"eave":10.36,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "eerste-laurierdwarsstraat-11-amsterdam",
+  name: "Eerste Laurierdwarsstraat 11 (Amsterdam)",
+  description: "Eerste Laurierdwarsstraat 11 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track23_Sphere_00009/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002548?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

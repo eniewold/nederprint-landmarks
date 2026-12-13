@@ -1,0 +1,55 @@
+{
+  "name": "Madelievenstraat 9–11 (Amsterdam)",
+  "file": "madelievenstraat-911-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120469.48,
+    487781.49
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.096,
+  "groundSamplePoints": [
+    [
+      -7.972,
+      -2.812
+    ],
+    [
+      -8.413,
+      -1.588
+    ],
+    [
+      -7.531,
+      -4.035
+    ],
+    [
+      -8.96,
+      -3.168
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174055"
+  ],
+  "description": "Madelievenstraat 9–11 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.106,
+    "highestPointM": 15.65
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004238?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174055"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "madelievenstraat-911-amsterdam-1-1000.stl"
+  ]
+}

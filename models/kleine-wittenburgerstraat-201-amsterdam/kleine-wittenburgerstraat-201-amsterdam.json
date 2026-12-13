@@ -1,0 +1,56 @@
+{
+  "name": "Kleine Wittenburgerstraat 201 (Amsterdam)",
+  "file": "kleine-wittenburgerstraat-201-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123297.35,
+    487168.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.06,
+  "groundSamplePoints": [
+    [
+      8.201,
+      7.172
+    ],
+    [
+      12.296,
+      3.1
+    ],
+    [
+      4.107,
+      11.244
+    ],
+    [
+      8.942,
+      7.916
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180557"
+  ],
+  "description": "Kleine Wittenburgerstraat 201 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.07,
+    "highestPointM": 8.7
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01144/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004004?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180557"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kleine-wittenburgerstraat-201-amsterdam-1-1000.stl"
+  ]
+}

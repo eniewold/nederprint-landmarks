@@ -1,0 +1,55 @@
+{
+  "name": "Heisteeg 2 (Amsterdam)",
+  "file": "heisteeg-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121038.14,
+    486894.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.362,
+  "groundSamplePoints": [
+    [
+      5.07,
+      0.931
+    ],
+    [
+      5.08,
+      2.577
+    ],
+    [
+      5.06,
+      -0.714
+    ],
+    [
+      6.12,
+      0.925
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177200"
+  ],
+  "description": "Heisteeg 2 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.372,
+    "highestPointM": 14.75
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003364?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177200"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "heisteeg-2-amsterdam-1-1000.stl"
+  ]
+}

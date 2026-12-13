@@ -1,6 +1,6 @@
 // Alexanderkade 14 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012181681",
@@ -65,23 +65,36 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-1.761,-6.088],[4.108,-4.828]],
-    margin: 0.24,
-    bays: 3,
+    line: [[1.816,5.898],[-4.099,4.853]],
+    bays: 2,
+    margin: 0.42,
     entrance: 1,
-    storeys: [[0.53,4.06,0.72],[5.14,7.59,0.58],[8.49,10.94,0.58],[11.84,14.28,0.58],[15.18,17.63,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 18.27,
+    storeys: [[0.81,3.75,0.57,2,0.37],[4.77,7.13,0.57,2,0],[8.15,10.51,0.57,2,0],[11.53,13.9,0.57,2,0],[14.92,17.28,0.57,2,0]],
+    depth: 0.41,
+    bands: [4.34,17.78],
     sill: true,
-    ledge: 4.58,
-    top: {"center":3.0,"width":4.92,"peak":20.92,"eave":18.12,"form":"tuit","depth":0.17},
+    pilasters: 0,
+  },
+  {
+    line: [[-1.765,-6.089],[4.105,-4.829]],
+    bays: 2,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.85,0.57,2,0.37],[4.87,7.3,0.57,2,0],[8.32,10.76,0.57,2,0],[11.78,14.22,0.57,2,0],[15.24,17.68,0.57,2,0]],
+    depth: 0.41,
+    bands: [4.44,18.18],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "alexanderkade-14-amsterdam",
   name: "Alexanderkade 14",
-  description: "De gevel aan de waterzijde is circa 6,0 m breed met tuitgevel. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00573/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00573/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00570/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00576/equirectangular/panorama_4000.jpg"],
 });

@@ -1,0 +1,56 @@
+{
+  "name": "Marnixstraat 372 (Amsterdam)",
+  "file": "marnixstraat-372-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120434.71,
+    486547.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.768,
+  "groundSamplePoints": [
+    [
+      7.515,
+      1.65
+    ],
+    [
+      6.881,
+      4.797
+    ],
+    [
+      8.149,
+      -1.497
+    ],
+    [
+      8.545,
+      1.857
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167460"
+  ],
+  "description": "Marnixstraat 372 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.778,
+    "highestPointM": 18.27
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00376/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167460"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-372-amsterdam-1-1000.stl"
+  ]
+}

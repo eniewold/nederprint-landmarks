@@ -1,0 +1,110 @@
+// Lange Leidsedwarsstraat 93 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169635",
+  origin: [120857.02,486268.53],
+  groundHeight: 43.409,
+  groundSamplePoints: [[8.375,7.71],[7.666,8.482],[9.085,6.939],[9.148,8.421]],
+  groundNapM: 0.419,
+  parts: [
+  {
+    vertices: [
+      [-5.991,-8.357,-0.55],
+      [-8.797,-5.245,-0.55],
+      [5.962,8.333,-0.55],
+      [8.8,5.247,-0.55],
+      [1.44,-1.522,-0.55],
+      [-1.423,1.538,-0.55],
+      [7.066,3.652,-0.55],
+      [5.12,7.558,-0.55],
+      [8.8,5.247,3.594],
+      [5.962,8.333,3.434],
+      [5.12,7.558,3.806],
+      [5.12,7.558,4.379],
+      [-1.423,1.538,4.285],
+      [-1.423,1.538,10.56],
+      [-8.797,-5.245,10.624],
+      [-5.991,-8.357,10.654],
+      [1.44,-1.522,4.279],
+      [1.44,-1.522,10.59],
+      [6.363,4.255,4.36],
+      [7.066,3.652,4.36],
+    ],
+    faces: [
+      [7,3,6],
+      [4,0,1],
+      [3,7,2],
+      [5,4,1],
+      [5,7,6],
+      [4,5,6],
+      [2,9,3],
+      [8,3,9],
+      [7,10,9],
+      [9,2,7],
+      [5,12,10],
+      [10,7,5],
+      [11,10,12],
+      [1,14,12],
+      [12,5,1],
+      [13,12,14],
+      [14,1,0],
+      [0,15,14],
+      [16,0,4],
+      [16,17,15],
+      [0,16,15],
+      [12,13,16],
+      [17,16,13],
+      [11,18,10],
+      [16,4,6],
+      [6,19,16],
+      [8,6,3],
+      [6,8,19],
+      [14,15,17],
+      [17,13,14],
+      [11,12,18],
+      [16,19,18],
+      [16,18,12],
+      [10,18,8],
+      [8,9,10],
+      [19,8,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-8.796,-5.239],[-5.991,-8.351]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.84,0.72],[4.92,6.99,0.58],[7.89,9.95,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.59,
+    sill: true,
+    ledge: 4.36,
+  },
+  {
+    line: [[8.801,5.254],[5.963,8.339]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.96,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lange-leidsedwarsstraat-93-amsterdam",
+  name: "Lange Leidsedwarsstraat 93 (Amsterdam)",
+  description: "Lange Leidsedwarsstraat 93 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01319/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004170?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

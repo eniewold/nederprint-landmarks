@@ -1,0 +1,55 @@
+{
+  "name": "Waalsteeg 1–5 (Amsterdam)",
+  "file": "waalsteeg-15-12183106-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121961.82,
+    487485.54
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.628,
+  "groundSamplePoints": [
+    [
+      2.404,
+      5.378
+    ],
+    [
+      -0.61,
+      6.742
+    ],
+    [
+      5.418,
+      4.014
+    ],
+    [
+      2.837,
+      6.334
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012183106"
+  ],
+  "description": "Waalsteeg 1–5 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.638,
+    "highestPointM": 8.87
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005342?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012183106"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "waalsteeg-15-12183106-amsterdam-1-1000.stl"
+  ]
+}

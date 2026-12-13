@@ -1,6 +1,6 @@
 // Louise Wentstraat 13–35 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180521",
@@ -197,22 +197,36 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[3.297,14.366],[-14.385,-3.203]],
-    margin: 0.24,
-    bays: 11,
-    entrance: 5,
-    storeys: [[0.53,3.79,0.72],[4.87,7.04,0.58],[7.94,10.11,0.58],[11.01,13.18,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 13.82,
-    sill: false,
-    ledge: 4.31,
+    line: [[3.294,14.364],[-14.389,-3.205]],
+    bays: 8,
+    margin: 0.42,
+    entrance: 4,
+    storeys: [[0.81,4.2,0.57,8,0.52],[5.22,8.63,0.57,8,0],[9.65,12.84,0.57,8,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-3.301,-14.362],[14.374,3.214]],
+    bays: 8,
+    margin: 0.42,
+    entrance: 4,
+    storeys: [[0.81,4.2,0.57,8,0.52],[5.22,8.63,0.57,8,0],[9.65,12.84,0.57,8,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De vensterindeling van de voormalige Oranje-Nassaukazerne loopt over de perceelgrenzen door. De gevels aan de Sarphatistraat en de Louise Wentstraat hebben drie lagen met hoge vensters.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "louise-wentstraat-1335-amsterdam",
   name: "Louise Wentstraat 13–35",
-  description: "De gevel aan de waterzijde is circa 24,93 m breed met een uitstekende daklijst. Het model heeft 11 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00481/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De vensterindeling van de voormalige Oranje-Nassaukazerne loopt over de perceelgrenzen door. De gevels aan de Sarphatistraat en de Louise Wentstraat hebben drie lagen met hoge vensters. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00481/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00606/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00477/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00487/equirectangular/panorama_4000.jpg","https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=5868"],
 });

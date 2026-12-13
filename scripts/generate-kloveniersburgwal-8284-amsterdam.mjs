@@ -1,6 +1,6 @@
 // Kloveniersburgwal 82–84 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012177830",
@@ -660,21 +660,46 @@ const survey = {
 const facades = [
   {
     line: [[2.739,-10.808],[11.404,2.476]],
-    margin: 0.24,
-    bays: 7,
-    entrance: 3,
-    storeys: [[0.53,2.96,0.72],[4.15,6.1,0.65],[7.11,9.06,0.65],[10.07,12.03,0.65],[13.04,14.99,0.65]],
+    bays: 5,
+    margin: 0.42,
+    entrance: 0,
+    storeys: [[0.84,4.14,0.61,5,0.45],[5.16,7.75,0.61,5,0.36],[8.77,11.37,0.61,5,0.36],[12.39,14.98,0.61,5,0.36]],
+    depth: 0.48,
+    bands: [4.73,15.48],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-2.131,10.683],[-6.954,2.933]],
+    bays: 3,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.74,0.61,3,0],[4.76,7.05,0.61,3,0],[8.07,10.37,0.61,3,0],[11.39,13.68,0.61,3,0]],
     depth: 0.36,
-    arch: 0,
-    crown: 15.63,
+    bands: [14.18],
     sill: false,
-    ledge: 3.48,
+    pilasters: 0,
+  },
+  {
+    line: [[-8.472,3.895],[-11.946,-1.573]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.08,0.61,2,0],[5.1,7.64,0.61,2,0],[8.66,11.21,0.61,2,0],[12.23,14.78,0.61,2,0]],
+    depth: 0.36,
+    bands: [15.28],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "kloveniersburgwal-8284-amsterdam",
   name: "Kloveniersburgwal 82–84",
-  description: "De gevel aan de waterzijde is circa 15,86 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 5 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03262/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03262/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03266/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03258/equirectangular/panorama_4000.jpg"],
 });

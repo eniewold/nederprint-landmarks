@@ -1,0 +1,55 @@
+{
+  "name": "Korsjespoortsteeg 9 (Amsterdam)",
+  "file": "korsjespoortsteeg-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121232.84,
+    487819.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.67,
+  "groundSamplePoints": [
+    [
+      4.192,
+      5.789
+    ],
+    [
+      3.66,
+      6.202
+    ],
+    [
+      4.725,
+      5.376
+    ],
+    [
+      4.836,
+      6.618
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179591"
+  ],
+  "description": "Korsjespoortsteeg 9 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.68,
+    "highestPointM": 11.03
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004041?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179591"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korsjespoortsteeg-9-amsterdam-1-1000.stl"
+  ]
+}

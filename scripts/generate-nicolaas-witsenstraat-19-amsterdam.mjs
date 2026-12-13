@@ -1,0 +1,116 @@
+// Nicolaas Witsenstraat 19 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178935",
+  origin: [121570.11,485737.7],
+  groundHeight: 43.856,
+  groundSamplePoints: [[-8.988,1.036],[-8.84,2.641],[-9.136,-0.57],[-10.033,1.132]],
+  groundNapM: 0.866,
+  parts: [
+  {
+    vertices: [
+      [-7.347,4.125,-0.55],
+      [6.961,2.556,-0.55],
+      [6.568,-0.571,-0.55],
+      [8.735,-0.839,-0.55],
+      [8.327,-3.936,-0.55],
+      [-7.938,-2.297,-0.55],
+      [5.186,2.75,-0.55],
+      [5.23,-3.624,-0.55],
+      [6.961,2.556,14.002],
+      [5.186,2.75,14.11],
+      [6.568,-0.571,13.98],
+      [-7.938,-2.297,17.731],
+      [5.23,-3.624,14.016],
+      [5.23,-3.624,16.937],
+      [5.186,2.75,16.893],
+      [8.735,-0.839,13.847],
+      [-7.347,4.125,17.648],
+      [8.327,-3.936,13.827],
+    ],
+    faces: [
+      [6,1,2],
+      [2,3,4],
+      [6,7,5],
+      [5,0,6],
+      [7,2,4],
+      [7,6,2],
+      [6,9,8],
+      [8,1,6],
+      [1,8,10],
+      [10,2,1],
+      [12,5,7],
+      [12,13,11],
+      [5,12,11],
+      [9,14,13],
+      [13,12,9],
+      [2,10,15],
+      [15,3,2],
+      [16,0,5],
+      [5,11,16],
+      [3,15,17],
+      [17,4,3],
+      [0,16,9],
+      [9,6,0],
+      [14,9,16],
+      [17,7,4],
+      [7,17,12],
+      [11,13,14],
+      [14,16,11],
+      [8,9,10],
+      [17,15,10],
+      [12,10,9],
+      [12,17,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-7.348,4.123],[-7.939,-2.299]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.89,0.662],[4.97,7.3,0.58],[8.2,10.52,0.58],[11.42,13.74,0.58],[14.64,16.97,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 17.61,
+    sill: true,
+    ledge: 4.41,
+  },
+  {
+    line: [[6.568,-0.573],[6.961,2.553]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.84,0.72],[4.92,7.12,0.58],[8.02,10.23,0.58],[11.13,13.34,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[8.327,-3.939],[8.734,-0.842]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.79,0.72],[4.87,7.04,0.58],[7.94,10.11,0.58],[11.01,13.18,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nicolaas-witsenstraat-19-amsterdam",
+  name: "Nicolaas Witsenstraat 19 (Amsterdam)",
+  description: "Nicolaas Witsenstraat 19 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00853/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003862?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

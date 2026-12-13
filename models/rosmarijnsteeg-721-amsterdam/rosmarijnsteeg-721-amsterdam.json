@@ -1,0 +1,55 @@
+{
+  "name": "Rosmarijnsteeg 7–21 (Amsterdam)",
+  "file": "rosmarijnsteeg-721-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121094.53,
+    487051.46
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.114,
+  "groundSamplePoints": [
+    [
+      -11.943,
+      -3.629
+    ],
+    [
+      -12.436,
+      -6.339
+    ],
+    [
+      -11.451,
+      -0.919
+    ],
+    [
+      -12.976,
+      -3.441
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165112"
+  ],
+  "description": "De pui en de hogere verdiepingen hebben een eigen maatvoering. Smalle uitschieters van de dakreconstructie zijn begrensd aan de hand van de lokale hoogten. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.124,
+    "highestPointM": 13.56
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004419?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165112"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rosmarijnsteeg-721-amsterdam-1-1000.stl"
+  ]
+}

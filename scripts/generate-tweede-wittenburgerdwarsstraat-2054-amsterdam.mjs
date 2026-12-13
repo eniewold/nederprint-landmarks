@@ -1,0 +1,110 @@
+// Tweede Wittenburgerdwarsstraat 20–54 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170387",
+  origin: [123254.77,487211.25],
+  groundHeight: 44.076,
+  groundSamplePoints: [[-5.276,-5.21],[-4.36,-6.122],[-6.191,-4.297],[-6.017,-5.954]],
+  groundNapM: 1.086,
+  parts: [
+  {
+    vertices: [
+      [2.64,6.074,-0.55],
+      [6.145,2.577,-0.55],
+      [-2.491,-6.069,-0.55],
+      [-6.152,-2.418,-0.55],
+      [-1.436,-5.012,-0.55],
+      [-4.708,-1.024,-0.55],
+      [1.484,4.957,-0.55],
+      [5.017,1.449,-0.55],
+      [2.64,6.074,8.331],
+      [1.484,4.957,8.273],
+      [5.017,1.449,11.148],
+      [5.017,1.449,8.263],
+      [1.484,4.957,11.142],
+      [-4.708,-1.024,11.117],
+      [-4.708,-1.024,2.94],
+      [-1.436,-5.012,2.95],
+      [-1.436,-5.012,11.121],
+      [-6.152,-2.418,2.923],
+      [6.145,2.577,8.32],
+      [-2.491,-6.069,2.937],
+    ],
+    faces: [
+      [7,0,1],
+      [4,2,3],
+      [0,7,6],
+      [5,4,3],
+      [6,7,5],
+      [4,5,7],
+      [6,9,0],
+      [8,0,9],
+      [9,12,10],
+      [10,11,9],
+      [13,14,15],
+      [15,16,13],
+      [3,17,5],
+      [14,5,17],
+      [0,8,18],
+      [18,1,0],
+      [1,18,11],
+      [11,7,1],
+      [17,3,2],
+      [2,19,17],
+      [4,15,19],
+      [19,2,4],
+      [14,13,9],
+      [6,5,14],
+      [12,9,13],
+      [9,6,14],
+      [11,10,16],
+      [4,7,15],
+      [11,16,15],
+      [11,15,7],
+      [8,9,11],
+      [11,18,8],
+      [14,17,15],
+      [19,15,17],
+      [12,13,10],
+      [16,10,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.144,2.567],[2.64,6.064]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.54,0.538],[3.73,5.18,0.538],[6.19,7.63,0.538]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.27,
+    sill: false,
+    ledge: 3.06,
+  },
+  {
+    line: [[-6.153,-2.429],[-2.492,-6.079]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.25,0.562]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-wittenburgerdwarsstraat-2054-amsterdam",
+  name: "Tweede Wittenburgerdwarsstraat 20–54 (Amsterdam)",
+  description: "Tweede Wittenburgerdwarsstraat 20–54 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01194/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002603?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

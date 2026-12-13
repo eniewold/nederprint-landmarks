@@ -1,6 +1,6 @@
 // Mauritskade 66 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012120616",
@@ -113,22 +113,47 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[2.284,8.529],[-10.154,-3.352]],
-    margin: 0.24,
+    line: [[-7.89,-6.768],[10.585,-0.516]],
     bays: 6,
+    margin: 0.42,
     entrance: 3,
-    storeys: [[0.53,3.1,0.72],[4.29,6.39,0.65],[7.4,9.49,0.65],[10.5,12.59,0.65],[13.6,15.69,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 16.33,
+    storeys: [[0.81,3.38,0.74,6,0],[4.4,6.48,0.74,6,0],[7.5,9.58,0.74,6,0],[10.6,12.67,0.74,6,0],[13.69,15.77,0.74,6,0]],
+    depth: 0.41,
+    bands: [3.97,16.27],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[2.261,8.585],[-9.866,-2.872]],
+    bays: 5,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.41,0.74,5,0],[4.43,6.52,0.74,5,0],[7.54,9.64,0.74,5,0],[10.66,12.76,0.74,5,0],[13.78,15.88,0.74,5,0]],
+    depth: 0.41,
+    bands: [4.0,16.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-10.157,-3.352],[-9.762,-5.404]],
+    bays: 1,
+    margin: 0.11,
+    entrance: -1,
+    storeys: [[0.81,3.5,0.74,1,0],[4.52,6.7,0.74,1,0],[7.72,9.89,0.74,1,0],[10.91,13.09,0.74,1,0],[14.11,16.28,0.74,1,0]],
+    depth: 0.29,
+    bands: [16.78],
     sill: false,
-    ledge: 3.62,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "mauritskade-66-amsterdam",
   name: "Mauritskade 66",
-  description: "De gevel aan de waterzijde is circa 17,2 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 5 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00719/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00719/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_09-39-19_01648/equirectangular/panorama_4000.jpg"],
 });

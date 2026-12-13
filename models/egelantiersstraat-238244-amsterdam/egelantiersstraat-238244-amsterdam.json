@@ -1,0 +1,56 @@
+{
+  "name": "Egelantiersstraat 238–244 (Amsterdam)",
+  "file": "egelantiersstraat-238244-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120388.8,
+    487693.44
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.5,
+  "groundSamplePoints": [
+    [
+      -1.914,
+      6.475
+    ],
+    [
+      0.508,
+      7.293
+    ],
+    [
+      -4.336,
+      5.656
+    ],
+    [
+      -2.25,
+      7.47
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174621"
+  ],
+  "description": "Egelantiersstraat 238–244 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.51,
+    "highestPointM": 11.03
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00809/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002804?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174621"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "egelantiersstraat-238244-amsterdam-1-1000.stl"
+  ]
+}

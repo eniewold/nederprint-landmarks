@@ -1,0 +1,56 @@
+{
+  "name": "Berenstraat 9 (Amsterdam)",
+  "file": "berenstraat-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120718.61,
+    487051.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.944,
+  "groundSamplePoints": [
+    [
+      0.597,
+      9.488
+    ],
+    [
+      -0.352,
+      9.566
+    ],
+    [
+      1.546,
+      9.41
+    ],
+    [
+      0.683,
+      10.535
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168585"
+  ],
+  "description": "Berenstraat 9 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.954,
+    "highestPointM": 12.55
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250109_1300_Track06_Sphere_00060/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002516?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168585"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "berenstraat-9-amsterdam-1-1000.stl"
+  ]
+}

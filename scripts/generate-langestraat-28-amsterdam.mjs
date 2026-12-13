@@ -1,0 +1,107 @@
+// Langestraat 28 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175406",
+  origin: [121293.91,487966.75],
+  groundHeight: 43.421,
+  groundSamplePoints: [[5.603,-3.662],[6.24,-2.564],[4.966,-4.759],[6.511,-4.189]],
+  groundNapM: 0.431,
+  parts: [
+  {
+    vertices: [
+      [4.427,-2.619,-0.55],
+      [3.138,-5.168,-0.55],
+      [-5.661,0.748,-0.55],
+      [-3.212,5.205,-0.55],
+      [5.711,-0.794,-0.55],
+      [4.589,-2.727,-0.55],
+      [-4.199,-0.235,-0.55],
+      [-4.302,3.221,-0.55],
+      [5.711,-0.794,9.239],
+      [-3.212,5.205,9.22],
+      [-5.661,0.748,8.755],
+      [-4.199,-0.235,8.402],
+      [-4.199,-0.235,8.694],
+      [-2.821,1.461,11.731],
+      [-2.821,1.461,8.641],
+      [-4.08,-0.089,8.689],
+      [4.589,-2.727,12.694],
+      [-2.473,1.997,12.709],
+      [-2.473,1.997,8.628],
+      [-4.302,3.221,12.713],
+      [-4.302,3.221,8.705],
+      [4.427,-2.619,12.694],
+      [3.138,-5.168,8.355],
+    ],
+    faces: [
+      [6,2,7],
+      [7,3,4],
+      [4,5,0],
+      [0,1,6],
+      [6,7,4],
+      [4,0,6],
+      [3,9,4],
+      [8,4,9],
+      [11,2,6],
+      [11,12,10],
+      [2,11,10],
+      [13,14,15],
+      [11,15,12],
+      [4,8,5],
+      [16,5,8],
+      [13,18,14],
+      [18,13,17],
+      [17,20,18],
+      [20,17,19],
+      [21,0,5],
+      [5,16,21],
+      [0,21,22],
+      [22,1,0],
+      [22,6,1],
+      [6,22,11],
+      [20,7,2],
+      [2,10,20],
+      [20,3,7],
+      [20,19,9],
+      [3,20,9],
+      [14,18,20],
+      [12,15,10],
+      [20,10,14],
+      [15,14,10],
+      [9,19,17],
+      [16,8,21],
+      [9,17,21],
+      [9,21,8],
+      [22,17,13],
+      [15,11,22],
+      [17,22,21],
+      [13,15,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.161,-5.179],[5.71,-0.789]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.53,0.552],[4.61,6.46,0.552],[7.36,9.21,0.552]],
+    depth: 0.26,
+    arch: 0.35,
+    crown: 9.85,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "langestraat-28-amsterdam",
+  name: "Langestraat 28 (Amsterdam)",
+  description: "Langestraat 28 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track19_Sphere_00048/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004126?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Kleine-Gartmanplantsoen 14–28 (Amsterdam)",
+  "file": "kleine-gartmanplantsoen-1428-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120685.26,
+    486204.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.392,
+  "groundSamplePoints": [
+    [
+      4.486,
+      1.944
+    ],
+    [
+      7.743,
+      -5.309
+    ],
+    [
+      1.229,
+      9.196
+    ],
+    [
+      5.444,
+      2.374
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174384"
+  ],
+  "description": "Kleine-Gartmanplantsoen 14–28 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 14 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.402,
+    "highestPointM": 15.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_02108/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005918?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174384"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kleine-gartmanplantsoen-1428-amsterdam-1-1000.stl"
+  ]
+}

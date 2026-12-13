@@ -1,0 +1,55 @@
+{
+  "name": "Kerkstraat 161 (Amsterdam)",
+  "file": "kerkstraat-161-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121069.28,
+    486287.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.388,
+  "groundSamplePoints": [
+    [
+      -1.139,
+      -5.438
+    ],
+    [
+      -0.192,
+      -5.644
+    ],
+    [
+      -2.086,
+      -5.231
+    ],
+    [
+      -1.363,
+      -6.464
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176074"
+  ],
+  "description": "Kerkstraat 161 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.398,
+    "highestPointM": 12.41
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176074"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-161-amsterdam-1-1000.stl"
+  ]
+}

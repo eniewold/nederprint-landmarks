@@ -1,0 +1,57 @@
+{
+  "name": "Palmstraat 79 (Amsterdam)",
+  "file": "palmstraat-79-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120681.92,
+    488295.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.194,
+  "groundSamplePoints": [
+    [
+      -2.624,
+      8.875
+    ],
+    [
+      -3.926,
+      8.583
+    ],
+    [
+      -1.322,
+      9.167
+    ],
+    [
+      -2.854,
+      9.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172563"
+  ],
+  "description": "Palmstraat 79 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.204,
+    "highestPointM": 16.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01060/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004799?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172563"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "palmstraat-79-amsterdam-1-1000.stl"
+  ]
+}

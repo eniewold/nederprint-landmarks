@@ -1,0 +1,60 @@
+{
+  "name": "Gerzon (Amsterdam)",
+  "file": "kalverstraat-6672-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121232.76,
+    487115.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.456,
+  "groundSamplePoints": [
+    [
+      27.267,
+      7.579
+    ],
+    [
+      29.621,
+      15.178
+    ],
+    [
+      24.913,
+      -0.021
+    ],
+    [
+      28.27,
+      7.268
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165121"
+  ],
+  "description": "De etalage, twee lagen vensters en de hoge boogvensters bovenin zijn per travee uitgewerkt. De vensterhoogten verspringen bij de hogere zijvleugel. Het model heeft 8 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.466,
+    "highestPointM": 26.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track02_Sphere_00111/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01037/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2021/03/11/TMX7316010203-002037/pano_0000_000651/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01034/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00898/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00803/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165121"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kalverstraat-6672-amsterdam-1-1000.stl"
+  ]
+}

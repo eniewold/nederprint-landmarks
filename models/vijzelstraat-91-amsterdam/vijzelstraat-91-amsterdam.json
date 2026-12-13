@@ -1,0 +1,56 @@
+{
+  "name": "Vijzelstraat 91 (Amsterdam)",
+  "file": "vijzelstraat-91-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121301.32,
+    486279.18
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.43,
+  "groundSamplePoints": [
+    [
+      -9.221,
+      2.057
+    ],
+    [
+      -8.999,
+      3.1
+    ],
+    [
+      -9.443,
+      1.013
+    ],
+    [
+      -10.248,
+      2.275
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175157"
+  ],
+  "description": "Vijzelstraat 91 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.44,
+    "highestPointM": 12.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01597/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005292?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175157"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vijzelstraat-91-amsterdam-1-1000.stl"
+  ]
+}

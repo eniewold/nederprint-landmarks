@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Boomdwarsstraat 1 (Amsterdam)",
+  "file": "eerste-boomdwarsstraat-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120782.53,
+    488070.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.566,
+  "groundSamplePoints": [
+    [
+      -3.987,
+      -1.087
+    ],
+    [
+      -4.207,
+      -0.249
+    ],
+    [
+      -3.767,
+      -1.925
+    ],
+    [
+      -5.003,
+      -1.354
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172943"
+  ],
+  "description": "Eerste Boomdwarsstraat 1 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.576,
+    "highestPointM": 15.42
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01891/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002533?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172943"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-boomdwarsstraat-1-amsterdam-1-1000.stl"
+  ]
+}

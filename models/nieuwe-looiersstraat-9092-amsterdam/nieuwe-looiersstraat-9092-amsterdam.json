@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Looiersstraat 90–92 (Amsterdam)",
+  "file": "nieuwe-looiersstraat-9092-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121391.01,
+    485958.93
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.84,
+  "groundSamplePoints": [
+    [
+      1.627,
+      8.34
+    ],
+    [
+      -0.465,
+      8.776
+    ],
+    [
+      3.718,
+      7.903
+    ],
+    [
+      1.841,
+      9.367
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180415"
+  ],
+  "description": "Nieuwe Looiersstraat 90–92 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.85,
+    "highestPointM": 13.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00898/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003914?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180415"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-looiersstraat-9092-amsterdam-1-1000.stl"
+  ]
+}

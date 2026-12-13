@@ -1,0 +1,55 @@
+{
+  "name": "Zoutsteeg 6 (Amsterdam)",
+  "file": "zoutsteeg-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121404.01,
+    487483.01
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.457,
+  "groundSamplePoints": [
+    [
+      -1.263,
+      -4.003
+    ],
+    [
+      -2.328,
+      -3.783
+    ],
+    [
+      -0.198,
+      -4.222
+    ],
+    [
+      -1.475,
+      -5.031
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179194"
+  ],
+  "description": "Zoutsteeg 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.467,
+    "highestPointM": 14.56
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005575?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179194"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zoutsteeg-6-amsterdam-1-1000.stl"
+  ]
+}

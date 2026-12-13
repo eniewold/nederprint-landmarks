@@ -1,0 +1,55 @@
+{
+  "name": "Tweede Wittenburgerdwarsstraat 178 (Amsterdam)",
+  "file": "tweede-wittenburgerdwarsstraat-178-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123333.16,
+    487105.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.113,
+  "groundSamplePoints": [
+    [
+      -14.181,
+      14.225
+    ],
+    [
+      -9.641,
+      18.751
+    ],
+    [
+      -18.721,
+      9.698
+    ],
+    [
+      -14.922,
+      14.968
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169289"
+  ],
+  "description": "Tweede Wittenburgerdwarsstraat 178 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.123,
+    "highestPointM": 3.07
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002603?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169289"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-wittenburgerdwarsstraat-178-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,111 @@
+// Haarlemmerstraat 47 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179549",
+  origin: [121362.74,488095.17],
+  groundHeight: 45.405,
+  groundSamplePoints: [[3.598,3.98],[2.17,5.433],[5.027,2.527],[4.347,4.716]],
+  groundNapM: 2.415,
+  parts: [
+  {
+    vertices: [
+      [-0.17,5.609,-0.55],
+      [-0.072,5.783,-0.55],
+      [5.493,0.122,-0.55],
+      [-1.647,-5.268,-0.55],
+      [-4.77,-2.128,-0.55],
+      [-0.37,5.669,-0.55],
+      [2.312,3.357,-0.55],
+      [3.997,1.643,-0.55],
+      [1.094,-3.198,-0.55],
+      [-2.426,-4.485,-0.55],
+      [1.094,-3.198,11.354],
+      [5.493,0.122,11.45],
+      [-1.647,-5.268,13.38],
+      [-2.426,-4.485,15.264],
+      [-0.37,5.669,11.166],
+      [-4.77,-2.128,10.969],
+      [-0.17,5.609,11.442],
+      [-0.072,5.783,11.446],
+      [3.997,1.643,11.738],
+      [2.312,3.357,15.833],
+    ],
+    faces: [
+      [6,5,0],
+      [0,1,6],
+      [7,2,8],
+      [8,3,9],
+      [5,6,4],
+      [8,6,7],
+      [4,8,9],
+      [6,8,4],
+      [10,8,2],
+      [2,11,10],
+      [10,3,8],
+      [3,10,12],
+      [12,9,3],
+      [9,12,13],
+      [15,5,4],
+      [5,15,14],
+      [5,14,0],
+      [16,0,14],
+      [16,1,0],
+      [1,16,17],
+      [7,18,11],
+      [11,2,7],
+      [15,4,9],
+      [9,13,15],
+      [6,19,18],
+      [18,7,6],
+      [1,17,6],
+      [19,6,17],
+      [10,11,18],
+      [16,19,17],
+      [16,14,15],
+      [15,19,16],
+      [19,15,13],
+      [10,18,13],
+      [13,12,10],
+      [19,13,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.492,0.127],[-0.221,5.94]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 0,
+    storeys: [[0.53,4.22,0.612],[5.3,7.68,0.58],[8.58,10.96,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.6,
+    sill: true,
+    ledge: 4.74,
+    top: {"center":4.08,"width":7.07,"peak":15.56,"eave":11.45,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-0.221,5.94],[-4.771,-2.123]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,4.25,0.551],[5.33,7.73,0.551],[8.63,11.03,0.551]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "haarlemmerstraat-47-amsterdam",
+  name: "Haarlemmerstraat 47 (Amsterdam)",
+  description: "Haarlemmerstraat 47 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/12/15/TMX7316010203-002859/pano_0000_000162/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

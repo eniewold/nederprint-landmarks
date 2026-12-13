@@ -1,0 +1,55 @@
+{
+  "name": "Haarlemmerstraat 57–59 (Amsterdam)",
+  "file": "haarlemmerstraat-5759-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121342.48,
+    488109.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.034,
+  "groundSamplePoints": [
+    [
+      3.281,
+      -2.363
+    ],
+    [
+      1.406,
+      -5.663
+    ],
+    [
+      5.155,
+      0.938
+    ],
+    [
+      4.194,
+      -2.881
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179578"
+  ],
+  "description": "Haarlemmerstraat 57–59 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.044,
+    "highestPointM": 11.95
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179578"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerstraat-5759-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Binnengasthuisstraat 122–176 (Amsterdam)",
+  "file": "binnengasthuisstraat-122176-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121445.83,
+    486810.08
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.442,
+  "groundSamplePoints": [
+    [
+      7.121,
+      7.589
+    ],
+    [
+      7.892,
+      -0.118
+    ],
+    [
+      6.35,
+      15.297
+    ],
+    [
+      8.166,
+      7.694
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168171"
+  ],
+  "description": "Binnengasthuisstraat 122–176 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.452,
+    "highestPointM": 15.56
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005862?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168171"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "binnengasthuisstraat-122176-amsterdam-1-1000.stl"
+  ]
+}

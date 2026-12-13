@@ -1,0 +1,56 @@
+{
+  "name": "Lindengracht 221 (Amsterdam)",
+  "file": "lindengracht-221-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120575.71,
+    488089.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.379,
+  "groundSamplePoints": [
+    [
+      -1.163,
+      6.35
+    ],
+    [
+      0.478,
+      6.689
+    ],
+    [
+      -2.804,
+      6.01
+    ],
+    [
+      -1.376,
+      7.378
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172705"
+  ],
+  "description": "Lindengracht 221 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.389,
+    "highestPointM": 16.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/03/17/TMX7316010203-002043/pano_0000_001483/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172705"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-221-amsterdam-1-1000.stl"
+  ]
+}

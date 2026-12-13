@@ -1,0 +1,108 @@
+// Oude Hoogstraat 33 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178307",
+  origin: [121703.84,487145.93],
+  groundHeight: 44.222,
+  groundSamplePoints: [[-1.871,-3.871],[-2.905,-3.416],[-0.837,-4.325],[-2.294,-4.832]],
+  groundNapM: 1.232,
+  parts: [
+  {
+    vertices: [
+      [-0.697,3.594,-0.55],
+      [3.394,1.685,-0.55],
+      [0.741,-3.545,-0.55],
+      [-3.395,-1.727,-0.55],
+      [-0.557,-2.974,-0.55],
+      [-1.878,-2.394,-0.55],
+      [1.322,2.652,-0.55],
+      [3.394,1.685,10.439],
+      [1.322,2.652,14.482],
+      [-0.697,3.594,10.517],
+      [0.741,-3.545,9.896],
+      [-3.395,-1.727,9.805],
+      [-1.878,-2.394,12.758],
+      [-0.831,-0.896,13.43],
+      [-0.831,-0.896,14.654],
+      [-0.404,-0.813,14.072],
+      [-0.831,-0.896,12.655],
+      [-1.322,-0.992,12.691],
+      [-0.557,-2.974,12.678],
+      [-0.557,-2.974,12.395],
+      [0.017,-2.382,12.037],
+      [0.017,-2.382,12.626],
+      [-0.176,-2.044,12.632],
+    ],
+    faces: [
+      [0,5,3],
+      [5,0,6],
+      [4,1,2],
+      [5,6,4],
+      [1,4,6],
+      [6,8,7],
+      [7,1,6],
+      [0,9,6],
+      [8,6,9],
+      [1,7,10],
+      [10,2,1],
+      [11,0,3],
+      [0,11,9],
+      [11,3,5],
+      [5,12,11],
+      [14,15,13],
+      [16,13,17],
+      [20,21,19],
+      [18,19,21],
+      [19,5,4],
+      [19,18,12],
+      [5,19,12],
+      [13,16,22],
+      [22,14,13],
+      [20,22,21],
+      [10,4,2],
+      [4,10,19],
+      [13,15,8],
+      [17,9,11],
+      [11,12,17],
+      [17,13,8],
+      [9,17,8],
+      [12,18,22],
+      [16,17,22],
+      [21,22,18],
+      [12,22,17],
+      [15,14,22],
+      [7,8,15],
+      [20,19,10],
+      [15,22,7],
+      [10,7,20],
+      [20,7,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.396,-1.726],[0.74,-3.544]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.96,0.72],[5.04,7.19,0.58],[8.09,10.23,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.87,
+    sill: true,
+    ledge: 4.48,
+    top: {"center":2.26,"width":3.44,"peak":13.48,"eave":10.72,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oude-hoogstraat-33-amsterdam",
+  name: "Oude Hoogstraat 33 (Amsterdam)",
+  description: "Oude Hoogstraat 33 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02968/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004760?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

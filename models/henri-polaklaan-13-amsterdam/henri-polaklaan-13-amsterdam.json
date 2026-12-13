@@ -1,0 +1,56 @@
+{
+  "name": "Henri Polaklaan 13 (Amsterdam)",
+  "file": "henri-polaklaan-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122612.23,
+    486775.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.575,
+  "groundSamplePoints": [
+    [
+      -9.123,
+      -18.817
+    ],
+    [
+      -10.432,
+      -18.162
+    ],
+    [
+      -9.593,
+      -19.756
+    ],
+    [
+      -11.742,
+      -17.507
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181476"
+  ],
+  "description": "Henri Polaklaan 13 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.585,
+    "highestPointM": 14.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01076/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003520?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181476"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "henri-polaklaan-13-amsterdam-1-1000.stl"
+  ]
+}

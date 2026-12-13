@@ -1,0 +1,55 @@
+{
+  "name": "Oudezijds Voorburgwal 146–148 (Amsterdam)",
+  "file": "oudezijds-voorburgwal-146148-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121591.64,
+    487387.09
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.089,
+  "groundSamplePoints": [
+    [
+      -2.693,
+      -5.374
+    ],
+    [
+      -1.232,
+      -6.107
+    ],
+    [
+      -4.155,
+      -4.642
+    ],
+    [
+      -3.164,
+      -6.313
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179007"
+  ],
+  "description": "Oudezijds Voorburgwal 146–148 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.099,
+    "highestPointM": 9.19
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004696?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179007"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudezijds-voorburgwal-146148-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Burgerweeshuis (Amsterdam)",
+  "file": "gedempte-begijnensloot-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121177.3,
+    487046.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.756,
+  "groundSamplePoints": [
+    [
+      3.903,
+      -32.965
+    ],
+    [
+      3.391,
+      -34.831
+    ],
+    [
+      4.414,
+      -31.098
+    ],
+    [
+      3.571,
+      -32.529
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168198"
+  ],
+  "description": "De lange buitengevel heeft twee hoge vensterlagen, onderbroken door de toegangen. De lage hofvleugels, dakkapellen en gemetselde schoorstenen staan op de afzonderlijke kappen. Het model heeft 56 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.766,
+    "highestPointM": 18.86
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00783/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01023/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01025/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01019/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "gedempte-begijnensloot-1-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Palmstraat 99 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173246",
+  origin: [120592.38,488274.58],
+  groundHeight: 43.539,
+  groundSamplePoints: [[-1.419,5.953],[-0.226,6.255],[-2.612,5.651],[-1.676,6.971]],
+  groundNapM: 0.549,
+  parts: [
+  {
+    vertices: [
+      [3.456,-4.075,-0.55],
+      [-1.327,-5.181,-0.55],
+      [-3.473,4.041,-0.55],
+      [0.254,4.905,-0.55],
+      [0.232,5.002,-0.55],
+      [1.298,5.25,-0.55],
+      [2.415,-4.316,-0.55],
+      [-1.555,-4.199,-0.55],
+      [3.456,-4.075,14.704],
+      [1.298,5.25,14.774],
+      [0.232,5.002,14.78],
+      [0.254,4.905,14.78],
+      [-3.473,4.041,14.801],
+      [-1.555,-4.199,14.739],
+      [-1.327,-5.181,11.839],
+      [2.293,-3.674,13.683],
+      [2.293,-3.674,14.715],
+      [0.846,-3.64,14.725],
+      [2.415,-4.316,14.71],
+      [2.415,-4.316,11.805],
+    ],
+    faces: [
+      [6,1,7],
+      [7,2,3],
+      [3,4,5],
+      [3,0,6],
+      [6,7,3],
+      [0,3,5],
+      [5,9,8],
+      [8,0,5],
+      [10,4,3],
+      [3,11,10],
+      [4,10,9],
+      [9,5,4],
+      [2,12,11],
+      [11,3,2],
+      [13,2,7],
+      [2,13,12],
+      [14,7,1],
+      [7,14,13],
+      [15,16,17],
+      [19,6,0],
+      [19,8,18],
+      [8,19,0],
+      [18,15,19],
+      [15,18,16],
+      [19,1,6],
+      [1,19,14],
+      [12,13,17],
+      [9,10,11],
+      [18,8,16],
+      [12,17,11],
+      [9,16,8],
+      [16,11,17],
+      [16,9,11],
+      [14,19,15],
+      [14,17,13],
+      [17,14,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.299,5.249],[-3.473,4.04]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.07,0.535],[5.15,7.53,0.535],[8.43,10.82,0.535],[11.72,14.1,0.535]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 14.74,
+    sill: true,
+    ledge: 4.59,
+  },
+  {
+    line: [[-1.326,-5.182],[3.456,-4.076]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.63,0.533],[4.71,6.76,0.533],[7.66,9.71,0.533],[10.61,12.67,0.533]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "palmstraat-99-amsterdam",
+  name: "Palmstraat 99 (Amsterdam)",
+  description: "Palmstraat 99 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_02626/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004799?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

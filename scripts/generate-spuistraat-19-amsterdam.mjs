@@ -1,0 +1,110 @@
+// Spuistraat 19 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179367",
+  origin: [121389.26,487769.21],
+  groundHeight: 43.91,
+  groundSamplePoints: [[-3.684,2.132],[-4.64,1.144],[-2.727,3.12],[-4.438,2.862]],
+  groundNapM: 0.92,
+  parts: [
+  {
+    vertices: [
+      [1.94,-2.917,-0.55],
+      [-4.625,-0.798,-0.55],
+      [-0.801,3.155,-0.55],
+      [4.125,0.507,-0.55],
+      [2.791,1.223,-0.55],
+      [3.236,-0.886,-0.55],
+      [-2.696,1.196,-0.55],
+      [3.236,-0.886,10.737],
+      [4.125,0.507,10.957],
+      [3.236,-0.886,10.907],
+      [2.986,-0.317,10.255],
+      [2.986,-0.317,11.484],
+      [2.615,-0.737,10.808],
+      [-4.625,-0.798,7.469],
+      [1.94,-2.917,7.861],
+      [-2.696,1.196,10.756],
+      [2.791,1.223,8.777],
+      [2.791,1.223,9.399],
+      [2.513,0.758,9.343],
+      [-0.801,3.155,8.114],
+    ],
+    faces: [
+      [4,3,5],
+      [6,0,1],
+      [6,2,4],
+      [0,4,5],
+      [0,6,4],
+      [3,8,7],
+      [7,5,3],
+      [10,11,9],
+      [9,7,10],
+      [11,10,12],
+      [13,1,0],
+      [0,14,13],
+      [13,6,1],
+      [6,13,15],
+      [7,9,14],
+      [0,5,14],
+      [7,14,5],
+      [16,17,8],
+      [3,4,16],
+      [16,8,3],
+      [17,16,18],
+      [19,2,6],
+      [6,15,19],
+      [2,19,4],
+      [16,4,19],
+      [12,9,11],
+      [14,15,13],
+      [9,12,14],
+      [15,14,12],
+      [7,8,10],
+      [17,18,8],
+      [10,8,18],
+      [12,10,18],
+      [19,15,12],
+      [18,16,19],
+      [19,12,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.801,3.17],[-4.626,-0.783]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.81,3.28,0.593],[4.36,5.84,0.58],[6.74,8.23,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 8.59,
+    sill: true,
+    ledge: 3.52,
+  },
+  {
+    line: [[-4.626,-0.783],[1.939,-2.901]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,4.39,0.531],[5.47,7.55,0.531]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "spuistraat-19-amsterdam",
+  name: "Spuistraat 19 (Amsterdam)",
+  description: "Spuistraat 19 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01113/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

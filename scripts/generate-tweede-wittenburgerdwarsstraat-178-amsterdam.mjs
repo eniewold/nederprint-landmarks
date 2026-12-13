@@ -1,0 +1,110 @@
+// Tweede Wittenburgerdwarsstraat 178 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169289",
+  origin: [123333.16,487105.55],
+  groundHeight: 44.113,
+  groundSamplePoints: [[-14.181,14.225],[-9.641,18.751],[-18.721,9.698],[-14.922,14.968]],
+  groundNapM: 1.123,
+  parts: [
+  {
+    vertices: [
+      [-22.307,4.226,-0.55],
+      [-4.147,22.332,-0.55],
+      [22.302,-4.237,-0.55],
+      [4.187,-22.306,-0.55],
+      [19.702,-6.83,-0.55],
+      [16.833,-9.693,-0.55],
+      [16.142,-3.279,3.063],
+      [16.142,-3.279,2.338],
+      [12.735,-5.661,2.332],
+      [12.735,-5.661,3.036],
+      [14.091,-7.673,2.336],
+      [14.091,-7.673,3.034],
+      [22.302,-4.237,2.351],
+      [-4.147,22.332,2.281],
+      [-22.307,4.226,2.255],
+      [4.187,-22.306,2.325],
+      [19.702,-6.83,3.066],
+      [19.702,-6.83,2.347],
+      [16.833,-9.693,2.343],
+      [16.833,-9.693,3.039],
+    ],
+    faces: [
+      [0,5,3],
+      [5,0,1],
+      [1,2,4],
+      [5,1,4],
+      [8,9,7],
+      [6,7,9],
+      [9,8,10],
+      [10,11,9],
+      [1,13,2],
+      [12,2,13],
+      [14,0,3],
+      [3,15,14],
+      [0,14,1],
+      [13,1,14],
+      [7,6,17],
+      [16,17,6],
+      [17,4,2],
+      [2,12,17],
+      [15,3,5],
+      [5,18,15],
+      [18,5,4],
+      [17,16,19],
+      [17,18,4],
+      [18,17,19],
+      [11,10,18],
+      [18,19,11],
+      [6,9,11],
+      [19,16,11],
+      [6,11,16],
+      [14,15,8],
+      [12,13,7],
+      [7,17,12],
+      [18,10,15],
+      [7,13,8],
+      [10,8,15],
+      [14,8,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-22.3,4.2],[4.2,-22.3]],
+    storeys: [[0.42,1.98,0.65]],
+    bays: 10,
+    depth: 0.34,
+    arch: 0,
+    margin: 0.41,
+    entrance: 4,
+    crown: null,
+    ledge: null,
+    sill: false,
+  },
+  {
+    line: [[22.3,-4.2],[-4.1,22.3]],
+    storeys: [[0.56,1.98,0.58]],
+    bays: 10,
+    depth: 0.34,
+    arch: 0,
+    margin: 0.41,
+    entrance: -1,
+    crown: null,
+    ledge: null,
+    sill: false,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-wittenburgerdwarsstraat-178-amsterdam",
+  name: "Tweede Wittenburgerdwarsstraat 178 (Amsterdam)",
+  description: "Tweede Wittenburgerdwarsstraat 178 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002603?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Reguliersdwarsstraat 27 (Amsterdam)",
+  "file": "reguliersdwarsstraat-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121148.24,
+    486640.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.756,
+  "groundSamplePoints": [
+    [
+      -2.035,
+      -8.689
+    ],
+    [
+      -0.667,
+      -9.067
+    ],
+    [
+      -3.402,
+      -8.31
+    ],
+    [
+      -2.315,
+      -9.701
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167961"
+  ],
+  "description": "Reguliersdwarsstraat 27 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.766,
+    "highestPointM": 13.9
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2023/01/13/TMX7316010203-002932/pano_0002_000016/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004628?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167961"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersdwarsstraat-27-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwezijds Voorburgwal 304 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-304-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121113.27,
+    487058.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.183,
+  "groundSamplePoints": [
+    [
+      -0.733,
+      4.072
+    ],
+    [
+      -3.358,
+      3.296
+    ],
+    [
+      1.892,
+      4.848
+    ],
+    [
+      -1.03,
+      5.079
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175680"
+  ],
+  "description": "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.193,
+    "highestPointM": 12.41
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250109_1300_Track10_Sphere_00006/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175680"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-304-amsterdam-1-1000.stl"
+  ]
+}

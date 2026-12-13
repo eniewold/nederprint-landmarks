@@ -1,0 +1,110 @@
+// Nieuwe Amstelstraat 1 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182038",
+  origin: [122084.32,486718.9],
+  groundHeight: 44.469,
+  groundSamplePoints: [[3.544,1.687],[4.155,0.077],[2.933,3.298],[4.526,2.06]],
+  groundNapM: 1.479,
+  parts: [
+  {
+    vertices: [
+      [3.504,-2.025,-0.55],
+      [-1.509,-3.855,-0.55],
+      [-3.372,1.246,-0.55],
+      [1.06,4.417,-0.55],
+      [3.351,-1.852,-0.55],
+      [3.43,-1.823,-0.55],
+      [3.332,-2.088,-0.55],
+      [-1.659,-3.444,-0.55],
+      [3.351,-1.852,5.109],
+      [1.06,4.417,5.263],
+      [3.43,-1.823,5.109],
+      [3.504,-2.025,5.104],
+      [-3.372,1.246,5.223],
+      [-1.659,-3.444,12.695],
+      [-1.659,-3.444,5.108],
+      [-1.509,-3.855,12.697],
+      [3.271,-1.924,12.554],
+      [3.271,-1.924,5.108],
+      [3.332,-2.088,12.554],
+      [3.332,-2.088,5.104],
+    ],
+    faces: [
+      [6,1,7],
+      [4,2,3],
+      [4,5,0],
+      [4,6,7],
+      [2,4,7],
+      [6,4,0],
+      [3,9,8],
+      [8,4,3],
+      [4,8,10],
+      [10,5,4],
+      [5,10,11],
+      [11,0,5],
+      [2,12,3],
+      [9,3,12],
+      [14,7,1],
+      [14,15,13],
+      [15,14,1],
+      [14,2,7],
+      [2,14,12],
+      [14,13,16],
+      [16,17,14],
+      [17,16,18],
+      [18,19,17],
+      [19,1,6],
+      [19,18,15],
+      [1,19,15],
+      [19,6,0],
+      [0,11,19],
+      [16,13,15],
+      [15,18,16],
+      [12,14,17],
+      [8,9,17],
+      [11,10,8],
+      [17,19,11],
+      [12,17,9],
+      [17,11,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.06,4.429],[-3.372,1.258]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.55,0.589]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 5.19,
+    sill: true,
+    ledge: null,
+  },
+  {
+    line: [[3.504,-2.012],[1.06,4.429]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,4.45,0.531]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-amstelstraat-1-amsterdam",
+  name: "Nieuwe Amstelstraat 1 (Amsterdam)",
+  description: "Nieuwe Amstelstraat 1 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03033/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003902?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

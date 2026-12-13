@@ -1,0 +1,116 @@
+// Leidekkerssteeg 4 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171800",
+  origin: [121572.8,487352.72],
+  groundHeight: 44.084,
+  groundSamplePoints: [[1.811,3.484],[4.195,2.263],[-0.573,4.705],[2.289,4.419]],
+  groundNapM: 1.094,
+  parts: [
+  {
+    vertices: [
+      [-6.006,0.184,-0.55],
+      [-3.576,4.712,-0.55],
+      [5.96,-0.171,-0.55],
+      [3.618,-4.743,-0.55],
+      [-5.029,2.004,-0.55],
+      [-3.61,-1.043,-0.55],
+      [5.96,-0.171,6.793],
+      [-3.576,4.712,6.794],
+      [-2.487,-0.156,6.79],
+      [-2.487,-0.156,3.088],
+      [-3.772,-0.753,2.992],
+      [-3.772,-0.753,6.789],
+      [-5.029,2.004,6.791],
+      [-5.029,2.004,3.001],
+      [-3.61,-1.043,2.993],
+      [-3.61,-1.043,6.789],
+      [3.618,-4.743,6.789],
+      [-6.006,0.184,2.886],
+    ],
+    faces: [
+      [5,1,2],
+      [2,3,5],
+      [5,0,4],
+      [1,5,4],
+      [1,7,6],
+      [6,2,1],
+      [10,11,9],
+      [8,9,11],
+      [12,13,9],
+      [9,8,12],
+      [11,10,14],
+      [14,15,11],
+      [2,6,16],
+      [16,3,2],
+      [14,5,3],
+      [14,16,15],
+      [16,14,3],
+      [17,0,5],
+      [5,14,17],
+      [13,1,4],
+      [13,12,7],
+      [1,13,7],
+      [17,4,0],
+      [4,17,13],
+      [16,6,8],
+      [11,15,8],
+      [7,12,8],
+      [16,8,15],
+      [7,8,6],
+      [10,9,13],
+      [17,14,10],
+      [10,13,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.964,-0.159],[-3.573,4.724]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.53,3.1,0.618],[4.29,6.11,0.618]],
+    depth: 0.41,
+    arch: 0,
+    crown: 6.75,
+    sill: false,
+    ledge: 3.62,
+  },
+  {
+    line: [[-3.573,4.724],[-6.002,0.195]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.28,0.559]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[3.622,-4.732],[5.964,-0.159]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.1,0.558],[4.29,6.11,0.558]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leidekkerssteeg-4-amsterdam",
+  name: "Leidekkerssteeg 4 (Amsterdam)",
+  description: "Leidekkerssteeg 4 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004152?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

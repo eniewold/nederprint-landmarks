@@ -1,0 +1,54 @@
+{
+  "name": "Mr. Visserplein 7 (Amsterdam)",
+  "file": "mr-visserplein-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122113.94,
+    486793.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.107,
+  "groundSamplePoints": [
+    [
+      36.718,
+      78.534
+    ],
+    [
+      36.141,
+      79.411
+    ],
+    [
+      31.643,
+      75.198
+    ],
+    [
+      31.067,
+      76.076
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182043"
+  ],
+  "description": "Mr. Visserplein 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.117,
+    "highestPointM": 2.2
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003825?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=122073,486694,122168,486878&WIDTH=190&HEIGHT=368&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "mr-visserplein-7-amsterdam-1-1000.stl"
+  ]
+}

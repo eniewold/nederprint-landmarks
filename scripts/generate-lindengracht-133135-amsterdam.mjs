@@ -1,0 +1,116 @@
+// Lindengracht 133–135 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173716",
+  origin: [120711.74,488094.27],
+  groundHeight: 43.644,
+  groundSamplePoints: [[4.855,1.394],[5.343,-0.671],[4.366,3.458],[5.876,1.636]],
+  groundNapM: 0.654,
+  parts: [
+  {
+    vertices: [
+      [4.518,-3.035,-0.55],
+      [-3.139,-4.846,-0.55],
+      [-4.499,0.906,-0.55],
+      [-3.157,1.224,-0.55],
+      [-2.711,1.946,-0.55],
+      [-3.166,3.867,-0.55],
+      [2.515,5.212,-0.55],
+      [2.65,4.623,-0.55],
+      [2.706,4.624,-0.55],
+      [-3.139,-4.846,5.861],
+      [4.518,-3.035,5.858],
+      [-3.166,3.867,5.919],
+      [-2.711,1.946,5.905],
+      [2.515,5.212,5.917],
+      [-3.157,1.224,5.901],
+      [-4.499,0.906,5.902],
+      [2.706,4.624,5.913],
+      [2.65,4.623,5.913],
+    ],
+    faces: [
+      [3,1,2],
+      [7,5,6],
+      [7,8,0],
+      [1,3,0],
+      [5,7,4],
+      [4,0,3],
+      [0,4,7],
+      [10,1,0],
+      [1,10,9],
+      [12,5,4],
+      [5,12,11],
+      [5,11,13],
+      [13,6,5],
+      [2,15,14],
+      [14,3,2],
+      [14,4,3],
+      [4,14,12],
+      [9,2,1],
+      [2,9,15],
+      [8,16,10],
+      [10,0,8],
+      [7,17,16],
+      [16,8,7],
+      [6,13,17],
+      [17,7,6],
+      [10,16,17],
+      [15,9,14],
+      [13,11,17],
+      [10,14,9],
+      [12,17,11],
+      [14,10,12],
+      [17,12,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.518,-3.046],[2.564,5.212]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.64,0.629],[3.83,5.19,0.629]],
+    depth: 0.41,
+    arch: 0,
+    crown: 5.83,
+    sill: false,
+    ledge: 3.16,
+  },
+  {
+    line: [[-3.14,-4.857],[4.518,-3.046]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,2.64,0.597],[3.83,5.18,0.597]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-4.5,0.895],[-3.14,-4.857]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.64,0.626],[3.83,5.19,0.626]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lindengracht-133135-amsterdam",
+  name: "Lindengracht 133–135 (Amsterdam)",
+  description: "Lindengracht 133–135 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

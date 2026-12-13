@@ -1,0 +1,110 @@
+// Boomstraat 57–59 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174796",
+  origin: [120739.78,488019.15],
+  groundHeight: 43.48,
+  groundSamplePoints: [[2.012,-6.931],[-0.483,-7.656],[4.507,-6.206],[2.304,-7.939]],
+  groundNapM: 0.49,
+  parts: [
+  {
+    vertices: [
+      [6.626,-4.173,-0.55],
+      [-3.355,-7.073,-0.55],
+      [-6.63,4.202,-0.55],
+      [3.35,7.101,-0.55],
+      [-6.403,3.422,-0.55],
+      [0.265,6.204,-0.55],
+      [3.574,6.332,-0.55],
+      [3.574,6.332,11.999],
+      [3.35,7.101,9.671],
+      [-6.63,4.202,9.301],
+      [-6.403,3.422,9.353],
+      [0.265,6.204,9.307],
+      [0.265,6.204,9.622],
+      [6.626,-4.173,11.945],
+      [0.381,5.39,11.987],
+      [0.381,5.39,12.004],
+      [1.294,5.655,12.003],
+      [0.381,5.39,9.359],
+      [-6.403,3.422,12.015],
+      [-3.355,-7.073,11.961],
+    ],
+    faces: [
+      [5,1,4],
+      [4,2,5],
+      [5,3,6],
+      [1,5,0],
+      [0,5,6],
+      [3,8,6],
+      [7,6,8],
+      [9,2,4],
+      [4,10,9],
+      [11,12,8],
+      [3,5,11],
+      [11,8,3],
+      [6,7,13],
+      [13,0,6],
+      [15,16,14],
+      [2,9,5],
+      [11,5,9],
+      [12,11,17],
+      [17,14,12],
+      [10,18,14],
+      [14,17,10],
+      [15,14,18],
+      [10,4,1],
+      [10,19,18],
+      [19,10,1],
+      [13,1,0],
+      [1,13,19],
+      [7,8,16],
+      [14,16,12],
+      [8,12,16],
+      [11,9,17],
+      [10,17,9],
+      [15,18,19],
+      [13,7,16],
+      [15,19,13],
+      [13,16,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.35,7.089],[-6.63,4.19]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.53,2.89,0.605],[4.08,5.86,0.605],[6.87,8.66,0.605]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.3,
+    sill: false,
+    ledge: 3.41,
+  },
+  {
+    line: [[-3.355,-7.084],[6.625,-4.185]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,2.8,0.605],[3.99,5.74,0.605],[6.75,8.51,0.605],[9.52,11.27,0.605]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "boomstraat-5759-amsterdam",
+  name: "Boomstraat 57–59 (Amsterdam)",
+  description: "Boomstraat 57–59 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00107/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002982?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

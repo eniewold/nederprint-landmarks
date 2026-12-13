@@ -1,0 +1,55 @@
+{
+  "name": "Spuistraat 8–10 (Amsterdam)",
+  "file": "spuistraat-810-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121397.71,
+    487823.58
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.619,
+  "groundSamplePoints": [
+    [
+      10.523,
+      -9.061
+    ],
+    [
+      12.575,
+      -7.087
+    ],
+    [
+      8.472,
+      -11.034
+    ],
+    [
+      11.251,
+      -9.818
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253933"
+  ],
+  "description": "Spuistraat 8–10 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.629,
+    "highestPointM": 18.35
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253933"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spuistraat-810-amsterdam-1-1000.stl"
+  ]
+}

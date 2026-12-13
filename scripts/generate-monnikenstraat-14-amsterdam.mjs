@@ -1,0 +1,110 @@
+// Monnikenstraat 14 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171860",
+  origin: [121808.21,487352.52],
+  groundHeight: 44.305,
+  groundSamplePoints: [[-2.942,1.001],[-2.504,2.671],[-3.379,-0.669],[-3.958,1.267]],
+  groundNapM: 1.315,
+  parts: [
+  {
+    vertices: [
+      [-0.85,3.798,-0.55],
+      [-0.761,3.998,-0.55],
+      [-0.587,3.919,-0.55],
+      [-0.677,3.72,-0.55],
+      [2.579,2.248,-0.55],
+      [2.67,2.448,-0.55],
+      [2.846,2.367,-0.55],
+      [0.394,-3.831,-0.55],
+      [-2.511,-2.681,-0.55],
+      [-1.71,0.208,-0.55],
+      [-2.511,-2.681,12.697],
+      [0.394,-3.831,12.703],
+      [-1.71,0.208,12.682],
+      [2.67,2.448,12.671],
+      [2.579,2.248,12.672],
+      [2.846,2.367,12.671],
+      [-0.677,3.72,12.664],
+      [-0.587,3.919,12.663],
+      [-0.761,3.998,12.662],
+      [-0.85,3.798,12.663],
+    ],
+    faces: [
+      [0,1,2],
+      [4,5,6],
+      [9,7,8],
+      [0,2,3],
+      [7,4,6],
+      [9,0,3],
+      [7,9,4],
+      [4,9,3],
+      [10,8,7],
+      [7,11,10],
+      [12,9,8],
+      [8,10,12],
+      [13,5,4],
+      [4,14,13],
+      [5,13,15],
+      [15,6,5],
+      [6,15,7],
+      [11,7,15],
+      [3,16,4],
+      [14,4,16],
+      [2,17,3],
+      [16,3,17],
+      [18,1,0],
+      [0,19,18],
+      [1,18,2],
+      [17,2,18],
+      [19,0,9],
+      [9,12,19],
+      [17,18,19],
+      [15,13,14],
+      [10,11,12],
+      [16,17,19],
+      [15,14,11],
+      [16,19,12],
+      [14,12,11],
+      [16,12,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.846,2.368],[-0.761,3.999]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.25,4.29,0.72],[5.37,8.09,0.58],[8.99,11.71,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.63,
+    sill: true,
+    ledge: 5.09,
+  },
+  {
+    line: [[-0.761,3.999],[-2.511,-2.681]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.41,0.532],[4.49,6.39,0.532],[7.29,9.19,0.532],[10.09,11.99,0.532]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "monnikenstraat-14-amsterdam",
+  name: "Monnikenstraat 14 (Amsterdam)",
+  description: "Monnikenstraat 14 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02886/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003809?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

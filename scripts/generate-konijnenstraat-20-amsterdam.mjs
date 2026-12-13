@@ -1,0 +1,117 @@
+// Konijnenstraat 20 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173906",
+  origin: [120576.59,487124.99],
+  groundHeight: 43.741,
+  groundSamplePoints: [[-3.141,-1.314],[-2.461,-2.939],[-3.821,0.312],[-4.109,-1.719]],
+  groundNapM: 0.751,
+  parts: [
+  {
+    vertices: [
+      [3.268,-2.466,-0.55],
+      [-0.534,-4.056,-0.55],
+      [-3.255,2.447,-0.55],
+      [0.526,4.03,-0.55],
+      [1.186,-3.337,-0.55],
+      [-1.583,3.148,-0.55],
+      [2.778,-1.305,-0.55],
+      [-1.583,3.148,9.114],
+      [-3.255,2.447,8.07],
+      [0.526,4.03,6.841],
+      [-0.534,-4.056,8.009],
+      [0.748,-2.311,9.088],
+      [0.748,-2.311,5.968],
+      [2.778,-1.305,5.983],
+      [2.778,-1.305,6.839],
+      [3.268,-2.466,5.942],
+      [1.186,-3.337,5.931],
+      [1.186,-3.337,9.083],
+    ],
+    faces: [
+      [5,1,2],
+      [6,5,3],
+      [4,6,0],
+      [1,5,4],
+      [6,4,5],
+      [2,8,5],
+      [7,5,8],
+      [5,7,9],
+      [9,3,5],
+      [10,2,1],
+      [2,10,8],
+      [14,12,13],
+      [12,14,11],
+      [6,13,15],
+      [15,0,6],
+      [3,9,13],
+      [13,6,3],
+      [14,13,9],
+      [16,1,4],
+      [16,17,10],
+      [1,16,10],
+      [12,11,17],
+      [17,16,12],
+      [16,4,0],
+      [0,15,16],
+      [7,11,14],
+      [14,9,7],
+      [8,10,11],
+      [11,7,8],
+      [17,11,10],
+      [13,12,15],
+      [16,15,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.268,-2.454],[0.525,4.042]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.69,0.543],[3.88,5.3,0.543]],
+    depth: 0.41,
+    arch: 0,
+    crown: 5.94,
+    sill: false,
+    ledge: 3.21,
+    top: {"center":3.53,"width":5.97,"peak":8.92,"eave":5.79,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-3.256,2.459],[-0.535,-4.044]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,2.55,0.543],[3.74,5.19,0.543],[6.2,7.65,0.543]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[0.525,4.042],[-3.256,2.459]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.57,0.72],[4.76,7.05,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "konijnenstraat-20-amsterdam",
+  name: "Konijnenstraat 20 (Amsterdam)",
+  description: "Konijnenstraat 20 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track21_Sphere_00123/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004030?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

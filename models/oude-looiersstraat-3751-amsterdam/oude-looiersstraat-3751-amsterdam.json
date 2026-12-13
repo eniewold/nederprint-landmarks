@@ -1,0 +1,55 @@
+{
+  "name": "Oude Looiersstraat 37–51 (Amsterdam)",
+  "file": "oude-looiersstraat-3751-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120546.67,
+    486919.3
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.709,
+  "groundSamplePoints": [
+    [
+      -5.811,
+      11.102
+    ],
+    [
+      -3.848,
+      12.113
+    ],
+    [
+      -7.775,
+      10.091
+    ],
+    [
+      -6.292,
+      12.035
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169622"
+  ],
+  "description": "Oude Looiersstraat 37–51 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.719,
+    "highestPointM": 17.54
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004763?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169622"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-looiersstraat-3751-amsterdam-1-1000.stl"
+  ]
+}

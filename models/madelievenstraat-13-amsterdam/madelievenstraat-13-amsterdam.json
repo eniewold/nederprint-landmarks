@@ -1,0 +1,56 @@
+{
+  "name": "Madelievenstraat 1–3 (Amsterdam)",
+  "file": "madelievenstraat-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120467.55,
+    487799.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.034,
+  "groundSamplePoints": [
+    [
+      -4.21,
+      -1.489
+    ],
+    [
+      -5.084,
+      0.937
+    ],
+    [
+      -3.336,
+      -3.916
+    ],
+    [
+      -4.324,
+      -4.272
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174065"
+  ],
+  "description": "Madelievenstraat 1–3 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.044,
+    "highestPointM": 12.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_01101/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004238?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174065"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "madelievenstraat-13-amsterdam-1-1000.stl"
+  ]
+}

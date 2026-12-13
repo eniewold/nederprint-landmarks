@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Houttuinen 25–37 (Amsterdam)",
+  "file": "nieuwe-houttuinen-2537-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120915.71,
+    488525.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.232,
+  "groundSamplePoints": [
+    [
+      -1.335,
+      7.054
+    ],
+    [
+      -0.121,
+      5.926
+    ],
+    [
+      -2.549,
+      8.181
+    ],
+    [
+      -0.62,
+      7.823
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176645"
+  ],
+  "description": "Nieuwe Houttuinen 25–37 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.242,
+    "highestPointM": 13.46
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00001/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005454?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176645"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-houttuinen-2537-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Oude Looiersstraat 22 (Amsterdam)",
+  "file": "oude-looiersstraat-22-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120562.42,
+    486957.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.523,
+  "groundSamplePoints": [
+    [
+      -3.827,
+      7.273
+    ],
+    [
+      -4.908,
+      6.698
+    ],
+    [
+      -2.745,
+      7.849
+    ],
+    [
+      -4.32,
+      8.2
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173870"
+  ],
+  "description": "Oude Looiersstraat 22 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.533,
+    "highestPointM": 15.33
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004763?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173870"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-looiersstraat-22-amsterdam-1-1000.stl"
+  ]
+}

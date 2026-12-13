@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Looiersdwarsstraat 27 (Amsterdam)",
+  "file": "eerste-looiersdwarsstraat-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120547.89,
+    486884.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.643,
+  "groundSamplePoints": [
+    [
+      -5.698,
+      -2.815
+    ],
+    [
+      -6.113,
+      -1.785
+    ],
+    [
+      -5.283,
+      -3.845
+    ],
+    [
+      -6.672,
+      -3.207
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168832"
+  ],
+  "description": "Eerste Looiersdwarsstraat 27 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.653,
+    "highestPointM": 10.28
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/09/09/TMX7316010203-002306/pano_0002_001152/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002552?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168832"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-looiersdwarsstraat-27-amsterdam-1-1000.stl"
+  ]
+}

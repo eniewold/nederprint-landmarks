@@ -1,0 +1,110 @@
+// Willemsstraat 147 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172686",
+  origin: [120616.27,488221.65],
+  groundHeight: 43.207,
+  groundSamplePoints: [[1.51,-6.284],[-0.442,-6.757],[3.461,-5.811],[1.757,-7.304]],
+  groundNapM: 0.217,
+  parts: [
+  {
+    vertices: [
+      [5.095,-4.016,-0.55],
+      [-2.71,-5.908,-0.55],
+      [-5.071,4.05,-0.55],
+      [-1.931,4.801,-0.55],
+      [-1.956,4.908,-0.55],
+      [-0.255,5.316,-0.55],
+      [-0.228,5.21,-0.55],
+      [2.69,5.908,-0.55],
+      [3.828,1.211,-0.55],
+      [-3.946,-0.696,-0.55],
+      [-0.228,5.21,9.663],
+      [-0.255,5.316,9.572],
+      [2.69,5.908,9.649],
+      [-1.956,4.908,9.581],
+      [-1.931,4.801,9.672],
+      [5.095,-4.016,9.318],
+      [3.828,1.211,13.653],
+      [-5.071,4.05,9.688],
+      [-3.946,-0.696,13.729],
+      [-2.71,-5.908,9.411],
+    ],
+    faces: [
+      [9,0,1],
+      [3,9,2],
+      [3,4,5],
+      [6,7,8],
+      [0,9,8],
+      [3,5,6],
+      [9,3,8],
+      [3,6,8],
+      [5,11,6],
+      [10,6,11],
+      [6,10,12],
+      [12,7,6],
+      [4,13,11],
+      [11,5,4],
+      [13,4,3],
+      [3,14,13],
+      [8,16,15],
+      [15,0,8],
+      [2,17,14],
+      [14,3,2],
+      [17,2,9],
+      [9,18,17],
+      [15,1,0],
+      [1,15,19],
+      [19,9,1],
+      [9,19,18],
+      [7,12,8],
+      [16,8,12],
+      [15,16,18],
+      [18,19,15],
+      [17,18,14],
+      [11,13,14],
+      [16,12,10],
+      [16,14,18],
+      [10,11,14],
+      [14,16,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.689,5.898],[-5.072,4.039]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.25,3.34,0.603],[4.42,6.33,0.58],[7.23,9.14,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.06,
+    sill: true,
+    ledge: 4.14,
+  },
+  {
+    line: [[-2.711,-5.918],[5.094,-4.026]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.48,0.606],[4.56,6.37,0.58],[7.27,9.08,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "willemsstraat-147-amsterdam",
+  name: "Willemsstraat 147 (Amsterdam)",
+  description: "Willemsstraat 147 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00210/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004915?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

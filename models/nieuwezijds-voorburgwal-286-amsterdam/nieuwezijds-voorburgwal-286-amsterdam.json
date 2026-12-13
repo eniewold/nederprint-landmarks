@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwezijds Voorburgwal 286 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-286-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121131.5,
+    487120.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.727,
+  "groundSamplePoints": [
+    [
+      11.603,
+      1.496
+    ],
+    [
+      12.146,
+      3.036
+    ],
+    [
+      11.061,
+      -0.044
+    ],
+    [
+      12.594,
+      1.148
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175686"
+  ],
+  "description": "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Smalle uitschieters van de dakreconstructie zijn begrensd aan de hand van de lokale hoogten. Het model heeft 1 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.737,
+    "highestPointM": 13.2
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175686"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-286-amsterdam-1-1000.stl"
+  ]
+}

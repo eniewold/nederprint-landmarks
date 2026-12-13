@@ -1,6 +1,6 @@
 // Kloveniersburgwal 80 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012177827",
@@ -405,21 +405,57 @@ const survey = {
 const facades = [
   {
     line: [[2.976,-9.443],[10.933,4.093]],
-    margin: 0.24,
-    bays: 7,
-    entrance: 3,
-    storeys: [[0.53,3.36,0.72],[4.44,6.36,0.58],[7.26,9.19,0.58],[10.09,12.02,0.58],[12.92,14.84,0.58]],
+    bays: 5,
+    margin: 0.42,
+    entrance: 0,
+    storeys: [[0.84,4.11,0.61,5,0.45],[5.13,7.7,0.61,5,0.36],[8.72,11.29,0.61,5,0.36],[12.31,14.88,0.61,5,0.36]],
+    depth: 0.48,
+    bands: [4.7,15.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[10.929,4.082],[1.355,6.261]],
+    bays: 3,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.45,0.61,3,0.34],[4.47,6.61,0.61,3,0],[7.63,9.77,0.61,3,0],[10.79,12.92,0.61,3,0],[13.94,16.08,0.61,3,0]],
     depth: 0.36,
-    arch: 0.35,
-    crown: 15.48,
+    bands: [16.58],
     sill: false,
-    ledge: 3.88,
+    pilasters: 0,
+  },
+  {
+    line: [[1.25,5.763],[-5.805,7.317]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.45,0.61,2,0.34],[4.47,6.61,0.61,2,0],[7.63,9.77,0.61,2,0],[10.79,12.92,0.61,2,0],[13.94,16.08,0.61,2,0]],
+    depth: 0.36,
+    bands: [16.58],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[-5.805,7.317],[-10.711,-1.146]],
+    bays: 3,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.2,0.61,3,0.34],[5.22,7.86,0.61,3,0],[8.88,11.52,0.61,3,0],[12.54,15.18,0.61,3,0]],
+    depth: 0.36,
+    bands: [15.68],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "kloveniersburgwal-80-amsterdam",
   name: "Kloveniersburgwal 80",
-  description: "De gevel aan de waterzijde is circa 15,7 m breed met een uitstekende daklijst. Het model heeft 7 vensterassen en 5 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03259/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 4 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03259/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03262/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_03255/equirectangular/panorama_4000.jpg"],
 });

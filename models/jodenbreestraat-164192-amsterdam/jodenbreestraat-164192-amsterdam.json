@@ -1,0 +1,56 @@
+{
+  "name": "Jodenbreestraat 164–192 (Amsterdam)",
+  "file": "jodenbreestraat-164192-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122027.36,
+    486838.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.668,
+  "groundSamplePoints": [
+    [
+      -13.783,
+      -22.063
+    ],
+    [
+      -15.424,
+      -20.945
+    ],
+    [
+      -12.143,
+      -23.181
+    ],
+    [
+      -14.374,
+      -22.931
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171989"
+  ],
+  "description": "Jodenbreestraat 164–192 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.678,
+    "highestPointM": 20.73
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001658/pano_0000_001104/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003480?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171989"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jodenbreestraat-164192-amsterdam-1-1000.stl"
+  ]
+}

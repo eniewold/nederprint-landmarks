@@ -1,0 +1,56 @@
+{
+  "name": "Vijzelstraat 41 (Amsterdam)",
+  "file": "vijzelstraat-41-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121363.8,
+    486564.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.027,
+  "groundSamplePoints": [
+    [
+      -8.995,
+      1.973
+    ],
+    [
+      -9.201,
+      1.033
+    ],
+    [
+      -8.788,
+      2.913
+    ],
+    [
+      -10.02,
+      2.198
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179456"
+  ],
+  "description": "Vijzelstraat 41 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.037,
+    "highestPointM": 12.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2019/11/11/TMX7316060226-000478/pano_0002_002013/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005292?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179456"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vijzelstraat-41-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Beulingstraat 11 (Amsterdam)",
+  "file": "beulingstraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120980.81,
+    486786.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.84,
+  "groundSamplePoints": [
+    [
+      -6.116,
+      10.117
+    ],
+    [
+      -7.154,
+      9.518
+    ],
+    [
+      -5.077,
+      10.716
+    ],
+    [
+      -6.64,
+      11.027
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176840"
+  ],
+  "description": "Beulingstraat 11 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.85,
+    "highestPointM": 11.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track18_Sphere_00005/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002923?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176840"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "beulingstraat-11-amsterdam-1-1000.stl"
+  ]
+}

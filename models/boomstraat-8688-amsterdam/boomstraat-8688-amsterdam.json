@@ -1,0 +1,57 @@
+{
+  "name": "Boomstraat 86–88 (Amsterdam)",
+  "file": "boomstraat-8688-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120699.27,
+    488030.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.567,
+  "groundSamplePoints": [
+    [
+      2.779,
+      -9.17
+    ],
+    [
+      4.839,
+      -8.568
+    ],
+    [
+      0.72,
+      -9.772
+    ],
+    [
+      3.074,
+      -10.178
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173583"
+  ],
+  "description": "Boomstraat 86–88 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.577,
+    "highestPointM": 14.92
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00114/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002982?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173583"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "boomstraat-8688-amsterdam-1-1000.stl"
+  ]
+}

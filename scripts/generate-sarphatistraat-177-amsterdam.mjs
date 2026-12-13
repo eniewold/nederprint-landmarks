@@ -1,0 +1,111 @@
+// Sarphatistraat 177 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181394",
+  origin: [122771.83,486188.79],
+  groundHeight: 44.504,
+  groundSamplePoints: [[2.539,-7.709],[1.004,-8.215],[4.073,-7.202],[2.868,-8.706]],
+  groundNapM: 1.514,
+  parts: [
+  {
+    vertices: [
+      [-5.193,5.422,-0.55],
+      [0.945,7.444,-0.55],
+      [5.182,-5.414,-0.55],
+      [-0.956,-7.44,-0.55],
+      [1.42,-6.656,-0.55],
+      [-4.829,4.317,-0.55],
+      [1.274,6.447,-0.55],
+      [4.546,-3.484,-0.55],
+      [1.274,6.447,16.877],
+      [1.274,6.447,13.839],
+      [-4.829,4.317,13.896],
+      [-4.829,4.317,16.924],
+      [-0.956,-7.44,17.137],
+      [1.42,-6.656,13.713],
+      [1.42,-6.656,17.119],
+      [1.996,-4.295,17.075],
+      [0.945,7.444,13.882],
+      [-5.193,5.422,13.945],
+      [4.546,-3.484,17.056],
+      [5.182,-5.414,13.756],
+    ],
+    faces: [
+      [4,3,5],
+      [6,0,1],
+      [5,7,4],
+      [7,2,4],
+      [0,6,5],
+      [7,5,6],
+      [10,11,8],
+      [8,9,10],
+      [13,3,4],
+      [13,14,12],
+      [3,13,12],
+      [13,15,14],
+      [0,17,16],
+      [16,1,0],
+      [9,8,18],
+      [7,6,9],
+      [9,18,7],
+      [7,18,19],
+      [19,2,7],
+      [13,4,2],
+      [2,19,13],
+      [10,0,5],
+      [0,10,17],
+      [10,5,3],
+      [10,12,11],
+      [12,10,3],
+      [1,16,9],
+      [9,6,1],
+      [18,15,13],
+      [13,19,18],
+      [18,8,15],
+      [12,14,15],
+      [11,15,8],
+      [11,12,15],
+      [17,10,9],
+      [9,16,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.953,-7.439],[5.185,-5.414]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.75,0.663],[3.94,5.68,0.65],[6.69,8.43,0.65],[9.44,11.18,0.65],[12.19,13.93,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.57,
+    sill: false,
+    ledge: 3.27,
+    top: {"center":3.23,"width":5.38,"peak":17.12,"eave":14.42,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[0.948,7.445],[-5.19,5.422]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.28,0.663],[4.47,6.71,0.65],[7.72,9.95,0.65],[10.96,13.2,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sarphatistraat-177-amsterdam",
+  name: "Sarphatistraat 177 (Amsterdam)",
+  description: "Sarphatistraat 177 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00187/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004461?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

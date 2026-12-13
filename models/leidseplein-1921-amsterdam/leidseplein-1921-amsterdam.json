@@ -1,0 +1,56 @@
+{
+  "name": "Leidseplein 19–21 (Amsterdam)",
+  "file": "leidseplein-1921-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120677.44,
+    486333.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.799,
+  "groundSamplePoints": [
+    [
+      -2.922,
+      -10.195
+    ],
+    [
+      -3.733,
+      -10.862
+    ],
+    [
+      -7.713,
+      -4.377
+    ],
+    [
+      -12.504,
+      1.44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012255075"
+  ],
+  "description": "Leidseplein 19–21 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.809,
+    "highestPointM": 11.97
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/09/09/TMX7316010203-002306/pano_0001_001371/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004156?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012255075"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidseplein-1921-amsterdam-1-1000.stl"
+  ]
+}

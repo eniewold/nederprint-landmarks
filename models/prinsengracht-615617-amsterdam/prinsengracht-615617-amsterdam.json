@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 615–617 (Amsterdam)",
+  "file": "prinsengracht-615617-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120677.68,
+    486756.08
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.05,
+  "groundSamplePoints": [
+    [
+      0.113,
+      9.853
+    ],
+    [
+      1.795,
+      9.764
+    ],
+    [
+      2.151,
+      9.717
+    ],
+    [
+      -1.924,
+      9.99
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168871"
+  ],
+  "description": "Prinsengracht 615–617 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.06,
+    "highestPointM": 10.21
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168871"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-615617-amsterdam-1-1000.stl"
+  ]
+}

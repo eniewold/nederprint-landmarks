@@ -1,0 +1,54 @@
+{
+  "name": "Haarlemmer Houttuinen 395–437 (Amsterdam)",
+  "file": "haarlemmer-houttuinen-395437-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120988.74,
+    488459.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.275,
+  "groundSamplePoints": [
+    [
+      8.161,
+      3.865
+    ],
+    [
+      2.068,
+      9.498
+    ],
+    [
+      14.254,
+      -1.767
+    ],
+    [
+      8.874,
+      4.636
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167813"
+  ],
+  "description": "Haarlemmer Houttuinen 395–437 in Amsterdam. 8 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.285,
+    "highestPointM": 14.25
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003779?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167813"
+  ],
+  "attribution": "3DBAG, TU Delft en 3DGI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "haarlemmer-houttuinen-395437-amsterdam-1-1000.stl"
+  ]
+}

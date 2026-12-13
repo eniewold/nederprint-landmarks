@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Looiersstraat 96 (Amsterdam)",
+  "file": "nieuwe-looiersstraat-96-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121402.29,
+    485959.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.798,
+  "groundSamplePoints": [
+    [
+      1.099,
+      5.286
+    ],
+    [
+      2.19,
+      5.071
+    ],
+    [
+      0.009,
+      5.502
+    ],
+    [
+      1.303,
+      6.316
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179118"
+  ],
+  "description": "Nieuwe Looiersstraat 96 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.808,
+    "highestPointM": 12.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track12_Sphere_00032/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003914?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179118"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-looiersstraat-96-amsterdam-1-1000.stl"
+  ]
+}

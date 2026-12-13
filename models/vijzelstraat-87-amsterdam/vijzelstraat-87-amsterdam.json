@@ -1,0 +1,56 @@
+{
+  "name": "Vijzelstraat 87 (Amsterdam)",
+  "file": "vijzelstraat-87-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121303.36,
+    486288.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.51,
+  "groundSamplePoints": [
+    [
+      -9.243,
+      2.092
+    ],
+    [
+      -9.013,
+      3.067
+    ],
+    [
+      -9.474,
+      1.117
+    ],
+    [
+      -10.265,
+      2.333
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180259"
+  ],
+  "description": "Vijzelstraat 87 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.52,
+    "highestPointM": 12.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00343/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005292?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180259"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vijzelstraat-87-amsterdam-1-1000.stl"
+  ]
+}

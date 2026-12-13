@@ -1,0 +1,55 @@
+{
+  "name": "Tuinstraat 207 (Amsterdam)",
+  "file": "tuinstraat-207-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120434.91,
+    487724.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.714,
+  "groundSamplePoints": [
+    [
+      -1.336,
+      3.845
+    ],
+    [
+      -2.244,
+      3.532
+    ],
+    [
+      -0.428,
+      4.157
+    ],
+    [
+      -1.678,
+      4.837
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174629"
+  ],
+  "description": "Tuinstraat 207 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.724,
+    "highestPointM": 8.06
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005159?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174629"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tuinstraat-207-amsterdam-1-1000.stl"
+  ]
+}

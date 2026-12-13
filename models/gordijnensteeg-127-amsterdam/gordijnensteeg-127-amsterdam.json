@@ -1,0 +1,56 @@
+{
+  "name": "Gordijnensteeg 1–27 (Amsterdam)",
+  "file": "gordijnensteeg-127-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121778.47,
+    487348.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.663,
+  "groundSamplePoints": [
+    [
+      -1.632,
+      -12.421
+    ],
+    [
+      -7.886,
+      -10.342
+    ],
+    [
+      4.623,
+      -14.501
+    ],
+    [
+      -1.963,
+      -13.418
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171857"
+  ],
+  "description": "Gordijnensteeg 1–27 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.673,
+    "highestPointM": 15.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/06/27/TMX7316010203-002629/pano_0001_000968/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003724?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171857"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "gordijnensteeg-127-amsterdam-1-1000.stl"
+  ]
+}

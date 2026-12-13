@@ -1,0 +1,108 @@
+// Karthuizersstraat 13 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173437",
+  origin: [120627.24,488008.02],
+  groundHeight: 44.07,
+  groundSamplePoints: [[-1.724,9.433],[-2.667,9.249],[-0.782,9.616],[-1.524,8.402]],
+  groundNapM: 1.08,
+  parts: [
+  {
+    vertices: [
+      [-3.149,6.723,-0.55],
+      [0.619,7.455,-0.55],
+      [2.93,-4.401,-0.55],
+      [2.142,-8.037,-0.55],
+      [-0.185,-8.492,-0.55],
+      [-1.364,7.069,-0.55],
+      [1.492,-4.698,-0.55],
+      [-0.883,-4.906,-0.55],
+      [0.619,7.455,8.688],
+      [-1.364,7.069,11.953],
+      [1.492,-4.698,11.597],
+      [1.492,-4.698,9.55],
+      [2.93,-4.401,9.223],
+      [-0.185,-8.492,9.593],
+      [2.142,-8.037,9.513],
+      [1.171,-4.35,11.98],
+      [1.171,-4.35,9.563],
+      [1.253,-4.72,9.558],
+      [1.253,-4.72,11.981],
+      [-3.149,6.723,9.059],
+      [-0.883,-4.906,8.598],
+      [-0.883,-4.906,9.633],
+      [-0.267,-4.739,9.612],
+    ],
+    faces: [
+      [6,1,2],
+      [6,3,4],
+      [7,0,5],
+      [1,6,5],
+      [6,4,7],
+      [7,5,6],
+      [5,9,8],
+      [8,1,5],
+      [12,6,2],
+      [11,12,10],
+      [6,12,11],
+      [1,8,2],
+      [12,2,8],
+      [14,4,3],
+      [4,14,13],
+      [18,16,17],
+      [16,18,15],
+      [10,17,11],
+      [17,10,18],
+      [0,19,5],
+      [9,5,19],
+      [21,22,20],
+      [16,15,22],
+      [20,0,7],
+      [0,20,19],
+      [6,11,14],
+      [14,3,6],
+      [20,7,4],
+      [20,13,21],
+      [13,20,4],
+      [8,9,12],
+      [10,12,15],
+      [15,18,10],
+      [15,12,9],
+      [19,20,22],
+      [19,15,9],
+      [15,19,22],
+      [17,16,22],
+      [14,11,17],
+      [21,13,22],
+      [17,22,13],
+      [14,17,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.619,7.444],[-3.15,6.71]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.52,0.72],[4.6,6.44,0.58],[7.34,9.19,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.83,
+    sill: true,
+    ledge: 4.04,
+    top: {"center":1.92,"width":2.76,"peak":13.09,"eave":9.68,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "karthuizersstraat-13-amsterdam",
+  name: "Karthuizersstraat 13 (Amsterdam)",
+  description: "Karthuizersstraat 13 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00055/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003970?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,6 +1,6 @@
 // Pand bij Oudezijds Achterburgwal (179783) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012179783",
@@ -114,21 +114,46 @@ const survey = {
 const facades = [
   {
     line: [[-4.9,5.56],[-7.324,1.268]],
-    margin: 0.24,
     bays: 2,
+    margin: 0.42,
     entrance: 0,
-    storeys: [[0.53,3.38,0.72],[4.46,6.41,0.58],[7.31,9.25,0.58],[10.15,12.1,0.58],[13.0,14.94,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 15.58,
+    storeys: [[0.84,3.19,0.61,2,0.32],[4.21,6.13,0.61,2,0],[7.15,9.08,0.61,2,0],[10.1,12.03,0.61,2,0],[13.05,14.98,0.61,2,0]],
+    depth: 0.48,
+    bands: [3.78,15.48],
     sill: true,
-    ledge: 3.9,
+    pilasters: 0,
+  },
+  {
+    line: [[8.24,-4.332],[3.921,-2.159]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.68,0.61,2,0.34],[5.7,8.18,0.61,2,0]],
+    depth: 0.36,
+    bands: [8.68],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[3.921,-2.159],[5.186,0.164]],
+    bays: 1,
+    margin: 0.39,
+    entrance: -1,
+    storeys: [[0.81,3.83,0.61,1,0.34],[4.85,7.22,0.61,1,0],[8.24,10.6,0.61,1,0],[11.62,13.98,0.61,1,0]],
+    depth: 0.36,
+    bands: [14.48],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "pand-bij-oudezijds-achterburgwal-179783-amsterdam",
   name: "Pand bij Oudezijds Achterburgwal (179783)",
-  description: "De gevel aan de waterzijde is circa 4,93 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01368/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

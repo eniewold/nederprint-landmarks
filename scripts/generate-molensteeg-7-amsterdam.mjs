@@ -1,0 +1,105 @@
+// Molensteeg 7 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177950",
+  origin: [121809.57,487418.95],
+  groundHeight: 44.444,
+  groundSamplePoints: [[-2.462,-7.202],[-1.429,-7.609],[-3.494,-6.794],[-2.847,-8.178]],
+  groundNapM: 1.454,
+  parts: [
+  {
+    vertices: [
+      [3.578,6.605,-0.55],
+      [0.1,-6.756,-0.55],
+      [-4.03,-5.127,-0.55],
+      [1.126,7.563,-0.55],
+      [3.031,6.743,-0.55],
+      [2.675,3.136,-0.55],
+      [0.018,4.836,-0.55],
+      [-1.649,-6.067,-0.55],
+      [3.031,6.743,2.548],
+      [1.126,7.563,2.733],
+      [3.578,6.605,2.496],
+      [-4.03,-5.127,7.024],
+      [-1.649,-6.067,11.596],
+      [2.096,3.679,11.129],
+      [2.096,3.679,2.614],
+      [0.018,4.836,2.817],
+      [0.018,4.836,6.91],
+      [0.1,-6.756,7.961],
+      [2.675,3.136,2.556],
+      [2.675,3.136,9.721],
+      [1.896,3.156,11.154],
+      [1.896,3.156,2.63],
+    ],
+    faces: [
+      [7,5,1],
+      [5,2,6],
+      [4,6,3],
+      [5,4,0],
+      [2,5,7],
+      [6,4,5],
+      [3,9,8],
+      [8,4,3],
+      [4,8,10],
+      [10,0,4],
+      [11,2,7],
+      [7,12,11],
+      [15,16,14],
+      [13,14,16],
+      [17,7,1],
+      [7,17,12],
+      [18,19,17],
+      [1,5,18],
+      [18,17,1],
+      [9,3,6],
+      [6,15,9],
+      [15,6,2],
+      [15,11,16],
+      [11,15,2],
+      [14,13,21],
+      [20,21,13],
+      [21,20,19],
+      [19,18,21],
+      [0,10,5],
+      [18,5,10],
+      [20,13,16],
+      [20,11,12],
+      [11,20,16],
+      [12,17,19],
+      [19,20,12],
+      [14,21,18],
+      [9,15,8],
+      [18,10,14],
+      [14,8,15],
+      [8,14,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.031,-5.131],[0.099,-6.761]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.62,0.72],[5.7,8.02,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 8.66,
+    sill: true,
+    ledge: 5.14,
+    top: {"center":2.22,"width":3.36,"peak":11.39,"eave":8.51,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "molensteeg-7-amsterdam",
+  name: "Molensteeg 7 (Amsterdam)",
+  description: "Molensteeg 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003801?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

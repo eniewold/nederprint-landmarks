@@ -1,0 +1,54 @@
+{
+  "name": "Blaeu Erf 9 (Amsterdam)",
+  "file": "blaeu-erf-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121305.99,
+    487532.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.425,
+  "groundSamplePoints": [
+    [
+      2.338,
+      -6.683
+    ],
+    [
+      0.162,
+      -7.354
+    ],
+    [
+      4.515,
+      -6.011
+    ],
+    [
+      2.648,
+      -7.686
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175419"
+  ],
+  "description": "Blaeu Erf 9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.435,
+    "highestPointM": 13.79
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002949?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175419"
+  ],
+  "attribution": "3DBAG, TU Delft en 3DGI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "blaeu-erf-9-amsterdam-1-1000.stl"
+  ]
+}

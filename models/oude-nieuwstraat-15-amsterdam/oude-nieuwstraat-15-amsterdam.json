@@ -1,0 +1,55 @@
+{
+  "name": "Oude Nieuwstraat 15 (Amsterdam)",
+  "file": "oude-nieuwstraat-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121299.44,
+    487720.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.635,
+  "groundSamplePoints": [
+    [
+      -9.946,
+      7.206
+    ],
+    [
+      -8.836,
+      8.599
+    ],
+    [
+      -11.056,
+      5.814
+    ],
+    [
+      -10.767,
+      7.861
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175177"
+  ],
+  "description": "Oude Nieuwstraat 15 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.645,
+    "highestPointM": 13.14
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004765?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175177"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-nieuwstraat-15-amsterdam-1-1000.stl"
+  ]
+}

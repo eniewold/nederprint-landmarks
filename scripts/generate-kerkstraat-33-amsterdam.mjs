@@ -1,0 +1,122 @@
+// Kerkstraat 33 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169103",
+  origin: [120803.08,486548.49],
+  groundHeight: 44.404,
+  groundSamplePoints: [[-5.113,-5.915],[-6.415,-4.545],[-3.811,-7.284],[-5.874,-6.638]],
+  groundNapM: 1.414,
+  parts: [
+  {
+    vertices: [
+      [-1.331,-7.535,-0.55],
+      [-6.462,-1.967,-0.55],
+      [3.913,8.982,-0.55],
+      [6.143,6.703,-0.55],
+      [2.359,2.513,-0.55],
+      [4.664,0.322,-0.55],
+      [3.824,-0.562,-0.55],
+      [4.689,-1.38,-0.55],
+      [-6.462,-1.967,15.349],
+      [-1.331,-7.535,15.353],
+      [3.824,-0.562,15.326],
+      [4.664,0.322,15.322],
+      [4.689,-1.38,15.326],
+      [2.359,2.513,15.321],
+      [6.143,6.703,15.304],
+      [3.913,8.982,15.302],
+    ],
+    faces: [
+      [4,1,2],
+      [2,3,4],
+      [4,5,6],
+      [6,7,0],
+      [6,1,4],
+      [1,6,0],
+      [8,1,0],
+      [0,9,8],
+      [5,11,6],
+      [10,6,11],
+      [6,10,12],
+      [12,7,6],
+      [4,13,5],
+      [11,5,13],
+      [3,14,4],
+      [13,4,14],
+      [7,12,0],
+      [9,0,12],
+      [2,15,3],
+      [14,3,15],
+      [15,2,1],
+      [1,8,15],
+      [13,14,15],
+      [10,11,13],
+      [9,12,10],
+      [15,8,13],
+      [9,10,8],
+      [13,8,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.739,-2.245],[-1.53,-7.724]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.9,0.578],[4.09,5.98,0.578],[6.99,8.87,0.578],[9.88,11.77,0.578],[12.78,14.67,0.578]],
+    depth: 0.41,
+    arch: 0,
+    crown: 15.31,
+    sill: false,
+    ledge: 3.42,
+  },
+  {
+    line: [[2.359,2.527],[6.143,6.717]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.89,0.606],[4.08,5.96,0.606],[6.97,8.85,0.606],[9.86,11.74,0.606],[12.75,14.63,0.606]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[4.664,0.336],[2.359,2.527]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.89,0.72],[4.08,5.97,0.65],[6.98,8.86,0.65],[9.87,11.75,0.65],[12.76,14.64,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[6.143,6.717],[3.912,8.996]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.89,0.72],[4.08,5.96,0.65],[6.97,8.85,0.65],[9.86,11.74,0.65],[12.75,14.62,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-33-amsterdam",
+  name: "Kerkstraat 33 (Amsterdam)",
+  description: "Kerkstraat 33 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00167/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

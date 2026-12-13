@@ -1,6 +1,8 @@
-// Plantage Middenlaan 53 in Amsterdam. RD-assen, lokale meters.
+// ARTIS · Aquarium (Amsterdam) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { rokinBuilding } from "./rokin-zuid.mjs";
+import { closeRoofContacts } from "./stationsomgeving.mjs";
+import { dome, hull, prism } from "./efteling-kit.mjs";
 
 const survey = {
   id: "0363100012170226",
@@ -1874,34 +1876,200 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[33.019,-27.063],[39.852,-20.781]],
-    margin: 0.24,
-    bays: 4,
-    entrance: 0,
-    storeys: [[0.53,3.18,0.72],[4.26,5.86,0.58],[6.76,8.37,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 9.01,
-    sill: true,
-    ledge: 3.7,
+    line: [[-28.401,2.141],[-15.436,-5.283]],
+    storeys: [[1.11,4.01,0.57],[5.36,8.92,0.59]],
+    bays: 5,
+    arch: 0.52,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.46,
+    bands: [4.62,9.52],
+    pilasters: 5,
   },
   {
-    line: [[16.623,-24.376],[33.019,-27.063]],
-    margin: 0.71,
-    bays: 8,
+    line: [[-3.53,-12.1],[9.288,-19.439]],
+    storeys: [[1.11,4.01,0.57],[5.36,8.92,0.59]],
+    bays: 5,
+    arch: 0.52,
     entrance: -1,
-    storeys: [[0.53,3.16,0.58],[4.24,5.83,0.58],[6.73,8.32,0.58]],
-    depth: 0.26,
-    arch: 0,
-    crown: null,
-    sill: false,
-    ledge: null,
+    margin: 0.44,
+    depth: 0.46,
+    bands: [4.62,9.52],
+    pilasters: 5,
+  },
+  {
+    line: [[-15.297,-5.362],[-3.868,-11.906]],
+    storeys: [[0.52,5.22,0.69],[6.62,11.51,0.64]],
+    bays: 3,
+    arch: 1.37,
+    entrance: 1,
+    margin: 0.44,
+    depth: 0.46,
+    bands: [5.85,12.09],
+    pilasters: 3,
+  },
+  {
+    line: [[-38.912,7.249],[-31.361,3.029]],
+    storeys: [[1.04,4.26,0.61],[5.35,10.64,0.58]],
+    bays: 3,
+    arch: 0.61,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.46,
+    bands: [4.81,11.21],
+    pilasters: 0,
+  },
+  {
+    line: [[11.209,-21.68],[18.76,-25.9]],
+    storeys: [[1.04,4.26,0.61],[5.35,10.64,0.58]],
+    bays: 3,
+    arch: 0.61,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.46,
+    bands: [4.81,11.21],
+    pilasters: 0,
+  },
+  {
+    line: [[31.712,-3.62],[13.085,7.056]],
+    storeys: [[0.97,3.52,0.54],[5.27,7.82,0.54]],
+    bays: 6,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [8.4],
+    pilasters: 3,
+  },
+  {
+    line: [[-3.311,15.672],[-16.402,23.157]],
+    storeys: [[0.97,3.55,0.54],[5.3,7.89,0.54]],
+    bays: 4,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [8.47],
+    pilasters: 0,
+  },
+  {
+    line: [[9.231,10.589],[-2.407,17.252]],
+    storeys: [[0.97,3.47,0.54],[5.22,7.71,0.54]],
+    bays: 4,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [8.29],
+    pilasters: 0,
+  },
+  {
+    line: [[-18.347,25.376],[-26.038,29.412]],
+    storeys: [[0.97,3.06,0.54],[4.81,6.9,0.54],[8.65,10.73,0.54]],
+    bays: 2,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [11.31],
+    pilasters: 0,
+  },
+  {
+    line: [[19.961,-23.66],[25.276,-26.715]],
+    storeys: [[0.97,3.79,0.54],[5.54,8.35,0.54]],
+    bays: 2,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [8.93],
+    pilasters: 0,
+  },
+  {
+    line: [[35.606,-8.754],[30.331,-5.71]],
+    storeys: [[0.97,3.79,0.54],[5.54,8.36,0.54]],
+    bays: 2,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [8.94],
+    pilasters: 0,
+  },
+  {
+    line: [[33.014,-27.067],[37.854,-24.249]],
+    storeys: [[0.97,3.74,0.54],[5.49,8.26,0.54]],
+    bays: 2,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [8.84],
+    pilasters: 0,
+  },
+  {
+    line: [[-29.796,29.028],[-32.399,24.481]],
+    storeys: [[0.97,2.93,0.54],[4.68,6.64,0.54],[8.39,10.36,0.54]],
+    bays: 1,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [10.94],
+    pilasters: 0,
+  },
+  {
+    line: [[-37.4,16.028],[-39.999,11.49]],
+    storeys: [[0.97,3.93,0.54],[5.68,8.64,0.54]],
+    bays: 1,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [9.22],
+    pilasters: 0,
+  },
+  {
+    line: [[12.757,6.484],[8.331,9.018]],
+    storeys: [[0.97,3.55,0.54],[5.3,7.88,0.54]],
+    bays: 1,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [8.46],
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
-  slug: "plantage-middenlaan-53-amsterdam",
-  name: "Plantage Middenlaan 53",
-  description: "De gevel aan de waterzijde is circa 9,28 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00894/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+// De twee hogere eindpaviljoens, het uitspringende middenrisaliet en de halfronde oostelijke zaal vormen samen het Aquarium. De twee langszijden hebben elk een eigen reeks vensters. De middenkap, dakranden en lichtstraat zijn op de dwarsprofielen afgestemd.
+const details = [
+  dome([29.717,-17.228], [[8.72,2.7],[8.72,10.15],[8.42,11.81],[7.44,13.32],[5.8,14.61],[3.69,15.49],[1.45,16.01],[0.62,16.32]], 40),
+  hull([[0.331,-4.13,0.02],[-4.007,-11.706,0.02],[-14.941,-5.445,0.02],[-10.603,2.131,0.02],[0.331,-4.13,12.57],[-4.007,-11.706,12.57],[-14.941,-5.445,12.57],[-10.603,2.131,12.57],[-9.474,-8.575,16.51],[-5.136,-0.999,16.51]]),
+  hull([[-19.097,24.469,0.02],[-30.903,3.85,0.02],[-37.741,7.765,0.02],[-25.935,28.385,0.02],[-19.097,24.469,12.51],[-30.903,3.85,12.51],[-37.741,7.765,12.51],[-25.935,28.385,12.51],[-32.742,8.567,14.52],[-24.096,23.667,14.52]]),
+  hull([[30.534,-3.948,0.02],[18.728,-24.567,0.02],[11.889,-20.652,0.02],[23.695,-0.033,0.02],[30.534,-3.948,12.51],[18.728,-24.567,12.51],[11.889,-20.652,12.51],[23.695,-0.033,12.51],[16.888,-19.85,14.52],[25.534,-4.75,14.52]]),
+];
+const building = rokinBuilding({
+  ...closeRoofContacts(survey, details),
+  ring: facades.flatMap(({ line }) => line),
 });
+facades.forEach((face, i) => {
+  const side = building.wall(2 * i, 2 * i + 1);
+  const { bays, storeys, entrance, margin, depth, bands, arch, pilasters } = face;
+  const pitch = (side.width - 2 * margin) / bays;
+  for (const [j, [low, high, ratio]] of storeys.entries()) {
+    for (let k=0; k<bays; k++) {
+      const door = j === 0 && k === entrance;
+      const x = margin + (k + 0.5) * pitch;
+      side.opening(x, pitch * ratio, door ? 0.12 : low, high, depth, j ? 0 : arch);
+    }
+  }
+  for(const z of bands) side.band(margin, side.width-margin, z-.52, z, .24);
+  if(pilasters) side.pilasters(pilasters, .58, storeys.at(-1)[1]+.23, .62);
+});
+await building.save(
+  "plantage-middenlaan-53-amsterdam",
+  "ARTIS · Aquarium (Amsterdam)",
+  "ARTIS · Aquarium in Amsterdam. De twee hogere eindpaviljoens, het uitspringende middenrisaliet en de halfronde oostelijke zaal vormen samen het Aquarium. De twee langszijden hebben elk een eigen reeks vensters. De middenkap, dakranden en lichtstraat zijn op de dwarsprofielen afgestemd.",
+  ["https://monumentenregister.cultureelerfgoed.nl/complexen/518277","https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00894/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://service.pdok.nl/lv/bag/wfs/v2_0","https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0","https://service.pdok.nl/rws/ahn/wcs/v1_0","https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170226"],
+);

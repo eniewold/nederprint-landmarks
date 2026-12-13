@@ -1,6 +1,6 @@
 // Mauritskade 103 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012161952",
@@ -86,23 +86,25 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-0.161,4.709],[-4.687,1.106]],
-    margin: 0.24,
-    bays: 3,
+    line: [[-0.165,4.707],[-4.691,1.105]],
+    bays: 2,
+    margin: 0.42,
     entrance: 1,
-    storeys: [[0.25,3.16,0.72],[4.24,6.16,0.58],[7.06,8.98,0.58],[9.88,11.81,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 12.73,
+    storeys: [[0.81,3.37,0.57,2,0.37],[4.39,6.41,0.57,2,0],[7.43,9.44,0.57,2,0],[10.46,12.47,0.57,2,0]],
+    depth: 0.41,
+    bands: [3.96,12.97],
     sill: true,
-    ledge: 3.96,
-    top: {"center":2.89,"width":4.71,"peak":15.12,"eave":12.58,"form":"tuit","depth":0.17},
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "mauritskade-103-amsterdam",
   name: "Mauritskade 103",
-  description: "De gevel aan de waterzijde is circa 5,79 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00753/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 1 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00753/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003688/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003682/equirectangular/panorama_4000.jpg"],
 });

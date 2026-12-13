@@ -1,0 +1,111 @@
+// Sarphatistraat 205 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181350",
+  origin: [122857.75,486217.13],
+  groundHeight: 44.41,
+  groundSamplePoints: [[2.541,-7.698],[1.006,-8.205],[4.075,-7.192],[2.87,-8.696]],
+  groundNapM: 1.42,
+  parts: [
+  {
+    vertices: [
+      [-5.18,5.395,-0.55],
+      [0.958,7.419,-0.55],
+      [5.184,-5.404,-0.55],
+      [-0.954,-7.429,-0.55],
+      [1.349,6.233,-0.55],
+      [-4.8,4.245,-0.55],
+      [2.625,-6.249,-0.55],
+      [-1.577,-5.539,-0.55],
+      [0.958,7.419,14.069],
+      [-5.18,5.395,14.024],
+      [-4.8,4.245,13.911],
+      [-1.577,-5.539,17.224],
+      [-0.954,-7.429,14.055],
+      [-4.8,4.245,17.165],
+      [1.349,6.233,17.198],
+      [1.349,6.233,13.953],
+      [5.184,-5.404,17.268],
+      [2.625,-6.249,14.102],
+      [2.625,-6.249,17.255],
+      [1.404,-4.571,17.24],
+    ],
+    faces: [
+      [5,1,4],
+      [4,2,6],
+      [6,3,7],
+      [1,5,0],
+      [4,6,7],
+      [7,5,4],
+      [0,9,1],
+      [8,1,9],
+      [10,0,5],
+      [0,10,9],
+      [12,7,3],
+      [7,12,11],
+      [10,5,7],
+      [10,11,13],
+      [11,10,7],
+      [10,13,15],
+      [14,15,13],
+      [1,8,15],
+      [15,4,1],
+      [15,14,16],
+      [2,4,15],
+      [15,16,2],
+      [12,3,6],
+      [6,17,12],
+      [17,6,2],
+      [17,16,18],
+      [16,17,2],
+      [17,18,19],
+      [9,10,8],
+      [15,8,10],
+      [13,11,19],
+      [16,14,19],
+      [19,18,16],
+      [13,19,14],
+      [12,19,11],
+      [19,12,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.951,-7.429],[5.186,-5.404]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.81,0.663],[4.0,5.8,0.65],[6.81,8.61,0.65],[9.62,11.42,0.65],[12.43,14.23,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.87,
+    sill: false,
+    ledge: 3.33,
+    top: {"center":3.23,"width":5.38,"peak":17.26,"eave":14.72,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[0.961,7.419],[-5.177,5.396]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.31,0.663],[4.5,6.77,0.65],[7.78,10.05,0.65],[11.06,13.33,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sarphatistraat-205-amsterdam",
+  name: "Sarphatistraat 205 (Amsterdam)",
+  description: "Sarphatistraat 205 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00171/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004461?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

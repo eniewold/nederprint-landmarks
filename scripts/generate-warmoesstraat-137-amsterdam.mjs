@@ -1,0 +1,110 @@
+// Warmoesstraat 137 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171953",
+  origin: [121557.89,487434.87],
+  groundHeight: 44.46,
+  groundSamplePoints: [[9.918,-4.72],[9.518,-5.551],[10.318,-3.888],[10.864,-5.175]],
+  groundNapM: 1.47,
+  parts: [
+  {
+    vertices: [
+      [9.502,-2.485,-0.55],
+      [7.903,-5.811,-0.55],
+      [-10.191,2.847,-0.55],
+      [-9.947,3.099,-0.55],
+      [-9.82,2.977,-0.55],
+      [-7.631,5.241,-0.55],
+      [-7.768,5.373,-0.55],
+      [-7.536,5.614,-0.55],
+      [-7.993,1.795,-0.55],
+      [-5.336,4.568,-0.55],
+      [-7.993,1.795,14.223],
+      [7.903,-5.811,13.895],
+      [-7.768,5.373,10.335],
+      [-7.631,5.241,10.659],
+      [-7.536,5.614,10.345],
+      [-9.82,2.977,10.56],
+      [-9.947,3.099,10.258],
+      [-10.191,2.847,10.246],
+      [-5.336,4.568,14.316],
+      [9.502,-2.485,14.012],
+    ],
+    faces: [
+      [2,3,4],
+      [5,6,7],
+      [9,0,1],
+      [4,8,2],
+      [5,7,9],
+      [5,8,4],
+      [8,5,9],
+      [8,9,1],
+      [11,8,1],
+      [8,11,10],
+      [12,6,5],
+      [5,13,12],
+      [12,7,6],
+      [7,12,14],
+      [3,16,4],
+      [15,4,16],
+      [17,3,2],
+      [3,17,16],
+      [15,5,4],
+      [5,15,13],
+      [7,14,9],
+      [18,9,14],
+      [0,19,11],
+      [11,1,0],
+      [9,18,19],
+      [19,0,9],
+      [17,2,8],
+      [8,10,17],
+      [10,11,18],
+      [19,18,11],
+      [13,18,14],
+      [14,12,13],
+      [15,16,17],
+      [15,18,13],
+      [15,17,10],
+      [18,15,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-7.537,5.627],[-10.192,2.86]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.6,0.72],[3.79,5.34,0.65],[6.35,7.91,0.65],[8.92,10.48,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.12,
+    sill: false,
+    ledge: 3.12,
+  },
+  {
+    line: [[7.902,-5.797],[9.501,-2.472]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.29,0.72],[4.48,6.73,0.65],[7.74,9.99,0.65],[11.0,13.25,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "warmoesstraat-137-amsterdam",
+  name: "Warmoesstraat 137 (Amsterdam)",
+  description: "Warmoesstraat 137 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004817?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

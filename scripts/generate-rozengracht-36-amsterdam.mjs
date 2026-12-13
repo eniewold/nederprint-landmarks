@@ -1,0 +1,111 @@
+// Rozengracht 36 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168613",
+  origin: [120555.29,487446.48],
+  groundHeight: 43.448,
+  groundSamplePoints: [[4.095,-10.905],[5.395,-10.365],[2.794,-11.444],[4.497,-11.874]],
+  groundNapM: 0.458,
+  parts: [
+  {
+    vertices: [
+      [-6.21,8.672,-0.55],
+      [-0.934,10.625,-0.55],
+      [6.182,-8.588,-0.55],
+      [0.98,-10.745,-0.55],
+      [-3.29,0.785,-0.55],
+      [1.892,2.994,-0.55],
+      [3.486,-9.707,-0.55],
+      [1.142,2.516,14.14],
+      [1.142,2.516,3.45],
+      [-0.811,1.753,3.433],
+      [-0.811,1.753,17.131],
+      [-0.934,10.625,3.519],
+      [-6.21,8.672,3.475],
+      [-3.29,0.785,13.098],
+      [-3.29,0.785,3.412],
+      [0.98,-10.745,13.01],
+      [1.892,2.994,12.899],
+      [1.892,2.994,3.458],
+      [6.182,-8.588,12.956],
+      [3.486,-9.707,17.117],
+    ],
+    faces: [
+      [0,1,5],
+      [5,2,6],
+      [6,3,4],
+      [4,0,5],
+      [5,6,4],
+      [9,10,7],
+      [7,8,9],
+      [0,12,1],
+      [11,1,12],
+      [14,4,3],
+      [14,15,13],
+      [15,14,3],
+      [14,0,4],
+      [0,14,12],
+      [8,7,16],
+      [16,17,8],
+      [1,11,17],
+      [17,5,1],
+      [17,16,18],
+      [2,5,17],
+      [17,18,2],
+      [14,13,9],
+      [10,9,13],
+      [18,6,2],
+      [6,18,19],
+      [15,3,6],
+      [6,19,15],
+      [8,11,9],
+      [8,17,11],
+      [14,9,12],
+      [12,9,11],
+      [7,10,18],
+      [18,16,7],
+      [19,18,10],
+      [13,19,10],
+      [19,13,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.977,-10.736],[6.178,-8.579]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.25,0.604],[4.44,6.66,0.604],[7.67,9.88,0.604],[10.89,13.1,0.604]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.74,
+    sill: false,
+    ledge: 3.77,
+    top: {"center":2.82,"width":4.55,"peak":17.04,"eave":13.59,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-0.938,10.635],[-6.214,8.681]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.8,0.604]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "rozengracht-36-amsterdam",
+  name: "Rozengracht 36 (Amsterdam)",
+  description: "Rozengracht 36 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00023/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,110 @@
+// Binnen Oranjestraat 26 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176506",
+  origin: [120920.52,488354.1],
+  groundHeight: 43.883,
+  groundSamplePoints: [[2.381,-2.212],[3.055,-1.485],[1.708,-2.938],[3.151,-2.926]],
+  groundNapM: 0.893,
+  parts: [
+  {
+    vertices: [
+      [0.043,-2.736,-0.55],
+      [-2.736,-0.134,-0.55],
+      [-0.027,2.76,-0.55],
+      [2.739,0.17,-0.55],
+      [-0.586,2.163,-0.55],
+      [2.314,-0.289,-0.55],
+      [1.224,-1.463,-0.55],
+      [-1.947,0.708,-0.55],
+      [2.739,0.17,9.006],
+      [-0.027,2.76,8.615],
+      [-1.947,0.708,10.506],
+      [-1.947,0.708,11.204],
+      [-1.679,0.317,10.977],
+      [-2.736,-0.134,9.892],
+      [0.043,-2.736,8.997],
+      [1.224,-1.463,10.97],
+      [2.314,-0.289,10.414],
+      [-0.586,2.163,10.453],
+      [0.0,0.885,11.783],
+      [-0.28,0.412,11.917],
+    ],
+    faces: [
+      [5,2,3],
+      [7,6,0],
+      [0,1,7],
+      [2,5,4],
+      [4,6,7],
+      [6,4,5],
+      [2,9,3],
+      [8,3,9],
+      [11,12,10],
+      [14,1,0],
+      [1,14,13],
+      [13,7,1],
+      [10,13,11],
+      [7,13,10],
+      [6,15,14],
+      [14,0,6],
+      [3,8,5],
+      [16,5,8],
+      [5,16,6],
+      [15,6,16],
+      [17,4,7],
+      [7,10,17],
+      [9,2,4],
+      [4,17,9],
+      [12,19,10],
+      [17,10,18],
+      [18,10,19],
+      [13,14,12],
+      [12,11,13],
+      [15,19,14],
+      [12,14,19],
+      [16,18,19],
+      [19,15,16],
+      [8,9,16],
+      [18,16,17],
+      [17,16,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.044,-2.747],[2.739,0.159]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.62,0.72],[4.7,6.62,0.58],[7.52,9.43,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.07,
+    sill: true,
+    ledge: 4.14,
+  },
+  {
+    line: [[-0.027,2.748],[-2.736,-0.146]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.75,0.72],[4.83,6.83,0.58],[7.73,9.73,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "binnen-oranjestraat-26-amsterdam",
+  name: "Binnen Oranjestraat 26 (Amsterdam)",
+  description: "Binnen Oranjestraat 26 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_02366/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002942?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

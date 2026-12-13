@@ -1,0 +1,55 @@
+{
+  "name": "De Burcht (Amsterdam)",
+  "file": "henri-polaklaan-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122560.95,
+    486794.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.327,
+  "groundSamplePoints": [
+    [
+      -5.329,
+      -10.924
+    ],
+    [
+      -0.393,
+      -13.753
+    ],
+    [
+      -10.265,
+      -8.095
+    ],
+    [
+      -5.851,
+      -11.835
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170603"
+  ],
+  "description": "De Burcht, Henri Polaklaan 9 in Amsterdam. Bij de Burcht zijn de hoekopbouw, de diepe toegangspoort, de zwaar gelede vakken van de voorgevel en de borstwering apart uitgewerkt.",
+  "realWorld": {
+    "groundNapM": 0.337,
+    "highestPointM": 26.68
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01064/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170603"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "henri-polaklaan-9-amsterdam-1-1000.stl"
+  ]
+}

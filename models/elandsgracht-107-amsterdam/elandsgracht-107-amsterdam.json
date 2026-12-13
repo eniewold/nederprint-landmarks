@@ -1,0 +1,56 @@
+{
+  "name": "Elandsgracht 107 (Amsterdam)",
+  "file": "elandsgracht-107-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120383.03,
+    486891.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.195,
+  "groundSamplePoints": [
+    [
+      -4.042,
+      8.535
+    ],
+    [
+      -5.524,
+      7.788
+    ],
+    [
+      -2.56,
+      9.282
+    ],
+    [
+      -4.515,
+      9.472
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174153"
+  ],
+  "description": "Elandsgracht 107 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.205,
+    "highestPointM": 11.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00193/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002818?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174153"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsgracht-107-amsterdam-1-1000.stl"
+  ]
+}

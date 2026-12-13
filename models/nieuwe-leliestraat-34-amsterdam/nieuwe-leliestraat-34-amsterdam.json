@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Leliestraat 34 (Amsterdam)",
+  "file": "nieuwe-leliestraat-34-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120630.9,
+    487659.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.825,
+  "groundSamplePoints": [
+    [
+      0.216,
+      -6.074
+    ],
+    [
+      -2.019,
+      -6.8
+    ],
+    [
+      2.452,
+      -5.348
+    ],
+    [
+      0.54,
+      -7.073
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172890"
+  ],
+  "description": "Nieuwe Leliestraat 34 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.835,
+    "highestPointM": 15.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00052/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172890"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-leliestraat-34-amsterdam-1-1000.stl"
+  ]
+}

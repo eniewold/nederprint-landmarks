@@ -1,0 +1,110 @@
+// Tweede Tuindwarsstraat 4 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172676",
+  origin: [120574.0,487832.29],
+  groundHeight: 43.63,
+  groundSamplePoints: [[7.219,2.572],[7.729,1.16],[6.709,3.985],[8.207,2.929]],
+  groundNapM: 0.64,
+  parts: [
+  {
+    vertices: [
+      [6.973,-0.721,-0.55],
+      [-4.977,-4.949,-0.55],
+      [-6.882,0.433,-0.55],
+      [-6.127,0.697,-0.55],
+      [-6.226,0.981,-0.55],
+      [4.933,4.927,-0.55],
+      [5.016,4.694,-0.55],
+      [6.843,-0.361,-0.55],
+      [-6.06,-1.89,-0.55],
+      [-4.977,-4.949,8.225],
+      [6.973,-0.721,8.398],
+      [-6.127,0.697,9.324],
+      [-6.882,0.433,9.334],
+      [-6.06,-1.89,12.59],
+      [6.843,-0.361,8.914],
+      [5.016,4.694,8.97],
+      [5.016,4.694,9.021],
+      [3.911,1.497,12.556],
+      [-6.226,0.981,8.928],
+      [4.933,4.927,8.695],
+    ],
+    faces: [
+      [1,7,0],
+      [7,1,8],
+      [8,2,3],
+      [6,4,5],
+      [3,7,8],
+      [4,6,3],
+      [7,3,6],
+      [9,1,0],
+      [0,10,9],
+      [2,12,11],
+      [11,3,2],
+      [12,2,8],
+      [8,13,12],
+      [7,14,10],
+      [10,0,7],
+      [6,15,14],
+      [14,7,6],
+      [16,17,15],
+      [9,8,1],
+      [8,9,13],
+      [18,4,3],
+      [3,11,18],
+      [4,18,19],
+      [19,5,4],
+      [5,19,6],
+      [15,6,19],
+      [16,15,19],
+      [17,14,15],
+      [14,9,10],
+      [9,14,17],
+      [9,17,13],
+      [13,17,11],
+      [11,12,13],
+      [19,18,11],
+      [16,19,17],
+      [19,11,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.97,-0.711],[4.929,4.938]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.32,0.633],[4.4,6.1,0.58],[7.0,8.7,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.34,
+    sill: true,
+    ledge: 3.84,
+  },
+  {
+    line: [[-6.886,0.445],[-4.981,-4.939]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.46,0.611],[4.54,6.34,0.58],[7.24,9.04,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-tuindwarsstraat-4-amsterdam",
+  name: "Tweede Tuindwarsstraat 4 (Amsterdam)",
+  description: "Tweede Tuindwarsstraat 4 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2019/05/13/TMX7316010203-001179/pano_0000_002809/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002597?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

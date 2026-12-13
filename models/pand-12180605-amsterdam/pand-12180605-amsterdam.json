@@ -1,0 +1,46 @@
+{
+  "name": "ARTIS · Hoekgebouw aan de zuidpoort (Amsterdam)",
+  "file": "pand-12180605-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123112.89,
+    486365.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.697,
+  "groundSamplePoints": [
+    [
+      4.178,
+      1.58
+    ],
+    [
+      -3.063,
+      -3.244
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180605"
+  ],
+  "description": "ARTIS · Hoekgebouw aan de zuidpoort in Amsterdam. De plaats op het terrein, de contour en de kap zijn per pand bepaald. Voor de zichtbare zijden zijn de openingen vereenvoudigd op basis van de beschikbare gevelbreedte en dakvoet. Hoge uitschieters van boomkronen zijn afgevlakt. De dakhoogte onder het gebladerte is een schatting.",
+  "realWorld": {
+    "groundNapM": 0.707,
+    "highestPointM": 4.43
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/complexen/518277",
+    "https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=123106,486359,123120,486372&WIDTH=28&HEIGHT=26&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "pand-12180605-amsterdam-1-1000.stl"
+  ]
+}

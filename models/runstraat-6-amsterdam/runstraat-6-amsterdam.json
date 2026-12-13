@@ -1,0 +1,56 @@
+{
+  "name": "Runstraat 6 (Amsterdam)",
+  "file": "runstraat-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120721.28,
+    486906.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.449,
+  "groundSamplePoints": [
+    [
+      -0.687,
+      -7.055
+    ],
+    [
+      0.303,
+      -7.12
+    ],
+    [
+      -1.677,
+      -6.989
+    ],
+    [
+      -0.756,
+      -8.102
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173552"
+  ],
+  "description": "Runstraat 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.459,
+    "highestPointM": 14
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_03429/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004431?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173552"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "runstraat-6-amsterdam-1-1000.stl"
+  ]
+}

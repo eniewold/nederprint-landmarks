@@ -1,0 +1,110 @@
+// Den Texstraat 36 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179793",
+  origin: [121465.8,485759.36],
+  groundHeight: 43.926,
+  groundSamplePoints: [[0.573,-7.907],[1.516,-8.002],[-0.37,-7.811],[1.117,-7.538]],
+  groundNapM: 0.936,
+  parts: [
+  {
+    vertices: [
+      [-1.177,-6.371,-0.55],
+      [-1.302,-7.604,-0.55],
+      [-3.889,-7.343,-0.55],
+      [-2.443,6.982,-0.55],
+      [-0.227,6.76,-0.55],
+      [-0.145,7.53,-0.55],
+      [2.118,7.301,-0.55],
+      [2.064,6.529,-0.55],
+      [3.917,6.342,-0.55],
+      [2.596,-6.751,-0.55],
+      [2.118,7.301,15.044],
+      [-0.145,7.53,15.034],
+      [-0.227,6.76,15.016],
+      [-2.443,6.982,15.006],
+      [-3.889,-7.343,14.662],
+      [-1.302,-7.604,14.674],
+      [-1.177,-6.371,14.703],
+      [2.596,-6.751,14.719],
+      [2.064,6.529,15.025],
+      [3.917,6.342,15.033],
+    ],
+    faces: [
+      [0,1,2],
+      [0,3,4],
+      [4,5,6],
+      [7,8,9],
+      [3,0,2],
+      [4,6,7],
+      [7,9,0],
+      [0,4,7],
+      [5,11,6],
+      [10,6,11],
+      [12,5,4],
+      [5,12,11],
+      [14,3,2],
+      [3,14,13],
+      [3,13,4],
+      [12,4,13],
+      [0,16,15],
+      [15,1,0],
+      [14,2,1],
+      [1,15,14],
+      [16,0,9],
+      [9,17,16],
+      [6,10,18],
+      [18,7,6],
+      [7,18,8],
+      [19,8,18],
+      [8,19,17],
+      [17,9,8],
+      [14,15,16],
+      [12,13,16],
+      [10,11,12],
+      [17,19,18],
+      [14,16,13],
+      [18,10,12],
+      [16,17,18],
+      [18,12,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.117,7.299],[-0.145,7.528]],
+    margin: 0.38,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.83,0.72],[4.02,5.85,0.65],[6.86,8.68,0.65],[9.69,11.52,0.65],[12.53,14.35,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-1.178,-6.373],[2.595,-6.754]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.77,0.72],[3.96,5.72,0.65],[6.73,8.5,0.65],[9.51,11.27,0.65],[12.28,14.04,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "den-texstraat-36-amsterdam",
+  name: "Den Texstraat 36 (Amsterdam)",
+  description: "Den Texstraat 36 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00875/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003243?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

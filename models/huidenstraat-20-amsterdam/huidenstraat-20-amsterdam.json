@@ -1,0 +1,56 @@
+{
+  "name": "Huidenstraat 20 (Amsterdam)",
+  "file": "huidenstraat-20-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120830.88,
+    486900.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.444,
+  "groundSamplePoints": [
+    [
+      0.361,
+      7.944
+    ],
+    [
+      1.666,
+      7.859
+    ],
+    [
+      -0.943,
+      8.028
+    ],
+    [
+      0.43,
+      8.992
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172397"
+  ],
+  "description": "Huidenstraat 20 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.454,
+    "highestPointM": 12.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01911/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003614?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172397"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "huidenstraat-20-amsterdam-1-1000.stl"
+  ]
+}

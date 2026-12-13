@@ -1,0 +1,113 @@
+// Lindengracht 212 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168667",
+  origin: [120675.05,488152.33],
+  groundHeight: 43.383,
+  groundSamplePoints: [[1.466,-6.374],[2.848,-6.046],[0.084,-6.702],[1.709,-7.395]],
+  groundNapM: 0.393,
+  parts: [
+  {
+    vertices: [
+      [3.919,-4.393,-0.55],
+      [-1.608,-5.704,-0.55],
+      [-3.951,4.161,-0.55],
+      [-0.098,5.075,-0.55],
+      [0.302,6.118,-0.55],
+      [1.364,6.37,-0.55],
+      [1.878,4.201,-0.55],
+      [-3.729,3.227,-0.55],
+      [1.364,6.37,11.344],
+      [0.302,6.118,11.352],
+      [-3.951,4.161,13.363],
+      [-3.729,3.227,15.423],
+      [-1.608,-5.704,15.706],
+      [-1.577,4.264,14.309],
+      [-1.577,4.264,15.395],
+      [0.495,4.226,15.401],
+      [1.878,4.201,15.404],
+      [1.878,4.201,16.13],
+      [3.919,-4.393,15.676],
+      [-2.13,3.606,15.415],
+      [-0.098,5.075,13.335],
+    ],
+    faces: [
+      [3,5,6],
+      [6,0,1],
+      [7,2,3],
+      [5,3,4],
+      [6,1,7],
+      [7,3,6],
+      [4,9,8],
+      [8,5,4],
+      [10,2,7],
+      [7,11,10],
+      [11,7,1],
+      [1,12,11],
+      [14,15,13],
+      [16,17,15],
+      [18,1,0],
+      [1,18,12],
+      [14,13,19],
+      [5,8,6],
+      [16,6,8],
+      [17,16,8],
+      [6,16,0],
+      [18,0,16],
+      [9,4,3],
+      [3,20,9],
+      [2,10,20],
+      [20,3,2],
+      [11,12,19],
+      [15,14,19],
+      [18,16,15],
+      [18,19,12],
+      [18,15,19],
+      [8,9,20],
+      [15,17,20],
+      [11,19,13],
+      [20,10,13],
+      [8,20,17],
+      [11,13,10],
+      [13,15,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.609,-5.716],[3.918,-4.404]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.4,0.608],[4.48,6.43,0.58],[7.33,9.29,0.58],[10.19,12.14,0.58],[13.04,14.99,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 15.63,
+    sill: true,
+    ledge: 3.92,
+  },
+  {
+    line: [[-0.098,5.065],[-3.951,4.15]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.99,0.72],[5.07,7.39,0.58],[8.29,10.6,0.58],[11.5,13.82,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lindengracht-212-amsterdam",
+  name: "Lindengracht 212 (Amsterdam)",
+  description: "Lindengracht 212 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01241/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

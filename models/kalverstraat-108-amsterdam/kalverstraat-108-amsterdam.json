@@ -1,0 +1,55 @@
+{
+  "name": "Kalverstraat 108 (Amsterdam)",
+  "file": "kalverstraat-108-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121216.9,
+    487029.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.868,
+  "groundSamplePoints": [
+    [
+      14.937,
+      1.503
+    ],
+    [
+      15.207,
+      3.302
+    ],
+    [
+      14.666,
+      -0.297
+    ],
+    [
+      15.975,
+      1.347
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175634"
+  ],
+  "description": "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het bovenste venster ligt in de halsgevel. Het model heeft 6 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.878,
+    "highestPointM": 20.68
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01022/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003948?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175634"
+  ],
+  "attribution": "3DBAG, TU Delft en 3DGI, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. LoD 2.2-dakvlakken op huidige BAG-contour geknipt.",
+  "printFiles": [
+    "kalverstraat-108-amsterdam-1-1000.stl"
+  ]
+}

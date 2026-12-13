@@ -1,0 +1,54 @@
+{
+  "name": "Haarlemmerstraat 7–9 (Amsterdam)",
+  "file": "haarlemmerstraat-79-12171114-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121398.77,
+    488050.58
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.457,
+  "groundSamplePoints": [
+    [
+      7.244,
+      10.394
+    ],
+    [
+      5.133,
+      12.272
+    ],
+    [
+      9.356,
+      8.516
+    ],
+    [
+      7.942,
+      11.179
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171114"
+  ],
+  "description": "Haarlemmerstraat 7–9 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.467,
+    "highestPointM": 12.55
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/12/15/TMX7316010203-002859/pano_0000_000175/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "haarlemmerstraat-79-12171114-amsterdam-1-1000.stl"
+  ]
+}

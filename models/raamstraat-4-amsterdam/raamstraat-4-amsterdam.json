@@ -1,0 +1,56 @@
+{
+  "name": "Raamstraat 4 (Amsterdam)",
+  "file": "raamstraat-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120586.21,
+    486638.39
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.35,
+  "groundSamplePoints": [
+    [
+      -3.413,
+      5.917
+    ],
+    [
+      -3.873,
+      5.529
+    ],
+    [
+      -2.953,
+      6.306
+    ],
+    [
+      -4.091,
+      6.719
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173779"
+  ],
+  "description": "Raamstraat 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.36,
+    "highestPointM": 14.17
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track17_Sphere_00041/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004609?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173779"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "raamstraat-4-amsterdam-1-1000.stl"
+  ]
+}

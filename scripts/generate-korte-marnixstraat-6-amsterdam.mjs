@@ -1,0 +1,113 @@
+// Korte Marnixstraat 6 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168772",
+  origin: [120656.35,488625.53],
+  groundHeight: 43.852,
+  groundSamplePoints: [[-6.637,2.773],[-7.126,1.61],[-6.149,3.937],[-7.606,3.18]],
+  groundNapM: 0.862,
+  parts: [
+  {
+    vertices: [
+      [-6.368,-0.073,-0.55],
+      [-4.416,4.582,-0.55],
+      [6.378,-0.024,-0.55],
+      [5.604,-1.901,-0.55],
+      [5.401,-2.12,-0.55],
+      [5.443,-2.292,-0.55],
+      [4.52,-4.532,-0.55],
+      [3.535,-4.128,-0.55],
+      [5.449,0.372,-0.55],
+      [-6.368,-0.073,16.499],
+      [3.535,-4.128,16.769],
+      [3.535,-4.128,16.772],
+      [4.52,-4.532,14.115],
+      [-4.416,4.582,16.52],
+      [5.449,0.372,16.794],
+      [6.378,-0.024,14.278],
+      [5.401,-2.12,14.461],
+      [5.401,-2.12,16.807],
+      [5.443,-2.292,14.196],
+      [5.604,-1.901,14.21],
+      [5.031,-0.609,16.789],
+    ],
+    faces: [
+      [7,0,1],
+      [8,2,3],
+      [7,5,6],
+      [8,7,1],
+      [4,8,3],
+      [5,7,4],
+      [7,8,4],
+      [9,0,7],
+      [10,11,9],
+      [9,7,10],
+      [12,7,6],
+      [7,12,10],
+      [9,1,0],
+      [1,9,13],
+      [1,13,8],
+      [14,8,13],
+      [8,14,15],
+      [15,2,8],
+      [16,17,10],
+      [11,10,17],
+      [4,16,18],
+      [18,5,4],
+      [2,15,19],
+      [19,3,2],
+      [16,20,17],
+      [3,19,4],
+      [16,4,19],
+      [5,18,12],
+      [12,6,5],
+      [9,11,20],
+      [14,13,20],
+      [17,20,11],
+      [9,20,13],
+      [14,20,15],
+      [19,15,16],
+      [20,16,15],
+      [16,10,12],
+      [12,18,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.52,-4.535],[6.377,-0.028]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.34,0.529],[4.42,6.34,0.529],[7.24,9.16,0.529],[10.06,11.97,0.529],[12.87,14.79,0.529]],
+    depth: 0.41,
+    arch: 0,
+    crown: 15.43,
+    sill: true,
+    ledge: 3.86,
+  },
+  {
+    line: [[-4.416,4.578],[-6.369,-0.076]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.61,0.549],[4.69,6.8,0.549],[7.7,9.81,0.549],[10.71,12.82,0.549],[13.72,15.84,0.549]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korte-marnixstraat-6-amsterdam",
+  name: "Korte Marnixstraat 6 (Amsterdam)",
+  description: "Korte Marnixstraat 6 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_02020/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004082?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

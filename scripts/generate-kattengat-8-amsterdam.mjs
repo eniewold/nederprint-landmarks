@@ -1,0 +1,110 @@
+// Kattengat 8 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179417",
+  origin: [121413.99,487866.74],
+  groundHeight: 43.371,
+  groundSamplePoints: [[1.112,-2.866],[3.344,-2.179],[-1.121,-3.554],[3.654,-3.182]],
+  groundNapM: 0.381,
+  parts: [
+  {
+    vertices: [
+      [5.18,-0.215,-0.55],
+      [-3.751,-2.965,-0.55],
+      [-4.883,0.323,-0.55],
+      [3.43,2.884,-0.55],
+      [4.252,1.43,-0.55],
+      [-3.429,-2.867,-0.55],
+      [-4.537,-0.679,-0.55],
+      [3.43,2.884,10.225],
+      [-4.883,0.323,10.604],
+      [-3.738,-1.036,12.267],
+      [-3.738,-1.036,12.663],
+      [-3.912,-1.09,12.671],
+      [-3.429,-2.867,12.989],
+      [-3.429,-2.867,9.565],
+      [-3.706,-1.226,12.342],
+      [4.252,1.43,12.293],
+      [5.18,-0.215,9.157],
+      [-4.537,-0.679,11.956],
+      [-4.537,-0.679,13.667],
+      [-3.751,-2.965,13.733],
+    ],
+    faces: [
+      [5,3,4],
+      [4,0,5],
+      [5,1,6],
+      [3,6,2],
+      [3,5,6],
+      [2,8,7],
+      [7,3,2],
+      [9,10,11],
+      [13,14,12],
+      [10,9,14],
+      [3,7,4],
+      [15,4,7],
+      [16,5,0],
+      [5,16,13],
+      [8,2,6],
+      [6,17,8],
+      [4,15,16],
+      [16,0,4],
+      [18,11,17],
+      [17,6,1],
+      [17,19,18],
+      [19,17,1],
+      [13,1,5],
+      [13,12,19],
+      [1,13,19],
+      [14,15,10],
+      [15,14,13],
+      [15,13,16],
+      [7,8,10],
+      [10,15,7],
+      [17,11,10],
+      [17,10,8],
+      [11,18,19],
+      [14,9,11],
+      [19,12,11],
+      [14,11,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.751,-2.951],[5.18,-0.201]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,3.64,0.556],[4.72,6.64,0.556],[7.54,9.47,0.556]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.11,
+    sill: true,
+    ledge: 4.16,
+  },
+  {
+    line: [[5.18,-0.201],[3.43,2.9]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.78,0.72],[4.86,6.88,0.58],[7.78,9.8,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kattengat-8-amsterdam",
+  name: "Kattengat 8 (Amsterdam)",
+  description: "Kattengat 8 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/04/22/TMX7316010203-002537/pano_0001_001191/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003978?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

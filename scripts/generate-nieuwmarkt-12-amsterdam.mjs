@@ -1,0 +1,105 @@
+// Nieuwmarkt 12 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182849",
+  origin: [121810.03,487332.7],
+  groundHeight: 44.865,
+  groundSamplePoints: [[5.863,-1.748],[6.264,-0.758],[5.461,-2.738],[6.836,-2.143]],
+  groundNapM: 1.875,
+  parts: [
+  {
+    vertices: [
+      [-4.142,3.229,-0.55],
+      [5.414,0.739,-0.55],
+      [5.429,0.588,-0.55],
+      [3.809,-3.222,-0.55],
+      [3.615,-3.14,-0.55],
+      [-5.202,-0.842,-0.55],
+      [4.608,-1.343,-0.55],
+      [3.753,-3.198,-0.55],
+      [-4.621,1.388,-0.55],
+      [-4.142,3.229,10.906],
+      [-4.621,1.388,14.006],
+      [4.608,-1.343,14.18],
+      [4.608,-1.343,3.278],
+      [5.429,0.588,10.786],
+      [4.434,-1.291,14.177],
+      [4.434,-1.291,3.526],
+      [5.414,0.739,10.557],
+      [-5.202,-0.842,10.245],
+      [3.809,-3.222,3.231],
+      [3.615,-3.14,10.897],
+      [3.753,-3.198,10.872],
+      [3.753,-3.198,3.315],
+    ],
+    faces: [
+      [7,6,3],
+      [4,5,8],
+      [6,0,1],
+      [6,1,2],
+      [6,4,8],
+      [0,6,8],
+      [4,6,7],
+      [9,0,8],
+      [8,10,9],
+      [2,13,12],
+      [12,6,2],
+      [11,12,13],
+      [11,15,12],
+      [15,11,14],
+      [1,16,2],
+      [13,2,16],
+      [17,8,5],
+      [8,17,10],
+      [0,9,16],
+      [16,1,0],
+      [6,12,18],
+      [18,3,6],
+      [17,5,4],
+      [4,19,17],
+      [15,14,20],
+      [20,21,15],
+      [18,7,3],
+      [7,18,21],
+      [21,4,7],
+      [21,20,19],
+      [4,21,19],
+      [11,13,14],
+      [10,14,9],
+      [16,9,13],
+      [13,9,14],
+      [12,15,21],
+      [21,18,12],
+      [19,20,14],
+      [19,10,17],
+      [10,19,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.809,-3.221],[5.414,0.739]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.75,0.72],[3.94,5.66,0.65],[6.67,8.38,0.65],[9.39,11.1,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.74,
+    sill: false,
+    ledge: 3.27,
+    top: {"center":2.14,"width":3.19,"peak":14.13,"eave":11.59,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwmarkt-12-amsterdam",
+  name: "Nieuwmarkt 12 (Amsterdam)",
+  description: "Nieuwmarkt 12 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1041_Track23_Sphere_00094/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003878?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

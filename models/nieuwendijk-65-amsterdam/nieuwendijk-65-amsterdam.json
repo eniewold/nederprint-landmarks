@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwendijk 65 (Amsterdam)",
+  "file": "nieuwendijk-65-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121601.02,
+    487830.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.269,
+  "groundSamplePoints": [
+    [
+      -8.962,
+      -4.979
+    ],
+    [
+      -8.267,
+      -6.157
+    ],
+    [
+      -9.656,
+      -3.801
+    ],
+    [
+      -9.866,
+      -5.512
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178321"
+  ],
+  "description": "Nieuwendijk 65 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.279,
+    "highestPointM": 15.28
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track01_Sphere_00014/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178321"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-65-amsterdam-1-1000.stl"
+  ]
+}

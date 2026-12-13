@@ -1,0 +1,110 @@
+// Prins Hendrikkade 99 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182600",
+  origin: [122027.22,487663.8],
+  groundHeight: 45.482,
+  groundSamplePoints: [[4.031,-1.424],[4.581,1.107],[3.48,-3.956],[5.057,-1.648]],
+  groundNapM: 2.492,
+  parts: [
+  {
+    vertices: [
+      [-3.925,-4.006,-0.55],
+      [-1.36,6.381,-0.55],
+      [3.812,3.928,-0.55],
+      [1.61,-6.197,-0.55],
+      [-2.982,-0.115,-0.55],
+      [1.273,5.132,-0.55],
+      [-1.015,-5.158,-0.55],
+      [-2.097,-4.73,-0.55],
+      [3.812,3.928,13.735],
+      [1.273,5.132,16.771],
+      [-1.36,6.381,13.299],
+      [-2.982,-0.115,13.127],
+      [1.61,-6.197,13.742],
+      [-2.097,-4.73,15.429],
+      [-1.015,-5.158,16.831],
+      [-3.925,-4.006,14.841],
+      [-1.967,-0.902,15.115],
+      [-1.967,-0.902,14.548],
+      [-2.982,-0.115,14.753],
+      [-1.874,-3.603,15.389],
+    ],
+    faces: [
+      [5,4,1],
+      [4,3,6],
+      [4,7,0],
+      [2,4,5],
+      [3,4,2],
+      [4,6,7],
+      [5,9,8],
+      [8,2,5],
+      [11,1,4],
+      [1,11,10],
+      [2,8,3],
+      [12,3,8],
+      [13,7,6],
+      [6,14,13],
+      [15,0,7],
+      [7,13,15],
+      [11,18,17],
+      [16,17,18],
+      [12,6,3],
+      [6,12,14],
+      [1,10,5],
+      [9,5,10],
+      [11,4,0],
+      [11,15,18],
+      [15,11,0],
+      [16,19,17],
+      [15,13,19],
+      [16,18,15],
+      [15,19,16],
+      [11,9,10],
+      [9,11,17],
+      [19,13,14],
+      [9,17,14],
+      [17,19,14],
+      [12,8,14],
+      [9,14,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.61,-6.2],[3.813,3.925]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.31,2.47,0.603],[4.05,5.73,0.603],[6.85,8.54,0.603],[9.55,11.23,0.603],[12.24,13.92,0.603]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.28,
+    sill: false,
+    ledge: 3.21,
+  },
+  {
+    line: [[3.813,3.925],[-1.396,6.424]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.71,0.616],[3.9,5.61,0.616],[6.62,8.32,0.616],[9.33,11.03,0.616],[12.04,13.74,0.616]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prins-hendrikkade-99-amsterdam",
+  name: "Prins Hendrikkade 99 (Amsterdam)",
+  description: "Prins Hendrikkade 99 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01906/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004577?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

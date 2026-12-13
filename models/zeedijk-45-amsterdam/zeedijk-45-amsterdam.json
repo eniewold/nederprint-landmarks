@@ -1,0 +1,56 @@
+{
+  "name": "Zeedijk 45 (Amsterdam)",
+  "file": "zeedijk-45-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121905.97,
+    487598.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.137,
+  "groundSamplePoints": [
+    [
+      -6.258,
+      3.258
+    ],
+    [
+      -6.447,
+      2.207
+    ],
+    [
+      -6.069,
+      4.308
+    ],
+    [
+      -7.291,
+      3.444
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182636"
+  ],
+  "description": "Zeedijk 45 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.147,
+    "highestPointM": 12.14
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track08_Sphere_00100/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182636"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-45-amsterdam-1-1000.stl"
+  ]
+}

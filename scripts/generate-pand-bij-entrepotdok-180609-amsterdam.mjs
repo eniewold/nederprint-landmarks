@@ -1,6 +1,8 @@
-// Pand bij Entrepotdok (180609) in Amsterdam. RD-assen, lokale meters.
+// ARTIS · Lange hal aan het Entrepotdok (Amsterdam) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { rokinBuilding } from "./rokin-zuid.mjs";
+import { closeRoofContacts } from "./stationsomgeving.mjs";
+import { dome, hull, prism } from "./efteling-kit.mjs";
 
 const survey = {
   id: "0363100012180609",
@@ -389,34 +391,132 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[19.622,-4.654],[-20.286,18.261]],
-    margin: 0.24,
-    bays: 21,
-    entrance: 10,
-    storeys: [[0.53,4.18,0.72],[5.26,7.59,0.58],[8.49,10.83,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 11.47,
-    sill: false,
-    ledge: 4.7,
+    line: [[19.619,-4.653],[-20.29,18.262]],
+    storeys: [[0.63,10.97,0.75]],
+    bays: 11,
+    arch: 1.13,
+    entrance: 5,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [11.31],
+    pilasters: 5,
   },
   {
-    line: [[-20.286,18.261],[-22.791,14.598]],
-    margin: 0.36,
-    bays: 2,
+    line: [[-26.021,8.28],[-8.078,-2.022]],
+    storeys: [[0.63,10.89,0.75]],
+    bays: 5,
+    arch: 1.13,
     entrance: -1,
-    storeys: [[0.53,4.18,0.58],[5.26,7.59,0.58],[8.49,10.83,0.58]],
-    depth: 0.26,
-    arch: 0,
-    crown: null,
-    sill: false,
-    ledge: null,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [11.23],
+    pilasters: 0,
+  },
+  {
+    line: [[5.039,-9.542],[16.027,-15.851]],
+    storeys: [[0.63,10.87,0.75]],
+    bays: 3,
+    arch: 1.13,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [11.21],
+    pilasters: 0,
+  },
+  {
+    line: [[30.656,-8.868],[20.554,-3.045]],
+    storeys: [[0.63,9.27,0.75]],
+    bays: 3,
+    arch: 1.13,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [9.61],
+    pilasters: 0,
+  },
+  {
+    line: [[-20.29,18.262],[-26.021,8.28]],
+    storeys: [[0.63,10.92,0.75]],
+    bays: 3,
+    arch: 1.13,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [11.26],
+    pilasters: 0,
+  },
+  {
+    line: [[20.054,-8.535],[28.185,-13.192]],
+    storeys: [[0.63,9.19,0.75]],
+    bays: 2,
+    arch: 1.13,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [9.53],
+    pilasters: 0,
+  },
+  {
+    line: [[-1.345,-8.229],[2.556,-12.06]],
+    storeys: [[0.63,13.36,0.75]],
+    bays: 1,
+    arch: 1.13,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [13.7],
+    pilasters: 0,
+  },
+  {
+    line: [[28.185,-13.192],[30.656,-8.868]],
+    storeys: [[0.63,9.23,0.75]],
+    bays: 1,
+    arch: 1.13,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [9.57],
+    pilasters: 0,
+  },
+  {
+    line: [[-8.253,-5.6],[-3.748,-6.872]],
+    storeys: [[0.63,13.34,0.75]],
+    bays: 1,
+    arch: 1.13,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [13.68],
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
-  slug: "pand-bij-entrepotdok-180609-amsterdam",
-  name: "Pand bij Entrepotdok (180609)",
-  description: "De gevel aan de waterzijde is circa 46,02 m breed met een uitstekende daklijst. Het model heeft 21 vensterassen en 3 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000790/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+// De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.
+const details = [
+  hull([[-1.398,-7.276,0.02],[1.162,-2.819,0.02],[5.671,-5.408,0.02],[3.112,-9.865,0.02],[-1.398,-7.276,12.18],[1.162,-2.819,12.18],[5.671,-5.408,12.18],[3.112,-9.865,12.18],[3.417,-4.113,14.57],[0.857,-8.571,14.57]]),
+  hull([[-6.982,-4.069,0.02],[-4.423,0.388,0.02],[0.086,-2.201,0.02],[-2.473,-6.659,0.02],[-6.982,-4.069,12.18],[-4.423,0.388,12.18],[0.086,-2.201,12.18],[-2.473,-6.659,12.18],[-2.168,-0.907,14.57],[-4.728,-5.364,14.57]]),
+];
+const building = rokinBuilding({
+  ...closeRoofContacts(survey, details),
+  ring: facades.flatMap(({ line }) => line),
 });
+facades.forEach((face, i) => {
+  const side = building.wall(2 * i, 2 * i + 1);
+  const { bays, storeys, entrance, margin, depth, bands, arch, pilasters } = face;
+  const pitch = (side.width - 2 * margin) / bays;
+  for (const [j, [low, high, ratio]] of storeys.entries()) {
+    for (let k=0; k<bays; k++) {
+      const door = j === 0 && k === entrance;
+      const x = margin + (k + 0.5) * pitch;
+      side.opening(x, pitch * ratio, door ? 0.12 : low, high, depth, j ? 0 : arch);
+    }
+  }
+  for(const z of bands) side.band(margin, side.width-margin, z-.52, z, .24);
+  if(pilasters) side.pilasters(pilasters, .58, storeys.at(-1)[1]+.23, .62);
+});
+await building.save(
+  "pand-bij-entrepotdok-180609-amsterdam",
+  "ARTIS · Lange hal aan het Entrepotdok (Amsterdam)",
+  "ARTIS · Lange hal aan het Entrepotdok in Amsterdam. De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.",
+  ["https://monumentenregister.cultureelerfgoed.nl/complexen/518277","https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf","https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000790/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://service.pdok.nl/lv/bag/wfs/v2_0","https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0","https://service.pdok.nl/rws/ahn/wcs/v1_0","https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180609"],
+);

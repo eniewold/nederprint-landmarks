@@ -1,0 +1,56 @@
+{
+  "name": "Kraijenhoffstraat 187–201 (Amsterdam)",
+  "file": "kraijenhoffstraat-187201-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123838.03,
+    486932.25
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.945,
+  "groundSamplePoints": [
+    [
+      4.015,
+      -4.039
+    ],
+    [
+      6.106,
+      -1.961
+    ],
+    [
+      1.925,
+      -6.117
+    ],
+    [
+      4.756,
+      -4.783
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185484"
+  ],
+  "description": "Kraijenhoffstraat 187–201 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.955,
+    "highestPointM": 15.55
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00151/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004056?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185484"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kraijenhoffstraat-187201-amsterdam-1-1000.stl"
+  ]
+}

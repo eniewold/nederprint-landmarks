@@ -1,0 +1,56 @@
+{
+  "name": "Noorderstraat 95 (Amsterdam)",
+  "file": "noorderstraat-95-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121472.83,
+    486033.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.683,
+  "groundSamplePoints": [
+    [
+      -2.14,
+      -9.289
+    ],
+    [
+      -3.2,
+      -9.037
+    ],
+    [
+      -1.079,
+      -9.54
+    ],
+    [
+      -2.382,
+      -10.31
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180253"
+  ],
+  "description": "Noorderstraat 95 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.693,
+    "highestPointM": 14.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/26/TMX7316010203-002545/pano_0000_000851/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003892?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180253"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "noorderstraat-95-amsterdam-1-1000.stl"
+  ]
+}

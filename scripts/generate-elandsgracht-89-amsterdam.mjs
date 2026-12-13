@@ -1,0 +1,110 @@
+// Elandsgracht 89 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174161",
+  origin: [120433.91,486922.91],
+  groundHeight: 43.401,
+  groundSamplePoints: [[-3.518,-1.829],[-4.569,0.127],[-2.466,-3.785],[-4.442,-2.326]],
+  groundNapM: 0.411,
+  parts: [
+  {
+    vertices: [
+      [-0.225,-5.113,-0.55],
+      [-4.432,2.709,-0.55],
+      [0.225,5.095,-0.55],
+      [4.432,-2.727,-0.55],
+      [-4.361,2.579,-0.55],
+      [-3.426,3.226,-0.55],
+      [0.622,-4.679,-0.55],
+      [-3.426,3.226,16.555],
+      [-3.426,3.226,2.814],
+      [-3.293,2.965,2.825],
+      [-3.293,2.965,14.893],
+      [-3.293,2.965,16.554],
+      [0.225,5.095,16.589],
+      [-4.432,2.709,2.592],
+      [-4.361,2.579,2.598],
+      [-4.361,2.579,14.537],
+      [-0.225,-5.113,14.432],
+      [4.432,-2.727,16.537],
+      [0.622,-4.679,14.735],
+      [0.622,-4.679,16.502],
+    ],
+    faces: [
+      [4,1,5],
+      [6,2,3],
+      [6,0,4],
+      [2,6,5],
+      [5,6,4],
+      [10,8,9],
+      [10,11,7],
+      [8,10,7],
+      [8,7,12],
+      [2,5,8],
+      [8,12,2],
+      [13,1,4],
+      [4,14,13],
+      [1,13,5],
+      [8,5,13],
+      [14,15,9],
+      [10,9,15],
+      [14,4,0],
+      [14,16,15],
+      [16,14,0],
+      [2,12,17],
+      [17,3,2],
+      [19,10,18],
+      [10,19,11],
+      [18,6,3],
+      [18,17,19],
+      [17,18,3],
+      [16,0,6],
+      [6,18,16],
+      [8,13,14],
+      [14,9,8],
+      [7,11,12],
+      [17,12,11],
+      [19,17,11],
+      [10,15,16],
+      [16,18,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.225,5.108],[-4.432,2.722]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.81,4.37,0.568],[5.45,7.86,0.568],[8.2,10.6,0.568],[11.5,13.9,0.568]],
+    depth: 0.26,
+    arch: 0.35,
+    crown: 14.82,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-4.432,2.722],[-0.225,-5.101]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,4.03,0.53],[5.11,7.45,0.53],[8.35,10.7,0.53],[11.6,13.94,0.53]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "elandsgracht-89-amsterdam",
+  name: "Elandsgracht 89 (Amsterdam)",
+  description: "Elandsgracht 89 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00580/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002818?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

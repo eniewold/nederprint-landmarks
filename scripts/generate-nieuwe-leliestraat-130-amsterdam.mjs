@@ -1,0 +1,110 @@
+// Nieuwe Leliestraat 130 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174421",
+  origin: [120421.23,487586.6],
+  groundHeight: 43.51,
+  groundSamplePoints: [[-2.031,6.026],[-0.055,6.769],[-4.008,5.283],[-2.401,7.009]],
+  groundNapM: 0.52,
+  parts: [
+  {
+    vertices: [
+      [-5.505,3.266,-0.55],
+      [2.401,6.239,-0.55],
+      [5.504,-3.279,-0.55],
+      [-2.401,-6.251,-0.55],
+      [3.506,2.849,-0.55],
+      [4.417,0.055,-0.55],
+      [4.417,0.055,10.149],
+      [4.417,0.055,9.526],
+      [3.506,2.849,9.538],
+      [3.506,2.849,10.047],
+      [2.385,0.216,9.92],
+      [2.385,0.216,9.52],
+      [5.504,-3.279,9.511],
+      [2.401,6.239,9.554],
+      [-5.505,3.266,9.512],
+      [-2.401,-6.251,9.469],
+      [1.878,1.959,9.528],
+      [1.878,1.959,9.863],
+      [2.719,1.004,9.526],
+      [2.719,1.004,9.958],
+    ],
+    faces: [
+      [0,1,4],
+      [3,5,2],
+      [5,3,0],
+      [5,0,4],
+      [8,9,7],
+      [5,4,7],
+      [6,7,9],
+      [8,7,4],
+      [10,11,7],
+      [7,6,10],
+      [5,7,12],
+      [12,2,5],
+      [0,14,1],
+      [13,1,14],
+      [15,0,3],
+      [0,15,14],
+      [15,3,2],
+      [2,12,15],
+      [1,13,8],
+      [8,4,1],
+      [16,17,8],
+      [9,8,17],
+      [17,16,18],
+      [18,19,17],
+      [10,18,11],
+      [18,10,19],
+      [12,7,11],
+      [14,15,11],
+      [8,13,16],
+      [11,18,16],
+      [12,11,15],
+      [14,16,13],
+      [14,11,16],
+      [9,17,19],
+      [10,6,19],
+      [9,19,6],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.405,-6.241],[5.5,-3.269]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.93,0.627],[4.12,5.96,0.627],[6.97,8.8,0.627]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.44,
+    sill: false,
+    ledge: 3.45,
+  },
+  {
+    line: [[2.397,6.249],[-5.509,3.276]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,2.95,0.627],[4.14,5.98,0.627],[6.99,8.84,0.627]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-130-amsterdam",
+  name: "Nieuwe Leliestraat 130 (Amsterdam)",
+  description: "Nieuwe Leliestraat 130 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00096/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

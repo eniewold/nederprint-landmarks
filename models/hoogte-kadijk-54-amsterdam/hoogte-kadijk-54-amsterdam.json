@@ -1,0 +1,56 @@
+{
+  "name": "Hoogte Kadijk 54 (Amsterdam)",
+  "file": "hoogte-kadijk-54-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122768.19,
+    486975.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.577,
+  "groundSamplePoints": [
+    [
+      3.751,
+      6.146
+    ],
+    [
+      4.696,
+      5.549
+    ],
+    [
+      2.806,
+      6.743
+    ],
+    [
+      4.312,
+      7.034
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181633"
+  ],
+  "description": "Hoogte Kadijk 54 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.587,
+    "highestPointM": 12.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00273/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181633"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hoogte-kadijk-54-amsterdam-1-1000.stl"
+  ]
+}

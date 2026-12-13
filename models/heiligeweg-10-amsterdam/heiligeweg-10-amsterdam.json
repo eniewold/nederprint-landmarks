@@ -1,0 +1,56 @@
+{
+  "name": "Heiligeweg 10 (Amsterdam)",
+  "file": "heiligeweg-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121221.44,
+    486787.52
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.009,
+  "groundSamplePoints": [
+    [
+      3.011,
+      -5.818
+    ],
+    [
+      3.839,
+      -5.373
+    ],
+    [
+      2.184,
+      -6.262
+    ],
+    [
+      3.508,
+      -6.742
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175020"
+  ],
+  "description": "Heiligeweg 10 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.019,
+    "highestPointM": 12.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track02_Sphere_00187/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003360?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175020"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "heiligeweg-10-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Barndesteeg 33–37 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182844",
+  origin: [121779.75,487262.88],
+  groundHeight: 44.154,
+  groundSamplePoints: [[-1.772,-3.459],[-3.272,-2.649],[-0.272,-4.269],[-2.271,-4.383]],
+  groundNapM: 1.164,
+  parts: [
+  {
+    vertices: [
+      [1.871,-3.891,-0.55],
+      [-4.131,-0.651,-0.55],
+      [-1.961,3.799,-0.55],
+      [4.119,0.818,-0.55],
+      [-2.823,2.03,-0.55],
+      [3.064,1.336,-0.55],
+      [3.123,-1.269,-0.55],
+      [3.064,1.336,18.367],
+      [3.064,1.336,14.455],
+      [1.868,0.038,17.201],
+      [1.868,0.038,18.844],
+      [-1.961,3.799,15.053],
+      [3.123,-1.269,18.008],
+      [3.123,-1.269,17.162],
+      [2.35,-0.841,18.03],
+      [4.119,0.818,17.21],
+      [-4.131,-0.651,13.76],
+      [1.871,-3.891,13.702],
+      [-2.823,2.03,18.182],
+      [1.495,-0.366,18.055],
+    ],
+    faces: [
+      [4,2,5],
+      [5,3,6],
+      [6,0,1],
+      [6,4,5],
+      [4,6,1],
+      [7,8,9],
+      [9,10,7],
+      [2,11,8],
+      [8,5,2],
+      [13,14,12],
+      [3,15,13],
+      [13,6,3],
+      [8,7,15],
+      [3,5,8],
+      [8,15,3],
+      [17,1,0],
+      [1,17,16],
+      [16,4,1],
+      [4,16,18],
+      [10,9,19],
+      [11,2,4],
+      [4,18,11],
+      [13,12,17],
+      [0,6,17],
+      [13,17,6],
+      [14,13,15],
+      [7,10,14],
+      [14,15,7],
+      [9,8,11],
+      [18,19,11],
+      [9,11,19],
+      [17,12,14],
+      [14,10,19],
+      [17,18,16],
+      [19,17,14],
+      [18,17,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.131,-0.651],[1.87,-3.891]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.99,0.525],[5.07,7.38,0.525],[8.28,10.6,0.525],[11.5,13.82,0.525]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 14.46,
+    sill: true,
+    ledge: 4.51,
+  },
+  {
+    line: [[1.87,-3.891],[4.119,0.819]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.18,0.567],[5.26,7.76,0.567],[8.66,11.15,0.567],[12.05,14.54,0.567]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "barndesteeg-3337-amsterdam",
+  name: "Barndesteeg 33–37 (Amsterdam)",
+  description: "Barndesteeg 33–37 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02938/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002478?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

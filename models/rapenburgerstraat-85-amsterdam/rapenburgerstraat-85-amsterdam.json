@@ -1,0 +1,56 @@
+{
+  "name": "Rapenburgerstraat 85 (Amsterdam)",
+  "file": "rapenburgerstraat-85-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122367.89,
+    486899.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.355,
+  "groundSamplePoints": [
+    [
+      -5.151,
+      8.03
+    ],
+    [
+      -4.24,
+      8.614
+    ],
+    [
+      -6.062,
+      7.446
+    ],
+    [
+      -5.718,
+      8.914
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181120"
+  ],
+  "description": "Rapenburgerstraat 85 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.365,
+    "highestPointM": 18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_00766/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004617?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181120"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rapenburgerstraat-85-amsterdam-1-1000.stl"
+  ]
+}

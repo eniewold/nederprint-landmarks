@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Houttuinen 71–75 (Amsterdam)",
+  "file": "nieuwe-houttuinen-7175-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120858.32,
+    488579.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.432,
+  "groundSamplePoints": [
+    [
+      4.134,
+      4.453
+    ],
+    [
+      2.265,
+      6.188
+    ],
+    [
+      6.003,
+      2.717
+    ],
+    [
+      4.848,
+      5.222
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176963"
+  ],
+  "description": "Nieuwe Houttuinen 71–75 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.442,
+    "highestPointM": 8.45
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005454?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176963"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-houttuinen-7175-amsterdam-1-1000.stl"
+  ]
+}

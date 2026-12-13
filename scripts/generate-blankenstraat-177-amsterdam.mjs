@@ -1,0 +1,105 @@
+// Blankenstraat 177 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180799",
+  origin: [123979.6,487123.3],
+  groundHeight: 43.904,
+  groundSamplePoints: [[3.881,-4.058],[3.009,-4.936],[4.753,-3.181],[4.625,-4.799]],
+  groundNapM: 0.914,
+  parts: [
+  {
+    vertices: [
+      [4.669,-1.35,-0.55],
+      [1.18,-4.859,-0.55],
+      [-4.426,0.85,-0.55],
+      [-2.288,2.999,-0.55],
+      [-3.174,3.88,-0.55],
+      [-1.814,5.249,-0.55],
+      [-2.674,2.612,-0.55],
+      [-0.76,4.176,-0.55],
+      [2.963,-3.066,-0.55],
+      [-2.288,2.999,12.73],
+      [-2.674,2.612,12.73],
+      [-3.174,3.88,12.629],
+      [-1.814,5.249,12.629],
+      [-0.76,4.176,12.751],
+      [-4.426,0.85,13.18],
+      [1.18,-4.859,12.998],
+      [4.669,-1.35,13.129],
+      [-0.76,4.176,13.196],
+      [-2.426,2.363,12.759],
+      [-2.426,2.363,16.464],
+      [-2.674,2.612,16.47],
+      [2.963,-3.066,16.345],
+    ],
+    faces: [
+      [8,2,6],
+      [3,4,5],
+      [7,0,8],
+      [2,8,1],
+      [3,5,7],
+      [3,8,6],
+      [8,3,7],
+      [9,3,6],
+      [6,10,9],
+      [11,4,3],
+      [3,9,11],
+      [12,5,4],
+      [4,11,12],
+      [5,12,7],
+      [13,7,12],
+      [15,2,1],
+      [2,15,14],
+      [13,17,16],
+      [0,7,13],
+      [13,16,0],
+      [17,13,18],
+      [18,19,17],
+      [10,20,18],
+      [19,18,20],
+      [10,6,2],
+      [10,14,20],
+      [14,10,2],
+      [0,16,8],
+      [21,8,16],
+      [8,21,15],
+      [15,1,8],
+      [12,11,9],
+      [10,18,9],
+      [13,12,9],
+      [13,9,18],
+      [16,17,19],
+      [19,21,16],
+      [20,14,19],
+      [21,19,15],
+      [14,15,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.179,-4.861],[4.668,-1.352]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.27,0.538],[4.46,6.68,0.538],[7.69,9.92,0.538],[10.93,13.15,0.538]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.79,
+    sill: false,
+    ledge: 3.79,
+    top: {"center":2.47,"width":3.87,"peak":16.28,"eave":13.64,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "blankenstraat-177-amsterdam",
+  name: "Blankenstraat 177 (Amsterdam)",
+  description: "Blankenstraat 177 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00014/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

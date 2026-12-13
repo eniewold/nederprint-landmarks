@@ -1,0 +1,55 @@
+{
+  "name": "Alexanderkade 17 (Amsterdam)",
+  "file": "alexanderkade-17-12244355-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123263.5,
+    486323.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.022,
+  "groundSamplePoints": [
+    [
+      0.443,
+      3.926
+    ],
+    [
+      1.163,
+      3.845
+    ],
+    [
+      -0.278,
+      4.006
+    ],
+    [
+      0.56,
+      4.969
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012244355"
+  ],
+  "description": "Alexanderkade 17 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.032,
+    "highestPointM": 2.52
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002683?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012244355"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "alexanderkade-17-12244355-amsterdam-1-1000.stl"
+  ]
+}

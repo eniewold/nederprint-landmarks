@@ -1,0 +1,55 @@
+{
+  "name": "Sint Jacobsstraat 19 (Amsterdam)",
+  "file": "sint-jacobsstraat-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121465.91,
+    487739.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.88,
+  "groundSamplePoints": [
+    [
+      0.795,
+      7.814
+    ],
+    [
+      -0.224,
+      7.996
+    ],
+    [
+      1.815,
+      7.631
+    ],
+    [
+      0.98,
+      8.847
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180245"
+  ],
+  "description": "Sint Jacobsstraat 19 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.89,
+    "highestPointM": 10.41
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005013?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180245"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-jacobsstraat-19-amsterdam-1-1000.stl"
+  ]
+}

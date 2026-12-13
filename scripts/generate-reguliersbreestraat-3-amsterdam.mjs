@@ -1,0 +1,107 @@
+// Reguliersbreestraat 3 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179459",
+  origin: [121398.17,486676.21],
+  groundHeight: 44.748,
+  groundSamplePoints: [[-1.9,-3.538],[-3.746,-2.644],[-0.054,-4.431],[-2.357,-4.483]],
+  groundNapM: 1.758,
+  parts: [
+  {
+    vertices: [
+      [-1.916,3.889,-0.55],
+      [4.567,1.062,-0.55],
+      [2.381,-4.103,-0.55],
+      [-5.004,-0.53,-0.55],
+      [4.168,0.121,-0.55],
+      [2.217,-4.024,-0.55],
+      [-4.164,0.671,-0.55],
+      [4.567,1.062,14.415],
+      [-1.916,3.889,14.445],
+      [-1.928,-1.867,14.475],
+      [-1.928,-1.867,12.645],
+      [1.728,-2.514,14.177],
+      [1.728,-2.514,14.453],
+      [4.168,0.121,12.713],
+      [4.168,0.121,14.423],
+      [3.275,0.595,14.426],
+      [-3.131,0.15,14.473],
+      [2.381,-4.103,12.271],
+      [-5.004,-0.53,12.382],
+      [2.217,-4.024,12.541],
+      [2.217,-4.024,12.579],
+      [1.862,-2.537,14.233],
+      [-4.164,0.671,14.477],
+    ],
+    faces: [
+      [0,1,4],
+      [4,2,5],
+      [5,3,6],
+      [6,0,4],
+      [4,5,6],
+      [0,8,7],
+      [7,1,0],
+      [9,10,11],
+      [11,12,9],
+      [13,14,15],
+      [1,7,13],
+      [13,4,1],
+      [14,13,7],
+      [10,9,16],
+      [4,13,17],
+      [17,2,4],
+      [18,3,5],
+      [5,19,18],
+      [17,5,2],
+      [19,17,20],
+      [5,17,19],
+      [19,20,21],
+      [12,11,21],
+      [8,0,6],
+      [6,22,8],
+      [18,6,3],
+      [6,18,22],
+      [13,15,21],
+      [20,17,13],
+      [12,21,15],
+      [21,20,13],
+      [7,8,15],
+      [15,14,7],
+      [9,12,15],
+      [22,16,8],
+      [16,9,15],
+      [16,15,8],
+      [16,22,18],
+      [19,21,11],
+      [10,16,18],
+      [19,11,10],
+      [10,18,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.004,-0.536],[2.38,-4.109]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 0,
+    storeys: [[0.53,3.57,0.615],[4.65,6.66,0.58],[7.56,9.57,0.58],[10.47,12.48,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 13.12,
+    sill: true,
+    ledge: 4.09,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "reguliersbreestraat-3-amsterdam",
+  name: "Reguliersbreestraat 3 (Amsterdam)",
+  description: "Reguliersbreestraat 3 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01597/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004627?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

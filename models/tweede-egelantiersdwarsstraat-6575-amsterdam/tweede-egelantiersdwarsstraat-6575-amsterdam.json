@@ -1,0 +1,56 @@
+{
+  "name": "Tweede Egelantiersdwarsstraat 65–75 (Amsterdam)",
+  "file": "tweede-egelantiersdwarsstraat-6575-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120624.16,
+    487742.41
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.528,
+  "groundSamplePoints": [
+    [
+      -5.017,
+      -2.419
+    ],
+    [
+      -6.263,
+      1.055
+    ],
+    [
+      -3.772,
+      -5.893
+    ],
+    [
+      -6.006,
+      -2.774
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168843"
+  ],
+  "description": "Tweede Egelantiersdwarsstraat 65–75 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.538,
+    "highestPointM": 11.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_01184/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002576?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168843"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-egelantiersdwarsstraat-6575-amsterdam-1-1000.stl"
+  ]
+}

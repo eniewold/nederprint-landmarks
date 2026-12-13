@@ -1,0 +1,56 @@
+{
+  "name": "Noorderstraat 74 (Amsterdam)",
+  "file": "noorderstraat-74-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121470.42,
+    486010.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.633,
+  "groundSamplePoints": [
+    [
+      1.737,
+      7.373
+    ],
+    [
+      -0.257,
+      7.85
+    ],
+    [
+      3.731,
+      6.896
+    ],
+    [
+      1.981,
+      8.394
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180114"
+  ],
+  "description": "Noorderstraat 74 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.643,
+    "highestPointM": 12.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track11_Sphere_00180/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003892?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180114"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "noorderstraat-74-amsterdam-1-1000.stl"
+  ]
+}

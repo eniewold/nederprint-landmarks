@@ -1,0 +1,56 @@
+{
+  "name": "Touwbaan 43–69 (Amsterdam)",
+  "file": "touwbaan-4369-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123462.29,
+    486939.52
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.994,
+  "groundSamplePoints": [
+    [
+      -9.689,
+      -6.81
+    ],
+    [
+      -6.803,
+      -9.716
+    ],
+    [
+      -12.574,
+      -3.905
+    ],
+    [
+      -10.434,
+      -7.55
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170585"
+  ],
+  "description": "Touwbaan 43–69 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.004,
+    "highestPointM": 12.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_08-46-57_01302/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005804?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170585"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "touwbaan-4369-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Kerkstraat 263 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179210",
+  origin: [121372.68,486219.73],
+  groundHeight: 44.851,
+  groundSamplePoints: [[-1.266,-6.387],[-2.478,-6.112],[-0.053,-6.662],[-1.498,-7.411]],
+  groundNapM: 1.861,
+  parts: [
+  {
+    vertices: [
+      [-3.393,-4.508,-0.55],
+      [-0.975,6.169,-0.55],
+      [2.783,5.318,-0.55],
+      [1.88,1.332,-0.55],
+      [2.973,1.083,-0.55],
+      [1.457,-5.607,-0.55],
+      [1.986,1.799,-0.55],
+      [2.466,-1.155,-0.55],
+      [-2.42,-0.212,-0.55],
+      [-1.695,2.99,-0.55],
+      [2.466,-1.155,12.175],
+      [2.973,1.083,11.904],
+      [2.783,5.318,10.078],
+      [-0.975,6.169,10.2],
+      [-2.42,-0.212,12.183],
+      [-3.393,-4.508,10.168],
+      [1.457,-5.607,10.087],
+      [-1.695,2.99,11.795],
+      [1.88,1.332,11.901],
+      [1.986,1.799,11.845],
+    ],
+    faces: [
+      [9,2,6],
+      [3,4,7],
+      [8,5,0],
+      [2,9,1],
+      [9,6,3],
+      [5,8,7],
+      [9,3,8],
+      [7,8,3],
+      [4,11,7],
+      [10,7,11],
+      [1,13,12],
+      [12,2,1],
+      [15,8,0],
+      [8,15,14],
+      [16,0,5],
+      [0,16,15],
+      [7,10,16],
+      [16,5,7],
+      [17,9,8],
+      [8,14,17],
+      [13,1,9],
+      [9,17,13],
+      [6,19,3],
+      [18,3,19],
+      [3,18,4],
+      [11,4,18],
+      [2,12,6],
+      [19,6,12],
+      [14,15,16],
+      [16,10,14],
+      [14,10,18],
+      [19,17,18],
+      [11,18,10],
+      [14,18,17],
+      [13,17,12],
+      [19,12,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.393,-4.521],[1.458,-5.62]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.72,0.541],[4.8,6.78,0.541],[7.68,9.66,0.541]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.3,
+    sill: true,
+    ledge: 4.24,
+  },
+  {
+    line: [[2.783,5.306],[-0.975,6.156]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.73,0.72],[4.81,6.8,0.58],[7.7,9.69,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-263-amsterdam",
+  name: "Kerkstraat 263 (Amsterdam)",
+  description: "Kerkstraat 263 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01239/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

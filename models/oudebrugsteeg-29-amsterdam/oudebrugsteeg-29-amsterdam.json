@@ -1,0 +1,55 @@
+{
+  "name": "Oudebrugsteeg 29 (Amsterdam)",
+  "file": "oudebrugsteeg-29-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121537.8,
+    487674.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.934,
+  "groundSamplePoints": [
+    [
+      2.825,
+      5.371
+    ],
+    [
+      3.869,
+      4.71
+    ],
+    [
+      1.782,
+      6.032
+    ],
+    [
+      3.387,
+      6.258
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180241"
+  ],
+  "description": "Oudebrugsteeg 29 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.944,
+    "highestPointM": 15.98
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004769?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180241"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudebrugsteeg-29-amsterdam-1-1000.stl"
+  ]
+}

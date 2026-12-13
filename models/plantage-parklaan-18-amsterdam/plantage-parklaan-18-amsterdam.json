@@ -1,0 +1,56 @@
+{
+  "name": "Plantage Parklaan 18 (Amsterdam)",
+  "file": "plantage-parklaan-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122502.13,
+    486764.92
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.737,
+  "groundSamplePoints": [
+    [
+      -6.569,
+      3.889
+    ],
+    [
+      -5.771,
+      5.293
+    ],
+    [
+      -7.366,
+      2.486
+    ],
+    [
+      -7.482,
+      4.408
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181453"
+  ],
+  "description": "Plantage Parklaan 18 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.747,
+    "highestPointM": 16.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_01049/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004541?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181453"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-parklaan-18-amsterdam-1-1000.stl"
+  ]
+}

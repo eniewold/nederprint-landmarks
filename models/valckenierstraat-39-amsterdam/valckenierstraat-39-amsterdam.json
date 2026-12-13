@@ -1,0 +1,56 @@
+{
+  "name": "Valckenierstraat 39 (Amsterdam)",
+  "file": "valckenierstraat-39-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122507.71,
+    486157.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.394,
+  "groundSamplePoints": [
+    [
+      4.621,
+      -19.105
+    ],
+    [
+      0.136,
+      -20.501
+    ],
+    [
+      9.107,
+      -17.71
+    ],
+    [
+      4.933,
+      -20.108
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165760"
+  ],
+  "description": "Valckenierstraat 39 in Amsterdam. 8 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.404,
+    "highestPointM": 14.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02660/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005250?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165760"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "valckenierstraat-39-amsterdam-1-1000.stl"
+  ]
+}

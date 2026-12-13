@@ -1,0 +1,55 @@
+{
+  "name": "Kerkstraat 170 (Amsterdam)",
+  "file": "kerkstraat-170-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121101.84,
+    486242.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.811,
+  "groundSamplePoints": [
+    [
+      -8.286,
+      5.128
+    ],
+    [
+      -7.535,
+      8.513
+    ],
+    [
+      -9.037,
+      1.743
+    ],
+    [
+      -9.311,
+      5.356
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165042"
+  ],
+  "description": "Kerkstraat 170 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.821,
+    "highestPointM": 7.57
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165042"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-170-amsterdam-1-1000.stl"
+  ]
+}

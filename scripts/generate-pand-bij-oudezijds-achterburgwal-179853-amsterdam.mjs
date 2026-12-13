@@ -1,6 +1,6 @@
 // Pand bij Oudezijds Achterburgwal (179853) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012179853",
@@ -132,21 +132,46 @@ const survey = {
 const facades = [
   {
     line: [[-5.404,5.288],[-7.844,0.968]],
-    margin: 0.24,
-    bays: 3,
-    entrance: 1,
-    storeys: [[0.81,3.69,0.72],[4.77,6.74,0.58],[7.64,9.61,0.58],[10.51,12.47,0.58],[13.37,15.34,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 15.7,
+    bays: 2,
+    margin: 0.42,
+    entrance: 0,
+    storeys: [[0.84,3.21,0.61,2,0.32],[4.23,6.18,0.61,2,0],[7.2,9.15,0.61,2,0],[10.17,12.11,0.61,2,0],[13.13,15.08,0.61,2,0]],
+    depth: 0.48,
+    bands: [3.8,15.58],
     sill: true,
-    ledge: 3.93,
+    pilasters: 0,
+  },
+  {
+    line: [[2.373,-4.383],[3.741,-1.896]],
+    bays: 1,
+    margin: 0.49,
+    entrance: -1,
+    storeys: [[0.81,3.5,0.61,1,0.34],[4.52,6.62,0.61,1,0],[7.64,9.75,0.61,1,0],[10.77,12.88,0.61,1,0]],
+    depth: 0.36,
+    bands: [13.38],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[3.741,-1.896],[8.919,-4.57]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.73,0.61,2,0.34],[5.75,8.28,0.61,2,0]],
+    depth: 0.36,
+    bands: [8.78],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "pand-bij-oudezijds-achterburgwal-179853-amsterdam",
   name: "Pand bij Oudezijds Achterburgwal (179853)",
-  description: "De gevel aan de waterzijde is circa 4,96 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01367/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

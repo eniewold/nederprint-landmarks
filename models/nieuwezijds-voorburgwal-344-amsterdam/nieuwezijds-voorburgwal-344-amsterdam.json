@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwezijds Voorburgwal 344 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-344-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121074.03,
+    486920.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.859,
+  "groundSamplePoints": [
+    [
+      8.273,
+      0.322
+    ],
+    [
+      8.35,
+      1.773
+    ],
+    [
+      8.195,
+      -1.128
+    ],
+    [
+      9.321,
+      0.266
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175508"
+  ],
+  "description": "Nieuwezijds Voorburgwal 344 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.869,
+    "highestPointM": 16.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250109_1300_Track10_Sphere_00060/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175508"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-344-amsterdam-1-1000.stl"
+  ]
+}

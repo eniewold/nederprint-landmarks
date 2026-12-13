@@ -1,0 +1,55 @@
+{
+  "name": "Den Texstraat 33 (Amsterdam)",
+  "file": "den-texstraat-33-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121462.13,
+    485788.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.385,
+  "groundSamplePoints": [
+    [
+      -0.836,
+      6.883
+    ],
+    [
+      -0.533,
+      6.999
+    ],
+    [
+      -1.652,
+      6.965
+    ],
+    [
+      -0.02,
+      6.801
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179790"
+  ],
+  "description": "Den Texstraat 33 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.395,
+    "highestPointM": 16.37
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003243?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179790"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "den-texstraat-33-amsterdam-1-1000.stl"
+  ]
+}

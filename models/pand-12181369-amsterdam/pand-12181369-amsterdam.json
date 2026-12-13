@@ -1,0 +1,55 @@
+{
+  "name": "Pand 12181369 (Amsterdam)",
+  "file": "pand-12181369-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122493.92,
+    486565.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.325,
+  "groundSamplePoints": [
+    [
+      -4.096,
+      -8.553
+    ],
+    [
+      -6.326,
+      -7.263
+    ],
+    [
+      -1.867,
+      -9.844
+    ],
+    [
+      -4.622,
+      -9.462
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181369"
+  ],
+  "description": "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 9 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.335,
+    "highestPointM": 18.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track24_Sphere_00126/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181369"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12181369-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Kraijenhoffstraat 22 (Amsterdam)",
+  "file": "kraijenhoffstraat-22-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123836.21,
+    486896.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.937,
+  "groundSamplePoints": [
+    [
+      -4.232,
+      4.251
+    ],
+    [
+      -6.151,
+      2.342
+    ],
+    [
+      -2.312,
+      6.159
+    ],
+    [
+      -4.972,
+      4.995
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185488"
+  ],
+  "description": "Kraijenhoffstraat 22 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.947,
+    "highestPointM": 10.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00147/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004056?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185488"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kraijenhoffstraat-22-amsterdam-1-1000.stl"
+  ]
+}

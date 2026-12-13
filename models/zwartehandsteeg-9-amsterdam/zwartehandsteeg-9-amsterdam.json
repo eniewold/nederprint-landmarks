@@ -1,0 +1,55 @@
+{
+  "name": "Zwartehandsteeg 9 (Amsterdam)",
+  "file": "zwartehandsteeg-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121277.49,
+    487521.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.911,
+  "groundSamplePoints": [
+    [
+      -0.546,
+      -4.101
+    ],
+    [
+      1.62,
+      -3.549
+    ],
+    [
+      -2.711,
+      -4.653
+    ],
+    [
+      4.344,
+      -2.943
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571552"
+  ],
+  "description": "Zwartehandsteeg 9 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.921,
+    "highestPointM": 8.26
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005411?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012571552"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zwartehandsteeg-9-amsterdam-1-1000.stl"
+  ]
+}

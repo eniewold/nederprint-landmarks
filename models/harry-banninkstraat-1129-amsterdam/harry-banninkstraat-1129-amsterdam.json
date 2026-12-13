@@ -1,0 +1,55 @@
+{
+  "name": "Harry Banninkstraat 1–129 (Amsterdam)",
+  "file": "harry-banninkstraat-1129-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122257.15,
+    487720.49
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.93,
+  "groundSamplePoints": [
+    [
+      -9.815,
+      29.749
+    ],
+    [
+      -22.384,
+      33.617
+    ],
+    [
+      2.754,
+      25.881
+    ],
+    [
+      15.407,
+      22.41
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012237413"
+  ],
+  "description": "Harry Banninkstraat 1–129 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 15 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.94,
+    "highestPointM": 44.82
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002375?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012237413"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "harry-banninkstraat-1129-amsterdam-1-1000.stl"
+  ]
+}

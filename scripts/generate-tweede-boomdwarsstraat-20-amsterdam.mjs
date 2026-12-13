@@ -1,0 +1,110 @@
+// Tweede Boomdwarsstraat 20 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173585",
+  origin: [120674.61,487970.04],
+  groundHeight: 43.445,
+  groundSamplePoints: [[4.021,1.286],[3.336,3.355],[4.706,-0.783],[5.017,1.616]],
+  groundNapM: 0.455,
+  parts: [
+  {
+    vertices: [
+      [3.905,-3.084,-0.55],
+      [3.976,-3.307,-0.55],
+      [-1.327,-5.047,-0.55],
+      [-4.119,3.353,-0.55],
+      [1.369,5.012,-0.55],
+      [4.033,-3.033,-0.55],
+      [1.496,-4.122,-0.55],
+      [-0.359,-4.731,-0.55],
+      [-2.968,3.699,-0.55],
+      [-1.314,4.199,-0.55],
+      [-4.119,3.353,9.448],
+      [-1.327,-5.047,9.152],
+      [-0.359,-4.731,8.934],
+      [3.905,-3.084,8.003],
+      [4.033,-3.033,7.796],
+      [1.369,5.012,7.634],
+      [-1.314,4.199,11.846],
+      [-2.968,3.699,9.189],
+      [3.976,-3.307,8.011],
+      [1.496,-4.122,11.936],
+    ],
+    faces: [
+      [0,1,6],
+      [8,7,2],
+      [2,3,8],
+      [0,4,5],
+      [9,6,7],
+      [7,8,9],
+      [4,0,9],
+      [6,9,0],
+      [11,3,2],
+      [3,11,10],
+      [12,2,7],
+      [2,12,11],
+      [14,0,5],
+      [0,14,13],
+      [4,15,5],
+      [14,5,15],
+      [8,17,9],
+      [16,9,17],
+      [9,16,15],
+      [15,4,9],
+      [0,13,1],
+      [18,1,13],
+      [3,10,17],
+      [17,8,3],
+      [12,7,6],
+      [6,19,12],
+      [18,6,1],
+      [6,18,19],
+      [11,12,17],
+      [17,10,11],
+      [19,16,17],
+      [17,12,19],
+      [15,16,13],
+      [13,14,15],
+      [19,18,13],
+      [19,13,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.109,-3.276],[1.369,4.999]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.6,0.64],[3.79,5.28,0.64],[6.29,7.79,0.64]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.43,
+    sill: false,
+    ledge: 3.12,
+  },
+  {
+    line: [[-1.328,-5.06],[4.109,-3.276]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.79,0.612],[3.98,5.67,0.612],[6.68,8.37,0.612]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-boomdwarsstraat-20-amsterdam",
+  name: "Tweede Boomdwarsstraat 20 (Amsterdam)",
+  description: "Tweede Boomdwarsstraat 20 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00178/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002571?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

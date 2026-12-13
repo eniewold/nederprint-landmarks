@@ -1,0 +1,55 @@
+{
+  "name": "IJdok 2–8 (Amsterdam)",
+  "file": "ijdok-28-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121434.88,
+    488641.46
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.444,
+  "groundSamplePoints": [
+    [
+      -29.887,
+      37.09
+    ],
+    [
+      -28.961,
+      33.774
+    ],
+    [
+      -27.024,
+      30.741
+    ],
+    [
+      -28.035,
+      30.458
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012239296"
+  ],
+  "description": "IJdok 2–8 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 24 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.454,
+    "highestPointM": 43.4
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000006050?volgnummer=4",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012239296"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ijdok-28-amsterdam-1-1000.stl"
+  ]
+}

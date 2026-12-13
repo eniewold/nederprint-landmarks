@@ -1,0 +1,56 @@
+{
+  "name": "Warmoesstraat 155 (Amsterdam)",
+  "file": "warmoesstraat-155-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121531.98,
+    487387.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.124,
+  "groundSamplePoints": [
+    [
+      -23.958,
+      11.828
+    ],
+    [
+      -24.92,
+      10.873
+    ],
+    [
+      -22.996,
+      12.784
+    ],
+    [
+      -24.698,
+      12.573
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171796"
+  ],
+  "description": "Warmoesstraat 155 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.134,
+    "highestPointM": 15.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02671/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004817?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171796"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "warmoesstraat-155-amsterdam-1-1000.stl"
+  ]
+}

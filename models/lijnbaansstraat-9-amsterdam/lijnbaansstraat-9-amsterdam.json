@@ -1,0 +1,55 @@
+{
+  "name": "Lijnbaansstraat 9 (Amsterdam)",
+  "file": "lijnbaansstraat-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120421.88,
+    486979.09
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.396,
+  "groundSamplePoints": [
+    [
+      -2.933,
+      4.668
+    ],
+    [
+      -1.202,
+      5.579
+    ],
+    [
+      -4.664,
+      3.757
+    ],
+    [
+      -3.422,
+      5.597
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174348"
+  ],
+  "description": "Lijnbaansstraat 9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.406,
+    "highestPointM": 14.63
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004181?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174348"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lijnbaansstraat-9-amsterdam-1-1000.stl"
+  ]
+}

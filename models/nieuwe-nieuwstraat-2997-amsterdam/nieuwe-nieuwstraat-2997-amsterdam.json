@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwe Nieuwstraat 29–97 (Amsterdam)",
+  "file": "nieuwe-nieuwstraat-2997-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121324.77,
+    487595.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.922,
+  "groundSamplePoints": [
+    [
+      -13.601,
+      6.561
+    ],
+    [
+      -12.094,
+      8.484
+    ],
+    [
+      -15.108,
+      4.638
+    ],
+    [
+      -16.511,
+      2.97
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179571"
+  ],
+  "description": "Nieuwe Nieuwstraat 29–97 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.932,
+    "highestPointM": 20.35
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003916?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179571"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-nieuwstraat-2997-amsterdam-1-1000.stl"
+  ]
+}

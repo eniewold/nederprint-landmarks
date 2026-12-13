@@ -1,0 +1,55 @@
+{
+  "name": "Blankenstraat 378 (Amsterdam)",
+  "file": "blankenstraat-378-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123993.03,
+    487098.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.81,
+  "groundSamplePoints": [
+    [
+      2.03,
+      2
+    ],
+    [
+      1.01,
+      3.031
+    ],
+    [
+      3.05,
+      0.969
+    ],
+    [
+      2.776,
+      2.739
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180810"
+  ],
+  "description": "Blankenstraat 378 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.82,
+    "highestPointM": 14
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180810"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "blankenstraat-378-amsterdam-1-1000.stl"
+  ]
+}

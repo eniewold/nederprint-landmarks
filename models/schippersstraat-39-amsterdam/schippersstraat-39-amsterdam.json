@@ -1,0 +1,55 @@
+{
+  "name": "Schippersstraat 3–9 (Amsterdam)",
+  "file": "schippersstraat-39-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122215.25,
+    487381.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.721,
+  "groundSamplePoints": [
+    [
+      -7.963,
+      7.145
+    ],
+    [
+      -11.05,
+      3.611
+    ],
+    [
+      -4.876,
+      10.68
+    ],
+    [
+      -8.754,
+      7.836
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181945"
+  ],
+  "description": "Schippersstraat 3–9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.731,
+    "highestPointM": 13.33
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004491?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181945"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "schippersstraat-39-amsterdam-1-1000.stl"
+  ]
+}

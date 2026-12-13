@@ -1,0 +1,56 @@
+{
+  "name": "Valckenierstraat 5–21 (Amsterdam)",
+  "file": "valckenierstraat-521-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122428.72,
+    486126.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.479,
+  "groundSamplePoints": [
+    [
+      4.152,
+      -12.801
+    ],
+    [
+      -14.502,
+      -18.592
+    ],
+    [
+      22.806,
+      -7.011
+    ],
+    [
+      4.463,
+      -13.804
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170300"
+  ],
+  "description": "Valckenierstraat 5–21 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 30 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.489,
+    "highestPointM": 17.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_02677/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005250?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170300"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "valckenierstraat-521-amsterdam-1-1000.stl"
+  ]
+}

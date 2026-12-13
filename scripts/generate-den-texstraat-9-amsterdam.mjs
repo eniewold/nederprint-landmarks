@@ -1,0 +1,110 @@
+// Den Texstraat 9 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179435",
+  origin: [121388.29,485795.45],
+  groundHeight: 44.004,
+  groundSamplePoints: [[-0.766,-7.787],[0.752,-7.939],[-2.285,-7.636],[-0.871,-8.832]],
+  groundNapM: 1.014,
+  parts: [
+  {
+    vertices: [
+      [-3.669,-6.138,-0.55],
+      [-2.355,6.916,-0.55],
+      [0.232,6.655,-0.55],
+      [0.201,6.343,-0.55],
+      [3.686,5.993,-0.55],
+      [2.404,-6.744,-0.55],
+      [-3.284,-2.319,-0.55],
+      [-2.923,1.278,-0.55],
+      [0.201,6.343,14.089],
+      [0.232,6.655,14.088],
+      [3.686,5.993,14.119],
+      [-2.355,6.916,14.065],
+      [-2.923,1.278,14.087],
+      [-3.669,-6.138,14.115],
+      [2.404,-6.744,14.168],
+      [-3.284,-2.319,14.101],
+      [-1.477,0.796,16.041],
+      [-1.477,0.796,14.101],
+      [-2.923,1.278,16.244],
+      [-3.284,-2.319,14.996],
+    ],
+    faces: [
+      [5,0,6],
+      [3,7,1],
+      [1,2,3],
+      [7,4,5],
+      [7,5,6],
+      [4,7,3],
+      [2,9,3],
+      [8,3,9],
+      [3,8,4],
+      [10,4,8],
+      [11,1,7],
+      [7,12,11],
+      [1,11,2],
+      [9,2,11],
+      [13,0,5],
+      [5,14,13],
+      [15,6,0],
+      [0,13,15],
+      [12,18,16],
+      [16,17,12],
+      [12,7,6],
+      [12,19,18],
+      [15,12,6],
+      [19,12,15],
+      [17,16,19],
+      [19,15,17],
+      [4,10,5],
+      [14,5,10],
+      [16,18,19],
+      [15,13,14],
+      [11,12,8],
+      [8,9,11],
+      [14,10,17],
+      [17,15,14],
+      [17,8,12],
+      [8,17,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.669,-6.141],[2.404,-6.747]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.87,0.64],[4.95,7.18,0.58],[8.08,10.31,0.58],[11.21,13.44,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.08,
+    sill: true,
+    ledge: 4.39,
+  },
+  {
+    line: [[3.685,5.991],[-2.356,6.913]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.86,0.641],[4.94,7.16,0.58],[8.06,10.28,0.58],[11.18,13.4,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "den-texstraat-9-amsterdam",
+  name: "Den Texstraat 9 (Amsterdam)",
+  description: "Den Texstraat 9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00891/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003243?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

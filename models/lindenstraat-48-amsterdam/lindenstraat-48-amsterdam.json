@@ -1,0 +1,56 @@
+{
+  "name": "Lindenstraat 48 (Amsterdam)",
+  "file": "lindenstraat-48-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120776.45,
+    488094.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.491,
+  "groundSamplePoints": [
+    [
+      -3.888,
+      -1.075
+    ],
+    [
+      -3.223,
+      -3.832
+    ],
+    [
+      -4.553,
+      1.683
+    ],
+    [
+      -4.909,
+      -1.321
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173120"
+  ],
+  "description": "Lindenstraat 48 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.501,
+    "highestPointM": 11.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track34_Sphere_00046/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004185?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173120"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindenstraat-48-amsterdam-1-1000.stl"
+  ]
+}

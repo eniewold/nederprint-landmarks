@@ -1,0 +1,56 @@
+{
+  "name": "Korte Dijkstraat 14 (Amsterdam)",
+  "file": "korte-dijkstraat-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121948.52,
+    487087.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.527,
+  "groundSamplePoints": [
+    [
+      2.649,
+      1.924
+    ],
+    [
+      1.952,
+      2.892
+    ],
+    [
+      3.347,
+      0.956
+    ],
+    [
+      3.501,
+      2.538
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171997"
+  ],
+  "description": "Korte Dijkstraat 14 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.537,
+    "highestPointM": 11.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track04_Sphere_00068/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004071?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171997"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-dijkstraat-14-amsterdam-1-1000.stl"
+  ]
+}

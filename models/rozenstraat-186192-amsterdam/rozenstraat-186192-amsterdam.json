@@ -1,0 +1,56 @@
+{
+  "name": "Rozenstraat 186–192 (Amsterdam)",
+  "file": "rozenstraat-186192-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120323.38,
+    487259.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.477,
+  "groundSamplePoints": [
+    [
+      0.41,
+      -10.044
+    ],
+    [
+      -2.131,
+      -11.123
+    ],
+    [
+      2.951,
+      -8.966
+    ],
+    [
+      0.82,
+      -11.011
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168974"
+  ],
+  "description": "Rozenstraat 186–192 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.487,
+    "highestPointM": 11.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01276/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168974"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-186192-amsterdam-1-1000.stl"
+  ]
+}

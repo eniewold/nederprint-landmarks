@@ -1,0 +1,105 @@
+// Binnen Vissersstraat 23 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171104",
+  origin: [121347.09,488064.65],
+  groundHeight: 43.63,
+  groundSamplePoints: [[-5.075,2.976],[-4.522,3.95],[-5.627,2.002],[-5.988,3.495]],
+  groundNapM: 0.64,
+  parts: [
+  {
+    vertices: [
+      [-0.052,-2.561,-0.55],
+      [-4.592,0.133,-0.55],
+      [-5.005,0.357,-0.55],
+      [-2.794,4.252,-0.55],
+      [4.943,-0.318,-0.55],
+      [2.96,-4.107,-0.55],
+      [0.117,-2.253,-0.55],
+      [2.101,1.361,-0.55],
+      [-3.691,2.673,-0.55],
+      [0.117,-2.253,12.176],
+      [0.117,-2.253,3.315],
+      [1.184,-0.309,3.33],
+      [1.184,-0.309,15.942],
+      [-5.005,0.357,11.444],
+      [-4.592,0.133,11.483],
+      [-3.691,2.673,15.97],
+      [-2.794,4.252,12.552],
+      [2.101,1.361,12.357],
+      [2.101,1.361,3.343],
+      [4.943,-0.318,3.242],
+      [-0.052,-2.561,11.58],
+      [2.96,-4.107,3.211],
+    ],
+    faces: [
+      [6,0,1],
+      [1,2,8],
+      [8,3,7],
+      [6,4,5],
+      [6,1,8],
+      [4,6,7],
+      [7,6,8],
+      [11,12,9],
+      [9,10,11],
+      [13,2,1],
+      [1,14,13],
+      [13,8,2],
+      [8,13,15],
+      [16,3,8],
+      [8,15,16],
+      [3,16,18],
+      [18,7,3],
+      [17,18,16],
+      [7,18,19],
+      [19,4,7],
+      [18,17,11],
+      [12,11,17],
+      [14,1,0],
+      [0,20,14],
+      [4,19,21],
+      [21,5,4],
+      [10,9,20],
+      [0,6,10],
+      [10,20,0],
+      [21,6,5],
+      [6,21,10],
+      [14,15,13],
+      [14,20,9],
+      [15,9,12],
+      [15,14,9],
+      [17,16,12],
+      [15,12,16],
+      [18,11,19],
+      [21,19,11],
+      [10,21,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.795,4.258],[-5.006,0.362]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,3.02,0.72],[4.1,5.57,0.58],[6.47,7.94,0.58],[8.84,10.31,0.58],[11.21,12.68,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.04,
+    sill: true,
+    ledge: 3.26,
+    top: {"center":2.24,"width":3.4,"peak":18.02,"eave":12.89,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "binnen-vissersstraat-23-amsterdam",
+  name: "Binnen Vissersstraat 23 (Amsterdam)",
+  description: "Binnen Vissersstraat 23 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02689/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002943?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

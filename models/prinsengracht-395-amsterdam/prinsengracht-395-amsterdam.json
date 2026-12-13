@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 395 (Amsterdam)",
+  "file": "prinsengracht-395-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120694.36,
+    487184.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.386,
+  "groundSamplePoints": [
+    [
+      0.278,
+      3.784
+    ],
+    [
+      1.183,
+      3.718
+    ],
+    [
+      -0.627,
+      3.85
+    ],
+    [
+      0.355,
+      4.831
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174885"
+  ],
+  "description": "Prinsengracht 395 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.396,
+    "highestPointM": 11.75
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174885"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-395-amsterdam-1-1000.stl"
+  ]
+}

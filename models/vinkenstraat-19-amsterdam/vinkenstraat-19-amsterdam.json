@@ -1,0 +1,57 @@
+{
+  "name": "Vinkenstraat 19 (Amsterdam)",
+  "file": "vinkenstraat-19-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121013.76,
+    488298.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.939,
+  "groundSamplePoints": [
+    [
+      4.473,
+      4.853
+    ],
+    [
+      6.623,
+      2.884
+    ],
+    [
+      2.323,
+      6.823
+    ],
+    [
+      5.182,
+      5.628
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177578"
+  ],
+  "description": "Vinkenstraat 19 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.949,
+    "highestPointM": 15.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track48_Sphere_00112/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005294?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177578"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vinkenstraat-19-amsterdam-1-1000.stl"
+  ]
+}

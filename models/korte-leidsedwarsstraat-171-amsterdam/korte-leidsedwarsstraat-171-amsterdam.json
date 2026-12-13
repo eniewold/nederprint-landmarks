@@ -1,0 +1,56 @@
+{
+  "name": "Korte Leidsedwarsstraat 171 (Amsterdam)",
+  "file": "korte-leidsedwarsstraat-171-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120839.82,
+    486210.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.942,
+  "groundSamplePoints": [
+    [
+      -5.677,
+      -5.213
+    ],
+    [
+      -4.99,
+      -6.009
+    ],
+    [
+      -6.365,
+      -4.418
+    ],
+    [
+      -6.472,
+      -5.9
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172249"
+  ],
+  "description": "Korte Leidsedwarsstraat 171 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.952,
+    "highestPointM": 11.31
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01535/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004079?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172249"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-leidsedwarsstraat-171-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,122 @@
+// Blankenstraat 376 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180805",
+  origin: [123964.33,487075.1],
+  groundHeight: 43.799,
+  groundSamplePoints: [[-5.882,6.476],[-8.596,3.787],[-3.167,9.164],[-6.621,7.222]],
+  groundNapM: 0.809,
+  parts: [
+  {
+    vertices: [
+      [-10.361,0.141,-0.55],
+      [0.497,10.895,-0.55],
+      [10.557,0.74,-0.55],
+      [8.021,-1.773,-0.55],
+      [5.693,0.578,-0.55],
+      [2.988,-2.103,-0.55],
+      [6.674,-5.827,-0.55],
+      [1.057,-11.39,-0.55],
+      [0.497,10.895,13.863],
+      [-10.361,0.141,13.885],
+      [1.057,-11.39,13.947],
+      [6.674,-5.827,13.935],
+      [2.988,-2.103,13.916],
+      [5.693,0.578,13.91],
+      [8.021,-1.773,13.923],
+      [10.557,0.74,13.918],
+    ],
+    faces: [
+      [4,1,2],
+      [2,3,4],
+      [5,6,7],
+      [5,1,4],
+      [5,7,0],
+      [1,5,0],
+      [0,9,8],
+      [8,1,0],
+      [11,7,6],
+      [7,11,10],
+      [5,12,6],
+      [11,6,12],
+      [13,5,4],
+      [5,13,12],
+      [9,0,7],
+      [7,10,9],
+      [13,4,3],
+      [3,14,13],
+      [15,3,2],
+      [3,15,14],
+      [1,8,2],
+      [15,2,8],
+      [13,14,15],
+      [10,11,12],
+      [8,9,12],
+      [13,15,8],
+      [10,12,9],
+      [12,13,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.497,10.894],[-10.361,0.139]],
+    margin: 0.44,
+    bays: 7,
+    entrance: 3,
+    storeys: [[0.53,3.27,0.543],[4.46,6.7,0.543],[7.71,9.94,0.543],[10.95,13.19,0.543]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.83,
+    sill: false,
+    ledge: 3.79,
+  },
+  {
+    line: [[1.057,-11.392],[6.674,-5.828]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.29,0.599],[4.48,6.73,0.599],[7.74,9.99,0.599],[11.0,13.26,0.599]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[6.674,-5.828],[2.987,-2.105]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.29,0.569],[4.48,6.73,0.569],[7.74,9.98,0.569],[10.99,13.24,0.569]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[2.987,-2.105],[5.692,0.577]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.29,0.72],[4.48,6.72,0.65],[7.73,9.98,0.65],[10.99,13.23,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "blankenstraat-376-amsterdam",
+  name: "Blankenstraat 376 (Amsterdam)",
+  description: "Blankenstraat 376 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00024/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

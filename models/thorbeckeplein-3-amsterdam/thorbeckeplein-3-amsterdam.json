@@ -1,0 +1,56 @@
+{
+  "name": "Thorbeckeplein 3 (Amsterdam)",
+  "file": "thorbeckeplein-3-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121555.11,
+    486515.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.097,
+  "groundSamplePoints": [
+    [
+      -10.23,
+      0.846
+    ],
+    [
+      -10.053,
+      -2.304
+    ],
+    [
+      -11.19,
+      -0.788
+    ],
+    [
+      -11.278,
+      0.788
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171123"
+  ],
+  "description": "Thorbeckeplein 3 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.107,
+    "highestPointM": 17.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01750/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005114?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171123"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "thorbeckeplein-3-amsterdam-1-1000.stl"
+  ]
+}

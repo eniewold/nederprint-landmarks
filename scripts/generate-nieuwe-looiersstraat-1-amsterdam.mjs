@@ -1,0 +1,110 @@
+// Nieuwe Looiersstraat 1 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168490",
+  origin: [121248.07,486005.82],
+  groundHeight: 43.867,
+  groundSamplePoints: [[-0.661,-4.875],[-2.689,-4.508],[1.367,-5.242],[-0.848,-5.908]],
+  groundNapM: 0.877,
+  parts: [
+  {
+    vertices: [
+      [-4.476,-2.799,-0.55],
+      [-2.929,5.204,-0.55],
+      [0.233,4.593,-0.55],
+      [-0.108,2.827,-0.55],
+      [4.823,1.875,-0.55],
+      [3.636,-4.266,-0.55],
+      [-3.715,1.138,-0.55],
+      [4.428,-0.165,-0.55],
+      [4.252,-1.076,-0.55],
+      [-3.887,0.246,-0.55],
+      [-0.108,2.827,11.246],
+      [0.233,4.593,11.176],
+      [4.823,1.875,11.215],
+      [-2.929,5.204,11.196],
+      [-3.715,1.138,11.356],
+      [3.636,-4.266,7.997],
+      [4.252,-1.076,12.262],
+      [-4.476,-2.799,8.233],
+      [4.428,-0.165,11.296],
+      [-3.887,0.246,12.302],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,7],
+      [9,5,0],
+      [1,3,6],
+      [3,7,8],
+      [5,9,8],
+      [6,3,9],
+      [3,8,9],
+      [2,11,3],
+      [10,3,11],
+      [3,10,12],
+      [12,4,3],
+      [13,1,6],
+      [6,14,13],
+      [1,13,11],
+      [11,2,1],
+      [8,16,15],
+      [15,5,8],
+      [15,0,5],
+      [0,15,17],
+      [4,12,7],
+      [18,7,12],
+      [17,9,0],
+      [9,17,19],
+      [14,6,9],
+      [9,19,14],
+      [7,18,8],
+      [16,8,18],
+      [19,17,15],
+      [15,16,19],
+      [19,16,14],
+      [18,14,16],
+      [11,13,10],
+      [18,12,10],
+      [14,10,13],
+      [14,18,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.476,-2.813],[3.635,-4.28]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 0,
+    storeys: [[0.53,4.63,0.617],[5.71,8.04,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 8.68,
+    sill: true,
+    ledge: 5.15,
+  },
+  {
+    line: [[4.822,1.861],[-0.108,2.814]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.09,0.546],[5.17,7.42,0.546],[8.32,10.56,0.546]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-looiersstraat-1-amsterdam",
+  name: "Nieuwe Looiersstraat 1 (Amsterdam)",
+  description: "Nieuwe Looiersstraat 1 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00868/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003914?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Bloemstraat 56–58 (Amsterdam)",
+  "file": "bloemstraat-5658-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120527.93,
+    487487.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.512,
+  "groundSamplePoints": [
+    [
+      2.656,
+      -7.334
+    ],
+    [
+      -1.331,
+      -8.736
+    ],
+    [
+      6.643,
+      -5.931
+    ],
+    [
+      3.004,
+      -8.324
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170157"
+  ],
+  "description": "Bloemstraat 56–58 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.522,
+    "highestPointM": 11.05
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00872/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002959?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170157"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bloemstraat-5658-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Plantage Muidergracht 107 (Amsterdam)",
+  "file": "plantage-muidergracht-107-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122879.81,
+    486357.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.61,
+  "groundSamplePoints": [
+    [
+      -7.841,
+      4.52
+    ],
+    [
+      -9.677,
+      1.335
+    ],
+    [
+      -6.005,
+      7.706
+    ],
+    [
+      -8.751,
+      5.044
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170833"
+  ],
+  "description": "Plantage Muidergracht 107 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.62,
+    "highestPointM": 9.63
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004540?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170833"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-muidergracht-107-amsterdam-1-1000.stl"
+  ]
+}

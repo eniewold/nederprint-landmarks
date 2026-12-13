@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 258 (Amsterdam)",
+  "file": "kerkstraat-258-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121344.11,
+    486203.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.802,
+  "groundSamplePoints": [
+    [
+      1.855,
+      7.266
+    ],
+    [
+      0.833,
+      7.487
+    ],
+    [
+      2.876,
+      7.045
+    ],
+    [
+      2.076,
+      8.293
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180256"
+  ],
+  "description": "Kerkstraat 258 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.812,
+    "highestPointM": 13.23
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01244/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180256"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-258-amsterdam-1-1000.stl"
+  ]
+}

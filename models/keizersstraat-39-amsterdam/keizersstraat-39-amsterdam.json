@@ -1,0 +1,55 @@
+{
+  "name": "Keizersstraat 3–9 (Amsterdam)",
+  "file": "keizersstraat-39-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121905.83,
+    487261.46
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.781,
+  "groundSamplePoints": [
+    [
+      -5.715,
+      -8.668
+    ],
+    [
+      -1.631,
+      -12.353
+    ],
+    [
+      -9.799,
+      -4.983
+    ],
+    [
+      2.85,
+      -16.417
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165621"
+  ],
+  "description": "Keizersstraat 3–9 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.791,
+    "highestPointM": 14.23
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003982?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165621"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "keizersstraat-39-amsterdam-1-1000.stl"
+  ]
+}

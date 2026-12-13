@@ -1,0 +1,55 @@
+{
+  "name": "Paardenstraat 15 (Amsterdam)",
+  "file": "paardenstraat-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121708.84,
+    486623.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.866,
+  "groundSamplePoints": [
+    [
+      -12.57,
+      0.84
+    ],
+    [
+      -12.347,
+      2.231
+    ],
+    [
+      -12.794,
+      -0.552
+    ],
+    [
+      -13.607,
+      1.006
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177692"
+  ],
+  "description": "Paardenstraat 15 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.876,
+    "highestPointM": 14.18
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004789?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177692"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "paardenstraat-15-amsterdam-1-1000.stl"
+  ]
+}

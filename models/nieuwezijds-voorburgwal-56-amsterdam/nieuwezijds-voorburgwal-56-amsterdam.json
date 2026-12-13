@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwezijds Voorburgwal 56 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121369.93,
+    487734.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.745,
+  "groundSamplePoints": [
+    [
+      -12.848,
+      5.893
+    ],
+    [
+      -11.22,
+      7.655
+    ],
+    [
+      -14.476,
+      4.131
+    ],
+    [
+      -13.619,
+      6.606
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179309"
+  ],
+  "description": "Nieuwezijds Voorburgwal 56 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.755,
+    "highestPointM": 27.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00610/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179309"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-56-amsterdam-1-1000.stl"
+  ]
+}

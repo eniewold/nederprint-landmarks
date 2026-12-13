@@ -1,0 +1,54 @@
+{
+  "name": "Tweede Looiersdwarsstraat 7 (Amsterdam)",
+  "file": "tweede-looiersdwarsstraat-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120445.7,
+    486905
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.428,
+  "groundSamplePoints": [
+    [
+      -5.339,
+      -2.861
+    ],
+    [
+      -6.095,
+      -1.449
+    ],
+    [
+      -4.583,
+      -4.273
+    ],
+    [
+      -6.265,
+      -3.356
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169552"
+  ],
+  "description": "Tweede Looiersdwarsstraat 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.438,
+    "highestPointM": 12.9
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00213/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002589?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "tweede-looiersdwarsstraat-7-amsterdam-1-1000.stl"
+  ]
+}

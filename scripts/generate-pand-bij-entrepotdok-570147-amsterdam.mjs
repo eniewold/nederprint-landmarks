@@ -1,6 +1,8 @@
-// Pand bij Entrepotdok (570147) in Amsterdam. RD-assen, lokale meters.
+// ARTIS · Paviljoen aan de oostelijke vijver (Amsterdam) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { rokinBuilding } from "./rokin-zuid.mjs";
+import { closeRoofContacts } from "./stationsomgeving.mjs";
+import { dome, hull, prism } from "./efteling-kit.mjs";
 
 const survey = {
   id: "0363100012570147",
@@ -138,23 +140,97 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[10.823,17.54],[2.916,21.884]],
-    margin: 0.24,
-    bays: 3,
-    entrance: 1,
-    storeys: [[0.53,2.18,0.72]],
-    depth: 0.36,
+    line: [[2.88,21.899],[-16.206,-11.098]],
+    storeys: [[0.63,2.3,0.75]],
+    bays: 9,
     arch: 0,
-    crown: null,
-    sill: false,
-    ledge: null,
-    step: 0.83,
+    entrance: 4,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 4,
+  },
+  {
+    line: [[-2.101,-21.705],[13.826,6.569]],
+    storeys: [[0.63,3.9,0.75]],
+    bays: 8,
+    arch: 0,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [4.24],
+    pilasters: 4,
+  },
+  {
+    line: [[13.826,6.569],[10.858,17.516]],
+    storeys: [[0.63,4.04,0.75]],
+    bays: 3,
+    arch: 0,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [4.38],
+    pilasters: 0,
+  },
+  {
+    line: [[-16.206,-11.098],[-8.604,-15.472]],
+    storeys: [[0.63,2.27,0.75]],
+    bays: 2,
+    arch: 0,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-9.677,-17.347],[-2.101,-21.705]],
+    storeys: [[0.63,2.64,0.75]],
+    bays: 2,
+    arch: 0,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [2.98],
+    pilasters: 0,
+  },
+  {
+    line: [[7.849,19.164],[2.88,21.899]],
+    storeys: [[0.63,2.31,0.75]],
+    bays: 1,
+    arch: 0,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
-  slug: "pand-bij-entrepotdok-570147-amsterdam",
-  name: "Pand bij Entrepotdok (570147)",
-  description: "De gevel aan de waterzijde is circa 9,02 m breed. Het model heeft 3 vensterassen en 1 bouwlaag aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000800/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+// De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.
+const details = [
+];
+const building = rokinBuilding({
+  ...closeRoofContacts(survey, details),
+  ring: facades.flatMap(({ line }) => line),
 });
+facades.forEach((face, i) => {
+  const side = building.wall(2 * i, 2 * i + 1);
+  const { bays, storeys, entrance, margin, depth, bands, arch, pilasters } = face;
+  const pitch = (side.width - 2 * margin) / bays;
+  for (const [j, [low, high, ratio]] of storeys.entries()) {
+    for (let k=0; k<bays; k++) {
+      const door = j === 0 && k === entrance;
+      const x = margin + (k + 0.5) * pitch;
+      side.opening(x, pitch * ratio, door ? 0.12 : low, high, depth, j ? 0 : arch);
+    }
+  }
+  for(const z of bands) side.band(margin, side.width-margin, z-.52, z, .24);
+  if(pilasters) side.pilasters(pilasters, .58, storeys.at(-1)[1]+.23, .62);
+});
+await building.save(
+  "pand-bij-entrepotdok-570147-amsterdam",
+  "ARTIS · Paviljoen aan de oostelijke vijver (Amsterdam)",
+  "ARTIS · Paviljoen aan de oostelijke vijver in Amsterdam. De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.",
+  ["https://monumentenregister.cultureelerfgoed.nl/complexen/518277","https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf","https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000800/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://service.pdok.nl/lv/bag/wfs/v2_0","https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0","https://service.pdok.nl/rws/ahn/wcs/v1_0","https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012570147"],
+);

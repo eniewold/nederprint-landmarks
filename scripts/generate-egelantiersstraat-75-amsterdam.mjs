@@ -1,0 +1,111 @@
+// Egelantiersstraat 75 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168815",
+  origin: [120600.26,487747.87],
+  groundHeight: 43.335,
+  groundSamplePoints: [[-1.765,5.381],[-2.523,5.14],[-1.006,5.622],[-2.083,6.382]],
+  groundNapM: 0.345,
+  parts: [
+  {
+    vertices: [
+      [0.163,4.584,-0.55],
+      [2.87,-3.572,-0.55],
+      [-0.153,-4.576,-0.55],
+      [-2.871,3.619,-0.55],
+      [-2.793,3.615,-0.55],
+      [-1.102,4.17,-0.55],
+      [2.218,-1.609,-0.55],
+      [-0.691,-2.954,-0.55],
+      [0.163,4.584,8.069],
+      [-1.102,4.17,11.15],
+      [1.117,-2.117,11.15],
+      [1.117,-2.117,7.253],
+      [2.218,-1.609,7.428],
+      [2.218,-1.609,8.357],
+      [-2.793,3.615,8.552],
+      [-2.871,3.619,8.445],
+      [-0.691,-2.954,6.964],
+      [-0.691,-2.954,8.253],
+      [-0.153,-4.576,6.935],
+      [2.87,-3.572,7.393],
+    ],
+    faces: [
+      [6,5,0],
+      [7,1,2],
+      [7,3,4],
+      [7,5,6],
+      [1,7,6],
+      [5,7,4],
+      [5,9,8],
+      [8,0,5],
+      [13,11,12],
+      [11,13,10],
+      [3,15,4],
+      [14,4,15],
+      [16,3,7],
+      [16,17,15],
+      [3,16,15],
+      [18,2,1],
+      [1,19,18],
+      [4,14,5],
+      [9,5,14],
+      [17,16,11],
+      [11,10,17],
+      [18,7,2],
+      [7,18,16],
+      [0,8,12],
+      [12,6,0],
+      [13,12,8],
+      [6,12,19],
+      [19,1,6],
+      [14,10,9],
+      [14,15,17],
+      [10,14,17],
+      [9,10,13],
+      [13,8,9],
+      [16,18,11],
+      [12,11,19],
+      [19,11,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.162,4.577],[-2.873,3.612]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.88,0.72],[4.07,5.85,0.65],[6.86,8.64,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.28,
+    sill: false,
+    ledge: 3.4,
+    top: {"center":1.59,"width":2.1,"peak":12.17,"eave":9.13,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-0.154,-4.583],[2.868,-3.58]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.23,0.72],[4.42,6.38,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "egelantiersstraat-75-amsterdam",
+  name: "Egelantiersstraat 75 (Amsterdam)",
+  description: "Egelantiersstraat 75 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00853/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002804?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

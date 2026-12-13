@@ -1,0 +1,55 @@
+{
+  "name": "Bloemgracht 183 (Amsterdam)",
+  "file": "bloemgracht-183-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120317.76,
+    487429.15
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 42.988,
+  "groundSamplePoints": [
+    [
+      -1.456,
+      4.09
+    ],
+    [
+      1.387,
+      5.101
+    ],
+    [
+      -4.3,
+      3.079
+    ],
+    [
+      -1.808,
+      5.079
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174738"
+  ],
+  "description": "Bloemgracht 183 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": -0.002,
+    "highestPointM": 8.13
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002958?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174738"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bloemgracht-183-amsterdam-1-1000.stl"
+  ]
+}

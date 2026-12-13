@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 62 (Amsterdam)",
+  "file": "kerkstraat-62-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120852.11,
+    486464.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.594,
+  "groundSamplePoints": [
+    [
+      5.343,
+      4.752
+    ],
+    [
+      6.015,
+      4.047
+    ],
+    [
+      6.103,
+      5.477
+    ],
+    [
+      6.775,
+      4.772
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169048"
+  ],
+  "description": "Kerkstraat 62 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.604,
+    "highestPointM": 10.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00186/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169048"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-62-amsterdam-1-1000.stl"
+  ]
+}

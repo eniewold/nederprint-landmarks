@@ -1,0 +1,56 @@
+{
+  "name": "Weteringschans 100–102 (Amsterdam)",
+  "file": "weteringschans-100102-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121491.36,
+    485816.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.06,
+  "groundSamplePoints": [
+    [
+      1.108,
+      -9.816
+    ],
+    [
+      3.562,
+      -10.062
+    ],
+    [
+      -1.346,
+      -9.569
+    ],
+    [
+      1.003,
+      -10.861
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179800"
+  ],
+  "description": "Weteringschans 100–102 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.07,
+    "highestPointM": 20.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_01407/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004862?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179800"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weteringschans-100102-amsterdam-1-1000.stl"
+  ]
+}

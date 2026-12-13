@@ -1,0 +1,110 @@
+// Vijzelstraat 77 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175165",
+  origin: [121329.73,486396.16],
+  groundHeight: 44.002,
+  groundSamplePoints: [[-11.395,3.098],[-12.033,0.308],[-10.757,5.887],[-12.419,3.332]],
+  groundNapM: 1.012,
+  parts: [
+  {
+    vertices: [
+      [-11.354,-2.777,-0.55],
+      [-8.802,8.38,-0.55],
+      [-3.127,7.082,-0.55],
+      [-3.434,5.74,-0.55],
+      [11.803,2.255,-0.55],
+      [9.558,-7.556,-0.55],
+      [1.941,-1.045,14.753],
+      [1.941,-1.045,11.142],
+      [3.268,0.316,11.14],
+      [3.268,0.316,14.734],
+      [-8.802,8.38,14.895],
+      [-11.354,-2.777,14.936],
+      [-3.434,5.74,14.823],
+      [-3.127,7.082,14.818],
+      [9.558,-7.556,14.652],
+      [11.803,2.255,14.615],
+      [5.165,-0.016,11.196],
+      [5.165,-0.016,14.708],
+      [4.94,-2.134,14.712],
+      [4.94,-2.134,11.245],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,5],
+      [1,3,0],
+      [3,5,0],
+      [8,9,7],
+      [6,7,9],
+      [10,1,0],
+      [0,11,10],
+      [2,13,3],
+      [12,3,13],
+      [1,10,13],
+      [13,2,1],
+      [14,0,5],
+      [0,14,11],
+      [4,15,5],
+      [14,5,15],
+      [9,8,16],
+      [16,17,9],
+      [7,6,19],
+      [18,19,6],
+      [17,16,19],
+      [19,18,17],
+      [3,12,15],
+      [15,4,3],
+      [8,7,19],
+      [19,16,8],
+      [13,10,12],
+      [12,6,9],
+      [11,12,10],
+      [12,9,15],
+      [6,12,11],
+      [17,15,9],
+      [6,11,14],
+      [15,17,18],
+      [18,6,14],
+      [14,15,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-8.803,8.375],[-11.355,-2.782]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 3,
+    storeys: [[0.81,3.81,0.555],[5.0,7.49,0.555],[8.42,10.92,0.555],[11.86,14.36,0.555]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.86,
+    sill: false,
+    ledge: 4.05,
+  },
+  {
+    line: [[9.556,-7.562],[11.801,2.249]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,2.75,0.693],[3.94,5.69,0.65],[6.7,8.44,0.65],[9.45,11.2,0.65],[12.21,13.95,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "vijzelstraat-77-amsterdam",
+  name: "Vijzelstraat 77 (Amsterdam)",
+  description: "Vijzelstraat 77 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01099/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005292?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

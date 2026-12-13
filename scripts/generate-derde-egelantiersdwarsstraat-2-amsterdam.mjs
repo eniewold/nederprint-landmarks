@@ -1,0 +1,111 @@
+// Derde Egelantiersdwarsstraat 2 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168292",
+  origin: [120463.6,487746.86],
+  groundHeight: 43.645,
+  groundSamplePoints: [[-2.137,3.649],[-0.874,4.076],[-3.401,3.223],[0.683,4.738]],
+  groundNapM: 0.655,
+  parts: [
+  {
+    vertices: [
+      [1.605,2.528,-0.55],
+      [2.788,2.788,-0.55],
+      [4.398,-1.307,-0.55],
+      [-2.313,-3.503,-0.55],
+      [-3.956,0.723,-0.55],
+      [-4.23,1.506,-0.55],
+      [0.825,3.213,-0.55],
+      [1.153,2.335,-0.55],
+      [3.422,1.177,-0.55],
+      [-3.206,-1.208,-0.55],
+      [0.825,3.213,7.988],
+      [-4.23,1.506,7.762],
+      [-3.956,0.723,9.099],
+      [-3.206,-1.208,12.434],
+      [1.153,2.335,9.498],
+      [-2.313,-3.503,8.408],
+      [4.398,-1.307,8.145],
+      [1.605,2.528,9.458],
+      [2.788,2.788,9.722],
+      [3.422,1.177,12.509],
+    ],
+    faces: [
+      [7,2,3],
+      [7,4,6],
+      [4,5,6],
+      [8,0,1],
+      [2,7,8],
+      [4,7,9],
+      [0,8,7],
+      [9,7,3],
+      [5,11,6],
+      [10,6,11],
+      [11,5,4],
+      [4,12,11],
+      [12,4,9],
+      [9,13,12],
+      [6,10,7],
+      [14,7,10],
+      [16,3,2],
+      [3,16,15],
+      [7,14,17],
+      [17,0,7],
+      [15,9,3],
+      [9,15,13],
+      [0,17,1],
+      [18,1,17],
+      [1,18,8],
+      [19,8,18],
+      [8,19,16],
+      [16,2,8],
+      [11,12,10],
+      [14,10,12],
+      [18,17,19],
+      [13,19,14],
+      [13,14,12],
+      [14,19,17],
+      [19,13,15],
+      [15,16,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.395,-1.296],[2.725,2.951]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,3.74,0.72],[4.82,6.61,0.58],[7.51,9.31,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 9.67,
+    sill: true,
+    ledge: 3.98,
+    top: {"center":2.28,"width":3.48,"peak":12.45,"eave":9.52,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[0.822,3.224],[-4.233,1.517]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.6,0.578],[5.68,7.96,0.578]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "derde-egelantiersdwarsstraat-2-amsterdam",
+  name: "Derde Egelantiersdwarsstraat 2 (Amsterdam)",
+  description: "Derde Egelantiersdwarsstraat 2 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00193/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002604?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

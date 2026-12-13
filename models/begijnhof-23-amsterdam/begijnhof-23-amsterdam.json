@@ -1,0 +1,55 @@
+{
+  "name": "Begijnhof 23 (Amsterdam)",
+  "file": "begijnhof-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121128.43,
+    486984.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.088,
+  "groundSamplePoints": [
+    [
+      4.781,
+      -1.976
+    ],
+    [
+      4.061,
+      -3.576
+    ],
+    [
+      5.501,
+      -0.375
+    ],
+    [
+      5.739,
+      -2.407
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175518"
+  ],
+  "description": "Begijnhof 23 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.098,
+    "highestPointM": 12.22
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002499?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175518"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "begijnhof-23-amsterdam-1-1000.stl"
+  ]
+}

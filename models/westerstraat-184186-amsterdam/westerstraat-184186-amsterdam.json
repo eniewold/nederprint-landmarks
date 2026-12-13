@@ -1,0 +1,56 @@
+{
+  "name": "Westerstraat 184–186 (Amsterdam)",
+  "file": "westerstraat-184186-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120570.37,
+    487952.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.527,
+  "groundSamplePoints": [
+    [
+      -9.09,
+      4.748
+    ],
+    [
+      -9.901,
+      7.419
+    ],
+    [
+      -8.279,
+      2.078
+    ],
+    [
+      -8.226,
+      1.674
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169677"
+  ],
+  "description": "Westerstraat 184–186 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.537,
+    "highestPointM": 19.58
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01952/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004855?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169677"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerstraat-184186-amsterdam-1-1000.stl"
+  ]
+}

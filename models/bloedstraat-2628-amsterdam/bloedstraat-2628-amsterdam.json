@@ -1,0 +1,56 @@
+{
+  "name": "Bloedstraat 26–28 (Amsterdam)",
+  "file": "bloedstraat-2628-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121793.33,
+    487312.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.636,
+  "groundSamplePoints": [
+    [
+      13.577,
+      -1.564
+    ],
+    [
+      14.284,
+      -0.119
+    ],
+    [
+      12.87,
+      -3.008
+    ],
+    [
+      14.52,
+      -2.025
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182858"
+  ],
+  "description": "Bloedstraat 26–28 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.646,
+    "highestPointM": 13.73
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02917/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002956?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182858"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bloedstraat-2628-amsterdam-1-1000.stl"
+  ]
+}

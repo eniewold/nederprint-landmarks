@@ -1,6 +1,6 @@
 // Pand bij Oudezijds Achterburgwal (179786) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012179786",
@@ -78,21 +78,35 @@ const survey = {
 const facades = [
   {
     line: [[-4.19,4.21],[-6.03,1.13]],
-    margin: 0.24,
-    bays: 2,
+    bays: 1,
+    margin: 0.42,
     entrance: 0,
-    storeys: [[0.53,3.37,0.72],[4.45,6.39,0.58],[7.29,9.22,0.58],[10.12,12.05,0.58],[12.95,14.89,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 15.53,
+    storeys: [[0.84,3.19,0.61,1,0.32],[4.21,6.13,0.61,1,0],[7.15,9.08,0.61,1,0],[10.1,12.03,0.61,1,0],[13.05,14.98,0.61,1,0]],
+    depth: 0.48,
+    bands: [3.78,15.48],
     sill: true,
-    ledge: 3.89,
+    pilasters: 0,
+  },
+  {
+    line: [[4.056,-4.266],[5.958,-0.99]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.77,0.61,1,0.34],[4.79,7.11,0.61,1,0],[8.13,10.44,0.61,1,0],[11.46,13.78,0.61,1,0]],
+    depth: 0.36,
+    bands: [14.28],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "pand-bij-oudezijds-achterburgwal-179786-amsterdam",
   name: "Pand bij Oudezijds Achterburgwal (179786)",
-  description: "De gevel aan de waterzijde is circa 3,59 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 5 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01369/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

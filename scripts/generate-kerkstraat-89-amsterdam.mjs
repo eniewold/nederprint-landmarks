@@ -1,0 +1,111 @@
+// Kerkstraat 89 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177143",
+  origin: [120922.85,486421.48],
+  groundHeight: 44.682,
+  groundSamplePoints: [[-3.601,-3.514],[-2.741,-4.403],[-4.356,-4.243],[-3.496,-5.133]],
+  groundNapM: 1.692,
+  parts: [
+  {
+    vertices: [
+      [-0.91,-4.37,-0.55],
+      [-4.351,-0.81,-0.55],
+      [0.886,4.329,-0.55],
+      [4.358,0.783,-0.55],
+      [1.85,-1.669,-0.55],
+      [-1.872,-3.373,-0.55],
+      [-3.448,-1.745,-0.55],
+      [-1.612,1.877,-0.55],
+      [4.358,0.783,9.1],
+      [0.886,4.329,9.079],
+      [-1.612,1.877,13.59],
+      [-4.351,-0.81,8.579],
+      [-1.872,-3.373,8.577],
+      [-0.91,-4.37,8.577],
+      [-3.448,-1.745,10.778],
+      [-3.448,-1.745,8.578],
+      [-1.872,-3.373,10.841],
+      [-0.699,-2.019,10.908],
+      [1.85,-1.669,13.621],
+      [-1.92,-0.811,10.859],
+    ],
+    faces: [
+      [7,3,4],
+      [4,0,5],
+      [7,6,1],
+      [3,7,2],
+      [7,5,6],
+      [5,7,4],
+      [2,9,3],
+      [8,3,9],
+      [7,10,9],
+      [9,2,7],
+      [1,11,7],
+      [10,7,11],
+      [12,5,0],
+      [0,13,12],
+      [12,6,5],
+      [12,16,14],
+      [6,12,15],
+      [15,12,14],
+      [12,17,16],
+      [8,4,3],
+      [4,8,18],
+      [13,0,4],
+      [4,18,13],
+      [14,19,15],
+      [15,1,6],
+      [1,15,11],
+      [9,10,8],
+      [18,8,10],
+      [16,17,19],
+      [19,14,16],
+      [12,13,17],
+      [11,15,19],
+      [18,17,13],
+      [10,11,19],
+      [17,18,19],
+      [10,19,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.35,-0.796],[-0.91,-4.355]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.28,0.538],[4.36,6.03,0.538],[6.93,8.6,0.538]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 9.24,
+    sill: true,
+    ledge: 3.8,
+    top: {"center":2.47,"width":3.87,"peak":11.63,"eave":9.09,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[4.358,0.798],[0.887,4.342]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.47,0.539],[4.55,6.36,0.539],[7.26,9.07,0.539]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-89-amsterdam",
+  name: "Kerkstraat 89 (Amsterdam)",
+  description: "Kerkstraat 89 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_0954_Track17_Sphere_00031/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

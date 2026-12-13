@@ -1,0 +1,56 @@
+{
+  "name": "Hartenstraat 5 (Amsterdam)",
+  "file": "hartenstraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120900.86,
+    487262.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.703,
+  "groundSamplePoints": [
+    [
+      0.626,
+      9.962
+    ],
+    [
+      2.004,
+      9.89
+    ],
+    [
+      -0.751,
+      10.033
+    ],
+    [
+      0.681,
+      11.01
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177233"
+  ],
+  "description": "Hartenstraat 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.713,
+    "highestPointM": 14.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01111/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003346?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177233"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hartenstraat-5-amsterdam-1-1000.stl"
+  ]
+}

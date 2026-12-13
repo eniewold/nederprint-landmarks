@@ -1,0 +1,54 @@
+{
+  "name": "Sint Nicolaasstraat 50–62 (Amsterdam)",
+  "file": "sint-nicolaasstraat-5062-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121313.6,
+    487568.31
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.91,
+  "groundSamplePoints": [
+    [
+      -3.135,
+      5.977
+    ],
+    [
+      -2.849,
+      4.905
+    ],
+    [
+      -3.548,
+      7.682
+    ],
+    [
+      -2.723,
+      4.272
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100093081"
+  ],
+  "description": "Sint Nicolaasstraat 50–62 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.92,
+    "highestPointM": 13.42
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/12/29/TMX7316010203-002360/pano_0001_000048/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005017?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "sint-nicolaasstraat-5062-amsterdam-1-1000.stl"
+  ]
+}

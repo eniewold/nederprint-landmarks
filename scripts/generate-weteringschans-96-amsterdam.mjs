@@ -1,0 +1,110 @@
+// Weteringschans 96 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179720",
+  origin: [121472.54,485819.26],
+  groundHeight: 44.332,
+  groundSamplePoints: [[0.94,8.288],[-1.235,8.505],[3.115,8.072],[1.044,9.333]],
+  groundNapM: 1.342,
+  parts: [
+  {
+    vertices: [
+      [-3.544,7.38,-0.55],
+      [5.158,6.515,-0.55],
+      [3.85,-6.497,-0.55],
+      [0.462,-6.156,-0.55],
+      [0.318,-7.595,-0.55],
+      [-4.995,-7.061,-0.55],
+      [-4.828,-5.398,-0.55],
+      [-3.144,7.341,-0.55],
+      [5.158,6.515,16.693],
+      [-3.144,7.341,14.483],
+      [-3.144,7.341,16.678],
+      [0.318,-7.595,16.35],
+      [0.462,-6.156,16.383],
+      [3.85,-6.497,16.389],
+      [-4.995,-7.061,16.341],
+      [-3.544,7.38,14.269],
+      [-4.828,-5.398,14.061],
+      [-4.472,-5.423,14.252],
+      [-4.472,-5.423,16.38],
+      [-4.828,-5.398,16.379],
+    ],
+    faces: [
+      [6,0,7],
+      [3,1,2],
+      [3,4,5],
+      [3,6,7],
+      [1,3,7],
+      [6,3,5],
+      [9,10,8],
+      [1,7,9],
+      [9,8,1],
+      [3,12,11],
+      [11,4,3],
+      [12,3,2],
+      [2,13,12],
+      [1,8,13],
+      [13,2,1],
+      [14,5,4],
+      [4,11,14],
+      [16,0,6],
+      [0,16,15],
+      [18,9,17],
+      [9,18,10],
+      [0,15,7],
+      [9,7,15],
+      [16,19,17],
+      [18,17,19],
+      [16,6,5],
+      [16,14,19],
+      [14,16,5],
+      [9,15,17],
+      [16,17,15],
+      [8,10,12],
+      [12,13,8],
+      [14,11,18],
+      [18,19,14],
+      [18,12,10],
+      [12,18,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.157,6.512],[-3.544,7.378]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.25,3.37,0.522],[4.45,6.59,0.522],[7.49,9.63,0.522],[10.53,12.67,0.522],[13.93,16.07,0.522]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 16.63,
+    sill: true,
+    ledge: 4.17,
+  },
+  {
+    line: [[0.462,-6.158],[3.849,-6.499]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.58,0.72],[4.66,6.75,0.58],[7.65,9.74,0.58],[10.64,12.73,0.58],[13.63,15.72,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "weteringschans-96-amsterdam",
+  name: "Weteringschans 96 (Amsterdam)",
+  description: "Weteringschans 96 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00628/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004862?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

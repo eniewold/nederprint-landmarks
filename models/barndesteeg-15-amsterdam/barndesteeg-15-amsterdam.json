@@ -1,0 +1,56 @@
+{
+  "name": "Barndesteeg 15 (Amsterdam)",
+  "file": "barndesteeg-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121751.91,
+    487284.71
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.687,
+  "groundSamplePoints": [
+    [
+      4.629,
+      8.667
+    ],
+    [
+      5.965,
+      7.955
+    ],
+    [
+      3.294,
+      9.379
+    ],
+    [
+      5.123,
+      9.594
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171709"
+  ],
+  "description": "Barndesteeg 15 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.697,
+    "highestPointM": 17.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001662/pano_0000_000268/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002478?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171709"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "barndesteeg-15-amsterdam-1-1000.stl"
+  ]
+}

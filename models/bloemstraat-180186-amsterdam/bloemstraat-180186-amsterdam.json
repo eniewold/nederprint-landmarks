@@ -1,0 +1,56 @@
+{
+  "name": "Bloemstraat 180–186 (Amsterdam)",
+  "file": "bloemstraat-180186-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120302.19,
+    487403.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.42,
+  "groundSamplePoints": [
+    [
+      2.525,
+      -6.766
+    ],
+    [
+      6.632,
+      -5.275
+    ],
+    [
+      -1.583,
+      -8.258
+    ],
+    [
+      2.883,
+      -7.753
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174740"
+  ],
+  "description": "Bloemstraat 180–186 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.43,
+    "highestPointM": 11.09
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00566/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002959?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174740"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bloemstraat-180186-amsterdam-1-1000.stl"
+  ]
+}

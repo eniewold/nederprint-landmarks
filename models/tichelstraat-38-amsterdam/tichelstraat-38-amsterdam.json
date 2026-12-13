@@ -1,0 +1,56 @@
+{
+  "name": "Tichelstraat 38 (Amsterdam)",
+  "file": "tichelstraat-38-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120525.69,
+    487969.2
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.393,
+  "groundSamplePoints": [
+    [
+      6.707,
+      2.021
+    ],
+    [
+      6.302,
+      3.066
+    ],
+    [
+      7.112,
+      0.976
+    ],
+    [
+      7.686,
+      2.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173077"
+  ],
+  "description": "Tichelstraat 38 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.403,
+    "highestPointM": 9.21
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00218/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005116?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173077"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tichelstraat-38-amsterdam-1-1000.stl"
+  ]
+}

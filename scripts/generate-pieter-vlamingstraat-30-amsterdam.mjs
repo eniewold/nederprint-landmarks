@@ -1,6 +1,6 @@
 // Pieter Vlamingstraat 30 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012075601",
@@ -65,22 +65,36 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[0.649,5.945],[-4.1,4.379]],
-    margin: 0.24,
+    line: [[0.645,5.945],[-4.103,4.379]],
     bays: 2,
-    entrance: 0,
-    storeys: [[0.53,3.71,0.72],[4.79,6.91,0.58],[7.81,9.92,0.58],[10.82,12.94,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 13.58,
-    sill: true,
-    ledge: 4.23,
+    margin: 0.54,
+    entrance: 1,
+    storeys: [[0.81,3.5,0.57,2,0.37],[4.52,6.62,0.57,2,0],[7.64,9.75,0.57,2,0],[10.77,12.88,0.57,2,0]],
+    depth: 0.29,
+    bands: [13.38],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[-0.648,-5.96],[4.094,-4.376]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.5,0.57,2,0.37],[4.52,6.62,0.57,2,0],[7.64,9.75,0.57,2,0],[10.77,12.88,0.57,2,0]],
+    depth: 0.29,
+    bands: [13.38],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "pieter-vlamingstraat-30-amsterdam",
   name: "Pieter Vlamingstraat 30",
-  description: "De gevel aan de waterzijde is circa 5,0 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003675/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003675/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003672/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00834/equirectangular/panorama_4000.jpg"],
 });

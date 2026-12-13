@@ -1,0 +1,55 @@
+{
+  "name": "Grote Bickersstraat 23 (Amsterdam)",
+  "file": "grote-bickersstraat-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121077.58,
+    488620.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.549,
+  "groundSamplePoints": [
+    [
+      6.234,
+      -0.571
+    ],
+    [
+      6.102,
+      -1.681
+    ],
+    [
+      6.367,
+      0.539
+    ],
+    [
+      7.277,
+      -0.696
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175766"
+  ],
+  "description": "Grote Bickersstraat 23 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.559,
+    "highestPointM": 12.98
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003764?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175766"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "grote-bickersstraat-23-amsterdam-1-1000.stl"
+  ]
+}

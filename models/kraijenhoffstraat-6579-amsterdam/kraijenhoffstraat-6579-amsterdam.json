@@ -1,0 +1,56 @@
+{
+  "name": "Kraijenhoffstraat 65–79 (Amsterdam)",
+  "file": "kraijenhoffstraat-6579-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123750.65,
+    486845.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.98,
+  "groundSamplePoints": [
+    [
+      3.98,
+      -4.017
+    ],
+    [
+      1.889,
+      -6.094
+    ],
+    [
+      6.07,
+      -1.94
+    ],
+    [
+      4.72,
+      -4.762
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170572"
+  ],
+  "description": "Kraijenhoffstraat 65–79 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.99,
+    "highestPointM": 16.08
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00092/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004056?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170572"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kraijenhoffstraat-6579-amsterdam-1-1000.stl"
+  ]
+}

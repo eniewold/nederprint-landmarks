@@ -1,0 +1,57 @@
+{
+  "name": "Tichelstraat 32 (Amsterdam)",
+  "file": "tichelstraat-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120519.1,
+    487980.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.486,
+  "groundSamplePoints": [
+    [
+      9.156,
+      3.106
+    ],
+    [
+      9.521,
+      2.116
+    ],
+    [
+      8.791,
+      4.096
+    ],
+    [
+      10.141,
+      3.47
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173065"
+  ],
+  "description": "Tichelstraat 32 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.496,
+    "highestPointM": 11.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00221/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005116?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173065"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tichelstraat-32-amsterdam-1-1000.stl"
+  ]
+}

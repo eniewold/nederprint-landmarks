@@ -1,0 +1,110 @@
+// Tuinstraat 27 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169447",
+  origin: [120768.09,487846.92],
+  groundHeight: 43.706,
+  groundSamplePoints: [[-2.704,6.92],[-3.725,6.58],[-1.683,7.259],[-3.035,7.916]],
+  groundNapM: 0.716,
+  parts: [
+  {
+    vertices: [
+      [4.284,-4.812,-0.55],
+      [0.303,-6.425,-0.55],
+      [-4.32,4.968,-0.55],
+      [-0.235,6.323,-0.55],
+      [3.52,-2.929,-0.55],
+      [-0.172,-5.253,-0.55],
+      [-3.268,2.377,-0.55],
+      [0.521,4.463,-0.55],
+      [-0.172,-5.253,11.43],
+      [-0.172,-5.253,5.834],
+      [3.52,-2.929,5.852],
+      [3.52,-2.929,11.463],
+      [4.284,-4.812,5.838],
+      [0.303,-6.425,5.825],
+      [-4.32,4.968,8.483],
+      [-3.268,2.377,8.597],
+      [0.521,4.463,11.436],
+      [0.521,4.463,8.884],
+      [-3.268,2.377,11.401],
+      [-0.235,6.323,8.802],
+    ],
+    faces: [
+      [7,2,3],
+      [0,5,4],
+      [5,0,1],
+      [2,7,6],
+      [6,4,5],
+      [4,6,7],
+      [8,9,10],
+      [10,11,8],
+      [4,10,12],
+      [12,0,4],
+      [13,5,1],
+      [5,13,9],
+      [14,2,6],
+      [6,15,14],
+      [15,18,17],
+      [16,17,18],
+      [2,14,3],
+      [19,3,14],
+      [13,1,0],
+      [0,12,13],
+      [9,6,5],
+      [15,8,18],
+      [6,9,15],
+      [8,15,9],
+      [3,19,7],
+      [17,7,19],
+      [17,16,11],
+      [4,7,10],
+      [17,11,10],
+      [17,10,7],
+      [10,9,12],
+      [13,12,9],
+      [14,15,17],
+      [17,19,14],
+      [18,8,11],
+      [11,16,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.236,6.317],[-4.321,4.96]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.63,0.72],[3.82,5.35,0.65],[6.36,7.89,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.53,
+    sill: false,
+    ledge: 3.15,
+  },
+  {
+    line: [[0.302,-6.432],[4.282,-4.818]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.62,0.72],[3.81,5.15,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tuinstraat-27-amsterdam",
+  name: "Tuinstraat 27 (Amsterdam)",
+  description: "Tuinstraat 27 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00926/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005159?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

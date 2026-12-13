@@ -1,0 +1,55 @@
+{
+  "name": "Lindengracht 161 (Amsterdam)",
+  "file": "lindengracht-161-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120686.53,
+    488097.54
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.607,
+  "groundSamplePoints": [
+    [
+      -3.926,
+      -0.951
+    ],
+    [
+      -4.158,
+      0.001
+    ],
+    [
+      -3.695,
+      -1.903
+    ],
+    [
+      -4.947,
+      -1.199
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173723"
+  ],
+  "description": "Lindengracht 161 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.617,
+    "highestPointM": 10.63
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173723"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-161-amsterdam-1-1000.stl"
+  ]
+}

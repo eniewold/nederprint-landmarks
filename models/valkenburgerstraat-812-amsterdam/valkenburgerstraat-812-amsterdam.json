@@ -1,0 +1,56 @@
+{
+  "name": "Valkenburgerstraat 8–12 (Amsterdam)",
+  "file": "valkenburgerstraat-812-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122405.55,
+    487062
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.946,
+  "groundSamplePoints": [
+    [
+      1.262,
+      -8.07
+    ],
+    [
+      -1.425,
+      -9.725
+    ],
+    [
+      3.95,
+      -6.415
+    ],
+    [
+      1.813,
+      -8.964
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170564"
+  ],
+  "description": "Valkenburgerstraat 8–12 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.956,
+    "highestPointM": 20.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03456/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005255?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170564"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "valkenburgerstraat-812-amsterdam-1-1000.stl"
+  ]
+}

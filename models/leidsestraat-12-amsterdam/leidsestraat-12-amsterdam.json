@@ -1,0 +1,56 @@
+{
+  "name": "Leidsestraat 12 (Amsterdam)",
+  "file": "leidsestraat-12-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120962.65,
+    486642.93
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.571,
+  "groundSamplePoints": [
+    [
+      6.99,
+      -8.807
+    ],
+    [
+      7.81,
+      -8.146
+    ],
+    [
+      6.17,
+      -9.467
+    ],
+    [
+      7.649,
+      -9.624
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171601"
+  ],
+  "description": "Leidsestraat 12 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.581,
+    "highestPointM": 11.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00664/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004157?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171601"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsestraat-12-amsterdam-1-1000.stl"
+  ]
+}

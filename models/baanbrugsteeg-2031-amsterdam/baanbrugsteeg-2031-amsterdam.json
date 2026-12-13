@@ -1,0 +1,55 @@
+{
+  "name": "Baanbrugsteeg 20–31 (Amsterdam)",
+  "file": "baanbrugsteeg-2031-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120787.6,
+    488535.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.826,
+  "groundSamplePoints": [
+    [
+      2.344,
+      -2.288
+    ],
+    [
+      4.304,
+      -0.196
+    ],
+    [
+      0.384,
+      -4.381
+    ],
+    [
+      3.11,
+      -3.006
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172647"
+  ],
+  "description": "Baanbrugsteeg 20–31 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.836,
+    "highestPointM": 13.85
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002771?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172647"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "baanbrugsteeg-2031-amsterdam-1-1000.stl"
+  ]
+}

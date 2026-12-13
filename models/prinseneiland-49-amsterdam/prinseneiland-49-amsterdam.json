@@ -1,0 +1,56 @@
+{
+  "name": "Prinseneiland 49 (Amsterdam)",
+  "file": "prinseneiland-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120953.15,
+    488844.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.099,
+  "groundSamplePoints": [
+    [
+      0.202,
+      8.72
+    ],
+    [
+      2.976,
+      8.942
+    ],
+    [
+      -2.573,
+      8.497
+    ],
+    [
+      0.118,
+      9.766
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167863"
+  ],
+  "description": "Prinseneiland 49 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.109,
+    "highestPointM": 14.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00677/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004579?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167863"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinseneiland-49-amsterdam-1-1000.stl"
+  ]
+}

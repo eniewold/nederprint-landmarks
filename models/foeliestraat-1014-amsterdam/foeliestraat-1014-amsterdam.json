@@ -1,0 +1,56 @@
+{
+  "name": "Foeliestraat 10–14 (Amsterdam)",
+  "file": "foeliestraat-1014-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122491.95,
+    487158.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.522,
+  "groundSamplePoints": [
+    [
+      7.756,
+      -6.214
+    ],
+    [
+      11.588,
+      -1.992
+    ],
+    [
+      3.923,
+      -10.437
+    ],
+    [
+      8.533,
+      -6.92
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012164962"
+  ],
+  "description": "Foeliestraat 10–14 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.532,
+    "highestPointM": 17.92
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03429/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002890?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012164962"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "foeliestraat-1014-amsterdam-1-1000.stl"
+  ]
+}

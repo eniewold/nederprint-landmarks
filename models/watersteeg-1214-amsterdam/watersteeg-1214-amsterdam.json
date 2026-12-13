@@ -1,0 +1,55 @@
+{
+  "name": "Watersteeg 12–14 (Amsterdam)",
+  "file": "watersteeg-1214-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121230.52,
+    486968.38
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.193,
+  "groundSamplePoints": [
+    [
+      -0.735,
+      -3.874
+    ],
+    [
+      -5.681,
+      -3.193
+    ],
+    [
+      4.211,
+      -4.555
+    ],
+    [
+      -0.879,
+      -4.914
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176771"
+  ],
+  "description": "Watersteeg 12–14 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.203,
+    "highestPointM": 18.3
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004827?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176771"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "watersteeg-1214-amsterdam-1-1000.stl"
+  ]
+}

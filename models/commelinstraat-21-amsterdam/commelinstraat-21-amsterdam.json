@@ -1,0 +1,53 @@
+{
+  "name": "Commelinstraat 21 (Amsterdam)",
+  "file": "commelinstraat-21-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123502.96,
+    486293.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.1,
+  "groundSamplePoints": [
+    [
+      5.915,
+      -3.575
+    ],
+    [
+      6.911,
+      -3.241
+    ],
+    [
+      4.234,
+      1.439
+    ],
+    [
+      5.229,
+      1.773
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012153383"
+  ],
+  "description": "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.11,
+    "highestPointM": 18.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-16_10-54-06_01378/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "commelinstraat-21-amsterdam-1-1000.stl"
+  ]
+}

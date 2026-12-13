@@ -1,0 +1,55 @@
+{
+  "name": "Tweede Tuindwarsstraat 10 (Amsterdam)",
+  "file": "tweede-tuindwarsstraat-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120574.92,
+    487815.15
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.044,
+  "groundSamplePoints": [
+    [
+      -11.417,
+      -3.843
+    ],
+    [
+      -11.901,
+      -2.475
+    ],
+    [
+      -10.933,
+      -5.211
+    ],
+    [
+      -12.407,
+      -4.193
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172672"
+  ],
+  "description": "Tweede Tuindwarsstraat 10 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.054,
+    "highestPointM": 14.13
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002597?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172672"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-tuindwarsstraat-10-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Jan Witheijnstraat 45–65 (Amsterdam)",
+  "file": "jan-witheijnstraat-4565-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123414.48,
+    487327.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.409,
+  "groundSamplePoints": [
+    [
+      6.898,
+      4.999
+    ],
+    [
+      8.643,
+      3.992
+    ],
+    [
+      5.152,
+      6.006
+    ],
+    [
+      7.422,
+      5.909
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181600"
+  ],
+  "description": "Jan Witheijnstraat 45–65 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.419,
+    "highestPointM": 13.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01068/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001565?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181600"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jan-witheijnstraat-4565-amsterdam-1-1000.stl"
+  ]
+}

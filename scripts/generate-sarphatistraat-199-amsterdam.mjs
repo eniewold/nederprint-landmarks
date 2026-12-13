@@ -1,0 +1,111 @@
+// Sarphatistraat 199 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181385",
+  origin: [122839.34,486211.05],
+  groundHeight: 44.439,
+  groundSamplePoints: [[2.538,-7.693],[1.004,-8.2],[4.073,-7.187],[2.867,-8.691]],
+  groundNapM: 1.449,
+  parts: [
+  {
+    vertices: [
+      [-5.184,5.408,-0.55],
+      [0.954,7.431,-0.55],
+      [5.182,-5.4,-0.55],
+      [-0.956,-7.424,-0.55],
+      [1.307,6.361,-0.55],
+      [4.521,-3.396,-0.55],
+      [1.249,-6.697,-0.55],
+      [-4.857,4.413,-0.55],
+      [0.954,7.431,13.973],
+      [-5.184,5.408,14.017],
+      [-4.857,4.413,13.984],
+      [4.521,-3.396,17.127],
+      [1.307,6.361,13.937],
+      [1.307,6.361,16.946],
+      [5.182,-5.4,14.129],
+      [-4.857,4.413,17.012],
+      [-0.956,-7.424,17.232],
+      [1.249,-6.697,17.207],
+      [1.249,-6.697,14.258],
+      [2.32,-4.157,17.152],
+    ],
+    faces: [
+      [5,2,6],
+      [6,3,7],
+      [7,0,1],
+      [7,4,5],
+      [5,6,7],
+      [4,7,1],
+      [0,9,8],
+      [8,1,0],
+      [10,0,7],
+      [0,10,9],
+      [12,13,11],
+      [5,4,12],
+      [12,11,5],
+      [1,8,12],
+      [12,4,1],
+      [5,11,14],
+      [14,2,5],
+      [10,7,3],
+      [10,16,15],
+      [16,10,3],
+      [18,19,17],
+      [18,3,6],
+      [18,17,16],
+      [3,18,16],
+      [10,15,13],
+      [13,12,10],
+      [14,6,2],
+      [6,14,18],
+      [8,9,10],
+      [10,12,8],
+      [19,11,13],
+      [16,17,19],
+      [13,15,19],
+      [16,19,15],
+      [19,14,11],
+      [14,19,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.954,-7.424],[5.184,-5.399]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.81,0.663],[4.0,5.8,0.65],[6.81,8.61,0.65],[9.62,11.43,0.65],[12.44,14.24,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.88,
+    sill: false,
+    ledge: 3.33,
+    top: {"center":3.23,"width":5.38,"peak":17.27,"eave":14.73,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[0.957,7.431],[-5.182,5.408]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.3,0.663],[4.49,6.75,0.65],[7.76,10.02,0.65],[11.03,13.29,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sarphatistraat-199-amsterdam",
+  name: "Sarphatistraat 199 (Amsterdam)",
+  description: "Sarphatistraat 199 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00174/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004461?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

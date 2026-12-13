@@ -1,0 +1,54 @@
+{
+  "name": "Pand 12247432 (Amsterdam)",
+  "file": "pand-12247432-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122469.99,
+    486307.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.052,
+  "groundSamplePoints": [
+    [
+      0.77,
+      -2.61
+    ],
+    [
+      1.972,
+      -2.253
+    ],
+    [
+      -0.432,
+      -2.968
+    ],
+    [
+      1.069,
+      -3.617
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012247432"
+  ],
+  "description": "Pand 12247432 in Amsterdam. Bouwvolume met het gemeten dakprofiel.",
+  "realWorld": {
+    "groundNapM": 1.062,
+    "highestPointM": 2.4
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012247432"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12247432-amsterdam-1-1000.stl"
+  ]
+}

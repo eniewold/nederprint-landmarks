@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwegrachtje 6 (Amsterdam)",
+  "file": "nieuwegrachtje-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122398.02,
+    487081.2
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.787,
+  "groundSamplePoints": [
+    [
+      4.633,
+      4.974
+    ],
+    [
+      3.866,
+      5.687
+    ],
+    [
+      5.401,
+      4.262
+    ],
+    [
+      5.348,
+      5.744
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181206"
+  ],
+  "description": "Nieuwegrachtje 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.797,
+    "highestPointM": 13.47
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003869?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181206"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwegrachtje-6-amsterdam-1-1000.stl"
+  ]
+}

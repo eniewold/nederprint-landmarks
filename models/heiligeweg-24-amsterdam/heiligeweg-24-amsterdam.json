@@ -1,0 +1,56 @@
+{
+  "name": "Heiligeweg 24 (Amsterdam)",
+  "file": "heiligeweg-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121192.27,
+    486772.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.096,
+  "groundSamplePoints": [
+    [
+      3.392,
+      -6.984
+    ],
+    [
+      4.605,
+      -6.293
+    ],
+    [
+      2.178,
+      -7.674
+    ],
+    [
+      3.911,
+      -7.896
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176059"
+  ],
+  "description": "Heiligeweg 24 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.106,
+    "highestPointM": 15.08
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track02_Sphere_00193/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003360?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176059"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "heiligeweg-24-amsterdam-1-1000.stl"
+  ]
+}

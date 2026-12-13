@@ -1,0 +1,56 @@
+{
+  "name": "Rozengracht 193 (Amsterdam)",
+  "file": "rozengracht-193-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120307.4,
+    487276.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.739,
+  "groundSamplePoints": [
+    [
+      -15.473,
+      24.689
+    ],
+    [
+      -16.491,
+      24.287
+    ],
+    [
+      -14.455,
+      25.091
+    ],
+    [
+      -15.858,
+      25.666
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174568"
+  ],
+  "description": "Rozengracht 193 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.749,
+    "highestPointM": 20.7
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track18_Sphere_00195/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174568"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-193-amsterdam-1-1000.stl"
+  ]
+}

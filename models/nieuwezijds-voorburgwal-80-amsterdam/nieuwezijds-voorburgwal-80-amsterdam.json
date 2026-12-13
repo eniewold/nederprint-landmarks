@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwezijds Voorburgwal 80 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-80-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121334.27,
+    487689.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.992,
+  "groundSamplePoints": [
+    [
+      5.787,
+      -4.258
+    ],
+    [
+      5.101,
+      -5.097
+    ],
+    [
+      6.473,
+      -3.419
+    ],
+    [
+      6.6,
+      -4.923
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175109"
+  ],
+  "description": "Nieuwezijds Voorburgwal 80 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.002,
+    "highestPointM": 11.72
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250109_1300_Track05_Sphere_00053/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175109"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-80-amsterdam-1-1000.stl"
+  ]
+}

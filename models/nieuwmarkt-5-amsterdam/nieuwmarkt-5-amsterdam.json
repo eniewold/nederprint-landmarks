@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwmarkt 5 (Amsterdam)",
+  "file": "nieuwmarkt-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121896.36,
+    487299.84
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.776,
+  "groundSamplePoints": [
+    [
+      -7.451,
+      7.42
+    ],
+    [
+      -7.746,
+      6.467
+    ],
+    [
+      -7.156,
+      8.374
+    ],
+    [
+      -8.454,
+      7.731
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181820"
+  ],
+  "description": "Nieuwmarkt 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.786,
+    "highestPointM": 11.94
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003878?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181820"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwmarkt-5-amsterdam-1-1000.stl"
+  ]
+}

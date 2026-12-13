@@ -1,0 +1,110 @@
+// Oudezijds Achterburgwal 107 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178204",
+  origin: [121744.33,487245.92],
+  groundHeight: 43.71,
+  groundSamplePoints: [[-3.242,1.857],[-3.992,0.554],[-2.491,3.16],[-4.152,2.381]],
+  groundNapM: 0.72,
+  parts: [
+  {
+    vertices: [
+      [-0.571,3.789,-0.55],
+      [3.56,1.429,-0.55],
+      [0.584,-3.78,-0.55],
+      [-3.573,-1.424,-0.55],
+      [0.787,-3.425,-0.55],
+      [-2.291,0.801,-0.55],
+      [-1.921,0.58,12.166],
+      [-1.921,0.58,10.256],
+      [-2.039,0.456,10.254],
+      [-2.039,0.456,12.193],
+      [-2.291,0.801,10.248],
+      [-2.291,0.801,12.16],
+      [-3.573,-1.424,12.591],
+      [-0.571,3.789,10.264],
+      [-1.849,0.195,12.218],
+      [-1.849,0.195,10.259],
+      [3.56,1.429,10.349],
+      [0.584,-3.78,12.636],
+      [0.787,-3.425,10.324],
+      [0.787,-3.425,12.567],
+    ],
+    faces: [
+      [3,4,2],
+      [4,3,5],
+      [5,0,1],
+      [4,5,1],
+      [6,7,8],
+      [8,9,6],
+      [10,11,8],
+      [9,8,11],
+      [10,5,3],
+      [10,12,11],
+      [12,10,3],
+      [10,0,5],
+      [0,10,13],
+      [7,6,15],
+      [14,15,6],
+      [0,13,1],
+      [16,1,13],
+      [12,3,2],
+      [2,17,12],
+      [18,19,17],
+      [2,4,18],
+      [18,17,2],
+      [15,14,18],
+      [19,18,14],
+      [1,16,18],
+      [18,4,1],
+      [12,17,19],
+      [9,11,12],
+      [14,6,9],
+      [12,19,14],
+      [14,9,12],
+      [7,15,16],
+      [10,8,7],
+      [16,13,7],
+      [18,16,15],
+      [10,7,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.559,1.429],[-0.571,3.789]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.7,0.515],[4.78,6.74,0.515],[7.64,9.6,0.515]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.24,
+    sill: true,
+    ledge: 4.22,
+  },
+  {
+    line: [[-0.571,3.789],[-3.573,-1.423]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.69,0.634],[4.77,6.73,0.58],[7.63,9.59,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oudezijds-achterburgwal-107-amsterdam",
+  name: "Oudezijds Achterburgwal 107 (Amsterdam)",
+  description: "Oudezijds Achterburgwal 107 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004693?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

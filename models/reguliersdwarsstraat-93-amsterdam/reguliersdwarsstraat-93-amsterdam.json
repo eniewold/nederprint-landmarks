@@ -1,0 +1,56 @@
+{
+  "name": "Reguliersdwarsstraat 93 (Amsterdam)",
+  "file": "reguliersdwarsstraat-93-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121395.03,
+    486583.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.686,
+  "groundSamplePoints": [
+    [
+      -1.864,
+      -8.415
+    ],
+    [
+      -3.716,
+      -7.97
+    ],
+    [
+      -0.012,
+      -8.86
+    ],
+    [
+      -2.109,
+      -9.436
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179388"
+  ],
+  "description": "Reguliersdwarsstraat 93 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.696,
+    "highestPointM": 15.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01707/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004628?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179388"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersdwarsstraat-93-amsterdam-1-1000.stl"
+  ]
+}

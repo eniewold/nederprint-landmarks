@@ -1,0 +1,111 @@
+// Egelantiersstraat 33 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173620",
+  origin: [120695.3,487779.29],
+  groundHeight: 43.486,
+  groundSamplePoints: [[-2.091,6.004],[-3.234,5.627],[-0.948,6.38],[-2.42,7.001]],
+  groundNapM: 0.496,
+  parts: [
+  {
+    vertices: [
+      [0.619,5.483,-0.55],
+      [3.802,-3.542,-0.55],
+      [0.791,-4.5,-0.55],
+      [0.961,-4.998,-0.55],
+      [-0.599,-5.529,-0.55],
+      [-3.953,3.975,-0.55],
+      [0.5,5.513,-0.55],
+      [0.528,5.452,-0.55],
+      [1.573,-4.251,-0.55],
+      [-1.643,4.773,-0.55],
+      [0.528,5.452,8.407],
+      [0.5,5.513,8.416],
+      [0.619,5.483,8.246],
+      [0.961,-4.998,11.044],
+      [0.791,-4.5,11.048],
+      [-0.599,-5.529,8.426],
+      [-1.643,4.773,12.252],
+      [1.573,-4.251,12.351],
+      [-3.953,3.975,8.373],
+      [3.802,-3.542,8.398],
+    ],
+    faces: [
+      [7,1,8],
+      [2,3,4],
+      [2,5,9],
+      [9,6,7],
+      [1,7,0],
+      [5,2,4],
+      [9,7,8],
+      [8,2,9],
+      [6,11,10],
+      [10,7,6],
+      [7,10,12],
+      [12,0,7],
+      [2,14,13],
+      [13,3,2],
+      [15,4,3],
+      [3,13,15],
+      [9,16,11],
+      [11,6,9],
+      [14,2,8],
+      [8,17,14],
+      [18,5,4],
+      [4,15,18],
+      [19,8,1],
+      [8,19,17],
+      [5,18,9],
+      [16,9,18],
+      [0,12,1],
+      [19,1,12],
+      [14,18,15],
+      [15,13,14],
+      [18,17,16],
+      [17,18,14],
+      [16,17,19],
+      [10,11,16],
+      [19,12,10],
+      [10,16,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.617,5.475],[-3.954,3.968]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.74,3.04,0.522],[3.75,5.48,0.522],[6.49,8.23,0.522]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.15,
+    sill: false,
+    ledge: 3.36,
+    top: {"center":2.41,"width":3.73,"peak":13.78,"eave":9.0,"form":"hals","depth":0.17},
+  },
+  {
+    line: [[-0.601,-5.536],[3.955,-3.987]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.86,0.522],[4.05,5.82,0.522],[6.83,8.59,0.522]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "egelantiersstraat-33-amsterdam",
+  name: "Egelantiersstraat 33 (Amsterdam)",
+  description: "Egelantiersstraat 33 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00872/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002804?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

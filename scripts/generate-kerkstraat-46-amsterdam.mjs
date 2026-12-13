@@ -1,0 +1,107 @@
+// Kerkstraat 46 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012571532",
+  origin: [120825.11,486495.68],
+  groundHeight: 44.581,
+  groundSamplePoints: [[3.786,3.222],[3.006,4.032],[4.567,2.412],[4.542,3.951]],
+  groundNapM: 1.591,
+  parts: [
+  {
+    vertices: [
+      [-1.482,-4.041,-0.55],
+      [-4.198,-0.475,-0.55],
+      [1.253,3.892,-0.55],
+      [4.376,0.65,-0.55],
+      [-0.11,-2.943,-0.55],
+      [-2.882,-2.203,-0.55],
+      [-2.768,0.671,-0.55],
+      [2.915,2.167,-0.55],
+      [-2.768,0.671,10.654],
+      [-2.768,0.671,10.046],
+      [-4.198,-0.475,10.551],
+      [-1.449,-1.123,10.675],
+      [-1.449,-1.123,13.929],
+      [-2.56,0.389,10.657],
+      [-2.882,-2.203,3.271],
+      [-1.482,-4.041,3.237],
+      [-2.882,-2.203,10.573],
+      [2.915,2.167,13.937],
+      [1.253,3.892,9.791],
+      [-1.449,-1.123,3.417],
+      [-0.11,-2.943,3.38],
+      [-0.11,-2.943,9.973],
+      [4.376,0.65,10.277],
+    ],
+    faces: [
+      [7,6,2],
+      [4,7,3],
+      [5,4,0],
+      [6,5,1],
+      [7,4,6],
+      [5,6,4],
+      [1,10,9],
+      [9,6,1],
+      [8,9,10],
+      [11,12,13],
+      [8,13,9],
+      [15,5,0],
+      [5,15,14],
+      [14,1,5],
+      [14,16,10],
+      [1,14,10],
+      [2,18,7],
+      [17,7,18],
+      [16,14,19],
+      [19,11,16],
+      [6,9,18],
+      [18,2,6],
+      [15,0,4],
+      [4,20,15],
+      [20,4,3],
+      [20,22,21],
+      [22,20,3],
+      [21,19,20],
+      [11,21,12],
+      [19,21,11],
+      [7,17,22],
+      [22,3,7],
+      [8,10,13],
+      [11,13,16],
+      [10,16,13],
+      [12,17,18],
+      [18,9,13],
+      [13,12,18],
+      [14,15,20],
+      [20,19,14],
+      [21,17,12],
+      [17,21,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.375,0.665],[1.253,3.906]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.74,3.14,0.72],[3.73,5.28,0.58],[6.22,7.78,0.58],[8.83,10.39,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 11.11,
+    sill: true,
+    ledge: 3.45,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-46-amsterdam",
+  name: "Kerkstraat 46 (Amsterdam)",
+  description: "Kerkstraat 46 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00177/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

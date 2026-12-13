@@ -1,0 +1,110 @@
+// Langestraat 5 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175366",
+  origin: [121328.59,487989.02],
+  groundHeight: 43.375,
+  groundSamplePoints: [[-7.026,4.278],[-6.42,5.445],[-7.633,3.111],[-7.958,4.762]],
+  groundNapM: 0.385,
+  parts: [
+  {
+    vertices: [
+      [-7.04,1.316,-0.55],
+      [-4.613,5.985,-0.55],
+      [7.21,-1.472,-0.55],
+      [4.416,-5.909,-0.55],
+      [2.682,1.384,-0.55],
+      [0.974,-3.739,-0.55],
+      [4.51,0.232,-0.55],
+      [4.51,0.232,8.409],
+      [2.682,1.384,9.298],
+      [1.221,-1.007,12.09],
+      [1.221,-1.007,9.211],
+      [2.682,1.384,11.998],
+      [4.416,-5.909,9.757],
+      [7.21,-1.472,8.62],
+      [1.151,-1.778,12.106],
+      [1.151,-1.778,9.049],
+      [0.974,-3.739,9.488],
+      [-4.613,5.985,12.159],
+      [-7.04,1.316,12.325],
+      [0.974,-3.739,12.148],
+    ],
+    faces: [
+      [4,0,1],
+      [3,6,2],
+      [6,3,5],
+      [0,4,5],
+      [6,5,4],
+      [4,8,7],
+      [7,6,4],
+      [8,11,10],
+      [9,10,11],
+      [2,13,3],
+      [12,3,13],
+      [6,7,2],
+      [13,2,7],
+      [10,9,14],
+      [14,15,10],
+      [16,5,3],
+      [3,12,16],
+      [17,1,0],
+      [0,18,17],
+      [1,17,8],
+      [8,4,1],
+      [11,8,17],
+      [16,0,5],
+      [16,19,18],
+      [0,16,18],
+      [15,14,16],
+      [19,16,14],
+      [8,10,7],
+      [15,7,10],
+      [17,18,9],
+      [9,11,17],
+      [19,14,18],
+      [14,9,18],
+      [13,7,12],
+      [16,12,15],
+      [7,15,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.615,5.99],[-7.042,1.321]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,2.85,0.571],[4.04,5.86,0.571],[6.87,8.68,0.571],[9.69,11.51,0.571]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.15,
+    sill: false,
+    ledge: 3.37,
+  },
+  {
+    line: [[4.414,-5.903],[7.21,-1.466]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.72,0.569],[3.91,5.52,0.569],[6.53,8.15,0.569]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "langestraat-5-amsterdam",
+  name: "Langestraat 5 (Amsterdam)",
+  description: "Langestraat 5 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01021/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004126?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

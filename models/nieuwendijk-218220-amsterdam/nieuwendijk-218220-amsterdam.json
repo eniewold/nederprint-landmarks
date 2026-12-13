@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwendijk 218–220 (Amsterdam)",
+  "file": "nieuwendijk-218220-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121317.55,
+    487438.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.447,
+  "groundSamplePoints": [
+    [
+      11.951,
+      -1.815
+    ],
+    [
+      10.21,
+      -4.119
+    ],
+    [
+      13.692,
+      0.489
+    ],
+    [
+      12.789,
+      -2.448
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175392"
+  ],
+  "description": "Nieuwendijk 218–220 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.457,
+    "highestPointM": 14.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track02_Sphere_00046/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175392"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-218220-amsterdam-1-1000.stl"
+  ]
+}

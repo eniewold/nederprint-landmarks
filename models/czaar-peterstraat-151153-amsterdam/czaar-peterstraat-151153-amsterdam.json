@@ -1,0 +1,56 @@
+{
+  "name": "Czaar Peterstraat 151–153 (Amsterdam)",
+  "file": "czaar-peterstraat-151153-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123896.3,
+    487102.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.928,
+  "groundSamplePoints": [
+    [
+      3.885,
+      -3.993
+    ],
+    [
+      3.132,
+      -4.74
+    ],
+    [
+      4.637,
+      -3.247
+    ],
+    [
+      3.872,
+      -5.485
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180881"
+  ],
+  "description": "Czaar Peterstraat 151–153 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.938,
+    "highestPointM": 16.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00026/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003178?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180881"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "czaar-peterstraat-151153-amsterdam-1-1000.stl"
+  ]
+}

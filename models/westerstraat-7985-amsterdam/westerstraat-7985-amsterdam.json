@@ -1,0 +1,56 @@
+{
+  "name": "Westerstraat 79–85 (Amsterdam)",
+  "file": "westerstraat-7985-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120760.89,
+    487948.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.475,
+  "groundSamplePoints": [
+    [
+      -4.463,
+      12.856
+    ],
+    [
+      0.879,
+      14.392
+    ],
+    [
+      -9.806,
+      11.32
+    ],
+    [
+      -4.753,
+      13.865
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169187"
+  ],
+  "description": "Westerstraat 79–85 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.485,
+    "highestPointM": 17.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01916/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004855?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169187"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerstraat-7985-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Rozengracht 3–5 (Amsterdam)",
+  "file": "rozengracht-35-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120629.46,
+    487431.08
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.255,
+  "groundSamplePoints": [
+    [
+      -2.012,
+      5.023
+    ],
+    [
+      -3.815,
+      4.302
+    ],
+    [
+      -0.21,
+      5.744
+    ],
+    [
+      -2.402,
+      5.998
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174004"
+  ],
+  "description": "Rozengracht 3–5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.265,
+    "highestPointM": 16.7
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00011/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174004"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-35-amsterdam-1-1000.stl"
+  ]
+}

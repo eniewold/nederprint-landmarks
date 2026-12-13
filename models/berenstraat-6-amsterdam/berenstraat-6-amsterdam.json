@@ -1,0 +1,56 @@
+{
+  "name": "Berenstraat 6 (Amsterdam)",
+  "file": "berenstraat-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120730.76,
+    487075.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.054,
+  "groundSamplePoints": [
+    [
+      -0.684,
+      -8.906
+    ],
+    [
+      -1.989,
+      -8.776
+    ],
+    [
+      0.621,
+      -9.036
+    ],
+    [
+      -0.788,
+      -9.951
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174608"
+  ],
+  "description": "Berenstraat 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.064,
+    "highestPointM": 13.4
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250109_1300_Track06_Sphere_00057/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002516?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174608"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "berenstraat-6-amsterdam-1-1000.stl"
+  ]
+}

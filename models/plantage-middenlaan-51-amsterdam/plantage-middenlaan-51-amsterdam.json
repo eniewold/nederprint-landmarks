@@ -1,0 +1,57 @@
+{
+  "name": "ARTIS · Directeurswoning (Amsterdam)",
+  "file": "plantage-middenlaan-51-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122910.64,
+    486466.45
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.626,
+  "groundSamplePoints": [
+    [
+      -2.883,
+      -8.321
+    ],
+    [
+      -5.583,
+      -6.844
+    ],
+    [
+      -0.183,
+      -9.799
+    ],
+    [
+      -2.379,
+      -7.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181158"
+  ],
+  "description": "ARTIS · Directeurswoning in Amsterdam. De straatzijde aan de Plantage Middenlaan is uitgewerkt met eigen deur- en vensterassen, een geprofileerde lijst en een afzonderlijk gemodelleerde kap of dakrand.",
+  "realWorld": {
+    "groundNapM": 0.636,
+    "highestPointM": 13.39
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/complexen/518277",
+    "https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00932/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181158"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-middenlaan-51-amsterdam-1-1000.stl"
+  ]
+}

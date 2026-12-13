@@ -1,0 +1,56 @@
+{
+  "name": "Czaar Peterstraat 108 (Amsterdam)",
+  "file": "czaar-peterstraat-108-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123834.37,
+    486998.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.832,
+  "groundSamplePoints": [
+    [
+      -3.041,
+      -3.001
+    ],
+    [
+      -0.934,
+      -5.132
+    ],
+    [
+      -5.149,
+      -0.871
+    ],
+    [
+      -3.788,
+      -3.74
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185578"
+  ],
+  "description": "Czaar Peterstraat 108 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.842,
+    "highestPointM": 17.63
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00174/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003178?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185578"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "czaar-peterstraat-108-amsterdam-1-1000.stl"
+  ]
+}

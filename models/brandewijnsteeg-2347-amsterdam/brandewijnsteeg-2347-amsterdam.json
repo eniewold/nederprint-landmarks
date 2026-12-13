@@ -1,0 +1,55 @@
+{
+  "name": "Brandewijnsteeg 23–47 (Amsterdam)",
+  "file": "brandewijnsteeg-2347-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121933.7,
+    487308.48
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.628,
+  "groundSamplePoints": [
+    [
+      -7.475,
+      -8.669
+    ],
+    [
+      -10.767,
+      -5.614
+    ],
+    [
+      -4.182,
+      -11.724
+    ],
+    [
+      -8.189,
+      -9.439
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182300"
+  ],
+  "description": "Brandewijnsteeg 23–47 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.638,
+    "highestPointM": 12.65
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003014?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182300"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brandewijnsteeg-2347-amsterdam-1-1000.stl"
+  ]
+}

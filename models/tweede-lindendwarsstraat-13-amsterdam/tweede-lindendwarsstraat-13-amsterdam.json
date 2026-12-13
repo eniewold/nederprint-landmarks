@@ -1,0 +1,56 @@
+{
+  "name": "Tweede Lindendwarsstraat 13 (Amsterdam)",
+  "file": "tweede-lindendwarsstraat-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120666.04,
+    488074.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.797,
+  "groundSamplePoints": [
+    [
+      12.287,
+      2.854
+    ],
+    [
+      12.003,
+      4.003
+    ],
+    [
+      12.57,
+      1.705
+    ],
+    [
+      13.306,
+      3.106
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173643"
+  ],
+  "description": "Tweede Lindendwarsstraat 13 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.807,
+    "highestPointM": 17.59
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00134/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002588?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173643"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-lindendwarsstraat-13-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwmarkt 17–23 (Amsterdam)",
+  "file": "nieuwmarkt-1723-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121882.56,
+    487275.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.816,
+  "groundSamplePoints": [
+    [
+      -2.323,
+      -3.564
+    ],
+    [
+      -0.8,
+      -4.969
+    ],
+    [
+      -3.847,
+      -2.159
+    ],
+    [
+      -3.035,
+      -4.336
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181808"
+  ],
+  "description": "Nieuwmarkt 17–23 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.826,
+    "highestPointM": 17.01
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003878?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181808"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwmarkt-1723-amsterdam-1-1000.stl"
+  ]
+}

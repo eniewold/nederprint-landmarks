@@ -1,0 +1,122 @@
+// Spui 7 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012247454",
+  origin: [121190.86,486890.25],
+  groundHeight: 44.085,
+  groundSamplePoints: [[-1.108,2.875],[-0.184,3.233],[-2.032,2.518],[-1.487,3.855]],
+  groundNapM: 1.095,
+  parts: [
+  {
+    vertices: [
+      [-1.343,-2.014,-0.55],
+      [-2.467,0.906,-0.55],
+      [1.229,2.336,-0.55],
+      [2.34,-0.552,-0.55],
+      [2.183,-0.615,-0.55],
+      [2.289,-0.964,-0.55],
+      [-1.155,-2.295,-0.55],
+      [-1.258,-1.98,-0.55],
+      [-1.155,-2.295,3.065],
+      [2.289,-0.964,3.001],
+      [-2.467,0.906,3.051],
+      [-1.343,-2.014,3.065],
+      [-1.258,-1.98,3.063],
+      [1.229,2.336,2.982],
+      [2.183,-0.615,2.999],
+      [2.34,-0.552,2.996],
+    ],
+    faces: [
+      [4,1,2],
+      [2,3,4],
+      [7,5,6],
+      [1,7,0],
+      [5,7,4],
+      [1,4,7],
+      [9,6,5],
+      [6,9,8],
+      [10,1,0],
+      [0,11,10],
+      [12,0,7],
+      [0,12,11],
+      [1,10,13],
+      [13,2,1],
+      [12,7,6],
+      [6,8,12],
+      [4,14,5],
+      [9,5,14],
+      [15,4,3],
+      [4,15,14],
+      [2,13,3],
+      [15,3,13],
+      [8,9,12],
+      [10,11,12],
+      [15,13,14],
+      [14,12,9],
+      [13,10,14],
+      [12,14,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.227,2.332],[-2.468,0.901]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.32,0.72]],
+    depth: 0.41,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-2.468,0.901],[-1.226,-2.327]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.37,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-1.226,-2.327],[2.469,-0.898]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.33,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[2.469,-0.898],[1.227,2.332]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.32,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "spui-7-12247454-amsterdam",
+  name: "Spui 7 (Amsterdam)",
+  description: "Spui 7 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track03_Sphere_00018/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005004?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

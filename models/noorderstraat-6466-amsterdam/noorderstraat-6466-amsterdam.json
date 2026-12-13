@@ -1,0 +1,56 @@
+{
+  "name": "Noorderstraat 64–66 (Amsterdam)",
+  "file": "noorderstraat-6466-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121446.42,
+    486016.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.69,
+  "groundSamplePoints": [
+    [
+      1.74,
+      7.515
+    ],
+    [
+      3.739,
+      7.076
+    ],
+    [
+      -0.259,
+      7.954
+    ],
+    [
+      1.965,
+      8.541
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168240"
+  ],
+  "description": "Noorderstraat 64–66 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.7,
+    "highestPointM": 15.45
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01080/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003892?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168240"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "noorderstraat-6466-amsterdam-1-1000.stl"
+  ]
+}

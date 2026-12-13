@@ -1,0 +1,110 @@
+// Karthuizersdwarsstraat 1 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173259",
+  origin: [120543.71,488082.66],
+  groundHeight: 43.489,
+  groundSamplePoints: [[-3.825,-0.703],[-4.183,1.4],[-3.466,-2.806],[-4.86,-0.879]],
+  groundNapM: 0.499,
+  parts: [
+  {
+    vertices: [
+      [-3.212,3.731,-0.55],
+      [1.494,4.851,-0.55],
+      [3.411,-3.639,-0.55],
+      [-1.777,-4.681,-0.55],
+      [-0.792,-4.483,-0.55],
+      [0.006,4.497,-0.55],
+      [2.546,0.194,-0.55],
+      [0.006,4.497,14.858],
+      [-3.212,3.731,14.472],
+      [1.494,4.851,14.207],
+      [2.546,0.194,14.086],
+      [-1.777,-4.681,14.578],
+      [3.411,-3.639,15.435],
+      [2.546,0.194,15.476],
+      [-0.792,-4.483,15.366],
+      [-0.792,-4.483,14.695],
+      [0.282,0.664,15.452],
+      [0.282,0.664,15.007],
+      [0.282,0.664,14.861],
+      [0.442,1.432,14.886],
+    ],
+    faces: [
+      [4,3,0],
+      [5,1,6],
+      [6,2,4],
+      [6,0,5],
+      [0,6,4],
+      [0,8,5],
+      [7,5,8],
+      [5,7,9],
+      [9,1,5],
+      [1,9,10],
+      [10,6,1],
+      [8,0,3],
+      [3,11,8],
+      [10,13,12],
+      [2,6,10],
+      [10,12,2],
+      [15,4,2],
+      [15,12,14],
+      [12,15,2],
+      [17,18,15],
+      [17,14,16],
+      [14,17,15],
+      [11,3,4],
+      [4,15,11],
+      [17,16,13],
+      [13,10,17],
+      [18,17,19],
+      [14,12,13],
+      [13,16,14],
+      [10,9,19],
+      [19,17,10],
+      [7,19,9],
+      [15,18,11],
+      [8,11,18],
+      [19,7,8],
+      [19,8,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.211,3.73],[-1.777,-4.682]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,2.74,0.509],[3.93,5.66,0.509],[6.67,8.4,0.509],[9.41,11.13,0.509],[12.14,13.87,0.509]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.51,
+    sill: false,
+    ledge: 3.26,
+  },
+  {
+    line: [[1.495,4.85],[-3.211,3.73]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.74,0.525],[3.93,5.65,0.525],[6.66,8.39,0.525],[9.4,11.13,0.525],[12.14,13.86,0.525]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "karthuizersdwarsstraat-1-amsterdam",
+  name: "Karthuizersdwarsstraat 1 (Amsterdam)",
+  description: "Karthuizersdwarsstraat 1 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track45_Sphere_00005/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003968?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

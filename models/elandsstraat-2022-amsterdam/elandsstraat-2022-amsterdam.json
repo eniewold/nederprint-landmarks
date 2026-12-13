@@ -1,0 +1,56 @@
+{
+  "name": "Elandsstraat 20–22 (Amsterdam)",
+  "file": "elandsstraat-2022-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120565.18,
+    487111.26
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.817,
+  "groundSamplePoints": [
+    [
+      -1.544,
+      3.095
+    ],
+    [
+      3.869,
+      5.676
+    ],
+    [
+      -6.958,
+      0.514
+    ],
+    [
+      -1.996,
+      4.042
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173908"
+  ],
+  "description": "Elandsstraat 20–22 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.827,
+    "highestPointM": 6.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_001619/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002819?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173908"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsstraat-2022-amsterdam-1-1000.stl"
+  ]
+}

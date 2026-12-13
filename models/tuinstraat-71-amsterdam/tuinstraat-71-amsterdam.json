@@ -1,0 +1,56 @@
+{
+  "name": "Tuinstraat 71 (Amsterdam)",
+  "file": "tuinstraat-71-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120682.63,
+    487817.94
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.722,
+  "groundSamplePoints": [
+    [
+      -2.158,
+      6.639
+    ],
+    [
+      -0.988,
+      7.04
+    ],
+    [
+      -3.328,
+      6.237
+    ],
+    [
+      -2.499,
+      7.632
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173694"
+  ],
+  "description": "Tuinstraat 71 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.732,
+    "highestPointM": 13.93
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00944/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005159?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173694"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tuinstraat-71-amsterdam-1-1000.stl"
+  ]
+}

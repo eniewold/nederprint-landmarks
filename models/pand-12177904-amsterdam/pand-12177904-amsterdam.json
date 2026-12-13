@@ -1,0 +1,52 @@
+{
+  "name": "Pand 12177904 (Amsterdam)",
+  "file": "pand-12177904-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121818.11,
+    487443.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.553,
+  "groundSamplePoints": [
+    [
+      -3.268,
+      1.942
+    ],
+    [
+      -3.941,
+      0.861
+    ],
+    [
+      -2.594,
+      3.023
+    ],
+    [
+      -4.159,
+      2.497
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177904"
+  ],
+  "description": "Pand 12177904 in Amsterdam. Bouwvolume met het gemeten dakprofiel.",
+  "realWorld": {
+    "groundNapM": 1.563,
+    "highestPointM": 2.06
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "pand-12177904-amsterdam-1-1000.stl"
+  ]
+}

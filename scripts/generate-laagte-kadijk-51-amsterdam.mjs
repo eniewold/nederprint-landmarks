@@ -1,0 +1,110 @@
+// Laagte Kadijk 51 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012239313",
+  origin: [122841.47,486907.83],
+  groundHeight: 44.345,
+  groundSamplePoints: [[-2.649,-4.428],[-3.718,-3.801],[-1.581,-5.056],[-3.181,-5.334]],
+  groundNapM: 1.355,
+  parts: [
+  {
+    vertices: [
+      [-1.565,1.892,-0.55],
+      [-0.02,4.535,-0.55],
+      [4.073,2.129,-0.55],
+      [0.172,-4.51,-0.55],
+      [-3.818,-2.164,-0.55],
+      [-3.728,-2.018,-0.55],
+      [-4.013,-1.849,-0.55],
+      [-1.752,2.001,-0.55],
+      [2.618,-0.347,-0.55],
+      [-1.501,2.003,-0.55],
+      [4.073,2.129,3.524],
+      [-0.02,4.535,3.522],
+      [2.618,-0.347,6.786],
+      [-1.501,2.003,6.853],
+      [-1.565,1.892,6.854],
+      [-1.752,2.001,6.857],
+      [-4.013,-1.849,6.888],
+      [-3.818,-2.164,6.885],
+      [0.172,-4.51,6.82],
+      [-3.728,-2.018,6.884],
+    ],
+    faces: [
+      [1,2,8],
+      [5,3,4],
+      [0,6,7],
+      [8,9,1],
+      [3,5,8],
+      [6,0,5],
+      [9,8,0],
+      [8,5,0],
+      [1,11,2],
+      [10,2,11],
+      [2,10,8],
+      [12,8,10],
+      [11,1,9],
+      [9,13,11],
+      [7,15,14],
+      [14,0,7],
+      [13,9,0],
+      [0,14,13],
+      [15,7,6],
+      [6,16,15],
+      [18,4,3],
+      [4,18,17],
+      [19,5,4],
+      [4,17,19],
+      [19,6,5],
+      [6,19,16],
+      [8,12,3],
+      [18,3,12],
+      [17,18,19],
+      [15,16,14],
+      [12,13,14],
+      [12,19,18],
+      [19,14,16],
+      [19,12,14],
+      [10,11,12],
+      [13,12,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.102,-2.009],[0.171,-4.52]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.12,0.539],[4.31,6.15,0.539]],
+    depth: 0.41,
+    arch: 0,
+    crown: 6.79,
+    sill: false,
+    ledge: 3.64,
+  },
+  {
+    line: [[4.072,2.119],[-0.021,4.524]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.46,0.514]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "laagte-kadijk-51-amsterdam",
+  name: "Laagte Kadijk 51 (Amsterdam)",
+  description: "Laagte Kadijk 51 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01685/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004114?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

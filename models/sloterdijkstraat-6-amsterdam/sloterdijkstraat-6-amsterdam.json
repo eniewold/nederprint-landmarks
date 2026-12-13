@@ -1,0 +1,56 @@
+{
+  "name": "Sloterdijkstraat 6 (Amsterdam)",
+  "file": "sloterdijkstraat-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120784.1,
+    488779.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.45,
+  "groundSamplePoints": [
+    [
+      -0.562,
+      -7.077
+    ],
+    [
+      -1.58,
+      -7.004
+    ],
+    [
+      0.455,
+      -7.149
+    ],
+    [
+      -0.637,
+      -8.124
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173217"
+  ],
+  "description": "Sloterdijkstraat 6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.46,
+    "highestPointM": 12.49
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00985/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004954?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173217"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sloterdijkstraat-6-amsterdam-1-1000.stl"
+  ]
+}

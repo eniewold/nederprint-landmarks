@@ -1,0 +1,56 @@
+{
+  "name": "Lindengracht 146 (Amsterdam)",
+  "file": "lindengracht-146-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120791.03,
+    488182.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.368,
+  "groundSamplePoints": [
+    [
+      1.465,
+      -8.987
+    ],
+    [
+      5.598,
+      -8.017
+    ],
+    [
+      -2.668,
+      -9.957
+    ],
+    [
+      1.705,
+      -10.009
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173309"
+  ],
+  "description": "Lindengracht 146 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.378,
+    "highestPointM": 17.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01650/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173309"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-146-amsterdam-1-1000.stl"
+  ]
+}

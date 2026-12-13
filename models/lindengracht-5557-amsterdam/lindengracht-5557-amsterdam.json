@@ -1,0 +1,55 @@
+{
+  "name": "Lindengracht 55–57 (Amsterdam)",
+  "file": "lindengracht-5557-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120889.7,
+    488163.03
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.359,
+  "groundSamplePoints": [
+    [
+      -1.696,
+      7.171
+    ],
+    [
+      -4.044,
+      6.686
+    ],
+    [
+      0.653,
+      7.655
+    ],
+    [
+      -1.908,
+      8.199
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177566"
+  ],
+  "description": "Lindengracht 55–57 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.369,
+    "highestPointM": 14.35
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177566"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-5557-amsterdam-1-1000.stl"
+  ]
+}

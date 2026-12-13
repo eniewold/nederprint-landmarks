@@ -1,0 +1,111 @@
+// Nieuwe Leliestraat 84 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012572336",
+  origin: [120522.49,487621.79],
+  groundHeight: 43.691,
+  groundSamplePoints: [[2.269,-5.74],[1.059,-6.209],[3.48,-5.27],[2.649,-6.719]],
+  groundNapM: 0.701,
+  parts: [
+  {
+    vertices: [
+      [0.961,5.431,-0.55],
+      [4.206,-3.551,-0.55],
+      [-0.637,-5.43,-0.55],
+      [-1.834,-2.341,-0.55],
+      [-2.708,-2.68,-0.55],
+      [-3.298,-1.091,-0.55],
+      [-2.449,-0.76,-0.55],
+      [-4.147,3.611,-0.55],
+      [-1.404,4.588,-0.55],
+      [1.971,-4.418,-0.55],
+      [-3.298,-1.091,7.018],
+      [-2.708,-2.68,7.004],
+      [-1.834,-2.341,8.379],
+      [-2.449,-0.76,8.355],
+      [-4.147,3.611,8.292],
+      [-0.637,-5.43,8.421],
+      [-1.404,4.588,12.564],
+      [0.961,5.431,8.375],
+      [1.971,-4.418,12.526],
+      [4.206,-3.551,8.53],
+    ],
+    faces: [
+      [3,5,6],
+      [6,7,8],
+      [6,0,1],
+      [9,2,3],
+      [5,3,4],
+      [0,6,8],
+      [1,9,3],
+      [3,6,1],
+      [11,5,4],
+      [5,11,10],
+      [11,4,3],
+      [3,12,11],
+      [5,10,6],
+      [13,6,10],
+      [14,7,6],
+      [6,13,14],
+      [12,3,2],
+      [2,15,12],
+      [7,14,8],
+      [16,8,14],
+      [8,16,17],
+      [17,0,8],
+      [15,2,9],
+      [9,18,15],
+      [19,9,1],
+      [9,19,18],
+      [0,17,1],
+      [19,1,17],
+      [13,16,14],
+      [12,10,11],
+      [12,15,18],
+      [16,13,18],
+      [10,12,13],
+      [12,18,13],
+      [16,18,19],
+      [19,17,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.64,-5.42],[4.202,-3.542]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,3.19,0.564],[4.38,6.19,0.564],[7.2,9.01,0.564]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.37,
+    sill: false,
+    ledge: 3.43,
+    top: {"center":2.6,"width":4.11,"peak":12.22,"eave":9.22,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-4.146,3.621],[-0.64,-5.42]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,2.81,0.574],[4.0,5.7,0.574],[6.71,8.42,0.574]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-84-amsterdam",
+  name: "Nieuwe Leliestraat 84 (Amsterdam)",
+  description: "Nieuwe Leliestraat 84 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00074/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

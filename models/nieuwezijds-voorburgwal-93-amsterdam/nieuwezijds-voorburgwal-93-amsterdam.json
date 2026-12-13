@@ -1,0 +1,53 @@
+{
+  "name": "Nieuwezijds Voorburgwal 93 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-93-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121284.32,
+    487559.4
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.87,
+  "groundSamplePoints": [
+    [
+      -4.126,
+      0.097
+    ],
+    [
+      -3.566,
+      1.122
+    ],
+    [
+      -5.048,
+      0.6
+    ],
+    [
+      -4.487,
+      1.626
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100093074"
+  ],
+  "description": "Nieuwezijds Voorburgwal 93 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.88,
+    "highestPointM": 12.93
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-93-amsterdam-1-1000.stl"
+  ]
+}

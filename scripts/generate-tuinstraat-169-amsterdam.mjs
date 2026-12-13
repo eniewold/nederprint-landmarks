@@ -1,0 +1,105 @@
+// Tuinstraat 169 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174064",
+  origin: [120506.49,487757.35],
+  groundHeight: 43.9,
+  groundSamplePoints: [[-2.239,6.441],[-3.265,6.094],[-1.213,6.787],[-2.575,7.436]],
+  groundNapM: 0.91,
+  parts: [
+  {
+    vertices: [
+      [-3.857,4.459,-0.55],
+      [0.249,5.843,-0.55],
+      [3.991,-5.767,-0.55],
+      [1.991,-6.441,-0.55],
+      [1.15,-3.821,-0.55],
+      [-0.989,-4.461,-0.55],
+      [3.03,-2.788,-0.55],
+      [-1.874,5.127,-0.55],
+      [-1.874,5.127,10.226],
+      [-3.857,4.459,7.137],
+      [1.078,-3.587,10.612],
+      [1.078,-3.587,9.992],
+      [0.891,-3.664,10.315],
+      [1.15,-3.821,10.612],
+      [1.15,-3.821,4.528],
+      [1.078,-3.587,4.529],
+      [-0.989,-4.461,7.314],
+      [0.249,5.843,6.643],
+      [1.991,-6.441,4.519],
+      [3.991,-5.767,4.681],
+      [3.03,-2.788,4.691],
+      [3.03,-2.788,6.628],
+    ],
+    faces: [
+      [7,1,6],
+      [4,2,3],
+      [7,5,0],
+      [4,7,6],
+      [2,4,6],
+      [5,7,4],
+      [0,9,7],
+      [8,7,9],
+      [11,12,10],
+      [11,10,13],
+      [14,15,11],
+      [11,13,14],
+      [9,0,5],
+      [5,16,9],
+      [7,8,17],
+      [17,1,7],
+      [18,3,2],
+      [2,19,18],
+      [18,4,3],
+      [4,18,14],
+      [14,5,4],
+      [14,13,16],
+      [5,14,16],
+      [21,15,20],
+      [15,21,11],
+      [6,20,19],
+      [19,2,6],
+      [1,17,20],
+      [20,6,1],
+      [21,20,17],
+      [12,13,10],
+      [12,8,9],
+      [13,12,16],
+      [12,9,16],
+      [14,18,19],
+      [20,15,14],
+      [14,19,20],
+      [8,12,11],
+      [21,17,8],
+      [8,11,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.245,5.854],[-3.86,4.469]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.24,0.72],[5.32,7.24,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 7.88,
+    sill: true,
+    ledge: 4.76,
+    top: {"center":2.17,"width":3.25,"peak":10.27,"eave":7.73,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tuinstraat-169-amsterdam",
+  name: "Tuinstraat 169 (Amsterdam)",
+  description: "Tuinstraat 169 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00981/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005159?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

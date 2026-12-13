@@ -1,0 +1,107 @@
+// Korte Leidsedwarsstraat 161 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172247",
+  origin: [120827.04,486224.6],
+  groundHeight: 43.992,
+  groundSamplePoints: [[-6.066,-4.09],[-6.287,-5.431],[-6.855,-4.783],[-5.718,-6.08]],
+  groundNapM: 1.002,
+  parts: [
+  {
+    vertices: [
+      [-3.345,-5.151,-0.55],
+      [-5.619,-2.557,-0.55],
+      [1.72,3.991,-0.55],
+      [2.692,2.903,-0.55],
+      [4.979,4.946,-0.55],
+      [6.308,3.459,-0.55],
+      [-4.479,-3.858,-0.55],
+      [3.202,3.36,-0.55],
+      [4.155,1.54,-0.55],
+      [-5.619,-2.557,8.915],
+      [-4.479,-3.858,11.735],
+      [4.979,4.946,9.575],
+      [3.202,3.36,9.578],
+      [3.321,3.134,11.71],
+      [3.321,3.134,9.581],
+      [3.202,3.36,11.306],
+      [4.155,1.54,9.604],
+      [4.155,1.54,8.884],
+      [6.308,3.459,9.6],
+      [2.692,2.903,11.306],
+      [1.72,3.991,8.929],
+      [-3.345,-5.151,8.947],
+      [3.944,1.943,9.598],
+    ],
+    faces: [
+      [3,1,2],
+      [5,7,4],
+      [7,5,8],
+      [3,0,6],
+      [1,3,6],
+      [7,8,3],
+      [0,3,8],
+      [9,1,6],
+      [6,10,9],
+      [7,12,11],
+      [11,4,7],
+      [12,15,14],
+      [13,14,15],
+      [17,8,5],
+      [17,18,16],
+      [18,17,5],
+      [4,11,5],
+      [18,5,11],
+      [2,20,3],
+      [19,3,20],
+      [3,19,12],
+      [12,7,3],
+      [15,12,19],
+      [1,9,2],
+      [20,2,9],
+      [21,6,0],
+      [6,21,10],
+      [17,0,8],
+      [0,17,21],
+      [13,22,14],
+      [17,16,22],
+      [11,12,14],
+      [16,18,22],
+      [14,22,18],
+      [11,14,18],
+      [13,10,21],
+      [21,17,22],
+      [22,13,21],
+      [20,9,10],
+      [13,15,19],
+      [19,20,10],
+      [10,13,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.619,-2.552],[-3.345,-5.146]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.49,0.72],[4.57,6.39,0.58],[7.29,9.11,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.75,
+    sill: true,
+    ledge: 4.01,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korte-leidsedwarsstraat-161-amsterdam",
+  name: "Korte Leidsedwarsstraat 161 (Amsterdam)",
+  description: "Korte Leidsedwarsstraat 161 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01539/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004079?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,54 @@
+{
+  "name": "Oostenburgermiddenstraat 164 (Amsterdam)",
+  "file": "oostenburgermiddenstraat-164-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123656.62,
+    487103.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 46.02,
+  "groundSamplePoints": [
+    [
+      -18.297,
+      -19.304
+    ],
+    [
+      -19.042,
+      -20.044
+    ],
+    [
+      -25.605,
+      -4.353
+    ],
+    [
+      -26.363,
+      -5.079
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012252534"
+  ],
+  "description": "Oostenburgermiddenstraat 164 in Amsterdam. 11 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 3.03,
+    "highestPointM": 23.45
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002165?volgnummer=2",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=123627,487075,123687,487133&WIDTH=120&HEIGHT=116&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "oostenburgermiddenstraat-164-amsterdam-1-1000.stl"
+  ]
+}

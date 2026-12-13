@@ -1,6 +1,6 @@
 // Sarphatistraat 546–552 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180677",
@@ -134,22 +134,58 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-1.841,9.516],[-7.63,5.899]],
-    margin: 0.24,
-    bays: 3,
-    entrance: 1,
-    storeys: [[0.53,3.78,0.72],[4.86,7.02,0.58],[7.92,10.08,0.58],[10.98,13.15,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 13.79,
+    line: [[-7.633,5.898],[2.983,-10.255]],
+    bays: 8,
+    margin: 0.42,
+    entrance: 4,
+    storeys: [[0.81,3.34,0.57,8,0.37],[4.36,6.35,0.57,8,0],[7.37,9.37,0.57,8,0],[10.39,12.38,0.57,8,0]],
+    depth: 0.41,
+    bands: [3.93,12.88],
     sill: true,
-    ledge: 4.3,
+    pilasters: 0,
+  },
+  {
+    line: [[7.483,-7.298],[2.849,-0.244]],
+    bays: 3,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.31,0.57,3,0.37],[4.33,6.3,0.57,3,0],[7.32,9.29,0.57,3,0],[10.31,12.28,0.57,3,0]],
+    depth: 0.41,
+    bands: [3.9,12.78],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-1.845,9.516],[-7.633,5.898]],
+    bays: 3,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.79,0.57,3,0.37],[4.81,7.14,0.57,3,0],[8.16,10.49,0.57,3,0],[11.51,13.84,0.57,3,0]],
+    depth: 0.41,
+    bands: [4.38,14.34],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[2.983,-10.255],[7.483,-7.298]],
+    bays: 2,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.31,0.57,2,0.37],[4.33,6.3,0.57,2,0],[7.32,9.29,0.57,2,0],[10.31,12.28,0.57,2,0]],
+    depth: 0.41,
+    bands: [3.9,12.78],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "sarphatistraat-546552-amsterdam",
   name: "Sarphatistraat 546–552",
-  description: "De gevel aan de waterzijde is circa 6,83 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00465/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 4 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00465/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00461/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00468/equirectangular/panorama_4000.jpg"],
 });

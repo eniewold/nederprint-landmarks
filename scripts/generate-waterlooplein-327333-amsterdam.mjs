@@ -1,0 +1,105 @@
+// Waterlooplein 327–333 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182360",
+  origin: [121974.96,486670.17],
+  groundHeight: 44.006,
+  groundSamplePoints: [[-4.137,2.843],[-3.274,3.976],[-5.001,1.709],[-4.973,3.479]],
+  groundNapM: 1.016,
+  parts: [
+  {
+    vertices: [
+      [-1.336,4.278,-0.55],
+      [4.76,0.244,-0.55],
+      [1.405,-4.312,-0.55],
+      [-4.789,-0.254,-0.55],
+      [3.105,-2.002,-0.55],
+      [0.376,-3.638,-0.55],
+      [-4.096,0.656,-0.55],
+      [-2.99,2.107,-0.55],
+      [4.76,0.244,11.481],
+      [-1.336,4.278,11.498],
+      [-4.096,0.656,13.094],
+      [-4.789,-0.254,13.188],
+      [0.376,-3.638,12.768],
+      [0.376,-3.638,13.146],
+      [3.105,-2.002,16.1],
+      [3.105,-2.002,10.829],
+      [1.405,-4.312,12.801],
+      [-2.99,2.107,16.012],
+      [0.911,-2.796,12.079],
+      [0.911,-2.796,13.065],
+      [1.922,-1.205,16.083],
+      [1.922,-1.205,10.777],
+    ],
+    faces: [
+      [0,1,4],
+      [4,2,5],
+      [5,3,6],
+      [7,0,4],
+      [7,5,6],
+      [5,7,4],
+      [0,9,8],
+      [8,1,0],
+      [10,6,3],
+      [3,11,10],
+      [12,3,5],
+      [12,13,11],
+      [3,12,11],
+      [1,8,15],
+      [15,4,1],
+      [14,15,8],
+      [4,15,2],
+      [16,2,15],
+      [10,7,6],
+      [7,10,17],
+      [18,19,12],
+      [13,12,19],
+      [12,5,2],
+      [2,16,12],
+      [9,0,7],
+      [7,17,9],
+      [20,21,15],
+      [15,14,20],
+      [21,20,19],
+      [19,18,21],
+      [10,11,13],
+      [13,19,10],
+      [16,15,18],
+      [18,12,16],
+      [21,18,15],
+      [9,17,20],
+      [14,8,20],
+      [9,20,8],
+      [19,20,17],
+      [17,10,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.337,4.291],[-4.79,-0.242]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.54,0.61],[4.62,6.62,0.58],[7.52,9.51,0.58],[10.41,12.41,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.05,
+    sill: true,
+    ledge: 4.06,
+    top: {"center":2.85,"width":4.62,"peak":15.78,"eave":12.9,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "waterlooplein-327333-amsterdam",
+  name: "Waterlooplein 327–333 (Amsterdam)",
+  description: "Waterlooplein 327–333 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01085/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004822?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

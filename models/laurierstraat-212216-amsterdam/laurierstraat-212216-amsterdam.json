@@ -1,0 +1,56 @@
+{
+  "name": "Laurierstraat 212–216 (Amsterdam)",
+  "file": "laurierstraat-212216-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120303.12,
+    487193.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.645,
+  "groundSamplePoints": [
+    [
+      4.67,
+      -11.408
+    ],
+    [
+      8.823,
+      -9.724
+    ],
+    [
+      0.516,
+      -13.091
+    ],
+    [
+      5.064,
+      -12.381
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174377"
+  ],
+  "description": "Laurierstraat 212–216 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.655,
+    "highestPointM": 13.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01555/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004137?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174377"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "laurierstraat-212216-amsterdam-1-1000.stl"
+  ]
+}

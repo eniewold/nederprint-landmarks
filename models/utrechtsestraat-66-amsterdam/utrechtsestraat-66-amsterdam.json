@@ -1,0 +1,56 @@
+{
+  "name": "Utrechtsestraat 66 (Amsterdam)",
+  "file": "utrechtsestraat-66-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121703.52,
+    486249.31
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.477,
+  "groundSamplePoints": [
+    [
+      8.481,
+      1.861
+    ],
+    [
+      8.712,
+      0.785
+    ],
+    [
+      8.249,
+      2.937
+    ],
+    [
+      9.507,
+      2.082
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169207"
+  ],
+  "description": "Utrechtsestraat 66 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.487,
+    "highestPointM": 11.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02307/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169207"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsestraat-66-amsterdam-1-1000.stl"
+  ]
+}

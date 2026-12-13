@@ -1,0 +1,110 @@
+// Lindengracht 218 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168662",
+  origin: [120658.38,488148.37],
+  groundHeight: 43.393,
+  groundSamplePoints: [[1.558,-6.35],[0.176,-6.677],[2.939,-6.021],[1.8,-7.371]],
+  groundNapM: 0.403,
+  parts: [
+  {
+    vertices: [
+      [-1.516,-5.682,-0.55],
+      [-4.073,5.08,-0.55],
+      [-3.012,5.334,-0.55],
+      [-2.186,4.582,-0.55],
+      [1.667,5.497,-0.55],
+      [4.01,-4.369,-0.55],
+      [-3.869,4.225,-0.55],
+      [-2.274,4.662,-0.55],
+      [2.044,3.909,-0.55],
+      [-3.497,2.658,-0.55],
+      [1.667,5.497,13.479],
+      [-2.186,4.582,13.562],
+      [-3.012,5.334,13.351],
+      [-4.073,5.08,13.453],
+      [-3.497,2.658,16.998],
+      [-1.516,-5.682,16.568],
+      [4.01,-4.369,16.589],
+      [2.044,3.909,17.015],
+      [-3.869,4.225,13.508],
+      [-2.274,4.662,13.35],
+    ],
+    faces: [
+      [6,2,7],
+      [3,4,8],
+      [8,5,0],
+      [3,6,7],
+      [2,6,1],
+      [9,8,0],
+      [6,3,9],
+      [8,9,3],
+      [3,11,10],
+      [10,4,3],
+      [1,13,12],
+      [12,2,1],
+      [15,9,0],
+      [9,15,14],
+      [15,0,5],
+      [5,16,15],
+      [8,17,16],
+      [16,5,8],
+      [4,10,8],
+      [17,8,10],
+      [18,6,9],
+      [9,14,18],
+      [13,1,6],
+      [6,18,13],
+      [2,12,19],
+      [19,7,2],
+      [7,19,3],
+      [11,3,19],
+      [14,15,17],
+      [16,17,15],
+      [12,13,18],
+      [18,19,12],
+      [17,10,11],
+      [18,14,11],
+      [11,19,18],
+      [17,11,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.517,-5.692],[4.009,-4.38]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.63,0.608],[4.71,6.84,0.58],[7.74,9.86,0.58],[10.76,12.89,0.58],[13.79,15.92,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 16.56,
+    sill: true,
+    ledge: 4.15,
+  },
+  {
+    line: [[1.666,5.486],[-2.186,4.571]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,4.04,0.72],[5.12,7.48,0.58],[8.38,10.73,0.58],[11.63,13.99,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lindengracht-218-amsterdam",
+  name: "Lindengracht 218 (Amsterdam)",
+  description: "Lindengracht 218 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241121_1354_Track01_Sphere_00673/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

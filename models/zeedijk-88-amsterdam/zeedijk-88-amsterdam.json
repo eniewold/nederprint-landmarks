@@ -1,0 +1,56 @@
+{
+  "name": "Zeedijk 88 (Amsterdam)",
+  "file": "zeedijk-88-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121842.35,
+    487486.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.024,
+  "groundSamplePoints": [
+    [
+      4.971,
+      -2.584
+    ],
+    [
+      4.716,
+      -3.3
+    ],
+    [
+      5.226,
+      -1.87
+    ],
+    [
+      5.959,
+      -2.937
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178001"
+  ],
+  "description": "Zeedijk 88 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.034,
+    "highestPointM": 11.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02852/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178001"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-88-amsterdam-1-1000.stl"
+  ]
+}

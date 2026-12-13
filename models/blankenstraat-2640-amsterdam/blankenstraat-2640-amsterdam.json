@@ -1,0 +1,56 @@
+{
+  "name": "Blankenstraat 26–40 (Amsterdam)",
+  "file": "blankenstraat-2640-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123714.43,
+    486831.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.059,
+  "groundSamplePoints": [
+    [
+      -3.995,
+      3.994
+    ],
+    [
+      -1.905,
+      6.073
+    ],
+    [
+      -6.084,
+      1.915
+    ],
+    [
+      -4.735,
+      4.738
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180710"
+  ],
+  "description": "Blankenstraat 26–40 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.069,
+    "highestPointM": 15.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00255/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180710"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "blankenstraat-2640-amsterdam-1-1000.stl"
+  ]
+}

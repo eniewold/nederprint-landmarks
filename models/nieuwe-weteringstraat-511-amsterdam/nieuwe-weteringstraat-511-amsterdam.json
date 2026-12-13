@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Weteringstraat 5–11 (Amsterdam)",
+  "file": "nieuwe-weteringstraat-511-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121145.78,
+    485995.02
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.347,
+  "groundSamplePoints": [
+    [
+      19.646,
+      -4.704
+    ],
+    [
+      18.402,
+      -10.298
+    ],
+    [
+      20.891,
+      0.891
+    ],
+    [
+      20.235,
+      7.301
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167511"
+  ],
+  "description": "Nieuwe Weteringstraat 5–11 in Amsterdam. 12 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.357,
+    "highestPointM": 13.56
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00598/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005665?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167511"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-weteringstraat-511-amsterdam-1-1000.stl"
+  ]
+}

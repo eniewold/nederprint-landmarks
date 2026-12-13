@@ -1,0 +1,56 @@
+{
+  "name": "Zeeburgerstraat 12 (Amsterdam)",
+  "file": "zeeburgerstraat-12-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123545.5,
+    486627.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.86,
+  "groundSamplePoints": [
+    [
+      4.427,
+      4.415
+    ],
+    [
+      3.543,
+      5.301
+    ],
+    [
+      5.311,
+      3.529
+    ],
+    [
+      5.17,
+      5.156
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169754"
+  ],
+  "description": "Zeeburgerstraat 12 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.87,
+    "highestPointM": 15.53
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-17_08-20-13_00032/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005557?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169754"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeeburgerstraat-12-amsterdam-1-1000.stl"
+  ]
+}

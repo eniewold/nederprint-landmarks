@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 396–400 (Amsterdam)",
+  "file": "kerkstraat-396400-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121869.46,
+    486254.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.339,
+  "groundSamplePoints": [
+    [
+      -2.008,
+      6.652
+    ],
+    [
+      0.093,
+      7.28
+    ],
+    [
+      -4.109,
+      6.024
+    ],
+    [
+      -2.308,
+      7.658
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171341"
+  ],
+  "description": "Kerkstraat 396–400 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.349,
+    "highestPointM": 14.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01303/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171341"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-396400-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Kerkstraat 32–34 (Amsterdam)",
+  "file": "nieuwe-kerkstraat-3234-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122115.99,
+    486326.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.61,
+  "groundSamplePoints": [
+    [
+      -2.721,
+      9.266
+    ],
+    [
+      -0.898,
+      9.794
+    ],
+    [
+      -4.545,
+      8.737
+    ],
+    [
+      -2.429,
+      8.257
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182183"
+  ],
+  "description": "Nieuwe Kerkstraat 32–34 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.62,
+    "highestPointM": 12.94
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02562/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003911?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182183"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-kerkstraat-3234-amsterdam-1-1000.stl"
+  ]
+}

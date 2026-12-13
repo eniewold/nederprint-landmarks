@@ -1,0 +1,56 @@
+{
+  "name": "Korte Korsjespoortsteeg 8 (Amsterdam)",
+  "file": "korte-korsjespoortsteeg-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121325.79,
+    487793.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.706,
+  "groundSamplePoints": [
+    [
+      0.96,
+      -5.816
+    ],
+    [
+      -0.342,
+      -5.401
+    ],
+    [
+      2.263,
+      -6.231
+    ],
+    [
+      0.641,
+      -6.817
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175253"
+  ],
+  "description": "Korte Korsjespoortsteeg 8 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.716,
+    "highestPointM": 15.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01125/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004078?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175253"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-korsjespoortsteeg-8-amsterdam-1-1000.stl"
+  ]
+}

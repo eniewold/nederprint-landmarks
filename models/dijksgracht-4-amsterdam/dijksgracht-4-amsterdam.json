@@ -1,0 +1,55 @@
+{
+  "name": "Dijksgracht 4 (Amsterdam)",
+  "file": "dijksgracht-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122613.6,
+    487708.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.522,
+  "groundSamplePoints": [
+    [
+      0.645,
+      -8.137
+    ],
+    [
+      3.656,
+      -7.648
+    ],
+    [
+      -2.365,
+      -8.625
+    ],
+    [
+      0.813,
+      -9.173
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012238899"
+  ],
+  "description": "Dijksgracht 4 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.532,
+    "highestPointM": 6.07
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003260?volgnummer=3",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012238899"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "dijksgracht-4-amsterdam-1-1000.stl"
+  ]
+}

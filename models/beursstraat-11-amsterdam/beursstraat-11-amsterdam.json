@@ -1,0 +1,53 @@
+{
+  "name": "Beursstraat 11 (Amsterdam)",
+  "file": "beursstraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121626.41,
+    487560.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.292,
+  "groundSamplePoints": [
+    [
+      -15.377,
+      9.456
+    ],
+    [
+      -20.368,
+      4.819
+    ],
+    [
+      -10.386,
+      14.092
+    ],
+    [
+      -16.092,
+      10.225
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171967"
+  ],
+  "description": "Beursstraat 11 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 12 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.302,
+    "highestPointM": 18.3
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002926?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "beursstraat-11-amsterdam-1-1000.stl"
+  ]
+}

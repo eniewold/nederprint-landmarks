@@ -1,0 +1,113 @@
+// Zeedijk 119 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172000",
+  origin: [121846.21,487406.15],
+  groundHeight: 44.95,
+  groundSamplePoints: [[-6.856,2.697],[-6.859,1.569],[-6.854,3.824],[-7.906,2.699]],
+  groundNapM: 1.96,
+  parts: [
+  {
+    vertices: [
+      [-5.51,0.443,-0.55],
+      [-5.5,4.952,-0.55],
+      [6.074,-0.641,-0.55],
+      [4.615,-4.785,-0.55],
+      [-4.941,0.148,-0.55],
+      [-3.332,3.904,-0.55],
+      [5.842,-1.298,-0.55],
+      [5.101,-3.403,-0.55],
+      [-5.51,0.443,10.639],
+      [-4.941,0.148,6.916],
+      [-4.941,0.148,10.624],
+      [-4.066,2.191,10.447],
+      [-4.066,2.191,10.611],
+      [4.615,-4.785,5.835],
+      [-5.5,4.952,10.655],
+      [5.101,-3.403,8.154],
+      [5.842,-1.298,8.691],
+      [6.074,-0.641,7.496],
+      [-3.332,3.904,10.6],
+      [-3.332,3.904,7.231],
+      [4.673,-1.762,10.27],
+    ],
+    faces: [
+      [5,0,1],
+      [5,2,6],
+      [7,3,4],
+      [0,5,4],
+      [4,6,7],
+      [6,4,5],
+      [9,0,4],
+      [9,10,8],
+      [0,9,8],
+      [11,12,10],
+      [10,9,11],
+      [13,4,3],
+      [4,13,9],
+      [8,1,0],
+      [1,8,14],
+      [7,15,13],
+      [13,3,7],
+      [2,17,6],
+      [16,6,17],
+      [1,14,19],
+      [19,5,1],
+      [18,19,14],
+      [19,18,11],
+      [12,11,18],
+      [5,19,2],
+      [17,2,19],
+      [6,16,15],
+      [15,7,6],
+      [8,10,12],
+      [18,14,12],
+      [8,12,14],
+      [13,11,9],
+      [11,13,15],
+      [11,15,20],
+      [16,20,15],
+      [17,19,20],
+      [20,16,17],
+      [11,20,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.501,4.949],[-5.511,0.439]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.34,3.66,0.72],[4.65,6.71,0.58],[7.61,9.68,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.6,
+    sill: true,
+    ledge: 4.37,
+  },
+  {
+    line: [[4.614,-4.788],[6.073,-0.645]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.88,0.72],[4.96,6.6,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "zeedijk-119-amsterdam",
+  name: "Zeedijk 119 (Amsterdam)",
+  description: "Zeedijk 119 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02867/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

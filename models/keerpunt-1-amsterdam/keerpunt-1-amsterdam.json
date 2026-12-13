@@ -1,0 +1,55 @@
+{
+  "name": "Keerpunt 1 (Amsterdam)",
+  "file": "keerpunt-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121109.15,
+    488639.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.571,
+  "groundSamplePoints": [
+    [
+      -3.003,
+      0.3
+    ],
+    [
+      -2.911,
+      1.235
+    ],
+    [
+      -3.096,
+      -0.635
+    ],
+    [
+      -4.048,
+      0.403
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175768"
+  ],
+  "description": "Keerpunt 1 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.581,
+    "highestPointM": 2.8
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005462?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175768"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "keerpunt-1-amsterdam-1-1000.stl"
+  ]
+}

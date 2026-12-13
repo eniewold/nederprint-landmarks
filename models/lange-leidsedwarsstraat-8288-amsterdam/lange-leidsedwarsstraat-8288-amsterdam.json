@@ -1,0 +1,56 @@
+{
+  "name": "Lange Leidsedwarsstraat 82–88 (Amsterdam)",
+  "file": "lange-leidsedwarsstraat-8288-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120717.6,
+    486371.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.498,
+  "groundSamplePoints": [
+    [
+      13.654,
+      11.69
+    ],
+    [
+      16.508,
+      8.447
+    ],
+    [
+      10.801,
+      14.932
+    ],
+    [
+      14.443,
+      12.383
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174476"
+  ],
+  "description": "Lange Leidsedwarsstraat 82–88 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.508,
+    "highestPointM": 15.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01720/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004170?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174476"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lange-leidsedwarsstraat-8288-amsterdam-1-1000.stl"
+  ]
+}

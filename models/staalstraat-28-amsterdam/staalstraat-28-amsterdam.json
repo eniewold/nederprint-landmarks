@@ -1,0 +1,56 @@
+{
+  "name": "Staalstraat 28 (Amsterdam)",
+  "file": "staalstraat-28-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121695.08,
+    486804.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.325,
+  "groundSamplePoints": [
+    [
+      0.662,
+      6.86
+    ],
+    [
+      2.08,
+      6.677
+    ],
+    [
+      -0.756,
+      7.042
+    ],
+    [
+      0.796,
+      7.901
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178628"
+  ],
+  "description": "Staalstraat 28 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.335,
+    "highestPointM": 14.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/26/TMX7316010203-002546/pano_0001_000084/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005026?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178628"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "staalstraat-28-amsterdam-1-1000.stl"
+  ]
+}

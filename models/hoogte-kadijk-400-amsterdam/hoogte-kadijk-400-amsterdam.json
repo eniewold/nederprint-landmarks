@@ -1,0 +1,62 @@
+{
+  "name": "Hoogte Kadijk 400 (Amsterdam)",
+  "file": "hoogte-kadijk-400-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123312.8,
+    486643.2
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.323,
+  "groundSamplePoints": [
+    [
+      42.42,
+      -4.331
+    ],
+    [
+      48.61,
+      -8.086
+    ],
+    [
+      54.8,
+      -11.842
+    ],
+    [
+      49.155,
+      -7.189
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012251313"
+  ],
+  "description": "De machinehal is geleed met getoogde ondervensters en bovenlichten. De noordkant heeft achttien vakken. De kopgevel heeft zeven assen en een verhoogde middenpartij. Het model heeft 9 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 2.333,
+    "highestPointM": 27.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00499/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00502/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00483/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00492/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track03_Sphere_00005/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00469/equirectangular/panorama_4000.jpg",
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/518508",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012251313"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hoogte-kadijk-400-amsterdam-1-1000.stl"
+  ]
+}

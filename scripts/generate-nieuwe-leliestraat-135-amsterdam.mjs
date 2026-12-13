@@ -1,0 +1,108 @@
+// Nieuwe Leliestraat 135 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169846",
+  origin: [120414.61,487565.69],
+  groundHeight: 43.501,
+  groundSamplePoints: [[-1.827,5.205],[-2.807,4.917],[-0.847,5.493],[-2.123,6.213]],
+  groundNapM: 0.511,
+  parts: [
+  {
+    vertices: [
+      [3.387,-3.278,-0.55],
+      [-0.427,-4.69,-0.55],
+      [-3.404,3.325,-0.55],
+      [0.466,4.622,-0.55],
+      [-0.463,-4.592,-0.55],
+      [1.467,-3.989,-0.55],
+      [-1.26,4.043,-0.55],
+      [0.466,4.622,9.092],
+      [-1.26,4.043,12.214],
+      [-3.404,3.325,8.451],
+      [-0.463,-4.592,2.611],
+      [-0.463,-4.592,8.962],
+      [3.387,-3.278,8.819],
+      [-0.427,-4.69,2.6],
+      [0.848,-2.167,2.878],
+      [0.848,-2.167,12.302],
+      [0.8,-0.855,12.912],
+      [0.8,-0.855,11.641],
+      [0.257,-0.426,12.278],
+      [1.396,-1.155,13.697],
+      [1.396,-1.155,10.846],
+      [1.467,-3.989,2.662],
+      [1.467,-3.989,12.328],
+    ],
+    faces: [
+      [4,2,6],
+      [5,3,0],
+      [4,5,1],
+      [5,4,6],
+      [3,5,6],
+      [6,8,7],
+      [7,3,6],
+      [10,2,4],
+      [10,11,9],
+      [2,10,9],
+      [3,7,12],
+      [12,0,3],
+      [13,4,1],
+      [4,13,10],
+      [2,9,6],
+      [8,6,9],
+      [14,15,11],
+      [11,10,14],
+      [17,18,16],
+      [17,16,19],
+      [19,20,17],
+      [13,1,5],
+      [5,21,13],
+      [21,5,0],
+      [21,12,22],
+      [12,21,0],
+      [19,15,20],
+      [22,14,21],
+      [14,22,15],
+      [10,13,21],
+      [21,14,10],
+      [15,19,16],
+      [18,8,9],
+      [18,11,15],
+      [15,16,18],
+      [11,18,9],
+      [18,17,8],
+      [7,8,20],
+      [15,22,12],
+      [17,20,8],
+      [20,15,12],
+      [12,7,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.514,4.486],[-3.407,3.334]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,3.36,0.72],[4.55,6.54,0.65],[7.55,9.53,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.89,
+    sill: false,
+    ledge: 3.6,
+    top: {"center":2.04,"width":3.01,"peak":13.83,"eave":9.74,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-135-amsterdam",
+  name: "Nieuwe Leliestraat 135 (Amsterdam)",
+  description: "Nieuwe Leliestraat 135 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00099/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

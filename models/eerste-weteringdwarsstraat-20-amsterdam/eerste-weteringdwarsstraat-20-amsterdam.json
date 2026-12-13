@@ -1,0 +1,54 @@
+{
+  "name": "Eerste Weteringdwarsstraat 20 (Amsterdam)",
+  "file": "eerste-weteringdwarsstraat-20-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121031.05,
+    486113.3
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.77,
+  "groundSamplePoints": [
+    [
+      1.4,
+      6.382
+    ],
+    [
+      0.14,
+      6.658
+    ],
+    [
+      2.66,
+      6.106
+    ],
+    [
+      1.624,
+      7.407
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177116"
+  ],
+  "description": "Eerste Weteringdwarsstraat 20 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.78,
+    "highestPointM": 12.2
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track20_Sphere_00018/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002565?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "eerste-weteringdwarsstraat-20-amsterdam-1-1000.stl"
+  ]
+}

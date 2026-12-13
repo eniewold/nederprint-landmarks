@@ -1,0 +1,113 @@
+// Eerste Breeuwersstraat 50–56 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172629",
+  origin: [120755.54,488872.57],
+  groundHeight: 44.355,
+  groundSamplePoints: [[-2.239,-5.516],[-0.822,-6.102],[-3.655,-4.93],[-2.64,-6.486]],
+  groundNapM: 1.365,
+  parts: [
+  {
+    vertices: [
+      [-4.555,-3.095,-0.55],
+      [-1.029,5.424,-0.55],
+      [4.571,3.069,-0.55],
+      [1.238,-4.875,-0.55],
+      [1.331,-4.914,-0.55],
+      [1.13,-5.392,-0.55],
+      [-3.987,-3.329,-0.55],
+      [3.604,3.475,-0.55],
+      [-3.987,-3.329,13.46],
+      [1.13,-5.392,13.45],
+      [-4.555,-3.095,15.715],
+      [-3.987,-3.329,15.678],
+      [-3.94,-3.215,13.676],
+      [-3.94,-3.215,15.682],
+      [3.604,3.475,15.715],
+      [-1.029,5.424,16.023],
+      [4.571,3.069,13.654],
+      [1.331,-4.914,13.451],
+      [1.238,-4.875,13.647],
+      [-0.064,-3.656,15.489],
+      [0.63,-3.964,15.442],
+    ],
+    faces: [
+      [3,4,5],
+      [1,6,0],
+      [6,1,7],
+      [7,2,3],
+      [6,3,5],
+      [6,7,3],
+      [9,6,5],
+      [6,9,8],
+      [8,0,6],
+      [8,11,10],
+      [0,8,10],
+      [12,13,11],
+      [11,8,12],
+      [1,15,14],
+      [14,7,1],
+      [7,14,16],
+      [16,2,7],
+      [10,1,0],
+      [1,10,15],
+      [4,17,9],
+      [9,5,4],
+      [3,18,17],
+      [17,4,3],
+      [2,16,18],
+      [18,3,2],
+      [13,12,19],
+      [10,11,13],
+      [14,15,19],
+      [19,20,14],
+      [10,13,15],
+      [19,15,13],
+      [16,14,20],
+      [9,17,18],
+      [18,16,20],
+      [20,9,18],
+      [9,12,8],
+      [19,9,20],
+      [12,9,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.556,-3.097],[1.11,-5.44]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.69,0.642],[3.88,5.56,0.642],[6.57,8.25,0.642],[9.26,10.94,0.642],[11.95,13.63,0.642]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.27,
+    sill: false,
+    ledge: 3.21,
+  },
+  {
+    line: [[1.11,-5.44],[4.57,3.066]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,2.73,0.547],[3.92,5.65,0.547],[6.66,8.38,0.547],[9.39,11.11,0.547],[12.12,13.85,0.547]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "eerste-breeuwersstraat-5056-amsterdam",
+  name: "Eerste Breeuwersstraat 50–56 (Amsterdam)",
+  description: "Eerste Breeuwersstraat 50–56 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00932/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002534?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

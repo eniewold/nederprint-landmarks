@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 195 (Amsterdam)",
+  "file": "kerkstraat-195-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121153.44,
+    486269.09
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.984,
+  "groundSamplePoints": [
+    [
+      1.345,
+      5.799
+    ],
+    [
+      2.233,
+      5.591
+    ],
+    [
+      0.456,
+      6.007
+    ],
+    [
+      1.584,
+      6.822
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175657"
+  ],
+  "description": "Kerkstraat 195 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.994,
+    "highestPointM": 13.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00339/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175657"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-195-amsterdam-1-1000.stl"
+  ]
+}

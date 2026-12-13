@@ -1,0 +1,110 @@
+// Rapenburgerstraat 81 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181108",
+  origin: [122388.99,486893.42],
+  groundHeight: 45.159,
+  groundSamplePoints: [[-2.381,4.079],[0.251,5.766],[-5.012,2.392],[-2.947,4.963]],
+  groundNapM: 2.169,
+  parts: [
+  {
+    vertices: [
+      [3.612,6.303,-0.55],
+      [6.877,1.211,-0.55],
+      [2.153,-2.452,-0.55],
+      [2.414,-2.86,-0.55],
+      [-3.101,-6.396,-0.55],
+      [-6.837,-0.566,-0.55],
+      [-6.554,-0.386,-0.55],
+      [-6.635,-0.267,-0.55],
+      [4.736,4.55,-0.55],
+      [-5.757,-2.251,-0.55],
+      [4.736,4.55,5.816],
+      [3.612,6.303,3.335],
+      [6.877,1.211,3.402],
+      [-6.635,-0.267,3.264],
+      [-6.554,-0.386,3.435],
+      [-5.757,-2.251,5.817],
+      [-3.101,-6.396,2.821],
+      [-6.837,-0.566,3.433],
+      [2.414,-2.86,2.8],
+      [2.153,-2.452,3.095],
+    ],
+    faces: [
+      [6,7,0],
+      [8,1,2],
+      [2,3,4],
+      [9,5,6],
+      [2,0,8],
+      [9,2,4],
+      [2,9,6],
+      [0,2,6],
+      [0,11,8],
+      [10,8,11],
+      [8,10,12],
+      [12,1,8],
+      [7,13,0],
+      [11,0,13],
+      [13,7,6],
+      [6,14,13],
+      [16,9,4],
+      [9,16,15],
+      [17,5,9],
+      [9,15,17],
+      [18,4,3],
+      [4,18,16],
+      [2,19,18],
+      [18,3,2],
+      [19,2,1],
+      [1,12,19],
+      [5,17,6],
+      [14,6,17],
+      [19,12,10],
+      [16,18,19],
+      [10,15,19],
+      [16,19,15],
+      [14,17,15],
+      [11,13,14],
+      [15,10,14],
+      [11,14,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.611,6.317],[-6.915,-0.432]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.53,3.21,0.677]],
+    depth: 0.41,
+    arch: 0,
+    crown: 3.85,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-6.915,-0.432],[-3.101,-6.381]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.83,0.696]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "rapenburgerstraat-81-amsterdam",
+  name: "Rapenburgerstraat 81 (Amsterdam)",
+  description: "Rapenburgerstraat 81 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004617?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

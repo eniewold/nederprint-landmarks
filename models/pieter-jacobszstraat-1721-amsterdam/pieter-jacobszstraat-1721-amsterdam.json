@@ -1,0 +1,55 @@
+{
+  "name": "Pieter Jacobszstraat 17–21 (Amsterdam)",
+  "file": "pieter-jacobszstraat-1721-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121461.18,
+    487213.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.083,
+  "groundSamplePoints": [
+    [
+      -3.425,
+      -8.273
+    ],
+    [
+      0.187,
+      -9.515
+    ],
+    [
+      -7.038,
+      -7.03
+    ],
+    [
+      -3.767,
+      -9.266
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180139"
+  ],
+  "description": "Pieter Jacobszstraat 17–21 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.093,
+    "highestPointM": 14.16
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004375?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180139"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pieter-jacobszstraat-1721-amsterdam-1-1000.stl"
+  ]
+}

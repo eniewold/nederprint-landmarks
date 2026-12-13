@@ -1,0 +1,55 @@
+{
+  "name": "Korte Lijnbaanssteeg 2–4 (Amsterdam)",
+  "file": "korte-lijnbaanssteeg-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121319.23,
+    487675.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.919,
+  "groundSamplePoints": [
+    [
+      -2.382,
+      -3.121
+    ],
+    [
+      -5.959,
+      -0.791
+    ],
+    [
+      1.195,
+      -5.451
+    ],
+    [
+      -2.955,
+      -4.001
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175107"
+  ],
+  "description": "Korte Lijnbaanssteeg 2–4 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.929,
+    "highestPointM": 11.58
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004080?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175107"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-lijnbaanssteeg-24-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Kerkstraat 57 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177643",
+  origin: [120866.02,486482.42],
+  groundHeight: 44.536,
+  groundSamplePoints: [[-4.835,-4.702],[-5.996,-3.481],[-5.595,-5.426],[-6.757,-4.204]],
+  groundNapM: 1.546,
+  parts: [
+  {
+    vertices: [
+      [-6.105,-1.27,-0.55],
+      [1.514,6.168,-0.55],
+      [6.212,1.398,-0.55],
+      [-1.534,-6.228,-0.55],
+      [-5.858,-1.683,-0.55],
+      [4.68,-0.111,-0.55],
+      [0.721,-4.009,-0.55],
+      [-4.032,0.754,-0.55],
+      [-0.123,4.57,-0.55],
+      [6.212,1.398,10.402],
+      [1.514,6.168,10.225],
+      [4.68,-0.111,12.504],
+      [-4.032,0.754,14.036],
+      [-6.105,-1.27,9.824],
+      [-0.123,4.57,12.46],
+      [4.68,-0.111,14.271],
+      [-0.123,4.57,14.132],
+      [0.721,-4.009,14.174],
+      [-5.858,-1.683,9.664],
+      [-1.534,-6.228,9.575],
+    ],
+    faces: [
+      [4,6,3],
+      [7,4,0],
+      [6,7,8],
+      [5,1,2],
+      [6,8,5],
+      [6,4,7],
+      [1,5,8],
+      [1,10,2],
+      [9,2,10],
+      [9,5,2],
+      [5,9,11],
+      [0,13,7],
+      [12,7,13],
+      [8,14,10],
+      [10,1,8],
+      [14,16,11],
+      [15,11,16],
+      [7,12,14],
+      [14,8,7],
+      [16,14,12],
+      [11,6,5],
+      [11,15,17],
+      [6,11,17],
+      [19,4,3],
+      [4,19,18],
+      [19,3,6],
+      [6,17,19],
+      [18,0,4],
+      [0,18,13],
+      [9,10,11],
+      [14,11,10],
+      [16,12,17],
+      [17,15,16],
+      [17,18,19],
+      [13,17,12],
+      [17,13,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.18,-1.329],[-1.533,-6.214]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.74,0.519],[4.82,6.81,0.519],[7.71,9.7,0.519]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.34,
+    sill: true,
+    ledge: 4.26,
+  },
+  {
+    line: [[6.212,1.412],[1.514,6.182]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.9,0.515],[4.98,7.08,0.515],[7.98,10.08,0.515]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-57-amsterdam",
+  name: "Kerkstraat 57 (Amsterdam)",
+  description: "Kerkstraat 57 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00184/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

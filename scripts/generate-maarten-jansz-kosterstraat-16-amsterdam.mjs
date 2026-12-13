@@ -1,0 +1,110 @@
+// Maarten Jansz. Kosterstraat 16 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012183012",
+  origin: [121956.48,485976.2],
+  groundHeight: 43.355,
+  groundSamplePoints: [[2.985,-9.846],[4.212,-9.474],[1.757,-10.217],[3.289,-10.851]],
+  groundNapM: 0.365,
+  parts: [
+  {
+    vertices: [
+      [5.048,-7.81,-0.55],
+      [0.139,-9.295,-0.55],
+      [-5.05,7.855,-0.55],
+      [-0.12,9.276,-0.55],
+      [-3.463,8.312,-0.55],
+      [-2.449,8.605,-0.55],
+      [-1.477,8.884,-0.55],
+      [-5.05,7.855,11.368],
+      [0.139,-9.295,11.552],
+      [5.048,-7.81,11.612],
+      [-3.463,8.312,11.387],
+      [1.187,-5.387,11.542],
+      [1.187,-5.387,12.184],
+      [0.745,-5.393,11.535],
+      [-1.477,8.884,11.412],
+      [-2.449,8.605,12.999],
+      [1.653,-5.021,11.546],
+      [1.653,-5.021,13.026],
+      [-0.12,9.276,11.429],
+      [2.445,-4.398,11.553],
+    ],
+    faces: [
+      [0,5,6],
+      [6,3,0],
+      [4,1,2],
+      [1,5,0],
+      [5,1,4],
+      [7,2,1],
+      [1,8,7],
+      [8,1,0],
+      [0,9,8],
+      [2,7,4],
+      [10,4,7],
+      [11,12,13],
+      [5,15,14],
+      [14,6,5],
+      [12,11,16],
+      [16,17,12],
+      [6,14,3],
+      [18,3,14],
+      [17,16,19],
+      [3,18,0],
+      [9,0,18],
+      [4,10,5],
+      [15,5,10],
+      [18,14,19],
+      [10,7,13],
+      [9,18,19],
+      [8,13,7],
+      [9,19,16],
+      [13,8,11],
+      [9,16,11],
+      [9,11,8],
+      [17,15,10],
+      [17,13,12],
+      [13,17,10],
+      [19,14,15],
+      [15,17,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.139,-9.296],[5.049,-7.811]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.2,0.558],[5.28,7.63,0.558],[8.53,10.88,0.558]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 11.52,
+    sill: true,
+    ledge: 4.72,
+  },
+  {
+    line: [[-0.119,9.274],[-5.049,7.854]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.14,0.558],[5.22,7.51,0.558],[8.41,10.71,0.558]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "maarten-jansz-kosterstraat-16-amsterdam",
+  name: "Maarten Jansz. Kosterstraat 16 (Amsterdam)",
+  description: "Maarten Jansz. Kosterstraat 16 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track01_Sphere_00478/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004233?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

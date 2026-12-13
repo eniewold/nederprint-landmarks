@@ -1,0 +1,107 @@
+// Hoogte Kadijk 139 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180620",
+  origin: [123071.18,486826.34],
+  groundHeight: 45.63,
+  groundSamplePoints: [[-3.636,-6.449],[-2.693,-7.001],[-4.579,-5.897],[-4.166,-7.355]],
+  groundNapM: 2.64,
+  parts: [
+  {
+    vertices: [
+      [-4.842,-4.182,-0.55],
+      [1.884,7.32,-0.55],
+      [3.715,6.249,-0.55],
+      [4.323,2.831,-0.55],
+      [-1.07,-6.389,-0.55],
+      [2.381,3.969,-0.55],
+      [0.171,4.391,-0.55],
+      [1.348,6.404,-0.55],
+      [2.381,3.969,11.986],
+      [3.715,6.249,11.948],
+      [1.742,5.937,13.992],
+      [1.742,5.937,11.968],
+      [1.348,6.404,11.966],
+      [1.348,6.404,15.498],
+      [1.884,7.32,11.951],
+      [-1.07,-6.389,14.187],
+      [4.323,2.831,14.038],
+      [2.381,3.969,14.022],
+      [-4.842,-4.182,14.156],
+      [0.171,4.391,14.018],
+      [0.171,4.391,15.957],
+      [0.904,4.251,14.019],
+      [0.904,4.251,11.995],
+    ],
+    faces: [
+      [5,3,4],
+      [4,0,6],
+      [2,7,1],
+      [7,2,5],
+      [5,4,6],
+      [7,5,6],
+      [2,9,5],
+      [8,5,9],
+      [12,13,10],
+      [10,11,12],
+      [14,1,7],
+      [7,12,14],
+      [3,16,4],
+      [15,4,16],
+      [8,17,16],
+      [3,5,8],
+      [8,16,3],
+      [1,14,9],
+      [9,2,1],
+      [18,0,4],
+      [4,15,18],
+      [12,7,6],
+      [19,20,13],
+      [19,12,6],
+      [12,19,13],
+      [19,6,0],
+      [0,18,19],
+      [11,10,22],
+      [21,22,10],
+      [22,21,17],
+      [17,8,22],
+      [20,19,21],
+      [14,12,11],
+      [8,9,11],
+      [11,22,8],
+      [14,11,9],
+      [10,13,20],
+      [20,21,10],
+      [16,17,15],
+      [18,15,21],
+      [21,19,18],
+      [21,15,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.84,-4.18],[-1.068,-6.387]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.88,0.72],[4.96,7.2,0.58],[8.1,10.34,0.58],[11.24,13.48,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.12,
+    sill: true,
+    ledge: 4.4,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "hoogte-kadijk-139-amsterdam",
+  name: "Hoogte Kadijk 139 (Amsterdam)",
+  description: "Hoogte Kadijk 139 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00625/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

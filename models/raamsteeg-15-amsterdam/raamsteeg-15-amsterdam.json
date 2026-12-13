@@ -1,0 +1,55 @@
+{
+  "name": "Raamsteeg 1–5 (Amsterdam)",
+  "file": "raamsteeg-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121050.41,
+    487036.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.231,
+  "groundSamplePoints": [
+    [
+      -1.792,
+      5.053
+    ],
+    [
+      -4.856,
+      3.828
+    ],
+    [
+      1.273,
+      6.278
+    ],
+    [
+      -2.181,
+      6.028
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571956"
+  ],
+  "description": "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Smalle uitschieters van de dakreconstructie zijn begrensd aan de hand van de lokale hoogten. Het model heeft 3 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 1.241,
+    "highestPointM": 12.75
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004608?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012571956"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "raamsteeg-15-amsterdam-1-1000.stl"
+  ]
+}

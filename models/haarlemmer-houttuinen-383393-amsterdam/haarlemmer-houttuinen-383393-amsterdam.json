@@ -1,0 +1,56 @@
+{
+  "name": "Haarlemmer Houttuinen 383–393 (Amsterdam)",
+  "file": "haarlemmer-houttuinen-383393-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121021.31,
+    488437.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.914,
+  "groundSamplePoints": [
+    [
+      -5.371,
+      8.402
+    ],
+    [
+      -7.576,
+      6.019
+    ],
+    [
+      -3.166,
+      10.784
+    ],
+    [
+      -6.142,
+      9.115
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167800"
+  ],
+  "description": "Haarlemmer Houttuinen 383–393 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.924,
+    "highestPointM": 15.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_10-48-55_00927/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003779?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167800"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmer-houttuinen-383393-amsterdam-1-1000.stl"
+  ]
+}

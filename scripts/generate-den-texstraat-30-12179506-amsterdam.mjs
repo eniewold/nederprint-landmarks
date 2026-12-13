@@ -1,0 +1,110 @@
+// Den Texstraat 30 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179506",
+  origin: [121440.15,485762.07],
+  groundHeight: 44.097,
+  groundSamplePoints: [[0.792,7.889],[2.307,7.737],[-0.723,8.042],[0.897,8.934]],
+  groundNapM: 1.107,
+  parts: [
+  {
+    vertices: [
+      [-2.372,6.854,-0.55],
+      [3.688,6.244,-0.55],
+      [2.367,-6.849,-0.55],
+      [-3.693,-6.239,-0.55],
+      [-3.106,-0.418,-0.55],
+      [-2.805,2.562,-0.55],
+      [3.688,6.244,13.177],
+      [-2.372,6.854,13.187],
+      [-3.693,-6.239,13.021],
+      [2.367,-6.849,13.01],
+      [-1.232,-0.839,15.448],
+      [-1.232,-0.839,13.088],
+      [-1.078,1.758,13.121],
+      [-1.078,1.758,15.447],
+      [-2.805,2.562,15.462],
+      [-2.805,2.562,13.132],
+      [-3.106,-0.418,13.095],
+      [-3.106,-0.418,15.464],
+      [-1.516,1.651,15.451],
+      [-1.516,1.651,13.12],
+    ],
+    faces: [
+      [4,2,3],
+      [1,4,5],
+      [5,0,1],
+      [4,1,2],
+      [0,7,6],
+      [6,1,0],
+      [9,3,2],
+      [3,9,8],
+      [12,13,10],
+      [10,11,12],
+      [16,5,4],
+      [15,17,14],
+      [5,16,15],
+      [17,15,16],
+      [15,14,18],
+      [18,19,15],
+      [15,0,5],
+      [0,15,7],
+      [19,18,13],
+      [13,12,19],
+      [10,16,11],
+      [16,10,17],
+      [8,4,3],
+      [4,8,16],
+      [1,6,9],
+      [9,2,1],
+      [18,14,17],
+      [10,13,18],
+      [18,17,10],
+      [16,8,11],
+      [15,19,12],
+      [6,7,12],
+      [9,11,8],
+      [15,12,7],
+      [11,9,6],
+      [6,12,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.687,6.241],[-2.373,6.851]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.57,0.639],[4.65,6.67,0.58],[7.57,9.58,0.58],[10.48,12.5,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.14,
+    sill: true,
+    ledge: 4.09,
+  },
+  {
+    line: [[-3.694,-6.241],[2.366,-6.852]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.52,0.639],[4.6,6.58,0.58],[7.48,9.46,0.58],[10.36,12.34,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "den-texstraat-30-12179506-amsterdam",
+  name: "Den Texstraat 30 (Amsterdam)",
+  description: "Den Texstraat 30 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00880/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003243?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

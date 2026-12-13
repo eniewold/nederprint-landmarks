@@ -1,0 +1,110 @@
+// Noorderstraat 61 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179113",
+  origin: [121408.9,486043.78],
+  groundHeight: 43.89,
+  groundSamplePoints: [[-1.127,-4.849],[-0.18,-5.074],[-2.073,-4.624],[-1.369,-5.871]],
+  groundNapM: 0.9,
+  parts: [
+  {
+    vertices: [
+      [1.078,-3.973,-0.55],
+      [-2.708,-3.072,-0.55],
+      [-1.081,3.981,-0.55],
+      [2.71,3.109,-0.55],
+      [1.182,3.46,-0.55],
+      [1.31,-2.967,-0.55],
+      [-2.416,-1.805,-0.55],
+      [2.71,3.109,11.842],
+      [1.182,3.46,13.853],
+      [-2.416,-1.805,11.258],
+      [-2.416,-1.805,12.043],
+      [-1.735,-2.017,12.044],
+      [-0.259,-2.477,12.046],
+      [-0.259,-2.477,13.749],
+      [-2.708,-3.072,12.407],
+      [1.078,-3.973,12.337],
+      [-1.081,3.981,11.285],
+      [1.31,-2.967,12.049],
+      [1.31,-2.967,11.642],
+      [1.007,-2.872,12.048],
+    ],
+    faces: [
+      [4,3,5],
+      [5,0,1],
+      [4,6,2],
+      [6,4,5],
+      [6,5,1],
+      [4,8,7],
+      [7,3,4],
+      [10,11,9],
+      [12,13,11],
+      [9,6,1],
+      [9,14,10],
+      [14,9,1],
+      [15,1,0],
+      [1,15,14],
+      [2,16,4],
+      [8,4,16],
+      [9,2,6],
+      [2,9,16],
+      [18,19,17],
+      [13,12,19],
+      [3,7,18],
+      [18,5,3],
+      [18,17,15],
+      [0,5,18],
+      [18,15,0],
+      [8,9,11],
+      [11,13,8],
+      [9,8,16],
+      [8,13,7],
+      [18,7,19],
+      [19,7,13],
+      [10,14,11],
+      [19,12,15],
+      [17,19,15],
+      [14,15,12],
+      [11,14,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.708,-3.086],[1.079,-3.986]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.25,3.01,0.72],[4.09,5.9,0.58],[6.81,8.63,0.58],[9.76,11.58,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.25,
+    sill: true,
+    ledge: 3.81,
+  },
+  {
+    line: [[2.71,3.095],[-1.08,3.968]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.28,0.72],[4.36,6.16,0.58],[7.06,8.87,0.58],[9.77,11.57,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "noorderstraat-61-amsterdam",
+  name: "Noorderstraat 61 (Amsterdam)",
+  description: "Noorderstraat 61 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01072/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003892?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

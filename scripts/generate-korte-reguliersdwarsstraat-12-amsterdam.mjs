@@ -1,0 +1,110 @@
+// Korte Reguliersdwarsstraat 12 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180076",
+  origin: [121472.81,486576.85],
+  groundHeight: 43.622,
+  groundSamplePoints: [[3.947,-3.468],[2.531,-4.082],[5.364,-2.855],[4.364,-4.432]],
+  groundNapM: 0.632,
+  parts: [
+  {
+    vertices: [
+      [-4.842,-0.52,-0.55],
+      [-3.758,1.695,-0.55],
+      [-3.35,1.466,-0.55],
+      [-3.243,1.753,-0.55],
+      [-3.618,1.981,-0.55],
+      [-2.491,4.29,-0.55],
+      [6.244,-0.997,-0.55],
+      [0.578,-3.449,-0.55],
+      [-3.3,1.599,-0.55],
+      [3.327,-2.26,-0.55],
+      [6.244,-0.997,8.874],
+      [-2.491,4.29,8.825],
+      [-4.842,-0.52,8.807],
+      [0.578,-3.449,8.991],
+      [3.327,-2.26,12.803],
+      [-3.758,1.695,12.74],
+      [-3.35,1.466,12.743],
+      [-3.3,1.599,12.964],
+      [-3.618,1.981,12.714],
+      [-3.243,1.753,12.718],
+    ],
+    faces: [
+      [3,4,5],
+      [5,6,9],
+      [2,7,0],
+      [0,1,2],
+      [3,5,9],
+      [8,7,2],
+      [7,3,9],
+      [3,7,8],
+      [5,11,6],
+      [10,6,11],
+      [12,0,7],
+      [7,13,12],
+      [10,9,6],
+      [9,10,14],
+      [12,1,0],
+      [1,12,15],
+      [1,15,2],
+      [16,2,15],
+      [16,8,2],
+      [8,16,17],
+      [11,5,4],
+      [4,18,11],
+      [18,4,3],
+      [3,19,18],
+      [13,7,9],
+      [9,14,13],
+      [19,3,8],
+      [8,17,19],
+      [13,17,16],
+      [16,15,12],
+      [17,13,14],
+      [13,16,12],
+      [11,18,19],
+      [14,10,11],
+      [19,17,14],
+      [14,11,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.578,-3.456],[6.244,-1.003]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.62,0.645],[4.7,6.6,0.58],[7.5,9.41,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.05,
+    sill: true,
+    ledge: 4.14,
+  },
+  {
+    line: [[-2.491,4.283],[-4.842,-0.527]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.44,0.58],[4.52,6.31,0.58],[7.21,9.0,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korte-reguliersdwarsstraat-12-amsterdam",
+  name: "Korte Reguliersdwarsstraat 12 (Amsterdam)",
+  description: "Korte Reguliersdwarsstraat 12 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004088?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

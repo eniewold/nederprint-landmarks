@@ -1,0 +1,55 @@
+{
+  "name": "Rozengracht 137 (Amsterdam)",
+  "file": "rozengracht-137-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120369.98,
+    487324.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.558,
+  "groundSamplePoints": [
+    [
+      -2.868,
+      7.329
+    ],
+    [
+      -1.852,
+      7.739
+    ],
+    [
+      -3.885,
+      6.92
+    ],
+    [
+      -3.261,
+      8.303
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173496"
+  ],
+  "description": "Rozengracht 137 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.568,
+    "highestPointM": 15.51
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173496"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-137-amsterdam-1-1000.stl"
+  ]
+}

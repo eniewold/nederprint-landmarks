@@ -1,0 +1,56 @@
+{
+  "name": "Kleine-Gartmanplantsoen 5 (Amsterdam)",
+  "file": "kleine-gartmanplantsoen-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120690.33,
+    486320.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.988,
+  "groundSamplePoints": [
+    [
+      -10.396,
+      -8.575
+    ],
+    [
+      -8.933,
+      -10.404
+    ],
+    [
+      -11.859,
+      -6.745
+    ],
+    [
+      -11.216,
+      -9.23
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174393"
+  ],
+  "description": "Kleine-Gartmanplantsoen 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.998,
+    "highestPointM": 22.67
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005918?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174393"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kleine-gartmanplantsoen-5-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Kerkstraat 386–388 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172019",
+  origin: [121844.48,486246.81],
+  groundHeight: 44.47,
+  groundSamplePoints: [[-2.104,7.045],[1.373,8.084],[-5.581,6.006],[-2.405,8.051]],
+  groundNapM: 1.48,
+  parts: [
+  {
+    vertices: [
+      [-8.67,3.673,-0.55],
+      [5.235,7.831,-0.55],
+      [8.672,-3.667,-0.55],
+      [-5.234,-7.822,-0.55],
+      [8.672,-3.667,13.619],
+      [5.485,6.994,-0.55],
+      [-8.431,2.873,-0.55],
+      [6.331,4.163,-0.55],
+      [-7.583,0.036,-0.55],
+      [5.235,7.831,7.827],
+      [-8.67,3.673,8.189],
+      [-8.431,2.873,9.07],
+      [6.331,4.163,13.614],
+      [6.331,4.163,11.035],
+      [-7.583,0.036,11.055],
+      [-7.583,0.036,13.629],
+      [-5.234,-7.822,13.634],
+      [5.485,6.994,10.99],
+      [5.485,6.994,8.747],
+      [-8.431,2.873,11.01],
+    ],
+    faces: [
+      [7,2,3],
+      [5,6,1],
+      [6,0,1],
+      [8,7,3],
+      [6,5,8],
+      [7,8,5],
+      [0,10,9],
+      [9,1,0],
+      [10,0,6],
+      [6,11,10],
+      [14,15,12],
+      [12,13,14],
+      [14,8,3],
+      [14,16,15],
+      [16,14,3],
+      [11,19,17],
+      [17,18,11],
+      [11,6,8],
+      [11,14,19],
+      [14,11,8],
+      [4,3,2],
+      [3,4,16],
+      [13,12,4],
+      [2,7,13],
+      [13,4,2],
+      [1,9,5],
+      [18,5,9],
+      [18,17,13],
+      [7,5,18],
+      [18,13,7],
+      [15,16,12],
+      [4,12,16],
+      [10,11,9],
+      [18,9,11],
+      [19,14,17],
+      [13,17,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.236,7.83],[-8.671,3.673]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,2.59,0.655],[3.78,5.27,0.65],[6.28,7.76,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.4,
+    sill: false,
+    ledge: 3.11,
+  },
+  {
+    line: [[-5.235,-7.823],[8.672,-3.667]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,3.21,0.655],[4.4,6.58,0.65],[7.59,9.76,0.65],[10.77,12.94,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-386388-amsterdam",
+  name: "Kerkstraat 386–388 (Amsterdam)",
+  description: "Kerkstraat 386–388 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01308/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

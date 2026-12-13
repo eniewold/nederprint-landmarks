@@ -1,0 +1,105 @@
+// Tuinstraat 164 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172871",
+  origin: [120573.03,487798.13],
+  groundHeight: 43.656,
+  groundSamplePoints: [[1.987,-5.476],[3.312,-5.034],[0.662,-5.919],[2.319,-6.472]],
+  groundNapM: 0.666,
+  parts: [
+  {
+    vertices: [
+      [4.213,-3.322,-0.55],
+      [-1.088,-5.093,-0.55],
+      [-4.208,3.188,-0.55],
+      [1.016,5.159,-0.55],
+      [4.084,-2.903,-0.55],
+      [-1.381,4.254,-0.55],
+      [1.708,-4.159,-0.55],
+      [-2.2,-2.14,-0.55],
+      [-2.919,-0.233,-0.55],
+      [-1.381,4.254,13.355],
+      [-4.208,3.188,8.441],
+      [4.213,-3.322,8.854],
+      [4.084,-2.903,8.814],
+      [-2.919,-0.233,8.489],
+      [1.708,-4.159,13.35],
+      [-1.088,-5.093,8.557],
+      [-2.2,-2.14,8.516],
+      [-2.2,-2.14,10.761],
+      [-1.324,-0.356,10.856],
+      [-2.919,-0.233,10.774],
+      [-1.613,0.443,10.862],
+      [1.016,5.159,8.99],
+    ],
+    faces: [
+      [8,3,4],
+      [4,0,6],
+      [6,1,7],
+      [5,8,2],
+      [3,8,5],
+      [4,6,7],
+      [8,4,7],
+      [2,10,5],
+      [9,5,10],
+      [4,12,0],
+      [11,0,12],
+      [10,2,8],
+      [8,13,10],
+      [11,6,0],
+      [6,11,14],
+      [15,1,6],
+      [6,14,15],
+      [16,7,1],
+      [1,15,16],
+      [16,18,17],
+      [13,8,7],
+      [16,17,19],
+      [16,13,7],
+      [13,16,19],
+      [19,20,13],
+      [3,21,12],
+      [12,4,3],
+      [5,9,21],
+      [21,3,5],
+      [17,18,19],
+      [20,19,18],
+      [20,10,13],
+      [14,16,15],
+      [20,14,9],
+      [10,20,9],
+      [16,14,18],
+      [14,20,18],
+      [11,12,14],
+      [9,14,12],
+      [21,9,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.091,-5.081],[4.209,-3.311]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.01,0.601],[4.2,6.12,0.601],[7.13,9.04,0.601]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.68,
+    sill: false,
+    ledge: 3.53,
+    top: {"center":2.79,"width":4.51,"peak":13.17,"eave":9.53,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tuinstraat-164-amsterdam",
+  name: "Tuinstraat 164 (Amsterdam)",
+  description: "Tuinstraat 164 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track38_Sphere_00059/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005159?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,110 @@
+// Nieuwe Leliestraat 38–42 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168764",
+  origin: [120613.49,487656.22],
+  groundHeight: 43.835,
+  groundSamplePoints: [[-2.616,7.389],[0.093,8.347],[-5.325,6.432],[-2.966,8.379]],
+  groundNapM: 0.845,
+  parts: [
+  {
+    vertices: [
+      [-7.582,4.209,-0.55],
+      [3.254,8.039,-0.55],
+      [7.578,-4.201,-0.55],
+      [-3.258,-8.03,-0.55],
+      [-5.117,5.081,-0.55],
+      [-1.775,6.262,-0.55],
+      [-2.528,1.166,13.888],
+      [-2.528,1.166,11.425],
+      [-1.66,1.274,11.428],
+      [-1.66,1.274,13.9],
+      [-5.117,5.081,11.392],
+      [-7.582,4.209,11.387],
+      [-5.117,5.081,13.788],
+      [-3.258,-8.03,11.474],
+      [7.578,-4.201,11.497],
+      [-1.775,6.262,13.823],
+      [-1.775,6.262,11.399],
+      [3.254,8.039,11.409],
+      [-0.778,1.758,13.906],
+      [-0.778,1.758,11.429],
+    ],
+    faces: [
+      [3,5,2],
+      [5,1,2],
+      [4,3,0],
+      [5,3,4],
+      [6,7,8],
+      [8,9,6],
+      [0,11,4],
+      [10,4,11],
+      [12,10,7],
+      [7,6,12],
+      [11,0,3],
+      [3,13,11],
+      [13,3,2],
+      [2,14,13],
+      [10,12,16],
+      [5,4,10],
+      [15,16,12],
+      [16,5,10],
+      [5,16,1],
+      [17,1,16],
+      [16,15,19],
+      [18,19,15],
+      [9,8,19],
+      [19,18,9],
+      [1,17,2],
+      [14,2,17],
+      [12,6,15],
+      [18,15,6],
+      [9,18,6],
+      [10,11,7],
+      [17,16,19],
+      [13,14,8],
+      [13,7,11],
+      [17,19,14],
+      [8,7,13],
+      [19,8,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.26,-8.038],[7.576,-4.209]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 2,
+    storeys: [[0.81,3.88,0.646],[5.07,7.57,0.646],[8.58,11.08,0.646]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.44,
+    sill: false,
+    ledge: 4.12,
+  },
+  {
+    line: [[3.252,8.031],[-7.584,4.202]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,2.66,0.646],[3.85,5.46,0.646],[6.47,8.09,0.646],[9.1,10.71,0.646]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-3842-amsterdam",
+  name: "Nieuwe Leliestraat 38–42 (Amsterdam)",
+  description: "Nieuwe Leliestraat 38–42 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00055/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,47 @@
+{
+  "name": "IJdok 35–159 (Amsterdam)",
+  "file": "ijdok-35159-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121479.22,
+    488637.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.562,
+  "groundSamplePoints": [
+    [
+      7.517,
+      9.626
+    ],
+    [
+      7.007,
+      10.544
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012241985"
+  ],
+  "description": "IJdok 35–159 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 15 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.572,
+    "highestPointM": 45.16
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000006050?volgnummer=4",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012241985"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "ijdok-35159-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Haarlemmerplein 23 (Amsterdam)",
+  "file": "haarlemmerplein-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120689.44,
+    488600.08
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.802,
+  "groundSamplePoints": [
+    [
+      -11.369,
+      -9.733
+    ],
+    [
+      -11.746,
+      -9.425
+    ],
+    [
+      -10.991,
+      -10.04
+    ],
+    [
+      -11.401,
+      -10.135
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176890"
+  ],
+  "description": "Haarlemmerplein 23 in Amsterdam. 5 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.812,
+    "highestPointM": 15.45
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003782?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176890"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerplein-23-amsterdam-1-1000.stl"
+  ]
+}

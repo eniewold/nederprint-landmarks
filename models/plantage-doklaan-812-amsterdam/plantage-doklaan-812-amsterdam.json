@@ -1,0 +1,56 @@
+{
+  "name": "Plantage Doklaan 8–12 (Amsterdam)",
+  "file": "plantage-doklaan-812-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122581.67,
+    486826.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.092,
+  "groundSamplePoints": [
+    [
+      16.595,
+      27.059
+    ],
+    [
+      10.556,
+      30.491
+    ],
+    [
+      22.633,
+      23.626
+    ],
+    [
+      17.114,
+      27.971
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170607"
+  ],
+  "description": "Plantage Doklaan 8–12 in Amsterdam. 7 uitgewerkte gevels. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.102,
+    "highestPointM": 17.78
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01177/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004536?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170607"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-doklaan-812-amsterdam-1-1000.stl"
+  ]
+}

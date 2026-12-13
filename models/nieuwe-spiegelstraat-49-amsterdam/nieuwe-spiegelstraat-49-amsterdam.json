@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Spiegelstraat 49 (Amsterdam)",
+  "file": "nieuwe-spiegelstraat-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121040.45,
+    486262.6
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.156,
+  "groundSamplePoints": [
+    [
+      -5.359,
+      2.754
+    ],
+    [
+      -4.858,
+      3.717
+    ],
+    [
+      -5.861,
+      1.791
+    ],
+    [
+      -6.291,
+      3.239
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177259"
+  ],
+  "description": "Nieuwe Spiegelstraat 49 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.166,
+    "highestPointM": 14.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00242/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004680?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177259"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-spiegelstraat-49-amsterdam-1-1000.stl"
+  ]
+}

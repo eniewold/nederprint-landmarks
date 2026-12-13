@@ -1,0 +1,55 @@
+{
+  "name": "Beursstraat 7 (Amsterdam)",
+  "file": "beursstraat-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121641.5,
+    487575.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.569,
+  "groundSamplePoints": [
+    [
+      -14.628,
+      9.195
+    ],
+    [
+      -13.7,
+      10.045
+    ],
+    [
+      -15.555,
+      8.346
+    ],
+    [
+      -15.337,
+      9.97
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012249040"
+  ],
+  "description": "Beursstraat 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.579,
+    "highestPointM": 19.44
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002926?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012249040"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "beursstraat-7-amsterdam-1-1000.stl"
+  ]
+}

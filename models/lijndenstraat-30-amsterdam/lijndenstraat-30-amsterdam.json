@@ -1,0 +1,56 @@
+{
+  "name": "Lijndenstraat 30 (Amsterdam)",
+  "file": "lijndenstraat-30-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123949.34,
+    487117.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.951,
+  "groundSamplePoints": [
+    [
+      -2.674,
+      2.703
+    ],
+    [
+      -4.086,
+      1.304
+    ],
+    [
+      -1.263,
+      4.101
+    ],
+    [
+      -3.413,
+      3.449
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170778"
+  ],
+  "description": "Lijndenstraat 30 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.961,
+    "highestPointM": 17.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241204_1003_Track31_Sphere_00008/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004182?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170778"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lijndenstraat-30-amsterdam-1-1000.stl"
+  ]
+}

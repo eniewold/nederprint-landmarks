@@ -1,0 +1,56 @@
+{
+  "name": "Binnen Oranjestraat 20 (Amsterdam)",
+  "file": "binnen-oranjestraat-20-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120926.31,
+    488365.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.87,
+  "groundSamplePoints": [
+    [
+      4.902,
+      -4.402
+    ],
+    [
+      4.205,
+      -5.14
+    ],
+    [
+      5.6,
+      -3.665
+    ],
+    [
+      5.666,
+      -5.124
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176453"
+  ],
+  "description": "Binnen Oranjestraat 20 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.88,
+    "highestPointM": 12.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track47_Sphere_00008/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002942?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176453"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "binnen-oranjestraat-20-amsterdam-1-1000.stl"
+  ]
+}

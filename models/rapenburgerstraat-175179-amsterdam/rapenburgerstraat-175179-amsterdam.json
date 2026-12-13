@@ -1,0 +1,55 @@
+{
+  "name": "Rapenburgerstraat 175–179 (Amsterdam)",
+  "file": "rapenburgerstraat-175179-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122215.86,
+    486803.81
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.246,
+  "groundSamplePoints": [
+    [
+      -4.259,
+      6.516
+    ],
+    [
+      0.655,
+      9.691
+    ],
+    [
+      -9.173,
+      3.341
+    ],
+    [
+      -4.829,
+      7.398
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571661"
+  ],
+  "description": "Rapenburgerstraat 175–179 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.256,
+    "highestPointM": 20.23
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004617?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012571661"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rapenburgerstraat-175179-amsterdam-1-1000.stl"
+  ]
+}

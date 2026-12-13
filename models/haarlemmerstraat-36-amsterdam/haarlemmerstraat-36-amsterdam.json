@@ -1,0 +1,56 @@
+{
+  "name": "Haarlemmerstraat 36 (Amsterdam)",
+  "file": "haarlemmerstraat-36-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121359.84,
+    488127.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.491,
+  "groundSamplePoints": [
+    [
+      -4.579,
+      -6.058
+    ],
+    [
+      -5.445,
+      -5.155
+    ],
+    [
+      -3.712,
+      -6.962
+    ],
+    [
+      -5.336,
+      -6.785
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178177"
+  ],
+  "description": "Haarlemmerstraat 36 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.501,
+    "highestPointM": 14.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241121_1354_Track01_Sphere_00386/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178177"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerstraat-36-amsterdam-1-1000.stl"
+  ]
+}

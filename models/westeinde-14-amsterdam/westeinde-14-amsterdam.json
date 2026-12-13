@@ -1,0 +1,56 @@
+{
+  "name": "Westeinde 14 (Amsterdam)",
+  "file": "westeinde-14-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121712.38,
+    485776.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.265,
+  "groundSamplePoints": [
+    [
+      -8.343,
+      -2.221
+    ],
+    [
+      -8.841,
+      -0.299
+    ],
+    [
+      -7.844,
+      -4.144
+    ],
+    [
+      -9.359,
+      -2.485
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178338"
+  ],
+  "description": "Westeinde 14 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.275,
+    "highestPointM": 19.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_01023/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004847?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178338"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westeinde-14-amsterdam-1-1000.stl"
+  ]
+}

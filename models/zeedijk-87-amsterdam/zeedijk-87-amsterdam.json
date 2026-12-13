@@ -1,0 +1,56 @@
+{
+  "name": "Zeedijk 87 (Amsterdam)",
+  "file": "zeedijk-87-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121863.18,
+    487489.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.043,
+  "groundSamplePoints": [
+    [
+      -6.719,
+      3.724
+    ],
+    [
+      -6.194,
+      4.876
+    ],
+    [
+      -7.244,
+      2.571
+    ],
+    [
+      -7.675,
+      4.159
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182479"
+  ],
+  "description": "Zeedijk 87 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.053,
+    "highestPointM": 15.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02850/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182479"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-87-amsterdam-1-1000.stl"
+  ]
+}

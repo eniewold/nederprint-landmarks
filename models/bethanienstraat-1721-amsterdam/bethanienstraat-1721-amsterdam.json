@@ -1,0 +1,56 @@
+{
+  "name": "Bethaniënstraat 17–21 (Amsterdam)",
+  "file": "bethanienstraat-1721-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121699.86,
+    487217.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.492,
+  "groundSamplePoints": [
+    [
+      -2.678,
+      -5.249
+    ],
+    [
+      -1.061,
+      -6.083
+    ],
+    [
+      -4.294,
+      -4.415
+    ],
+    [
+      -3.159,
+      -6.182
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178212"
+  ],
+  "description": "Bethaniënstraat 17–21 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.502,
+    "highestPointM": 12.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001662/pano_0000_000191/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002919?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178212"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bethanienstraat-1721-amsterdam-1-1000.stl"
+  ]
+}

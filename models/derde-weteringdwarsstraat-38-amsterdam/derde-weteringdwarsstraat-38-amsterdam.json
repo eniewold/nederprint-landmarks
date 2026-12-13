@@ -1,0 +1,55 @@
+{
+  "name": "Derde Weteringdwarsstraat 38 (Amsterdam)",
+  "file": "derde-weteringdwarsstraat-38-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121169.68,
+    486002.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.943,
+  "groundSamplePoints": [
+    [
+      -4.077,
+      0.879
+    ],
+    [
+      -3.423,
+      3.839
+    ],
+    [
+      -5.102,
+      1.105
+    ],
+    [
+      -4.448,
+      4.066
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175723"
+  ],
+  "description": "Derde Weteringdwarsstraat 38 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.953,
+    "highestPointM": 13.14
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002614?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175723"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "derde-weteringdwarsstraat-38-amsterdam-1-1000.stl"
+  ]
+}

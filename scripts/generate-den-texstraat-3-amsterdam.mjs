@@ -1,0 +1,113 @@
+// Den Texstraat 3 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179440",
+  origin: [121357.92,485797.76],
+  groundHeight: 43.885,
+  groundSamplePoints: [[-0.749,-7.045],[-2.242,-6.893],[0.743,-7.198],[-0.856,-8.09]],
+  groundNapM: 0.895,
+  parts: [
+  {
+    vertices: [
+      [2.373,-6.004,-0.55],
+      [-3.596,-5.394,-0.55],
+      [-2.474,5.77,-0.55],
+      [1.169,5.403,-0.55],
+      [1.228,5.983,-0.55],
+      [3.556,5.75,-0.55],
+      [-2.723,3.292,-0.55],
+      [-0.185,5.539,-0.55],
+      [2.373,-6.004,14.174],
+      [3.556,5.75,14.283],
+      [1.228,5.983,14.298],
+      [1.169,5.403,14.293],
+      [-0.185,5.539,14.239],
+      [-2.474,5.77,14.535],
+      [-3.596,-5.394,14.214],
+      [-2.723,3.292,14.294],
+      [-2.723,3.292,15.805],
+      [-0.185,5.539,14.302],
+      [-1.605,2.293,16.099],
+      [-1.605,2.293,14.278],
+      [-0.232,5.432,14.301],
+    ],
+    faces: [
+      [6,2,7],
+      [3,4,5],
+      [6,0,1],
+      [3,6,7],
+      [0,3,5],
+      [0,6,3],
+      [5,9,8],
+      [8,0,5],
+      [11,4,3],
+      [4,11,10],
+      [4,10,9],
+      [9,5,4],
+      [2,13,12],
+      [12,7,2],
+      [8,1,0],
+      [1,8,14],
+      [15,2,6],
+      [15,16,13],
+      [2,15,13],
+      [12,17,11],
+      [3,7,12],
+      [12,11,3],
+      [19,20,18],
+      [17,12,20],
+      [16,15,19],
+      [19,18,16],
+      [14,6,1],
+      [6,14,15],
+      [12,13,20],
+      [16,18,20],
+      [16,20,13],
+      [17,20,11],
+      [9,10,11],
+      [14,8,19],
+      [19,15,14],
+      [19,11,20],
+      [8,9,19],
+      [11,19,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.597,-5.397],[2.373,-6.007]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,4.17,0.633],[4.94,7.18,0.58],[7.84,10.08,0.58],[11.54,13.79,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.15,
+    sill: true,
+    ledge: 4.41,
+  },
+  {
+    line: [[1.168,5.4],[-2.474,5.767]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.92,0.72],[5.0,7.27,0.58],[8.17,10.45,0.58],[11.35,13.62,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "den-texstraat-3-amsterdam",
+  name: "Den Texstraat 3 (Amsterdam)",
+  description: "Den Texstraat 3 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00899/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003243?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

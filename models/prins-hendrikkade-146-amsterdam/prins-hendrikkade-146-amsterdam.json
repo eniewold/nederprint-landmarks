@@ -1,0 +1,53 @@
+{
+  "name": "Prins Hendrikkade 146 (Amsterdam)",
+  "file": "prins-hendrikkade-146-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122260.36,
+    487356.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.452,
+  "groundSamplePoints": [
+    [
+      12.359,
+      13.583
+    ],
+    [
+      13.524,
+      12.52
+    ],
+    [
+      13.067,
+      14.358
+    ],
+    [
+      11.901,
+      15.421
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170249"
+  ],
+  "description": "Prins Hendrikkade 146 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.462,
+    "highestPointM": 17.09
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004577?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "prins-hendrikkade-146-amsterdam-1-1000.stl"
+  ]
+}

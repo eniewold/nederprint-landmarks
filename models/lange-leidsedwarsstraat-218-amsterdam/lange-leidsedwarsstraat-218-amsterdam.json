@@ -1,0 +1,56 @@
+{
+  "name": "Lange Leidsedwarsstraat 218 (Amsterdam)",
+  "file": "lange-leidsedwarsstraat-218-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120913.36,
+    486166.42
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.791,
+  "groundSamplePoints": [
+    [
+      5.727,
+      6.475
+    ],
+    [
+      7.196,
+      6.366
+    ],
+    [
+      7.864,
+      5.579
+    ],
+    [
+      6.528,
+      7.154
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177131"
+  ],
+  "description": "Lange Leidsedwarsstraat 218 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.801,
+    "highestPointM": 10.36
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01296/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004170?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177131"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lange-leidsedwarsstraat-218-amsterdam-1-1000.stl"
+  ]
+}

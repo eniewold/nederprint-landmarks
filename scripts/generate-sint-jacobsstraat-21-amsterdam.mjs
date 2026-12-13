@@ -1,0 +1,110 @@
+// Sint Jacobsstraat 21 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180247",
+  origin: [121461.97,487739.86],
+  groundHeight: 44.184,
+  groundSamplePoints: [[-0.592,-7.387],[-1.607,-7.311],[0.423,-7.464],[-0.671,-8.434]],
+  groundNapM: 1.194,
+  parts: [
+  {
+    vertices: [
+      [1.539,-6.209,-0.55],
+      [-2.52,-5.903,-0.55],
+      [-1.431,6.496,-0.55],
+      [-1.121,6.454,-0.55],
+      [-1.145,6.277,-0.55],
+      [2.129,5.855,-0.55],
+      [2.151,6.035,-0.55],
+      [2.46,5.996,-0.55],
+      [-0.855,-6.028,-0.55],
+      [0.543,6.059,-0.55],
+      [2.46,5.996,6.492],
+      [2.151,6.035,6.986],
+      [1.539,-6.209,5.765],
+      [-1.145,6.277,6.884],
+      [-1.121,6.454,6.887],
+      [-1.431,6.496,6.402],
+      [-2.52,-5.903,6.987],
+      [-0.855,-6.028,9.582],
+      [0.543,6.059,9.532],
+      [2.129,5.855,6.99],
+    ],
+    faces: [
+      [5,6,7],
+      [5,0,8],
+      [4,1,2],
+      [2,3,4],
+      [0,5,7],
+      [1,4,8],
+      [9,5,8],
+      [8,4,9],
+      [6,11,10],
+      [10,7,6],
+      [7,10,12],
+      [12,0,7],
+      [3,14,13],
+      [13,4,3],
+      [2,15,3],
+      [14,3,15],
+      [15,2,1],
+      [1,16,15],
+      [12,8,0],
+      [8,12,17],
+      [16,1,8],
+      [8,17,16],
+      [4,13,9],
+      [18,9,13],
+      [9,18,19],
+      [19,5,9],
+      [11,6,5],
+      [5,19,11],
+      [16,18,13],
+      [13,14,15],
+      [18,16,17],
+      [16,13,15],
+      [12,10,19],
+      [18,17,19],
+      [11,19,10],
+      [12,19,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.459,6.01],[-1.431,6.51]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.91,0.72],[4.99,6.65,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: 7.29,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-2.52,-5.888],[1.539,-6.194]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.84,0.72],[4.92,6.54,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sint-jacobsstraat-21-amsterdam",
+  name: "Sint Jacobsstraat 21 (Amsterdam)",
+  description: "Sint Jacobsstraat 21 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005013?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

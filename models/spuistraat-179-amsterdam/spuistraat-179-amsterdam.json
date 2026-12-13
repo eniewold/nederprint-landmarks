@@ -1,0 +1,56 @@
+{
+  "name": "Spuistraat 179 (Amsterdam)",
+  "file": "spuistraat-179-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121116.68,
+    487264.83
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.198,
+  "groundSamplePoints": [
+    [
+      -0.656,
+      3.446
+    ],
+    [
+      -1.726,
+      2.931
+    ],
+    [
+      0.414,
+      3.961
+    ],
+    [
+      -1.112,
+      4.392
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175842"
+  ],
+  "description": "Spuistraat 179 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.208,
+    "highestPointM": 13.11
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01274/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175842"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spuistraat-179-amsterdam-1-1000.stl"
+  ]
+}

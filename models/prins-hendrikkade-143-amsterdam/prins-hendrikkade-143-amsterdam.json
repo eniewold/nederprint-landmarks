@@ -1,0 +1,55 @@
+{
+  "name": "Prins Hendrikkade 143 (Amsterdam)",
+  "file": "prins-hendrikkade-143-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122246.48,
+    487369.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.462,
+  "groundSamplePoints": [
+    [
+      12.482,
+      13.765
+    ],
+    [
+      11.36,
+      14.828
+    ],
+    [
+      13.605,
+      12.703
+    ],
+    [
+      13.204,
+      14.528
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170512"
+  ],
+  "description": "Prins Hendrikkade 143 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.472,
+    "highestPointM": 20.57
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004577?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170512"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prins-hendrikkade-143-amsterdam-1-1000.stl"
+  ]
+}

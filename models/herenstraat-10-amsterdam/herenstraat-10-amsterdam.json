@@ -1,0 +1,55 @@
+{
+  "name": "Herenstraat 10 (Amsterdam)",
+  "file": "herenstraat-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121092.51,
+    487813.05
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.569,
+  "groundSamplePoints": [
+    [
+      -3.072,
+      -5.253
+    ],
+    [
+      -1.834,
+      -5.983
+    ],
+    [
+      -4.31,
+      -4.522
+    ],
+    [
+      -3.606,
+      -6.157
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175042"
+  ],
+  "description": "Herenstraat 10 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.579,
+    "highestPointM": 15.57
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003535?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175042"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "herenstraat-10-amsterdam-1-1000.stl"
+  ]
+}

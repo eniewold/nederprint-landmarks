@@ -1,0 +1,56 @@
+{
+  "name": "Marnixstraat 368 (Amsterdam)",
+  "file": "marnixstraat-368-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120431.48,
+    486562.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.624,
+  "groundSamplePoints": [
+    [
+      7.654,
+      1.897
+    ],
+    [
+      7.353,
+      3.419
+    ],
+    [
+      7.955,
+      0.375
+    ],
+    [
+      8.684,
+      2.101
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174449"
+  ],
+  "description": "Marnixstraat 368 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.634,
+    "highestPointM": 16.96
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/31/TMX7316010203-001900/pano_0004_000486/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174449"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-368-amsterdam-1-1000.stl"
+  ]
+}

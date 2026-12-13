@@ -1,0 +1,55 @@
+{
+  "name": "Willem Frederik Hermansstraat 3–177 (Amsterdam)",
+  "file": "willem-frederik-hermansstraat-3177-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122319.18,
+    487706.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 46.263,
+  "groundSamplePoints": [
+    [
+      -12.735,
+      40.565
+    ],
+    [
+      -6.214,
+      39.252
+    ],
+    [
+      -19.256,
+      41.878
+    ],
+    [
+      -12.527,
+      41.594
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012237408"
+  ],
+  "description": "Willem Frederik Hermansstraat 3–177 in Amsterdam. 10 uitgewerkte gevels. De eerste gevel heeft 16 raamassen.",
+  "realWorld": {
+    "groundNapM": 3.273,
+    "highestPointM": 45.3
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002448?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012237408"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willem-frederik-hermansstraat-3177-amsterdam-1-1000.stl"
+  ]
+}

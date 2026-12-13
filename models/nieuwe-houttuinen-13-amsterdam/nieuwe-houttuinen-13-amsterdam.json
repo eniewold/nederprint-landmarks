@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Houttuinen 1–3 (Amsterdam)",
+  "file": "nieuwe-houttuinen-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120955.31,
+    488489.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.374,
+  "groundSamplePoints": [
+    [
+      4.146,
+      -0.295
+    ],
+    [
+      4.887,
+      0.503
+    ],
+    [
+      3.405,
+      -1.093
+    ],
+    [
+      4.916,
+      -1.009
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176299"
+  ],
+  "description": "Nieuwe Houttuinen 1–3 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.384,
+    "highestPointM": 8.56
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/31/TMX7316010203-001900/pano_0000_000687/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005454?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176299"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-houttuinen-13-amsterdam-1-1000.stl"
+  ]
+}

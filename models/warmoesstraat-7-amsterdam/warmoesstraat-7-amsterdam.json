@@ -1,0 +1,55 @@
+{
+  "name": "Warmoesstraat 7 (Amsterdam)",
+  "file": "warmoesstraat-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121788.72,
+    487688.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.151,
+  "groundSamplePoints": [
+    [
+      -9.208,
+      5.84
+    ],
+    [
+      -10.266,
+      5.151
+    ],
+    [
+      -8.15,
+      6.529
+    ],
+    [
+      -9.781,
+      6.72
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178062"
+  ],
+  "description": "Warmoesstraat 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.161,
+    "highestPointM": 14.14
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004817?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178062"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "warmoesstraat-7-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,110 @@
+// Vijzelgracht 37 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175794",
+  origin: [121234.79,485993.78],
+  groundHeight: 44.265,
+  groundSamplePoints: [[-6.438,1.238],[-6.175,2.483],[-6.701,-0.007],[-7.465,1.455]],
+  groundNapM: 1.275,
+  parts: [
+  {
+    vertices: [
+      [4.515,-3.611,-0.55],
+      [-5.642,-1.518,-0.55],
+      [-4.591,3.463,-0.55],
+      [0.569,2.401,-0.55],
+      [0.806,3.553,-0.55],
+      [2.228,3.26,-0.55],
+      [1.989,2.108,-0.55],
+      [5.55,1.372,-0.55],
+      [-5.074,1.175,-0.55],
+      [5.063,-0.973,-0.55],
+      [1.989,2.108,9.556],
+      [2.228,3.26,7.865],
+      [5.55,1.372,9.577],
+      [0.806,3.553,7.857],
+      [0.569,2.401,9.547],
+      [-4.591,3.463,9.524],
+      [-5.074,1.175,12.884],
+      [-5.642,-1.518,8.89],
+      [5.063,-0.973,13.019],
+      [4.515,-3.611,9.109],
+    ],
+    faces: [
+      [3,1,8],
+      [8,2,3],
+      [6,4,5],
+      [6,7,9],
+      [3,0,1],
+      [4,6,3],
+      [0,6,9],
+      [0,3,6],
+      [5,11,6],
+      [10,6,11],
+      [6,10,7],
+      [12,7,10],
+      [4,13,5],
+      [11,5,13],
+      [13,4,3],
+      [3,14,13],
+      [2,15,3],
+      [14,3,15],
+      [15,2,8],
+      [8,16,15],
+      [17,8,1],
+      [8,17,16],
+      [7,12,9],
+      [18,9,12],
+      [9,18,19],
+      [19,0,9],
+      [17,1,0],
+      [0,19,17],
+      [14,15,16],
+      [11,13,10],
+      [18,12,10],
+      [14,16,18],
+      [14,10,13],
+      [14,18,10],
+      [16,19,18],
+      [19,16,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.591,3.449],[-5.643,-1.531]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,2.66,0.553],[3.85,5.19,0.553],[6.2,7.54,0.553],[8.55,9.89,0.553]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.25,
+    sill: false,
+    ledge: 2.9,
+  },
+  {
+    line: [[5.551,1.364],[-4.591,3.449]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,3.21,0.603],[4.4,6.51,0.603],[7.52,9.63,0.603]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "vijzelgracht-37-amsterdam",
+  name: "Vijzelgracht 37 (Amsterdam)",
+  description: "Vijzelgracht 37 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00131/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005291?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

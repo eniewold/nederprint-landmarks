@@ -1,0 +1,56 @@
+{
+  "name": "Westermarkt 12 (Amsterdam)",
+  "file": "westermarkt-12-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120751.02,
+    487573.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.969,
+  "groundSamplePoints": [
+    [
+      -1.782,
+      -5.359
+    ],
+    [
+      -1.264,
+      -5.644
+    ],
+    [
+      -2.3,
+      -5.075
+    ],
+    [
+      -0.516,
+      -5.583
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168593"
+  ],
+  "description": "Westermarkt 12 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.979,
+    "highestPointM": 13.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_03249/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004853?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168593"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westermarkt-12-amsterdam-1-1000.stl"
+  ]
+}

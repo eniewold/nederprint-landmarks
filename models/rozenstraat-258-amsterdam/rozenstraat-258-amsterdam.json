@@ -1,0 +1,56 @@
+{
+  "name": "Rozenstraat 258 (Amsterdam)",
+  "file": "rozenstraat-258-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120238.23,
+    487221.22
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.341,
+  "groundSamplePoints": [
+    [
+      2.467,
+      -5.985
+    ],
+    [
+      3.619,
+      -5.511
+    ],
+    [
+      1.316,
+      -6.458
+    ],
+    [
+      2.867,
+      -6.956
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170813"
+  ],
+  "description": "Rozenstraat 258 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.351,
+    "highestPointM": 15.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01294/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170813"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-258-amsterdam-1-1000.stl"
+  ]
+}

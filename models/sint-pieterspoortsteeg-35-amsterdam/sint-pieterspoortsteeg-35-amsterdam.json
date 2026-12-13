@@ -1,0 +1,55 @@
+{
+  "name": "Sint Pieterspoortsteeg 3–5 (Amsterdam)",
+  "file": "sint-pieterspoortsteeg-35-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121403.36,
+    487188.92
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.004,
+  "groundSamplePoints": [
+    [
+      3.318,
+      -8.908
+    ],
+    [
+      1.155,
+      -8.315
+    ],
+    [
+      5.481,
+      -9.5
+    ],
+    [
+      3.041,
+      -9.92
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179128"
+  ],
+  "description": "Sint Pieterspoortsteeg 3–5 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.014,
+    "highestPointM": 11.64
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005021?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179128"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-pieterspoortsteeg-35-amsterdam-1-1000.stl"
+  ]
+}

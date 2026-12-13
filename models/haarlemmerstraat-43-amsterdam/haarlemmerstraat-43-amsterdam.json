@@ -1,0 +1,55 @@
+{
+  "name": "Haarlemmerstraat 43 (Amsterdam)",
+  "file": "haarlemmerstraat-43-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121365.6,
+    488083.52
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.047,
+  "groundSamplePoints": [
+    [
+      -4.925,
+      -6.315
+    ],
+    [
+      -6.344,
+      -5.512
+    ],
+    [
+      -3.506,
+      -7.119
+    ],
+    [
+      -5.442,
+      -7.229
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179550"
+  ],
+  "description": "Haarlemmerstraat 43 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.057,
+    "highestPointM": 17.08
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179550"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerstraat-43-amsterdam-1-1000.stl"
+  ]
+}

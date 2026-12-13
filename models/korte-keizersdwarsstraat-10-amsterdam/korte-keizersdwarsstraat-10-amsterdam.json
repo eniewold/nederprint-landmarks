@@ -1,0 +1,55 @@
+{
+  "name": "Korte Keizersdwarsstraat 10 (Amsterdam)",
+  "file": "korte-keizersdwarsstraat-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122017.4,
+    487178.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.952,
+  "groundSamplePoints": [
+    [
+      4.052,
+      -3.936
+    ],
+    [
+      5.013,
+      -3.183
+    ],
+    [
+      3.091,
+      -4.689
+    ],
+    [
+      4.699,
+      -4.762
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182615"
+  ],
+  "description": "Korte Keizersdwarsstraat 10 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.962,
+    "highestPointM": 8.5
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004073?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182615"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-keizersdwarsstraat-10-amsterdam-1-1000.stl"
+  ]
+}

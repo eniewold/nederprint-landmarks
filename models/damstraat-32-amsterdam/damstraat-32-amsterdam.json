@@ -1,0 +1,56 @@
+{
+  "name": "Damstraat 32 (Amsterdam)",
+  "file": "damstraat-32-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121486.97,
+    487232.97
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.582,
+  "groundSamplePoints": [
+    [
+      5.783,
+      9.829
+    ],
+    [
+      6.884,
+      9.265
+    ],
+    [
+      4.682,
+      10.393
+    ],
+    [
+      6.262,
+      10.763
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180221"
+  ],
+  "description": "Damstraat 32 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.592,
+    "highestPointM": 19.09
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02259/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003189?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180221"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "damstraat-32-amsterdam-1-1000.stl"
+  ]
+}

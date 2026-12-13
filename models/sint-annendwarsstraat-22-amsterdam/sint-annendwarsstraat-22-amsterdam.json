@@ -1,0 +1,55 @@
+{
+  "name": "Sint Annendwarsstraat 22 (Amsterdam)",
+  "file": "sint-annendwarsstraat-22-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121612.04,
+    487451.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.154,
+  "groundSamplePoints": [
+    [
+      1.242,
+      3.027
+    ],
+    [
+      2.342,
+      2.572
+    ],
+    [
+      0.141,
+      3.482
+    ],
+    [
+      1.643,
+      3.997
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171875"
+  ],
+  "description": "Sint Annendwarsstraat 22 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.164,
+    "highestPointM": 7.05
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005007?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171875"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-annendwarsstraat-22-amsterdam-1-1000.stl"
+  ]
+}

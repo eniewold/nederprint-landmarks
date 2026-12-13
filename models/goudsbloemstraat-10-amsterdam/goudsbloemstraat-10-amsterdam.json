@@ -1,0 +1,56 @@
+{
+  "name": "Goudsbloemstraat 10 (Amsterdam)",
+  "file": "goudsbloemstraat-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120897.79,
+    488255.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.965,
+  "groundSamplePoints": [
+    [
+      -1.194,
+      6.726
+    ],
+    [
+      -2.392,
+      6.753
+    ],
+    [
+      0.004,
+      6.699
+    ],
+    [
+      -1.17,
+      7.775
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165071"
+  ],
+  "description": "Goudsbloemstraat 10 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.975,
+    "highestPointM": 15.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track39_Sphere_00076/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003730?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165071"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "goudsbloemstraat-10-amsterdam-1-1000.stl"
+  ]
+}

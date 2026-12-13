@@ -1,0 +1,55 @@
+{
+  "name": "Sint Barberenstraat 7 (Amsterdam)",
+  "file": "sint-barberenstraat-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121401.2,
+    487045.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.866,
+  "groundSamplePoints": [
+    [
+      -0.495,
+      -8.446
+    ],
+    [
+      0.876,
+      -8.478
+    ],
+    [
+      -1.866,
+      -8.413
+    ],
+    [
+      -0.52,
+      -9.495
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168379"
+  ],
+  "description": "Sint Barberenstraat 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.876,
+    "highestPointM": 8.42
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005010?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168379"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-barberenstraat-7-amsterdam-1-1000.stl"
+  ]
+}

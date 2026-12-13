@@ -1,6 +1,6 @@
 // Pieter Vlamingstraat 24 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012154850",
@@ -136,22 +136,47 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[0.81,8.769],[-5.111,6.91]],
-    margin: 0.24,
+    line: [[0.806,8.768],[-5.115,6.91]],
     bays: 3,
+    margin: 0.31,
     entrance: 1,
-    storeys: [[0.53,3.37,0.72],[4.45,6.38,0.58],[7.28,9.22,0.58],[10.12,12.05,0.58],[12.95,14.89,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 15.53,
+    storeys: [[0.81,4.14,0.57,3,0.37],[5.16,7.75,0.57,3,0],[8.77,11.37,0.57,3,0],[12.39,14.98,0.57,3,0]],
+    depth: 0.41,
+    bands: [4.73,15.48],
     sill: true,
-    ledge: 3.89,
+    pilasters: 0,
+  },
+  {
+    line: [[2.13,-6.887],[0.884,-3.159]],
+    bays: 2,
+    margin: 0.11,
+    entrance: -1,
+    storeys: [[0.81,3.07,0.57,2,0.37]],
+    depth: 0.29,
+    bands: [3.57],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[0.884,-3.159],[4.401,-1.984]],
+    bays: 1,
+    margin: 0.04,
+    entrance: -1,
+    storeys: [[0.81,3.23,0.57,1,0.37],[4.25,6.22,0.57,1,0],[7.24,9.2,0.57,1,0],[10.22,12.18,0.57,1,0],[13.2,15.17,0.57,1,0]],
+    depth: 0.29,
+    bands: [15.67],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "pieter-vlamingstraat-24-amsterdam",
   name: "Pieter Vlamingstraat 24",
-  description: "De gevel aan de waterzijde is circa 6,21 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003672/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003672/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003668/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003676/equirectangular/panorama_4000.jpg"],
 });

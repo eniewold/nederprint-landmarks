@@ -1,0 +1,111 @@
+// Kerkstraat 192 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167891",
+  origin: [121154.95,486247.22],
+  groundHeight: 44.685,
+  groundSamplePoints: [[1.572,6.816],[0.558,7.059],[2.586,6.574],[1.816,7.838]],
+  groundNapM: 1.695,
+  parts: [
+  {
+    vertices: [
+      [0.876,-5.819,-0.55],
+      [-3.493,-4.849,-0.55],
+      [-2.95,-2.403,-0.55],
+      [-2.652,-2.47,-0.55],
+      [-0.77,6.002,-0.55],
+      [3.286,5.03,-0.55],
+      [-2.507,-5.068,-0.55],
+      [-0.093,5.839,-0.55],
+      [1.37,5.489,-0.55],
+      [-1.059,-5.39,-0.55],
+      [-3.493,-4.849,9.822],
+      [-2.507,-5.068,9.478],
+      [-2.652,-2.47,9.716],
+      [-2.95,-2.403,9.82],
+      [-0.77,6.002,9.709],
+      [-0.093,5.839,9.471],
+      [1.37,5.489,11.946],
+      [3.286,5.03,8.587],
+      [-1.059,-5.39,11.919],
+      [0.876,-5.819,8.54],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,7],
+      [3,8,5],
+      [3,0,9],
+      [1,3,6],
+      [8,3,7],
+      [6,3,9],
+      [0,3,5],
+      [11,1,6],
+      [1,11,10],
+      [2,13,12],
+      [12,3,2],
+      [14,4,3],
+      [3,12,14],
+      [13,2,1],
+      [1,10,13],
+      [4,14,15],
+      [15,7,4],
+      [7,15,8],
+      [16,8,15],
+      [8,16,17],
+      [17,5,8],
+      [19,9,0],
+      [9,19,18],
+      [5,17,19],
+      [19,0,5],
+      [11,6,9],
+      [9,18,11],
+      [13,10,12],
+      [15,14,12],
+      [11,12,10],
+      [11,15,12],
+      [16,18,17],
+      [19,17,18],
+      [11,18,16],
+      [16,15,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.286,5.018],[-0.771,5.989]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.95,0.72],[4.14,5.99,0.65],[7.0,8.85,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.49,
+    sill: false,
+    ledge: 3.47,
+    top: {"center":2.09,"width":3.09,"peak":12.27,"eave":9.34,"form":"hals","depth":0.17},
+  },
+  {
+    line: [[-3.494,-4.861],[0.875,-5.832]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.94,0.72],[4.13,5.97,0.65],[6.98,8.82,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-192-amsterdam",
+  name: "Kerkstraat 192 (Amsterdam)",
+  description: "Kerkstraat 192 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00338/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

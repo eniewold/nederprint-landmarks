@@ -1,0 +1,56 @@
+{
+  "name": "Blankenstraat 93 (Amsterdam)",
+  "file": "blankenstraat-93-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123806.91,
+    486952.01
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.058,
+  "groundSamplePoints": [
+    [
+      3.921,
+      -4.04
+    ],
+    [
+      3.065,
+      -4.892
+    ],
+    [
+      4.777,
+      -3.189
+    ],
+    [
+      5.518,
+      -3.933
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170642"
+  ],
+  "description": "Blankenstraat 93 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.068,
+    "highestPointM": 16.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00063/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170642"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "blankenstraat-93-amsterdam-1-1000.stl"
+  ]
+}

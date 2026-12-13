@@ -1,0 +1,56 @@
+{
+  "name": "Grote Bickersstraat 281–283 (Amsterdam)",
+  "file": "grote-bickersstraat-281283-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121093.29,
+    488801.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.806,
+  "groundSamplePoints": [
+    [
+      6.502,
+      -0.442
+    ],
+    [
+      6.44,
+      -1.467
+    ],
+    [
+      6.564,
+      0.582
+    ],
+    [
+      7.55,
+      -0.506
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176187"
+  ],
+  "description": "Grote Bickersstraat 281–283 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.816,
+    "highestPointM": 10.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00330/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003764?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176187"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "grote-bickersstraat-281283-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Koningsstraat 5 (Amsterdam)",
+  "file": "koningsstraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121913.55,
+    487319.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.621,
+  "groundSamplePoints": [
+    [
+      -4.304,
+      -4.389
+    ],
+    [
+      -3.408,
+      -5.201
+    ],
+    [
+      -5.201,
+      -3.578
+    ],
+    [
+      -5.009,
+      -5.168
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181815"
+  ],
+  "description": "Koningsstraat 5 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.631,
+    "highestPointM": 13.98
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_01095/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004036?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181815"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "koningsstraat-5-amsterdam-1-1000.stl"
+  ]
+}

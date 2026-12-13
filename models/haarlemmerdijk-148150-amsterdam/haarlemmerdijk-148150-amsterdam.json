@@ -1,0 +1,56 @@
+{
+  "name": "Haarlemmerdijk 148–150 (Amsterdam)",
+  "file": "haarlemmerdijk-148150-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120845.53,
+    488554.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.361,
+  "groundSamplePoints": [
+    [
+      -7.992,
+      -8.778
+    ],
+    [
+      -6.595,
+      -10.071
+    ],
+    [
+      -9.39,
+      -7.485
+    ],
+    [
+      -8.706,
+      -9.549
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171351"
+  ],
+  "description": "Haarlemmerdijk 148–150 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.371,
+    "highestPointM": 15.33
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_1256_Track12_Sphere_00596/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003780?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171351"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "haarlemmerdijk-148150-amsterdam-1-1000.stl"
+  ]
+}

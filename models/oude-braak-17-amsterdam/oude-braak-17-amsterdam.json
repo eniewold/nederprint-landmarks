@@ -1,0 +1,55 @@
+{
+  "name": "Oude Braak 17 (Amsterdam)",
+  "file": "oude-braak-17-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121531.95,
+    487763.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.681,
+  "groundSamplePoints": [
+    [
+      -5.503,
+      3.252
+    ],
+    [
+      -6.529,
+      3.474
+    ],
+    [
+      5.835,
+      0.891
+    ],
+    [
+      5.584,
+      -0.129
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180364"
+  ],
+  "description": "Oude Braak 17 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.691,
+    "highestPointM": 15.11
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004758?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180364"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-braak-17-amsterdam-1-1000.stl"
+  ]
+}

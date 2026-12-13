@@ -1,0 +1,56 @@
+{
+  "name": "Reestraat 20 (Amsterdam)",
+  "file": "reestraat-20-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120718.61,
+    487299.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.785,
+  "groundSamplePoints": [
+    [
+      0.63,
+      10.472
+    ],
+    [
+      -0.485,
+      10.538
+    ],
+    [
+      1.744,
+      10.406
+    ],
+    [
+      0.692,
+      11.52
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173674"
+  ],
+  "description": "Reestraat 20 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.795,
+    "highestPointM": 13.31
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01073/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004624?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173674"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reestraat-20-amsterdam-1-1000.stl"
+  ]
+}

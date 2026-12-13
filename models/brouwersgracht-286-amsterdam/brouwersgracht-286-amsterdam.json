@@ -1,0 +1,55 @@
+{
+  "name": "Brouwersgracht 286 (Amsterdam)",
+  "file": "brouwersgracht-286-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120755.72,
+    488514.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.556,
+  "groundSamplePoints": [
+    [
+      9.391,
+      -8.545
+    ],
+    [
+      6.47,
+      -11.645
+    ],
+    [
+      12.313,
+      -5.445
+    ],
+    [
+      10.156,
+      -9.265
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171283"
+  ],
+  "description": "Brouwersgracht 286 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.566,
+    "highestPointM": 9.58
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003032?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171283"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "brouwersgracht-286-amsterdam-1-1000.stl"
+  ]
+}

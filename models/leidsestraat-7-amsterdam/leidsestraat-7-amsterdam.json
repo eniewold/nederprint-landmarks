@@ -1,0 +1,56 @@
+{
+  "name": "Leidsestraat 7 (Amsterdam)",
+  "file": "leidsestraat-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120982,
+    486618.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.512,
+  "groundSamplePoints": [
+    [
+      -7.703,
+      10.053
+    ],
+    [
+      -6.412,
+      11.041
+    ],
+    [
+      -8.994,
+      9.066
+    ],
+    [
+      -7.065,
+      9.22
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177509"
+  ],
+  "description": "Leidsestraat 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.522,
+    "highestPointM": 16.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00664/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004157?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177509"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsestraat-7-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Nieuwezijds Voorburgwal 255–257 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-255257-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121255.85,
+    487183.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.361,
+  "groundSamplePoints": [
+    [
+      16.919,
+      4.668
+    ],
+    [
+      16.561,
+      1.695
+    ],
+    [
+      17.277,
+      7.641
+    ],
+    [
+      17.961,
+      4.543
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167570"
+  ],
+  "description": "Nieuwezijds Voorburgwal 255–257 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.371,
+    "highestPointM": 22.8
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167570"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-255257-amsterdam-1-1000.stl"
+  ]
+}

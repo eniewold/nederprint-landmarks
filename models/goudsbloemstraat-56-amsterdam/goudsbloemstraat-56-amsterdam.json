@@ -1,0 +1,56 @@
+{
+  "name": "Goudsbloemstraat 56 (Amsterdam)",
+  "file": "goudsbloemstraat-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120791.29,
+    488232.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.419,
+  "groundSamplePoints": [
+    [
+      2.06,
+      -8.592
+    ],
+    [
+      3.38,
+      -8.285
+    ],
+    [
+      0.739,
+      -8.9
+    ],
+    [
+      2.298,
+      -9.615
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173230"
+  ],
+  "description": "Goudsbloemstraat 56 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.429,
+    "highestPointM": 16.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01511/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003730?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173230"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "goudsbloemstraat-56-amsterdam-1-1000.stl"
+  ]
+}

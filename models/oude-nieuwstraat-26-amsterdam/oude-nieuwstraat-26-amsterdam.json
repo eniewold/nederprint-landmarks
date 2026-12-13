@@ -1,0 +1,55 @@
+{
+  "name": "Oude Nieuwstraat 26 (Amsterdam)",
+  "file": "oude-nieuwstraat-26-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121270.94,
+    487714.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.681,
+  "groundSamplePoints": [
+    [
+      3.9,
+      -3.473
+    ],
+    [
+      4.727,
+      -2.506
+    ],
+    [
+      3.073,
+      -4.44
+    ],
+    [
+      4.698,
+      -4.155
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175178"
+  ],
+  "description": "Oude Nieuwstraat 26 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.691,
+    "highestPointM": 11.03
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004765?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175178"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-nieuwstraat-26-amsterdam-1-1000.stl"
+  ]
+}

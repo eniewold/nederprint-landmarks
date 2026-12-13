@@ -1,0 +1,56 @@
+{
+  "name": "Marnixstraat 297 (Amsterdam)",
+  "file": "marnixstraat-297-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120232.7,
+    487494.2
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.41,
+  "groundSamplePoints": [
+    [
+      -7.63,
+      2.145
+    ],
+    [
+      -8.047,
+      1.09
+    ],
+    [
+      -7.213,
+      3.2
+    ],
+    [
+      -8.606,
+      2.532
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169797"
+  ],
+  "description": "Marnixstraat 297 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.42,
+    "highestPointM": 16.17
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-18_10-57-50_00163/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169797"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-297-amsterdam-1-1000.stl"
+  ]
+}

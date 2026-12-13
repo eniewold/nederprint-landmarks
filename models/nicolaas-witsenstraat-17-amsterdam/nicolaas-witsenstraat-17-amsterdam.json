@@ -1,0 +1,56 @@
+{
+  "name": "Nicolaas Witsenstraat 17 (Amsterdam)",
+  "file": "nicolaas-witsenstraat-17-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121570.75,
+    485744.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.892,
+  "groundSamplePoints": [
+    [
+      -9.144,
+      1.012
+    ],
+    [
+      -8.997,
+      2.557
+    ],
+    [
+      -9.29,
+      -0.534
+    ],
+    [
+      -10.189,
+      1.111
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178936"
+  ],
+  "description": "Nicolaas Witsenstraat 17 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.902,
+    "highestPointM": 17.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00855/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003862?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178936"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nicolaas-witsenstraat-17-amsterdam-1-1000.stl"
+  ]
+}

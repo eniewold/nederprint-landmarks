@@ -1,0 +1,55 @@
+{
+  "name": "Vijzelstraat 37 (Amsterdam)",
+  "file": "vijzelstraat-37-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121366.79,
+    486585.52
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.811,
+  "groundSamplePoints": [
+    [
+      1.108,
+      -4.417
+    ],
+    [
+      3.879,
+      -5.061
+    ],
+    [
+      -1.663,
+      -3.774
+    ],
+    [
+      0.87,
+      -5.44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179398"
+  ],
+  "description": "Vijzelstraat 37 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.821,
+    "highestPointM": 12.43
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005292?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179398"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vijzelstraat-37-amsterdam-1-1000.stl"
+  ]
+}

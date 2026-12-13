@@ -1,0 +1,56 @@
+{
+  "name": "Zeilmakerstraat 2–58 (Amsterdam)",
+  "file": "zeilmakerstraat-258-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121118.07,
+    488569.38
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.775,
+  "groundSamplePoints": [
+    [
+      -31.832,
+      -15.602
+    ],
+    [
+      -31.707,
+      -14.139
+    ],
+    [
+      -31.956,
+      -17.064
+    ],
+    [
+      -31.595,
+      -16.16
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165288"
+  ],
+  "description": "Zeilmakerstraat 2–58 in Amsterdam. 15 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.785,
+    "highestPointM": 13.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00055/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005465?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165288"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeilmakerstraat-258-amsterdam-1-1000.stl"
+  ]
+}

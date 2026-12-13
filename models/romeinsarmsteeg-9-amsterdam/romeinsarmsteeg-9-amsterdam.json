@@ -1,0 +1,56 @@
+{
+  "name": "Romeinsarmsteeg 9 (Amsterdam)",
+  "file": "romeinsarmsteeg-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120968.41,
+    487150.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.452,
+  "groundSamplePoints": [
+    [
+      0.531,
+      4.201
+    ],
+    [
+      -0.43,
+      4.32
+    ],
+    [
+      1.492,
+      4.081
+    ],
+    [
+      0.66,
+      5.243
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171302"
+  ],
+  "description": "Romeinsarmsteeg 9 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.462,
+    "highestPointM": 14.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01489/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004412?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171302"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "romeinsarmsteeg-9-amsterdam-1-1000.stl"
+  ]
+}

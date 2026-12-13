@@ -1,0 +1,105 @@
+// Nieuwe Looiersstraat 74 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179901",
+  origin: [121329.72,485972.83],
+  groundHeight: 43.866,
+  groundSamplePoints: [[1.032,6.328],[-0.126,6.541],[2.19,6.116],[1.221,7.361]],
+  groundNapM: 0.876,
+  parts: [
+  {
+    vertices: [
+      [-1.527,5.439,-0.55],
+      [3.106,4.59,-0.55],
+      [1.048,-6.255,-0.55],
+      [-1.76,-5.723,-0.55],
+      [-1.249,-3.026,-0.55],
+      [-3.068,-2.681,-0.55],
+      [-1.445,-2.988,-0.55],
+      [1.586,-3.421,-0.55],
+      [0.833,5.006,-0.55],
+      [-1.527,5.439,9.806],
+      [-3.068,-2.681,9.953],
+      [-1.445,-2.988,12.581],
+      [-1.76,-5.723,6.253],
+      [1.048,-6.255,6.187],
+      [0.833,5.006,13.624],
+      [-1.249,-3.026,12.899],
+      [-1.249,-3.026,6.297],
+      [-0.82,-3.078,6.287],
+      [-0.82,-3.078,13.583],
+      [3.106,4.59,9.741],
+      [1.586,-3.421,9.507],
+      [1.586,-3.421,6.233],
+    ],
+    faces: [
+      [2,3,4],
+      [6,5,0],
+      [8,1,7],
+      [7,2,4],
+      [8,6,0],
+      [4,8,7],
+      [6,8,4],
+      [9,0,5],
+      [5,10,9],
+      [10,5,6],
+      [6,11,10],
+      [13,3,2],
+      [3,13,12],
+      [0,9,8],
+      [14,8,9],
+      [15,16,17],
+      [17,18,15],
+      [12,4,3],
+      [4,12,16],
+      [8,14,19],
+      [19,1,8],
+      [1,19,21],
+      [21,7,1],
+      [20,21,19],
+      [20,17,21],
+      [17,20,18],
+      [7,21,13],
+      [13,2,7],
+      [16,6,4],
+      [16,15,11],
+      [6,16,11],
+      [16,12,17],
+      [21,17,13],
+      [13,17,12],
+      [20,19,18],
+      [14,18,19],
+      [14,15,18],
+      [10,14,9],
+      [14,10,11],
+      [14,11,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.105,4.576],[-1.528,5.425]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.85,0.509],[4.93,7.0,0.509],[7.9,9.97,0.509]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.61,
+    sill: true,
+    ledge: 4.37,
+    top: {"center":2.36,"width":3.63,"peak":13.59,"eave":10.46,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-looiersstraat-74-amsterdam",
+  name: "Nieuwe Looiersstraat 74 (Amsterdam)",
+  description: "Nieuwe Looiersstraat 74 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00885/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003914?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

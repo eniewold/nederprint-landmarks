@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Kerkstraat 22–28 (Amsterdam)",
+  "file": "nieuwe-kerkstraat-2228-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122103.71,
+    486317.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.195,
+  "groundSamplePoints": [
+    [
+      4.031,
+      -13.524
+    ],
+    [
+      7.387,
+      -12.598
+    ],
+    [
+      0.676,
+      -14.45
+    ],
+    [
+      4.31,
+      -14.537
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182179"
+  ],
+  "description": "Nieuwe Kerkstraat 22–28 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.205,
+    "highestPointM": 15.74
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02564/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003911?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182179"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-kerkstraat-2228-amsterdam-1-1000.stl"
+  ]
+}

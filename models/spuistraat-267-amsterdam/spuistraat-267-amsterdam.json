@@ -1,0 +1,56 @@
+{
+  "name": "Spuistraat 267 (Amsterdam)",
+  "file": "spuistraat-267-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121085.41,
+    487026.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.763,
+  "groundSamplePoints": [
+    [
+      -6.711,
+      -0.89
+    ],
+    [
+      -6.248,
+      1.43
+    ],
+    [
+      -7.175,
+      -3.21
+    ],
+    [
+      -7.741,
+      -0.685
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012253949"
+  ],
+  "description": "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het model heeft 1 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.773,
+    "highestPointM": 17.2
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01319/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012253949"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spuistraat-267-amsterdam-1-1000.stl"
+  ]
+}

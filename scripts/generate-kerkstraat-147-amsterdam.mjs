@@ -1,0 +1,110 @@
+// Kerkstraat 147 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177092",
+  origin: [121025.32,486316.54],
+  groundHeight: 44.426,
+  groundSamplePoints: [[-3.63,-3.71],[-4.279,-3.012],[-2.982,-4.408],[-4.399,-4.425]],
+  groundNapM: 1.436,
+  parts: [
+  {
+    vertices: [
+      [-1.345,-4.193,-0.55],
+      [-3.939,-1.401,-0.55],
+      [1.262,4.095,-0.55],
+      [3.999,1.504,-0.55],
+      [2.594,0.006,-0.55],
+      [1.108,-1.579,-0.55],
+      [-2.074,0.569,-0.55],
+      [-0.035,2.725,-0.55],
+      [-2.074,0.569,13.905],
+      [-2.074,0.569,11.561],
+      [1.108,-1.579,11.775],
+      [1.108,-1.579,13.947],
+      [-1.345,-4.193,11.693],
+      [-0.035,2.725,13.978],
+      [-0.035,2.725,13.024],
+      [1.262,4.095,13.074],
+      [3.999,1.504,13.114],
+      [-3.939,-1.401,11.498],
+      [2.594,0.006,14.0],
+      [2.594,0.006,13.06],
+    ],
+    faces: [
+      [6,5,0],
+      [0,1,6],
+      [3,7,2],
+      [7,3,4],
+      [7,5,6],
+      [5,7,4],
+      [8,9,10],
+      [10,11,8],
+      [5,10,12],
+      [12,0,5],
+      [9,7,6],
+      [14,8,13],
+      [7,9,14],
+      [8,14,9],
+      [14,2,7],
+      [2,14,15],
+      [2,15,3],
+      [16,3,15],
+      [17,6,1],
+      [6,17,9],
+      [17,1,0],
+      [0,12,17],
+      [14,13,19],
+      [18,19,13],
+      [3,16,19],
+      [19,4,3],
+      [19,18,11],
+      [5,4,10],
+      [19,11,10],
+      [19,10,4],
+      [10,9,12],
+      [17,12,9],
+      [15,14,16],
+      [19,16,14],
+      [13,8,11],
+      [11,18,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.938,-1.395],[-1.344,-4.187]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.7,0.72],[3.89,5.54,0.65],[6.55,8.21,0.65],[9.22,10.88,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.52,
+    sill: false,
+    ledge: 3.22,
+  },
+  {
+    line: [[4.0,1.509],[1.262,4.1]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.08,0.72],[4.27,6.3,0.65],[7.31,9.35,0.65],[10.36,12.4,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-147-amsterdam",
+  name: "Kerkstraat 147 (Amsterdam)",
+  description: "Kerkstraat 147 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00231/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Admiraliteitstraat 59–73 (Amsterdam)",
+  "file": "admiraliteitstraat-5973-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123487.88,
+    486866.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.847,
+  "groundSamplePoints": [
+    [
+      -5.35,
+      5.386
+    ],
+    [
+      -7.86,
+      2.893
+    ],
+    [
+      -2.84,
+      7.879
+    ],
+    [
+      -6.09,
+      6.131
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180780"
+  ],
+  "description": "Admiraliteitstraat 59–73 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.857,
+    "highestPointM": 13.95
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_08-46-57_01358/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001546?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180780"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "admiraliteitstraat-5973-amsterdam-1-1000.stl"
+  ]
+}

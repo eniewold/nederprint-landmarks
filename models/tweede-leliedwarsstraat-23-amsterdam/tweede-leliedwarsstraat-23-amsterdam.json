@@ -1,0 +1,56 @@
+{
+  "name": "Tweede Leliedwarsstraat 23 (Amsterdam)",
+  "file": "tweede-leliedwarsstraat-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120539.61,
+    487587.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.671,
+  "groundSamplePoints": [
+    [
+      -7.76,
+      -2.784
+    ],
+    [
+      -8.1,
+      -1.842
+    ],
+    [
+      -7.419,
+      -3.727
+    ],
+    [
+      -8.747,
+      -3.141
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571514"
+  ],
+  "description": "Tweede Leliedwarsstraat 23 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.681,
+    "highestPointM": 17.33
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00231/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002587?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012571514"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-leliedwarsstraat-23-amsterdam-1-1000.stl"
+  ]
+}

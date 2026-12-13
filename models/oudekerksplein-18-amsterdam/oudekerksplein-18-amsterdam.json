@@ -1,0 +1,56 @@
+{
+  "name": "Oudekerksplein 18 (Amsterdam)",
+  "file": "oudekerksplein-18-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121699.28,
+    487543.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.478,
+  "groundSamplePoints": [
+    [
+      -3.863,
+      0.734
+    ],
+    [
+      -5.47,
+      -2.626
+    ],
+    [
+      -2.257,
+      4.094
+    ],
+    [
+      -4.811,
+      1.187
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165089"
+  ],
+  "description": "Oudekerksplein 18 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.488,
+    "highestPointM": 9.02
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track12_Sphere_00006/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004771?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165089"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudekerksplein-18-amsterdam-1-1000.stl"
+  ]
+}

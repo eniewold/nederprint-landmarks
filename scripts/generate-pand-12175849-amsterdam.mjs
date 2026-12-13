@@ -1,0 +1,110 @@
+// Pand 12175849 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175849",
+  origin: [121134.78,487934.46],
+  groundHeight: 43.565,
+  groundSamplePoints: [[3.538,-2.106],[4.675,-0.176],[2.401,-4.035],[1.012,-6.273]],
+  groundNapM: 0.575,
+  parts: [
+  {
+    vertices: [
+      [0.229,-5.067,-0.55],
+      [-0.286,-5.06,-0.55],
+      [-0.859,-4.726,-0.55],
+      [-1.659,-6.095,-0.55],
+      [-5.202,-4.018,-0.55],
+      [-1.952,1.663,-0.55],
+      [0.861,6.505,-0.55],
+      [4.471,4.385,-0.55],
+      [3.66,3.015,-0.55],
+      [4.65,2.435,-0.55],
+      [3.66,3.015,3.895],
+      [4.471,4.385,3.894],
+      [4.65,2.435,3.873],
+      [0.861,6.505,3.976],
+      [-1.952,1.663,3.98],
+      [-1.659,-6.095,3.904],
+      [-0.859,-4.726,3.903],
+      [-5.202,-4.018,3.984],
+      [-0.286,-5.06,3.89],
+      [0.229,-5.067,3.881],
+    ],
+    faces: [
+      [0,1,2],
+      [2,3,4],
+      [8,5,6],
+      [6,7,8],
+      [8,9,0],
+      [5,2,4],
+      [5,0,2],
+      [0,5,8],
+      [7,11,8],
+      [10,8,11],
+      [8,10,12],
+      [12,9,8],
+      [13,6,5],
+      [5,14,13],
+      [6,13,11],
+      [11,7,6],
+      [2,16,3],
+      [15,3,16],
+      [15,4,3],
+      [4,15,17],
+      [14,5,4],
+      [4,17,14],
+      [19,1,0],
+      [1,19,18],
+      [18,2,1],
+      [2,18,16],
+      [9,12,0],
+      [19,0,12],
+      [16,18,19],
+      [17,15,16],
+      [13,14,10],
+      [10,11,13],
+      [19,12,10],
+      [17,16,14],
+      [16,19,14],
+      [10,14,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.1,-5.28],[4.65,2.44]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,3.2,0.535]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 3.84,
+    sill: true,
+    ledge: null,
+  },
+  {
+    line: [[-5.202,-4.012],[-1.66,-6.09]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.24,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "pand-12175849-amsterdam",
+  name: "Pand 12175849 (Amsterdam)",
+  description: "Pand 12175849 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

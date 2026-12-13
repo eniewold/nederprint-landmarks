@@ -1,0 +1,56 @@
+{
+  "name": "Teerketelsteeg 4 (Amsterdam)",
+  "file": "teerketelsteeg-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121351.93,
+    487810.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.501,
+  "groundSamplePoints": [
+    [
+      -3.228,
+      -1.796
+    ],
+    [
+      -2.236,
+      -4.608
+    ],
+    [
+      -4.219,
+      1.015
+    ],
+    [
+      -4.218,
+      -2.145
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171037"
+  ],
+  "description": "Teerketelsteeg 4 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.511,
+    "highestPointM": 12.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/22/TMX7316010203-002537/pano_0001_001176/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005078?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171037"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "teerketelsteeg-4-amsterdam-1-1000.stl"
+  ]
+}

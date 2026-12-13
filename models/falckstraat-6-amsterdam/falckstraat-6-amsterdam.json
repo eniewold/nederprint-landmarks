@@ -1,0 +1,55 @@
+{
+  "name": "Falckstraat 6 (Amsterdam)",
+  "file": "falckstraat-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121611.1,
+    485877.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.29,
+  "groundSamplePoints": [
+    [
+      -4.679,
+      1.716
+    ],
+    [
+      -6.202,
+      7.467
+    ],
+    [
+      -3.155,
+      -4.036
+    ],
+    [
+      -5.694,
+      1.447
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169152"
+  ],
+  "description": "Falckstraat 6 in Amsterdam. 7 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.3,
+    "highestPointM": 17.08
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002863?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169152"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "falckstraat-6-amsterdam-1-1000.stl"
+  ]
+}

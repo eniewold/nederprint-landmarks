@@ -1,0 +1,55 @@
+{
+  "name": "Pand 12254438 (Amsterdam)",
+  "file": "pand-12254438-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121913.94,
+    486861.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.946,
+  "groundSamplePoints": [
+    [
+      1.528,
+      2.27
+    ],
+    [
+      0.298,
+      3.097
+    ],
+    [
+      2.758,
+      1.443
+    ],
+    [
+      2.114,
+      3.141
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012254438"
+  ],
+  "description": "Pand 12254438 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.956,
+    "highestPointM": 3.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_03751/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012254438"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12254438-amsterdam-1-1000.stl"
+  ]
+}

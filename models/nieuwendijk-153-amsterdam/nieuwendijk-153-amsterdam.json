@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwendijk 153 (Amsterdam)",
+  "file": "nieuwendijk-153-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121498.36,
+    487632.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.137,
+  "groundSamplePoints": [
+    [
+      -14.472,
+      5.82
+    ],
+    [
+      -15.242,
+      4.317
+    ],
+    [
+      -13.702,
+      7.322
+    ],
+    [
+      -15.406,
+      6.299
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180399"
+  ],
+  "description": "Nieuwendijk 153 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.147,
+    "highestPointM": 19.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track01_Sphere_00059/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180399"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-153-amsterdam-1-1000.stl"
+  ]
+}

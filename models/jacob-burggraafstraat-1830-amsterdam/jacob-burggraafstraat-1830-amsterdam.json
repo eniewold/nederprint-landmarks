@@ -1,0 +1,56 @@
+{
+  "name": "Jacob Burggraafstraat 18–30 (Amsterdam)",
+  "file": "jacob-burggraafstraat-1830-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123312.1,
+    487269.03
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.331,
+  "groundSamplePoints": [
+    [
+      -5.287,
+      -5.294
+    ],
+    [
+      -2.368,
+      -8.209
+    ],
+    [
+      -8.206,
+      -2.379
+    ],
+    [
+      -6.029,
+      -6.037
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181433"
+  ],
+  "description": "Jacob Burggraafstraat 18–30 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.341,
+    "highestPointM": 13.82
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_01113/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000001564?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181433"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jacob-burggraafstraat-1830-amsterdam-1-1000.stl"
+  ]
+}

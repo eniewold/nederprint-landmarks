@@ -1,0 +1,56 @@
+{
+  "name": "Binnen Dommersstraat 26 (Amsterdam)",
+  "file": "binnen-dommersstraat-26-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120815.68,
+    488444.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.968,
+  "groundSamplePoints": [
+    [
+      3.046,
+      -2.852
+    ],
+    [
+      2.311,
+      -3.622
+    ],
+    [
+      3.78,
+      -2.083
+    ],
+    [
+      3.805,
+      -3.577
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173294"
+  ],
+  "description": "Binnen Dommersstraat 26 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.978,
+    "highestPointM": 9.79
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track07_Sphere_00011/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002941?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173294"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "binnen-dommersstraat-26-amsterdam-1-1000.stl"
+  ]
+}

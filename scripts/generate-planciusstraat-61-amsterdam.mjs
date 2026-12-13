@@ -1,0 +1,110 @@
+// Planciusstraat 61 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173224",
+  origin: [120787.8,488813.11],
+  groundHeight: 44.417,
+  groundSamplePoints: [[-7.546,1.064],[-7.048,2.215],[-8.043,-0.086],[-8.509,1.481]],
+  groundNapM: 1.427,
+  parts: [
+  {
+    vertices: [
+      [-5.31,2.831,-0.55],
+      [6.37,2.071,-0.55],
+      [6.107,-2.854,-0.55],
+      [4.49,-2.748,-0.55],
+      [-7.302,-1.77,-0.55],
+      [3.161,2.28,-0.55],
+      [1.589,2.382,-0.55],
+      [6.37,2.071,15.391],
+      [3.161,2.28,15.438],
+      [2.55,-0.497,17.765],
+      [2.55,-0.497,15.409],
+      [3.161,2.28,17.97],
+      [-7.302,-1.77,15.526],
+      [4.49,-2.748,15.352],
+      [6.107,-2.854,15.329],
+      [-5.31,2.831,15.56],
+      [1.589,2.382,15.46],
+      [1.589,2.382,18.072],
+      [0.808,0.756,17.977],
+      [0.808,0.756,15.449],
+    ],
+    faces: [
+      [3,1,2],
+      [6,3,4],
+      [4,0,6],
+      [1,3,5],
+      [5,3,6],
+      [5,8,7],
+      [7,1,5],
+      [8,11,9],
+      [9,10,8],
+      [13,4,3],
+      [4,13,12],
+      [14,3,2],
+      [3,14,13],
+      [1,7,14],
+      [14,2,1],
+      [12,0,4],
+      [0,12,15],
+      [16,17,11],
+      [5,6,8],
+      [16,11,8],
+      [16,8,6],
+      [9,19,10],
+      [19,9,18],
+      [18,16,19],
+      [16,18,17],
+      [0,15,16],
+      [16,6,0],
+      [9,11,18],
+      [17,18,11],
+      [7,8,10],
+      [13,14,7],
+      [15,12,19],
+      [19,16,15],
+      [13,7,10],
+      [19,12,10],
+      [13,10,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.311,2.829],[-7.302,-1.773]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.36,0.545],[4.44,6.37,0.545],[7.27,9.19,0.545],[10.09,12.02,0.545],[12.92,14.85,0.545]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 15.49,
+    sill: true,
+    ledge: 3.88,
+  },
+  {
+    line: [[6.106,-2.856],[6.369,2.068]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.31,0.536],[4.39,6.29,0.536],[7.19,9.08,0.536],[9.98,11.88,0.536],[12.78,14.67,0.536]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "planciusstraat-61-amsterdam",
+  name: "Planciusstraat 61 (Amsterdam)",
+  description: "Planciusstraat 61 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_01063/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004394?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

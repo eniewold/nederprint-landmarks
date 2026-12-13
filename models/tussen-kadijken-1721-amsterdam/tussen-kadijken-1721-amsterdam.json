@@ -1,0 +1,56 @@
+{
+  "name": "Tussen Kadijken 17–21 (Amsterdam)",
+  "file": "tussen-kadijken-1721-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122805.5,
+    486956
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.508,
+  "groundSamplePoints": [
+    [
+      2.819,
+      4.875
+    ],
+    [
+      4.861,
+      3.742
+    ],
+    [
+      0.777,
+      6.007
+    ],
+    [
+      3.328,
+      5.793
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181715"
+  ],
+  "description": "Tussen Kadijken 17–21 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.518,
+    "highestPointM": 14.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00261/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005163?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181715"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tussen-kadijken-1721-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Zanddwarsstraat 10 (Amsterdam)",
+  "file": "zanddwarsstraat-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121777.23,
+    487063.8
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.228,
+  "groundSamplePoints": [
+    [
+      9.55,
+      -4.348
+    ],
+    [
+      10.265,
+      -3.144
+    ],
+    [
+      8.835,
+      -5.552
+    ],
+    [
+      10.452,
+      -4.884
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182247"
+  ],
+  "description": "Zanddwarsstraat 10 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.238,
+    "highestPointM": 11.57
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1041_Track21_Sphere_00003/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005548?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182247"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zanddwarsstraat-10-amsterdam-1-1000.stl"
+  ]
+}

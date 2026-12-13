@@ -1,0 +1,110 @@
+// Kerkstraat 451 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012182802",
+  origin: [121891.33,486282.99],
+  groundHeight: 44.117,
+  groundSamplePoints: [[1.598,-5.175],[0.598,-5.477],[2.599,-4.873],[1.901,-6.18]],
+  groundNapM: 1.127,
+  parts: [
+  {
+    vertices: [
+      [3.21,-3.278,-0.55],
+      [-0.794,-4.485,-0.55],
+      [-3.204,3.293,-0.55],
+      [0.768,4.494,-0.55],
+      [0.88,4.136,-0.55],
+      [-2.637,1.462,-0.55],
+      [2.515,-1.068,-0.55],
+      [-1.496,-2.217,-0.55],
+      [0.768,4.494,3.131],
+      [-3.204,3.293,3.083],
+      [0.88,4.136,3.27],
+      [-2.637,1.462,3.793],
+      [-0.794,-4.485,8.975],
+      [3.21,-3.278,9.103],
+      [2.515,-1.068,11.269],
+      [2.515,-1.068,12.12],
+      [0.88,4.136,11.204],
+      [-2.637,1.462,11.195],
+      [-1.496,-2.217,11.241],
+      [-1.496,-2.217,12.066],
+    ],
+    faces: [
+      [2,3,4],
+      [6,0,1],
+      [4,5,2],
+      [5,4,6],
+      [6,1,7],
+      [5,6,7],
+      [2,9,3],
+      [8,3,9],
+      [3,8,4],
+      [10,4,8],
+      [9,2,5],
+      [5,11,9],
+      [12,1,0],
+      [0,13,12],
+      [14,15,13],
+      [0,6,13],
+      [14,13,6],
+      [11,17,16],
+      [16,10,11],
+      [18,19,14],
+      [15,14,19],
+      [12,7,1],
+      [18,12,19],
+      [7,12,18],
+      [11,5,7],
+      [11,18,17],
+      [18,11,7],
+      [10,16,14],
+      [6,4,10],
+      [10,14,6],
+      [8,9,10],
+      [11,10,9],
+      [15,12,13],
+      [12,15,19],
+      [17,18,14],
+      [14,16,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.793,-4.486],[3.21,-3.279]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.26,3.18,0.72],[4.25,6.04,0.58],[6.94,8.73,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.65,
+    sill: true,
+    ledge: 3.97,
+  },
+  {
+    line: [[0.768,4.493],[-3.204,3.293]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.61,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-451-amsterdam",
+  name: "Kerkstraat 451 (Amsterdam)",
+  description: "Kerkstraat 451 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01298/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

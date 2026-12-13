@@ -1,0 +1,110 @@
+// Tweede Weteringplantsoen 3–7 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180096",
+  origin: [121343.07,485822.53],
+  groundHeight: 43.973,
+  groundSamplePoints: [[-7.308,0.883],[-7.809,-3.786],[-6.807,5.551],[-8.352,0.995]],
+  groundNapM: 0.983,
+  parts: [
+  {
+    vertices: [
+      [-6.178,-2.396,-0.55],
+      [-4.962,10.078,-0.55],
+      [6.515,8.924,-0.55],
+      [5.888,2.689,-0.55],
+      [6.479,2.63,-0.55],
+      [5.231,-9.836,-0.55],
+      [-6.643,-8.641,-0.55],
+      [-6.465,-7.204,-0.55],
+      [-6.807,-6.866,-0.55],
+      [-6.391,-2.361,-0.55],
+      [5.888,2.689,16.109],
+      [6.515,8.924,16.109],
+      [6.479,2.63,16.106],
+      [-4.962,10.078,16.173],
+      [-6.178,-2.396,16.173],
+      [-6.391,-2.361,16.174],
+      [5.231,-9.836,16.105],
+      [-6.643,-8.641,16.172],
+      [-6.807,-6.866,16.174],
+      [-6.465,-7.204,16.172],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,5],
+      [5,6,7],
+      [0,8,9],
+      [1,3,0],
+      [0,5,7],
+      [8,0,7],
+      [5,0,3],
+      [11,10,2],
+      [3,2,10],
+      [3,10,12],
+      [12,4,3],
+      [13,1,0],
+      [0,14,13],
+      [1,13,11],
+      [11,2,1],
+      [9,15,14],
+      [14,0,9],
+      [4,12,16],
+      [16,5,4],
+      [16,6,5],
+      [6,16,17],
+      [15,9,8],
+      [8,18,15],
+      [19,7,6],
+      [6,17,19],
+      [19,8,7],
+      [8,19,18],
+      [14,15,18],
+      [11,13,10],
+      [16,12,10],
+      [19,17,16],
+      [14,18,19],
+      [14,10,13],
+      [19,16,14],
+      [10,14,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.963,10.076],[-6.968,-8.599]],
+    margin: 0.44,
+    bays: 8,
+    entrance: 0,
+    storeys: [[0.53,3.52,0.58],[4.6,6.65,0.58],[7.55,9.6,0.58],[10.5,12.54,0.58],[13.44,15.49,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 16.13,
+    sill: false,
+    ledge: 4.04,
+  },
+  {
+    line: [[5.888,2.686],[6.515,8.922]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.51,0.651],[4.59,6.62,0.58],[7.52,9.56,0.58],[10.46,12.5,0.58],[13.4,15.43,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-weteringplantsoen-37-amsterdam",
+  name: "Tweede Weteringplantsoen 3–7 (Amsterdam)",
+  description: "Tweede Weteringplantsoen 3–7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002602?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

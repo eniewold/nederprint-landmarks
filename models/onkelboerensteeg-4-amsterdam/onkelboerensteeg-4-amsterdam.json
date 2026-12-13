@@ -1,0 +1,55 @@
+{
+  "name": "Onkelboerensteeg 4 (Amsterdam)",
+  "file": "onkelboerensteeg-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121771.29,
+    487072.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.682,
+  "groundSamplePoints": [
+    [
+      1.662,
+      3.792
+    ],
+    [
+      0.371,
+      4.314
+    ],
+    [
+      2.954,
+      3.27
+    ],
+    [
+      2.056,
+      4.766
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182321"
+  ],
+  "description": "Onkelboerensteeg 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.692,
+    "highestPointM": 12.89
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004719?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182321"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "onkelboerensteeg-4-amsterdam-1-1000.stl"
+  ]
+}

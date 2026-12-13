@@ -1,0 +1,107 @@
+// Kalverstraat 43 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175338",
+  origin: [121283.66,487154.76],
+  groundHeight: 44.372,
+  groundSamplePoints: [[-10.589,1.299],[-10.854,-0.012],[-10.323,2.609],[-11.618,1.507]],
+  groundNapM: 1.382,
+  parts: [
+  {
+    vertices: [
+      [-8.737,3.642,-0.55],
+      [9.623,1.608,-0.55],
+      [8.938,-3.661,-0.55],
+      [-9.8,-1.602,-0.55],
+      [6.664,1.936,-0.55],
+      [6.132,-3.353,-0.55],
+      [-9.185,1.427,-0.55],
+      [5.932,2.017,-0.55],
+      [6.172,-2.953,14.851],
+      [6.172,-2.953,14.605],
+      [5.705,-2.901,14.859],
+      [-8.737,3.642,15.104],
+      [-9.185,1.427,16.119],
+      [8.938,-3.661,11.489],
+      [9.623,1.608,11.447],
+      [-9.8,-1.602,14.968],
+      [6.664,1.936,11.476],
+      [6.132,-3.353,11.516],
+      [6.132,-3.353,14.7],
+      [6.172,-2.953,11.513],
+      [6.664,1.936,14.567],
+      [5.932,2.017,14.964],
+      [3.952,0.095,15.94],
+    ],
+    faces: [
+      [6,5,3],
+      [6,0,7],
+      [2,4,1],
+      [4,2,5],
+      [5,6,7],
+      [5,7,4],
+      [9,10,8],
+      [11,0,6],
+      [6,12,11],
+      [1,14,2],
+      [13,2,14],
+      [15,6,3],
+      [6,15,12],
+      [4,16,14],
+      [14,1,4],
+      [17,3,5],
+      [17,18,15],
+      [3,17,15],
+      [16,20,19],
+      [9,19,20],
+      [7,21,16],
+      [16,4,7],
+      [20,16,21],
+      [0,11,21],
+      [21,7,0],
+      [13,5,2],
+      [5,13,17],
+      [9,8,18],
+      [17,19,9],
+      [9,18,17],
+      [10,9,22],
+      [21,22,20],
+      [20,22,9],
+      [12,22,11],
+      [21,11,22],
+      [14,16,19],
+      [17,13,19],
+      [14,19,13],
+      [12,15,22],
+      [10,22,15],
+      [18,8,10],
+      [18,10,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-8.734,3.652],[-9.797,-1.591]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.31,0.579],[4.39,6.29,0.579],[7.19,9.08,0.579],[9.98,11.87,0.579],[12.77,14.67,0.579]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 15.31,
+    sill: true,
+    ledge: 3.83,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kalverstraat-43-amsterdam",
+  name: "Kalverstraat 43 (Amsterdam)",
+  description: "Kalverstraat 43 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01048/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003948?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

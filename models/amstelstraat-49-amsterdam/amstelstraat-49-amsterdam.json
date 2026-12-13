@@ -1,0 +1,56 @@
+{
+  "name": "Amstelstraat 49 (Amsterdam)",
+  "file": "amstelstraat-49-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121814.04,
+    486602.25
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.535,
+  "groundSamplePoints": [
+    [
+      3.707,
+      -5.299
+    ],
+    [
+      2.253,
+      -5.709
+    ],
+    [
+      5.161,
+      -4.889
+    ],
+    [
+      3.992,
+      -6.309
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182682"
+  ],
+  "description": "Amstelstraat 49 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.545,
+    "highestPointM": 12.81
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track01_Sphere_00248/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002704?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182682"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstelstraat-49-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Laurierstraat 25 (Amsterdam)",
+  "file": "laurierstraat-25-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120588.62,
+    487282.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.83,
+  "groundSamplePoints": [
+    [
+      -3.067,
+      7.376
+    ],
+    [
+      -3.995,
+      6.978
+    ],
+    [
+      -2.139,
+      7.773
+    ],
+    [
+      -3.481,
+      8.341
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173960"
+  ],
+  "description": "Laurierstraat 25 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.84,
+    "highestPointM": 13.13
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01495/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004137?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173960"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "laurierstraat-25-amsterdam-1-1000.stl"
+  ]
+}

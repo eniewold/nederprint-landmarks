@@ -1,0 +1,55 @@
+{
+  "name": "Pand 12185411 (Amsterdam)",
+  "file": "pand-12185411-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123764.97,
+    486932.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.869,
+  "groundSamplePoints": [
+    [
+      -3.949,
+      4.098
+    ],
+    [
+      -4.666,
+      3.386
+    ],
+    [
+      -3.233,
+      4.809
+    ],
+    [
+      -4.689,
+      4.843
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185411"
+  ],
+  "description": "Pand 12185411 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.879,
+    "highestPointM": 17.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/03/19/TMX7316010203-002049/pano_0000_001846/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185411"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12185411-amsterdam-1-1000.stl"
+  ]
+}

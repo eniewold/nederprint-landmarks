@@ -1,0 +1,56 @@
+{
+  "name": "Hazenstraat 54 (Amsterdam)",
+  "file": "hazenstraat-54-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120467.48,
+    487031.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.377,
+  "groundSamplePoints": [
+    [
+      7.052,
+      3.147
+    ],
+    [
+      6.633,
+      4.227
+    ],
+    [
+      7.47,
+      2.068
+    ],
+    [
+      8.031,
+      3.527
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170136"
+  ],
+  "description": "Hazenstraat 54 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.387,
+    "highestPointM": 13.1
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track21_Sphere_00037/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003353?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170136"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hazenstraat-54-amsterdam-1-1000.stl"
+  ]
+}

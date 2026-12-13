@@ -1,0 +1,56 @@
+{
+  "name": "Oudekerksplein 56 (Amsterdam)",
+  "file": "oudekerksplein-56-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121649.14,
+    487450.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.204,
+  "groundSamplePoints": [
+    [
+      3.398,
+      7.682
+    ],
+    [
+      2.385,
+      8.011
+    ],
+    [
+      4.41,
+      7.352
+    ],
+    [
+      3.072,
+      6.683
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171876"
+  ],
+  "description": "Oudekerksplein 56 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.214,
+    "highestPointM": 16.19
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track12_Sphere_00029/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004771?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171876"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oudekerksplein-56-amsterdam-1-1000.stl"
+  ]
+}

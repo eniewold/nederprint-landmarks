@@ -1,0 +1,56 @@
+{
+  "name": "Tweede Looiersdwarsstraat 47–59 (Amsterdam)",
+  "file": "tweede-looiersdwarsstraat-4759-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120463.88,
+    486872.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.518,
+  "groundSamplePoints": [
+    [
+      6.404,
+      3.359
+    ],
+    [
+      4.741,
+      6.503
+    ],
+    [
+      8.067,
+      0.214
+    ],
+    [
+      7.332,
+      3.85
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170005"
+  ],
+  "description": "Tweede Looiersdwarsstraat 47–59 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.528,
+    "highestPointM": 11.14
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00222/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002589?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170005"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tweede-looiersdwarsstraat-4759-amsterdam-1-1000.stl"
+  ]
+}

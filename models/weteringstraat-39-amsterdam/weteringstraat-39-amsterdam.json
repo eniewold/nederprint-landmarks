@@ -1,0 +1,56 @@
+{
+  "name": "Weteringstraat 39 (Amsterdam)",
+  "file": "weteringstraat-39-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121050.01,
+    486028.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.014,
+  "groundSamplePoints": [
+    [
+      -5.24,
+      0.851
+    ],
+    [
+      -5.637,
+      -0.864
+    ],
+    [
+      -4.842,
+      2.568
+    ],
+    [
+      -6.263,
+      1.088
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171825"
+  ],
+  "description": "Weteringstraat 39 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.024,
+    "highestPointM": 15.52
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00314/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004863?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171825"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weteringstraat-39-amsterdam-1-1000.stl"
+  ]
+}

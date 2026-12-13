@@ -1,0 +1,55 @@
+{
+  "name": "Lepelstraat 2 (Amsterdam)",
+  "file": "lepelstraat-2-12181822-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122178.78,
+    486179.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.025,
+  "groundSamplePoints": [
+    [
+      2.255,
+      -6.783
+    ],
+    [
+      1.13,
+      -7.124
+    ],
+    [
+      3.38,
+      -6.442
+    ],
+    [
+      2.56,
+      -7.788
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181822"
+  ],
+  "description": "Lepelstraat 2 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.035,
+    "highestPointM": 17.94
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004166?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181822"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lepelstraat-2-12181822-amsterdam-1-1000.stl"
+  ]
+}

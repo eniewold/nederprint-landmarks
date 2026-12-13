@@ -1,0 +1,56 @@
+{
+  "name": "Reguliersdwarsstraat 38–40 (Amsterdam)",
+  "file": "reguliersdwarsstraat-3840-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121208.24,
+    486597.97
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.802,
+  "groundSamplePoints": [
+    [
+      2.416,
+      10.586
+    ],
+    [
+      3.641,
+      10.311
+    ],
+    [
+      1.191,
+      10.862
+    ],
+    [
+      2.647,
+      11.611
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175624"
+  ],
+  "description": "Reguliersdwarsstraat 38–40 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.812,
+    "highestPointM": 11.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/25/TMX7316010203-002542/pano_0002_000044/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004628?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175624"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "reguliersdwarsstraat-3840-amsterdam-1-1000.stl"
+  ]
+}

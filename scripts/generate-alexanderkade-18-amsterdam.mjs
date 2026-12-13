@@ -1,6 +1,6 @@
 // Alexanderkade 18 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012181678",
@@ -191,34 +191,69 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-1.831,-6.04],[4.04,-1.76]],
-    margin: 0.24,
+    line: [[4.036,-1.761],[4.405,4.858]],
     bays: 3,
+    margin: 0.42,
     entrance: 1,
-    storeys: [[0.53,3.53,0.72],[4.61,6.67,0.58],[7.57,9.62,0.58],[10.52,12.58,0.58],[13.48,15.53,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 16.17,
+    storeys: [[0.81,3.45,0.57,3,0.37],[4.47,6.61,0.57,3,0],[7.63,9.76,0.57,3,0],[10.78,12.92,0.57,3,0],[13.94,16.08,0.57,3,0]],
+    depth: 0.41,
+    bands: [4.04,16.58],
     sill: true,
-    ledge: 4.05,
+    pilasters: 0,
   },
   {
-    line: [[4.04,-1.76],[4.409,4.859]],
-    margin: 0.53,
+    line: [[-6.184,-1.67],[-1.834,-6.041]],
     bays: 3,
+    margin: 0.29,
     entrance: -1,
-    storeys: [[0.53,3.55,0.58],[4.63,6.7,0.58],[7.6,9.67,0.58],[10.57,12.64,0.58],[13.54,15.61,0.58]],
-    depth: 0.26,
-    arch: 0,
-    crown: null,
+    storeys: [[0.81,3.67,0.57,3,0.37],[4.69,6.99,0.57,3,0],[8.01,10.31,0.57,3,0],[11.33,13.63,0.57,3,0],[14.65,16.96,0.57,3,0]],
+    depth: 0.41,
+    bands: [4.26,17.46],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[1.066,-4.311],[4.036,-1.761]],
+    bays: 2,
+    margin: 0.1,
+    entrance: -1,
+    storeys: [[0.81,4.14,0.57,2,0.37],[5.16,7.75,0.57,2,0],[8.77,11.36,0.57,2,0],[12.38,14.98,0.57,2,0]],
+    depth: 0.29,
+    bands: [15.48],
     sill: false,
-    ledge: null,
+    pilasters: 0,
+  },
+  {
+    line: [[-1.834,-6.041],[1.066,-4.311]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.21,0.57,1,0.37],[4.23,6.18,0.57,1,0],[7.2,9.14,0.57,1,0],[10.16,12.11,0.57,1,0],[13.13,15.08,0.57,1,0]],
+    depth: 0.29,
+    bands: [15.58],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[4.405,4.858],[2.375,6.849]],
+    bays: 1,
+    margin: 0.49,
+    entrance: -1,
+    storeys: [[0.81,3.23,0.57,1,0.37],[4.25,6.22,0.57,1,0],[7.24,9.21,0.57,1,0],[10.23,12.19,0.57,1,0],[13.21,15.18,0.57,1,0]],
+    depth: 0.29,
+    bands: [15.68],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "alexanderkade-18-amsterdam",
   name: "Alexanderkade 18",
-  description: "De gevel aan de waterzijde is circa 7,27 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 5 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00580/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 5 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00580/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00587/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00583/equirectangular/panorama_4000.jpg"],
 });

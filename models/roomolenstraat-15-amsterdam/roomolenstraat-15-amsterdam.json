@@ -1,0 +1,55 @@
+{
+  "name": "Roomolenstraat 15 (Amsterdam)",
+  "file": "roomolenstraat-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121275.36,
+    487947.59
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.514,
+  "groundSamplePoints": [
+    [
+      -3.209,
+      1.534
+    ],
+    [
+      -1.717,
+      4.049
+    ],
+    [
+      -4.7,
+      -0.981
+    ],
+    [
+      -4.112,
+      2.07
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168209"
+  ],
+  "description": "Roomolenstraat 15 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.524,
+    "highestPointM": 9.37
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004414?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168209"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "roomolenstraat-15-amsterdam-1-1000.stl"
+  ]
+}

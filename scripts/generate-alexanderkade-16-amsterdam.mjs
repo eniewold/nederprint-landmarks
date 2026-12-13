@@ -1,6 +1,6 @@
 // Alexanderkade 16 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012181675",
@@ -179,22 +179,58 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-4.872,-4.941],[3.95,-2.13]],
-    margin: 0.24,
+    line: [[8.16,2.115],[-6.687,3.548]],
+    bays: 6,
+    margin: 0.42,
+    entrance: 3,
+    storeys: [[0.81,3.6,0.57,6,0.37],[4.62,6.87,0.57,6,0],[7.89,10.14,0.57,6,0],[11.16,13.41,0.57,6,0],[14.43,16.68,0.57,6,0]],
+    depth: 0.41,
+    bands: [4.19,17.18],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-4.876,-4.941],[3.946,-2.131]],
     bays: 4,
-    entrance: 0,
-    storeys: [[0.53,3.69,0.72],[4.77,6.93,0.58],[7.83,10.0,0.58],[10.9,13.07,0.58],[13.97,16.14,0.58]],
-    depth: 0.26,
-    arch: 0.35,
-    crown: 16.78,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.5,0.57,4,0.37],[4.52,6.7,0.57,4,0],[7.72,9.89,0.57,4,0],[10.91,13.08,0.57,4,0],[14.1,16.28,0.57,4,0]],
+    depth: 0.41,
+    bands: [4.09,16.78],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[3.946,-2.131],[8.796,-0.14]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.54,0.57,2,0.37],[4.56,6.77,0.57,2,0],[7.79,9.99,0.57,2,0],[11.01,13.22,0.57,2,0],[14.24,16.44,0.57,2,0]],
+    depth: 0.41,
+    bands: [16.94],
     sill: false,
-    ledge: 4.21,
+    pilasters: 0,
+  },
+  {
+    line: [[8.796,-0.14],[8.16,2.115]],
+    bays: 1,
+    margin: 0.24,
+    entrance: -1,
+    storeys: [[0.81,3.23,0.57,1,0.37],[4.25,6.22,0.57,1,0],[7.24,9.2,0.57,1,0],[10.22,12.19,0.57,1,0],[13.21,15.17,0.57,1,0]],
+    depth: 0.29,
+    bands: [15.67],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "alexanderkade-16-amsterdam",
   name: "Alexanderkade 16",
-  description: "De gevel aan de waterzijde is circa 9,26 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 5 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00577/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 4 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00577/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00589/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00576/equirectangular/panorama_4000.jpg"],
 });

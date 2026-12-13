@@ -1,0 +1,56 @@
+{
+  "name": "Hoogte Kadijk 71–73 (Amsterdam)",
+  "file": "hoogte-kadijk-7173-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122979.32,
+    486882.99
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.602,
+  "groundSamplePoints": [
+    [
+      4.889,
+      8.272
+    ],
+    [
+      0.783,
+      10.669
+    ],
+    [
+      8.994,
+      5.875
+    ],
+    [
+      5.418,
+      9.179
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180510"
+  ],
+  "description": "Hoogte Kadijk 71–73 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.612,
+    "highestPointM": 15.69
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00647/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180510"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hoogte-kadijk-7173-amsterdam-1-1000.stl"
+  ]
+}

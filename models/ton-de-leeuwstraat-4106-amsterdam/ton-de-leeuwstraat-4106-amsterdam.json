@@ -1,0 +1,53 @@
+{
+  "name": "Ton de Leeuwstraat 4–106 (Amsterdam)",
+  "file": "ton-de-leeuwstraat-4106-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122490.8,
+    487695.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.002,
+  "groundSamplePoints": [
+    [
+      -43.258,
+      -12.176
+    ],
+    [
+      -41.153,
+      -39.829
+    ],
+    [
+      -45.364,
+      15.477
+    ],
+    [
+      -44.305,
+      -12.256
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012250152"
+  ],
+  "description": "Ton de Leeuwstraat 4–106 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 14 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.012,
+    "highestPointM": 47.82
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002376?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=122441,487625,122545,487750&WIDTH=208&HEIGHT=250&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "ton-de-leeuwstraat-4106-amsterdam-1-1000.stl"
+  ]
+}

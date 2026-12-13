@@ -1,0 +1,105 @@
+// Nieuwe Leliestraat 137 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174429",
+  origin: [120410.61,487564.54],
+  groundHeight: 43.495,
+  groundSamplePoints: [[-1.783,5.067],[-2.743,4.723],[-0.822,5.411],[-2.137,6.055]],
+  groundNapM: 0.505,
+  parts: [
+  {
+    vertices: [
+      [-3.245,3.098,-0.55],
+      [0.596,4.475,-0.55],
+      [3.145,-2.388,-0.55],
+      [1.31,-3.046,-0.55],
+      [1.746,-4.218,-0.55],
+      [1.568,-4.348,-0.55],
+      [-0.249,-4.966,-0.55],
+      [1.765,-2.882,-0.55],
+      [-1.259,3.81,-0.55],
+      [1.746,-4.218,12.516],
+      [1.31,-3.046,12.484],
+      [1.568,-4.348,12.133],
+      [1.765,-2.882,11.208],
+      [3.145,-2.388,8.855],
+      [1.765,-2.882,13.362],
+      [1.717,-2.749,11.211],
+      [1.717,-2.749,13.36],
+      [-3.245,3.098,8.426],
+      [-0.249,-4.966,8.652],
+      [0.596,4.475,9.087],
+      [-1.259,3.81,12.253],
+      [1.113,-2.925,12.219],
+    ],
+    faces: [
+      [3,4,5],
+      [3,6,0],
+      [7,8,1],
+      [1,2,7],
+      [6,3,5],
+      [3,8,7],
+      [8,3,0],
+      [3,10,4],
+      [9,4,10],
+      [11,5,4],
+      [4,9,11],
+      [13,7,2],
+      [7,13,12],
+      [15,16,14],
+      [14,12,15],
+      [17,0,6],
+      [6,18,17],
+      [8,20,19],
+      [19,1,8],
+      [18,6,5],
+      [5,11,18],
+      [15,21,16],
+      [12,3,7],
+      [12,14,10],
+      [3,12,10],
+      [1,19,13],
+      [13,2,1],
+      [0,17,8],
+      [20,8,17],
+      [15,12,13],
+      [20,21,15],
+      [13,19,20],
+      [20,15,13],
+      [21,17,18],
+      [10,11,9],
+      [10,14,16],
+      [17,21,20],
+      [21,11,10],
+      [10,16,21],
+      [11,21,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.593,4.484],[-3.248,3.108]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.54,0.72],[4.62,6.48,0.58],[7.38,9.23,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.87,
+    sill: true,
+    ledge: 4.06,
+    top: {"center":2.04,"width":3.0,"peak":12.26,"eave":9.72,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-137-amsterdam",
+  name: "Nieuwe Leliestraat 137 (Amsterdam)",
+  description: "Nieuwe Leliestraat 137 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/04/29/TMX7316010203-002549/pano_0000_003442/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

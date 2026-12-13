@@ -1,0 +1,56 @@
+{
+  "name": "Eerste Weteringdwarsstraat 75–81 (Amsterdam)",
+  "file": "eerste-weteringdwarsstraat-7581-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121127.01,
+    486112.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.75,
+  "groundSamplePoints": [
+    [
+      1.84,
+      8.165
+    ],
+    [
+      -1.883,
+      9.015
+    ],
+    [
+      5.562,
+      7.314
+    ],
+    [
+      2.074,
+      9.188
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175977"
+  ],
+  "description": "Eerste Weteringdwarsstraat 75–81 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.76,
+    "highestPointM": 12.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track20_Sphere_00036/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002565?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175977"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "eerste-weteringdwarsstraat-7581-amsterdam-1-1000.stl"
+  ]
+}

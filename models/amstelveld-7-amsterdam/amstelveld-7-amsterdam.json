@@ -1,0 +1,56 @@
+{
+  "name": "Amstelveld 7 (Amsterdam)",
+  "file": "amstelveld-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121692.37,
+    486191.4
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.354,
+  "groundSamplePoints": [
+    [
+      -11.256,
+      -3.118
+    ],
+    [
+      -11.689,
+      -1.538
+    ],
+    [
+      -10.822,
+      -4.699
+    ],
+    [
+      -12.268,
+      -3.396
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178617"
+  ],
+  "description": "Amstelveld 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.364,
+    "highestPointM": 17.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track09_Sphere_00081/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002706?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178617"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstelveld-7-amsterdam-1-1000.stl"
+  ]
+}

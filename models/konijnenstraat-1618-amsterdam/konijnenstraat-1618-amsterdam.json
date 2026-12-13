@@ -1,0 +1,56 @@
+{
+  "name": "Konijnenstraat 16–18 (Amsterdam)",
+  "file": "konijnenstraat-1618-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120556.46,
+    487131.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.812,
+  "groundSamplePoints": [
+    [
+      3.842,
+      -8.694
+    ],
+    [
+      12.049,
+      -5.26
+    ],
+    [
+      -4.365,
+      -12.128
+    ],
+    [
+      4.247,
+      -9.662
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012250988"
+  ],
+  "description": "Konijnenstraat 16–18 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.822,
+    "highestPointM": 12.16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track21_Sphere_00126/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004030?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012250988"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "konijnenstraat-1618-amsterdam-1-1000.stl"
+  ]
+}

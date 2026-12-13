@@ -1,0 +1,56 @@
+{
+  "name": "Raamstraat 8–12 (Amsterdam)",
+  "file": "raamstraat-812-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120567.11,
+    486641.49
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.718,
+  "groundSamplePoints": [
+    [
+      -0.059,
+      9.348
+    ],
+    [
+      2.024,
+      4.718
+    ],
+    [
+      -2.143,
+      13.977
+    ],
+    [
+      3.594,
+      2.495
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168788"
+  ],
+  "description": "Raamstraat 8–12 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.728,
+    "highestPointM": 10.83
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track17_Sphere_00039/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004609?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168788"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "raamstraat-812-amsterdam-1-1000.stl"
+  ]
+}

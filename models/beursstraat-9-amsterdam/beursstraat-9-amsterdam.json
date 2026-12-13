@@ -1,0 +1,55 @@
+{
+  "name": "Beursstraat 9 (Amsterdam)",
+  "file": "beursstraat-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121630.36,
+    487576.58
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.485,
+  "groundSamplePoints": [
+    [
+      -7.506,
+      4.569
+    ],
+    [
+      -6.55,
+      5.606
+    ],
+    [
+      -8.462,
+      3.531
+    ],
+    [
+      -8.278,
+      5.28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172022"
+  ],
+  "description": "Beursstraat 9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.495,
+    "highestPointM": 19.18
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002926?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172022"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "beursstraat-9-amsterdam-1-1000.stl"
+  ]
+}

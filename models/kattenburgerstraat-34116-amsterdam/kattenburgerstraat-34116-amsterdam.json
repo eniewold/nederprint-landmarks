@@ -1,0 +1,56 @@
+{
+  "name": "Kattenburgerstraat 34–116 (Amsterdam)",
+  "file": "kattenburgerstraat-34116-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123042.68,
+    487229.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.293,
+  "groundSamplePoints": [
+    [
+      -4.112,
+      4.053
+    ],
+    [
+      -0.442,
+      7.771
+    ],
+    [
+      -7.782,
+      0.336
+    ],
+    [
+      -4.859,
+      4.791
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170404"
+  ],
+  "description": "Kattenburgerstraat 34–116 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.303,
+    "highestPointM": 13.72
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_08-46-57_00208/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005644?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170404"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kattenburgerstraat-34116-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Westerstraat 174 (Amsterdam)",
+  "file": "westerstraat-174-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120602.58,
+    487961.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.212,
+  "groundSamplePoints": [
+    [
+      4.774,
+      -3.465
+    ],
+    [
+      3.147,
+      2.033
+    ],
+    [
+      6.401,
+      -8.964
+    ],
+    [
+      2.178,
+      5.223
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169493"
+  ],
+  "description": "Westerstraat 174 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.222,
+    "highestPointM": 12.5
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004855?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169493"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westerstraat-174-amsterdam-1-1000.stl"
+  ]
+}

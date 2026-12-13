@@ -1,0 +1,55 @@
+{
+  "name": "Buiten Bantammerstraat 11 (Amsterdam)",
+  "file": "buiten-bantammerstraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122123.9,
+    487449.84
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.795,
+  "groundSamplePoints": [
+    [
+      -6.796,
+      7.939
+    ],
+    [
+      -8.431,
+      6.219
+    ],
+    [
+      -8.374,
+      7.802
+    ],
+    [
+      -7.557,
+      8.662
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170449"
+  ],
+  "description": "Buiten Bantammerstraat 11 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.805,
+    "highestPointM": 11.23
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003033?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170449"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "buiten-bantammerstraat-11-amsterdam-1-1000.stl"
+  ]
+}

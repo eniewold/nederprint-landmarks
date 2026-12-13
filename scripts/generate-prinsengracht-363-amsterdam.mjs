@@ -1,0 +1,110 @@
+// Prinsengracht 363 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173598",
+  origin: [120693.43,487224.84],
+  groundHeight: 42.859,
+  groundSamplePoints: [[-3.51,0.225],[-3.432,1.486],[-3.588,-1.036],[-4.558,0.29]],
+  groundNapM: -0.131,
+  parts: [
+  {
+    vertices: [
+      [2.001,-2.665,-0.55],
+      [-2.318,-2.365,-0.55],
+      [-2.006,2.679,-0.55],
+      [2.315,2.412,-0.55],
+      [2.263,1.575,-0.55],
+      [1.491,2.462,-0.55],
+      [1.491,2.462,10.548],
+      [1.491,2.462,7.163],
+      [1.33,1.896,7.153],
+      [1.33,1.896,10.454],
+      [2.099,1.744,7.147],
+      [2.099,1.744,10.429],
+      [-2.006,2.679,7.182],
+      [-2.318,-2.365,7.088],
+      [2.315,2.412,10.539],
+      [2.001,-2.665,7.064],
+      [2.081,1.316,7.139],
+      [2.081,1.316,10.358],
+      [2.263,1.575,7.143],
+      [2.263,1.575,10.401],
+    ],
+    faces: [
+      [4,0,1],
+      [1,2,5],
+      [5,3,4],
+      [4,1,5],
+      [9,7,8],
+      [7,9,6],
+      [11,8,10],
+      [8,11,9],
+      [2,12,7],
+      [7,5,2],
+      [13,2,1],
+      [2,13,12],
+      [7,6,14],
+      [3,5,7],
+      [7,14,3],
+      [15,1,0],
+      [1,15,13],
+      [17,10,16],
+      [10,17,11],
+      [18,19,17],
+      [17,16,18],
+      [3,14,18],
+      [18,4,3],
+      [19,18,14],
+      [4,18,15],
+      [15,0,4],
+      [11,17,19],
+      [6,9,11],
+      [19,14,11],
+      [6,11,14],
+      [12,13,8],
+      [8,7,12],
+      [16,10,8],
+      [15,18,16],
+      [15,8,13],
+      [15,16,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.007,2.664],[-2.319,-2.38]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.77,0.55],[4.85,6.43,0.55]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 7.07,
+    sill: true,
+    ledge: 4.29,
+  },
+  {
+    line: [[-2.319,-2.38],[2.0,-2.679]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.75,0.72],[4.83,6.4,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "prinsengracht-363-amsterdam",
+  name: "Prinsengracht 363 (Amsterdam)",
+  description: "Prinsengracht 363 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

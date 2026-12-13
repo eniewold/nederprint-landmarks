@@ -1,0 +1,56 @@
+{
+  "name": "Laurierstraat 43 (Amsterdam)",
+  "file": "laurierstraat-43-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120554.38,
+    487268.52
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.803,
+  "groundSamplePoints": [
+    [
+      -2.931,
+      7.17
+    ],
+    [
+      -1.634,
+      7.682
+    ],
+    [
+      -4.229,
+      6.658
+    ],
+    [
+      -3.317,
+      8.147
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168599"
+  ],
+  "description": "Laurierstraat 43 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.813,
+    "highestPointM": 11.24
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01503/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004137?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168599"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "laurierstraat-43-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Warmoesstraat 75 (Amsterdam)",
+  "file": "warmoesstraat-75-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121669.9,
+    487559.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.029,
+  "groundSamplePoints": [
+    [
+      -9.754,
+      5.845
+    ],
+    [
+      -10.45,
+      5.107
+    ],
+    [
+      -9.057,
+      6.583
+    ],
+    [
+      -10.517,
+      6.565
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178809"
+  ],
+  "description": "Warmoesstraat 75 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.039,
+    "highestPointM": 16.48
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02756/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004817?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178809"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "warmoesstraat-75-amsterdam-1-1000.stl"
+  ]
+}

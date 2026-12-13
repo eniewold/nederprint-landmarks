@@ -1,0 +1,56 @@
+{
+  "name": "Monnikenstraat 27–29 (Amsterdam)",
+  "file": "monnikenstraat-2729-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121823.39,
+    487356.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.568,
+  "groundSamplePoints": [
+    [
+      -1.281,
+      -3.219
+    ],
+    [
+      0.527,
+      -3.993
+    ],
+    [
+      -3.089,
+      -2.445
+    ],
+    [
+      -1.694,
+      -4.184
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177931"
+  ],
+  "description": "Monnikenstraat 27–29 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.578,
+    "highestPointM": 15.26
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1041_Track23_Sphere_00094/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003809?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177931"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "monnikenstraat-2729-amsterdam-1-1000.stl"
+  ]
+}

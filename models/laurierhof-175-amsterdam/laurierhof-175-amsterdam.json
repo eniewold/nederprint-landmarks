@@ -1,0 +1,55 @@
+{
+  "name": "Laurierhof 1–75 (Amsterdam)",
+  "file": "laurierhof-175-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120487.72,
+    487283.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.824,
+  "groundSamplePoints": [
+    [
+      7.674,
+      -23.616
+    ],
+    [
+      19.62,
+      -18.581
+    ],
+    [
+      -4.272,
+      -28.65
+    ],
+    [
+      8.082,
+      -24.584
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170079"
+  ],
+  "description": "Laurierhof 1–75 in Amsterdam. 15 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.834,
+    "highestPointM": 15.46
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005525?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170079"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "laurierhof-175-amsterdam-1-1000.stl"
+  ]
+}

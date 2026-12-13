@@ -1,0 +1,133 @@
+// Plantage Parklaan 13 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012181442",
+  origin: [122483.23,486730.82],
+  groundHeight: 43.715,
+  groundSamplePoints: [[-7.06,4.043],[-6.256,5.446],[-7.863,2.639],[-7.971,4.564]],
+  groundNapM: 0.725,
+  parts: [
+  {
+    vertices: [
+      [7.497,-0.546,-0.55],
+      [4.283,-6.161,-0.55],
+      [-7.494,0.578,-0.55],
+      [-4.28,6.193,-0.55],
+      [6.279,0.151,-0.55],
+      [2.716,-5.265,-0.55],
+      [-5.704,-0.446,-0.55],
+      [-3.692,5.856,-0.55],
+      [-0.563,4.066,-0.55],
+      [-4.28,6.193,13.174],
+      [-7.494,0.578,13.197],
+      [-3.692,5.856,13.951],
+      [-3.692,5.856,13.382],
+      [-0.563,4.066,12.774],
+      [-2.687,3.358,15.605],
+      [-3.237,3.763,15.599],
+      [-5.704,-0.446,15.56],
+      [2.716,-5.265,9.635],
+      [2.716,-5.265,15.657],
+      [-0.563,4.066,15.634],
+      [-1.299,4.159,13.329],
+      [-1.299,4.159,15.624],
+      [-3.887,5.568,13.922],
+      [6.279,0.151,9.617],
+      [6.279,0.151,15.713],
+      [4.283,-6.161,9.708],
+      [7.497,-0.546,9.674],
+    ],
+    faces: [
+      [7,2,3],
+      [5,4,1],
+      [4,0,1],
+      [8,6,7],
+      [2,7,6],
+      [4,5,8],
+      [6,8,5],
+      [9,3,2],
+      [2,10,9],
+      [3,9,7],
+      [12,7,9],
+      [11,12,9],
+      [7,12,13],
+      [13,8,7],
+      [17,6,5],
+      [17,18,16],
+      [6,17,16],
+      [20,21,19],
+      [19,13,20],
+      [21,20,14],
+      [11,22,12],
+      [23,24,18],
+      [18,17,23],
+      [17,5,1],
+      [1,25,17],
+      [10,2,6],
+      [6,16,10],
+      [13,19,24],
+      [4,8,23],
+      [13,24,23],
+      [13,23,8],
+      [4,23,0],
+      [26,0,23],
+      [0,26,1],
+      [25,1,26],
+      [13,12,20],
+      [15,14,22],
+      [22,20,12],
+      [20,22,14],
+      [9,10,22],
+      [22,11,9],
+      [16,15,10],
+      [22,10,15],
+      [16,18,14],
+      [14,15,16],
+      [19,21,14],
+      [24,19,18],
+      [19,14,18],
+      [23,17,25],
+      [25,26,23],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.281,6.179],[-7.495,0.565]],
+    bays: 3,
+    margin: 0.42,
+    entrance: 2,
+    storeys: [[0.84,4.85,0.61,3,0.45],[5.87,8.96,0.61,3,0.36],[9.98,13.08,0.61,3,0.36]],
+    depth: 0.48,
+    bands: [5.44,13.58],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[4.283,-6.175],[7.497,-0.559]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.32,0.61,2,0.34],[4.34,6.2,0.61,2,0],[7.22,9.08,0.61,2,0]],
+    depth: 0.36,
+    bands: [9.58],
+    sill: false,
+    pilasters: 0,
+  },
+];
+
+// De raamassen volgen de huizenrij, met een afzonderlijk geplaatste entree en verdiepinglijsten.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "plantage-parklaan-13-amsterdam",
+  name: "Plantage Parklaan 13 (Amsterdam)",
+  description: "De raamassen volgen de huizenrij, met een afzonderlijk geplaatste entree en verdiepinglijsten. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_01043/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004541?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

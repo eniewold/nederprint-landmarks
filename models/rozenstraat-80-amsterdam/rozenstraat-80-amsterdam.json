@@ -1,0 +1,56 @@
+{
+  "name": "Rozenstraat 80 (Amsterdam)",
+  "file": "rozenstraat-80-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120517.54,
+    487337.43
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.648,
+  "groundSamplePoints": [
+    [
+      2.999,
+      -6.629
+    ],
+    [
+      6.026,
+      -5.374
+    ],
+    [
+      -0.027,
+      -7.883
+    ],
+    [
+      3.401,
+      -7.599
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170080"
+  ],
+  "description": "Rozenstraat 80 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.658,
+    "highestPointM": 11.21
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01234/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170080"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-80-amsterdam-1-1000.stl"
+  ]
+}

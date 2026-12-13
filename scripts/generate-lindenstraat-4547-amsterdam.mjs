@@ -1,0 +1,111 @@
+// Lindenstraat 45–47 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172940",
+  origin: [120758.89,488070.48],
+  groundHeight: 43.476,
+  groundSamplePoints: [[1.391,-4.764],[0.112,-5.138],[2.67,-4.389],[1.686,-5.771]],
+  groundNapM: 0.486,
+  parts: [
+  {
+    vertices: [
+      [3.571,-2.707,-0.55],
+      [-1.546,-4.205,-0.55],
+      [-3.575,2.723,-0.55],
+      [1.54,4.222,-0.55],
+      [2.663,-2.972,-0.55],
+      [1.022,-3.453,-0.55],
+      [-0.566,-3.918,-0.55],
+      [-2.569,3.018,-0.55],
+      [-1.063,3.459,-0.55],
+      [0.46,3.905,-0.55],
+      [0.46,3.905,10.408],
+      [-1.063,3.459,12.68],
+      [-3.575,2.723,10.472],
+      [-1.546,-4.205,10.453],
+      [-0.566,-3.918,10.395],
+      [3.571,-2.707,10.417],
+      [1.54,4.222,10.504],
+      [-2.569,3.018,10.412],
+      [1.022,-3.453,12.785],
+      [2.663,-2.972,10.336],
+    ],
+    faces: [
+      [7,6,2],
+      [6,1,2],
+      [6,7,8],
+      [4,3,0],
+      [6,8,5],
+      [5,8,9],
+      [3,4,9],
+      [5,9,4],
+      [8,11,10],
+      [10,9,8],
+      [13,2,1],
+      [2,13,12],
+      [14,1,6],
+      [1,14,13],
+      [3,16,15],
+      [15,0,3],
+      [9,10,3],
+      [16,3,10],
+      [2,12,17],
+      [17,7,2],
+      [7,17,8],
+      [11,8,17],
+      [14,6,5],
+      [5,18,14],
+      [19,4,0],
+      [0,15,19],
+      [19,5,4],
+      [5,19,18],
+      [12,13,14],
+      [14,17,12],
+      [17,18,11],
+      [18,17,14],
+      [15,16,19],
+      [10,19,16],
+      [10,11,19],
+      [18,19,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.539,4.209],[-3.575,2.711]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.25,0.577],[4.44,6.58,0.577],[7.59,9.74,0.577]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.38,
+    sill: false,
+    ledge: 3.77,
+    top: {"center":2.66,"width":4.25,"peak":12.77,"eave":10.23,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[-1.546,-4.217],[3.57,-2.719]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.25,0.578],[4.44,6.59,0.578],[7.6,9.74,0.578]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "lindenstraat-4547-amsterdam",
+  name: "Lindenstraat 45–47 (Amsterdam)",
+  description: "Lindenstraat 45–47 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00086/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004185?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

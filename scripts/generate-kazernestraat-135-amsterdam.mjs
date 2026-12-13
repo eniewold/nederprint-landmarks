@@ -1,6 +1,6 @@
 // Kazernestraat 1–35 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180523",
@@ -632,22 +632,64 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-1.811,17.399],[-17.361,1.81]],
-    margin: 0.24,
-    bays: 10,
-    entrance: 0,
-    storeys: [[0.53,3.77,0.72],[4.85,7.0,0.58],[7.9,10.06,0.58],[10.96,13.11,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 13.75,
-    sill: false,
-    ledge: 4.29,
+    line: [[-17.365,1.808],[1.98,-17.267]],
+    bays: 9,
+    margin: 0.42,
+    entrance: 4,
+    storeys: [[0.81,4.2,0.57,9,0.52],[5.22,8.63,0.57,9,0],[9.65,12.84,0.57,9,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+    top: {"form":"tuit","center":13.58,"width":8.85,"eave":13.69,"peak":16.79},
+  },
+  {
+    line: [[17.356,-1.842],[-1.814,17.397]],
+    bays: 9,
+    margin: 0.42,
+    entrance: 4,
+    storeys: [[0.81,4.2,0.57,9,0.52],[5.22,8.63,0.57,9,0],[9.65,12.84,0.57,9,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+    top: {"form":"tuit","center":13.58,"width":8.85,"eave":13.69,"peak":16.79},
+  },
+  {
+    line: [[-1.814,17.397],[-17.365,1.808]],
+    bays: 7,
+    margin: 0.42,
+    entrance: 3,
+    storeys: [[0.81,4.2,0.57,7,0.52],[5.22,8.63,0.57,7,0],[9.65,12.84,0.57,7,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[1.98,-17.267],[17.356,-1.842]],
+    bays: 7,
+    margin: 0.42,
+    entrance: 3,
+    storeys: [[0.81,4.2,0.57,7,0.52],[5.22,8.63,0.57,7,0],[9.65,12.84,0.57,7,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De vensterindeling van de voormalige Oranje-Nassaukazerne loopt over de perceelgrenzen door. De gevels aan de Sarphatistraat en de Louise Wentstraat hebben drie lagen met hoge vensters.
+const roof = [
+  {"part":"schouders","points":[[-10.731,-4.509,1.1],[-9.924,-3.69,1.1],[-4.429,-10.722,1.1],[-3.622,-9.904,1.1],[-10.731,-4.509,13.69],[-9.924,-3.69,13.69],[-4.429,-10.722,13.69],[-3.622,-9.904,13.69],[-8.305,-6.901,16.263],[-7.497,-6.082,16.263],[-6.855,-8.33,16.263],[-6.048,-7.511,16.263]]},
+  {"part":"geveltop","points":[[-8.305,-6.901,15.933],[-7.497,-6.082,15.933],[-6.855,-8.33,15.933],[-6.048,-7.511,15.933],[-8.305,-6.901,16.79],[-7.497,-6.082,16.79],[-6.855,-8.33,16.79],[-6.048,-7.511,16.79]]},
+  {"part":"schouders","points":[[10.781,4.53,1.1],[9.966,3.718,1.1],[4.534,10.799,1.1],[3.72,9.987,1.1],[10.781,4.53,13.69],[9.966,3.718,13.69],[4.534,10.799,13.69],[3.72,9.987,13.69],[8.376,6.944,16.263],[7.561,6.132,16.263],[6.939,8.386,16.263],[6.125,7.574,16.263]]},
+  {"part":"geveltop","points":[[8.376,6.944,15.933],[7.561,6.132,15.933],[6.939,8.386,15.933],[6.125,7.574,15.933],[8.376,6.944,16.79],[7.561,6.132,16.79],[6.939,8.386,16.79],[6.125,7.574,16.79]]},
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "kazernestraat-135-amsterdam",
   name: "Kazernestraat 1–35",
-  description: "De gevel aan de waterzijde is circa 22,02 m breed met een uitstekende daklijst. Het model heeft 10 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00488/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De vensterindeling van de voormalige Oranje-Nassaukazerne loopt over de perceelgrenzen door. De gevels aan de Sarphatistraat en de Louise Wentstraat hebben drie lagen met hoge vensters. Het model heeft 4 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00488/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00626/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2021/03/18/TMX7316010203-002047/pano_0000_003545/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00599/equirectangular/panorama_4000.jpg","https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=5868"],
 });

@@ -1,0 +1,108 @@
+// Stoofsteeg 8 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178910",
+  origin: [121641.66,487288.59],
+  groundHeight: 43.876,
+  groundSamplePoints: [[3.602,-1.494],[4.795,0.444],[2.409,-3.431],[4.496,-2.044]],
+  groundNapM: 0.886,
+  parts: [
+  {
+    vertices: [
+      [0.607,5.343,-0.55],
+      [4.839,3.089,-0.55],
+      [0.066,-4.661,-0.55],
+      [-2.274,-3.361,-0.55],
+      [-3.331,-5.079,-0.55],
+      [-5.142,-4.073,-0.55],
+      [-2.385,-3.541,-0.55],
+      [-4.468,-2.97,-0.55],
+      [2.966,4.087,-0.55],
+      [-1.493,-3.794,-0.55],
+      [-4.468,-2.97,8.893],
+      [-4.468,-2.97,9.547],
+      [-4.062,-3.081,9.499],
+      [-2.385,-3.541,9.3],
+      [-2.385,-3.541,11.999],
+      [-1.493,-3.794,13.335],
+      [0.066,-4.661,10.694],
+      [-5.142,-4.073,9.547],
+      [-3.331,-5.079,9.3],
+      [0.607,5.343,9.287],
+      [-2.274,-3.361,12.009],
+      [4.839,3.089,10.112],
+      [2.966,4.087,13.254],
+    ],
+    faces: [
+      [7,4,5],
+      [3,0,8],
+      [8,1,2],
+      [4,7,6],
+      [0,3,7],
+      [8,2,9],
+      [6,7,3],
+      [8,9,3],
+      [11,12,10],
+      [13,14,12],
+      [16,9,2],
+      [9,16,15],
+      [10,7,5],
+      [10,17,11],
+      [17,10,5],
+      [18,5,4],
+      [5,18,17],
+      [10,0,7],
+      [0,10,19],
+      [13,18,6],
+      [4,6,18],
+      [20,3,9],
+      [9,15,20],
+      [3,20,13],
+      [13,6,3],
+      [14,13,20],
+      [8,22,21],
+      [21,1,8],
+      [1,21,2],
+      [16,2,21],
+      [0,19,8],
+      [22,8,19],
+      [11,17,12],
+      [13,12,18],
+      [18,12,17],
+      [22,15,21],
+      [16,21,15],
+      [12,19,10],
+      [12,14,20],
+      [20,15,22],
+      [19,12,22],
+      [12,20,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.839,3.089],[0.607,5.344]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.9,0.52],[4.98,7.09,0.52],[7.99,10.09,0.52]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.73,
+    sill: true,
+    ledge: 4.42,
+    top: {"center":2.4,"width":3.72,"peak":13.12,"eave":10.58,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "stoofsteeg-8-amsterdam",
+  name: "Stoofsteeg 8 (Amsterdam)",
+  description: "Stoofsteeg 8 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005053?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

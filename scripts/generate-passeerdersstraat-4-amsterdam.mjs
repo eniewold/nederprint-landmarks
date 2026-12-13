@@ -1,0 +1,110 @@
+// Passeerdersstraat 4 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173823",
+  origin: [120585.54,486799.0],
+  groundHeight: 43.39,
+  groundSamplePoints: [[-2.354,4.444],[-1.393,4.954],[-3.315,3.934],[-2.846,5.372]],
+  groundNapM: 0.4,
+  parts: [
+  {
+    vertices: [
+      [-3.644,2.229,-0.55],
+      [0.201,4.268,-0.55],
+      [3.392,-1.749,-0.55],
+      [0.554,-3.682,-0.55],
+      [0.538,-3.885,-0.55],
+      [-0.194,-4.275,-0.55],
+      [1.549,-3.004,-0.55],
+      [0.456,-3.928,-0.55],
+      [-2.715,2.72,-0.55],
+      [-1.463,3.385,-0.55],
+      [-1.463,3.385,12.343],
+      [-2.715,2.72,10.044],
+      [0.554,-3.682,10.403],
+      [1.549,-3.004,12.335],
+      [0.201,4.268,9.442],
+      [3.392,-1.749,8.94],
+      [0.456,-3.928,10.089],
+      [0.538,-3.885,10.239],
+      [-3.644,2.229,10.031],
+      [-0.194,-4.275,10.081],
+    ],
+    faces: [
+      [9,2,6],
+      [3,4,7],
+      [3,5,0],
+      [2,9,1],
+      [8,6,3],
+      [5,3,7],
+      [6,8,9],
+      [3,0,8],
+      [8,11,9],
+      [10,9,11],
+      [12,3,6],
+      [6,13,12],
+      [9,10,14],
+      [14,1,9],
+      [15,6,2],
+      [6,15,13],
+      [1,14,15],
+      [15,2,1],
+      [16,7,4],
+      [4,17,16],
+      [3,12,17],
+      [17,4,3],
+      [18,0,5],
+      [5,19,18],
+      [19,5,7],
+      [7,16,19],
+      [0,18,8],
+      [11,8,18],
+      [10,13,15],
+      [15,14,10],
+      [18,19,16],
+      [16,11,18],
+      [12,16,17],
+      [11,13,10],
+      [16,12,11],
+      [13,11,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.195,-4.27],[3.649,-2.231]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.61,0.72],[4.69,6.6,0.58],[7.5,9.4,0.58]],
+    depth: 0.26,
+    arch: 0.35,
+    crown: 10.04,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[0.201,4.272],[-3.644,2.232]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.6,0.72],[4.68,6.57,0.58],[7.47,9.37,0.58]],
+    depth: 0.26,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "passeerdersstraat-4-amsterdam",
+  name: "Passeerdersstraat 4 (Amsterdam)",
+  description: "Passeerdersstraat 4 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-00-02_00303/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004814?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

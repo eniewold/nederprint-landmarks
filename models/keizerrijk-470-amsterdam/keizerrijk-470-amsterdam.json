@@ -1,0 +1,55 @@
+{
+  "name": "Keizerrijk 4–70 (Amsterdam)",
+  "file": "keizerrijk-470-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121146.21,
+    487254.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.757,
+  "groundSamplePoints": [
+    [
+      21.563,
+      10.045
+    ],
+    [
+      21.786,
+      5.475
+    ],
+    [
+      21.341,
+      14.615
+    ],
+    [
+      22.612,
+      10.096
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167516"
+  ],
+  "description": "Keizerrijk 4–70 in Amsterdam. 5 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.767,
+    "highestPointM": 24.55
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003983?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167516"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "keizerrijk-470-amsterdam-1-1000.stl"
+  ]
+}

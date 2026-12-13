@@ -1,0 +1,55 @@
+{
+  "name": "Elandsgracht 41 (Amsterdam)",
+  "file": "elandsgracht-41-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120529.85,
+    486970.9
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.349,
+  "groundSamplePoints": [
+    [
+      -3.653,
+      7.161
+    ],
+    [
+      -2.76,
+      7.631
+    ],
+    [
+      -4.546,
+      6.691
+    ],
+    [
+      -4.142,
+      8.09
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170192"
+  ],
+  "description": "Elandsgracht 41 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.359,
+    "highestPointM": 16.89
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002818?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170192"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsgracht-41-amsterdam-1-1000.stl"
+  ]
+}

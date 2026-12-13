@@ -1,0 +1,110 @@
+// Marnixstraat 132 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173515",
+  origin: [120274.06,487677.3],
+  groundHeight: 44.43,
+  groundSamplePoints: [[4.971,-1.958],[6.165,1.07],[3.778,-4.987],[5.948,-2.343]],
+  groundNapM: 1.44,
+  parts: [
+  {
+    vertices: [
+      [-1.321,7.51,-0.55],
+      [6.106,4.582,-0.55],
+      [4.391,0.23,-0.55],
+      [4.331,0.221,-0.55],
+      [3.714,-1.297,-0.55],
+      [3.78,-1.322,-0.55],
+      [1.334,-7.531,-0.55],
+      [-6.094,-4.603,-0.55],
+      [-2.6,-5.98,-0.55],
+      [2.168,6.135,-0.55],
+      [4.331,0.221,12.541],
+      [4.391,0.23,12.5],
+      [6.106,4.582,12.494],
+      [-1.321,7.51,12.738],
+      [-6.094,-4.603,12.745],
+      [2.168,6.135,15.765],
+      [3.78,-1.322,12.502],
+      [3.714,-1.297,12.556],
+      [-2.6,-5.98,15.776],
+      [1.334,-7.531,12.51],
+    ],
+    faces: [
+      [4,6,8],
+      [4,9,3],
+      [3,9,1],
+      [1,2,3],
+      [6,4,5],
+      [9,4,0],
+      [7,4,8],
+      [0,4,7],
+      [11,3,2],
+      [3,11,10],
+      [1,12,2],
+      [11,2,12],
+      [13,0,7],
+      [7,14,13],
+      [9,15,12],
+      [12,1,9],
+      [4,17,16],
+      [16,5,4],
+      [3,10,4],
+      [17,4,10],
+      [14,7,8],
+      [8,18,14],
+      [19,8,6],
+      [8,19,18],
+      [0,13,9],
+      [15,9,13],
+      [5,16,6],
+      [19,6,16],
+      [13,14,15],
+      [18,15,14],
+      [11,12,10],
+      [19,16,17],
+      [15,18,17],
+      [15,10,12],
+      [19,17,18],
+      [17,10,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.329,-7.52],[6.102,4.593]],
+    margin: 0.44,
+    bays: 6,
+    entrance: 0,
+    storeys: [[0.53,3.49,0.535],[4.57,6.52,0.535],[7.42,9.38,0.535],[10.28,12.23,0.535]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 12.87,
+    sill: false,
+    ledge: 4.01,
+  },
+  {
+    line: [[-1.325,7.521],[-6.098,-4.593]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,3.57,0.535],[4.65,6.66,0.535],[7.56,9.57,0.535],[10.47,12.48,0.535]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-132-amsterdam",
+  name: "Marnixstraat 132 (Amsterdam)",
+  description: "Marnixstraat 132 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_02155/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

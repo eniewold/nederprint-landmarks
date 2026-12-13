@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwezijds Voorburgwal 294 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-294-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121118.92,
+    487095.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.814,
+  "groundSamplePoints": [
+    [
+      16.902,
+      3.898
+    ],
+    [
+      16.623,
+      3.164
+    ],
+    [
+      17.181,
+      4.631
+    ],
+    [
+      17.883,
+      3.524
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175749"
+  ],
+  "description": "De twee verspringende straatvlakken van de erker zijn als afzonderlijke delen gemodelleerd met doorlopende borstweringen. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.824,
+    "highestPointM": 22.83
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001660/pano_0000_000251/equirectangular/panorama_4000.jpg",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175749"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-294-amsterdam-1-1000.stl"
+  ]
+}

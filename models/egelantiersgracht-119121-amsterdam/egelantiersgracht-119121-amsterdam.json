@@ -1,0 +1,55 @@
+{
+  "name": "Egelantiersgracht 119–121 (Amsterdam)",
+  "file": "egelantiersgracht-119121-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120493.78,
+    487628.51
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.557,
+  "groundSamplePoints": [
+    [
+      1.316,
+      -4.148
+    ],
+    [
+      -0.446,
+      -4.758
+    ],
+    [
+      3.078,
+      -3.536
+    ],
+    [
+      1.66,
+      -5.139
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169900"
+  ],
+  "description": "Egelantiersgracht 119–121 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.567,
+    "highestPointM": 11.18
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002803?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169900"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "egelantiersgracht-119121-amsterdam-1-1000.stl"
+  ]
+}

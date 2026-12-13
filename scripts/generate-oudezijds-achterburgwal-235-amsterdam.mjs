@@ -1,6 +1,6 @@
 // Oudezijds Achterburgwal 235 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180197",
@@ -237,21 +237,57 @@ const survey = {
 const facades = [
   {
     line: [[-2.481,7.67],[-5.961,-5.87]],
-    margin: 0.24,
-    bays: 6,
+    bays: 4,
+    margin: 0.42,
     entrance: 0,
-    storeys: [[0.53,3.68,0.72],[4.76,6.29,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 6.93,
+    storeys: [[0.84,3.65,0.61,4,0.32],[4.67,6.38,0.61,4,0]],
+    depth: 0.48,
+    bands: [4.24,6.88],
     sill: true,
-    ledge: 4.2,
+    pilasters: 0,
+  },
+  {
+    line: [[-5.007,-7.61],[1.859,-9.375]],
+    bays: 3,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.65,0.61,3,0.34],[4.67,6.38,0.61,3,0]],
+    depth: 0.36,
+    bands: [6.88],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[1.859,-9.375],[6.316,7.871]],
+    bays: 7,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.59,0.61,7,0.34],[4.61,6.28,0.61,7,0]],
+    depth: 0.36,
+    bands: [6.78],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[6.316,7.871],[-0.861,8.558]],
+    bays: 3,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.59,0.61,3,0.34],[4.61,6.28,0.61,3,0]],
+    depth: 0.36,
+    bands: [6.78],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "oudezijds-achterburgwal-235-amsterdam",
   name: "Oudezijds Achterburgwal 235",
-  description: "De gevel aan de waterzijde is circa 13,98 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 2 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het model heeft 4 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01357/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

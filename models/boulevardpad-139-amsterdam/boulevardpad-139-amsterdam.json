@@ -1,0 +1,56 @@
+{
+  "name": "Boulevardpad 1–39 (Amsterdam)",
+  "file": "boulevardpad-139-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123397.66,
+    486917.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.936,
+  "groundSamplePoints": [
+    [
+      -4.983,
+      -9.374
+    ],
+    [
+      -10.75,
+      -3.573
+    ],
+    [
+      0.784,
+      -15.175
+    ],
+    [
+      -5.728,
+      -10.114
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181509"
+  ],
+  "description": "Boulevardpad 1–39 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.946,
+    "highestPointM": 13.07
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/26/TMX7316010203-002546/pano_0002_003608/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005803?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181509"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "boulevardpad-139-amsterdam-1-1000.stl"
+  ]
+}

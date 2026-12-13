@@ -1,0 +1,105 @@
+// Czaar Peterstraat 166 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180897",
+  origin: [123935.9,487101.99],
+  groundHeight: 43.971,
+  groundSamplePoints: [[-3.985,3.917],[-4.832,3.078],[-3.137,4.756],[-4.724,4.663]],
+  groundNapM: 0.981,
+  parts: [
+  {
+    vertices: [
+      [-4.73,1.281,-0.55],
+      [-1.34,4.638,-0.55],
+      [5.041,-1.779,-0.55],
+      [3.621,-3.185,-0.55],
+      [2.882,-2.441,-0.55],
+      [0.901,-4.402,-0.55],
+      [4.251,-0.984,-0.55],
+      [2.684,-2.637,-0.55],
+      [-2.913,3.079,-0.55],
+      [4.251,-0.984,13.493],
+      [4.251,-0.984,13.234],
+      [-1.34,4.638,13.577],
+      [-2.913,3.079,16.675],
+      [-4.73,1.281,13.198],
+      [3.621,-3.185,13.111],
+      [5.041,-1.779,13.084],
+      [0.901,-4.402,13.261],
+      [2.684,-2.637,13.255],
+      [2.684,-2.637,16.676],
+      [2.606,-2.556,13.27],
+      [2.606,-2.556,16.676],
+      [2.882,-2.441,13.251],
+    ],
+    faces: [
+      [4,6,2],
+      [2,3,4],
+      [7,5,0],
+      [6,8,1],
+      [8,7,0],
+      [4,8,6],
+      [7,8,4],
+      [1,11,10],
+      [10,6,1],
+      [9,10,11],
+      [0,13,8],
+      [12,8,13],
+      [15,3,2],
+      [3,15,14],
+      [13,0,5],
+      [5,16,13],
+      [8,12,11],
+      [11,1,8],
+      [6,10,15],
+      [15,2,6],
+      [17,5,7],
+      [17,18,16],
+      [5,17,16],
+      [19,20,18],
+      [18,17,19],
+      [9,19,10],
+      [19,9,20],
+      [21,7,4],
+      [7,21,17],
+      [14,4,3],
+      [4,14,21],
+      [13,16,20],
+      [20,12,13],
+      [18,20,16],
+      [11,12,20],
+      [20,9,11],
+      [19,17,21],
+      [14,15,21],
+      [10,19,21],
+      [10,21,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.34,4.636],[-4.73,1.279]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,2.69,0.517],[3.88,5.56,0.517],[6.57,8.24,0.517],[9.25,10.93,0.517],[11.94,13.62,0.517]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.26,
+    sill: false,
+    ledge: 3.21,
+    top: {"center":2.39,"width":3.69,"peak":16.65,"eave":14.11,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "czaar-peterstraat-166-amsterdam",
+  name: "Czaar Peterstraat 166 (Amsterdam)",
+  description: "Czaar Peterstraat 166 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00409/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003178?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

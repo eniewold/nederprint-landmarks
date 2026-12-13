@@ -1,0 +1,56 @@
+{
+  "name": "Laurierstraat 183–189 (Amsterdam)",
+  "file": "laurierstraat-183189-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120287.4,
+    487158.44
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.522,
+  "groundSamplePoints": [
+    [
+      -3.395,
+      7.775
+    ],
+    [
+      -8.782,
+      5.582
+    ],
+    [
+      1.993,
+      9.968
+    ],
+    [
+      -3.791,
+      8.747
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169716"
+  ],
+  "description": "Laurierstraat 183–189 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.532,
+    "highestPointM": 14.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01561/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004137?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169716"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "laurierstraat-183189-amsterdam-1-1000.stl"
+  ]
+}

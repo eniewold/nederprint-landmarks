@@ -1,0 +1,55 @@
+{
+  "name": "Molensteeg 7 (Amsterdam)",
+  "file": "molensteeg-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121809.57,
+    487418.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.444,
+  "groundSamplePoints": [
+    [
+      -2.462,
+      -7.202
+    ],
+    [
+      -1.429,
+      -7.609
+    ],
+    [
+      -3.494,
+      -6.794
+    ],
+    [
+      -2.847,
+      -8.178
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177950"
+  ],
+  "description": "Molensteeg 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.454,
+    "highestPointM": 11.6
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003801?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177950"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "molensteeg-7-amsterdam-1-1000.stl"
+  ]
+}

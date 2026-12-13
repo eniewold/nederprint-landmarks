@@ -1,0 +1,56 @@
+{
+  "name": "Beursplein 15 (Amsterdam)",
+  "file": "beursplein-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121477.67,
+    487406.24
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.77,
+  "groundSamplePoints": [
+    [
+      -13.514,
+      -31.471
+    ],
+    [
+      -10.056,
+      -27.366
+    ],
+    [
+      -16.971,
+      -35.576
+    ],
+    [
+      -18.593,
+      -38.078
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165687"
+  ],
+  "description": "Beursplein 15 in Amsterdam. 14 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.78,
+    "highestPointM": 32.1
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_03-29-47_02690/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002925?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165687"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "beursplein-15-amsterdam-1-1000.stl"
+  ]
+}

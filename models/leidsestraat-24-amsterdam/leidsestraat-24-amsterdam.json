@@ -1,0 +1,56 @@
+{
+  "name": "Leidsestraat 24 (Amsterdam)",
+  "file": "leidsestraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120941.59,
+    486627.76
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.486,
+  "groundSamplePoints": [
+    [
+      7.613,
+      -10.149
+    ],
+    [
+      8.865,
+      -9.205
+    ],
+    [
+      6.36,
+      -11.093
+    ],
+    [
+      6.981,
+      -9.31
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171593"
+  ],
+  "description": "Leidsestraat 24 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.496,
+    "highestPointM": 16.31
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00670/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004157?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171593"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "leidsestraat-24-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Anjeliersstraat 86–88 (Amsterdam)",
+  "file": "anjeliersstraat-8688-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120667.48,
+    487889.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.536,
+  "groundSamplePoints": [
+    [
+      3.125,
+      -8.963
+    ],
+    [
+      5.098,
+      -8.307
+    ],
+    [
+      1.151,
+      -9.619
+    ],
+    [
+      3.456,
+      -9.959
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174509"
+  ],
+  "description": "Anjeliersstraat 86–88 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.546,
+    "highestPointM": 12.99
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_01300/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002718?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174509"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "anjeliersstraat-8688-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "ARTIS · Klein bouwwerk bij de zuidpoort (Amsterdam)",
+  "file": "pand-12180603-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123130,
+    486378.14
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.579,
+  "groundSamplePoints": [
+    [
+      1.319,
+      -1.989
+    ],
+    [
+      1.716,
+      -1.725
+    ],
+    [
+      0.921,
+      -2.252
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180603"
+  ],
+  "description": "ARTIS · Klein bouwwerk bij de zuidpoort in Amsterdam. De plaats op het terrein, de contour en de kap zijn per pand bepaald. Voor de zichtbare zijden zijn de openingen vereenvoudigd op basis van de beschikbare gevelbreedte en dakvoet. Hoge uitschieters van boomkronen zijn afgevlakt. De dakhoogte onder het gebladerte is een schatting.",
+  "realWorld": {
+    "groundNapM": 0.589,
+    "highestPointM": 4.44
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/complexen/518277",
+    "https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180603"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12180603-amsterdam-1-1000.stl"
+  ]
+}

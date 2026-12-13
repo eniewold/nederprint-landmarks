@@ -1,0 +1,55 @@
+{
+  "name": "Noorderstraat 46 (Amsterdam)",
+  "file": "noorderstraat-46-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121373.22,
+    486008.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.808,
+  "groundSamplePoints": [
+    [
+      -7.95,
+      1.538
+    ],
+    [
+      -4.459,
+      16.199
+    ],
+    [
+      -11.441,
+      -13.123
+    ],
+    [
+      -8.971,
+      1.781
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179121"
+  ],
+  "description": "Noorderstraat 46 in Amsterdam. 5 uitgewerkte gevels. De eerste gevel heeft 20 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.818,
+    "highestPointM": 14.46
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003892?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179121"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "noorderstraat-46-amsterdam-1-1000.stl"
+  ]
+}

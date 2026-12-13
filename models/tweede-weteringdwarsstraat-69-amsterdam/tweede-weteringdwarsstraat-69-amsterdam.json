@@ -1,0 +1,54 @@
+{
+  "name": "Tweede Weteringdwarsstraat 69 (Amsterdam)",
+  "file": "tweede-weteringdwarsstraat-69-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121171.38,
+    486058.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.91,
+  "groundSamplePoints": [
+    [
+      -1.716,
+      -7.565
+    ],
+    [
+      -0.707,
+      -7.767
+    ],
+    [
+      -2.724,
+      -7.364
+    ],
+    [
+      -1.921,
+      -8.595
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175971"
+  ],
+  "description": "Tweede Weteringdwarsstraat 69 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.92,
+    "highestPointM": 13.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00504/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002601?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "tweede-weteringdwarsstraat-69-amsterdam-1-1000.stl"
+  ]
+}

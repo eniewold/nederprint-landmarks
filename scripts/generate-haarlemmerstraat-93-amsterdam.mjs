@@ -1,0 +1,113 @@
+// Haarlemmerstraat 93 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179660",
+  origin: [121201.87,488183.61],
+  groundHeight: 45.367,
+  groundSamplePoints: [[4.184,-2.496],[2.466,-5.47],[5.901,0.479],[5.093,-3.021]],
+  groundNapM: 2.377,
+  parts: [
+  {
+    vertices: [
+      [-7.135,-2.488,-0.55],
+      [2.324,7.659,-0.55],
+      [2.423,7.678,-0.55],
+      [6.451,4.122,-0.55],
+      [-0.42,-7.776,-0.55],
+      [6.22,3.722,-0.55],
+      [-1.32,-7.068,-0.55],
+      [1.803,7.101,-0.55],
+      [1.803,7.101,13.951],
+      [1.803,7.101,12.731],
+      [-7.135,-2.488,14.051],
+      [2.324,7.659,12.325],
+      [-1.32,-7.068,13.987],
+      [-0.42,-7.776,11.845],
+      [2.423,7.678,12.281],
+      [6.451,4.122,12.161],
+      [6.22,3.722,12.011],
+      [6.22,3.722,12.4],
+      [6.05,3.852,12.413],
+      [5.414,4.338,12.461],
+      [5.414,4.338,13.911],
+    ],
+    faces: [
+      [5,4,6],
+      [6,0,7],
+      [7,1,2],
+      [7,3,5],
+      [5,6,7],
+      [3,7,2],
+      [9,7,0],
+      [9,10,8],
+      [10,9,0],
+      [11,1,7],
+      [7,9,11],
+      [13,6,4],
+      [6,13,12],
+      [12,0,6],
+      [0,12,10],
+      [1,11,14],
+      [14,2,1],
+      [2,14,15],
+      [15,3,2],
+      [16,17,18],
+      [20,18,19],
+      [9,8,20],
+      [20,19,9],
+      [5,16,13],
+      [13,4,5],
+      [3,15,16],
+      [16,5,3],
+      [17,16,15],
+      [10,12,20],
+      [20,8,10],
+      [20,12,18],
+      [13,16,12],
+      [18,12,16],
+      [9,19,14],
+      [14,11,9],
+      [17,15,18],
+      [18,15,19],
+      [15,14,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.45,4.129],[2.322,7.666]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,2.95,0.587],[4.14,6.04,0.587],[7.05,8.96,0.587],[9.97,11.88,0.587]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.52,
+    sill: false,
+    ledge: 3.47,
+  },
+  {
+    line: [[-0.421,-7.77],[6.45,4.129]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,3.03,0.561],[4.22,6.21,0.561],[7.22,9.2,0.561],[10.21,12.2,0.561]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "haarlemmerstraat-93-amsterdam",
+  name: "Haarlemmerstraat 93 (Amsterdam)",
+  description: "Haarlemmerstraat 93 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02162/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,108 @@
+// Langestraat 76 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167499",
+  origin: [121229.97,487849.25],
+  groundHeight: 43.736,
+  groundSamplePoints: [[3.145,-2.073],[3.716,-1.091],[2.574,-3.055],[4.053,-2.6]],
+  groundNapM: 0.746,
+  parts: [
+  {
+    vertices: [
+      [0.837,-3.372,-0.55],
+      [-3.121,-0.578,-0.55],
+      [-0.811,3.333,-0.55],
+      [3.122,0.556,-0.55],
+      [1.976,-1.416,-0.55],
+      [1.773,-1.764,-0.55],
+      [2.528,0.975,-0.55],
+      [1.549,-1.617,10.675],
+      [1.549,-1.617,3.964],
+      [1.718,-1.168,3.984],
+      [1.718,-1.168,10.66],
+      [1.976,-1.416,12.056],
+      [1.976,-1.416,3.855],
+      [3.122,0.556,8.496],
+      [1.718,-1.168,11.981],
+      [-0.811,3.333,10.603],
+      [-3.121,-0.578,10.752],
+      [0.837,-3.372,10.735],
+      [1.773,-1.764,10.674],
+      [1.773,-1.764,3.863],
+      [2.528,0.975,10.589],
+      [2.528,0.975,8.516],
+      [2.033,-0.334,10.632],
+    ],
+    faces: [
+      [1,4,5],
+      [5,0,1],
+      [1,2,6],
+      [4,6,3],
+      [4,1,6],
+      [9,10,7],
+      [7,8,9],
+      [3,13,12],
+      [12,4,3],
+      [11,12,13],
+      [10,9,12],
+      [10,11,14],
+      [11,10,12],
+      [15,2,1],
+      [1,16,15],
+      [17,1,0],
+      [1,17,16],
+      [8,7,18],
+      [18,19,8],
+      [19,18,17],
+      [0,5,19],
+      [19,17,0],
+      [4,12,5],
+      [19,5,12],
+      [2,15,21],
+      [21,6,2],
+      [20,21,15],
+      [20,22,21],
+      [10,14,22],
+      [6,21,13],
+      [13,3,6],
+      [9,8,12],
+      [19,12,8],
+      [17,18,7],
+      [15,16,22],
+      [22,20,15],
+      [17,7,16],
+      [22,16,10],
+      [10,16,7],
+      [14,11,22],
+      [21,22,13],
+      [11,13,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.836,-3.358],[3.12,0.57]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.6,0.72],[4.68,6.58,0.58],[7.48,9.38,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.02,
+    sill: true,
+    ledge: 4.12,
+    top: {"center":2.27,"width":3.46,"peak":14.03,"eave":9.87,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "langestraat-76-amsterdam",
+  name: "Langestraat 76 (Amsterdam)",
+  description: "Langestraat 76 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00987/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004126?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

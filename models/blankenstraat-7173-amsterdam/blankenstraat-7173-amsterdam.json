@@ -1,0 +1,56 @@
+{
+  "name": "Blankenstraat 71–73 (Amsterdam)",
+  "file": "blankenstraat-7173-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123775.83,
+    486921.23
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.069,
+  "groundSamplePoints": [
+    [
+      4.021,
+      -3.973
+    ],
+    [
+      4.736,
+      -3.254
+    ],
+    [
+      3.305,
+      -4.693
+    ],
+    [
+      4.765,
+      -4.714
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185494"
+  ],
+  "description": "Blankenstraat 71–73 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.079,
+    "highestPointM": 17.49
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00072/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185494"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "blankenstraat-7173-amsterdam-1-1000.stl"
+  ]
+}

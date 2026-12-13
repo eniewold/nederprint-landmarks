@@ -1,0 +1,55 @@
+{
+  "name": "Binnen Wieringerstraat 2 (Amsterdam)",
+  "file": "binnen-wieringerstraat-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121322.37,
+    488128.18
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.437,
+  "groundSamplePoints": [
+    [
+      2.85,
+      7.231
+    ],
+    [
+      0.312,
+      8.355
+    ],
+    [
+      5.388,
+      6.107
+    ],
+    [
+      3.275,
+      8.191
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175412"
+  ],
+  "description": "Binnen Wieringerstraat 2 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.447,
+    "highestPointM": 18.09
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002944?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175412"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "binnen-wieringerstraat-2-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Zeedijk 75 (Amsterdam)",
+  "file": "zeedijk-75-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121881.08,
+    487524.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.003,
+  "groundSamplePoints": [
+    [
+      -6.755,
+      4.036
+    ],
+    [
+      -7.247,
+      3.084
+    ],
+    [
+      -6.262,
+      4.988
+    ],
+    [
+      -7.688,
+      4.519
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182373"
+  ],
+  "description": "Zeedijk 75 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.013,
+    "highestPointM": 9.62
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track08_Sphere_00085/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182373"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-75-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,107 @@
+// Akoleienstraat 4–6 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174651",
+  origin: [120330.97,487376.01],
+  groundHeight: 43.394,
+  groundSamplePoints: [[4.084,1.496],[4.547,0.194],[3.621,2.797],[5.073,1.847]],
+  groundNapM: 0.404,
+  parts: [
+  {
+    vertices: [
+      [-3.733,1.44,-0.55],
+      [1.888,3.632,-0.55],
+      [3.739,-1.573,-0.55],
+      [-1.942,-3.594,-0.55],
+      [-2.833,-1.09,-0.55],
+      [2.311,2.443,-0.55],
+      [3.364,-0.518,-0.55],
+      [-3.733,1.44,10.488],
+      [-2.833,-1.09,12.889],
+      [3.364,-0.518,10.387],
+      [2.311,2.443,10.484],
+      [1.888,3.632,10.198],
+      [-1.942,-3.594,10.462],
+      [3.739,-1.573,10.049],
+      [2.311,2.443,11.328],
+      [1.698,2.206,11.357],
+      [3.364,-0.518,11.071],
+      [1.252,0.559,12.632],
+      [1.252,0.559,12.607],
+      [1.252,0.559,12.756],
+      [1.013,0.393,12.706],
+      [1.765,0.075,12.161],
+      [2.918,-0.746,11.046],
+    ],
+    faces: [
+      [5,0,1],
+      [3,6,2],
+      [6,3,4],
+      [0,5,4],
+      [6,4,5],
+      [7,0,4],
+      [4,8,7],
+      [5,10,9],
+      [9,6,5],
+      [0,7,11],
+      [11,1,0],
+      [13,3,2],
+      [3,13,12],
+      [10,14,15],
+      [9,16,13],
+      [2,6,13],
+      [9,13,6],
+      [12,4,3],
+      [4,12,8],
+      [18,15,17],
+      [17,20,19],
+      [17,19,21],
+      [21,18,17],
+      [1,11,5],
+      [10,5,11],
+      [14,10,11],
+      [9,22,16],
+      [18,21,15],
+      [10,15,9],
+      [22,9,21],
+      [21,9,15],
+      [20,17,15],
+      [7,8,20],
+      [14,11,15],
+      [7,20,15],
+      [7,15,11],
+      [12,13,22],
+      [20,8,12],
+      [21,19,20],
+      [16,22,13],
+      [21,20,12],
+      [12,22,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.738,-1.56],[1.886,3.646]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.86,0.595],[4.94,7.01,0.58],[7.91,9.98,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.62,
+    sill: true,
+    ledge: 4.38,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "akoleienstraat-46-amsterdam",
+  name: "Akoleienstraat 4–6 (Amsterdam)",
+  description: "Akoleienstraat 4–6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/04/25/TMX7316010203-002542/pano_0006_000036/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002665?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

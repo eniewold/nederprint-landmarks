@@ -1,0 +1,55 @@
+{
+  "name": "Prinsenstraat 5 (Amsterdam)",
+  "file": "prinsenstraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120953.88,
+    487866.92
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.407,
+  "groundSamplePoints": [
+    [
+      4.919,
+      8.75
+    ],
+    [
+      6.165,
+      8.048
+    ],
+    [
+      3.672,
+      9.452
+    ],
+    [
+      5.434,
+      9.665
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167708"
+  ],
+  "description": "Prinsenstraat 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.417,
+    "highestPointM": 13.94
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004582?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167708"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsenstraat-5-amsterdam-1-1000.stl"
+  ]
+}

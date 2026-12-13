@@ -1,0 +1,56 @@
+{
+  "name": "Korte Koningsstraat 26 (Amsterdam)",
+  "file": "korte-koningsstraat-26-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122047.37,
+    487176.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.719,
+  "groundSamplePoints": [
+    [
+      2.81,
+      2.947
+    ],
+    [
+      1.967,
+      3.74
+    ],
+    [
+      3.653,
+      2.155
+    ],
+    [
+      3.529,
+      3.712
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171323"
+  ],
+  "description": "Korte Koningsstraat 26 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.729,
+    "highestPointM": 12.09
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_01182/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004077?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171323"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-koningsstraat-26-amsterdam-1-1000.stl"
+  ]
+}

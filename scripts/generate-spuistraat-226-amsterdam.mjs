@@ -1,0 +1,133 @@
+// Spuistraat 226 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { cityBlock } from "./centrumgevels.mjs";
+
+const survey = {
+  id: "0363100012167625",
+  origin: [121074.61,487169.24],
+  groundHeight: 43.522,
+  groundSamplePoints: [[10.025,3.533],[9.867,2.268],[10.182,4.798],[11.067,3.404]],
+  groundNapM: 0.532,
+  parts: [
+  {
+    vertices: [
+      [8.311,1.194,-0.55],
+      [-7.663,-5.847,-0.55],
+      [-9.45,-1.694,-0.55],
+      [9.001,6.244,-0.55],
+      [8.371,1.185,-0.55],
+      [8.078,5.848,-0.55],
+      [8.714,3.941,-0.55],
+      [8.526,2.437,-0.55],
+      [0.25,-2.358,-0.55],
+      [-2.203,1.424,-0.55],
+      [-7.663,-5.847,10.789],
+      [0.25,-2.358,10.675],
+      [0.25,-2.358,10.91],
+      [-9.45,-1.694,10.677],
+      [8.311,1.194,10.584],
+      [-0.302,-1.507,13.209],
+      [-0.302,-1.507,10.883],
+      [0.199,-2.28,10.907],
+      [9.001,6.244,11.556],
+      [8.078,5.848,13.419],
+      [8.371,1.185,10.5],
+      [8.526,2.437,13.232],
+      [8.714,3.941,13.306],
+      [8.714,3.941,11.515],
+      [8.012,5.247,13.389],
+      [-2.203,1.424,13.401],
+      [-2.203,1.424,10.788],
+    ],
+    faces: [
+      [5,3,6],
+      [7,4,0],
+      [9,1,2],
+      [7,5,6],
+      [9,0,8],
+      [1,9,8],
+      [5,7,9],
+      [0,9,7],
+      [11,1,8],
+      [11,12,10],
+      [1,11,10],
+      [13,2,1],
+      [1,10,13],
+      [14,8,0],
+      [8,14,11],
+      [15,16,17],
+      [11,17,12],
+      [5,19,18],
+      [18,3,5],
+      [20,0,4],
+      [0,20,14],
+      [7,21,20],
+      [20,4,7],
+      [23,24,22],
+      [23,22,21],
+      [7,6,23],
+      [23,21,7],
+      [3,18,23],
+      [23,6,3],
+      [15,26,16],
+      [26,15,25],
+      [2,13,9],
+      [26,9,13],
+      [26,25,19],
+      [5,9,26],
+      [26,19,5],
+      [19,24,18],
+      [23,18,24],
+      [21,15,17],
+      [17,11,14],
+      [14,20,21],
+      [21,17,14],
+      [17,16,10],
+      [10,12,17],
+      [26,13,10],
+      [26,10,16],
+      [21,22,24],
+      [25,15,21],
+      [24,19,25],
+      [25,21,24],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[8.37,1.17],[9.0,6.23]],
+    bays: 2,
+    margin: 0.04,
+    entrance: 1,
+    storeys: [[0.48,3.25,0.79,2,0.32],[4.27,6.2,0.61,2,0],[7.22,9.14,0.61,2,0],[10.16,12.08,0.61,2,0]],
+    depth: 0.48,
+    bands: [3.84,12.58],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-9.45,-1.694],[-7.663,-5.847]],
+    bays: 2,
+    margin: 0.4,
+    entrance: -1,
+    storeys: [[0.81,3.73,0.61,2,0.34],[4.75,6.91,0.61,2,0],[7.93,10.08,0.61,2,0]],
+    depth: 0.36,
+    bands: [10.58],
+    sill: false,
+    pilasters: 0,
+  },
+];
+
+// De pui en de hogere verdiepingen hebben een eigen maatvoering.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
+  slug: "spuistraat-226-amsterdam",
+  name: "Spuistraat 226 (Amsterdam)",
+  description: "De pui en de hogere verdiepingen hebben een eigen maatvoering. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01291/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

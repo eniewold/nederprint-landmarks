@@ -1,6 +1,8 @@
-// Pand bij Plantage Muidergracht (170717) in Amsterdam. RD-assen, lokale meters.
+// ARTIS · Magazijnen en werkplaatsen aan de gracht (Amsterdam) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { rokinBuilding } from "./rokin-zuid.mjs";
+import { closeRoofContacts } from "./stationsomgeving.mjs";
+import { dome, hull, prism } from "./efteling-kit.mjs";
 
 const survey = {
   id: "0363100012170717",
@@ -593,22 +595,119 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[14.51,1.137],[29.396,16.851]],
-    margin: 0.24,
-    bays: 10,
-    entrance: 0,
-    storeys: [[0.53,3.16,0.72],[4.24,5.46,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 6.1,
-    sill: true,
-    ledge: 3.68,
+    line: [[-27.932,-25.751],[12.068,4.366]],
+    storeys: [[0.97,2.75,0.54],[4.5,6.28,0.54]],
+    bays: 14,
+    arch: 0.38,
+    entrance: 7,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [6.86],
+    pilasters: 7,
+  },
+  {
+    line: [[5.376,9.88],[-33.01,-19.022]],
+    storeys: [[0.97,2.69,0.54],[4.44,6.15,0.54]],
+    bays: 13,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [6.73],
+    pilasters: 6,
+  },
+  {
+    line: [[24.067,23.941],[6.729,11.424]],
+    storeys: [[0.97,5.18,0.54]],
+    bays: 6,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [5.76],
+    pilasters: 3,
+  },
+  {
+    line: [[-33.01,-19.022],[-27.932,-25.751]],
+    storeys: [[0.97,3.21,0.54],[4.96,7.21,0.54]],
+    bays: 2,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [7.79],
+    pilasters: 0,
+  },
+  {
+    line: [[19.14,7.425],[25.469,12.203]],
+    storeys: [[0.97,5.57,0.54]],
+    bays: 2,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [6.15],
+    pilasters: 0,
+  },
+  {
+    line: [[14.504,1.131],[20.482,5.644]],
+    storeys: [[0.97,3.91,0.54],[5.66,8.6,0.54]],
+    bays: 2,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [9.18],
+    pilasters: 0,
+  },
+  {
+    line: [[24.651,13.29],[29.395,16.849]],
+    storeys: [[0.97,5.51,0.54]],
+    bays: 2,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [6.09],
+    pilasters: 0,
+  },
+  {
+    line: [[29.573,18.573],[26.502,22.669]],
+    storeys: [[0.97,4.62,0.54]],
+    bays: 1,
+    arch: 0.38,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [5.2],
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
-  slug: "pand-bij-plantage-muidergracht-170717-amsterdam",
-  name: "Pand bij Plantage Muidergracht (170717)",
-  description: "De gevel aan de waterzijde is circa 21,65 m breed met een uitstekende daklijst. Het model heeft 10 vensterassen en 2 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000825/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+// De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.
+const details = [
+];
+const building = rokinBuilding({
+  ...closeRoofContacts(survey, details),
+  ring: facades.flatMap(({ line }) => line),
 });
+facades.forEach((face, i) => {
+  const side = building.wall(2 * i, 2 * i + 1);
+  const { bays, storeys, entrance, margin, depth, bands, arch, pilasters } = face;
+  const pitch = (side.width - 2 * margin) / bays;
+  for (const [j, [low, high, ratio]] of storeys.entries()) {
+    for (let k=0; k<bays; k++) {
+      const door = j === 0 && k === entrance;
+      const x = margin + (k + 0.5) * pitch;
+      side.opening(x, pitch * ratio, door ? 0.12 : low, high, depth, j ? 0 : arch);
+    }
+  }
+  for(const z of bands) side.band(margin, side.width-margin, z-.52, z, .24);
+  if(pilasters) side.pilasters(pilasters, .58, storeys.at(-1)[1]+.23, .62);
+});
+await building.save(
+  "pand-bij-plantage-muidergracht-170717-amsterdam",
+  "ARTIS · Magazijnen en werkplaatsen aan de gracht (Amsterdam)",
+  "ARTIS · Magazijnen en werkplaatsen aan de gracht in Amsterdam. De gevel aan het water en de kant van het park zijn afzonderlijk beoordeeld. De lage daklijn en grotere poortopeningen zijn afgestemd op de plaatselijke hoogte en breedte.",
+  ["https://monumentenregister.cultureelerfgoed.nl/complexen/518277","https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf","https://t1.data.amsterdam.nl/panorama/2021/01/22/TMX7316010203-001975/pano_0000_000825/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://service.pdok.nl/lv/bag/wfs/v2_0","https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0","https://service.pdok.nl/rws/ahn/wcs/v1_0","https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170717"],
+);

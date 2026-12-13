@@ -1,0 +1,110 @@
+// Derde Leliedwarsstraat 14–16 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169834",
+  origin: [120391.08,487545.0],
+  groundHeight: 43.477,
+  groundSamplePoints: [[-4.197,-0.329],[-4.669,0.964],[-3.726,-1.621],[-3.405,-0.38]],
+  groundNapM: 0.487,
+  parts: [
+  {
+    vertices: [
+      [4.047,-2.391,-0.55],
+      [-2.25,-4.638,-0.55],
+      [-2.922,-2.753,-0.55],
+      [-1.983,-2.461,-0.55],
+      [-3.868,2.709,-0.55],
+      [1.539,4.589,-0.55],
+      [0.123,4.097,-0.55],
+      [3.499,-0.865,-0.55],
+      [-2.25,-4.638,10.855],
+      [4.047,-2.391,10.934],
+      [2.483,-0.908,10.933],
+      [2.483,-0.908,10.148],
+      [1.734,-0.333,10.932],
+      [3.499,-0.865,10.943],
+      [3.499,-0.865,8.658],
+      [1.539,4.589,8.657],
+      [0.123,4.097,10.958],
+      [-1.983,-2.461,10.877],
+      [-2.922,-2.753,10.866],
+      [-3.868,2.709,10.908],
+    ],
+    faces: [
+      [3,1,2],
+      [3,4,6],
+      [6,5,7],
+      [3,0,1],
+      [3,6,7],
+      [0,3,7],
+      [8,1,0],
+      [0,9,8],
+      [11,12,10],
+      [11,10,13],
+      [13,14,11],
+      [6,16,15],
+      [15,5,6],
+      [2,18,3],
+      [17,3,18],
+      [17,4,3],
+      [4,17,19],
+      [8,2,1],
+      [2,8,18],
+      [5,15,7],
+      [14,7,15],
+      [14,13,9],
+      [0,7,14],
+      [14,9,0],
+      [4,19,6],
+      [16,6,19],
+      [14,15,12],
+      [12,11,14],
+      [16,12,15],
+      [9,13,10],
+      [18,8,17],
+      [16,19,12],
+      [9,10,8],
+      [17,8,10],
+      [17,12,19],
+      [12,17,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.044,-2.381],[1.535,4.599]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.93,0.569],[4.12,5.95,0.569],[6.96,8.79,0.569]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.43,
+    sill: false,
+    ledge: 3.45,
+  },
+  {
+    line: [[-3.872,2.719],[-1.986,-2.451]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.4,0.593],[4.59,6.9,0.593],[7.91,10.21,0.593]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "derde-leliedwarsstraat-1416-amsterdam",
+  name: "Derde Leliedwarsstraat 14–16 (Amsterdam)",
+  description: "Derde Leliedwarsstraat 14–16 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00615/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002609?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

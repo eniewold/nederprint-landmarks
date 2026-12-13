@@ -1,0 +1,55 @@
+{
+  "name": "Willemsstraat 2 (Amsterdam)",
+  "file": "willemsstraat-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120870.24,
+    488302.52
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.424,
+  "groundSamplePoints": [
+    [
+      1.274,
+      -3.187
+    ],
+    [
+      -0.467,
+      -3.619
+    ],
+    [
+      3.015,
+      -2.754
+    ],
+    [
+      1.527,
+      -4.206
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012251225"
+  ],
+  "description": "Willemsstraat 2 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.434,
+    "highestPointM": 15.59
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004915?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012251225"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willemsstraat-2-amsterdam-1-1000.stl"
+  ]
+}

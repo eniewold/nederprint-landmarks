@@ -1,0 +1,105 @@
+// Goudsbloemstraat 36 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173123",
+  origin: [120833.24,488239.64],
+  groundHeight: 43.399,
+  groundSamplePoints: [[1.317,-6.137],[0.129,-6.412],[2.503,-5.861],[1.554,-7.159]],
+  groundNapM: 0.409,
+  parts: [
+  {
+    vertices: [
+      [3.386,-4.259,-0.55],
+      [-1.362,-5.361,-0.55],
+      [-3.368,2.881,-0.55],
+      [-0.793,3.508,-0.55],
+      [-1.398,5.997,-0.55],
+      [0.763,6.523,-0.55],
+      [-0.811,3.584,-0.55],
+      [1.355,4.088,-0.55],
+      [1.177,-4.771,-0.55],
+      [-0.908,3.481,-0.55],
+      [1.355,4.088,9.51],
+      [0.763,6.523,9.528],
+      [-1.398,5.997,9.487],
+      [-0.811,3.584,9.47],
+      [3.386,-4.259,11.368],
+      [1.355,4.088,11.219],
+      [-0.811,3.584,14.956],
+      [-0.793,3.508,14.958],
+      [-0.908,3.481,15.157],
+      [-3.368,2.881,10.958],
+      [-1.362,-5.361,10.857],
+      [1.177,-4.771,15.178],
+    ],
+    faces: [
+      [9,1,2],
+      [8,9,3],
+      [6,4,5],
+      [3,0,8],
+      [9,8,1],
+      [7,6,5],
+      [0,3,7],
+      [6,7,3],
+      [5,11,10],
+      [10,7,5],
+      [4,12,5],
+      [11,5,12],
+      [13,4,6],
+      [4,13,12],
+      [10,15,14],
+      [0,7,10],
+      [10,14,0],
+      [13,16,15],
+      [15,10,13],
+      [9,18,17],
+      [17,3,9],
+      [13,6,3],
+      [13,17,16],
+      [17,13,3],
+      [2,19,9],
+      [18,9,19],
+      [20,2,1],
+      [2,20,19],
+      [14,8,0],
+      [8,14,21],
+      [20,1,8],
+      [8,21,20],
+      [11,12,13],
+      [13,10,11],
+      [21,18,19],
+      [19,20,21],
+      [15,16,17],
+      [21,14,17],
+      [17,18,21],
+      [15,17,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.363,-5.373],[3.385,-4.27]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,2.87,0.529],[4.06,5.88,0.529],[6.89,8.72,0.529],[9.73,11.55,0.529]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.19,
+    sill: false,
+    ledge: 3.39,
+    top: {"center":2.44,"width":3.79,"peak":16.39,"eave":12.04,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "goudsbloemstraat-36-amsterdam",
+  name: "Goudsbloemstraat 36 (Amsterdam)",
+  description: "Goudsbloemstraat 36 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01504/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003730?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

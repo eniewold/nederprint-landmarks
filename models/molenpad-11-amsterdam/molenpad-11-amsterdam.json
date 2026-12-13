@@ -1,0 +1,56 @@
+{
+  "name": "Molenpad 11 (Amsterdam)",
+  "file": "molenpad-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120694.2,
+    486673.28
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.493,
+  "groundSamplePoints": [
+    [
+      -3.612,
+      6.646
+    ],
+    [
+      -5.136,
+      5.82
+    ],
+    [
+      -4.113,
+      7.569
+    ],
+    [
+      -5.636,
+      6.744
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174766"
+  ],
+  "description": "Molenpad 11 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.503,
+    "highestPointM": 16.33
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02164/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003800?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174766"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "molenpad-11-amsterdam-1-1000.stl"
+  ]
+}

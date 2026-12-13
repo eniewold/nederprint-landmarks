@@ -1,0 +1,56 @@
+{
+  "name": "Vierwindenstraat 21–51 (Amsterdam)",
+  "file": "vierwindenstraat-2151-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121005.55,
+    488979.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.322,
+  "groundSamplePoints": [
+    [
+      -10.464,
+      6.106
+    ],
+    [
+      -14.373,
+      5.8
+    ],
+    [
+      -6.555,
+      6.412
+    ],
+    [
+      -18.852,
+      5.339
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176996"
+  ],
+  "description": "Vierwindenstraat 21–51 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.332,
+    "highestPointM": 11.37
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00479/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005289?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176996"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vierwindenstraat-2151-amsterdam-1-1000.stl"
+  ]
+}

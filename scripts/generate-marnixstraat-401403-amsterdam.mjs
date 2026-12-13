@@ -1,0 +1,116 @@
+// Marnixstraat 401–403 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169542",
+  origin: [120503.58,486454.53],
+  groundHeight: 43.254,
+  groundSamplePoints: [[6.708,5.408],[5.309,7.194],[8.107,3.622],[7.535,6.056]],
+  groundNapM: 0.264,
+  parts: [
+  {
+    vertices: [
+      [2.848,8.144,-0.55],
+      [8.444,1.0,-0.55],
+      [-2.659,-8.847,-0.55],
+      [-5.355,-4.287,-0.55],
+      [-5.469,-4.354,-0.55],
+      [-8.092,0.509,-0.55],
+      [-3.203,-7.926,-0.55],
+      [7.641,2.025,-0.55],
+      [7.641,2.025,18.911],
+      [7.641,2.025,18.889],
+      [2.848,8.144,18.98],
+      [8.444,1.0,15.493],
+      [-8.092,0.509,18.852],
+      [-5.469,-4.354,18.795],
+      [-5.355,-4.287,18.796],
+      [-3.203,-7.926,18.754],
+      [-3.203,-7.926,18.708],
+      [-2.659,-8.847,15.969],
+    ],
+    faces: [
+      [3,4,5],
+      [3,0,7],
+      [6,1,2],
+      [0,3,5],
+      [1,6,7],
+      [3,7,6],
+      [0,10,9],
+      [9,7,0],
+      [8,9,10],
+      [7,9,11],
+      [11,1,7],
+      [13,5,4],
+      [5,13,12],
+      [13,4,3],
+      [3,14,13],
+      [15,16,9],
+      [9,8,15],
+      [5,12,0],
+      [10,0,12],
+      [17,6,2],
+      [6,17,16],
+      [11,2,1],
+      [2,11,17],
+      [16,3,6],
+      [16,15,14],
+      [3,16,14],
+      [17,11,9],
+      [9,16,17],
+      [12,13,14],
+      [8,10,14],
+      [14,15,8],
+      [12,14,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-8.092,0.512],[-5.47,-4.351]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,2.98,0.595],[4.17,6.15,0.595],[7.16,9.15,0.595],[10.16,12.14,0.595],[13.15,15.14,0.595],[16.15,18.13,0.595]],
+    depth: 0.41,
+    arch: 0,
+    crown: 18.77,
+    sill: false,
+    ledge: 3.5,
+  },
+  {
+    line: [[-5.47,-4.351],[-2.659,-8.843]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.93,0.575],[4.12,6.07,0.575],[7.08,9.02,0.575],[10.03,11.97,0.575],[12.98,14.92,0.575],[15.93,17.88,0.575]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[8.444,1.004],[2.847,8.147]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,2.97,0.541],[4.16,6.15,0.541],[7.16,9.14,0.541],[10.15,12.13,0.541],[13.14,15.12,0.541],[16.13,18.11,0.541]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-401403-amsterdam",
+  name: "Marnixstraat 401–403 (Amsterdam)",
+  description: "Marnixstraat 401–403 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01882/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

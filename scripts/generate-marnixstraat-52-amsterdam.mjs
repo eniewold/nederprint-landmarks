@@ -1,0 +1,110 @@
+// Marnixstraat 52 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012173356",
+  origin: [120490.79,488218.15],
+  groundHeight: 44.386,
+  groundSamplePoints: [[4.26,-1.716],[5.351,1.011],[3.169,-4.443],[5.235,-2.106]],
+  groundNapM: 1.396,
+  parts: [
+  {
+    vertices: [
+      [3.591,-0.13,-0.55],
+      [2.648,-2.499,-0.55],
+      [2.513,-2.446,-0.55],
+      [0.823,-6.668,-0.55],
+      [-5.214,-4.164,-0.55],
+      [-0.901,6.63,-0.55],
+      [5.188,4.241,-0.55],
+      [3.461,-0.078,-0.55],
+      [-2.118,-5.449,-0.55],
+      [2.174,5.424,-0.55],
+      [3.461,-0.078,9.916],
+      [5.188,4.241,9.889],
+      [3.591,-0.13,9.764],
+      [-0.901,6.63,9.967],
+      [-5.214,-4.164,9.929],
+      [0.823,-6.668,9.96],
+      [2.513,-2.446,9.931],
+      [2.648,-2.499,9.774],
+      [2.174,5.424,13.399],
+      [-2.118,-5.449,13.411],
+    ],
+    faces: [
+      [2,8,4],
+      [7,5,9],
+      [9,6,7],
+      [7,0,1],
+      [8,2,3],
+      [5,7,4],
+      [7,1,2],
+      [2,4,7],
+      [6,11,7],
+      [10,7,11],
+      [7,10,12],
+      [12,0,7],
+      [14,5,4],
+      [5,14,13],
+      [2,16,3],
+      [15,3,16],
+      [17,2,1],
+      [2,17,16],
+      [0,12,1],
+      [17,1,12],
+      [5,13,9],
+      [18,9,13],
+      [9,18,11],
+      [11,6,9],
+      [14,4,8],
+      [8,19,14],
+      [15,8,3],
+      [8,15,19],
+      [13,14,18],
+      [19,18,14],
+      [10,11,18],
+      [17,12,16],
+      [19,15,16],
+      [10,18,19],
+      [10,16,12],
+      [10,19,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.824,-6.669],[5.189,4.24]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.78,0.568],[4.86,6.88,0.568],[7.78,9.79,0.568]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.43,
+    sill: true,
+    ledge: 4.3,
+  },
+  {
+    line: [[-0.9,6.63],[-5.214,-4.165]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,3.78,0.563],[4.86,6.88,0.563],[7.78,9.81,0.563]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-52-amsterdam",
+  name: "Marnixstraat 52 (Amsterdam)",
+  description: "Marnixstraat 52 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241217_0841_Track10_Sphere_00003/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

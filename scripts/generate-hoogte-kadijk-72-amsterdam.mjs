@@ -1,0 +1,105 @@
+// Hoogte Kadijk 72 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181634",
+  origin: [122799.64,486958.69],
+  groundHeight: 45.519,
+  groundSamplePoints: [[2.922,5.383],[3.76,4.915],[2.085,5.85],[3.434,6.3]],
+  groundNapM: 2.529,
+  parts: [
+  {
+    vertices: [
+      [0.59,5.149,-0.55],
+      [3.942,3.28,-0.55],
+      [-1.145,-5.754,-0.55],
+      [-2.864,-4.787,-0.55],
+      [-1.957,-3.176,-0.55],
+      [-3.582,-2.261,-0.55],
+      [-0.025,-3.764,-0.55],
+      [-3.425,-1.984,-0.55],
+      [2.436,4.12,-0.55],
+      [2.436,4.12,12.584],
+      [0.59,5.149,8.683],
+      [3.942,3.28,9.54],
+      [-1.957,-3.176,5.583],
+      [-2.864,-4.787,5.57],
+      [-1.145,-5.754,5.616],
+      [-3.425,-1.984,5.543],
+      [-3.582,-2.261,5.54],
+      [-0.025,-3.764,9.153],
+      [-0.025,-3.764,5.632],
+      [-3.425,-1.984,9.236],
+      [-1.783,-2.843,5.586],
+      [-1.783,-2.843,12.653],
+    ],
+    faces: [
+      [4,2,3],
+      [4,5,7],
+      [7,0,8],
+      [8,1,6],
+      [2,4,6],
+      [4,7,8],
+      [8,6,4],
+      [0,10,8],
+      [9,8,10],
+      [8,9,11],
+      [11,1,8],
+      [13,4,3],
+      [4,13,12],
+      [13,3,2],
+      [2,14,13],
+      [16,7,5],
+      [7,16,15],
+      [16,5,4],
+      [4,12,16],
+      [1,11,18],
+      [18,6,1],
+      [17,18,11],
+      [15,0,7],
+      [15,19,10],
+      [0,15,10],
+      [19,15,20],
+      [20,21,19],
+      [17,20,18],
+      [20,17,21],
+      [6,18,14],
+      [14,2,6],
+      [19,21,9],
+      [9,10,19],
+      [11,9,21],
+      [21,17,11],
+      [12,13,14],
+      [15,16,12],
+      [18,20,12],
+      [12,14,18],
+      [15,12,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.94,3.269],[0.589,5.139]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,2.95,0.72],[3.65,5.01,0.58],[6.26,7.62,0.58],[8.56,9.93,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.29,
+    sill: true,
+    ledge: 3.19,
+    top: {"center":1.92,"width":2.76,"peak":14.16,"eave":10.14,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "hoogte-kadijk-72-amsterdam",
+  name: "Hoogte Kadijk 72 (Amsterdam)",
+  description: "Hoogte Kadijk 72 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00267/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

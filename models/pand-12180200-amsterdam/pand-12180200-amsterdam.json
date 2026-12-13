@@ -1,0 +1,55 @@
+{
+  "name": "Pand 12180200 (Amsterdam)",
+  "file": "pand-12180200-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121536.26,
+    486937.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.842,
+  "groundSamplePoints": [
+    [
+      1.262,
+      2.375
+    ],
+    [
+      1.481,
+      3.402
+    ],
+    [
+      0.538,
+      2.529
+    ],
+    [
+      0.757,
+      3.556
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180200"
+  ],
+  "description": "Dit smalle bouwdeel hoort bij de passage. De boognis en de twee bovenlagen volgen de rooilijn van de aangrenzende panddelen. De doorgang is als een diepe nis uitgevoerd. Het model heeft 2 uitgewerkte gevelvlakken.",
+  "realWorld": {
+    "groundNapM": 0.852,
+    "highestPointM": 15.21
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=5385",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180200"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12180200-amsterdam-1-1000.stl"
+  ]
+}

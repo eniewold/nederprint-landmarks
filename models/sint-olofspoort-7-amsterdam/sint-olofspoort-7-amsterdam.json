@@ -1,0 +1,56 @@
+{
+  "name": "Sint Olofspoort 7 (Amsterdam)",
+  "file": "sint-olofspoort-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121811.46,
+    487708.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.308,
+  "groundSamplePoints": [
+    [
+      -2.307,
+      3.628
+    ],
+    [
+      -2.968,
+      3.216
+    ],
+    [
+      -1.647,
+      4.041
+    ],
+    [
+      -2.864,
+      4.519
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178056"
+  ],
+  "description": "Sint Olofspoort 7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 2.318,
+    "highestPointM": 14.38
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01842/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005018?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178056"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-olofspoort-7-amsterdam-1-1000.stl"
+  ]
+}

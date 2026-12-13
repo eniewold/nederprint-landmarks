@@ -1,0 +1,56 @@
+{
+  "name": "Madelievenstraat 5 (Amsterdam)",
+  "file": "madelievenstraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120465.36,
+    487790.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.095,
+  "groundSamplePoints": [
+    [
+      -0.364,
+      3.61
+    ],
+    [
+      -3.751,
+      2.39
+    ],
+    [
+      -0.72,
+      4.598
+    ],
+    [
+      -4.107,
+      3.377
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174053"
+  ],
+  "description": "Madelievenstraat 5 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.105,
+    "highestPointM": 12.34
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_01101/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004238?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174053"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "madelievenstraat-5-amsterdam-1-1000.stl"
+  ]
+}

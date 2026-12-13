@@ -1,0 +1,110 @@
+// Vinkenstraat 5–7 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177498",
+  origin: [121038.43,488277.33],
+  groundHeight: 43.84,
+  groundSamplePoints: [[3.948,4.407],[2.466,5.744],[5.431,3.069],[4.652,5.186]],
+  groundNapM: 0.85,
+  parts: [
+  {
+    vertices: [
+      [0.045,-6.109,-0.55],
+      [-6.084,-0.613,-0.55],
+      [0.079,6.09,-0.55],
+      [6.008,0.74,-0.55],
+      [4.42,2.173,-0.55],
+      [-1.568,-4.662,-0.55],
+      [-3.074,-3.312,-0.55],
+      [-4.578,-1.964,-0.55],
+      [1.548,4.764,-0.55],
+      [2.983,3.47,-0.55],
+      [-3.074,-3.312,11.066],
+      [-1.568,-4.662,14.622],
+      [0.079,6.09,11.167],
+      [-6.084,-0.613,11.122],
+      [-4.578,-1.964,14.463],
+      [0.045,-6.109,10.935],
+      [6.008,0.74,10.947],
+      [2.983,3.47,11.184],
+      [1.548,4.764,14.435],
+      [4.42,2.173,14.588],
+    ],
+    faces: [
+      [5,3,0],
+      [2,7,1],
+      [7,2,8],
+      [6,9,4],
+      [3,5,4],
+      [8,6,7],
+      [6,8,9],
+      [6,4,5],
+      [10,6,5],
+      [5,11,10],
+      [13,2,1],
+      [2,13,12],
+      [13,1,7],
+      [7,14,13],
+      [3,16,15],
+      [15,0,3],
+      [15,5,0],
+      [5,15,11],
+      [8,18,17],
+      [17,9,8],
+      [10,7,6],
+      [7,10,14],
+      [2,12,8],
+      [18,8,12],
+      [4,19,16],
+      [16,3,4],
+      [9,17,4],
+      [19,4,17],
+      [10,17,14],
+      [18,14,17],
+      [18,12,13],
+      [13,14,18],
+      [11,15,16],
+      [16,19,11],
+      [19,17,10],
+      [10,11,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.009,0.729],[0.079,6.08]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 0,
+    storeys: [[0.53,3.39,0.603],[4.47,6.36,0.58],[7.26,9.14,0.58],[10.04,11.93,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.57,
+    sill: true,
+    ledge: 3.91,
+  },
+  {
+    line: [[-6.084,-0.624],[0.045,-6.119]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.37,0.616],[4.45,6.32,0.58],[7.22,9.08,0.58],[9.98,11.85,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "vinkenstraat-57-12177498-amsterdam",
+  name: "Vinkenstraat 5–7 (Amsterdam)",
+  description: "Vinkenstraat 5–7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00095/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005294?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

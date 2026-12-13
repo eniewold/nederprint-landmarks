@@ -1,0 +1,57 @@
+{
+  "name": "De Balie (Amsterdam)",
+  "file": "kleine-gartmanplantsoen-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120650.3,
+    486245.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.528,
+  "groundSamplePoints": [
+    [
+      18.035,
+      7.163
+    ],
+    [
+      19.978,
+      2.861
+    ],
+    [
+      16.091,
+      11.465
+    ],
+    [
+      18.992,
+      7.595
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168684"
+  ],
+  "description": "De Balie, Kleine-Gartmanplantsoen 10. De hoofdgevel heeft vijf vensterassen in het terugliggende middenstuk. Beide uitspringende zijrisalieten hebben per verdieping één brede, driedelige raampartij en een kleiner topvenster. De middenpartij heeft dubbele ramen, een ingangsfronton en drie dakkapellen.",
+  "realWorld": {
+    "groundNapM": 1.538,
+    "highestPointM": 19.36
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_02009/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_0954_Track09_Sphere_00210/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241211_0954_Track09_Sphere_00221/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168684"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kleine-gartmanplantsoen-10-amsterdam-1-1000.stl"
+  ]
+}

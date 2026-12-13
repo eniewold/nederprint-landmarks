@@ -1,0 +1,56 @@
+{
+  "name": "Weteringschans 84 (Amsterdam)",
+  "file": "weteringschans-84-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121423.83,
+    485822.61
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.293,
+  "groundSamplePoints": [
+    [
+      1.033,
+      9.779
+    ],
+    [
+      -0.519,
+      9.922
+    ],
+    [
+      2.584,
+      9.636
+    ],
+    [
+      1.129,
+      10.824
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179448"
+  ],
+  "description": "Weteringschans 84 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.303,
+    "highestPointM": 14.77
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00636/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004862?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179448"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weteringschans-84-amsterdam-1-1000.stl"
+  ]
+}

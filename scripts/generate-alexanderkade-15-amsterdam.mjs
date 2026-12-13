@@ -1,6 +1,6 @@
 // Alexanderkade 15 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012181680",
@@ -116,22 +116,36 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-3.72,-5.161],[5.448,-3.171]],
-    margin: 0.24,
+    line: [[3.633,5.318],[-5.463,3.005]],
     bays: 4,
-    entrance: 0,
-    storeys: [[0.81,4.57,0.72],[5.48,8.08,0.58],[8.98,11.58,0.58],[12.09,14.68,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 15.6,
+    margin: 0.42,
+    entrance: 2,
+    storeys: [[0.81,3.63,0.57,4,0.37],[4.65,6.91,0.57,4,0],[7.93,10.2,0.57,4,0],[11.22,13.49,0.57,4,0],[14.51,16.78,0.57,4,0]],
+    depth: 0.41,
+    bands: [4.22,17.28],
     sill: true,
-    ledge: 4.81,
+    pilasters: 0,
+  },
+  {
+    line: [[-3.724,-5.161],[5.444,-3.171]],
+    bays: 4,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.3,0.57,4,0.37],[4.32,6.34,0.57,4,0],[7.36,9.38,0.57,4,0],[10.4,12.42,0.57,4,0],[13.44,15.46,0.57,4,0]],
+    depth: 0.41,
+    bands: [3.89,15.96],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "alexanderkade-15-amsterdam",
   name: "Alexanderkade 15",
-  description: "De gevel aan de waterzijde is circa 9,38 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00574/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

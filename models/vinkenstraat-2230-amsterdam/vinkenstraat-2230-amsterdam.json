@@ -1,0 +1,57 @@
+{
+  "name": "Vinkenstraat 22–30 (Amsterdam)",
+  "file": "vinkenstraat-2230-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121022.86,
+    488317.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.956,
+  "groundSamplePoints": [
+    [
+      -5.102,
+      -5.486
+    ],
+    [
+      -7.341,
+      -3.412
+    ],
+    [
+      -2.863,
+      -7.561
+    ],
+    [
+      -5.815,
+      -6.257
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177581"
+  ],
+  "description": "Vinkenstraat 22–30 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.966,
+    "highestPointM": 16
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/12/30/TMX7316010203-002365/pano_0001_000016/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005294?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177581"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vinkenstraat-2230-amsterdam-1-1000.stl"
+  ]
+}

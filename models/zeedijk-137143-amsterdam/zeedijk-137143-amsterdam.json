@@ -1,0 +1,55 @@
+{
+  "name": "Zeedijk 137–143 (Amsterdam)",
+  "file": "zeedijk-137143-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121844.59,
+    487379.49
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.896,
+  "groundSamplePoints": [
+    [
+      -4.815,
+      0.766
+    ],
+    [
+      -4.727,
+      -1.469
+    ],
+    [
+      -4.902,
+      3.001
+    ],
+    [
+      -5.864,
+      0.725
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177939"
+  ],
+  "description": "Zeedijk 137–143 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.906,
+    "highestPointM": 17.75
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177939"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-137143-amsterdam-1-1000.stl"
+  ]
+}

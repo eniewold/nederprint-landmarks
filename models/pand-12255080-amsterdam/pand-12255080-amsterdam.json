@@ -1,0 +1,52 @@
+{
+  "name": "Pand 12255080 (Amsterdam)",
+  "file": "pand-12255080-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122483.56,
+    486310.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.115,
+  "groundSamplePoints": [
+    [
+      0.647,
+      -2.153
+    ],
+    [
+      1.364,
+      -1.936
+    ],
+    [
+      -0.07,
+      -2.369
+    ],
+    [
+      0.951,
+      -3.158
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012255080"
+  ],
+  "description": "Pand 12255080 in Amsterdam. Bouwvolume met het gemeten dakprofiel.",
+  "realWorld": {
+    "groundNapM": 1.125,
+    "highestPointM": 2.27
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "pand-12255080-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Elandsstraat 164 (Amsterdam)",
+  "file": "elandsstraat-164-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120356.41,
+    487041.86
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.967,
+  "groundSamplePoints": [
+    [
+      3.11,
+      2.073
+    ],
+    [
+      4.528,
+      -1.22
+    ],
+    [
+      1.693,
+      5.366
+    ],
+    [
+      4.075,
+      2.488
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174354"
+  ],
+  "description": "Elandsstraat 164 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.977,
+    "highestPointM": 11.62
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002819?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174354"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsstraat-164-amsterdam-1-1000.stl"
+  ]
+}

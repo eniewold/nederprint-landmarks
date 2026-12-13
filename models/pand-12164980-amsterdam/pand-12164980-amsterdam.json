@@ -1,0 +1,57 @@
+{
+  "name": "ARTIS · Planetarium (Amsterdam)",
+  "file": "pand-12164980-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122718.81,
+    486727.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.89,
+  "groundSamplePoints": [
+    [
+      -14.968,
+      -6.055
+    ],
+    [
+      -12.898,
+      -2.458
+    ],
+    [
+      -17.037,
+      -9.652
+    ],
+    [
+      -11.897,
+      -1.015
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012164980"
+  ],
+  "description": "ARTIS · Planetarium in Amsterdam. De bolkap is als omwentelingsvlak opgebouwd uit het gemeten dwarsprofiel. Een lage omloop en aansluitende langbouw verbinden de koepel met het entreegebouw.",
+  "realWorld": {
+    "groundNapM": 0.9,
+    "highestPointM": 15.34
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/complexen/518277",
+    "https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_01137/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012164980"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12164980-amsterdam-1-1000.stl"
+  ]
+}

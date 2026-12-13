@@ -1,0 +1,56 @@
+{
+  "name": "Huidekoperstraat 27 (Amsterdam)",
+  "file": "huidekoperstraat-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121681.74,
+    485754.27
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.316,
+  "groundSamplePoints": [
+    [
+      -6.964,
+      -1.835
+    ],
+    [
+      -6.214,
+      -4.678
+    ],
+    [
+      -7.715,
+      1.008
+    ],
+    [
+      -7.98,
+      -2.103
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171657"
+  ],
+  "description": "Huidekoperstraat 27 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.326,
+    "highestPointM": 17.61
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_01062/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003613?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171657"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "huidekoperstraat-27-amsterdam-1-1000.stl"
+  ]
+}

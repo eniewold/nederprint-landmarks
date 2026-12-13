@@ -1,0 +1,56 @@
+{
+  "name": "Plantage Badlaan 1 (Amsterdam)",
+  "file": "plantage-badlaan-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122921.48,
+    486329.9
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.507,
+  "groundSamplePoints": [
+    [
+      5.967,
+      -3.803
+    ],
+    [
+      5.218,
+      -5.095
+    ],
+    [
+      6.717,
+      -2.51
+    ],
+    [
+      6.876,
+      -4.33
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181430"
+  ],
+  "description": "Plantage Badlaan 1 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.517,
+    "highestPointM": 16.67
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_01403/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004397?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181430"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-badlaan-1-amsterdam-1-1000.stl"
+  ]
+}

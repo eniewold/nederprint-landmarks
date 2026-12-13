@@ -1,0 +1,110 @@
+// Marnixstraat 92 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174988",
+  origin: [120417.94,488039.9],
+  groundHeight: 44.229,
+  groundSamplePoints: [[6.261,-2.433],[6.822,-1.04],[5.701,-3.827],[7.236,-2.825]],
+  groundNapM: 1.239,
+  parts: [
+  {
+    vertices: [
+      [-3.895,4.729,-0.55],
+      [6.129,0.858,-0.55],
+      [3.888,-4.717,-0.55],
+      [-5.721,-1.008,-0.55],
+      [-6.116,-0.827,-0.55],
+      [5.742,-0.104,-0.55],
+      [4.2,-3.938,-0.55],
+      [-4.883,2.258,-0.55],
+      [-3.895,4.729,13.466],
+      [-4.883,2.258,16.283],
+      [-5.721,-1.008,12.658],
+      [3.888,-4.717,12.474],
+      [-6.116,-0.827,12.696],
+      [6.129,0.858,13.103],
+      [4.2,-3.938,13.379],
+      [5.742,-0.104,14.201],
+      [2.497,-0.706,16.024],
+      [2.497,-0.706,16.126],
+      [2.463,-0.641,16.077],
+      [2.851,-0.577,15.856],
+    ],
+    faces: [
+      [6,2,3],
+      [3,4,7],
+      [5,0,1],
+      [7,6,3],
+      [0,5,7],
+      [6,7,5],
+      [8,0,7],
+      [7,9,8],
+      [11,3,2],
+      [3,11,10],
+      [12,7,4],
+      [7,12,9],
+      [0,8,13],
+      [13,1,0],
+      [10,4,3],
+      [4,10,12],
+      [6,14,11],
+      [11,2,6],
+      [1,13,5],
+      [15,5,13],
+      [5,15,14],
+      [14,6,5],
+      [16,17,18],
+      [17,16,19],
+      [16,18,9],
+      [9,12,10],
+      [16,11,14],
+      [10,16,9],
+      [16,10,11],
+      [8,9,18],
+      [15,13,19],
+      [18,17,19],
+      [8,19,13],
+      [8,18,19],
+      [14,15,19],
+      [19,16,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.888,-4.717],[6.13,0.858]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.72,0.633],[4.8,6.93,0.58],[7.83,9.95,0.58],[10.85,12.98,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.62,
+    sill: true,
+    ledge: 4.24,
+  },
+  {
+    line: [[-3.894,4.729],[-6.115,-0.827]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.8,0.632],[4.88,7.06,0.58],[7.96,10.15,0.58],[11.05,13.23,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "marnixstraat-92-amsterdam",
+  name: "Marnixstraat 92 (Amsterdam)",
+  description: "Marnixstraat 92 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track57_Sphere_00077/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

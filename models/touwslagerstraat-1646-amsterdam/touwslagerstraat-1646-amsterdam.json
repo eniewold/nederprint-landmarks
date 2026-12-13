@@ -1,0 +1,56 @@
+{
+  "name": "Touwslagerstraat 16–46 (Amsterdam)",
+  "file": "touwslagerstraat-1646-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121147.1,
+    488645.9
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.298,
+  "groundSamplePoints": [
+    [
+      -12.511,
+      9.985
+    ],
+    [
+      -29.411,
+      12.568
+    ],
+    [
+      -29.752,
+      12.595
+    ],
+    [
+      -4.184,
+      9.309
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167586"
+  ],
+  "description": "Touwslagerstraat 16–46 in Amsterdam. 8 uitgewerkte gevels. De eerste gevel heeft 14 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.308,
+    "highestPointM": 13.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/08/31/TMX7316010203-001899/pano_0000_001182/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005464?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167586"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "touwslagerstraat-1646-amsterdam-1-1000.stl"
+  ]
+}

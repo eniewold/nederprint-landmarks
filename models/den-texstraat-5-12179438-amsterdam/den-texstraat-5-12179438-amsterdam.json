@@ -1,0 +1,56 @@
+{
+  "name": "Den Texstraat 5 (Amsterdam)",
+  "file": "den-texstraat-5-12179438-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121369.94,
+    485797.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.933,
+  "groundSamplePoints": [
+    [
+      -0.784,
+      -8.041
+    ],
+    [
+      -2.302,
+      -7.882
+    ],
+    [
+      0.734,
+      -8.2
+    ],
+    [
+      -0.894,
+      -9.085
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179438"
+  ],
+  "description": "Den Texstraat 5 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.943,
+    "highestPointM": 16.88
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241204_1003_Track07_Sphere_00141/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003243?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179438"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "den-texstraat-5-12179438-amsterdam-1-1000.stl"
+  ]
+}

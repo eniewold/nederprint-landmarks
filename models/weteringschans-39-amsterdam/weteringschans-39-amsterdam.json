@@ -1,0 +1,56 @@
+{
+  "name": "Weteringschans 39 (Amsterdam)",
+  "file": "weteringschans-39-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120806.07,
+    486132.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.27,
+  "groundSamplePoints": [
+    [
+      -4.948,
+      -6.449
+    ],
+    [
+      -6.112,
+      -5.539
+    ],
+    [
+      -3.784,
+      -7.359
+    ],
+    [
+      -5.594,
+      -7.276
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172186"
+  ],
+  "description": "Weteringschans 39 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.28,
+    "highestPointM": 21.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_00045/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004862?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172186"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "weteringschans-39-amsterdam-1-1000.stl"
+  ]
+}

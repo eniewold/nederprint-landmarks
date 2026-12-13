@@ -1,0 +1,53 @@
+{
+  "name": "Pand 12174844 (Amsterdam)",
+  "file": "pand-12174844-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120691.35,
+    486794.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.17,
+  "groundSamplePoints": [
+    [
+      2.209,
+      4.199
+    ],
+    [
+      2.283,
+      5.247
+    ],
+    [
+      0.289,
+      4.334
+    ],
+    [
+      0.362,
+      5.382
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174844"
+  ],
+  "description": "Pand 12174844 in Amsterdam. Bouwvolume met het gemeten dakprofiel.",
+  "realWorld": {
+    "groundNapM": 1.18,
+    "highestPointM": 1.86
+  },
+  "sources": [
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=120684,486788,120699,486801&WIDTH=30&HEIGHT=26&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "pand-12174844-amsterdam-1-1000.stl"
+  ]
+}

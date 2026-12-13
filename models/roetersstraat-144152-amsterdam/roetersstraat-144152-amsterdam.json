@@ -1,0 +1,55 @@
+{
+  "name": "Roetersstraat 144–152 (Amsterdam)",
+  "file": "roetersstraat-144152-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122536.26,
+    486199.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.29,
+  "groundSamplePoints": [
+    [
+      -4.063,
+      -4.43
+    ],
+    [
+      -4.456,
+      -3.2
+    ],
+    [
+      -3.67,
+      -5.661
+    ],
+    [
+      -3.738,
+      -4.135
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181175"
+  ],
+  "description": "Roetersstraat 144–152 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.3,
+    "highestPointM": 13.99
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004407?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181175"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "roetersstraat-144152-amsterdam-1-1000.stl"
+  ]
+}

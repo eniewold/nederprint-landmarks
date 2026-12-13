@@ -1,0 +1,56 @@
+{
+  "name": "Spuistraat 136 (Amsterdam)",
+  "file": "spuistraat-136-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121112.34,
+    487403.01
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.161,
+  "groundSamplePoints": [
+    [
+      5.656,
+      -0.43
+    ],
+    [
+      6.378,
+      2.482
+    ],
+    [
+      4.934,
+      -3.343
+    ],
+    [
+      6.675,
+      -0.683
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175919"
+  ],
+  "description": "Spuistraat 136 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.171,
+    "highestPointM": 25.29
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00314/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005005?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175919"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "spuistraat-136-amsterdam-1-1000.stl"
+  ]
+}

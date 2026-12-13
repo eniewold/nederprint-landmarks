@@ -1,0 +1,55 @@
+{
+  "name": "Pieter Jacobszstraat 24 (Amsterdam)",
+  "file": "pieter-jacobszstraat-24-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121445.39,
+    487197.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.177,
+  "groundSamplePoints": [
+    [
+      2.904,
+      10.241
+    ],
+    [
+      4.083,
+      9.88
+    ],
+    [
+      1.724,
+      10.601
+    ],
+    [
+      3.21,
+      11.245
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167472"
+  ],
+  "description": "Pieter Jacobszstraat 24 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.187,
+    "highestPointM": 11.79
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004375?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167472"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pieter-jacobszstraat-24-amsterdam-1-1000.stl"
+  ]
+}

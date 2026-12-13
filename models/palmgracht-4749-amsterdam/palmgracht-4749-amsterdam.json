@@ -1,0 +1,56 @@
+{
+  "name": "Palmgracht 47–49 (Amsterdam)",
+  "file": "palmgracht-4749-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120701.06,
+    488337.13
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.528,
+  "groundSamplePoints": [
+    [
+      6.207,
+      1.438
+    ],
+    [
+      6.501,
+      0.326
+    ],
+    [
+      5.914,
+      2.551
+    ],
+    [
+      7.223,
+      1.706
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172532"
+  ],
+  "description": "Palmgracht 47–49 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.538,
+    "highestPointM": 11.72
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01072/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004798?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172532"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "palmgracht-4749-amsterdam-1-1000.stl"
+  ]
+}

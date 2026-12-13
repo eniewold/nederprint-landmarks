@@ -1,0 +1,56 @@
+{
+  "name": "Westermarkt 27 (Amsterdam)",
+  "file": "westermarkt-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120714.24,
+    487448.64
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.387,
+  "groundSamplePoints": [
+    [
+      0.45,
+      9.376
+    ],
+    [
+      -0.633,
+      9.436
+    ],
+    [
+      1.533,
+      9.315
+    ],
+    [
+      0.509,
+      10.424
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169302"
+  ],
+  "description": "Westermarkt 27 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.397,
+    "highestPointM": 12.54
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_01012/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004853?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169302"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "westermarkt-27-amsterdam-1-1000.stl"
+  ]
+}

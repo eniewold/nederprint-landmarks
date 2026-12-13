@@ -1,0 +1,56 @@
+{
+  "name": "Bethaniënstraat 25 (Amsterdam)",
+  "file": "bethanienstraat-25-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121707.89,
+    487212.84
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.501,
+  "groundSamplePoints": [
+    [
+      -2.678,
+      -5.044
+    ],
+    [
+      -1.865,
+      -5.474
+    ],
+    [
+      -3.49,
+      -4.614
+    ],
+    [
+      -3.169,
+      -5.972
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178271"
+  ],
+  "description": "Bethaniënstraat 25 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.511,
+    "highestPointM": 13.36
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001662/pano_0000_000193/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002919?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178271"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bethanienstraat-25-amsterdam-1-1000.stl"
+  ]
+}

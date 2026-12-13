@@ -1,0 +1,56 @@
+{
+  "name": "Amstelstraat 24–32 (Amsterdam)",
+  "file": "amstelstraat-2432-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121789.03,
+    486574.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.014,
+  "groundSamplePoints": [
+    [
+      2.378,
+      9.306
+    ],
+    [
+      -5.129,
+      9.859
+    ],
+    [
+      9.886,
+      8.754
+    ],
+    [
+      2.455,
+      10.353
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182493"
+  ],
+  "description": "Amstelstraat 24–32 in Amsterdam. 5 uitgewerkte gevels. De eerste gevel heeft 13 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.024,
+    "highestPointM": 15.93
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track01_Sphere_00254/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002704?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182493"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "amstelstraat-2432-amsterdam-1-1000.stl"
+  ]
+}

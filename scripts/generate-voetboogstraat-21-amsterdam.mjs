@@ -1,0 +1,105 @@
+// Voetboogstraat 21 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176055",
+  origin: [121197.97,486804.56],
+  groundHeight: 43.804,
+  groundSamplePoints: [[-4.994,-2.322],[-4.51,-3.414],[-5.478,-1.231],[-5.954,-2.747]],
+  groundNapM: 0.814,
+  parts: [
+  {
+    vertices: [
+      [-3.544,-2.256,-0.55],
+      [-4.033,-0.943,-0.55],
+      [-4.725,0.413,-0.55],
+      [2.789,3.938,-0.55],
+      [4.7,-0.385,-0.55],
+      [-2.79,-3.953,-0.55],
+      [-3.704,-1.827,-0.55],
+      [0.434,2.833,-0.55],
+      [3.467,2.405,-0.55],
+      [3.837,1.568,-0.55],
+      [-4.033,-0.943,13.303],
+      [-3.704,-1.827,14.766],
+      [2.789,3.938,13.19],
+      [0.434,2.833,10.782],
+      [0.434,2.833,13.144],
+      [-2.79,-3.953,11.162],
+      [4.7,-0.385,11.408],
+      [-3.544,-2.256,14.055],
+      [3.837,1.568,14.735],
+      [3.467,2.405,13.313],
+      [-4.725,0.413,10.941],
+      [3.333,2.347,13.31],
+    ],
+    faces: [
+      [1,2,7],
+      [7,3,8],
+      [0,4,5],
+      [7,0,6],
+      [6,1,7],
+      [7,8,9],
+      [7,4,0],
+      [4,7,9],
+      [10,1,6],
+      [6,11,10],
+      [13,14,12],
+      [3,7,13],
+      [13,12,3],
+      [15,5,4],
+      [4,16,15],
+      [15,0,5],
+      [0,15,17],
+      [8,19,9],
+      [18,9,19],
+      [2,20,13],
+      [13,7,2],
+      [20,2,1],
+      [1,10,20],
+      [3,12,8],
+      [19,8,12],
+      [14,13,21],
+      [9,18,16],
+      [16,4,9],
+      [17,6,0],
+      [6,17,11],
+      [19,12,21],
+      [14,21,12],
+      [13,20,10],
+      [18,19,21],
+      [10,11,13],
+      [21,13,11],
+      [18,21,11],
+      [18,17,15],
+      [15,16,18],
+      [17,18,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.727,0.408],[-2.792,-3.958]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.33,0.517],[5.41,7.9,0.517],[8.8,11.28,0.517]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 11.92,
+    sill: true,
+    ledge: 4.85,
+    top: {"center":2.39,"width":3.7,"peak":14.66,"eave":11.77,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "voetboogstraat-21-amsterdam",
+  name: "Voetboogstraat 21 (Amsterdam)",
+  description: "Voetboogstraat 21 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/12/29/TMX7316010203-002359/pano_0002_000152/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005304?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,105 @@
+// Oude Nieuwstraat 5 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175287",
+  origin: [121320.05,487755.93],
+  groundHeight: 43.746,
+  groundSamplePoints: [[-4.011,3.066],[-3.106,4.066],[-4.917,2.066],[-4.79,3.771]],
+  groundNapM: 0.756,
+  parts: [
+  {
+    vertices: [
+      [-4.819,0.145,-0.55],
+      [-1.198,4.145,-0.55],
+      [4.239,0.715,-0.55],
+      [2.343,-2.107,-0.55],
+      [3.444,-2.802,-0.55],
+      [2.239,-4.595,-0.55],
+      [2.718,-1.548,-0.55],
+      [0.949,-3.728,-0.55],
+      [-2.86,2.31,-0.55],
+      [2.78,-1.458,-0.55],
+      [3.444,-2.802,2.993],
+      [2.343,-2.107,3.313],
+      [2.239,-4.595,3.343],
+      [-2.86,2.31,11.724],
+      [-4.819,0.145,8.363],
+      [-1.198,4.145,8.732],
+      [4.239,0.715,8.582],
+      [0.949,-3.728,3.718],
+      [2.78,-1.458,11.782],
+      [0.949,-3.728,8.402],
+      [2.718,-1.548,11.654],
+      [2.718,-1.548,3.204],
+    ],
+    faces: [
+      [3,4,5],
+      [8,7,0],
+      [9,1,2],
+      [3,8,6],
+      [7,3,5],
+      [1,9,8],
+      [7,8,3],
+      [6,8,9],
+      [3,11,10],
+      [10,4,3],
+      [4,10,5],
+      [12,5,10],
+      [14,8,0],
+      [8,14,13],
+      [15,1,8],
+      [8,13,15],
+      [1,15,16],
+      [16,2,1],
+      [12,7,5],
+      [7,12,17],
+      [2,16,9],
+      [18,9,16],
+      [17,0,7],
+      [17,19,14],
+      [0,17,14],
+      [9,18,21],
+      [21,6,9],
+      [20,21,18],
+      [6,21,3],
+      [11,3,21],
+      [21,20,19],
+      [19,17,21],
+      [15,13,18],
+      [18,16,15],
+      [12,10,11],
+      [11,21,17],
+      [17,12,11],
+      [13,14,19],
+      [20,18,13],
+      [13,19,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.2,4.16],[-4.821,0.16]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.34,0.584],[4.42,6.14,0.58],[7.04,8.76,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 9.4,
+    sill: true,
+    ledge: 3.86,
+    top: {"center":2.7,"width":4.32,"peak":11.79,"eave":9.25,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "oude-nieuwstraat-5-amsterdam",
+  name: "Oude Nieuwstraat 5 (Amsterdam)",
+  description: "Oude Nieuwstraat 5 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004765?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

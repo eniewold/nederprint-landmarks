@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwezijds Voorburgwal 371 (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-371-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121112.35,
+    486966.79
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.484,
+  "groundSamplePoints": [
+    [
+      -4.342,
+      2.322
+    ],
+    [
+      -3.981,
+      3.346
+    ],
+    [
+      -4.704,
+      1.298
+    ],
+    [
+      -5.332,
+      2.672
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175596"
+  ],
+  "description": "Nieuwezijds Voorburgwal 371 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.494,
+    "highestPointM": 15.6
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_00770/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004690?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175596"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-371-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Korte Kolksteeg 4–6 (Amsterdam)",
+  "file": "korte-kolksteeg-46-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121397.21,
+    487769.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.069,
+  "groundSamplePoints": [
+    [
+      -2.786,
+      -5.288
+    ],
+    [
+      -4.609,
+      -4.691
+    ],
+    [
+      -0.964,
+      -5.886
+    ],
+    [
+      -3.113,
+      -6.286
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179352"
+  ],
+  "description": "Korte Kolksteeg 4–6 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.079,
+    "highestPointM": 14.26
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004075?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179352"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korte-kolksteeg-46-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Waterlooplein 343 (Amsterdam)",
+  "file": "waterlooplein-343-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121976.46,
+    486633.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.153,
+  "groundSamplePoints": [
+    [
+      0.175,
+      -10.066
+    ],
+    [
+      -2.094,
+      -10.756
+    ],
+    [
+      2.443,
+      -9.376
+    ],
+    [
+      0.481,
+      -11.071
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182351"
+  ],
+  "description": "Waterlooplein 343 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.163,
+    "highestPointM": 15.42
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_04403/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004822?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182351"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "waterlooplein-343-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Korsjespoortsteeg 23 (Amsterdam)",
+  "file": "korsjespoortsteeg-23-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121207.4,
+    487841.7
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.633,
+  "groundSamplePoints": [
+    [
+      2.668,
+      3.387
+    ],
+    [
+      3.335,
+      2.913
+    ],
+    [
+      2,
+      3.86
+    ],
+    [
+      3.275,
+      4.243
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179666"
+  ],
+  "description": "Korsjespoortsteeg 23 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.643,
+    "highestPointM": 12.23
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004041?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179666"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "korsjespoortsteeg-23-amsterdam-1-1000.stl"
+  ]
+}

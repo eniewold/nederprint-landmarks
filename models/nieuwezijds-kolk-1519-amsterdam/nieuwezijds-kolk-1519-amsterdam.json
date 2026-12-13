@@ -1,0 +1,53 @@
+{
+  "name": "Nieuwezijds Kolk 15–19 (Amsterdam)",
+  "file": "nieuwezijds-kolk-1519-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121442.88,
+    487654.82
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.198,
+  "groundSamplePoints": [
+    [
+      8.105,
+      51.102
+    ],
+    [
+      10.111,
+      51.121
+    ],
+    [
+      6.099,
+      51.084
+    ],
+    [
+      8.095,
+      52.152
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165747"
+  ],
+  "description": "Nieuwezijds Kolk 15–19 in Amsterdam. 15 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.208,
+    "highestPointM": 23.01
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004689?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "nieuwezijds-kolk-1519-amsterdam-1-1000.stl"
+  ]
+}

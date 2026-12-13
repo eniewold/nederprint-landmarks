@@ -1,0 +1,110 @@
+// Nieuwe Houttuinen 65–69 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012176964",
+  origin: [120865.8,488572.25],
+  groundHeight: 45.442,
+  groundSamplePoints: [[4.13,4.454],[2.261,6.188],[5.999,2.719],[4.845,5.223]],
+  groundNapM: 2.452,
+  parts: [
+  {
+    vertices: [
+      [6.95,-0.001,-0.55],
+      [0.524,-6.925,-0.55],
+      [-6.951,0.014,-0.55],
+      [-0.527,6.937,-0.55],
+      [5.906,0.967,-0.55],
+      [2.597,4.037,-0.55],
+      [1.562,2.905,8.403],
+      [1.562,2.905,5.71],
+      [2.597,4.037,5.697],
+      [2.597,4.037,8.404],
+      [3.014,0.811,8.405],
+      [3.014,0.811,5.696],
+      [-6.951,0.014,8.39],
+      [0.524,-6.925,8.403],
+      [-0.527,6.937,8.399],
+      [6.95,-0.001,8.411],
+      [5.238,-0.212,8.409],
+      [5.238,-0.212,5.672],
+      [5.906,0.967,8.409],
+      [5.906,0.967,5.664],
+    ],
+    faces: [
+      [4,0,1],
+      [5,2,3],
+      [5,4,1],
+      [2,5,1],
+      [8,9,7],
+      [6,7,9],
+      [7,6,10],
+      [10,11,7],
+      [12,2,1],
+      [1,13,12],
+      [12,3,2],
+      [3,12,14],
+      [0,15,13],
+      [13,1,0],
+      [3,14,8],
+      [8,5,3],
+      [9,8,14],
+      [11,10,16],
+      [16,17,11],
+      [18,19,17],
+      [17,16,18],
+      [5,8,19],
+      [19,4,5],
+      [19,18,15],
+      [0,4,19],
+      [19,15,0],
+      [11,17,19],
+      [8,7,11],
+      [11,19,8],
+      [14,12,6],
+      [6,9,14],
+      [15,18,16],
+      [6,12,10],
+      [13,15,16],
+      [13,10,12],
+      [13,16,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.95,-0.005],[-0.526,6.933]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.57,0.697],[3.76,5.24,0.65],[6.25,7.72,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.36,
+    sill: false,
+    ledge: 3.09,
+  },
+  {
+    line: [[-6.951,0.011],[0.525,-6.928]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,2.57,0.697],[3.76,5.23,0.65],[6.24,7.71,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-houttuinen-6569-amsterdam",
+  name: "Nieuwe Houttuinen 65–69 (Amsterdam)",
+  description: "Nieuwe Houttuinen 65–69 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005454?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Sint Annenstraat 12 (Amsterdam)",
+  "file": "sint-annenstraat-12-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121593.69,
+    487427.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.671,
+  "groundSamplePoints": [
+    [
+      -2.768,
+      -5.902
+    ],
+    [
+      -3.802,
+      -5.426
+    ],
+    [
+      -1.734,
+      -6.379
+    ],
+    [
+      -3.208,
+      -6.856
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179009"
+  ],
+  "description": "Sint Annenstraat 12 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.681,
+    "highestPointM": 12.83
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005008?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179009"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-annenstraat-12-amsterdam-1-1000.stl"
+  ]
+}

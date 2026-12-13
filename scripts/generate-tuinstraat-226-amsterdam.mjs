@@ -1,0 +1,105 @@
+// Tuinstraat 226 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168236",
+  origin: [120445.03,487754.67],
+  groundHeight: 43.508,
+  groundSamplePoints: [[1.925,-5.683],[3.143,-5.275],[0.707,-6.092],[2.259,-6.679]],
+  groundNapM: 0.518,
+  parts: [
+  {
+    vertices: [
+      [3.934,-3.597,-0.55],
+      [-0.937,-5.231,-0.55],
+      [-3.703,2.42,-0.55],
+      [-2.131,2.956,-0.55],
+      [-2.661,4.508,-0.55],
+      [0.554,5.607,-0.55],
+      [1.181,3.898,-0.55],
+      [1.401,-4.447,-0.55],
+      [3.934,-3.597,8.407],
+      [1.181,3.898,2.771],
+      [1.181,3.898,8.383],
+      [1.401,-4.447,11.525],
+      [0.554,5.607,2.483],
+      [-2.661,4.508,2.398],
+      [-3.703,2.42,8.304],
+      [-0.937,-5.231,8.563],
+      [-1.206,2.986,2.722],
+      [-1.206,2.986,11.365],
+      [-1.818,2.752,10.578],
+      [-1.818,2.752,2.709],
+      [-2.131,2.956,2.657],
+      [-2.131,2.956,10.298],
+    ],
+    faces: [
+      [6,0,7],
+      [3,1,2],
+      [3,4,5],
+      [3,6,7],
+      [1,3,7],
+      [6,3,5],
+      [9,10,8],
+      [0,6,9],
+      [9,8,0],
+      [8,7,0],
+      [7,8,11],
+      [5,12,6],
+      [9,6,12],
+      [4,13,5],
+      [12,5,13],
+      [14,2,1],
+      [1,15,14],
+      [15,1,7],
+      [7,11,15],
+      [16,17,10],
+      [10,9,16],
+      [20,21,19],
+      [18,19,21],
+      [19,18,16],
+      [17,16,18],
+      [13,4,3],
+      [3,20,13],
+      [2,14,20],
+      [20,3,2],
+      [21,20,14],
+      [8,10,17],
+      [17,11,8],
+      [9,12,16],
+      [20,19,16],
+      [12,13,16],
+      [20,16,13],
+      [11,14,15],
+      [18,11,17],
+      [14,18,21],
+      [14,11,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.94,-5.221],[3.931,-3.586]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.24,0.558],[4.32,5.96,0.558],[6.86,8.51,0.558]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 9.15,
+    sill: true,
+    ledge: 3.76,
+    top: {"center":2.57,"width":4.06,"peak":11.72,"eave":9.0,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tuinstraat-226-amsterdam",
+  name: "Tuinstraat 226 (Amsterdam)",
+  description: "Tuinstraat 226 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00993/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005159?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

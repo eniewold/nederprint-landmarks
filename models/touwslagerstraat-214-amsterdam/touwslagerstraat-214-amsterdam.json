@@ -1,0 +1,56 @@
+{
+  "name": "Touwslagerstraat 2–14 (Amsterdam)",
+  "file": "touwslagerstraat-214-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121104.09,
+    488669.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.616,
+  "groundSamplePoints": [
+    [
+      -11.208,
+      0.763
+    ],
+    [
+      -11.062,
+      2.552
+    ],
+    [
+      -11.355,
+      -1.025
+    ],
+    [
+      -12.255,
+      0.849
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175937"
+  ],
+  "description": "Touwslagerstraat 2–14 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.626,
+    "highestPointM": 17.96
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00141/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005464?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175937"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "touwslagerstraat-214-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Tonia Stieltjesplein 6–88 (Amsterdam)",
+  "file": "tonia-stieltjesplein-688-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123886.97,
+    487167.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.632,
+  "groundSamplePoints": [
+    [
+      10.17,
+      10.119
+    ],
+    [
+      15.806,
+      4.454
+    ],
+    [
+      4.533,
+      15.784
+    ],
+    [
+      10.914,
+      10.859
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100100091397"
+  ],
+  "description": "Tonia Stieltjesplein 6–88 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.642,
+    "highestPointM": 19.11
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/02/14/TMX7316010203-001643/pano_0003_000633/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300012500734?volgnummer=1",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=123863,487144,123911,487192&WIDTH=96&HEIGHT=96&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "tonia-stieltjesplein-688-amsterdam-1-1000.stl"
+  ]
+}

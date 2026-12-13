@@ -1,0 +1,57 @@
+{
+  "name": "Tuinstraat 87 (Amsterdam)",
+  "file": "tuinstraat-87-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120654.3,
+    487805.32
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.694,
+  "groundSamplePoints": [
+    [
+      -3.117,
+      9.133
+    ],
+    [
+      -1.908,
+      9.554
+    ],
+    [
+      -4.327,
+      8.711
+    ],
+    [
+      -3.463,
+      10.124
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168892"
+  ],
+  "description": "Tuinstraat 87 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.704,
+    "highestPointM": 10.11
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00950/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005159?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168892"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tuinstraat-87-amsterdam-1-1000.stl"
+  ]
+}

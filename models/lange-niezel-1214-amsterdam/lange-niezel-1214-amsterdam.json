@@ -1,0 +1,56 @@
+{
+  "name": "Lange Niezel 12–14 (Amsterdam)",
+  "file": "lange-niezel-1214-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121719.56,
+    487563.03
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.171,
+  "groundSamplePoints": [
+    [
+      5.895,
+      9.78
+    ],
+    [
+      3.435,
+      11.203
+    ],
+    [
+      8.355,
+      8.357
+    ],
+    [
+      6.421,
+      10.689
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178623"
+  ],
+  "description": "Lange Niezel 12–14 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.181,
+    "highestPointM": 13.43
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250114_1026_Track09_Sphere_00012/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004171?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178623"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lange-niezel-1214-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwe Spiegelstraat 33–35 (Amsterdam)",
+  "file": "nieuwe-spiegelstraat-3335-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121073.9,
+    486312.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.029,
+  "groundSamplePoints": [
+    [
+      -8.949,
+      5.435
+    ],
+    [
+      -7.8,
+      7.524
+    ],
+    [
+      -10.098,
+      3.346
+    ],
+    [
+      -9.869,
+      5.941
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176158"
+  ],
+  "description": "Nieuwe Spiegelstraat 33–35 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.039,
+    "highestPointM": 15.08
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-21-55_00369/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004680?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176158"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwe-spiegelstraat-3335-amsterdam-1-1000.stl"
+  ]
+}

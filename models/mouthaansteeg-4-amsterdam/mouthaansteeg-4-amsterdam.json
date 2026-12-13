@@ -1,0 +1,55 @@
+{
+  "name": "Mouthaansteeg 4 (Amsterdam)",
+  "file": "mouthaansteeg-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120870.43,
+    488416.77
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.525,
+  "groundSamplePoints": [
+    [
+      3.502,
+      -3.228
+    ],
+    [
+      2.86,
+      -3.931
+    ],
+    [
+      4.145,
+      -2.525
+    ],
+    [
+      4.278,
+      -3.936
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176513"
+  ],
+  "description": "Mouthaansteeg 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.535,
+    "highestPointM": 5.88
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003820?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176513"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "mouthaansteeg-4-amsterdam-1-1000.stl"
+  ]
+}

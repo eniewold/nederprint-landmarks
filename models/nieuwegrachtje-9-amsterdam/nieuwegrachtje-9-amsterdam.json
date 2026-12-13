@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwegrachtje 9 (Amsterdam)",
+  "file": "nieuwegrachtje-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122414.11,
+    487070.45
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.071,
+  "groundSamplePoints": [
+    [
+      2.74,
+      3.008
+    ],
+    [
+      0.475,
+      4.988
+    ],
+    [
+      5.004,
+      1.027
+    ],
+    [
+      3.431,
+      3.798
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181200"
+  ],
+  "description": "Nieuwegrachtje 9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.081,
+    "highestPointM": 19.86
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241218_1119_Track05_Sphere_00004/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003869?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181200"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwegrachtje-9-amsterdam-1-1000.stl"
+  ]
+}

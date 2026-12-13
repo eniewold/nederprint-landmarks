@@ -1,0 +1,55 @@
+{
+  "name": "Rozengracht 167–169 (Amsterdam)",
+  "file": "rozengracht-167169-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120323.82,
+    487278.49
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.506,
+  "groundSamplePoints": [
+    [
+      -2.081,
+      3.734
+    ],
+    [
+      0.851,
+      4.896
+    ],
+    [
+      -5.013,
+      2.572
+    ],
+    [
+      -2.468,
+      4.71
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174283"
+  ],
+  "description": "Rozengracht 167–169 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.516,
+    "highestPointM": 11.25
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174283"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-167169-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Grote Bickersstraat 3–7 (Amsterdam)",
+  "file": "grote-bickersstraat-37-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121072.8,
+    488561.16
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.699,
+  "groundSamplePoints": [
+    [
+      -0.547,
+      -13.139
+    ],
+    [
+      0.943,
+      -14.464
+    ],
+    [
+      -2.038,
+      -11.815
+    ],
+    [
+      -1.421,
+      -11.72
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167843"
+  ],
+  "description": "Grote Bickersstraat 3–7 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.709,
+    "highestPointM": 13.22
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_11-17-15_00105/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003764?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167843"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "grote-bickersstraat-37-amsterdam-1-1000.stl"
+  ]
+}

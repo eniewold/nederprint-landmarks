@@ -1,6 +1,6 @@
 // Sarphatistraat 522–526 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180657",
@@ -41,22 +41,36 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-1.125,7.106],[-6.151,3.929]],
-    margin: 0.24,
-    bays: 3,
+    line: [[-1.184,7.188],[-6.154,3.928]],
+    bays: 2,
+    margin: 0.42,
     entrance: 1,
-    storeys: [[0.53,3.84,0.72],[4.92,7.14,0.58],[8.04,10.25,0.58],[11.15,13.36,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 14.0,
+    storeys: [[0.81,3.65,0.57,2,0.37],[4.67,6.89,0.57,2,0],[7.91,10.14,0.57,2,0],[11.16,13.38,0.57,2,0]],
+    depth: 0.41,
+    bands: [4.24,13.88],
     sill: true,
-    ledge: 4.36,
+    pilasters: 0,
+  },
+  {
+    line: [[1.173,-7.189],[6.136,-3.919]],
+    bays: 2,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.71,0.57,2,0.37],[4.73,7.0,0.57,2,0],[8.02,10.29,0.57,2,0],[11.31,13.58,0.57,2,0]],
+    depth: 0.41,
+    bands: [4.3,14.08],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "sarphatistraat-522526-amsterdam",
   name: "Sarphatistraat 522–526",
-  description: "De gevel aan de waterzijde is circa 5,95 m breed met een uitstekende daklijst. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00457/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 2 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00457/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00454/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00460/equirectangular/panorama_4000.jpg"],
 });

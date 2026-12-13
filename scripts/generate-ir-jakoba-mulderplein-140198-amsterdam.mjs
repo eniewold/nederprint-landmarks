@@ -1,6 +1,6 @@
 // Ir. Jakoba Mulderplein 140–198 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180761",
@@ -458,22 +458,102 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[0.087,-11.796],[11.793,-0.153]],
-    margin: 0.24,
-    bays: 6,
-    entrance: 3,
-    storeys: [[0.53,3.07,0.72],[4.26,6.34,0.65],[7.35,9.44,0.65],[10.45,12.54,0.65],[13.55,15.63,0.65],[16.64,18.73,0.65],[19.74,21.83,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 22.47,
+    line: [[-9.68,-1.82],[-6.18,-8.04]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[3.4,5.58,0.71,2,0],[6.6,8.68,0.71,2,0],[9.7,11.78,0.71,2,0],[12.8,14.88,0.71,2,0],[15.9,17.99,0.71,2,0],[19.01,21.09,0.71,2,0],[22.11,24.19,0.71,2,0]],
+    depth: 0.38,
+    bands: [],
     sill: false,
-    ledge: 3.59,
+    pilasters: 0,
+  },
+  {
+    line: [[5.16,7.35],[-0.05,12.27]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[3.4,5.58,0.71,2,0],[6.6,8.68,0.71,2,0],[9.7,11.77,0.71,2,0],[12.79,14.87,0.71,2,0],[15.89,17.96,0.71,2,0],[18.98,21.06,0.71,2,0],[22.08,24.15,0.71,2,0]],
+    depth: 0.38,
+    bands: [],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[2.452,-9.898],[9.87,-2.558]],
+    bays: 3,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.4,0.74,3,0],[4.42,6.58,0.74,3,0],[7.6,9.75,0.74,3,0],[10.77,12.93,0.74,3,0],[13.95,16.1,0.74,3,0],[17.12,19.28,0.74,3,0],[20.3,22.46,0.74,3,0]],
+    depth: 0.41,
+    bands: [3.99,22.96],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-2.471,9.901],[-9.518,2.919]],
+    bays: 3,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.3,0.74,3,0],[4.32,6.4,0.74,3,0],[7.42,9.49,0.74,3,0],[10.51,12.59,0.74,3,0],[13.61,15.69,0.74,3,0],[16.71,18.78,0.74,3,0],[19.8,21.88,0.74,3,0]],
+    depth: 0.41,
+    bands: [3.89,22.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-0.048,11.832],[-2.239,9.666]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.3,0.74,1,0],[4.32,6.4,0.74,1,0],[7.42,9.49,0.74,1,0],[10.51,12.59,0.74,1,0],[13.61,15.69,0.74,1,0],[16.71,18.78,0.74,1,0],[19.8,21.88,0.74,1,0]],
+    depth: 0.29,
+    bands: [22.38],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[9.633,-2.318],[11.789,-0.155]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.35,0.74,1,0],[4.37,6.49,0.74,1,0],[7.51,9.63,0.74,1,0],[10.65,12.76,0.74,1,0],[13.78,15.9,0.74,1,0],[16.92,19.04,0.74,1,0],[20.06,22.18,0.74,1,0]],
+    depth: 0.29,
+    bands: [22.68],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[-9.661,2.317],[-11.815,0.159]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.32,0.74,1,0],[4.34,6.43,0.74,1,0],[7.45,9.54,0.74,1,0],[10.56,12.65,0.74,1,0],[13.67,15.76,0.74,1,0],[16.78,18.87,0.74,1,0],[19.89,21.98,0.74,1,0]],
+    depth: 0.29,
+    bands: [22.48],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[0.083,-11.798],[2.22,-9.662]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.3,0.74,1,0],[4.32,6.4,0.74,1,0],[7.42,9.49,0.74,1,0],[10.51,12.59,0.74,1,0],[13.61,15.69,0.74,1,0],[16.71,18.78,0.74,1,0],[19.8,21.88,0.74,1,0]],
+    depth: 0.29,
+    bands: [22.38],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De lange buitenwanden en kortere kopgevels hebben eigen raamreeksen. De opbouw volgt de gemeten hoogte per geveldeel.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "ir-jakoba-mulderplein-140198-amsterdam",
   name: "Ir. Jakoba Mulderplein 140–198",
-  description: "De gevel aan de waterzijde is circa 16,51 m breed met een uitstekende daklijst. Het model heeft 6 vensterassen en 7 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00622/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De lange buitenwanden en kortere kopgevels hebben eigen raamreeksen. De opbouw volgt de gemeten hoogte per geveldeel. Het model heeft 8 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00622/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2023/01/13/TMX7316010203-002934/pano_0005_000011/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2023/01/13/TMX7316010203-002934/pano_0005_000039/equirectangular/panorama_4000.jpg"],
 });

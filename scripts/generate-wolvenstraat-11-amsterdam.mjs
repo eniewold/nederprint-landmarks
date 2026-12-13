@@ -1,0 +1,110 @@
+// Wolvenstraat 11 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169200",
+  origin: [120866.24,487043.27],
+  groundHeight: 44.397,
+  groundSamplePoints: [[0.605,8.241],[1.571,8.21],[-0.36,8.272],[0.639,9.29]],
+  groundNapM: 1.407,
+  parts: [
+  {
+    vertices: [
+      [-1.367,6.968,-0.55],
+      [2.494,6.845,-0.55],
+      [1.714,-5.149,-0.55],
+      [-0.113,-5.031,-0.55],
+      [-0.321,-8.228,-0.55],
+      [-2.346,-8.096,-0.55],
+      [-1.608,3.269,-0.55],
+      [-1.549,4.17,-0.55],
+      [2.312,4.057,-0.55],
+      [2.258,3.213,-0.55],
+      [-1.367,6.968,11.79],
+      [-1.549,4.17,15.752],
+      [-2.346,-8.096,14.284],
+      [-0.321,-8.228,14.281],
+      [-0.113,-5.031,14.344],
+      [2.494,6.845,11.723],
+      [2.312,4.057,15.67],
+      [-1.608,3.269,14.506],
+      [1.714,-5.149,14.341],
+      [2.258,3.213,14.504],
+    ],
+    faces: [
+      [3,5,6],
+      [8,0,1],
+      [3,9,2],
+      [5,3,4],
+      [0,8,7],
+      [6,9,3],
+      [9,7,8],
+      [7,9,6],
+      [10,0,7],
+      [7,11,10],
+      [13,5,4],
+      [5,13,12],
+      [3,14,13],
+      [13,4,3],
+      [0,10,15],
+      [15,1,0],
+      [1,15,8],
+      [16,8,15],
+      [12,6,5],
+      [6,12,17],
+      [18,3,2],
+      [3,18,14],
+      [8,16,19],
+      [19,9,8],
+      [9,19,18],
+      [18,2,9],
+      [17,7,6],
+      [7,17,11],
+      [10,11,16],
+      [16,15,10],
+      [12,13,14],
+      [19,17,14],
+      [14,18,19],
+      [12,14,17],
+      [11,17,19],
+      [19,16,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.493,6.83],[-1.368,6.953]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.93,0.72],[4.12,6.02,0.65],[7.03,8.92,0.65],[9.93,11.83,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.47,
+    sill: false,
+    ledge: 3.45,
+  },
+  {
+    line: [[-0.321,-8.243],[-0.113,-5.046]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,2.69,0.72],[3.88,5.55,0.65],[6.56,8.24,0.65],[9.25,10.93,0.65],[11.94,13.62,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "wolvenstraat-11-amsterdam",
+  name: "Wolvenstraat 11 (Amsterdam)",
+  description: "Wolvenstraat 11 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02021/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004935?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

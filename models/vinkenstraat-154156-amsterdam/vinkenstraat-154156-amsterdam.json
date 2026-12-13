@@ -1,0 +1,56 @@
+{
+  "name": "Vinkenstraat 154–156 (Amsterdam)",
+  "file": "vinkenstraat-154156-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120804.98,
+    488521.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.808,
+  "groundSamplePoints": [
+    [
+      -5.728,
+      -6.143
+    ],
+    [
+      -3.642,
+      -8.086
+    ],
+    [
+      -7.814,
+      -4.199
+    ],
+    [
+      -6.444,
+      -6.911
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172655"
+  ],
+  "description": "Vinkenstraat 154–156 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.818,
+    "highestPointM": 9.75
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_00434/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005294?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172655"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "vinkenstraat-154156-amsterdam-1-1000.stl"
+  ]
+}

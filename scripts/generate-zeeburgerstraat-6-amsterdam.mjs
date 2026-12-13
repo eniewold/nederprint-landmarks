@@ -1,6 +1,6 @@
 // Zeeburgerstraat 6 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012180767",
@@ -287,22 +287,69 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[12.119,11.221],[8.587,14.76]],
-    margin: 0.24,
+    line: [[1.32,7.49],[4.64,4.1]],
     bays: 2,
-    entrance: 0,
-    storeys: [[0.53,2.72,0.72],[3.91,5.54,0.65],[6.55,8.17,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 8.81,
+    margin: 0.51,
+    entrance: -1,
+    storeys: [[4.75,6.93,0.71,2,0],[7.95,10.19,0.71,2,0]],
+    depth: 0.38,
+    bands: [],
     sill: false,
-    ledge: 3.24,
+    pilasters: 0,
+  },
+  {
+    line: [[0.554,-21.515],[15.77,-6.328]],
+    bays: 9,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.89,0.57,9,0.37],[4.91,6.78,0.57,9,0]],
+    depth: 0.41,
+    bands: [4.48,7.28],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-7.221,16.816],[-18.081,8.519]],
+    bays: 6,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.1,0.57,6,0.37],[4.12,5.48,0.57,6,0]],
+    depth: 0.41,
+    bands: [3.69,5.98],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-3.785,-17.167],[0.554,-21.515]],
+    bays: 3,
+    margin: 0.28,
+    entrance: -1,
+    storeys: [[0.81,3.83,0.57,3,0.37],[4.85,6.68,0.57,3,0]],
+    depth: 0.41,
+    bands: [4.42,7.18],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[12.116,11.22],[8.584,14.759]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,2.96,0.57,2,0.37],[3.98,5.57,0.57,2,0],[6.59,8.18,0.57,2,0]],
+    depth: 0.29,
+    bands: [8.68],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verspringende bouwdelen rond het hof zijn per gevelvlak ingedeeld. Hoeken en doorlopende gevels volgen de eigen verdiepinghoogten.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "zeeburgerstraat-6-amsterdam",
   name: "Zeeburgerstraat 6",
-  description: "De gevel aan de waterzijde is circa 5,0 m breed met een uitstekende daklijst. Het model heeft 2 vensterassen en 3 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-17_08-20-13_00029/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verspringende bouwdelen rond het hof zijn per gevelvlak ingedeeld. Hoeken en doorlopende gevels volgen de eigen verdiepinghoogten. Het model heeft 5 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/360geo/recording_2024-09-17_08-20-13_00029/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00719/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00708/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00715/equirectangular/panorama_4000.jpg"],
 });

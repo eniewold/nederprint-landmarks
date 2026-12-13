@@ -1,0 +1,110 @@
+// Plantage Badlaan 6 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171258",
+  origin: [122950.0,486316.12],
+  groundHeight: 43.579,
+  groundSamplePoints: [[-6.254,3.659],[-6.976,2.457],[-5.531,4.861],[-7.154,4.199]],
+  groundNapM: 0.589,
+  parts: [
+  {
+    vertices: [
+      [6.493,-0.536,-0.55],
+      [3.674,-5.384,-0.55],
+      [-6.544,0.559,-0.55],
+      [-6.33,0.839,-0.55],
+      [-3.654,5.368,-0.55],
+      [3.711,1.082,-0.55],
+      [5.028,0.316,-0.55],
+      [2.129,-4.485,-0.55],
+      [0.809,-3.717,-0.55],
+      [2.129,-4.485,14.706],
+      [3.674,-5.384,10.988],
+      [-6.33,0.839,14.789],
+      [-6.544,0.559,14.786],
+      [5.028,0.316,14.71],
+      [3.711,1.082,14.772],
+      [6.493,-0.536,11.183],
+      [0.809,-3.717,14.768],
+      [0.809,-3.717,15.257],
+      [3.711,1.082,15.277],
+      [-3.654,5.368,14.805],
+    ],
+    faces: [
+      [3,4,5],
+      [6,0,1],
+      [8,2,3],
+      [7,5,6],
+      [6,1,7],
+      [5,8,3],
+      [8,5,7],
+      [10,7,1],
+      [7,10,9],
+      [12,3,2],
+      [3,12,11],
+      [5,14,13],
+      [13,6,5],
+      [0,15,10],
+      [10,1,0],
+      [6,13,15],
+      [15,0,6],
+      [16,2,8],
+      [16,17,12],
+      [2,16,12],
+      [4,19,14],
+      [14,5,4],
+      [18,14,19],
+      [11,4,3],
+      [4,11,19],
+      [14,18,17],
+      [17,16,14],
+      [9,8,7],
+      [8,9,16],
+      [9,10,15],
+      [15,13,9],
+      [11,12,17],
+      [18,19,11],
+      [11,17,18],
+      [13,14,9],
+      [16,9,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.652,5.368],[-6.541,0.559]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,4.08,0.603],[5.16,7.55,0.58],[8.45,10.85,0.58],[11.75,14.14,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.78,
+    sill: true,
+    ledge: 4.6,
+  },
+  {
+    line: [[3.677,-5.383],[6.496,-0.536]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.24,0.602],[4.32,6.09,0.58],[6.99,8.77,0.58],[9.67,11.44,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "plantage-badlaan-6-amsterdam",
+  name: "Plantage Badlaan 6 (Amsterdam)",
+  description: "Plantage Badlaan 6 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_01399/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004397?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,56 @@
+{
+  "name": "Raadhuisstraat 43–45 (Amsterdam)",
+  "file": "raadhuisstraat-4345-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120852.99,
+    487420.72
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.765,
+  "groundSamplePoints": [
+    [
+      5.609,
+      6.57
+    ],
+    [
+      3.406,
+      8.647
+    ],
+    [
+      7.813,
+      4.493
+    ],
+    [
+      6.329,
+      7.334
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169576"
+  ],
+  "description": "Raadhuisstraat 43–45 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.775,
+    "highestPointM": 17.27
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track30_Sphere_00022/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004604?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169576"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "raadhuisstraat-4345-amsterdam-1-1000.stl"
+  ]
+}

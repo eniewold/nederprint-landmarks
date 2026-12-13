@@ -1,0 +1,55 @@
+{
+  "name": "Frans de Wollantstraat 8–84 (Amsterdam)",
+  "file": "frans-de-wollantstraat-884-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124012.1,
+    487107.87
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.975,
+  "groundSamplePoints": [
+    [
+      12.121,
+      -1.576
+    ],
+    [
+      9.688,
+      14.652
+    ],
+    [
+      14.553,
+      -17.805
+    ],
+    [
+      13.159,
+      -1.421
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180813"
+  ],
+  "description": "Frans de Wollantstraat 8–84 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 13 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.985,
+    "highestPointM": 15.62
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000000886?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180813"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "frans-de-wollantstraat-884-amsterdam-1-1000.stl"
+  ]
+}

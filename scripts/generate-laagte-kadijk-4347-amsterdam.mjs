@@ -1,0 +1,122 @@
+// Laagte Kadijk 43–47 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181558",
+  origin: [122833.49,486916.0],
+  groundHeight: 44.179,
+  groundSamplePoints: [[3.911,4.844],[7.272,2.887],[0.551,6.801],[4.44,5.751]],
+  groundNapM: 1.189,
+  parts: [
+  {
+    vertices: [
+      [-9.225,-2.206,-0.55],
+      [-3.488,7.602,-0.55],
+      [9.954,-0.226,-0.55],
+      [6.415,-6.278,-0.55],
+      [-0.647,-2.148,-0.55],
+      [-2.859,-5.931,-0.55],
+      [2.93,3.865,-0.55],
+      [-0.647,-2.148,4.238],
+      [6.415,-6.278,4.083],
+      [-2.859,-5.931,7.061],
+      [-0.647,-2.148,7.044],
+      [-9.225,-2.206,7.142],
+      [-3.488,7.602,7.099],
+      [2.93,3.865,7.017],
+      [2.93,3.865,4.286],
+      [9.954,-0.226,4.132],
+    ],
+    faces: [
+      [6,2,3],
+      [4,5,0],
+      [4,1,6],
+      [6,3,4],
+      [1,4,0],
+      [8,4,3],
+      [4,8,7],
+      [7,10,9],
+      [5,4,7],
+      [7,9,5],
+      [9,0,5],
+      [0,9,11],
+      [12,1,0],
+      [0,11,12],
+      [1,12,14],
+      [14,6,1],
+      [13,14,12],
+      [14,13,10],
+      [10,7,14],
+      [2,15,8],
+      [8,3,2],
+      [6,14,15],
+      [15,2,6],
+      [11,9,10],
+      [13,12,10],
+      [11,10,12],
+      [7,8,14],
+      [15,14,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.648,-2.158],[6.413,-6.288]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.44,0.614]],
+    depth: 0.41,
+    arch: 0,
+    crown: 4.08,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-9.226,-2.217],[-2.86,-5.941]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.24,0.566],[4.43,6.39,0.566]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[-2.86,-5.941],[-0.648,-2.158]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.23,0.72],[4.42,6.37,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[6.413,-6.288],[9.953,-0.237]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.42,0.693]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "laagte-kadijk-4347-amsterdam",
+  name: "Laagte Kadijk 43–47 (Amsterdam)",
+  description: "Laagte Kadijk 43–47 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2021/03/18/TMX7316010203-002047/pano_0000_002305/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004114?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

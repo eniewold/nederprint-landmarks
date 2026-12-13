@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwendijk 140 (Amsterdam)",
+  "file": "nieuwendijk-140-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121490.84,
+    487671.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.718,
+  "groundSamplePoints": [
+    [
+      -9.473,
+      3.613
+    ],
+    [
+      -8.911,
+      4.901
+    ],
+    [
+      -10.036,
+      2.325
+    ],
+    [
+      -10.435,
+      4.034
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180240"
+  ],
+  "description": "Nieuwendijk 140 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.728,
+    "highestPointM": 15.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track01_Sphere_00052/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180240"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-140-amsterdam-1-1000.stl"
+  ]
+}

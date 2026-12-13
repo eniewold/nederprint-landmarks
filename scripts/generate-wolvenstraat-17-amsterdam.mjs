@@ -1,0 +1,105 @@
+// Wolvenstraat 17 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169203",
+  origin: [120852.28,487046.02],
+  groundHeight: 44.39,
+  groundSamplePoints: [[0.442,6.342],[1.843,6.194],[-0.959,6.49],[0.552,7.387]],
+  groundNapM: 1.4,
+  parts: [
+  {
+    vertices: [
+      [2.444,-5.443,-0.55],
+      [0.099,-5.291,-0.55],
+      [0.128,-4.824,-0.55],
+      [-3.145,-4.61,-0.55],
+      [-2.501,5.312,-0.55],
+      [-2.425,5.241,-0.55],
+      [2.663,4.861,-0.55],
+      [2.655,4.743,-0.55],
+      [3.102,4.718,-0.55],
+      [-0.217,-4.801,-0.55],
+      [0.245,5.042,-0.55],
+      [-2.501,5.312,11.765],
+      [-3.145,-4.61,11.517],
+      [-2.425,5.241,11.863],
+      [3.102,4.718,11.569],
+      [2.655,4.743,12.13],
+      [2.444,-5.443,11.768],
+      [-0.217,-4.801,15.132],
+      [0.245,5.042,15.16],
+      [0.128,-4.824,14.7],
+      [0.099,-5.291,14.709],
+      [2.663,4.861,12.128],
+    ],
+    faces: [
+      [7,8,0],
+      [0,1,2],
+      [5,3,4],
+      [7,10,6],
+      [7,0,2],
+      [10,3,5],
+      [2,10,7],
+      [3,10,9],
+      [9,10,2],
+      [12,4,3],
+      [4,12,11],
+      [4,11,5],
+      [13,5,11],
+      [7,15,14],
+      [14,8,7],
+      [8,14,0],
+      [16,0,14],
+      [12,3,9],
+      [9,17,12],
+      [5,13,10],
+      [18,10,13],
+      [19,2,1],
+      [1,20,19],
+      [16,1,0],
+      [1,16,20],
+      [19,9,2],
+      [9,19,17],
+      [6,21,7],
+      [15,7,21],
+      [10,18,21],
+      [21,6,10],
+      [13,11,12],
+      [12,17,18],
+      [18,13,12],
+      [16,14,15],
+      [19,20,16],
+      [18,17,19],
+      [15,21,18],
+      [19,16,15],
+      [15,18,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.102,4.704],[-2.502,5.296]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,4.18,0.605],[5.21,8.01,0.605],[8.62,11.42,0.605]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.34,
+    sill: false,
+    ledge: 4.42,
+    top: {"center":2.82,"width":4.56,"peak":17.19,"eave":12.19,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "wolvenstraat-17-amsterdam",
+  name: "Wolvenstraat 17 (Amsterdam)",
+  description: "Wolvenstraat 17 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_02023/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004935?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,54 @@
+{
+  "name": "Westermarkt 68 (Amsterdam)",
+  "file": "westermarkt-68-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120733.48,
+    487507.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.634,
+  "groundSamplePoints": [
+    [
+      -0.121,
+      -2.173
+    ],
+    [
+      -1.604,
+      -2.09
+    ],
+    [
+      1.361,
+      -2.255
+    ],
+    [
+      -0.18,
+      -3.221
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174405"
+  ],
+  "description": "Westermarkt 68 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.644,
+    "highestPointM": 3.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2023/02/06/TMX7316010203-002960/pano_0000_000177/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004853?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=120727,487503,120740,487512&WIDTH=26&HEIGHT=18&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "westermarkt-68-amsterdam-1-1000.stl"
+  ]
+}

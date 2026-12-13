@@ -1,0 +1,110 @@
+// Begijnhof 36 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175511",
+  origin: [121120.49,486905.76],
+  groundHeight: 44.094,
+  groundSamplePoints: [[2.578,-5.926],[1.309,-6.458],[3.848,-5.395],[2.984,-6.895]],
+  groundNapM: 1.104,
+  parts: [
+  {
+    vertices: [
+      [4.594,-3.63,-0.55],
+      [-0.485,-5.755,-0.55],
+      [-4.597,3.58,-0.55],
+      [0.465,5.741,-0.55],
+      [0.616,5.4,-0.55],
+      [-4.469,3.289,-0.55],
+      [2.462,-4.522,-0.55],
+      [-4.597,3.58,1.366],
+      [-4.469,3.289,2.055],
+      [-3.125,3.59,11.275],
+      [-3.125,3.59,2.127],
+      [-4.469,3.289,8.762],
+      [-1.853,4.205,13.928],
+      [-1.853,4.205,2.133],
+      [0.616,5.4,8.748],
+      [0.616,5.4,2.145],
+      [-0.485,-5.755,7.93],
+      [0.465,5.741,2.068],
+      [2.462,-4.522,13.917],
+      [4.594,-3.63,9.561],
+    ],
+    faces: [
+      [5,2,3],
+      [6,4,0],
+      [6,1,5],
+      [4,5,3],
+      [4,6,5],
+      [7,2,5],
+      [5,8,7],
+      [8,11,10],
+      [9,10,11],
+      [10,9,13],
+      [12,13,9],
+      [13,12,14],
+      [14,15,13],
+      [8,5,1],
+      [8,16,11],
+      [16,8,1],
+      [2,7,3],
+      [17,3,7],
+      [16,1,6],
+      [6,18,16],
+      [19,6,0],
+      [6,19,18],
+      [15,14,19],
+      [0,4,15],
+      [15,19,0],
+      [3,17,4],
+      [15,4,17],
+      [9,18,12],
+      [18,11,16],
+      [11,18,9],
+      [12,18,19],
+      [19,14,12],
+      [10,13,7],
+      [7,8,10],
+      [15,17,13],
+      [7,13,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.468,5.753],[-4.595,3.592]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.02,0.594],[4.21,6.13,0.594],[7.14,9.06,0.594]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.7,
+    sill: false,
+    ledge: 3.54,
+  },
+  {
+    line: [[-0.482,-5.744],[4.596,-3.618]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.11,0.594],[4.3,6.31,0.594],[7.32,9.34,0.594]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "begijnhof-36-amsterdam",
+  name: "Begijnhof 36 (Amsterdam)",
+  description: "Begijnhof 36 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002499?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

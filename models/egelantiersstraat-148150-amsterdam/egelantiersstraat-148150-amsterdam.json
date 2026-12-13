@@ -1,0 +1,55 @@
+{
+  "name": "Egelantiersstraat 148–150 (Amsterdam)",
+  "file": "egelantiersstraat-148150-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120553.12,
+    487747.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.497,
+  "groundSamplePoints": [
+    [
+      -1.821,
+      5.296
+    ],
+    [
+      1.261,
+      6.327
+    ],
+    [
+      -4.903,
+      4.265
+    ],
+    [
+      -2.154,
+      6.292
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168839"
+  ],
+  "description": "Egelantiersstraat 148–150 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.507,
+    "highestPointM": 15.55
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002804?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168839"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "egelantiersstraat-148150-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,105 @@
+// Vijzelgracht 39 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175720",
+  origin: [121233.42,485989.25],
+  groundHeight: 44.255,
+  groundSamplePoints: [[-6.058,1.158],[-5.825,2.223],[-6.291,0.093],[-7.084,1.383]],
+  groundNapM: 1.265,
+  parts: [
+  {
+    vertices: [
+      [-4.272,3.012,-0.55],
+      [5.885,0.919,-0.55],
+      [5.389,-1.471,-0.55],
+      [3.506,-1.084,-0.55],
+      [3.114,-2.964,-0.55],
+      [-5.206,-1.247,-0.55],
+      [4.154,1.275,-0.55],
+      [3.611,-1.105,-0.55],
+      [-4.713,1.0,-0.55],
+      [5.885,0.919,6.813],
+      [4.154,1.275,6.843],
+      [-5.206,-1.247,7.439],
+      [3.114,-2.964,7.422],
+      [3.506,-1.084,9.945],
+      [3.611,-1.105,6.606],
+      [5.389,-1.471,6.575],
+      [-4.713,1.0,10.464],
+      [3.611,-1.105,9.945],
+      [3.692,-0.751,6.641],
+      [3.692,-0.751,10.422],
+      [4.154,1.275,7.473],
+      [-4.272,3.012,7.541],
+    ],
+    faces: [
+      [6,1,2],
+      [3,4,5],
+      [3,0,6],
+      [6,2,7],
+      [3,5,8],
+      [3,6,7],
+      [0,3,8],
+      [6,10,9],
+      [9,1,6],
+      [12,5,4],
+      [5,12,11],
+      [3,13,12],
+      [12,4,3],
+      [15,7,2],
+      [7,15,14],
+      [11,8,5],
+      [8,11,16],
+      [1,9,15],
+      [15,2,1],
+      [18,19,17],
+      [17,14,18],
+      [14,3,7],
+      [14,17,13],
+      [3,14,13],
+      [0,21,10],
+      [10,6,0],
+      [20,10,21],
+      [21,0,8],
+      [8,16,21],
+      [10,20,18],
+      [19,18,20],
+      [12,16,11],
+      [16,12,13],
+      [13,17,19],
+      [16,13,19],
+      [21,16,19],
+      [19,20,21],
+      [15,9,18],
+      [18,14,15],
+      [10,18,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.273,2.999],[-5.206,-1.261]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,4.43,0.72],[5.51,7.62,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 8.26,
+    sill: true,
+    ledge: 4.95,
+    top: {"center":2.18,"width":3.28,"peak":12.22,"eave":8.11,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "vijzelgracht-39-amsterdam",
+  name: "Vijzelgracht 39 (Amsterdam)",
+  description: "Vijzelgracht 39 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00131/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005291?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

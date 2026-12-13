@@ -1,0 +1,113 @@
+// Bloemstraat 66 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170218",
+  origin: [120506.69,487479.09],
+  groundHeight: 43.518,
+  groundSamplePoints: [[-2.433,6.587],[-1.058,7.092],[-3.807,6.081],[-2.795,7.572]],
+  groundNapM: 0.528,
+  parts: [
+  {
+    vertices: [
+      [4.719,-4.369,-0.55],
+      [-0.813,-6.295,-0.55],
+      [-4.712,4.3,-0.55],
+      [0.786,6.321,-0.55],
+      [-3.35,0.598,-0.55],
+      [2.314,2.169,-0.55],
+      [3.813,-1.906,-0.55],
+      [-1.698,-3.892,-0.55],
+      [3.813,-1.906,14.59],
+      [3.813,-1.906,14.548],
+      [2.318,-2.445,14.562],
+      [-1.698,-3.892,14.601],
+      [-1.698,-3.892,14.487],
+      [-0.813,-6.295,12.132],
+      [-4.712,4.3,11.702],
+      [-3.35,0.598,11.735],
+      [0.786,6.321,11.669],
+      [2.314,2.169,14.251],
+      [2.314,2.169,11.706],
+      [-3.35,0.598,14.274],
+      [4.719,-4.369,12.176],
+    ],
+    faces: [
+      [4,2,3],
+      [7,5,6],
+      [6,0,1],
+      [5,7,4],
+      [5,4,3],
+      [7,6,1],
+      [9,10,8],
+      [11,12,10],
+      [13,7,1],
+      [7,13,12],
+      [14,2,4],
+      [4,15,14],
+      [2,14,16],
+      [16,3,2],
+      [15,19,17],
+      [17,18,15],
+      [3,16,5],
+      [18,5,16],
+      [15,4,7],
+      [12,11,19],
+      [12,15,7],
+      [15,12,19],
+      [13,1,0],
+      [0,20,13],
+      [9,8,20],
+      [0,6,20],
+      [9,20,6],
+      [18,17,9],
+      [6,5,18],
+      [18,9,6],
+      [14,15,16],
+      [18,16,15],
+      [12,13,10],
+      [20,8,10],
+      [20,10,13],
+      [11,10,19],
+      [17,19,10],
+      [9,17,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.817,-6.286],[4.716,-4.36]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.97,0.622],[4.16,6.08,0.622],[7.09,9.02,0.622],[10.03,11.96,0.622]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.6,
+    sill: false,
+    ledge: 3.49,
+  },
+  {
+    line: [[0.782,6.331],[-4.715,4.309]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.73,0.622],[3.92,5.6,0.622],[6.61,8.3,0.622],[9.31,11.0,0.622]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "bloemstraat-66-amsterdam",
+  name: "Bloemstraat 66 (Amsterdam)",
+  description: "Bloemstraat 66 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00877/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002959?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,55 @@
+{
+  "name": "Funenpark 251–265 (Amsterdam)",
+  "file": "funenpark-251265-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    124002.61,
+    486968.91
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.939,
+  "groundSamplePoints": [
+    [
+      3.374,
+      -10.202
+    ],
+    [
+      -4.237,
+      -11.393
+    ],
+    [
+      3.394,
+      -11.252
+    ],
+    [
+      -4.256,
+      -10.343
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180798"
+  ],
+  "description": "Funenpark 251–265 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.949,
+    "highestPointM": 17.31
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000000896?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180798"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "funenpark-251265-amsterdam-1-1000.stl"
+  ]
+}

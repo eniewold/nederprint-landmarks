@@ -1,0 +1,107 @@
+// Rozengracht 155 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174280",
+  origin: [120344.13,487299.3],
+  groundHeight: 43.482,
+  groundSamplePoints: [[-4.706,-1.928],[-4.19,-3.304],[-5.222,-0.552],[-5.689,-2.297]],
+  groundNapM: 0.492,
+  parts: [
+  {
+    vertices: [
+      [1.941,3.691,-0.55],
+      [2.999,4.115,-0.55],
+      [4.218,0.864,-0.55],
+      [1.489,0.131,-0.55],
+      [2.04,-2.552,-0.55],
+      [-2.408,-4.219,-0.55],
+      [-4.473,1.285,-0.55],
+      [-1.898,2.251,-0.55],
+      [-0.154,-3.374,-0.55],
+      [1.941,3.691,7.733],
+      [-1.898,2.251,10.761],
+      [-1.898,2.251,11.434],
+      [-4.473,1.285,7.122],
+      [-2.408,-4.219,7.261],
+      [-1.03,-0.546,11.236],
+      [-1.03,-0.546,11.003],
+      [2.999,4.115,6.891],
+      [4.218,0.864,7.029],
+      [1.489,0.131,9.095],
+      [1.489,0.131,7.151],
+      [-0.154,-3.374,11.037],
+      [2.04,-2.552,7.386],
+      [-0.76,-0.475,10.798],
+    ],
+    faces: [
+      [0,1,2],
+      [3,4,8],
+      [8,5,6],
+      [3,0,2],
+      [7,8,6],
+      [0,3,7],
+      [8,7,3],
+      [7,10,9],
+      [9,0,7],
+      [6,12,7],
+      [10,7,12],
+      [11,10,12],
+      [12,6,5],
+      [5,13,12],
+      [10,11,15],
+      [14,15,11],
+      [0,9,16],
+      [16,1,0],
+      [1,16,2],
+      [17,2,16],
+      [17,3,2],
+      [19,17,18],
+      [3,17,19],
+      [21,8,4],
+      [8,21,20],
+      [3,19,4],
+      [21,4,19],
+      [19,18,22],
+      [14,22,15],
+      [13,5,8],
+      [8,20,13],
+      [20,21,22],
+      [22,14,20],
+      [19,22,21],
+      [9,10,18],
+      [17,16,9],
+      [15,22,10],
+      [18,17,9],
+      [18,10,22],
+      [13,20,14],
+      [14,11,12],
+      [12,13,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-4.474,1.298],[-2.41,-4.206]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.43,0.624],[3.62,4.96,0.624],[5.97,7.3,0.624]],
+    depth: 0.41,
+    arch: 0,
+    crown: 7.94,
+    sill: false,
+    ledge: 2.95,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "rozengracht-155-amsterdam",
+  name: "Rozengracht 155 (Amsterdam)",
+  description: "Rozengracht 155 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand"],
+});

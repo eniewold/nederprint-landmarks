@@ -1,0 +1,55 @@
+{
+  "name": "Bethaniënstraat 9 (Amsterdam)",
+  "file": "bethanienstraat-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121680.61,
+    487228.07
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.511,
+  "groundSamplePoints": [
+    [
+      -3.144,
+      -5.841
+    ],
+    [
+      -2.436,
+      -6.222
+    ],
+    [
+      -3.852,
+      -5.461
+    ],
+    [
+      -3.641,
+      -6.766
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178455"
+  ],
+  "description": "Bethaniënstraat 9 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.521,
+    "highestPointM": 13.15
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002919?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178455"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bethanienstraat-9-amsterdam-1-1000.stl"
+  ]
+}

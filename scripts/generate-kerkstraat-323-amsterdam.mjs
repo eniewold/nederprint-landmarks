@@ -1,0 +1,105 @@
+// Kerkstraat 323 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178578",
+  origin: [121576.27,486190.04],
+  groundHeight: 44.179,
+  groundSamplePoints: [[2.51,-7.034],[1.531,-7.354],[3.49,-6.713],[2.184,-6.036]],
+  groundNapM: 1.189,
+  parts: [
+  {
+    vertices: [
+      [-0.194,-5.381,-0.55],
+      [-3.744,5.559,-0.55],
+      [-1.867,6.173,-0.55],
+      [0.871,3.911,-0.55],
+      [3.722,-4.1,-0.55],
+      [-2.731,2.439,-0.55],
+      [-0.946,3.351,-0.55],
+      [-0.946,3.351,4.573],
+      [2.743,-4.42,-0.55],
+      [0.909,-5.02,-0.55],
+      [-3.744,5.559,4.515],
+      [-2.731,2.439,4.753],
+      [-0.946,3.351,11.855],
+      [-2.731,2.439,8.48],
+      [0.909,-5.02,10.507],
+      [2.743,-4.42,10.51],
+      [-1.867,6.173,4.359],
+      [-0.194,-5.381,8.527],
+      [3.722,-4.1,8.695],
+      [0.871,3.911,8.517],
+      [-0.946,3.351,11.86],
+      [1.345,-3.28,12.122],
+    ],
+    faces: [
+      [9,0,5],
+      [6,1,2],
+      [8,3,4],
+      [6,9,5],
+      [1,6,5],
+      [3,8,6],
+      [9,6,8],
+      [10,1,5],
+      [5,11,10],
+      [11,13,7],
+      [12,7,13],
+      [14,9,8],
+      [8,15,14],
+      [1,10,16],
+      [16,2,1],
+      [17,0,9],
+      [9,14,17],
+      [2,16,6],
+      [7,6,16],
+      [3,19,4],
+      [18,4,19],
+      [11,5,0],
+      [11,17,13],
+      [17,11,0],
+      [20,12,21],
+      [18,8,4],
+      [8,18,15],
+      [12,20,19],
+      [3,6,7],
+      [12,19,7],
+      [3,7,19],
+      [21,14,15],
+      [10,11,7],
+      [7,16,10],
+      [21,12,13],
+      [21,17,14],
+      [17,21,13],
+      [15,18,21],
+      [20,21,19],
+      [18,19,21],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.194,-5.393],[3.723,-4.112]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.97,0.72],[4.16,6.04,0.65],[7.05,8.92,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.56,
+    sill: false,
+    ledge: 3.49,
+    top: {"center":2.06,"width":3.04,"peak":11.95,"eave":9.41,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-323-amsterdam",
+  name: "Kerkstraat 323 (Amsterdam)",
+  description: "Kerkstraat 323 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02272/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

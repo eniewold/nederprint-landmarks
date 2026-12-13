@@ -1,0 +1,108 @@
+// Haarlemmerstraat 99 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180104",
+  origin: [121189.37,488194.98],
+  groundHeight: 45.539,
+  groundSamplePoints: [[5.914,6.173],[6.625,5.496],[5.203,6.851],[6.638,6.933]],
+  groundNapM: 2.549,
+  parts: [
+  {
+    vertices: [
+      [3.562,6.545,-0.55],
+      [6.406,3.834,-0.55],
+      [-2.246,-5.448,-0.55],
+      [-3.659,-4.133,-0.55],
+      [-5.704,-6.329,-0.55],
+      [-7.168,-4.965,-0.55],
+      [-4.777,-2.401,-0.55],
+      [5.057,5.12,-0.55],
+      [-3.59,-4.198,-0.55],
+      [-3.289,-3.874,9.224],
+      [-3.289,-3.874,12.52],
+      [-4.594,-2.583,9.249],
+      [-4.777,-2.401,8.787],
+      [-4.777,-2.401,9.252],
+      [-7.168,-4.965,9.216],
+      [-5.704,-6.329,9.189],
+      [-3.659,-4.133,9.22],
+      [6.406,3.834,9.114],
+      [5.057,5.12,12.632],
+      [-3.59,-4.198,9.219],
+      [-3.59,-4.198,12.516],
+      [-2.246,-5.448,9.051],
+      [3.562,6.545,8.949],
+    ],
+    faces: [
+      [6,0,7],
+      [8,1,2],
+      [3,4,5],
+      [8,6,7],
+      [1,8,7],
+      [6,3,5],
+      [6,8,3],
+      [9,10,11],
+      [13,11,12],
+      [15,5,4],
+      [5,15,14],
+      [3,16,15],
+      [15,4,3],
+      [7,18,17],
+      [17,1,7],
+      [19,3,8],
+      [3,19,16],
+      [20,9,19],
+      [9,20,10],
+      [1,17,21],
+      [21,2,1],
+      [21,8,2],
+      [19,21,20],
+      [8,21,19],
+      [0,22,7],
+      [18,7,22],
+      [12,0,6],
+      [0,12,22],
+      [12,6,5],
+      [12,14,13],
+      [14,12,5],
+      [17,18,10],
+      [20,21,10],
+      [17,10,21],
+      [18,12,11],
+      [11,10,18],
+      [12,18,22],
+      [9,11,16],
+      [16,19,9],
+      [14,15,16],
+      [13,14,11],
+      [14,16,11],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.404,3.841],[3.561,6.551]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.14,0.72],[4.33,6.38,0.65],[7.39,9.43,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.07,
+    sill: false,
+    ledge: 3.66,
+    top: {"center":1.96,"width":2.85,"peak":12.46,"eave":9.92,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "haarlemmerstraat-99-amsterdam",
+  name: "Haarlemmerstraat 99 (Amsterdam)",
+  description: "Haarlemmerstraat 99 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02158/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003783?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

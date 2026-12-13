@@ -1,0 +1,56 @@
+{
+  "name": "ARTIS · Vierkant paviljoen bij de entree (Amsterdam)",
+  "file": "pand-12181536-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122758.2,
+    486685.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.568,
+  "groundSamplePoints": [
+    [
+      5.253,
+      -2.74
+    ],
+    [
+      3.867,
+      -5.114
+    ],
+    [
+      6.64,
+      -0.365
+    ],
+    [
+      6.16,
+      -3.269
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181536"
+  ],
+  "description": "ARTIS · Vierkant paviljoen bij de entree in Amsterdam. De plaats op het terrein, de contour en de kap zijn per pand bepaald. Voor de zichtbare zijden zijn de openingen vereenvoudigd op basis van de beschikbare gevelbreedte en dakvoet.",
+  "realWorld": {
+    "groundNapM": 0.578,
+    "highestPointM": 4.83
+  },
+  "sources": [
+    "https://monumentenregister.cultureelerfgoed.nl/complexen/518277",
+    "https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181536"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12181536-amsterdam-1-1000.stl"
+  ]
+}

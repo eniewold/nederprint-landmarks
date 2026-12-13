@@ -1,0 +1,56 @@
+{
+  "name": "Rozenstraat 175 (Amsterdam)",
+  "file": "rozenstraat-175-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120347.61,
+    487246.53
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.751,
+  "groundSamplePoints": [
+    [
+      4.115,
+      1.579
+    ],
+    [
+      4.988,
+      -0.85
+    ],
+    [
+      3.242,
+      4.007
+    ],
+    [
+      5.103,
+      1.934
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168971"
+  ],
+  "description": "Rozenstraat 175 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.761,
+    "highestPointM": 15.51
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01272/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168971"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-175-amsterdam-1-1000.stl"
+  ]
+}

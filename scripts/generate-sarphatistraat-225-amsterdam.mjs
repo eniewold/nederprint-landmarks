@@ -1,6 +1,6 @@
 // Sarphatistraat 225 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012170467",
@@ -287,34 +287,69 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[11.735,0.198],[2.463,12.737]],
-    margin: 0.24,
-    bays: 5,
-    entrance: 2,
-    storeys: [[0.53,2.37,0.72],[3.56,4.66,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 5.3,
-    sill: false,
-    ledge: 2.89,
+    line: [[-4.302,-12.435],[11.62,-0.572]],
+    bays: 6,
+    margin: 0.42,
+    entrance: 3,
+    storeys: [[0.81,3.47,0.74,6,0]],
+    depth: 0.41,
+    bands: [3.97],
+    sill: true,
+    pilasters: 0,
   },
   {
-    line: [[2.463,12.737],[-7.478,5.238]],
-    margin: 0.71,
-    bays: 4,
+    line: [[11.732,0.196],[2.724,12.209]],
+    bays: 5,
+    margin: 0.42,
     entrance: -1,
-    storeys: [[0.53,3.22,0.65]],
-    depth: 0.26,
-    arch: 0,
-    crown: null,
-    sill: false,
-    ledge: null,
+    storeys: [[0.81,2.67,0.74,5,0],[3.69,4.78,0.74,5,0]],
+    depth: 0.41,
+    bands: [3.26,5.28],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-7.482,5.236],[-9.19,-6.716]],
+    bays: 4,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.57,0.74,4,0]],
+    depth: 0.41,
+    bands: [4.07],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[1.952,12.317],[-7.482,5.236]],
+    bays: 4,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.57,0.74,4,0]],
+    depth: 0.41,
+    bands: [4.07],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-9.19,-6.716],[-5.047,-12.301]],
+    bays: 2,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,3.47,0.74,2,0]],
+    depth: 0.41,
+    bands: [3.97],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "sarphatistraat-225-amsterdam",
   name: "Sarphatistraat 225",
-  description: "De gevel aan de waterzijde is circa 15,59 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00422/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 5 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00422/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00426/equirectangular/panorama_4000.jpg"],
 });

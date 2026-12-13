@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 167 (Amsterdam)",
+  "file": "prinsengracht-167-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120954.59,
+    487921.36
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.25,
+  "groundSamplePoints": [
+    [
+      -2.493,
+      -4.419
+    ],
+    [
+      -3.234,
+      -4.002
+    ],
+    [
+      -1.753,
+      -4.836
+    ],
+    [
+      -3.009,
+      -5.334
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177246"
+  ],
+  "description": "Prinsengracht 167 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.26,
+    "highestPointM": 14.2
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177246"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-167-amsterdam-1-1000.stl"
+  ]
+}

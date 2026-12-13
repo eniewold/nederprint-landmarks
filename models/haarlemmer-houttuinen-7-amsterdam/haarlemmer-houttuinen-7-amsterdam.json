@@ -1,0 +1,54 @@
+{
+  "name": "Haarlemmer Houttuinen 7 (Amsterdam)",
+  "file": "haarlemmer-houttuinen-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121323.38,
+    488174.47
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.906,
+  "groundSamplePoints": [
+    [
+      3.806,
+      8.513
+    ],
+    [
+      2.529,
+      9.236
+    ],
+    [
+      5.084,
+      7.791
+    ],
+    [
+      3.289,
+      7.599
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175201"
+  ],
+  "description": "Haarlemmer Houttuinen 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.916,
+    "highestPointM": 16.3
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_02815/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003779?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "haarlemmer-houttuinen-7-amsterdam-1-1000.stl"
+  ]
+}

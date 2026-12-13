@@ -1,0 +1,110 @@
+// Derde Leliedwarsstraat 18–20 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169836",
+  origin: [120393.55,487538.23],
+  groundHeight: 43.538,
+  groundSamplePoints: [[-3.557,-2.185],[-3.066,-3.564],[-4.047,-0.806],[-3.267,-1.49]],
+  groundNapM: 0.548,
+  parts: [
+  {
+    vertices: [
+      [-4.72,2.132,-0.55],
+      [1.577,4.379,-0.55],
+      [4.083,-2.587,-0.55],
+      [-1.301,-4.5,-0.55],
+      [-3.263,1.015,-0.55],
+      [-4.217,0.718,-0.55],
+      [2.713,-3.074,-0.55],
+      [2.032,3.115,-0.55],
+      [1.577,4.379,10.879],
+      [-4.72,2.132,10.792],
+      [-4.217,0.718,10.796],
+      [-3.263,1.015,10.809],
+      [1.05,1.893,10.867],
+      [1.05,1.893,10.677],
+      [2.032,3.115,8.543],
+      [2.032,3.115,10.882],
+      [1.287,0.887,10.868],
+      [-1.301,-4.5,10.822],
+      [2.713,-3.074,10.877],
+      [4.083,-2.587,8.56],
+    ],
+    faces: [
+      [4,6,3],
+      [4,5,0],
+      [4,1,7],
+      [6,7,2],
+      [1,4,0],
+      [6,4,7],
+      [0,9,1],
+      [8,1,9],
+      [9,0,5],
+      [5,10,9],
+      [10,5,4],
+      [4,11,10],
+      [14,15,13],
+      [12,13,15],
+      [12,16,13],
+      [11,4,3],
+      [3,17,11],
+      [1,8,14],
+      [14,7,1],
+      [15,14,8],
+      [19,6,2],
+      [6,19,18],
+      [17,3,6],
+      [6,18,17],
+      [7,14,2],
+      [19,2,14],
+      [9,10,11],
+      [15,8,12],
+      [17,18,16],
+      [9,11,8],
+      [17,16,11],
+      [11,12,8],
+      [12,11,16],
+      [16,18,19],
+      [14,13,16],
+      [16,19,14],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.08,-2.577],[1.574,4.389]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,2.91,0.568],[4.1,5.9,0.568],[6.91,8.72,0.568]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.36,
+    sill: false,
+    ledge: 3.43,
+  },
+  {
+    line: [[-3.266,1.025],[-1.304,-4.491]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.38,0.622],[4.57,6.85,0.622],[7.86,10.14,0.622]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "derde-leliedwarsstraat-1820-amsterdam",
+  name: "Derde Leliedwarsstraat 18–20 (Amsterdam)",
+  description: "Derde Leliedwarsstraat 18–20 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00614/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002609?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

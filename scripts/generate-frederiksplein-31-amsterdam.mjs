@@ -1,0 +1,111 @@
+// Frederiksplein 31 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171929",
+  origin: [121856.18,486055.81],
+  groundHeight: 43.521,
+  groundSamplePoints: [[2.974,-8.8],[1.964,-9.12],[3.984,-8.481],[3.291,-9.801]],
+  groundNapM: 0.531,
+  source: "PDOK",
+  sourceUrl: "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen",
+  attribution: "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  parts: [
+  {
+    vertices: [
+      [-0.6038,3.2648,11.2585],
+      [-0.517,3.2264,11.1416],
+      [-0.5455,3.2938,11.142],
+      [-0.5455,3.2938,-0.55],
+      [-0.517,3.2264,-0.55],
+      [-0.6038,3.2648,-0.55],
+      [-2.7072,10.0918,11.1684],
+      [-0.5455,3.2938,11.3749],
+      [-2.7072,10.0918,-0.55],
+      [4.5473,-6.8631,7.8975],
+      [4.5473,-6.8631,-0.55],
+      [-4.8277,9.4893,7.602],
+      [0.5068,-8.1454,7.6744],
+      [0.5068,-8.1454,-0.55],
+      [-4.8277,9.4893,-0.55],
+      [2.6373,-7.4654,11.2895],
+      [2.6373,-7.4654,-0.55],
+      [1.2097,3.7695,8.0703],
+      [1.2097,3.7695,-0.55],
+    ],
+    faces: [
+      [0,1,2],
+      [3,4,5],
+      [6,0,7],
+      [3,5,8],
+      [9,1,0],
+      [5,4,10],
+      [11,12,6],
+      [8,13,14],
+      [0,6,12],
+      [13,8,5],
+      [15,0,12],
+      [13,5,16],
+      [9,0,15],
+      [16,5,10],
+      [17,1,9],
+      [10,4,18],
+      [4,3,1],
+      [1,3,2],
+      [3,8,2],
+      [2,8,7],
+      [7,8,6],
+      [0,2,7],
+      [8,14,6],
+      [6,14,11],
+      [14,13,11],
+      [11,13,12],
+      [13,16,12],
+      [12,16,15],
+      [16,10,15],
+      [15,10,9],
+      [10,18,9],
+      [9,18,17],
+      [18,4,17],
+      [17,4,1],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[0.547,-8.152],[4.587,-6.874]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,3.32,0.72],[4.4,5.92,0.58],[6.82,8.33,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.69,
+    sill: true,
+    ledge: 3.56,
+    top: {"center":2.12,"width":3.16,"peak":13.0,"eave":8.54,"form":"hals","depth":0.17},
+  },
+  {
+    line: [[-0.475,3.217],[-2.668,10.087]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,3.94,0.555],[5.02,7.15,0.555],[8.05,10.17,0.555]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "frederiksplein-31-amsterdam",
+  name: "Frederiksplein 31 (Amsterdam)",
+  description: "Frederiksplein 31 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_07-34-51_00146/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002909?volgnummer=2"],
+});

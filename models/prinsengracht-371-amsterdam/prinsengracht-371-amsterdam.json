@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 371 (Amsterdam)",
+  "file": "prinsengracht-371-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120722.23,
+    487214.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.632,
+  "groundSamplePoints": [
+    [
+      4.451,
+      6.105
+    ],
+    [
+      1.095,
+      6.313
+    ],
+    [
+      7.808,
+      5.898
+    ],
+    [
+      0.138,
+      6.451
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173608"
+  ],
+  "description": "Prinsengracht 371 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.642,
+    "highestPointM": 16.76
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173608"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-371-amsterdam-1-1000.stl"
+  ]
+}

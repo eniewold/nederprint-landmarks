@@ -1,0 +1,105 @@
+// Hoogte Kadijk 56 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181632",
+  origin: [122771.97,486972.99],
+  groundHeight: 45.565,
+  groundSamplePoints: [[2.765,6.796],[4.243,7.169],[3.28,7.711],[5.207,6.627]],
+  groundNapM: 2.575,
+  parts: [
+  {
+    vertices: [
+      [1.141,6.171,-0.55],
+      [4.995,4.004,-0.55],
+      [-0.046,-4.753,-0.55],
+      [-1.674,-3.816,-0.55],
+      [-3.075,-6.25,-0.55],
+      [-5.279,-4.982,-0.55],
+      [-0.137,-4.701,-0.55],
+      [-3.824,-2.455,-0.55],
+      [3.221,5.001,-0.55],
+      [3.221,5.001,12.92],
+      [1.141,6.171,9.355],
+      [4.995,4.004,9.769],
+      [-3.075,-6.25,6.419],
+      [-1.674,-3.816,6.415],
+      [-1.959,-3.568,12.86],
+      [-1.959,-3.568,6.407],
+      [-0.137,-4.701,6.45],
+      [-0.137,-4.701,9.535],
+      [-5.279,-4.982,6.368],
+      [-0.046,-4.753,9.373],
+      [-3.824,-2.455,6.364],
+      [-3.824,-2.455,9.614],
+    ],
+    faces: [
+      [3,4,5],
+      [7,0,8],
+      [6,1,2],
+      [8,3,7],
+      [3,5,7],
+      [1,6,8],
+      [3,8,6],
+      [0,10,8],
+      [9,8,10],
+      [8,9,11],
+      [11,1,8],
+      [3,13,4],
+      [12,4,13],
+      [17,15,16],
+      [15,17,14],
+      [18,5,4],
+      [4,12,18],
+      [1,11,19],
+      [19,2,1],
+      [20,0,7],
+      [20,21,10],
+      [0,20,10],
+      [20,7,5],
+      [5,18,20],
+      [21,20,15],
+      [15,14,21],
+      [16,6,2],
+      [16,19,17],
+      [19,16,2],
+      [13,3,6],
+      [6,16,13],
+      [21,14,9],
+      [9,10,21],
+      [9,14,11],
+      [19,11,17],
+      [17,11,14],
+      [18,12,15],
+      [15,20,18],
+      [13,16,15],
+      [13,15,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[4.993,3.993],[1.14,6.161]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.29,0.72],[4.48,6.67,0.65],[7.68,9.87,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 10.51,
+    sill: false,
+    ledge: 3.81,
+    top: {"center":2.21,"width":3.34,"peak":14.78,"eave":10.36,"form":"hals","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "hoogte-kadijk-56-amsterdam",
+  name: "Hoogte Kadijk 56 (Amsterdam)",
+  description: "Hoogte Kadijk 56 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00272/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003592?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

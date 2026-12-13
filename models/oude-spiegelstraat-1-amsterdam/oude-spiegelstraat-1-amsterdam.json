@@ -1,0 +1,56 @@
+{
+  "name": "Oude Spiegelstraat 1 (Amsterdam)",
+  "file": "oude-spiegelstraat-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120971.35,
+    487040.11
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.265,
+  "groundSamplePoints": [
+    [
+      0.353,
+      2.954
+    ],
+    [
+      -0.828,
+      3.122
+    ],
+    [
+      1.534,
+      2.786
+    ],
+    [
+      0.501,
+      3.994
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177459"
+  ],
+  "description": "Oude Spiegelstraat 1 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.275,
+    "highestPointM": 9.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250109_1300_Track06_Sphere_00008/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004766?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177459"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-spiegelstraat-1-amsterdam-1-1000.stl"
+  ]
+}

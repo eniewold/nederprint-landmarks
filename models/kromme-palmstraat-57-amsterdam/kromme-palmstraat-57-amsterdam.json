@@ -1,0 +1,56 @@
+{
+  "name": "Kromme Palmstraat 5–7 (Amsterdam)",
+  "file": "kromme-palmstraat-57-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120651.2,
+    488409.65
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.452,
+  "groundSamplePoints": [
+    [
+      -3.185,
+      -8.026
+    ],
+    [
+      -1.209,
+      -8.809
+    ],
+    [
+      -5.16,
+      -7.242
+    ],
+    [
+      -3.572,
+      -9.002
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168717"
+  ],
+  "description": "Kromme Palmstraat 5–7 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.462,
+    "highestPointM": 11.35
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2022/04/29/TMX7316010203-002549/pano_0000_002546/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004052?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168717"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kromme-palmstraat-57-amsterdam-1-1000.stl"
+  ]
+}

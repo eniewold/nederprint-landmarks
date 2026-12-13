@@ -1,0 +1,110 @@
+// Willemsstraat 212 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168630",
+  origin: [120622.6,488247.5],
+  groundHeight: 43.192,
+  groundSamplePoints: [[-1.699,6.975],[-0.57,7.238],[-2.828,6.712],[-1.937,7.997]],
+  groundNapM: 0.202,
+  parts: [
+  {
+    vertices: [
+      [3.636,-5.139,-0.55],
+      [-0.845,-6.183,-0.55],
+      [-3.651,5.144,-0.55],
+      [0.867,6.197,-0.55],
+      [-1.338,-4.193,-0.55],
+      [2.738,-5.349,-0.55],
+      [-2.269,-0.435,-0.55],
+      [2.23,0.613,-0.55],
+      [2.23,0.613,14.227],
+      [0.867,6.197,9.703],
+      [-3.651,5.144,9.59],
+      [-2.269,-0.435,14.114],
+      [3.636,-5.139,9.378],
+      [-1.338,-4.193,8.743],
+      [-1.338,-4.193,10.943],
+      [2.738,-5.349,9.355],
+      [2.738,-5.349,8.906],
+      [1.302,-3.499,11.073],
+      [1.302,-3.499,8.818],
+      [-0.845,-6.183,8.803],
+    ],
+    faces: [
+      [6,2,3],
+      [7,0,5],
+      [5,1,4],
+      [7,6,3],
+      [4,7,5],
+      [7,4,6],
+      [3,9,7],
+      [8,7,9],
+      [10,2,6],
+      [6,11,10],
+      [2,10,3],
+      [9,3,10],
+      [7,8,12],
+      [12,0,7],
+      [13,6,4],
+      [13,14,11],
+      [6,13,11],
+      [16,5,0],
+      [16,12,15],
+      [12,16,0],
+      [15,18,16],
+      [18,15,17],
+      [19,1,5],
+      [5,16,19],
+      [14,13,18],
+      [18,17,14],
+      [13,4,1],
+      [1,19,13],
+      [9,10,11],
+      [11,8,9],
+      [8,11,17],
+      [15,12,17],
+      [14,17,11],
+      [8,17,12],
+      [16,18,19],
+      [13,19,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.846,-6.194],[3.635,-5.15]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.71,0.72],[3.9,5.52,0.65],[6.53,8.14,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.78,
+    sill: false,
+    ledge: 3.23,
+  },
+  {
+    line: [[0.866,6.186],[-3.651,5.134]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.12,0.72],[4.31,6.33,0.65],[7.34,9.36,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "willemsstraat-212-amsterdam",
+  name: "Willemsstraat 212 (Amsterdam)",
+  description: "Willemsstraat 212 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00213/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004915?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

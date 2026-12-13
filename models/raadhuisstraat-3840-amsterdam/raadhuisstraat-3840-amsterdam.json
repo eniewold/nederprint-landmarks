@@ -1,0 +1,56 @@
+{
+  "name": "Raadhuisstraat 38–40 (Amsterdam)",
+  "file": "raadhuisstraat-3840-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120883.77,
+    487442.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.608,
+  "groundSamplePoints": [
+    [
+      -4.247,
+      -4.352
+    ],
+    [
+      -9.482,
+      0.489
+    ],
+    [
+      0.988,
+      -9.192
+    ],
+    [
+      7.48,
+      -14.974
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169577"
+  ],
+  "description": "Raadhuisstraat 38–40 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 13 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.618,
+    "highestPointM": 15.35
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_01466/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004604?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169577"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "raadhuisstraat-3840-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Raadhuisstraat 31 (Amsterdam)",
+  "file": "raadhuisstraat-31-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120885.34,
+    487393
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.761,
+  "groundSamplePoints": [
+    [
+      4.895,
+      8.866
+    ],
+    [
+      3.561,
+      9.57
+    ],
+    [
+      6.229,
+      8.161
+    ],
+    [
+      5.385,
+      9.794
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176350"
+  ],
+  "description": "Raadhuisstraat 31 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.771,
+    "highestPointM": 18.39
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/03/17/TMX7316010203-002045/pano_0001_003062/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004604?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176350"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "raadhuisstraat-31-amsterdam-1-1000.stl"
+  ]
+}

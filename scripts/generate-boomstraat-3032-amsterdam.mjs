@@ -1,0 +1,110 @@
+// Boomstraat 30–32 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172935",
+  origin: [120819.45,488063.23],
+  groundHeight: 43.769,
+  groundSamplePoints: [[-1.946,6.685],[-5.861,5.547],[1.968,7.823],[-2.24,7.693]],
+  groundNapM: 0.779,
+  parts: [
+  {
+    vertices: [
+      [-6.263,-7.651,-0.55],
+      [-9.397,3.125,-0.55],
+      [6.26,7.678,-0.55],
+      [4.591,-4.488,-0.55],
+      [-1.454,5.434,-0.55],
+      [6.67,6.267,-0.55],
+      [8.761,-0.926,-0.55],
+      [9.359,-3.098,-0.55],
+      [-1.454,5.434,11.041],
+      [-1.454,5.434,8.868],
+      [-9.397,3.125,11.042],
+      [-1.042,3.984,11.042],
+      [4.591,-4.488,11.05],
+      [4.591,-4.488,7.482],
+      [8.761,-0.926,9.614],
+      [8.761,-0.926,11.047],
+      [9.359,-3.098,9.49],
+      [6.67,6.267,11.04],
+      [-6.263,-7.651,11.053],
+      [6.26,7.678,8.921],
+    ],
+    faces: [
+      [4,0,1],
+      [4,2,5],
+      [3,6,7],
+      [0,4,3],
+      [3,5,6],
+      [5,3,4],
+      [1,10,9],
+      [9,4,1],
+      [8,9,10],
+      [8,11,9],
+      [12,13,14],
+      [14,15,12],
+      [13,3,7],
+      [7,16,13],
+      [6,14,16],
+      [16,7,6],
+      [5,17,14],
+      [14,6,5],
+      [15,14,17],
+      [10,1,0],
+      [0,18,10],
+      [2,19,5],
+      [17,5,19],
+      [4,9,2],
+      [19,2,9],
+      [13,0,3],
+      [13,12,18],
+      [0,13,18],
+      [14,13,16],
+      [11,17,19],
+      [19,9,11],
+      [8,10,11],
+      [15,17,11],
+      [18,12,11],
+      [18,11,10],
+      [15,11,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-6.264,-7.663],[9.392,-3.112]],
+    margin: 0.44,
+    bays: 6,
+    entrance: 3,
+    storeys: [[0.53,2.77,0.634],[3.96,5.62,0.634],[6.63,8.3,0.634]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.94,
+    sill: false,
+    ledge: 3.29,
+  },
+  {
+    line: [[6.259,7.665],[-9.398,3.112]],
+    margin: 0.44,
+    bays: 6,
+    entrance: -1,
+    storeys: [[0.53,3.0,0.634],[4.19,6.1,0.634],[7.11,9.01,0.634]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "boomstraat-3032-amsterdam",
+  name: "Boomstraat 30–32 (Amsterdam)",
+  description: "Boomstraat 30–32 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00482/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002982?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

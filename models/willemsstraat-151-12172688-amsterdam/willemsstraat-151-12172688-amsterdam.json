@@ -1,0 +1,55 @@
+{
+  "name": "Willemsstraat 151 (Amsterdam)",
+  "file": "willemsstraat-151-12172688-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120610.55,
+    488216.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.431,
+  "groundSamplePoints": [
+    [
+      -3.951,
+      -0.939
+    ],
+    [
+      -4.255,
+      0.343
+    ],
+    [
+      -3.647,
+      -2.221
+    ],
+    [
+      -4.972,
+      -1.182
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172688"
+  ],
+  "description": "Willemsstraat 151 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.441,
+    "highestPointM": 11.68
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004915?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172688"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "willemsstraat-151-12172688-amsterdam-1-1000.stl"
+  ]
+}

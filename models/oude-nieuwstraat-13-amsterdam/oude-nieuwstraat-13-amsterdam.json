@@ -1,0 +1,55 @@
+{
+  "name": "Oude Nieuwstraat 13 (Amsterdam)",
+  "file": "oude-nieuwstraat-13-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121306.53,
+    487739.93
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.749,
+  "groundSamplePoints": [
+    [
+      -4.067,
+      3.274
+    ],
+    [
+      -0.735,
+      7.185
+    ],
+    [
+      -7.399,
+      -0.636
+    ],
+    [
+      -4.866,
+      3.955
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169143"
+  ],
+  "description": "Oude Nieuwstraat 13 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 9 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.759,
+    "highestPointM": 15.52
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004765?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169143"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-nieuwstraat-13-amsterdam-1-1000.stl"
+  ]
+}

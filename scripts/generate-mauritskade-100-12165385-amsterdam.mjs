@@ -1,6 +1,6 @@
 // Mauritskade 100 · pand 165385 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012165385",
@@ -134,23 +134,58 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-1.62,6.66],[-6.741,3.039]],
-    margin: 0.24,
-    bays: 4,
-    entrance: 0,
-    storeys: [[0.25,3.38,0.72],[4.57,7.19,0.65],[8.2,10.83,0.65],[11.84,14.46,0.65]],
-    depth: 0.36,
-    arch: 0,
-    crown: 15.38,
+    line: [[-1.673,6.748],[-6.745,3.039]],
+    bays: 3,
+    margin: 0.35,
+    entrance: 1,
+    storeys: [[0.81,4.08,0.57,3,0.37],[5.1,7.64,0.57,3,0],[8.66,11.21,0.57,3,0],[12.23,14.78,0.57,3,0]],
+    depth: 0.41,
+    bands: [4.67,15.28],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[2.737,-4.0],[4.817,-6.995]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.53,0.57,1,0.37],[4.55,6.68,0.57,1,0],[7.7,9.83,0.57,1,0],[10.85,12.98,0.57,1,0]],
+    depth: 0.29,
+    bands: [13.48],
     sill: false,
-    ledge: 4.18,
-    top: {"center":3.14,"width":5.19,"peak":18.78,"eave":15.23,"form":"tuit","depth":0.17},
+    pilasters: 0,
+  },
+  {
+    line: [[4.817,-6.995],[7.287,-6.168]],
+    bays: 1,
+    margin: 0.37,
+    entrance: -1,
+    storeys: [[0.81,3.5,0.57,1,0.37],[4.52,6.62,0.57,1,0],[7.64,9.75,0.57,1,0],[10.77,12.88,0.57,1,0]],
+    depth: 0.29,
+    bands: [13.38],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[0.744,-4.698],[2.737,-4.0]],
+    bays: 1,
+    margin: 0.13,
+    entrance: -1,
+    storeys: [[0.81,3.55,0.57,1,0.37],[4.57,6.77,0.57,1,0],[7.79,10.0,0.57,1,0],[11.02,13.23,0.57,1,0],[14.25,16.46,0.57,1,0]],
+    depth: 0.29,
+    bands: [16.96],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "mauritskade-100-12165385-amsterdam",
   name: "Mauritskade 100 · pand 165385",
-  description: "De gevel aan de waterzijde is circa 6,27 m breed met tuitgevel. Het model heeft 4 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00733/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 4 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-09-26_12-26-58_00733/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003668/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2020/04/24/TMX7316010203-001674/pano_0000_003663/equirectangular/panorama_4000.jpg"],
 });

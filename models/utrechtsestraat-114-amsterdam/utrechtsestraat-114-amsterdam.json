@@ -1,0 +1,55 @@
+{
+  "name": "Utrechtsestraat 114 (Amsterdam)",
+  "file": "utrechtsestraat-114-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121741.8,
+    486089.56
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.404,
+  "groundSamplePoints": [
+    [
+      7.196,
+      1.873
+    ],
+    [
+      7.44,
+      0.851
+    ],
+    [
+      6.952,
+      2.896
+    ],
+    [
+      8.217,
+      2.117
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178604"
+  ],
+  "description": "Utrechtsestraat 114 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.414,
+    "highestPointM": 10.95
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178604"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "utrechtsestraat-114-amsterdam-1-1000.stl"
+  ]
+}

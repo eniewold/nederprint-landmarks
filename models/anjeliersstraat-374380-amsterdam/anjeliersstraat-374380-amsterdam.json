@@ -1,0 +1,56 @@
+{
+  "name": "Anjeliersstraat 374–380 (Amsterdam)",
+  "file": "anjeliersstraat-374380-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120484.08,
+    487825.46
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.801,
+  "groundSamplePoints": [
+    [
+      -2.191,
+      6.526
+    ],
+    [
+      0.045,
+      7.277
+    ],
+    [
+      -4.427,
+      5.774
+    ],
+    [
+      -2.526,
+      7.521
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170177"
+  ],
+  "description": "Anjeliersstraat 374–380 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.811,
+    "highestPointM": 13.47
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_01110/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002718?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170177"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "anjeliersstraat-374380-amsterdam-1-1000.stl"
+  ]
+}

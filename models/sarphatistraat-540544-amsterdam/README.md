@@ -1,23 +1,19 @@
-# Sarphatistraat 540–544 (Amsterdam)
+# Sarphatistraat 540–544, Amsterdam
 
-De gevel aan de waterzijde is circa 7,51 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde. De top is geïnterpreteerd uit het dakprofiel en de gevelprojectie.
+Dit model vervangt `NL.IMBAG.Pand.0363100012180669` in stadsdeel Centrum. Het lokale nulpunt ligt op RD (123214.99, 486361.42). X wijst naar het oosten en Y naar het noorden. De plaatsing gebruikt grondmetingen van de 3D Basisvoorziening, met een lokaal peil van circa NAP +1.56 m.
 
-## Positie en vorm
+## Model
 
-Het model vervangt `NL.IMBAG.Pand.0363100012180669`. De oorsprong is RD 123214.99 / 486361.42. De lokale X-as wijst oostwaarts, de Y-as noordwaarts. De straat ligt op 44.547 m in het PDOK-hoogtestelsel. De voet steekt 0,55 m in het terrein.
+Het dak en de gevelvlakken volgen 3DBAG. De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het gemeentelijke straatbeeld is als referentie gebruikt. Bij onvoldoende zicht of contrast is de raamverdeling geschat uit de gevelmaten en het bouwjaar. Er zijn 2 gevelvlakken uitgewerkt. Het eerste vlak is 7.51 m breed en heeft 5 lagen met 2 raamassen. De ramen zijn blinde nissen met afgeschuinde bovendorpels.
 
-De bouwmassa bestaat uit bewerkte [3DBAG-vlakken](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180669) met 1 bouwdeel. De BAG-contour bepaalt de plaatsing. De hoogste vijf procent van het bemonsterde AHN-dak ligt vanaf 14.99 m boven het gekozen maaiveld.
+## Weggelaten en vereenvoudigd
 
-## Gevel en aannames
+De gevelritmes en de hoogten van de openingen zijn benaderingen op 1:1000. Delen die achter andere panden of bomen liggen, volgen de zichtbare delen en de dakvoet. Fijne roeden, ornamenten en andere details onder de printmaat zijn weggelaten.
 
-De gevelverdeling is een benadering op basis van de gemeten gevelbreedte, het dakprofiel en een automatisch geprojecteerd [gemeentelijk panorama](https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00463/equirectangular/panorama_4000.jpg) van 2025-06-19. Onzekere aantallen zijn geschat uit de maatvoering. De diepte van de vensters, de positie van de deur en de lijstprofielen zijn vereenvoudigd voor de print.
+## Controle
 
-## Weggelaten en controle
+`node scripts/generate-sarphatistraat-540544-amsterdam.mjs` genereert de GLB, het catalogusbestand en `sarphatistraat-540544-amsterdam-1-1000.stl` zonder netwerkverzoeken. Het model meet op 1:1000 circa 12.2 × 13.2 × 15.6 mm. De STL telt 820 driehoeken. De twee exports zijn vergeleken op reproduceerbaarheid en gecontroleerd op gesloten randen en overhang. Manifold geeft `NoError`.
 
-Fijne raamroeden, opschriften en losse stoepobjecten vallen weg op printschaal. Blinde en gedeelde muren blijven vlak. Onduidelijke details aan de achterzijde zijn niet afzonderlijk uitgewerkt. Bij de geometriecontrole zijn de voet, de gesloten randen en de overhang van de GLB en STL getoetst. De controle op herhaalbaarheid vergelijkt de bestanden byte voor byte.
+## Bronnen
 
-## Genereren
-
-`node scripts/generate-sarphatistraat-540544-amsterdam.mjs` bouwt met `grachtenpand.mjs`, `rokin-zuid.mjs` en `efteling-kit.mjs` de bestanden `sarphatistraat-540544-amsterdam.glb`, `sarphatistraat-540544-amsterdam.json` en `sarphatistraat-540544-amsterdam-1-1000.stl`. De STL op schaal 1:1000 meet 12.2 × 13.3 × 15.7 mm en bevat 526 driehoeken. Manifold-status is `NoError`.
-
-Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De overige bronnen zijn de BAG, de PDOK-luchtfoto, het AHN en de panoramabeelden van Amsterdam. De bronlinks staan in het catalogusbestand.
+Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De BAG, de PDOK-luchtfoto en het AHN zijn gebruikt voor de ruimtelijke controle. De specifieke bronlinks staan in [sarphatistraat-540544-amsterdam.json](sarphatistraat-540544-amsterdam.json).

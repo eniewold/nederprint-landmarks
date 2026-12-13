@@ -1,0 +1,56 @@
+{
+  "name": "Elandsstraat 127 (Amsterdam)",
+  "file": "elandsstraat-127-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120453.41,
+    487037.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.438,
+  "groundSamplePoints": [
+    [
+      -3.632,
+      8.612
+    ],
+    [
+      -2.654,
+      9.086
+    ],
+    [
+      -4.61,
+      8.138
+    ],
+    [
+      -4.09,
+      9.557
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168957"
+  ],
+  "description": "Elandsstraat 127 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.448,
+    "highestPointM": 11.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00022/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002819?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168957"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "elandsstraat-127-amsterdam-1-1000.stl"
+  ]
+}

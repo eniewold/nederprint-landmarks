@@ -1,0 +1,111 @@
+// Willemsstraat 214 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168629",
+  origin: [120615.81,488245.9],
+  groundHeight: 43.153,
+  groundSamplePoints: [[-1.715,6.989],[-3.989,6.459],[0.559,7.519],[-1.954,8.011]],
+  groundNapM: 0.163,
+  parts: [
+  {
+    vertices: [
+      [-5.957,4.624,-0.55],
+      [3.139,6.744,-0.55],
+      [5.945,-4.584,-0.55],
+      [2.674,-5.347,-0.55],
+      [2.696,-5.443,-0.55],
+      [0.351,-6.001,-0.55],
+      [0.327,-5.894,-0.55],
+      [-3.15,-6.704,-0.55],
+      [4.523,1.159,-0.55],
+      [-4.574,-0.955,-0.55],
+      [3.139,6.744,9.649],
+      [-5.957,4.624,9.669],
+      [-4.574,-0.955,14.193],
+      [-3.15,-6.704,9.346],
+      [2.696,-5.443,9.257],
+      [2.674,-5.347,9.339],
+      [0.351,-6.001,9.252],
+      [0.327,-5.894,9.342],
+      [4.523,1.159,14.177],
+      [5.945,-4.584,9.336],
+    ],
+    faces: [
+      [9,1,8],
+      [8,2,3],
+      [6,4,5],
+      [6,7,9],
+      [1,9,0],
+      [4,6,3],
+      [6,9,8],
+      [3,6,8],
+      [0,11,10],
+      [10,1,0],
+      [11,0,9],
+      [9,12,11],
+      [13,9,7],
+      [9,13,12],
+      [3,15,14],
+      [14,4,3],
+      [16,5,4],
+      [4,14,16],
+      [17,7,6],
+      [7,17,13],
+      [16,6,5],
+      [6,16,17],
+      [1,10,8],
+      [18,8,10],
+      [19,3,2],
+      [3,19,15],
+      [8,18,19],
+      [19,2,8],
+      [11,12,10],
+      [18,10,12],
+      [16,14,17],
+      [12,13,17],
+      [19,18,15],
+      [15,17,14],
+      [12,17,18],
+      [17,15,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.151,-6.714],[5.944,-4.594]],
+    margin: 0.44,
+    bays: 4,
+    entrance: 0,
+    storeys: [[0.53,3.03,0.555],[4.22,6.15,0.555],[7.16,9.08,0.555]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.72,
+    sill: false,
+    ledge: 3.55,
+    top: {"center":4.67,"width":8.26,"peak":12.94,"eave":9.57,"form":"hals","depth":0.17},
+  },
+  {
+    line: [[3.139,6.734],[-5.957,4.614]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,3.13,0.556],[4.32,6.35,0.556],[7.36,9.4,0.556]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "willemsstraat-214-amsterdam",
+  name: "Willemsstraat 214 (Amsterdam)",
+  description: "Willemsstraat 214 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00210/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004915?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

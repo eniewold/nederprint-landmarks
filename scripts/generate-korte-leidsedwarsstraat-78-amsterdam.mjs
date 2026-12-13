@@ -1,0 +1,108 @@
+// Korte Leidsedwarsstraat 78 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172196",
+  origin: [120802.86,486223.81],
+  groundHeight: 44.001,
+  groundSamplePoints: [[4.169,4.074],[2.991,5.442],[5.347,2.706],[4.965,4.759]],
+  groundNapM: 1.011,
+  parts: [
+  {
+    vertices: [
+      [-0.414,-5.71,-0.55],
+      [-5.724,-0.86,-0.55],
+      [0.791,5.924,-0.55],
+      [5.502,0.451,-0.55],
+      [-2.883,-3.456,-0.55],
+      [1.057,5.614,-0.55],
+      [5.22,0.78,-0.55],
+      [1.446,-3.773,-0.55],
+      [-1.8,-4.445,-0.55],
+      [0.791,5.924,9.023],
+      [-5.724,-0.86,8.974],
+      [1.057,5.614,9.438],
+      [5.22,0.78,9.4],
+      [5.502,0.451,8.902],
+      [-0.414,-5.71,11.16],
+      [1.446,-3.773,9.0],
+      [1.446,-3.773,11.088],
+      [1.185,-2.492,10.229],
+      [1.185,-2.492,11.096],
+      [-0.425,-3.038,11.156],
+      [-1.8,-4.445,11.209],
+      [-2.883,-3.456,12.901],
+      [2.133,1.874,12.863],
+    ],
+    faces: [
+      [5,1,2],
+      [7,6,3],
+      [8,7,0],
+      [7,4,5],
+      [1,5,4],
+      [7,5,6],
+      [4,7,8],
+      [10,2,1],
+      [2,10,9],
+      [2,9,5],
+      [11,5,9],
+      [5,11,12],
+      [12,6,5],
+      [6,12,13],
+      [13,3,6],
+      [15,16,14],
+      [0,7,15],
+      [15,14,0],
+      [3,13,7],
+      [15,7,13],
+      [17,18,16],
+      [16,15,17],
+      [17,19,18],
+      [14,8,0],
+      [8,14,20],
+      [20,4,8],
+      [4,20,21],
+      [10,1,4],
+      [4,21,10],
+      [22,12,11],
+      [16,18,19],
+      [20,14,19],
+      [16,19,14],
+      [9,10,11],
+      [22,11,10],
+      [21,22,10],
+      [13,12,17],
+      [17,15,13],
+      [21,20,19],
+      [22,17,12],
+      [19,17,22],
+      [21,19,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[5.502,0.457],[0.79,5.929]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 1,
+    storeys: [[0.53,3.4,0.555],[4.48,6.23,0.555],[7.13,8.89,0.555]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 9.53,
+    sill: true,
+    ledge: 3.92,
+    top: {"center":3.61,"width":6.14,"peak":12.53,"eave":9.38,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "korte-leidsedwarsstraat-78-amsterdam",
+  name: "Korte Leidsedwarsstraat 78 (Amsterdam)",
+  description: "Korte Leidsedwarsstraat 78 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_01542/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004079?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

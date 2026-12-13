@@ -1,0 +1,110 @@
+// Sarphatistraat 478–482 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012169097",
+  origin: [123099.16,486256.37],
+  groundHeight: 44.676,
+  groundSamplePoints: [[-4.44,6.43],[-3.247,7.27],[-5.633,5.591],[-5.044,7.289]],
+  groundNapM: 1.686,
+  parts: [
+  {
+    vertices: [
+      [6.023,-3.649,-0.55],
+      [1.212,-6.946,-0.55],
+      [-6.053,3.647,-0.55],
+      [-5.818,3.811,-0.55],
+      [-5.761,3.726,-0.55],
+      [-3.254,5.475,-0.55],
+      [-3.333,5.589,-0.55],
+      [-1.28,7.006,-0.55],
+      [-0.358,5.66,-0.55],
+      [-5.116,2.281,-0.55],
+      [6.023,-3.649,18.039],
+      [-0.358,5.66,19.097],
+      [-3.333,5.589,15.867],
+      [-3.254,5.475,16.135],
+      [-1.28,7.006,15.929],
+      [-5.761,3.726,16.09],
+      [-5.818,3.811,15.892],
+      [-6.053,3.647,15.888],
+      [-5.116,2.281,19.105],
+      [1.212,-6.946,18.056],
+    ],
+    faces: [
+      [9,0,1],
+      [4,2,3],
+      [5,6,7],
+      [0,9,8],
+      [2,4,9],
+      [8,5,7],
+      [5,9,4],
+      [8,9,5],
+      [8,11,10],
+      [10,0,8],
+      [12,6,5],
+      [5,13,12],
+      [6,12,7],
+      [14,7,12],
+      [7,14,8],
+      [11,8,14],
+      [4,15,5],
+      [13,5,15],
+      [3,16,4],
+      [15,4,16],
+      [2,17,3],
+      [16,3,17],
+      [17,2,9],
+      [9,18,17],
+      [19,9,1],
+      [9,19,18],
+      [10,1,0],
+      [1,10,19],
+      [15,16,17],
+      [14,12,13],
+      [18,11,13],
+      [15,17,18],
+      [14,13,11],
+      [13,15,18],
+      [11,18,10],
+      [19,10,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.277,7.006],[-6.049,3.647]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.25,4.33,0.621],[5.41,8.33,0.58],[9.23,12.15,0.58],[13.05,15.97,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 16.89,
+    sill: true,
+    ledge: 5.13,
+  },
+  {
+    line: [[1.216,-6.945],[6.027,-3.648]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.01,0.62],[5.09,7.49,0.58],[8.39,10.8,0.58],[11.7,14.11,0.58],[15.01,17.41,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "sarphatistraat-478482-amsterdam",
+  name: "Sarphatistraat 478–482 (Amsterdam)",
+  description: "Sarphatistraat 478–482 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00873/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004461?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

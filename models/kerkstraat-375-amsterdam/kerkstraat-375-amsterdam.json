@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 375 (Amsterdam)",
+  "file": "kerkstraat-375-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121686.97,
+    486226.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.698,
+  "groundSamplePoints": [
+    [
+      -3.051,
+      9.754
+    ],
+    [
+      -4.345,
+      9.38
+    ],
+    [
+      -1.757,
+      10.128
+    ],
+    [
+      -3.343,
+      10.763
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178701"
+  ],
+  "description": "Kerkstraat 375 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.708,
+    "highestPointM": 16.87
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_02295/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178701"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-375-amsterdam-1-1000.stl"
+  ]
+}

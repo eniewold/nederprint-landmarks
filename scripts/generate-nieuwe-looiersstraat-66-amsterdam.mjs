@@ -1,0 +1,105 @@
+// Nieuwe Looiersstraat 66 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179826",
+  origin: [121309.35,485976.24],
+  groundHeight: 43.899,
+  groundSamplePoints: [[1.366,6.633],[0.243,6.84],[2.49,6.427],[1.556,7.666]],
+  groundNapM: 0.909,
+  parts: [
+  {
+    vertices: [
+      [-1.123,5.731,-0.55],
+      [3.369,4.906,-0.55],
+      [1.629,-4.387,-0.55],
+      [-0.489,-3.991,-0.55],
+      [-0.931,-6.345,-0.55],
+      [-3.306,-5.9,-0.55],
+      [-2.746,-2.917,-0.55],
+      [1.275,5.291,-0.55],
+      [-0.41,-3.712,13.311],
+      [-0.41,-3.712,2.083],
+      [-0.489,-3.991,2.077],
+      [-0.489,-3.991,13.351],
+      [1.629,-4.387,9.977],
+      [-0.931,-6.345,2.027],
+      [-1.331,-3.602,11.892],
+      [-1.331,-3.602,2.088],
+      [3.369,4.906,9.985],
+      [1.275,5.291,13.321],
+      [-1.123,5.731,9.58],
+      [-2.746,-2.917,2.108],
+      [-2.746,-2.917,9.566],
+      [-3.306,-5.9,2.045],
+    ],
+    faces: [
+      [2,7,1],
+      [7,2,3],
+      [3,4,5],
+      [7,6,0],
+      [6,3,5],
+      [7,3,6],
+      [8,9,10],
+      [10,11,8],
+      [10,3,2],
+      [10,12,11],
+      [12,10,2],
+      [3,10,13],
+      [13,4,3],
+      [14,15,9],
+      [9,8,14],
+      [1,16,12],
+      [12,2,1],
+      [0,18,7],
+      [17,7,18],
+      [19,0,6],
+      [19,20,18],
+      [0,19,18],
+      [7,17,16],
+      [16,1,7],
+      [21,6,5],
+      [6,21,19],
+      [20,19,15],
+      [15,14,20],
+      [13,5,4],
+      [5,13,21],
+      [12,16,8],
+      [8,11,12],
+      [17,8,16],
+      [17,14,8],
+      [20,17,18],
+      [17,20,14],
+      [15,19,21],
+      [10,9,15],
+      [21,13,15],
+      [10,15,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.369,4.893],[-1.124,5.718]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.91,0.72],[4.99,7.1,0.58],[8.0,10.11,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 10.75,
+    sill: true,
+    ledge: 4.43,
+    top: {"center":2.28,"width":3.49,"peak":13.14,"eave":10.6,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-looiersstraat-66-amsterdam",
+  name: "Nieuwe Looiersstraat 66 (Amsterdam)",
+  description: "Nieuwe Looiersstraat 66 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00881/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003914?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

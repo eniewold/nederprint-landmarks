@@ -1,0 +1,55 @@
+{
+  "name": "Hekelveld 2 (Amsterdam)",
+  "file": "hekelveld-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121529.63,
+    487889.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.599,
+  "groundSamplePoints": [
+    [
+      1.476,
+      -4.445
+    ],
+    [
+      0.329,
+      -4.832
+    ],
+    [
+      2.624,
+      -4.057
+    ],
+    [
+      1.812,
+      -5.44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179058"
+  ],
+  "description": "Hekelveld 2 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.609,
+    "highestPointM": 15.45
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003365?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012179058"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "hekelveld-2-amsterdam-1-1000.stl"
+  ]
+}

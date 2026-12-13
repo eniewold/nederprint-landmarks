@@ -1,0 +1,55 @@
+{
+  "name": "Warmoesstraat 33 (Amsterdam)",
+  "file": "warmoesstraat-33-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121742.04,
+    487639.4
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.167,
+  "groundSamplePoints": [
+    [
+      9.602,
+      -5.341
+    ],
+    [
+      8.937,
+      -6.433
+    ],
+    [
+      10.267,
+      -4.248
+    ],
+    [
+      10.499,
+      -5.887
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171337"
+  ],
+  "description": "Warmoesstraat 33 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.177,
+    "highestPointM": 13.2
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004817?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171337"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "warmoesstraat-33-amsterdam-1-1000.stl"
+  ]
+}

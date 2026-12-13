@@ -1,0 +1,55 @@
+{
+  "name": "Enge Kerksteeg 4 (Amsterdam)",
+  "file": "enge-kerksteeg-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121661.48,
+    487539.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.548,
+  "groundSamplePoints": [
+    [
+      1.811,
+      3.272
+    ],
+    [
+      0.804,
+      3.867
+    ],
+    [
+      2.819,
+      2.677
+    ],
+    [
+      2.345,
+      4.176
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178480"
+  ],
+  "description": "Enge Kerksteeg 4 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.558,
+    "highestPointM": 13.39
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002837?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178480"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "enge-kerksteeg-4-amsterdam-1-1000.stl"
+  ]
+}

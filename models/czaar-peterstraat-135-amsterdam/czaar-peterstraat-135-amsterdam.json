@@ -1,0 +1,55 @@
+{
+  "name": "Czaar Peterstraat 135 (Amsterdam)",
+  "file": "czaar-peterstraat-135-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    123871.89,
+    487078.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.661,
+  "groundSamplePoints": [
+    [
+      -5.109,
+      3.666
+    ],
+    [
+      -4.672,
+      4.109
+    ],
+    [
+      -5.546,
+      3.222
+    ],
+    [
+      -5.856,
+      4.403
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180894"
+  ],
+  "description": "Czaar Peterstraat 135 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.671,
+    "highestPointM": 16.68
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003178?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180894"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "czaar-peterstraat-135-amsterdam-1-1000.stl"
+  ]
+}

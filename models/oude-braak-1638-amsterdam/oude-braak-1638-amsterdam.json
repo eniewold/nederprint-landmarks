@@ -1,0 +1,55 @@
+{
+  "name": "Oude Braak 16–38 (Amsterdam)",
+  "file": "oude-braak-1638-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121515.47,
+    487779.18
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.642,
+  "groundSamplePoints": [
+    [
+      -2.056,
+      -6.896
+    ],
+    [
+      -5.962,
+      -5.996
+    ],
+    [
+      1.85,
+      -7.796
+    ],
+    [
+      -2.292,
+      -7.919
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180298"
+  ],
+  "description": "Oude Braak 16–38 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.652,
+    "highestPointM": 13.01
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004758?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180298"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "oude-braak-1638-amsterdam-1-1000.stl"
+  ]
+}

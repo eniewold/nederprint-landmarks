@@ -1,0 +1,56 @@
+{
+  "name": "Zeilmakerstraat 1–13 (Amsterdam)",
+  "file": "zeilmakerstraat-113-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121098.84,
+    488609.85
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.803,
+  "groundSamplePoints": [
+    [
+      -5.907,
+      -4.288
+    ],
+    [
+      -8.055,
+      -4.106
+    ],
+    [
+      -3.759,
+      -4.469
+    ],
+    [
+      -5.995,
+      -5.334
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175528"
+  ],
+  "description": "Zeilmakerstraat 1–13 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.813,
+    "highestPointM": 11.5
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track48_Sphere_00203/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005465?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012175528"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeilmakerstraat-113-amsterdam-1-1000.stl"
+  ]
+}

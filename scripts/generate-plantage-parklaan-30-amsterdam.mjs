@@ -1,0 +1,113 @@
+// Plantage Parklaan 30 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181484",
+  origin: [122568.39,486858.72],
+  groundHeight: 43.937,
+  groundSamplePoints: [[-5.616,3.749],[-4.735,4.977],[-6.498,2.52],[-6.469,4.361]],
+  groundNapM: 0.947,
+  parts: [
+  {
+    vertices: [
+      [6.118,-0.345,-0.55],
+      [2.953,-5.499,-0.55],
+      [-6.283,0.518,-0.55],
+      [-2.755,5.432,-0.55],
+      [-2.042,-2.245,-0.55],
+      [-5.777,1.222,-0.55],
+      [0.849,3.086,-0.55],
+      [-2.755,5.432,16.357],
+      [-5.777,1.222,16.343],
+      [-5.777,1.222,16.481],
+      [-5.092,0.702,16.464],
+      [-6.283,0.518,13.917],
+      [-2.042,-2.245,14.889],
+      [-2.042,-2.245,16.478],
+      [2.953,-5.499,17.045],
+      [6.118,-0.345,16.91],
+      [-1.691,-1.598,17.043],
+      [-1.691,-1.598,16.458],
+      [0.849,3.086,16.313],
+      [0.849,3.086,16.963],
+      [-1.785,-1.772,16.463],
+    ],
+    faces: [
+      [4,2,5],
+      [5,3,6],
+      [4,0,1],
+      [6,4,5],
+      [0,4,6],
+      [8,3,5],
+      [3,8,7],
+      [9,10,8],
+      [11,2,4],
+      [4,12,11],
+      [12,4,1],
+      [12,14,13],
+      [14,12,1],
+      [0,15,1],
+      [14,1,15],
+      [11,5,2],
+      [8,11,9],
+      [5,11,8],
+      [18,19,17],
+      [16,17,19],
+      [16,20,17],
+      [12,13,20],
+      [6,18,0],
+      [15,0,18],
+      [3,7,18],
+      [18,6,3],
+      [19,18,7],
+      [10,20,16],
+      [10,9,11],
+      [10,12,20],
+      [12,10,11],
+      [13,14,20],
+      [18,17,15],
+      [20,14,17],
+      [15,17,14],
+      [10,16,19],
+      [7,8,10],
+      [10,19,7],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-2.756,5.419],[-6.283,0.504]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.58,0.636],[4.66,6.75,0.58],[7.65,9.75,0.58],[10.65,12.74,0.58],[13.64,15.73,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 16.37,
+    sill: true,
+    ledge: 4.1,
+  },
+  {
+    line: [[2.953,-5.512],[6.118,-0.359]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.71,0.636],[4.79,6.97,0.58],[7.87,10.06,0.58],[10.96,13.15,0.58],[14.05,16.23,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "plantage-parklaan-30-amsterdam",
+  name: "Plantage Parklaan 30 (Amsterdam)",
+  description: "Plantage Parklaan 30 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241210_1246_Track23_Sphere_00041/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004541?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

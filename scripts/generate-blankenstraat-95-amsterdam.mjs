@@ -1,0 +1,108 @@
+// Blankenstraat 95 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012185579",
+  origin: [123810.31,486955.36],
+  groundHeight: 44.033,
+  groundSamplePoints: [[4.008,-3.93],[4.896,-3.05],[3.119,-4.809],[4.746,-4.676]],
+  groundNapM: 1.043,
+  parts: [
+  {
+    vertices: [
+      [1.281,-4.728,-0.55],
+      [-5.17,1.776,-0.55],
+      [-3.765,3.171,-0.55],
+      [-2.979,2.379,-0.55],
+      [-0.838,4.508,-0.55],
+      [4.835,-1.21,-0.55],
+      [3.09,-2.938,-0.55],
+      [-3.946,0.543,-0.55],
+      [-2.6,2.757,-0.55],
+      [-0.838,4.508,12.32],
+      [-2.6,2.757,12.415],
+      [-2.6,2.757,16.187],
+      [-5.17,1.776,12.52],
+      [-3.946,0.543,12.35],
+      [-3.946,0.543,12.416],
+      [-2.979,2.379,12.423],
+      [-3.765,3.171,12.49],
+      [-2.327,2.484,16.181],
+      [-2.327,2.484,12.392],
+      [-3.918,0.576,12.416],
+      [1.281,-4.728,12.185],
+      [3.09,-2.938,16.054],
+      [4.835,-1.21,12.232],
+    ],
+    faces: [
+      [6,0,7],
+      [3,1,2],
+      [6,8,4],
+      [4,5,6],
+      [1,3,7],
+      [8,6,3],
+      [6,7,3],
+      [10,11,9],
+      [4,8,9],
+      [10,9,8],
+      [13,1,7],
+      [13,14,12],
+      [1,13,12],
+      [2,16,15],
+      [15,3,2],
+      [1,12,16],
+      [16,2,1],
+      [17,18,19],
+      [13,19,14],
+      [20,0,6],
+      [6,21,20],
+      [20,7,0],
+      [7,20,13],
+      [17,10,18],
+      [10,17,11],
+      [4,9,22],
+      [22,5,4],
+      [3,15,10],
+      [10,8,3],
+      [22,6,5],
+      [6,22,21],
+      [19,18,15],
+      [12,14,19],
+      [15,16,12],
+      [10,15,18],
+      [15,12,19],
+      [20,17,19],
+      [19,13,20],
+      [17,20,21],
+      [11,17,9],
+      [22,9,17],
+      [21,22,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.281,-4.73],[4.834,-1.211]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.53,0.544],[4.61,6.6,0.544],[7.5,9.48,0.544],[10.38,12.37,0.544]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.01,
+    sill: true,
+    ledge: 4.05,
+    top: {"center":2.5,"width":3.92,"peak":16.01,"eave":12.86,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "blankenstraat-95-amsterdam",
+  name: "Blankenstraat 95 (Amsterdam)",
+  description: "Blankenstraat 95 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00063/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

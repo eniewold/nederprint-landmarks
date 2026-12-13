@@ -1,0 +1,56 @@
+{
+  "name": "Rozengracht 243 (Amsterdam)",
+  "file": "rozengracht-243-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120141.16,
+    487233.78
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.528,
+  "groundSamplePoints": [
+    [
+      -2.754,
+      7.353
+    ],
+    [
+      -4.214,
+      6.82
+    ],
+    [
+      -1.294,
+      7.887
+    ],
+    [
+      -3.114,
+      8.34
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169815"
+  ],
+  "description": "Rozengracht 243 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.538,
+    "highestPointM": 14.17
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00379/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169815"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-243-amsterdam-1-1000.stl"
+  ]
+}

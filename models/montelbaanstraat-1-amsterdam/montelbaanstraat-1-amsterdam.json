@@ -1,0 +1,56 @@
+{
+  "name": "Montelbaanstraat 1 (Amsterdam)",
+  "file": "montelbaanstraat-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122104.04,
+    487311.29
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.756,
+  "groundSamplePoints": [
+    [
+      -3.814,
+      3.318
+    ],
+    [
+      -5.144,
+      1.803
+    ],
+    [
+      -2.484,
+      4.834
+    ],
+    [
+      -4.603,
+      4.011
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182155"
+  ],
+  "description": "Montelbaanstraat 1 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.766,
+    "highestPointM": 17.74
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_02009/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003810?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182155"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "montelbaanstraat-1-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Palmstraat 11 (Amsterdam)",
+  "file": "palmstraat-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120796.64,
+    488322.84
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.72,
+  "groundSamplePoints": [
+    [
+      5.336,
+      -7.207
+    ],
+    [
+      -0.586,
+      -8.599
+    ],
+    [
+      11.259,
+      -5.815
+    ],
+    [
+      -7.114,
+      -10.408
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172090"
+  ],
+  "description": "Palmstraat 11 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 8 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.73,
+    "highestPointM": 13.75
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004799?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172090"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "palmstraat-11-amsterdam-1-1000.stl"
+  ]
+}

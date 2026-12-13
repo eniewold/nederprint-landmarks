@@ -1,0 +1,110 @@
+// Blankenstraat 320–326 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180852",
+  origin: [123889.57,487005.06],
+  groundHeight: 43.857,
+  groundSamplePoints: [[4.145,-4.101],[4.955,-3.314],[3.335,-4.888],[4.876,-4.854]],
+  groundNapM: 0.867,
+  parts: [
+  {
+    vertices: [
+      [1.584,-4.705,-0.55],
+      [0.914,-4.029,-0.55],
+      [-4.82,1.551,-0.55],
+      [-1.626,4.72,-0.55],
+      [4.826,-1.557,-0.55],
+      [-0.178,-2.966,-0.55],
+      [-1.287,-1.887,-0.55],
+      [1.854,1.334,-0.55],
+      [2.773,-3.55,-0.55],
+      [0.914,-4.029,15.494],
+      [1.584,-4.705,15.505],
+      [2.773,-3.55,13.129],
+      [2.773,-3.55,15.489],
+      [-4.82,1.551,13.759],
+      [-1.287,-1.887,16.91],
+      [-1.626,4.72,13.78],
+      [-0.178,-2.966,15.476],
+      [0.148,-2.634,15.471],
+      [4.826,-1.557,13.04],
+      [1.854,1.334,16.884],
+    ],
+    faces: [
+      [3,6,2],
+      [6,3,7],
+      [7,4,8],
+      [8,0,1],
+      [6,7,5],
+      [5,8,1],
+      [8,5,7],
+      [9,1,0],
+      [0,10,9],
+      [11,0,8],
+      [11,12,10],
+      [0,11,10],
+      [13,2,6],
+      [6,14,13],
+      [2,13,3],
+      [15,3,13],
+      [16,5,1],
+      [1,9,16],
+      [11,17,12],
+      [18,8,4],
+      [8,18,11],
+      [16,6,5],
+      [6,16,14],
+      [3,15,7],
+      [19,7,15],
+      [7,19,18],
+      [18,4,7],
+      [10,12,9],
+      [17,16,9],
+      [17,9,12],
+      [13,14,15],
+      [19,15,14],
+      [17,11,19],
+      [14,16,17],
+      [18,19,11],
+      [14,17,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.626,4.719],[-4.82,1.549]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.65,0.72],[3.84,5.48,0.65],[6.49,8.13,0.65],[9.14,10.77,0.65],[11.78,13.42,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.06,
+    sill: false,
+    ledge: 3.17,
+  },
+  {
+    line: [[1.584,-4.706],[4.825,-1.559]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.2,0.72],[4.39,6.54,0.65],[7.55,9.71,0.65],[10.72,12.88,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "blankenstraat-320326-amsterdam",
+  name: "Blankenstraat 320–326 (Amsterdam)",
+  description: "Blankenstraat 320–326 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00043/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

@@ -1,0 +1,53 @@
+{
+  "name": "Tussen de Bogen 8 (Amsterdam)",
+  "file": "tussen-de-bogen-8-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121064.66,
+    488480.33
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.347,
+  "groundSamplePoints": [
+    [
+      10.131,
+      -6.075
+    ],
+    [
+      7.942,
+      -4.571
+    ],
+    [
+      12.32,
+      -7.579
+    ],
+    [
+      7.913,
+      -4.197
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012175527"
+  ],
+  "description": "Tussen de Bogen 8 in Amsterdam. De hoge boognissen volgen de richting van het viaduct. Het dek is teruggerekend uit het AHN met 0,86 m gereserveerd voor de bovenbouw. De boogbreedtes en dagmaten zijn benaderingen.",
+  "realWorld": {
+    "groundNapM": 1.357,
+    "highestPointM": 4.11
+  },
+  "sources": [
+    "https://arcam.nl/architectuur-gids/tussen-de-bogen/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=121051,488465,121082,488492&WIDTH=62&HEIGHT=54&FORMAT=GeoTIFF"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour. Voor de ruimte onder het spoor is een dekdikte van circa 0,86 m aangehouden.",
+  "printFiles": [
+    "tussen-de-bogen-8-amsterdam-1-1000.stl"
+  ]
+}

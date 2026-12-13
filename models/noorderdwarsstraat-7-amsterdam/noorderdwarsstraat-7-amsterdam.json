@@ -1,0 +1,54 @@
+{
+  "name": "Noorderdwarsstraat 7 (Amsterdam)",
+  "file": "noorderdwarsstraat-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121409.62,
+    486056.34
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.804,
+  "groundSamplePoints": [
+    [
+      -10.259,
+      2.853
+    ],
+    [
+      -10.597,
+      1.271
+    ],
+    [
+      -9.92,
+      4.436
+    ],
+    [
+      -11.285,
+      3.073
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168253"
+  ],
+  "description": "Noorderdwarsstraat 7 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.814,
+    "highestPointM": 16.25
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track12_Sphere_00010/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003888?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "noorderdwarsstraat-7-amsterdam-1-1000.stl"
+  ]
+}

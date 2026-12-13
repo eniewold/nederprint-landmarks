@@ -1,0 +1,107 @@
+// Reguliersdwarsstraat 28 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012185924",
+  origin: [121162.16,486614.32],
+  groundHeight: 43.86,
+  groundSamplePoints: [[1.782,4.837],[4.572,4.163],[-1.009,5.51],[2.028,5.857]],
+  groundNapM: 0.87,
+  parts: [
+  {
+    vertices: [
+      [3.927,-5.035,-0.55],
+      [-7.061,-1.96,-0.55],
+      [-4.115,4.878,-0.55],
+      [7.047,2.182,-0.55],
+      [-6.322,-0.245,-0.55],
+      [-4.507,3.967,-0.55],
+      [5.619,-1.122,-0.55],
+      [7.047,2.182,8.381],
+      [-4.115,4.878,8.424],
+      [-7.061,-1.96,7.689],
+      [3.927,-5.035,7.874],
+      [5.619,-1.122,14.083],
+      [-4.76,1.686,13.773],
+      [-4.76,1.686,13.651],
+      [-4.32,3.92,9.998],
+      [-4.32,3.92,13.749],
+      [-4.507,3.967,13.748],
+      [-4.507,3.967,9.995],
+      [-6.322,-0.245,10.41],
+      [-6.322,-0.245,13.797],
+      [-3.054,1.19,13.776],
+      [-4.818,1.391,13.777],
+      [-4.818,1.391,13.334],
+    ],
+    faces: [
+      [6,4,5],
+      [6,2,3],
+      [4,6,0],
+      [4,0,1],
+      [2,6,5],
+      [2,8,7],
+      [7,3,2],
+      [9,1,0],
+      [0,10,9],
+      [6,11,10],
+      [10,0,6],
+      [14,15,13],
+      [12,13,15],
+      [3,7,6],
+      [11,6,7],
+      [17,5,4],
+      [18,19,16],
+      [18,17,4],
+      [17,18,16],
+      [17,16,14],
+      [15,14,16],
+      [8,2,5],
+      [5,17,8],
+      [9,4,1],
+      [4,9,18],
+      [12,20,13],
+      [22,12,21],
+      [22,21,19],
+      [19,18,22],
+      [15,16,12],
+      [19,21,12],
+      [19,12,16],
+      [8,17,14],
+      [11,7,14],
+      [13,20,14],
+      [8,14,7],
+      [20,11,14],
+      [10,18,9],
+      [20,10,11],
+      [20,12,22],
+      [20,18,10],
+      [18,20,22],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.046,2.177],[-4.116,4.872]],
+    margin: 0.44,
+    bays: 5,
+    entrance: 2,
+    storeys: [[0.53,3.26,0.557],[4.34,6.01,0.557],[6.91,8.57,0.557]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 9.21,
+    sill: true,
+    ledge: 3.78,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "reguliersdwarsstraat-28-amsterdam",
+  name: "Reguliersdwarsstraat 28 (Amsterdam)",
+  description: "Reguliersdwarsstraat 28 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2022/04/25/TMX7316010203-002542/pano_0002_000055/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004628?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

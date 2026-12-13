@@ -1,0 +1,55 @@
+{
+  "name": "Kreupelsteeg 1 (Amsterdam)",
+  "file": "kreupelsteeg-1-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121724.66,
+    487399.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.179,
+  "groundSamplePoints": [
+    [
+      -2.134,
+      -4.85
+    ],
+    [
+      -0.232,
+      -5.697
+    ],
+    [
+      -4.036,
+      -4.003
+    ],
+    [
+      -2.561,
+      -5.809
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178294"
+  ],
+  "description": "Kreupelsteeg 1 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.189,
+    "highestPointM": 12.13
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004062?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178294"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kreupelsteeg-1-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Kerkstraat 408 (Amsterdam)",
+  "file": "kerkstraat-408-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121889.74,
+    486256.75
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.208,
+  "groundSamplePoints": [
+    [
+      -3.14,
+      10.468
+    ],
+    [
+      -4.078,
+      10.188
+    ],
+    [
+      -2.201,
+      10.748
+    ],
+    [
+      -3.44,
+      11.475
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170931"
+  ],
+  "description": "Kerkstraat 408 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.218,
+    "highestPointM": 15.89
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_06-43-08_01298/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170931"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kerkstraat-408-amsterdam-1-1000.stl"
+  ]
+}

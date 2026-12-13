@@ -1,6 +1,6 @@
 // Louise Wentstraat 65–103 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012170399",
@@ -311,22 +311,58 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[5.69,16.729],[-19.732,-8.531]],
-    margin: 0.24,
-    bays: 16,
-    entrance: 0,
-    storeys: [[0.53,3.68,0.72],[4.76,6.85,0.58],[7.75,9.85,0.58],[10.75,12.84,0.58]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: 13.48,
-    sill: false,
-    ledge: 4.2,
+    line: [[5.686,16.727],[-19.735,-8.532]],
+    bays: 12,
+    margin: 0.42,
+    entrance: 6,
+    storeys: [[0.81,4.2,0.57,12,0.52],[5.22,8.63,0.57,12,0],[9.65,12.84,0.57,12,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[-8.666,-19.673],[16.718,5.57]],
+    bays: 12,
+    margin: 0.42,
+    entrance: 6,
+    storeys: [[0.81,4.2,0.57,12,0.52],[5.22,8.63,0.57,12,0],[9.65,12.84,0.57,12,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[17.074,5.211],[19.921,8.045]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.2,0.57,1,0.52],[5.22,8.63,0.57,1,0],[9.65,12.84,0.57,1,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
+  },
+  {
+    line: [[8.216,19.827],[5.395,17.018]],
+    bays: 1,
+    margin: 0.42,
+    entrance: -1,
+    storeys: [[0.81,4.2,0.57,1,0.52],[5.22,8.63,0.57,1,0],[9.65,12.84,0.57,1,0]],
+    depth: 0.48,
+    bands: [4.88,13.38],
+    sill: true,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De vensterindeling van de voormalige Oranje-Nassaukazerne loopt over de perceelgrenzen door. De gevels aan de Sarphatistraat en de Louise Wentstraat hebben drie lagen met hoge vensters.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "louise-wentstraat-65103-amsterdam",
   name: "Louise Wentstraat 65–103",
-  description: "De gevel aan de waterzijde is circa 35,84 m breed met een uitstekende daklijst. Het model heeft 16 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00495/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De vensterindeling van de voormalige Oranje-Nassaukazerne loopt over de perceelgrenzen door. De gevels aan de Sarphatistraat en de Louise Wentstraat hebben drie lagen met hoge vensters. Het model heeft 4 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00495/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241204_1003_Track20_Sphere_00004/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00502/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_10-17-35_00489/equirectangular/panorama_4000.jpg","https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=5868"],
 });

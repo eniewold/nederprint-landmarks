@@ -1,23 +1,15 @@
-# Plantage Middenlaan 53 (Amsterdam)
+# ARTIS · Aquarium, Amsterdam
 
-De gevel aan de waterzijde is circa 9,28 m breed met een uitstekende daklijst. Het model heeft 4 vensterassen en 3 bouwlagen aan deze zijde. Ook de tweede zichtbare gevel heeft vensternissen.
+Dit model vervangt `NL.IMBAG.Pand.0363100012170226` in stadsdeel Centrum. Het lokale nulpunt ligt op RD (123035.5, 486403.23). X wijst naar het oosten en Y naar het noorden. De plaatsing gebruikt grondmetingen van de 3D Basisvoorziening, met een lokaal peil van circa NAP +1.04 m.
 
-## Positie en vorm
+## Model
 
-Het model vervangt `NL.IMBAG.Pand.0363100012170226`. De oorsprong is RD 123035.5 / 486403.23. De lokale X-as wijst oostwaarts, de Y-as noordwaarts. De straat ligt op 44.029 m in het PDOK-hoogtestelsel. De voet steekt 0,55 m in het terrein.
+Het dak en de gevelvlakken volgen 3DBAG. De twee hogere eindpaviljoens, het uitspringende middenrisaliet en de halfronde oostelijke zaal vormen samen het Aquarium. De twee langszijden hebben elk een eigen reeks vensters. De middenkap, dakranden en lichtstraat zijn op de dwarsprofielen afgestemd. Het gemeentelijke straatbeeld is als referentie gebruikt. Bij onvoldoende zicht of contrast is de raamverdeling geschat uit de gevelmaten en het bouwjaar. Er zijn 15 gevelvlakken uitgewerkt. Het eerste vlak is 14.94 m breed en heeft 2 lagen met 5 raamassen. De ramen zijn blinde nissen met afgeschuinde bovendorpels. Fijne roeden, ornamenten en andere details onder de printmaat zijn weggelaten.
 
-De bouwmassa bestaat uit bewerkte [3DBAG-vlakken](https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170226) met 1 bouwdeel. De BAG-contour bepaalt de plaatsing. De hoogste vijf procent van het bemonsterde AHN-dak ligt vanaf 14.66 m boven het gekozen maaiveld.
+## Controle
 
-## Gevel en aannames
+`node scripts/generate-plantage-middenlaan-53-amsterdam.mjs` genereert de GLB, het catalogusbestand en `plantage-middenlaan-53-amsterdam-1-1000.stl` zonder netwerkverzoeken. Het model meet op 1:1000 circa 80.1 × 56.9 × 17.1 mm. De STL telt 6390 driehoeken. De twee exports zijn vergeleken op reproduceerbaarheid en gecontroleerd op gesloten randen en overhang. Manifold geeft `NoError`.
 
-De gevelverdeling is een benadering op basis van de gemeten gevelbreedte, het dakprofiel en een automatisch geprojecteerd [gemeentelijk panorama](https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_04-38-42_00894/equirectangular/panorama_4000.jpg) van 2025-06-19. Onzekere aantallen zijn geschat uit de maatvoering. De diepte van de vensters, de positie van de deur en de lijstprofielen zijn vereenvoudigd voor de print.
+## Bronnen
 
-## Weggelaten en controle
-
-Fijne raamroeden, opschriften en losse stoepobjecten vallen weg op printschaal. Blinde en gedeelde muren blijven vlak. Onduidelijke details aan de achterzijde zijn niet afzonderlijk uitgewerkt. Bij de geometriecontrole zijn de voet, de gesloten randen en de overhang van de GLB en STL getoetst. De controle op herhaalbaarheid vergelijkt de bestanden byte voor byte.
-
-## Genereren
-
-`node scripts/generate-plantage-middenlaan-53-amsterdam.mjs` bouwt met `grachtenpand.mjs`, `rokin-zuid.mjs` en `efteling-kit.mjs` de bestanden `plantage-middenlaan-53-amsterdam.glb`, `plantage-middenlaan-53-amsterdam.json` en `plantage-middenlaan-53-amsterdam-1-1000.stl`. De STL op schaal 1:1000 meet 80.1 × 56.9 × 17 mm en bevat 2030 driehoeken. Manifold-status is `NoError`.
-
-Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De overige bronnen zijn de BAG, de PDOK-luchtfoto, het AHN en de panoramabeelden van Amsterdam. De bronlinks staan in het catalogusbestand.
+Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). De BAG, de PDOK-luchtfoto en het AHN zijn gebruikt voor de ruimtelijke controle. De specifieke bronlinks staan in [plantage-middenlaan-53-amsterdam.json](plantage-middenlaan-53-amsterdam.json).

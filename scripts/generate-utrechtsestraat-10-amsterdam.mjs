@@ -1,0 +1,110 @@
+// Utrechtsestraat 10 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012178849",
+  origin: [121641.04,486519.48],
+  groundHeight: 44.549,
+  groundSamplePoints: [[8.52,2.03],[8.779,0.853],[8.261,3.206],[9.546,2.255]],
+  groundNapM: 1.559,
+  parts: [
+  {
+    vertices: [
+      [-2.983,-0.197,-0.55],
+      [-4.596,-0.594,-0.55],
+      [-3.879,-3.506,-0.55],
+      [-7.037,-4.282,-0.55],
+      [-8.384,0.237,-0.55],
+      [6.685,4.082,-0.55],
+      [7.721,-0.624,-0.55],
+      [-2.268,-3.111,-0.55],
+      [-7.318,-3.337,-0.55],
+      [-4.121,-2.524,-0.55],
+      [-4.596,-0.594,14.241],
+      [-2.983,-0.197,14.241],
+      [-4.121,-2.524,14.337],
+      [-2.268,-3.111,14.385],
+      [7.721,-0.624,14.38],
+      [6.685,4.082,14.148],
+      [-8.384,0.237,14.16],
+      [-7.037,-4.282,11.224],
+      [-3.879,-3.506,11.138],
+      [-7.318,-3.337,14.339],
+    ],
+    faces: [
+      [0,5,6],
+      [6,7,0],
+      [9,2,3],
+      [5,0,4],
+      [8,9,3],
+      [4,0,1],
+      [9,8,1],
+      [8,4,1],
+      [10,1,0],
+      [0,11,10],
+      [1,10,9],
+      [12,9,10],
+      [11,0,7],
+      [7,13,11],
+      [14,7,6],
+      [7,14,13],
+      [4,16,15],
+      [15,5,4],
+      [5,15,6],
+      [14,6,15],
+      [18,3,2],
+      [3,18,17],
+      [9,12,18],
+      [18,2,9],
+      [16,4,8],
+      [8,19,16],
+      [17,8,3],
+      [8,17,19],
+      [14,15,11],
+      [11,13,14],
+      [19,12,10],
+      [16,11,15],
+      [16,19,10],
+      [10,11,16],
+      [12,17,18],
+      [17,12,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[7.719,-0.613],[6.684,4.092]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,3.89,0.523],[4.97,7.22,0.523],[8.12,10.37,0.523],[11.27,13.51,0.523]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 14.15,
+    sill: true,
+    ledge: 4.41,
+  },
+  {
+    line: [[-8.385,0.248],[-7.038,-4.272]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.88,0.51],[4.96,7.21,0.51],[8.11,10.35,0.51],[11.25,13.49,0.51]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "utrechtsestraat-10-amsterdam",
+  name: "Utrechtsestraat 10 (Amsterdam)",
+  description: "Utrechtsestraat 10 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241203_1333_Track01_Sphere_00299/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005179?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

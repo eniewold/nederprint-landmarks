@@ -1,0 +1,56 @@
+{
+  "name": "Kalverstraat 192 (Amsterdam)",
+  "file": "kalverstraat-192-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121249.24,
+    486781.69
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.947,
+  "groundSamplePoints": [
+    [
+      4.039,
+      2.923
+    ],
+    [
+      3.408,
+      3.759
+    ],
+    [
+      4.671,
+      2.088
+    ],
+    [
+      4.877,
+      3.557
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012167507"
+  ],
+  "description": "Kalverstraat 192 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.957,
+    "highestPointM": 16.66
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01276/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003948?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167507"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "kalverstraat-192-amsterdam-1-1000.stl"
+  ]
+}

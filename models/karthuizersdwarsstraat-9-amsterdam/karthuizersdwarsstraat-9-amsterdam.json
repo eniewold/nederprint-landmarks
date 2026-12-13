@@ -1,0 +1,56 @@
+{
+  "name": "Karthuizersdwarsstraat 9 (Amsterdam)",
+  "file": "karthuizersdwarsstraat-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120556.22,
+    488033.37
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.126,
+  "groundSamplePoints": [
+    [
+      0.249,
+      2.674
+    ],
+    [
+      -3.511,
+      2.466
+    ],
+    [
+      4.008,
+      2.881
+    ],
+    [
+      0.191,
+      3.722
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012169490"
+  ],
+  "description": "Karthuizersdwarsstraat 9 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.136,
+    "highestPointM": 9.41
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track45_Sphere_00015/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003968?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012169490"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "karthuizersdwarsstraat-9-amsterdam-1-1000.stl"
+  ]
+}

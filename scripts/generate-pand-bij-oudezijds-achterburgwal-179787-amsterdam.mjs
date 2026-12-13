@@ -1,6 +1,6 @@
 // Pand bij Oudezijds Achterburgwal (179787) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012179787",
@@ -141,22 +141,38 @@ const survey = {
 const facades = [
   {
     line: [[-2.794,5.345],[-5.753,0.106]],
-    margin: 0.24,
     bays: 3,
-    entrance: 1,
-    storeys: [[0.53,3.83,0.72],[4.91,7.12,0.58],[8.02,10.22,0.58],[11.12,13.32,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 13.96,
+    margin: 0.22,
+    entrance: 0,
+    storeys: [[0.84,3.65,0.61,3,0.32],[4.67,6.89,0.61,3,0],[7.91,10.14,0.61,3,0],[11.16,13.38,0.61,3,0]],
+    depth: 0.48,
+    bands: [4.24,13.88],
     sill: true,
-    ledge: 4.35,
-    top: {"center":3.01,"width":4.94,"peak":16.95,"eave":13.81,"form":"tuit","depth":0.17},
+    pilasters: 0,
+    top: {"form":"tuit","center":3.01,"width":5.3,"eave":13.9,"peak":16.7},
+  },
+  {
+    line: [[2.762,-5.552],[5.721,-0.502]],
+    bays: 2,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,4.02,0.61,2,0.34],[5.04,7.54,0.61,2,0],[8.56,11.06,0.61,2,0],[12.08,14.58,0.61,2,0]],
+    depth: 0.36,
+    bands: [15.08],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het bovenste venster ligt in de tuitgevel.
+const roof = [
+  {"part":"schouders","points":[[-2.832,4.953,1.1],[-1.83,4.387,1.1],[-5.437,0.341,1.1],[-4.435,-0.225,1.1],[-2.832,4.953,13.9],[-1.83,4.387,13.9],[-5.437,0.341,13.9],[-4.435,-0.225,13.9],[-3.835,3.177,16.224],[-2.833,2.612,16.224],[-4.434,2.116,16.224],[-3.432,1.551,16.224]]},
+  {"part":"geveltop","points":[[-3.835,3.177,15.894],[-2.833,2.612,15.894],[-4.434,2.116,15.894],[-3.432,1.551,15.894],[-3.835,3.177,16.7],[-2.833,2.612,16.7],[-4.434,2.116,16.7],[-3.432,1.551,16.7]]},
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "pand-bij-oudezijds-achterburgwal-179787-amsterdam",
   name: "Pand bij Oudezijds Achterburgwal (179787)",
-  description: "De gevel aan de waterzijde is circa 6,02 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
+  description: "De raamnissen en de entree zijn afgestemd op de beschikbare gevelbreedte en de kapvoet. Het bovenste venster ligt in de tuitgevel. Het model heeft 2 uitgewerkte gevelvlakken.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-30_05-16-46_01364/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
 });

@@ -1,0 +1,56 @@
+{
+  "name": "Rembrandtplein 16 (Amsterdam)",
+  "file": "rembrandtplein-16-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121549.3,
+    486523.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.185,
+  "groundSamplePoints": [
+    [
+      -5.118,
+      0.569
+    ],
+    [
+      -4.841,
+      -2.416
+    ],
+    [
+      -5.395,
+      3.555
+    ],
+    [
+      -6.164,
+      0.472
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012171124"
+  ],
+  "description": "Rembrandtplein 16 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.195,
+    "highestPointM": 15.64
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01675/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004645?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012171124"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rembrandtplein-16-amsterdam-1-1000.stl"
+  ]
+}

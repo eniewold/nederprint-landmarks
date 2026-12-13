@@ -1,0 +1,110 @@
+// Tweede Weteringdwarsstraat 41 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175830",
+  origin: [121093.69,486076.79],
+  groundHeight: 43.888,
+  groundSamplePoints: [[-2.175,-10.164],[-0.17,-10.556],[-4.18,-9.771],[-2.377,-11.194]],
+  groundNapM: 0.898,
+  parts: [
+  {
+    vertices: [
+      [-2.055,9.698,-0.55],
+      [5.927,7.959,-0.55],
+      [2.094,-9.629,-0.55],
+      [-5.926,-8.059,-0.55],
+      [4.575,1.753,-0.55],
+      [-3.46,3.256,-0.55],
+      [-3.115,4.838,-0.55],
+      [4.916,3.321,-0.55],
+      [4.916,3.321,3.125],
+      [5.927,7.959,3.183],
+      [4.575,1.753,10.081],
+      [4.916,3.321,10.049],
+      [-2.055,9.698,3.153],
+      [-3.115,4.838,3.092],
+      [-3.115,4.838,10.067],
+      [-3.46,3.256,13.226],
+      [-3.46,3.256,10.099],
+      [-5.926,-8.059,13.436],
+      [2.094,-9.629,13.419],
+      [4.575,1.753,13.208],
+    ],
+    faces: [
+      [5,2,3],
+      [0,7,6],
+      [7,0,1],
+      [2,5,4],
+      [4,6,7],
+      [6,4,5],
+      [1,9,8],
+      [8,7,1],
+      [8,11,10],
+      [4,7,8],
+      [8,10,4],
+      [13,0,6],
+      [0,13,12],
+      [13,14,8],
+      [11,8,14],
+      [16,5,3],
+      [16,17,15],
+      [17,16,3],
+      [0,12,1],
+      [9,1,12],
+      [18,3,2],
+      [3,18,17],
+      [16,15,19],
+      [19,10,16],
+      [10,19,18],
+      [2,4,10],
+      [10,18,2],
+      [13,6,5],
+      [13,16,14],
+      [16,13,5],
+      [13,8,12],
+      [9,12,8],
+      [15,17,18],
+      [18,19,15],
+      [10,11,14],
+      [14,16,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.926,-8.054],[2.094,-9.624]],
+    margin: 0.44,
+    bays: 3,
+    entrance: 0,
+    storeys: [[0.81,3.44,0.613],[4.22,6.34,0.613],[7.76,9.89,0.613],[10.66,12.78,0.613]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.38,
+    sill: false,
+    ledge: 3.68,
+  },
+  {
+    line: [[5.928,7.965],[-2.055,9.704]],
+    margin: 0.44,
+    bays: 3,
+    entrance: -1,
+    storeys: [[0.53,2.48,0.613]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "tweede-weteringdwarsstraat-41-amsterdam",
+  name: "Tweede Weteringdwarsstraat 41 (Amsterdam)",
+  description: "Tweede Weteringdwarsstraat 41 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00520/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002601?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

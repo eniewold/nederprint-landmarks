@@ -1,0 +1,108 @@
+// Verversstraat 32 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012171375",
+  origin: [121711.52,486849.38],
+  groundHeight: 44.259,
+  groundSamplePoints: [[3.634,-2.264],[4.4,-1.021],[2.867,-3.507],[4.527,-2.815]],
+  groundNapM: 1.269,
+  parts: [
+  {
+    vertices: [
+      [0.953,-4.053,-0.55],
+      [-4.066,-0.877,-0.55],
+      [-0.744,3.925,-0.55],
+      [4.019,0.917,-0.55],
+      [1.049,-3.592,-0.55],
+      [1.189,-3.687,-0.55],
+      [2.545,-1.321,-0.55],
+      [1.352,-3.133,-0.55],
+      [1.055,2.789,-0.55],
+      [2.545,-1.321,14.139],
+      [4.019,0.917,11.021],
+      [1.189,-3.687,11.275],
+      [1.049,-3.592,11.292],
+      [0.953,-4.053,11.267],
+      [1.055,2.789,11.731],
+      [1.055,2.789,10.873],
+      [-0.744,3.925,11.939],
+      [-4.066,-0.877,11.85],
+      [1.352,-3.133,11.302],
+      [-0.297,0.482,13.989],
+      [-0.297,0.482,11.67],
+      [-1.211,-1.078,11.629],
+      [0.69,2.166,11.714],
+    ],
+    faces: [
+      [1,7,4],
+      [4,5,0],
+      [8,1,2],
+      [6,8,3],
+      [1,6,7],
+      [1,4,0],
+      [6,1,8],
+      [3,10,6],
+      [9,6,10],
+      [4,12,11],
+      [11,5,4],
+      [5,11,13],
+      [13,0,5],
+      [2,16,15],
+      [15,8,2],
+      [14,15,16],
+      [8,15,3],
+      [10,3,15],
+      [17,2,1],
+      [2,17,16],
+      [13,1,0],
+      [1,13,17],
+      [7,18,12],
+      [12,4,7],
+      [6,9,18],
+      [18,7,6],
+      [19,20,21],
+      [20,19,22],
+      [14,22,15],
+      [12,18,21],
+      [13,11,12],
+      [14,16,22],
+      [20,22,16],
+      [13,12,21],
+      [17,20,16],
+      [17,13,21],
+      [21,20,17],
+      [15,22,10],
+      [9,10,22],
+      [19,9,22],
+      [18,19,21],
+      [19,18,9],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[1.048,-3.58],[4.017,0.93]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 0,
+    storeys: [[0.53,4.21,0.584],[5.29,7.65,0.58],[8.55,10.92,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 11.56,
+    sill: true,
+    ledge: 4.73,
+    top: {"center":2.7,"width":4.32,"peak":14.11,"eave":11.41,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "verversstraat-32-amsterdam",
+  name: "Verversstraat 32 (Amsterdam)",
+  description: "Verversstraat 32 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005281?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

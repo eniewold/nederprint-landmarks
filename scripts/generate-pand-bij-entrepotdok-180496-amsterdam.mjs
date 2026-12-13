@@ -1,6 +1,8 @@
-// Pand bij Entrepotdok (180496) in Amsterdam. RD-assen, lokale meters.
+// ARTIS · Gebogen verblijf aan het Entrepotdok (Amsterdam) in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { rokinBuilding } from "./rokin-zuid.mjs";
+import { closeRoofContacts } from "./stationsomgeving.mjs";
+import { dome, hull, prism } from "./efteling-kit.mjs";
 
 const survey = {
   id: "0363100012180496",
@@ -340,22 +342,152 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[6.94,5.148],[-4.944,10.863]],
-    margin: 0.24,
+    line: [[-14.455,0.219],[5.617,-11.353]],
+    storeys: [[0.63,2.23,0.75]],
     bays: 6,
-    entrance: 0,
-    storeys: [[0.53,2.19,0.72]],
-    depth: 0.36,
-    arch: 0.35,
-    crown: null,
-    sill: false,
-    ledge: null,
+    arch: 0.4708999967575074,
+    entrance: 3,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 3,
+  },
+  {
+    line: [[6.381,-10.189],[14.839,-14.419]],
+    storeys: [[0.63,2.96,0.75]],
+    bays: 2,
+    arch: 0.5951336790645563,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [3.3],
+    pilasters: 0,
+  },
+  {
+    line: [[-16.805,10.739],[-10.884,3.551]],
+    storeys: [[0.63,2.74,0.75]],
+    bays: 2,
+    arch: 0.5570512963282174,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [3.08],
+    pilasters: 0,
+  },
+  {
+    line: [[4.485,7.145],[-2.828,10.276]],
+    storeys: [[0.63,2.38,0.75]],
+    bays: 2,
+    arch: 0.4957877403059419,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[14.347,-8.826],[12.342,-2.914]],
+    storeys: [[0.63,2.32,0.75]],
+    bays: 1,
+    arch: 0.4853994133295372,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[14.839,-14.419],[14.347,-8.826]],
+    storeys: [[0.63,2.63,0.75]],
+    bays: 1,
+    arch: 0.5384653160398911,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [2.97],
+    pilasters: 0,
+  },
+  {
+    line: [[-11.856,11.475],[-16.805,10.739]],
+    storeys: [[0.63,2.48,0.75]],
+    bays: 1,
+    arch: 0.5128100072338179,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [2.82],
+    pilasters: 0,
+  },
+  {
+    line: [[-10.884,3.551],[-14.455,0.219]],
+    storeys: [[0.63,2.23,0.75]],
+    bays: 1,
+    arch: 0.4708999967575074,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[12.342,-2.914],[9.802,1.251]],
+    storeys: [[0.63,2.23,0.75]],
+    bays: 1,
+    arch: 0.4708637210470838,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[-7.106,11.265],[-11.856,11.475]],
+    storeys: [[0.63,2.31,0.75]],
+    bays: 1,
+    arch: 0.4851162774804355,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
+  },
+  {
+    line: [[9.802,1.251],[6.596,4.739]],
+    storeys: [[0.63,2.25,0.75]],
+    bays: 1,
+    arch: 0.4748943096020493,
+    entrance: -1,
+    margin: 0.44,
+    depth: 0.4,
+    bands: [],
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
-  slug: "pand-bij-entrepotdok-180496-amsterdam",
-  name: "Pand bij Entrepotdok (180496)",
-  description: "De gevel aan de waterzijde is circa 13,19 m breed. Het model heeft 6 vensterassen en 1 bouwlaag aan deze zijde.",
-  references: ["https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+// De vensterindeling volgt de geknikte rooilijn en de lage delen van het verblijf. Brede doorgangen zijn als blinde bogen opgenomen.
+const details = [
+];
+const building = rokinBuilding({
+  ...closeRoofContacts(survey, details),
+  ring: facades.flatMap(({ line }) => line),
 });
+facades.forEach((face, i) => {
+  const side = building.wall(2 * i, 2 * i + 1);
+  const { bays, storeys, entrance, margin, depth, bands, arch, pilasters } = face;
+  const pitch = (side.width - 2 * margin) / bays;
+  for (const [j, [low, high, ratio]] of storeys.entries()) {
+    for (let k=0; k<bays; k++) {
+      const door = j === 0 && k === entrance;
+      const x = margin + (k + 0.5) * pitch;
+      side.opening(x, pitch * ratio, door ? 0.12 : low, high, depth, j ? 0 : arch);
+    }
+  }
+  for(const z of bands) side.band(margin, side.width-margin, z-.52, z, .24);
+  if(pilasters) side.pilasters(pilasters, .58, storeys.at(-1)[1]+.23, .62);
+});
+await building.save(
+  "pand-bij-entrepotdok-180496-amsterdam",
+  "ARTIS · Gebogen verblijf aan het Entrepotdok (Amsterdam)",
+  "ARTIS · Gebogen verblijf aan het Entrepotdok in Amsterdam. De vensterindeling volgt de geknikte rooilijn en de lage delen van het verblijf. Brede doorgangen zijn als blinde bogen opgenomen.",
+  ["https://monumentenregister.cultureelerfgoed.nl/complexen/518277","https://www.artis.nl/media/lzdmmth0/capaciteiten-en-tarieven-2025.pdf","https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://service.pdok.nl/lv/bag/wfs/v2_0","https://service.pdok.nl/rws/ahn/wcs/v1_0","https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180496"],
+);

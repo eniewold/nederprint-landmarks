@@ -1,0 +1,54 @@
+{
+  "name": "Pand 12181288 (Amsterdam)",
+  "file": "pand-12181288-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122416.05,
+    487220.55
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.98,
+  "groundSamplePoints": [
+    [
+      1.415,
+      2.475
+    ],
+    [
+      4.07,
+      0.943
+    ],
+    [
+      -1.24,
+      4.007
+    ],
+    [
+      1.939,
+      3.385
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181288"
+  ],
+  "description": "Pand 12181288 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.99,
+    "highestPointM": 17.14
+  },
+  "sources": [
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181288"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "pand-12181288-amsterdam-1-1000.stl"
+  ]
+}

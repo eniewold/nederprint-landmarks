@@ -1,0 +1,111 @@
+// Eerste Leliedwarsstraat 4 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172611",
+  origin: [120628.64,487680.9],
+  groundHeight: 43.081,
+  groundSamplePoints: [[-7.311,-2.607],[-7.649,-1.656],[-6.974,-3.557],[-8.301,-2.958]],
+  groundNapM: 0.091,
+  parts: [
+  {
+    vertices: [
+      [-6.714,-0.248,-0.55],
+      [5.4,4.075,-0.55],
+      [6.648,0.285,-0.55],
+      [6.594,0.211,-0.55],
+      [-5.363,-4.049,-0.55],
+      [-2.063,-2.873,-0.55],
+      [-3.588,0.868,-0.55],
+      [6.021,2.191,-0.55],
+      [6.021,2.191,11.673],
+      [5.4,4.075,8.726],
+      [6.648,0.285,8.897],
+      [-5.363,-4.049,3.628],
+      [-2.063,-2.873,4.303],
+      [-2.947,-0.706,11.655],
+      [-2.947,-0.706,4.261],
+      [-2.063,-2.873,8.425],
+      [6.594,0.211,8.822],
+      [-6.714,-0.248,3.591],
+      [-3.588,0.868,4.23],
+      [-3.588,0.868,9.138],
+    ],
+    faces: [
+      [7,6,1],
+      [3,7,2],
+      [7,5,6],
+      [6,4,0],
+      [5,7,3],
+      [4,6,5],
+      [1,9,7],
+      [8,7,9],
+      [7,8,10],
+      [10,2,7],
+      [11,4,5],
+      [5,12,11],
+      [15,14,12],
+      [14,15,13],
+      [2,10,16],
+      [16,3,2],
+      [17,0,4],
+      [4,11,17],
+      [12,5,3],
+      [12,16,15],
+      [16,12,3],
+      [18,19,9],
+      [1,6,18],
+      [18,9,1],
+      [19,18,14],
+      [14,13,19],
+      [0,17,6],
+      [18,6,17],
+      [8,16,10],
+      [15,8,13],
+      [8,15,16],
+      [8,9,13],
+      [19,13,9],
+      [11,12,14],
+      [18,17,14],
+      [11,14,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[6.593,0.205],[5.399,4.069]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,2.95,0.72],[4.14,6.0,0.65],[7.01,8.86,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.5,
+    sill: false,
+    ledge: 3.47,
+    top: {"center":2.02,"width":2.96,"peak":11.92,"eave":9.35,"form":"hals","depth":0.17},
+  },
+  {
+    line: [[-6.715,-0.254],[-5.364,-4.055]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.02,0.72]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "eerste-leliedwarsstraat-4-amsterdam",
+  name: "Eerste Leliedwarsstraat 4 (Amsterdam)",
+  description: "Eerste Leliedwarsstraat 4 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00740/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002550?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

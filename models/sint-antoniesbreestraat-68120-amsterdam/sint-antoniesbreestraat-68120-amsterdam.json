@@ -1,0 +1,55 @@
+{
+  "name": "Sint Antoniesbreestraat 68–120 (Amsterdam)",
+  "file": "sint-antoniesbreestraat-68120-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121842.5,
+    487105.73
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.101,
+  "groundSamplePoints": [
+    [
+      -10.143,
+      18.588
+    ],
+    [
+      -12.736,
+      12.669
+    ],
+    [
+      -7.55,
+      24.508
+    ],
+    [
+      -16.149,
+      4.882
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012165560"
+  ],
+  "description": "Sint Antoniesbreestraat 68–120 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.111,
+    "highestPointM": 15.65
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005009?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012165560"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "sint-antoniesbreestraat-68120-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Zeedijk 109 (Amsterdam)",
+  "file": "zeedijk-109-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121847.27,
+    487429.21
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.96,
+  "groundSamplePoints": [
+    [
+      -6.982,
+      2.706
+    ],
+    [
+      -6.905,
+      3.786
+    ],
+    [
+      -7.06,
+      1.626
+    ],
+    [
+      -8.03,
+      2.781
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012172003"
+  ],
+  "description": "Zeedijk 109 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.97,
+    "highestPointM": 11.76
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/12/27/TMX7316010203-002356/pano_0003_000096/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012172003"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-109-amsterdam-1-1000.stl"
+  ]
+}

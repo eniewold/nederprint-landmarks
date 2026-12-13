@@ -1,0 +1,113 @@
+// Blankenstraat 135 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180848",
+  origin: [123888.57,487035.55],
+  groundHeight: 43.832,
+  groundSamplePoints: [[3.068,3.068],[5.195,0.952],[0.942,5.184],[3.809,3.812]],
+  groundNapM: 0.842,
+  parts: [
+  {
+    vertices: [
+      [2.129,-6.339,-0.55],
+      [-6.358,2.143,-0.55],
+      [-2.137,6.344,-0.55],
+      [2.671,1.538,-0.55],
+      [6.056,-1.809,-0.55],
+      [5.94,-1.962,-0.55],
+      [6.237,-2.252,-0.55],
+      [2.42,-6.051,-0.55],
+      [-4.085,4.405,-0.55],
+      [-6.358,2.143,13.027],
+      [2.129,-6.339,13.061],
+      [2.671,1.538,13.79],
+      [-2.137,6.344,13.785],
+      [6.056,-1.809,13.761],
+      [-4.085,4.405,17.414],
+      [2.42,-6.051,13.621],
+      [5.94,-1.962,14.012],
+      [6.237,-2.252,13.634],
+      [5.94,-1.962,14.188],
+      [5.641,-2.057,14.379],
+      [2.383,-2.071,17.43],
+    ],
+    faces: [
+      [3,7,0],
+      [3,1,8],
+      [8,2,3],
+      [3,4,5],
+      [7,5,6],
+      [1,3,0],
+      [7,3,5],
+      [9,1,0],
+      [0,10,9],
+      [2,12,3],
+      [11,3,12],
+      [3,11,13],
+      [13,4,3],
+      [8,14,12],
+      [12,2,8],
+      [1,9,8],
+      [14,8,9],
+      [10,0,7],
+      [7,15,10],
+      [4,13,5],
+      [16,5,13],
+      [16,18,17],
+      [6,5,17],
+      [16,17,5],
+      [15,7,6],
+      [6,17,15],
+      [16,19,18],
+      [9,10,20],
+      [20,14,9],
+      [15,20,10],
+      [14,20,11],
+      [11,12,14],
+      [16,13,19],
+      [20,19,11],
+      [13,11,19],
+      [15,17,19],
+      [19,20,15],
+      [18,19,17],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[2.129,-6.341],[6.369,-2.121]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,2.69,0.632],[3.88,5.57,0.632],[6.58,8.26,0.632],[9.27,10.95,0.632],[11.96,13.64,0.632]],
+    depth: 0.41,
+    arch: 0,
+    crown: 14.28,
+    sill: false,
+    ledge: 3.21,
+  },
+  {
+    line: [[6.369,-2.121],[-2.137,6.343]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,2.72,0.577],[3.91,5.62,0.577],[6.63,8.34,0.577],[9.35,11.06,0.577],[12.07,13.78,0.577]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "blankenstraat-135-amsterdam",
+  name: "Blankenstraat 135 (Amsterdam)",
+  description: "Blankenstraat 135 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00040/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

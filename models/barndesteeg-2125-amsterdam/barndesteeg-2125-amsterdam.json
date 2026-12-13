@@ -1,0 +1,56 @@
+{
+  "name": "Barndesteeg 21–25 (Amsterdam)",
+  "file": "barndesteeg-2125-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121765.67,
+    487285.66
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.825,
+  "groundSamplePoints": [
+    [
+      -6.324,
+      -16.17
+    ],
+    [
+      -11.007,
+      -13.608
+    ],
+    [
+      -1.642,
+      -18.733
+    ],
+    [
+      -6.828,
+      -17.091
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177900"
+  ],
+  "description": "Barndesteeg 21–25 in Amsterdam. 6 uitgewerkte gevels. De eerste gevel heeft 10 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.835,
+    "highestPointM": 15.58
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2020/04/21/TMX7316010203-001662/pano_0000_000265/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002478?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177900"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "barndesteeg-2125-amsterdam-1-1000.stl"
+  ]
+}

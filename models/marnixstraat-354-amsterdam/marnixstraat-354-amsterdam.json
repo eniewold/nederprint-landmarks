@@ -1,0 +1,56 @@
+{
+  "name": "Marnixstraat 354 (Amsterdam)",
+  "file": "marnixstraat-354-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120421.53,
+    486605.88
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.312,
+  "groundSamplePoints": [
+    [
+      7.974,
+      3.293
+    ],
+    [
+      8.442,
+      1.628
+    ],
+    [
+      7.506,
+      4.958
+    ],
+    [
+      8.984,
+      3.577
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174446"
+  ],
+  "description": "Marnixstraat 354 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 3 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.322,
+    "highestPointM": 20.55
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_10-31-52_00363/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174446"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-354-amsterdam-1-1000.stl"
+  ]
+}

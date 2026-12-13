@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 203 (Amsterdam)",
+  "file": "prinsengracht-203-12176546-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120892.28,
+    487821.67
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.29,
+  "groundSamplePoints": [
+    [
+      -2.868,
+      -4.973
+    ],
+    [
+      -0.443,
+      -6.353
+    ],
+    [
+      -5.293,
+      -3.593
+    ],
+    [
+      -3.387,
+      -5.886
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012176546"
+  ],
+  "description": "Prinsengracht 203 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.3,
+    "highestPointM": 11.67
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012176546"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-203-12176546-amsterdam-1-1000.stl"
+  ]
+}

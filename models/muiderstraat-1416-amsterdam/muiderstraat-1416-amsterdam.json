@@ -1,0 +1,56 @@
+{
+  "name": "Muiderstraat 14–16 (Amsterdam)",
+  "file": "muiderstraat-1416-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122235.41,
+    486723.62
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.236,
+  "groundSamplePoints": [
+    [
+      3.704,
+      6.553
+    ],
+    [
+      5.696,
+      5.41
+    ],
+    [
+      1.713,
+      7.697
+    ],
+    [
+      4.227,
+      7.464
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181872"
+  ],
+  "description": "Muiderstraat 14–16 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.246,
+    "highestPointM": 11.12
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_06-21-49_00621/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003826?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181872"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "muiderstraat-1416-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,111 @@
+// Leidsestraat 15 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012177450",
+  origin: [120962.03,486603.78],
+  groundHeight: 44.499,
+  groundSamplePoints: [[-7.546,9.86],[-6.321,10.797],[-8.771,8.922],[-6.908,9.026]],
+  groundNapM: 1.509,
+  parts: [
+  {
+    vertices: [
+      [8.538,-6.092,-0.55],
+      [3.639,-9.842,-0.55],
+      [-8.538,6.064,-0.55],
+      [-3.637,9.814,-0.55],
+      [3.426,0.585,-0.55],
+      [-1.509,-3.117,-0.55],
+      [-5.843,8.126,-0.55],
+      [1.07,-0.993,16.072],
+      [1.07,-0.993,5.288],
+      [2.341,0.053,5.279],
+      [2.341,0.053,13.336],
+      [-1.509,-3.117,5.306],
+      [3.639,-9.842,5.181],
+      [-8.538,6.064,11.069],
+      [-1.509,-3.117,11.088],
+      [3.426,0.585,5.268],
+      [3.426,0.585,11.362],
+      [-3.637,9.814,11.514],
+      [-5.843,8.126,16.133],
+      [8.538,-6.092,5.144],
+    ],
+    faces: [
+      [4,0,1],
+      [5,2,6],
+      [6,3,4],
+      [4,1,5],
+      [5,6,4],
+      [10,8,9],
+      [8,10,7],
+      [12,5,1],
+      [5,12,11],
+      [11,2,5],
+      [11,14,13],
+      [2,11,13],
+      [16,9,15],
+      [9,16,10],
+      [3,17,15],
+      [15,4,3],
+      [16,15,17],
+      [6,18,17],
+      [17,3,6],
+      [19,1,0],
+      [1,19,12],
+      [2,13,6],
+      [18,6,13],
+      [14,11,8],
+      [8,7,14],
+      [4,15,19],
+      [19,0,4],
+      [10,16,18],
+      [18,7,10],
+      [17,18,16],
+      [13,7,18],
+      [7,13,14],
+      [11,12,8],
+      [9,8,19],
+      [19,15,9],
+      [12,19,8],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.637,9.829],[-8.537,6.079]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.31,0.645],[4.39,6.22,0.58],[7.12,8.95,0.58],[9.85,11.68,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 12.32,
+    sill: true,
+    ledge: 3.83,
+    top: {"center":3.09,"width":5.09,"peak":17.73,"eave":12.17,"form":"hals","depth":0.17},
+  },
+  {
+    line: [[3.639,-9.828],[8.539,-6.078]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.48,0.645]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "leidsestraat-15-amsterdam",
+  name: "Leidsestraat 15 (Amsterdam)",
+  description: "Leidsestraat 15 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_00670/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004157?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

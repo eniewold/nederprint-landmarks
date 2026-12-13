@@ -1,0 +1,47 @@
+{
+  "name": "Koestraat 10 (Amsterdam)",
+  "file": "koestraat-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121705.98,
+    487230.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.537,
+  "groundSamplePoints": [
+    [
+      -4.228,
+      -10.752
+    ],
+    [
+      -5.951,
+      -7.522
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178460"
+  ],
+  "description": "Koestraat 10 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.547,
+    "highestPointM": 12.21
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004023?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178460"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "koestraat-10-amsterdam-1-1000.stl"
+  ]
+}

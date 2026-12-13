@@ -1,0 +1,110 @@
+// Rapenburg 75 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012181286",
+  origin: [122444.94,487158.22],
+  groundHeight: 44.773,
+  groundSamplePoints: [[-2.594,2.221],[-3.618,1.062],[-1.57,3.38],[-3.381,2.916]],
+  groundNapM: 1.783,
+  parts: [
+  {
+    vertices: [
+      [-0.408,-3.746,-0.55],
+      [-3.631,-1.005,-0.55],
+      [0.022,3.284,-0.55],
+      [0.118,3.204,-0.55],
+      [0.467,3.631,-0.55],
+      [3.653,1.025,-0.55],
+      [-2.169,-2.248,-0.55],
+      [-2.954,-0.211,-0.55],
+      [0.467,3.631,8.367],
+      [0.118,3.204,8.365],
+      [3.653,1.025,8.411],
+      [0.022,3.284,8.364],
+      [-2.954,-0.211,8.351],
+      [-3.631,-1.005,6.515],
+      [-2.169,-2.248,8.368],
+      [-2.169,-2.248,6.198],
+      [-0.408,-3.746,8.393],
+      [-2.083,-2.251,8.369],
+      [-2.083,-2.251,6.281],
+      [-2.686,-0.397,8.354],
+    ],
+    faces: [
+      [5,0,6],
+      [6,1,7],
+      [7,2,3],
+      [3,4,5],
+      [3,6,7],
+      [6,3,5],
+      [9,4,3],
+      [4,9,8],
+      [4,8,5],
+      [10,5,8],
+      [2,11,3],
+      [9,3,11],
+      [12,2,7],
+      [2,12,11],
+      [13,7,1],
+      [7,13,12],
+      [15,6,0],
+      [15,16,14],
+      [16,15,0],
+      [15,14,18],
+      [17,18,14],
+      [15,1,6],
+      [1,15,13],
+      [5,10,16],
+      [16,0,5],
+      [18,17,19],
+      [11,12,19],
+      [10,8,9],
+      [17,14,16],
+      [11,19,9],
+      [16,10,17],
+      [9,19,10],
+      [17,10,19],
+      [13,19,12],
+      [18,13,15],
+      [19,13,18],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.631,-0.991],[-0.408,-3.731]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.4,0.72],[4.59,6.7,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 7.34,
+    sill: false,
+    ledge: 3.92,
+  },
+  {
+    line: [[0.466,3.645],[-3.631,-0.991]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.56,0.646],[3.75,5.2,0.646],[6.21,7.67,0.646]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "rapenburg-75-amsterdam",
+  name: "Rapenburg 75 (Amsterdam)",
+  description: "Rapenburg 75 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004615?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

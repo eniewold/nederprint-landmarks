@@ -1,0 +1,55 @@
+{
+  "name": "Rozengracht 117 (Amsterdam)",
+  "file": "rozengracht-117-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120399.93,
+    487319.96
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.515,
+  "groundSamplePoints": [
+    [
+      -9.689,
+      21.007
+    ],
+    [
+      -6.461,
+      22.192
+    ],
+    [
+      -12.918,
+      19.822
+    ],
+    [
+      -10.051,
+      21.993
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174999"
+  ],
+  "description": "Rozengracht 117 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.525,
+    "highestPointM": 15.11
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174999"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-117-amsterdam-1-1000.stl"
+  ]
+}

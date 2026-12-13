@@ -1,0 +1,111 @@
+// Goudsbloemstraat 42 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172084",
+  origin: [120823.32,488237.04],
+  groundHeight: 43.398,
+  groundSamplePoints: [[1.412,-5.87],[0.176,-6.153],[2.648,-5.587],[1.647,-6.894]],
+  groundNapM: 0.408,
+  parts: [
+  {
+    vertices: [
+      [-1.36,-5.108,-0.55],
+      [-3.586,3.966,-0.55],
+      [1.358,5.169,-0.55],
+      [3.584,-3.976,-0.55],
+      [-1.183,4.551,-0.55],
+      [2.083,2.19,-0.55],
+      [2.759,-0.588,-0.55],
+      [1.07,-4.552,-0.55],
+      [1.07,-4.552,11.112],
+      [3.584,-3.976,7.597],
+      [2.759,-0.588,7.58],
+      [2.759,-0.588,9.957],
+      [1.034,-1.225,10.072],
+      [1.358,5.169,7.552],
+      [-1.183,4.551,11.118],
+      [2.083,2.19,7.567],
+      [2.083,2.19,9.966],
+      [0.306,1.692,10.082],
+      [-1.36,-5.108,7.317],
+      [-3.586,3.966,7.352],
+    ],
+    faces: [
+      [5,1,4],
+      [4,2,5],
+      [6,3,7],
+      [6,1,5],
+      [1,6,0],
+      [0,6,7],
+      [9,7,3],
+      [7,9,8],
+      [6,10,3],
+      [9,3,10],
+      [10,11,12],
+      [4,14,13],
+      [13,2,4],
+      [15,16,10],
+      [6,5,15],
+      [11,10,16],
+      [10,6,15],
+      [2,13,5],
+      [15,5,13],
+      [15,17,16],
+      [18,0,7],
+      [7,8,18],
+      [1,19,4],
+      [14,4,19],
+      [18,1,0],
+      [1,18,19],
+      [12,11,17],
+      [16,17,11],
+      [15,13,14],
+      [9,10,12],
+      [17,15,14],
+      [8,9,12],
+      [17,14,12],
+      [8,12,14],
+      [19,18,8],
+      [8,14,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.361,-5.12],[3.583,-3.988]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,4.43,0.552],[5.51,7.62,0.552]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.26,
+    sill: true,
+    ledge: 4.95,
+    top: {"center":2.54,"width":3.99,"peak":11.04,"eave":8.11,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[1.358,5.158],[-3.587,3.954]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,4.41,0.553],[5.49,7.59,0.553]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "goudsbloemstraat-42-amsterdam",
+  name: "Goudsbloemstraat 42 (Amsterdam)",
+  description: "Goudsbloemstraat 42 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01505/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003730?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

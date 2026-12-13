@@ -1,0 +1,56 @@
+{
+  "name": "Zeedijk 134 (Amsterdam)",
+  "file": "zeedijk-134-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121826.82,
+    487365.57
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.939,
+  "groundSamplePoints": [
+    [
+      8.813,
+      -0.982
+    ],
+    [
+      8.765,
+      0.21
+    ],
+    [
+      8.86,
+      -2.175
+    ],
+    [
+      9.862,
+      -0.941
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177933"
+  ],
+  "description": "Zeedijk 134 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.949,
+    "highestPointM": 16.83
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250108_1349_Track19_Sphere_00522/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005558?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177933"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "zeedijk-134-amsterdam-1-1000.stl"
+  ]
+}

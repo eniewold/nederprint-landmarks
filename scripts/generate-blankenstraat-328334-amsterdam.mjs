@@ -1,0 +1,110 @@
+// Blankenstraat 328–334 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012180853",
+  origin: [123892.75,487008.24],
+  groundHeight: 43.884,
+  groundSamplePoints: [[-4.156,4.085],[-4.956,3.291],[-3.355,4.879],[-4.895,4.831]],
+  groundNapM: 0.894,
+  parts: [
+  {
+    vertices: [
+      [4.775,-1.514,-0.55],
+      [1.646,-4.737,-0.55],
+      [-4.806,1.54,-0.55],
+      [-1.603,4.717,-0.55],
+      [4.129,-0.863,-0.55],
+      [3.502,-2.825,-0.55],
+      [-1.371,-1.802,-0.55],
+      [1.876,1.33,-0.55],
+      [3.054,0.183,-0.55],
+      [3.502,-2.825,13.123],
+      [3.502,-2.825,15.433],
+      [2.528,-0.348,15.395],
+      [-1.371,-1.802,16.925],
+      [1.646,-4.737,13.039],
+      [-4.806,1.54,13.674],
+      [-1.603,4.717,13.635],
+      [4.775,-1.514,15.472],
+      [4.129,-0.863,15.449],
+      [3.054,0.183,15.412],
+      [1.876,1.33,16.93],
+    ],
+    faces: [
+      [5,1,6],
+      [6,2,3],
+      [6,7,8],
+      [5,4,0],
+      [8,5,6],
+      [7,6,3],
+      [5,8,4],
+      [9,10,11],
+      [13,6,1],
+      [6,13,12],
+      [14,2,6],
+      [6,12,14],
+      [2,14,15],
+      [15,3,2],
+      [4,17,0],
+      [16,0,17],
+      [0,16,9],
+      [9,5,0],
+      [10,9,16],
+      [8,18,4],
+      [17,4,18],
+      [3,15,7],
+      [19,7,15],
+      [7,19,18],
+      [18,8,7],
+      [5,9,13],
+      [13,1,5],
+      [10,16,17],
+      [18,11,17],
+      [10,17,11],
+      [14,12,15],
+      [19,15,12],
+      [19,12,11],
+      [11,18,19],
+      [13,9,11],
+      [13,11,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-1.604,4.715],[-4.806,1.539]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.31,0.72],[4.5,6.77,0.65],[7.78,10.05,0.65],[11.06,13.32,0.65]],
+    depth: 0.41,
+    arch: 0,
+    crown: 13.96,
+    sill: false,
+    ledge: 3.83,
+  },
+  {
+    line: [[1.645,-4.739],[4.775,-1.515]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.2,0.72],[4.39,6.54,0.65],[7.55,9.71,0.65],[10.72,12.88,0.65]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "blankenstraat-328334-amsterdam",
+  name: "Blankenstraat 328–334 (Amsterdam)",
+  description: "Blankenstraat 328–334 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-10-01_07-53-31_00043/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002951?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

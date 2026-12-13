@@ -1,0 +1,56 @@
+{
+  "name": "Egelantiersstraat 97 (Amsterdam)",
+  "file": "egelantiersstraat-97-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120548.06,
+    487727.19
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.437,
+  "groundSamplePoints": [
+    [
+      -2.557,
+      7.743
+    ],
+    [
+      -0.431,
+      8.417
+    ],
+    [
+      -4.684,
+      7.069
+    ],
+    [
+      -2.875,
+      8.744
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168809"
+  ],
+  "description": "Egelantiersstraat 97 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.447,
+    "highestPointM": 16.21
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_07-31-54_00842/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002804?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168809"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "egelantiersstraat-97-amsterdam-1-1000.stl"
+  ]
+}

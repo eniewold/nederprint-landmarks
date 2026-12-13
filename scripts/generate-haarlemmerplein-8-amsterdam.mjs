@@ -1,0 +1,110 @@
+// Haarlemmerplein 8 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012172752",
+  origin: [120785.15,488632.82],
+  groundHeight: 44.608,
+  groundSamplePoints: [[-6.224,5.96],[-5.253,7.02],[-7.195,4.9],[-6.998,6.669]],
+  groundNapM: 1.618,
+  parts: [
+  {
+    vertices: [
+      [7.08,-2.938,-0.55],
+      [3.508,-7.257,-0.55],
+      [-7.17,2.931,-0.55],
+      [-7.12,3.011,-0.55],
+      [-3.351,7.121,-0.55],
+      [-3.284,7.171,-0.55],
+      [3.867,-6.822,-0.55],
+      [3.178,-6.942,-0.55],
+      [-7.17,2.931,15.592],
+      [3.178,-6.942,4.164],
+      [3.178,-6.942,15.569],
+      [3.573,-6.566,4.148],
+      [3.573,-6.566,15.567],
+      [3.508,-7.257,3.791],
+      [3.867,-6.822,3.829],
+      [-3.351,7.121,15.576],
+      [-7.12,3.011,15.591],
+      [-3.284,7.171,15.575],
+      [7.08,-2.938,15.553],
+      [3.867,-6.822,15.567],
+    ],
+    faces: [
+      [6,1,7],
+      [7,2,3],
+      [0,4,5],
+      [7,0,6],
+      [0,3,4],
+      [3,0,7],
+      [9,2,7],
+      [9,10,8],
+      [2,9,8],
+      [12,9,11],
+      [9,12,10],
+      [6,14,13],
+      [13,1,6],
+      [15,4,3],
+      [3,16,15],
+      [4,15,17],
+      [17,5,4],
+      [16,3,2],
+      [2,8,16],
+      [5,17,18],
+      [18,0,5],
+      [13,7,1],
+      [7,13,9],
+      [19,11,14],
+      [11,19,12],
+      [0,18,14],
+      [14,6,0],
+      [19,14,18],
+      [9,13,11],
+      [14,11,13],
+      [8,10,12],
+      [15,16,12],
+      [18,17,15],
+      [12,19,18],
+      [8,12,16],
+      [12,18,15],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.286,7.168],[-7.171,2.928]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,3.37,0.614],[4.45,6.39,0.58],[7.29,9.23,0.58],[10.13,12.06,0.58],[12.96,14.9,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 15.54,
+    sill: true,
+    ledge: 3.89,
+  },
+  {
+    line: [[3.506,-7.26],[7.079,-2.942]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,3.37,0.602],[4.45,6.38,0.58],[7.28,9.21,0.58],[10.11,12.04,0.58],[12.94,14.88,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "haarlemmerplein-8-amsterdam",
+  name: "Haarlemmerplein 8 (Amsterdam)",
+  description: "Haarlemmerplein 8 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_04-36-25_01993/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003782?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

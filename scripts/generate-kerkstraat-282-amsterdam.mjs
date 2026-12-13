@@ -1,0 +1,110 @@
+// Kerkstraat 282 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012179240",
+  origin: [121388.12,486193.74],
+  groundHeight: 44.845,
+  groundSamplePoints: [[1.74,6.853],[2.636,6.641],[0.845,7.065],[1.982,7.875]],
+  groundNapM: 1.855,
+  parts: [
+  {
+    vertices: [
+      [-0.362,5.976,-0.55],
+      [3.22,5.127,-0.55],
+      [1.203,-3.675,-0.55],
+      [-0.453,-3.296,-0.55],
+      [-1.307,-7.027,-0.55],
+      [-3.238,-6.585,-0.55],
+      [-2.336,-2.643,-0.55],
+      [0.492,-3.513,-0.55],
+      [-0.362,5.976,11.83],
+      [-2.336,-2.643,9.154],
+      [-2.336,-2.643,11.791],
+      [0.599,-3.151,9.129],
+      [0.599,-3.151,11.716],
+      [-3.238,-6.585,9.099],
+      [-1.307,-7.027,9.081],
+      [-0.453,-3.296,9.133],
+      [3.22,5.127,11.736],
+      [1.203,-3.675,11.697],
+      [0.492,-3.513,9.124],
+      [0.492,-3.513,11.715],
+    ],
+    faces: [
+      [3,0,1],
+      [1,2,7],
+      [3,4,5],
+      [0,3,6],
+      [1,7,3],
+      [6,3,5],
+      [9,0,6],
+      [9,10,8],
+      [0,9,8],
+      [12,9,11],
+      [9,12,10],
+      [14,5,4],
+      [5,14,13],
+      [3,15,14],
+      [14,4,3],
+      [0,8,16],
+      [16,1,0],
+      [13,6,5],
+      [6,13,9],
+      [1,16,17],
+      [17,2,1],
+      [18,3,7],
+      [3,18,15],
+      [18,7,2],
+      [18,17,19],
+      [17,18,2],
+      [19,11,18],
+      [11,19,12],
+      [13,14,15],
+      [18,11,15],
+      [9,13,15],
+      [9,15,11],
+      [8,10,12],
+      [17,16,12],
+      [12,19,17],
+      [8,12,16],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.22,5.115],[-0.362,5.964]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.81,3.4,0.72],[4.26,5.96,0.58],[6.98,8.68,0.58],[9.67,11.36,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.72,
+    sill: true,
+    ledge: 3.64,
+  },
+  {
+    line: [[-1.307,-7.04],[-0.453,-3.309]],
+    margin: 0.44,
+    bays: 1,
+    entrance: -1,
+    storeys: [[0.53,3.2,0.72],[4.28,5.9,0.58],[6.8,8.42,0.58]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "kerkstraat-282-amsterdam",
+  name: "Kerkstraat 282 (Amsterdam)",
+  description: "Kerkstraat 282 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_01234/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003990?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

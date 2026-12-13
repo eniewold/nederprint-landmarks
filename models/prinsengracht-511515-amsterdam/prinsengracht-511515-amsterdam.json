@@ -1,0 +1,55 @@
+{
+  "name": "Prinsengracht 511–515 (Amsterdam)",
+  "file": "prinsengracht-511515-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120695.33,
+    486926.98
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.509,
+  "groundSamplePoints": [
+    [
+      -5.044,
+      -1.792
+    ],
+    [
+      -11.122,
+      -1.328
+    ],
+    [
+      1.034,
+      -2.256
+    ],
+    [
+      4.708,
+      -2.816
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174124"
+  ],
+  "description": "Prinsengracht 511–515 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 11 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.519,
+    "highestPointM": 18.12
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004580?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012174124"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prinsengracht-511515-amsterdam-1-1000.stl"
+  ]
+}

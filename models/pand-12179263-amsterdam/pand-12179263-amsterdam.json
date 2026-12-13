@@ -1,0 +1,52 @@
+{
+  "name": "Pand 12179263 (Amsterdam)",
+  "file": "pand-12179263-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121371.24,
+    486178.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.186,
+  "groundSamplePoints": [
+    [
+      3.822,
+      -0.878
+    ],
+    [
+      4.326,
+      1.325
+    ],
+    [
+      3.317,
+      -3.081
+    ],
+    [
+      4.845,
+      -1.113
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012179263"
+  ],
+  "description": "Pand 12179263 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.196,
+    "highestPointM": 6.75
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://data.overheid.nl/dataset/83442-3d-basisvoorziening--3d-tiles-gebouwen"
+  ],
+  "attribution": "Kadaster, 3D Basisvoorziening, 3D Tiles Gebouwen (PDOK), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Dakgeometrie bewerkt en gevels gereconstrueerd.",
+  "printFiles": [
+    "pand-12179263-amsterdam-1-1000.stl"
+  ]
+}

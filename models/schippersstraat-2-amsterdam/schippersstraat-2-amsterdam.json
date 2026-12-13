@@ -1,0 +1,55 @@
+{
+  "name": "Schippersstraat 2 (Amsterdam)",
+  "file": "schippersstraat-2-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122213.58,
+    487407.95
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.827,
+  "groundSamplePoints": [
+    [
+      3.253,
+      -3.053
+    ],
+    [
+      3.86,
+      -2.418
+    ],
+    [
+      2.647,
+      -3.688
+    ],
+    [
+      4.013,
+      -3.778
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181937"
+  ],
+  "description": "Schippersstraat 2 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.837,
+    "highestPointM": 14.02
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004491?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181937"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "schippersstraat-2-amsterdam-1-1000.stl"
+  ]
+}

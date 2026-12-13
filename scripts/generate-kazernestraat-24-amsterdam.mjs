@@ -1,6 +1,6 @@
 // Kazernestraat 24 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012181677",
@@ -83,23 +83,47 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[6.599,2.429],[2.544,6.509]],
-    margin: 0.24,
-    bays: 3,
+    line: [[6.595,2.429],[2.541,6.509]],
+    bays: 2,
+    margin: 0.42,
     entrance: 1,
-    storeys: [[0.53,3.77,0.72],[4.85,7.0,0.58],[7.9,10.06,0.58],[10.96,13.11,0.58]],
-    depth: 0.36,
-    arch: 0,
-    crown: 13.75,
+    storeys: [[0.81,3.56,0.57,2,0.37],[4.58,6.73,0.57,2,0],[7.75,9.91,0.57,2,0],[10.93,13.08,0.57,2,0]],
+    depth: 0.41,
+    bands: [4.15,13.58],
     sill: true,
-    ledge: 4.29,
-    top: {"center":2.88,"width":4.67,"peak":16.14,"eave":13.6,"form":"tuit","depth":0.17},
+    pilasters: 0,
+  },
+  {
+    line: [[-4.502,-3.907],[-2.148,-6.273]],
+    bays: 1,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.81,3.26,0.57,1,0.37],[4.28,6.26,0.57,1,0],[7.28,9.27,0.57,1,0],[10.29,12.27,0.57,1,0],[13.29,15.28,0.57,1,0]],
+    depth: 0.29,
+    bands: [15.78],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[-6.925,-2.911],[-5.221,-4.622]],
+    bays: 1,
+    margin: 0.28,
+    entrance: -1,
+    storeys: [[0.81,3.31,0.57,1,0.37],[4.33,6.3,0.57,1,0],[7.32,9.29,0.57,1,0],[10.31,12.28,0.57,1,0]],
+    depth: 0.29,
+    bands: [12.78],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "kazernestraat-24-amsterdam",
   name: "Kazernestraat 24",
-  description: "De gevel aan de waterzijde is circa 5,75 m breed met tuitgevel. Het model heeft 3 vensterassen en 4 bouwlagen aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00585/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+  description: "De verdiepingen en venstermaten zijn per zichtbare gevel bepaald. Aan de achterzijde volgt het ritme de beschikbare breedte en dakvoet. Het model heeft 3 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00585/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00588/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_09-55-15_00581/equirectangular/panorama_4000.jpg"],
 });

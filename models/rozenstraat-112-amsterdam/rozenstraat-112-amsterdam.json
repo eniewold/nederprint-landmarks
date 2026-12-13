@@ -1,0 +1,55 @@
+{
+  "name": "Rozenstraat 112 (Amsterdam)",
+  "file": "rozenstraat-112-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120429.42,
+    487300.84
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.615,
+  "groundSamplePoints": [
+    [
+      -2.956,
+      6.556
+    ],
+    [
+      -4.27,
+      5.957
+    ],
+    [
+      -1.641,
+      7.156
+    ],
+    [
+      -3.391,
+      7.512
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012173491"
+  ],
+  "description": "Rozenstraat 112 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.625,
+    "highestPointM": 16.95
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012173491"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozenstraat-112-amsterdam-1-1000.stl"
+  ]
+}

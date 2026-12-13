@@ -1,0 +1,108 @@
+// Nieuwe Leliestraat 101 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012170041",
+  origin: [120482.6,487588.68],
+  groundHeight: 43.556,
+  groundSamplePoints: [[-2.57,6.346],[-3.615,5.971],[-1.525,6.721],[-2.925,7.334]],
+  groundNapM: 0.566,
+  parts: [
+  {
+    vertices: [
+      [-4.2,4.316,-0.55],
+      [-0.02,5.817,-0.55],
+      [4.388,-5.617,-0.55],
+      [2.338,-6.356,-0.55],
+      [1.302,-3.668,-0.55],
+      [-0.825,-4.435,-0.55],
+      [1.139,-3.726,-0.55],
+      [-2.072,5.08,-0.55],
+      [3.263,-2.701,-0.55],
+      [3.263,-2.701,11.606],
+      [3.263,-2.701,11.16],
+      [3.011,-2.807,11.608],
+      [1.099,-3.616,15.011],
+      [1.099,-3.616,11.623],
+      [-2.072,5.08,15.025],
+      [-4.2,4.316,11.541],
+      [1.302,-3.668,11.619],
+      [2.338,-6.356,11.547],
+      [4.388,-5.617,11.528],
+      [-0.825,-4.435,11.795],
+      [-0.02,5.817,11.449],
+      [1.139,-3.726,11.62],
+      [1.139,-3.726,15.011],
+    ],
+    faces: [
+      [7,5,0],
+      [7,1,8],
+      [4,2,3],
+      [5,7,6],
+      [4,7,8],
+      [2,4,8],
+      [6,7,4],
+      [10,11,9],
+      [12,13,11],
+      [0,15,7],
+      [14,7,15],
+      [17,4,3],
+      [4,17,16],
+      [18,3,2],
+      [3,18,17],
+      [15,0,5],
+      [5,19,15],
+      [7,14,20],
+      [20,1,7],
+      [21,5,6],
+      [21,22,19],
+      [5,21,19],
+      [13,12,22],
+      [22,21,13],
+      [16,6,4],
+      [6,16,21],
+      [10,9,18],
+      [2,8,10],
+      [10,18,2],
+      [1,20,10],
+      [10,8,1],
+      [12,14,15],
+      [12,19,22],
+      [19,12,15],
+      [16,17,11],
+      [13,21,16],
+      [9,11,18],
+      [18,11,17],
+      [13,16,11],
+      [14,12,11],
+      [10,20,11],
+      [14,11,20],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.024,5.826],[-4.203,4.325]],
+    margin: 0.44,
+    bays: 1,
+    entrance: 0,
+    storeys: [[0.53,3.31,0.72],[4.39,6.21,0.58],[7.11,8.94,0.58],[9.84,11.66,0.58]],
+    depth: 0.41,
+    arch: 0.35,
+    crown: 12.3,
+    sill: true,
+    ledge: 3.83,
+    top: {"center":2.22,"width":3.36,"peak":14.96,"eave":12.15,"form":"tuit","depth":0.17},
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "nieuwe-leliestraat-101-amsterdam",
+  name: "Nieuwe Leliestraat 101 (Amsterdam)",
+  description: "Nieuwe Leliestraat 101 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_00085/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003912?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

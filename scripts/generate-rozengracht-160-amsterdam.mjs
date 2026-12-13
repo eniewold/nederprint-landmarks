@@ -1,0 +1,111 @@
+// Rozengracht 160 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012167877",
+  origin: [120338.74,487354.93],
+  groundHeight: 43.431,
+  groundSamplePoints: [[3.949,1.604],[5.009,-0.993],[2.89,4.202],[4.922,2.001]],
+  groundNapM: 0.441,
+  parts: [
+  {
+    vertices: [
+      [4.82,-4.115,-0.55],
+      [-0.488,-6.452,-0.55],
+      [-4.85,4.237,-0.55],
+      [0.581,6.276,-0.55],
+      [2.281,-5.233,-0.55],
+      [-1.992,5.309,-0.55],
+      [1.283,4.557,-0.55],
+      [2.265,2.149,-0.55],
+      [2.281,-5.233,11.608],
+      [4.82,-4.115,7.322],
+      [-1.992,5.309,11.481],
+      [-4.85,4.237,6.686],
+      [0.581,6.276,7.237],
+      [-0.488,-6.452,6.857],
+      [1.283,4.557,7.251],
+      [1.283,4.557,9.574],
+      [0.106,3.53,9.537],
+      [2.265,2.149,7.271],
+      [2.265,2.149,9.571],
+      [0.921,1.566,9.535],
+    ],
+    faces: [
+      [7,4,1],
+      [7,5,6],
+      [5,3,6],
+      [4,7,0],
+      [5,7,2],
+      [2,7,1],
+      [9,4,0],
+      [4,9,8],
+      [2,11,5],
+      [10,5,11],
+      [5,10,12],
+      [12,3,5],
+      [11,2,1],
+      [1,13,11],
+      [3,12,6],
+      [14,6,12],
+      [14,16,15],
+      [7,17,0],
+      [9,0,17],
+      [14,15,17],
+      [7,6,14],
+      [18,17,15],
+      [17,7,14],
+      [13,1,4],
+      [4,8,13],
+      [17,18,19],
+      [18,15,16],
+      [16,19,18],
+      [8,10,11],
+      [11,13,8],
+      [14,12,16],
+      [9,17,19],
+      [10,8,19],
+      [10,16,12],
+      [9,19,8],
+      [19,16,10],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-0.489,-6.438],[4.819,-4.101]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.53,4.34,0.618],[5.42,7.45,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 8.09,
+    sill: true,
+    ledge: 4.86,
+    top: {"center":2.9,"width":4.72,"peak":11.38,"eave":7.94,"form":"tuit","depth":0.17},
+  },
+  {
+    line: [[4.819,-4.101],[0.58,6.289]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,4.31,0.546],[5.39,7.4,0.546]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "rozengracht-160-amsterdam",
+  name: "Rozengracht 160 (Amsterdam)",
+  description: "Rozengracht 160 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track18_Sphere_00208/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

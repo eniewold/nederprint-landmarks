@@ -1,0 +1,110 @@
+// Derde Weteringdwarsstraat 10–12 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012175087",
+  origin: [121087.4,486019.79],
+  groundHeight: 43.937,
+  groundSamplePoints: [[-1.211,-6.137],[-2.701,-5.848],[0.278,-6.426],[-1.411,-7.168]],
+  groundNapM: 0.947,
+  parts: [
+  {
+    vertices: [
+      [-2.032,5.391,-0.55],
+      [3.942,4.225,-0.55],
+      [2.024,-5.394,-0.55],
+      [-3.934,-4.239,-0.55],
+      [2.974,-0.631,-0.55],
+      [-3.012,0.427,-0.55],
+      [0.061,4.981,-0.55],
+      [1.795,4.644,-0.55],
+      [3.942,4.225,11.512],
+      [1.795,4.644,11.455],
+      [-3.012,0.427,15.499],
+      [-3.934,-4.239,11.37],
+      [2.024,-5.394,11.351],
+      [-2.032,5.391,11.354],
+      [1.795,4.644,13.506],
+      [1.885,2.149,13.462],
+      [2.974,-0.631,15.568],
+      [0.061,4.981,11.41],
+      [0.061,4.981,13.571],
+      [-0.058,2.377,13.534],
+    ],
+    faces: [
+      [5,4,2],
+      [2,3,5],
+      [5,0,6],
+      [4,7,1],
+      [6,4,5],
+      [4,6,7],
+      [7,9,1],
+      [8,1,9],
+      [11,5,3],
+      [5,11,10],
+      [12,3,2],
+      [3,12,11],
+      [13,0,5],
+      [5,10,13],
+      [14,15,9],
+      [4,16,12],
+      [12,2,4],
+      [0,13,6],
+      [17,6,13],
+      [17,18,14],
+      [7,6,17],
+      [17,14,9],
+      [9,7,17],
+      [18,17,19],
+      [1,8,4],
+      [16,4,8],
+      [10,11,12],
+      [12,16,10],
+      [14,18,19],
+      [19,15,14],
+      [17,13,19],
+      [8,9,15],
+      [10,19,13],
+      [16,8,15],
+      [19,10,16],
+      [16,15,19],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[3.943,4.229],[-2.031,5.395]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.58,3.76,0.639],[4.62,7.23,0.639],[8.24,10.85,0.639]],
+    depth: 0.41,
+    arch: 0,
+    crown: 11.77,
+    sill: false,
+    ledge: 4.23,
+  },
+  {
+    line: [[-3.933,-4.234],[2.025,-5.39]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.76,0.638],[3.95,5.67,0.638],[6.68,8.41,0.638],[9.42,11.14,0.638]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "derde-weteringdwarsstraat-1012-amsterdam",
+  name: "Derde Weteringdwarsstraat 10–12 (Amsterdam)",
+  description: "Derde Weteringdwarsstraat 10–12 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-14_05-25-22_00303/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002614?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

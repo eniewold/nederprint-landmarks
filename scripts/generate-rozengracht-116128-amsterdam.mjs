@@ -1,0 +1,116 @@
+// Rozengracht 116–128 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012174089",
+  origin: [120389.81,487376.75],
+  groundHeight: 43.49,
+  groundSamplePoints: [[4.67,-6.865],[0.839,-8.417],[8.5,-5.312],[5.064,-7.838]],
+  groundNapM: 0.5,
+  parts: [
+  {
+    vertices: [
+      [0.223,0.133,-0.55],
+      [9.604,3.572,-0.55],
+      [11.824,-2.521,-0.55],
+      [-3.499,-8.732,-0.55],
+      [-9.572,7.819,-0.55],
+      [-3.427,10.075,-0.55],
+      [-6.005,-1.9,-0.55],
+      [0.19,0.22,-0.55],
+      [-3.499,-8.732,9.588],
+      [11.824,-2.521,9.572],
+      [9.604,3.572,9.604],
+      [0.223,0.133,9.616],
+      [0.19,0.22,6.596],
+      [-3.427,10.075,6.587],
+      [-9.572,7.819,6.493],
+      [-6.005,-1.9,6.502],
+      [-6.005,-1.9,9.625],
+      [0.19,0.22,9.617],
+    ],
+    faces: [
+      [0,1,2],
+      [0,3,6],
+      [6,4,5],
+      [3,0,2],
+      [6,5,7],
+      [7,0,6],
+      [9,3,2],
+      [3,9,8],
+      [0,11,10],
+      [10,1,0],
+      [1,10,9],
+      [9,2,1],
+      [5,13,7],
+      [12,7,13],
+      [14,4,6],
+      [6,15,14],
+      [4,14,5],
+      [13,5,14],
+      [15,6,3],
+      [15,8,16],
+      [8,15,3],
+      [12,17,11],
+      [0,7,12],
+      [12,11,0],
+      [15,16,12],
+      [17,12,16],
+      [9,10,11],
+      [16,8,11],
+      [11,17,16],
+      [9,11,8],
+      [13,14,15],
+      [15,12,13],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-3.499,-8.719],[11.824,-2.508]],
+    margin: 0.44,
+    bays: 7,
+    entrance: 3,
+    storeys: [[0.53,2.97,0.58],[4.16,6.02,0.58],[7.03,8.9,0.58]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.54,
+    sill: false,
+    ledge: 3.49,
+  },
+  {
+    line: [[9.604,3.584],[0.222,0.146]],
+    margin: 0.44,
+    bays: 4,
+    entrance: -1,
+    storeys: [[0.53,2.97,0.587],[4.16,6.04,0.587],[7.05,8.92,0.587]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+  {
+    line: [[0.222,0.146],[-3.427,10.088]],
+    margin: 0.44,
+    bays: 5,
+    entrance: -1,
+    storeys: [[0.53,3.0,0.516],[4.19,5.91,0.516]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "rozengracht-116128-amsterdam",
+  name: "Rozengracht 116–128 (Amsterdam)",
+  description: "Rozengracht 116–128 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 7 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01403/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

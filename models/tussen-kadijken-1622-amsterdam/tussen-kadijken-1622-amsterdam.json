@@ -1,0 +1,57 @@
+{
+  "name": "Tussen Kadijken 16–22 (Amsterdam)",
+  "file": "tussen-kadijken-1622-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122820.48,
+    486936.35
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.873,
+  "groundSamplePoints": [
+    [
+      -7.319,
+      4.515
+    ],
+    [
+      -6.764,
+      5.442
+    ],
+    [
+      -7.874,
+      3.589
+    ],
+    [
+      -8.22,
+      5.055
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181554"
+  ],
+  "description": "Tussen Kadijken 16–22 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.883,
+    "highestPointM": 15.77
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00259/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005163?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/pand",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181554"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "tussen-kadijken-1622-amsterdam-1-1000.stl"
+  ]
+}

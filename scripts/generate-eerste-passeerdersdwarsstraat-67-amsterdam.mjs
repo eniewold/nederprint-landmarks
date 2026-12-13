@@ -1,0 +1,110 @@
+// Eerste Passeerdersdwarsstraat 67 (Amsterdam) in Amsterdam. RD-assen, lokale meters.
+// Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
+import { canalBuilding } from "./grachtenpand.mjs";
+
+const survey = {
+  id: "0363100012168833",
+  origin: [120550.77,486747.24],
+  groundHeight: 43.383,
+  groundSamplePoints: [[5.032,2.613],[4.454,3.725],[5.609,1.502],[5.964,3.098]],
+  groundNapM: 0.393,
+  parts: [
+  {
+    vertices: [
+      [-2.669,-4.215,-0.55],
+      [-5.008,0.216,-0.55],
+      [2.68,4.209,-0.55],
+      [4.99,-0.236,-0.55],
+      [3.284,-1.122,-0.55],
+      [0.533,3.095,-0.55],
+      [3.284,-1.122,9.35],
+      [3.284,-1.122,3.697],
+      [2.44,0.172,3.77],
+      [2.44,0.172,9.35],
+      [3.078,0.236,3.566],
+      [3.078,0.236,9.349],
+      [-5.008,0.216,9.361],
+      [-2.669,-4.215,9.361],
+      [0.533,3.095,9.351],
+      [0.533,3.095,3.935],
+      [0.752,2.759,9.35],
+      [0.752,2.759,3.916],
+      [4.99,-0.236,3.049],
+      [2.68,4.209,3.119],
+    ],
+    faces: [
+      [5,0,1],
+      [4,5,2],
+      [2,3,4],
+      [0,5,4],
+      [8,9,6],
+      [6,7,8],
+      [11,8,10],
+      [8,11,9],
+      [12,1,0],
+      [0,13,12],
+      [1,12,15],
+      [15,5,1],
+      [14,15,12],
+      [15,14,16],
+      [16,17,15],
+      [2,19,18],
+      [18,3,2],
+      [5,15,19],
+      [19,2,5],
+      [17,16,11],
+      [11,10,17],
+      [18,4,3],
+      [4,18,7],
+      [7,0,4],
+      [7,6,13],
+      [0,7,13],
+      [10,8,7],
+      [15,17,19],
+      [18,19,10],
+      [10,7,18],
+      [17,10,19],
+      [14,12,16],
+      [9,11,16],
+      [13,6,9],
+      [16,12,9],
+      [13,9,12],
+    ]
+  }
+  ],
+};
+
+// Meetlijnen met raamassen en vensterhoogten boven de straat.
+const facades = [
+  {
+    line: [[-5.008,0.221],[-2.67,-4.211]],
+    margin: 0.44,
+    bays: 2,
+    entrance: 1,
+    storeys: [[0.81,3.17,0.545],[4.04,5.84,0.545],[7.16,8.96,0.545]],
+    depth: 0.41,
+    arch: 0,
+    crown: 9.32,
+    sill: false,
+    ledge: 3.41,
+  },
+  {
+    line: [[4.989,-0.232],[2.679,4.214]],
+    margin: 0.44,
+    bays: 2,
+    entrance: -1,
+    storeys: [[0.53,2.56,0.545]],
+    depth: 0.34,
+    arch: 0,
+    crown: null,
+    sill: false,
+    ledge: null,
+  },
+];
+
+await canalBuilding(survey, facades, {
+  slug: "eerste-passeerdersdwarsstraat-67-amsterdam",
+  name: "Eerste Passeerdersdwarsstraat 67 (Amsterdam)",
+  description: "Eerste Passeerdersdwarsstraat 67 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01891/equirectangular/panorama_4000.jpg","https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002556?volgnummer=2","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
+});

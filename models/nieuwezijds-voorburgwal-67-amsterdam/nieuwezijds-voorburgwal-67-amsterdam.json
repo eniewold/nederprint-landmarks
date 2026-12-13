@@ -1,0 +1,57 @@
+{
+  "name": "Voormalige drukkerij De Tijd (Amsterdam)",
+  "file": "nieuwezijds-voorburgwal-67-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121356.73,
+    487624.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.899,
+  "groundSamplePoints": [
+    [
+      -23.197,
+      3.802
+    ],
+    [
+      -19.091,
+      8.117
+    ],
+    [
+      -27.302,
+      -0.514
+    ],
+    [
+      -23.957,
+      4.525
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168268"
+  ],
+  "description": "Voormalige drukkerij De Tijd, Nieuwezijds Voorburgwal 67 in Amsterdam. De drukkerij heeft een gelede straatwand met topgevel en een terugliggende dakopbouw. De langgerekte zijvleugels hebben brede vensters met horizontale banden.",
+  "realWorld": {
+    "groundNapM": 0.909,
+    "highestPointM": 23.18
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02490/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track01_Sphere_00086/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20250120_0926_Track01_Sphere_00091/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012168268"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwezijds-voorburgwal-67-amsterdam-1-1000.stl"
+  ]
+}

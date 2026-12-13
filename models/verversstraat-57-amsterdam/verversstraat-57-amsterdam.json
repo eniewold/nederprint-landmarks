@@ -1,0 +1,56 @@
+{
+  "name": "Verversstraat 57 (Amsterdam)",
+  "file": "verversstraat-57-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121761.06,
+    486900.63
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.151,
+  "groundSamplePoints": [
+    [
+      -3.667,
+      2.27
+    ],
+    [
+      -5.288,
+      0.047
+    ],
+    [
+      -2.046,
+      4.492
+    ],
+    [
+      -4.515,
+      2.888
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012178102"
+  ],
+  "description": "Verversstraat 57 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.161,
+    "highestPointM": 16.41
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2021/09/15/TMX7316010203-002310/pano_0001_000805/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000005281?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012178102"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "verversstraat-57-amsterdam-1-1000.stl"
+  ]
+}

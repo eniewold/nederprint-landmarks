@@ -1,0 +1,54 @@
+{
+  "name": "Reguliersbreestraat 18–22 (Amsterdam)",
+  "file": "reguliersbreestraat-1822-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121417.43,
+    486623.31
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.035,
+  "groundSamplePoints": [
+    [
+      6.686,
+      23.644
+    ],
+    [
+      -3.159,
+      28.393
+    ],
+    [
+      16.53,
+      18.896
+    ],
+    [
+      7.142,
+      24.59
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012168183"
+  ],
+  "description": "Reguliersbreestraat 18–22 in Amsterdam. 3 uitgewerkte gevels. De eerste gevel heeft 15 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.045,
+    "highestPointM": 21.04
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_03-28-47_01604/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004627?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "reguliersbreestraat-1822-amsterdam-1-1000.stl"
+  ]
+}

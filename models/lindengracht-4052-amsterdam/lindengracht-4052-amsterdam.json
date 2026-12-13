@@ -1,0 +1,56 @@
+{
+  "name": "Lindengracht 40–52 (Amsterdam)",
+  "file": "lindengracht-4052-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120899.72,
+    488207.12
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.504,
+  "groundSamplePoints": [
+    [
+      -1.944,
+      8.041
+    ],
+    [
+      -5.269,
+      7.239
+    ],
+    [
+      1.381,
+      8.844
+    ],
+    [
+      -2.19,
+      9.062
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012177555"
+  ],
+  "description": "Lindengracht 40–52 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 5 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.514,
+    "highestPointM": 11.58
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_06-23-16_01565/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004184?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012177555"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "lindengracht-4052-amsterdam-1-1000.stl"
+  ]
+}

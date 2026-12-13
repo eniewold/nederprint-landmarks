@@ -1,0 +1,55 @@
+{
+  "name": "Prins Hendrikkade 164 (Amsterdam)",
+  "file": "prins-hendrikkade-164-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122412.67,
+    487186.68
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.801,
+  "groundSamplePoints": [
+    [
+      2.059,
+      4.636
+    ],
+    [
+      -0.517,
+      6.704
+    ],
+    [
+      4.636,
+      2.567
+    ],
+    [
+      2.716,
+      5.454
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181222"
+  ],
+  "description": "Prins Hendrikkade 164 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 1.811,
+    "highestPointM": 12.52
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004577?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181222"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "prins-hendrikkade-164-amsterdam-1-1000.stl"
+  ]
+}

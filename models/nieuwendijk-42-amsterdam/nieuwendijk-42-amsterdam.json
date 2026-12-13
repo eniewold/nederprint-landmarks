@@ -1,0 +1,56 @@
+{
+  "name": "Nieuwendijk 42 (Amsterdam)",
+  "file": "nieuwendijk-42-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121514.51,
+    487905.04
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.425,
+  "groundSamplePoints": [
+    [
+      16.004,
+      4.166
+    ],
+    [
+      15.127,
+      5.366
+    ],
+    [
+      16.882,
+      2.966
+    ],
+    [
+      16.852,
+      4.785
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012180368"
+  ],
+  "description": "Nieuwendijk 42 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 2 raamassen.",
+  "realWorld": {
+    "groundNapM": 2.435,
+    "highestPointM": 17.85
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_06-42-40_02564/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000003873?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012180368"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "nieuwendijk-42-amsterdam-1-1000.stl"
+  ]
+}

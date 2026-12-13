@@ -1,0 +1,55 @@
+{
+  "name": "Plantage Muidergracht 39–43 (Amsterdam)",
+  "file": "plantage-muidergracht-3943-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    122536.7,
+    486579.31
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.939,
+  "groundSamplePoints": [
+    [
+      -2.551,
+      -4.451
+    ],
+    [
+      -6.157,
+      -2.395
+    ],
+    [
+      1.055,
+      -6.506
+    ],
+    [
+      -3.071,
+      -5.363
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012181365"
+  ],
+  "description": "Plantage Muidergracht 39–43 in Amsterdam. 4 uitgewerkte gevels. De eerste gevel heeft 6 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.949,
+    "highestPointM": 14.69
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004540?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012181365"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "plantage-muidergracht-3943-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Rozengracht 42 (Amsterdam)",
+  "file": "rozengracht-42-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120541.14,
+    487440.03
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.52,
+  "groundSamplePoints": [
+    [
+      -3.789,
+      10.207
+    ],
+    [
+      -2.699,
+      10.611
+    ],
+    [
+      -4.88,
+      9.804
+    ],
+    [
+      -4.154,
+      11.192
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170086"
+  ],
+  "description": "Rozengracht 42 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.53,
+    "highestPointM": 14.32
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2024/kempkes/Job_20241216_0911_Track02_Sphere_00027/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004424?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170086"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "rozengracht-42-amsterdam-1-1000.stl"
+  ]
+}

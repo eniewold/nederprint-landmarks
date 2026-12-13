@@ -1,0 +1,54 @@
+{
+  "name": "Rozenstraat 178–184 (Amsterdam)",
+  "file": "rozenstraat-178184-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120338.66,
+    487266.89
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.526,
+  "groundSamplePoints": [
+    [
+      6.361,
+      -8.522
+    ],
+    [
+      4.548,
+      -9.258
+    ],
+    [
+      8.175,
+      -7.785
+    ],
+    [
+      6.757,
+      -9.495
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012174284"
+  ],
+  "description": "Rozenstraat 178–184 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 0.536,
+    "highestPointM": 11.17
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-03_08-35-58_01272/equirectangular/panorama_4000.jpg",
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004425?volgnummer=2",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0"
+  ],
+  "attribution": "Kadaster (BAG) en Actueel Hoogtebestand Nederland. Dak gereconstrueerd uit hoogtemetingen binnen de pandcontour.",
+  "printFiles": [
+    "rozenstraat-178184-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Rembrandthuis (Amsterdam)",
+  "file": "jodenbreestraat-4-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121901.21,
+    486937.17
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 45.537,
+  "groundSamplePoints": [
+    [
+      5.699,
+      8.247
+    ],
+    [
+      7.586,
+      6.871
+    ],
+    [
+      3.812,
+      9.623
+    ],
+    [
+      6.318,
+      9.095
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012182907"
+  ],
+  "description": "Rembrandthuis, Jodenbreestraat 4 in Amsterdam. Aan de Jodenbreestraat zijn de middeningang, de brede benedenvensters en het driehoekige fronton tussen twee schoorstenen uitgewerkt. De langskap volgt de schuine kavel.",
+  "realWorld": {
+    "groundNapM": 2.547,
+    "highestPointM": 19.46
+  },
+  "sources": [
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-17_08-04-10_03574/equirectangular/panorama_4000.jpg",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012182907"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "jodenbreestraat-4-amsterdam-1-1000.stl"
+  ]
+}

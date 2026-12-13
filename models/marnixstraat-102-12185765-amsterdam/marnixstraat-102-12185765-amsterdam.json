@@ -1,0 +1,55 @@
+{
+  "name": "Marnixstraat 102 (Amsterdam)",
+  "file": "marnixstraat-102-12185765-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120392.92,
+    487989.93
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 44.602,
+  "groundSamplePoints": [
+    [
+      4.637,
+      -1.843
+    ],
+    [
+      4.373,
+      -2.512
+    ],
+    [
+      4.901,
+      -1.174
+    ],
+    [
+      5.614,
+      -2.228
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012185765"
+  ],
+  "description": "Marnixstraat 102 in Amsterdam. 1 uitgewerkte gevel. De eerste gevel heeft 1 raamas.",
+  "realWorld": {
+    "groundNapM": 1.612,
+    "highestPointM": 3.71
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000004272?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012185765"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "marnixstraat-102-12185765-amsterdam-1-1000.stl"
+  ]
+}

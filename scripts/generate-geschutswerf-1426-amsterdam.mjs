@@ -1,6 +1,6 @@
 // Geschutswerf 14–26 in Amsterdam. RD-assen, lokale meters.
 // AHN6, Actueel Hoogtebestand Nederland, DSM 0,5 m, via https://www.ahn.nl/dataroom, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Meetpunten bewerkt tot dakvlakken op de BAG-contour.
-import { canalBuilding } from "./grachtenpand.mjs";
+import { cityBlock } from "./centrumgevels.mjs";
 
 const survey = {
   id: "0363100012165818",
@@ -168,22 +168,102 @@ const survey = {
 // Meetlijnen met raamassen en vensterhoogten boven de straat.
 const facades = [
   {
-    line: [[-56.773,31.187],[-30.245,15.418]],
-    margin: 0.24,
-    bays: 10,
-    entrance: 5,
-    storeys: [[0.53,3.05,0.72]],
-    depth: 0.36,
-    arch: 0,
-    crown: 3.69,
+    line: [[-56.84,31.23],[-30.19,15.39]],
+    bays: 8,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.42,3.07,0.69,8,0]],
+    depth: 0.34,
+    bands: [3.57],
     sill: false,
-    ledge: null,
+    pilasters: 0,
+  },
+  {
+    line: [[19.96,-14.42],[46.32,-30.09]],
+    bays: 8,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.42,3.07,0.69,8,0]],
+    depth: 0.34,
+    bands: [3.57],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[-30.19,15.39],[-23.85,26.06]],
+    bays: 3,
+    margin: 0.54,
+    entrance: 1,
+    storeys: [[0.42,3.07,0.69,3,0]],
+    depth: 0.34,
+    bands: [3.57],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[52.67,-19.42],[26.3,-3.75]],
+    bays: 8,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.42,3.07,0.69,8,0]],
+    depth: 0.34,
+    bands: [3.57],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[26.3,-3.75],[19.96,-14.42]],
+    bays: 3,
+    margin: 0.54,
+    entrance: 1,
+    storeys: [[0.42,3.07,0.69,3,0]],
+    depth: 0.34,
+    bands: [3.57],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[46.32,-30.09],[52.67,-19.42]],
+    bays: 3,
+    margin: 0.54,
+    entrance: 1,
+    storeys: [[0.42,3.07,0.69,3,0]],
+    depth: 0.34,
+    bands: [3.57],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[-50.5,41.9],[-56.84,31.23]],
+    bays: 3,
+    margin: 0.54,
+    entrance: 1,
+    storeys: [[0.42,3.07,0.69,3,0]],
+    depth: 0.34,
+    bands: [3.57],
+    sill: false,
+    pilasters: 0,
+  },
+  {
+    line: [[-23.85,26.06],[-50.5,41.9]],
+    bays: 8,
+    margin: 0.54,
+    entrance: -1,
+    storeys: [[0.42,3.07,0.69,8,0]],
+    depth: 0.34,
+    bands: [3.57],
+    sill: false,
+    pilasters: 0,
   },
 ];
 
-await canalBuilding(survey, facades, {
+// Beide langgerekte loodsen zijn afzonderlijk voorzien van een reeks brede nissen en een eigen indeling op de koppen.
+const roof = [
+];
+
+await cityBlock(survey, facades, roof, {
   slug: "geschutswerf-1426-amsterdam",
   name: "Geschutswerf 14–26",
-  description: "De gevel aan de waterzijde is circa 30,86 m breed met een uitstekende daklijst. Het model heeft 10 vensterassen en 1 bouwlaag aan deze zijde.",
-  references: ["https://t1.data.amsterdam.nl/panorama/2016/06/07/TMX7315120208-000070/pano_0000_000286/equirectangular/panorama_4000.jpg"],
+  description: "Beide langgerekte loodsen zijn afzonderlijk voorzien van een reeks brede nissen en een eigen indeling op de koppen. Het model heeft 8 uitgewerkte gevelvlakken.",
+  references: ["https://t1.data.amsterdam.nl/panorama/2016/06/07/TMX7315120208-000070/pano_0000_000286/equirectangular/panorama_4000.jpg","https://api.ellipsis-drive.com/v3/ogc/wcs/22f5740b-1276-42e0-9d2d-dd2a9745e928?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&requestedEpsg=28992&CRS=EPSG:28992&COVERAGE=c936131a-2c4f-44ce-b321-a085c6c0ce3b&BBOX=123241,486570,123366,486663&WIDTH=250&HEIGHT=186&FORMAT=GeoTIFF","https://t1.data.amsterdam.nl/panorama/2016/06/07/TMX7315120208-000070/pano_0000_000285/equirectangular/panorama_4000.jpg","https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-19_07-14-50_00465/equirectangular/panorama_4000.jpg"],
 });

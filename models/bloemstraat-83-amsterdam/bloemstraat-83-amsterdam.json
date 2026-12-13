@@ -1,0 +1,55 @@
+{
+  "name": "Bloemstraat 83 (Amsterdam)",
+  "file": "bloemstraat-83-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120466.38,
+    487439.1
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 43.628,
+  "groundSamplePoints": [
+    [
+      -3.373,
+      -1.276
+    ],
+    [
+      -4.278,
+      1.033
+    ],
+    [
+      -2.467,
+      -3.586
+    ],
+    [
+      -4.35,
+      -1.66
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012170082"
+  ],
+  "description": "Bloemstraat 83 in Amsterdam. 2 uitgewerkte gevels. De eerste gevel heeft 4 raamassen.",
+  "realWorld": {
+    "groundNapM": 0.638,
+    "highestPointM": 11.17
+  },
+  "sources": [
+    "https://api.data.amsterdam.nl/v1/bag/openbareruimtes/0363300000002959?volgnummer=2",
+    "https://docs.3dbag.nl/en/copyright/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012170082"
+  ],
+  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "printFiles": [
+    "bloemstraat-83-amsterdam-1-1000.stl"
+  ]
+}
