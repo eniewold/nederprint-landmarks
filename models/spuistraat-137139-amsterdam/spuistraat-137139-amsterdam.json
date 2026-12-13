@@ -34,25 +34,35 @@
   "replacesBuildings": [
     "NL.IMBAG.Pand.0363100012167578"
   ],
-  "description": "Magna Plaza, Spuistraat 137–139 in Amsterdam. De centrale toren aan de Spuistraat heeft een ingesnoerde spits. De twee slankere torens aan de Nieuwezijds Voorburgwal, de hoekspitsen, rondbogen en verticaal gelede traveeën zijn apart opgebouwd.",
+  "description": "Het voormalige Hoofdpostkantoor aan de Nieuwezijds Voorburgwal, Raadhuisstraat en Spuistraat. De BAG-oorsprong en RD-assen zijn aangehouden. De twee open entreetorens, de hoge hoektoren, drie glaskappen en de straatgevels met boogramen zijn apart opgebouwd. Ornamenten en luifel zijn vereenvoudigd voor de print.",
   "realWorld": {
     "groundNapM": -0.269,
-    "highestPointM": 55.2
+    "highestPointM": 55.24,
+    "entranceTowersM": [
+      48.28,
+      46.38
+    ],
+    "frontRidgeM": 30.96
   },
   "sources": [
-    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00310/equirectangular/panorama_4000.jpg",
-    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00307/equirectangular/panorama_4000.jpg",
-    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00681/equirectangular/panorama_4000.jpg",
-    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00302/equirectangular/panorama_4000.jpg",
-    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00703/equirectangular/panorama_4000.jpg",
     "https://docs.3dbag.nl/en/copyright/",
     "https://creativecommons.org/licenses/by/4.0/",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167578",
     "https://service.pdok.nl/lv/bag/wfs/v2_0",
     "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
     "https://service.pdok.nl/rws/ahn/wcs/v1_0",
-    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012167578"
+    "https://monumentenregister.cultureelerfgoed.nl/monumenten/5989",
+    "https://www.amsterdam-monumentenstad.nl/database/grachtenboek_objecten.php?id=6289",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00310/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00307/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_04-42-37_00302/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00703/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00681/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00685/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00690/equirectangular/panorama_4000.jpg",
+    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-06-16_03-46-32_00697/equirectangular/panorama_4000.jpg"
   ],
-  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "attribution": "Bewerkte grondcontour © 3DBAG by tudelft3d and 3DGI (CC BY 4.0). Eigen reconstructie met BAG, PDOK, AHN en gemeentelijke panoramafoto’s van Amsterdam.",
   "printFiles": [
     "spuistraat-137139-amsterdam-1-1000.stl"
   ]
