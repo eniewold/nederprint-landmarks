@@ -8,7 +8,7 @@
 // boven de ingang. De vlakken zijn z = a u + b v + c, gefit op het
 // AHN-DSM (0,25 en 0,5 m) en op de BAG-contouren afgesneden. Het Mapbox-model
 // is niet gebruikt. Alle maten in het script zijn meters op ware grootte.
-// Uitvoer: een GLB in meters (Y omhoog, één node met de materiaalklasse in de
+// Uitvoer: een GLB in meters (Y omhoog, zeven nodes met de materiaalklasse in de
 // nodenaam) als catalogusbron voor de export en de kaart, plus een binaire STL
 // in millimeters op 1:<schaal>.
 //
@@ -25,9 +25,7 @@
 // Bronnen: PDOK BAG-panden 0344100000128112 (de hal) en 0344100000028153 (station
 // Maliebaan); AHN DSM/DTM 0,25 en 0,5 m (PDOK WCS): de dakvlakken, nok- en
 // goothoogtes en het maaiveld (NAP +2,7 tot +3,0 m); Wikipedia; PDOK luchtfoto.
-// Weggelaten: de dakramen en dakkapellen van nog geen 0,5 m, de zonnepanelen,
-// het perrondak achter het station (geen BAG-pand), de spoorlijnen met de
-// rijtuigen en locomotieven buiten de gebouwen en alle gevelreliëf.
+// Perronkappen, buitenterrein en gevelindeling volgens de bronnen in de README.
 import Module from "manifold-3d";
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -112,7 +110,6 @@ const BASE = -0.5;
 // BAG-contouren (u, v), op 0,3 m vereenvoudigd: de hal en station Maliebaan.
 const HALL_FOOTPRINT = [[89.9,28.5],[89.9,15.0],[41.1,-30.3],[26.7,-30.3],[12.2,-43.7],[-4.4,-43.7],[-4.4,-56.1],[-17.0,-56.1],[-26.3,-64.7],[-64.4,-49.4],[-81.7,-33.2],[-84.6,1.8],[-82.7,23.5],[-69.2,25.0],[-21.2,28.7]];
 const STATION_FOOTPRINT = [[91.0,70.2],[121.6,70.3],[121.6,56.7],[36.3,56.9],[36.3,70.4],[66.9,70.2],[66.8,77.7],[91.0,77.7]];
-const FOOTPRINTS = [HALL_FOOTPRINT, STATION_FOOTPRINT];
 
 // ---------- de museumhal ----------
 // Hoofddak: twee vlakken z = a u + b v + c (hoogte boven het maaiveld), gefit op het DSM
@@ -181,19 +178,494 @@ const stationParts = [
   hipRoof(HALL_HIP.u0, HALL_HIP.u1, HALL_HIP.v0, HALL_HIP.v1, HALL_HIP.eaveZ, HALL_HIP.pitch),
   ...BAY_RIDGES.map((ridgeU) => gableY(BAY.v0, BAY.v1, ridgeU, BAY.halfU, BAY.ridgeZ, BAY.pitch)),
 ];
-const body = Manifold.intersection([
-  Manifold.union([...hallParts, ...stationParts]),
-  Manifold.union(FOOTPRINTS.map((ring) => prism(ring, BASE - 1, 60))),
+// ---------- reliëf in de plaatselijke gevelassen ----------
+// De achterkant van de nis ligt lager. Daardoor steunt ook de kruin
+// van een rondboog bij 1:1000, zonder vlak plafond boven het venster.
+const union = (pieces) => Manifold.union(pieces);
+const cut = (part, tools) => part.subtract(union(tools));
+const seq = (count, fn) => Array.from({ length: count }, (_, i) => fn(i));
+function facade(a, b) {
+  const dx = b[0] - a[0],
+    dy = b[1] - a[1],
+    length = Math.hypot(dx, dy);
+  const place = (s) => s.rotate([0, 0, (Math.atan2(dy, dx) * 180) / Math.PI]).translate([...a, 0]);
+  // Gezien vanaf +Y in de lokale assen.
+  function niche(x, w, lo, hi, rise = 0, d = 0.39) {
+    return place(
+      Manifold.hull(
+        [
+          [-d, 0],
+          [0.45, 1.05],
+        ].flatMap(([y, dz]) => [
+          [x - w / 2, y, lo],
+          [x + w / 2, y, lo],
+          ...seq(rise ? 13 : 2, (i) => {
+            const angle = (Math.PI * i) / (rise ? 12 : 1);
+            return [x + (w / 2) * Math.cos(angle), y, hi - rise + rise * Math.sin(angle) + dz];
+          }),
+        ]),
+      ),
+    );
+  }
+  const course = (z, reach = 0.38, thickness = 0.32) =>
+    place(
+      profileX(
+        [
+          [-0.3, z - 0.07],
+          [reach, z + reach + 0.39],
+          [reach, z + reach + 0.39 + thickness],
+          [-0.3, z + reach + 0.39 + thickness],
+        ],
+        0,
+        length,
+      ),
+    );
+  return { length, niche, course, place };
+}
+// Trechtervormige kapitelen dragen de kap in twee richtingen.
+// Alle vier de zijden groeien per laag minder dan de laaghoogte.
+function colonnade(x0, x1, y0, y1, n, m, z, top, leg = 1.18) {
+  const dx = (x1 - x0) / n,
+    dy = (y1 - y0) / m;
+  const neck = z - (Math.max(dx, dy) - leg) * 0.55;
+  return union([
+    box(x0, x1, y0, y1, z, top),
+    ...seq(n, (i) =>
+      seq(m, (j) => {
+        const x = x0 + i * dx,
+          y = y0 + j * dy;
+        const post = box(
+          x + (dx - leg) / 2,
+          x + (dx + leg) / 2,
+          y + (dy - leg) / 2,
+          y + (dy + leg) / 2,
+          BASE,
+          neck,
+        );
+        const head = Manifold.hull([
+          box(
+            x + (dx - leg) / 2,
+            x + (dx + leg) / 2,
+            y + (dy - leg) / 2,
+            y + (dy + leg) / 2,
+            neck - 0.09,
+            neck,
+          ),
+          box(x, x + dx, y, y + dy, z, z + 0.08),
+        ]);
+        return union([post, head]);
+      }),
+    ).flat(),
+  ]);
+}
+const wall = (parts, ring) => Manifold.intersection([union(parts), prism(ring, BASE - 1, 60)]);
+
+// ---------- Maliebaanstation ----------
+const station = wall(stationParts, STATION_FOOTPRINT);
+const ornament = [],
+  openings = [];
+const front = facade([0, 77.7], [1, 77.7]);
+for (const x of [70, 75.45, 78.95, 82.45, 87.9]) {
+  openings.push(
+    front.niche(x, 2.25, Math.abs(x - STATION_AXIS) < 4 ? 0.03 : 1, 4.55, 1.12),
+    front.niche(x, 2.03, 6.72, 10.43, 1.01),
+  );
+}
+// Op de gevel een cirkel, in de diepte versmalt de uitsparing
+// onder 40 graden zodat de bovenzijde zichzelf draagt.
+const oculus = (x, y, z, r) =>
+  Manifold.cylinder(0.58, r - 0.43, r + 0.29, 24)
+    .rotate([-90, 0, 0])
+    .translate([x, y - 0.35, z]);
+for (const x of BAY_RIDGES) openings.push(oculus(x, 77.7, 13.27, 0.68));
+for (const x of [67.45, 72.7, 85.2, 90.45]) ornament.push(box(x - 0.51, x + 0.51, 77.39, 78, BASE, 12.2));
+const centralLintel = facade([66.9, 77.7], [91, 77.7]);
+ornament.push(centralLintel.course(5.03, 0.28), centralLintel.course(11.45, 0.29, 0.47));
+for (const [a, b] of [
+  [
+    [36.3, 70.4],
+    [66.9, 70.2],
+  ],
+  [
+    [91, 70.2],
+    [121.6, 70.3],
+  ],
+]) {
+  const f = facade(a, b);
+  for (let i = 0; i < 8; i++) openings.push(f.niche(((i + 0.5) * f.length) / 8, 2.05, 0.95, 4.36, 1.02));
+  ornament.push(f.course(5.18, 0.34, 0.45), f.place(box(0, f.length, -0.23, 0.25, BASE, 0.74)));
+}
+for (const x of [36.3, 121.6]) {
+  const f = facade(
+    ...(x < 70
+      ? [
+          [x, 56.9],
+          [x, 70.4],
+        ]
+      : [
+          [x, 70.3],
+          [x, 56.7],
+        ]),
+  );
+  for (const t of [0.22, 0.5, 0.78]) openings.push(f.niche(f.length * t, 2, 1.05, 4.52, 1));
+  openings.push(f.niche(6.7, 1.35, 6.23, 6.93, 0.65));
+}
+const back = facade([121.6, 56.8], [36.3, 56.8]);
+for (let i = 0; i < 22; i++)
+  openings.push(back.niche(((i + 0.5) * 85.3) / 22, 2.12, i % 3 === 0 ? 0.8 : 1.65, 4.49, 1));
+for (const x of [74.9, 78.95, 83]) openings.push(back.niche(121.6 - x, 2.17, 8.52, 11.38, 1.08));
+for (const x of [71.95, 85.95]) {
+  const side = facade(
+    ...(x < 80
+      ? [
+          [x, 56.8],
+          [x, 70],
+        ]
+      : [
+          [x, 70],
+          [x, 56.8],
+        ]),
+  );
+  for (const s of [2.28, 6.6, 10.92]) openings.push(side.niche(s, 2.05, 9.52, 11.61, 0.98));
+}
+const porch = colonnade(CANOPY.u0, CANOPY.u1, 77.52, CANOPY.v1, 4, 1, CANOPY.z0, CANOPY.z1, 1.12);
+// Het uurwerk in de balustrade van de luifel, vereenvoudigd tot een medaillon.
+const clock = Manifold.cylinder(1.13, 1.12, 1.12, 24).rotate([-90, 0, 0]).translate([78.95, 81.67, 6.17]);
+const dial = oculus(78.95, 82.8, 6.17, 0.71);
+const portico = union([porch, clock]).subtract(dial);
+// Kap boven het eerste perron, met doorgaande verhoogde glazen nok.
+const platform = union([
+  box(-7.8, 122.4, 48.94, 56.95, BASE, 0.89),
+  box(-7.8, 36.64, 56.6, 62.76, BASE, 0.89),
+  colonnade(-7.8, 122.4, 49.12, 56.95, 24, 2, 5.47, 6.51),
+  colonnade(-7.8, 36.64, 56.6, 62.76, 8, 1, 5.47, 6.51),
+  profileX(
+    [
+      [53.3, 6.38],
+      [54.95, 7.66],
+      [56.6, 6.38],
+    ],
+    -7.8,
+    122.4,
+  ),
 ]);
-// De luifel steekt buiten de BAG-contour uit en komt na het afsnijden bij het gebouw.
-const canopy = box(CANOPY.u0, CANOPY.u1, CANOPY.v0, CANOPY.v1, CANOPY.z0, CANOPY.z1);
-const complex = Manifold.union([body, canopy]);
-const nodes = [["building:spoorwegmuseum", complex]];
-const all = complex;
-// Alleen de onderkant van de luifel hangt vlakker dan 45 graden.
-const OVERHANG_OK = (z, p) =>
-  Math.abs(z - CANOPY.z0) < 1e-3 &&
-  p.every(([x, y]) => x > CANOPY.u0 - 1e-3 && x < CANOPY.u1 + 1e-3 && y > CANOPY.v0 - 1e-3 && y < CANOPY.v1 + 1e-3);
+const headhouse = union([cut(station, openings), ...ornament, portico, platform]);
+
+// ---------- Museumhal ----------
+// Gevelritme langs élke zijde van de geknikte hal. Het dak volgt het
+// oorspronkelijke AHN-profiel, inclusief de vlakkere techniekvolumes.
+const hallCuts = [];
+for (let i = 0; i < HALL_FOOTPRINT.length; i++) {
+  const a = HALL_FOOTPRINT[(i + 1) % HALL_FOOTPRINT.length],
+    b = HALL_FOOTPRINT[i];
+  const f = facade(b, a);
+  if (i === 0) continue; // open aanbouw onder doorlopend vlak
+  const n = Math.max(1, Math.round(f.length / 5.45));
+  for (let j = 0; j < n; j++) {
+    const s = (j + 0.5) / n,
+      v = b[1] + (a[1] - b[1]) * s;
+    const high = Math.min(6.24, 8.32 - 0.089 * Math.abs(v));
+    const door = (i === 14 && [2, 3, 14, 17].includes(j)) || (i === 10 && j === 3) || (i === 1 && j === 4);
+    hallCuts.push(f.niche(f.length * s, f.length / n - 1.28, door ? 0.08 : 1.04, high, 0, 0.4));
+  }
+}
+// De kap aan de noordoostkop loopt nog 33 m door boven de opstelsporen.
+const extension = Manifold.intersection([
+  colonnade(89.68, 123.45, 16.05, 29.4, 6, 3, 6.62, 9.5, 1.25),
+  below(box(89.6, 124, 16, 30, BASE - 1, 10), HALL_ROOF_NORTH),
+]);
+const roofLights = [];
+for (let i = 0; i < 24; i++) {
+  const u = -77.5 + 5.88 * i;
+  for (const v of [-1.6, 4.6]) roofLights.push(box(u, u + 4.72, v - 0.62, v + 0.62, 9.42, 10.7));
+}
+const shed = union([cut(wall(hallParts, HALL_FOOTPRINT), hallCuts), extension, ...roofLights]);
+// ---------- Buitenterrein en dienstgebouwen ----------
+function cabins(length, width, height, pitch, count) {
+  const block = gableX(-length / 2, length / 2, 0, width / 2, height, pitch);
+  const cuts = [];
+  for (const sign of [-1, 1]) {
+    const f = facade([0, (sign * width) / 2], [sign, (sign * width) / 2]);
+    for (let i = 0; i < count; i++)
+      cuts.push(
+        f.niche(
+          -length / 2 + ((i + 0.5) * length) / count,
+          1.53,
+          i === 0 ? 0.1 : 1.04,
+          height - (width / 2) * pitch - 1.11,
+          0.41,
+        ),
+      );
+    const end = facade([(sign * length) / 2, 0], [(sign * length) / 2, -sign]);
+    cuts.push(end.niche(0, 1.67, 0.08, height - (width / 2) * pitch - 1.05, 0.64));
+  }
+  return cut(block, cuts);
+}
+const at = (s, x, y, angle = 0) => s.rotate([0, 0, angle]).translate([x, y, 0]);
+// De losse woning aan de zuidkant van de draaischijf.
+const house = at(
+  union([cabins(12.1, 7.73, 7.52, 0.65, 4), box(1.7, 2.95, 0.7, 1.9, 5, 8.35)]),
+  -115.24,
+  9.7,
+  -52.6,
+);
+const pit = [-97.72, -0.62];
+const table = union([
+  cylinder(pit, 11.38, BASE, 0.54, 72),
+  cylinder(pit, 11.38, BASE, 1.16, 72).subtract(cylinder(pit, 10.36, BASE - 0.3, 2, 72)),
+  at(box(-10.56, 10.56, -1.69, 1.69, BASE, 1.42), ...pit, -18),
+  at(box(5.52, 8.33, 1.4, 3.54, 0.34, 3.48), ...pit, -18),
+]);
+// Seinhuis T. De bedieningsruimte rust op een smallere gemetselde voet.
+const signalCuts = [];
+for (const s of [-1, 1]) {
+  const side = facade([0, 2.2 * s], [s, 2.2 * s]);
+  for (const x of [-2.4, 0, 2.4]) signalCuts.push(side.niche(x, 1.43, 4.68, 6.42));
+  const end = facade([s * 3.65, 0], [s * 3.65, -s]);
+  for (const x of [-1.04, 1.04]) signalCuts.push(end.niche(x, 1.1, 4.68, 6.42));
+  signalCuts.push(facade([0, s * 1.72], [s, s * 1.72]).niche(0, 1.28, 0.65, 2.32, 0.42));
+}
+const signal = at(
+  cut(
+    union([
+      box(-3.17, 3.17, -1.72, 1.72, BASE, 3.47),
+      Manifold.hull([box(-3.17, 3.17, -1.72, 1.72, 3.21, 3.36), box(-3.65, 3.65, -2.2, 2.2, 3.95, 4.1)]),
+      gableX(-3.65, 3.65, 0, 2.2, 8.68, 0.56).intersect(box(-4, 4, -3, 3, 4, 9)),
+      // Trap met dicht traplichaam op kaartschaal
+      profileY(
+        [
+          [-3.29, BASE],
+          [3.46, BASE],
+          [3.46, 0.31],
+          [-2.23, 4.15],
+          [-3.29, 4.15],
+        ],
+        -3.23,
+        -1.44,
+      ),
+    ]),
+    signalCuts,
+  ),
+  169.55,
+  4.86,
+  22.4,
+);
+
+// Oplopende bouwhoogten naast de noordvleugel van het station.
+const annexe = wall(
+  [
+    box(146, 167, 57, 84, BASE, 4.01),
+    box(147, 167, 61, 81, BASE, 4.9),
+    box(146, 159, 61.1, 71.69, BASE, 7.46),
+    box(158.25, 166.1, 61.1, 75.4, BASE, 10.46),
+  ],
+  [
+    [147.6, 69.1],
+    [147.7, 57.7],
+    [166.1, 57.6],
+    [166, 75.2],
+    [159.7, 79.9],
+    [157.6, 79.9],
+    [157.6, 81],
+    [152.6, 80.9],
+    [152.6, 82.9],
+    [150.1, 83],
+    [149.9, 71.6],
+    [147.6, 71.6],
+    [147.6, 70.3],
+    [146.5, 70.3],
+    [146.5, 69.1],
+  ],
+);
+const serviceCuts = [];
+for (const [a, b, n, top] of [
+  [[166.1, 57.6], [147.7, 57.7], 6, 2.91],
+  [[166, 75.2], [166.1, 61.1], 4, 8.8],
+  [[147.7, 61.1], [147.6, 69.1], 2, 5.97],
+  [[147.6, 71.6], [158.25, 71.6], 3, 6.12],
+  [[166.1, 61.1], [158.25, 61.1], 2, 9.04],
+  [[158.25, 61.1], [147.7, 61.1], 3, 6.26],
+]) {
+  const f = facade(a, b);
+  for (let i = 0; i < n; i++)
+    serviceCuts.push(
+      f.niche(((i + 0.5) * f.length) / n, 1.84, top > 8 ? 5.18 : top > 5 ? 3.14 : 0.16, top, 0.64),
+    );
+}
+const outbuildings = union([
+  cut(annexe, serviceCuts),
+  at(cabins(8.15, 5.12, 5.09, 0.46, 3), 138.12, 68.71),
+  at(cabins(10.21, 6.56, 8.47, 0.66, 3), 142.58, 79.57, 52.7),
+  cut(
+    box(130.2, 143.8, 57.55, 61.2, BASE, 4.02),
+    seq(4, (i) => facade([143.8, 57.55], [130.2, 57.55]).niche(1.7 + 3.4 * i, 2, 0.28, 2.83)),
+  ),
+]);
+// Waaiergebouw bij het smalspoor, met het lagere gebogen front.
+const fanRing = [
+  [27.5, -89.1],
+  [32.5, -69.7],
+  [30.1, -69.9],
+  [32.5, -64.9],
+  [25.1, -63.8],
+  [18.3, -64.4],
+  [12, -66.5],
+  [6.4, -69.7],
+  [5.6, -68.6],
+  [1.9, -71.4],
+  [3, -72.9],
+  [-1, -78.1],
+  [6.1, -79],
+  [4.2, -80.4],
+  [10.3, -81.1],
+  [7.9, -85.5],
+  [22.3, -88.1],
+  [21.9, -90.2],
+  [24.5, -90.6],
+  [24.9, -88.6],
+];
+const fanCuts = [];
+for (let i = 3; i < 7; i++) {
+  const f = facade(fanRing[i + 1], fanRing[i]);
+  for (const s of [0.26, 0.74]) fanCuts.push(f.niche(s * f.length, 1.95, 0.26, 2.4));
+}
+const fan = union([
+  cut(prism(fanRing, BASE, 3.34), fanCuts),
+  prism(
+    [
+      [27.5, -89.1],
+      [32.4, -69.9],
+      [25, -67],
+      [17, -68.4],
+      [9.2, -72],
+      [10.3, -81.1],
+      [7.9, -85.5],
+    ],
+    BASE,
+    4.74,
+  ),
+  // Schuine dakligger boven het waaiervormige grondplan.
+  at(
+    profileY(
+      [
+        [-11, 4.49],
+        [11, 4.49],
+        [11, 5.45],
+        [-11, 7.28],
+      ],
+      -0.57,
+      0.57,
+    ),
+    18.6,
+    -77.7,
+    41.8,
+  ),
+]);
+
+// ---------- Eilandperron en museummaterieel ----------
+// Een rijtuig heeft een bol dak, verdiept vensterlint en ingesprongen koppen.
+function coach(length) {
+  const half = length / 2;
+  const body = profileX(
+    [
+      [-1.53, BASE],
+      [1.53, BASE],
+      [1.53, 3.23],
+      [1.17, 3.69],
+      [0.51, 3.91],
+      [-0.51, 3.91],
+      [-1.17, 3.69],
+      [-1.53, 3.23],
+    ],
+    -half,
+    half,
+  );
+  const windows = [];
+  for (const s of [-1, 1]) {
+    const side = facade([0, s * 1.53], [s, s * 1.53]);
+    const n = Math.floor(length / 2.39);
+    for (let i = 0; i < n; i++)
+      windows.push(side.niche(((i + 0.5) * length) / n - half, 1.42, i === 0 ? 0.61 : 1.51, 2.41, 0, 0.32));
+    windows.push(facade([s * half, 0], [s * half, -s]).niche(0, 1.12, 0.42, 2.36));
+  }
+  return cut(body, windows);
+}
+const engine = union([
+  box(-7.3, 7.3, -1.47, 1.47, BASE, 1.5),
+  profileX(
+    [
+      [-1, 1.32],
+      [1, 1.32],
+      [1.26, 1.78],
+      [1.26, 2.61],
+      [0.87, 3.05],
+      [0, 3.34],
+      [-0.87, 3.05],
+      [-1.26, 2.61],
+      [-1.26, 1.78],
+    ],
+    -4.1,
+    6.99,
+  ),
+  cut(
+    gableX(-7.24, -3.55, 0, 1.57, 4.36, 0.27),
+    [-1, 1].map((s) => facade([0, s * 1.57], [s, s * 1.57]).niche(-5.3 * s, 1.72, 1.91, 3.04)),
+  ),
+  cylinder([5.84, 0], 0.63, 2.31, 4.69, 16),
+  cylinder([0.74, 0], 0.78, 2.61, 3.9, 16),
+]);
+const island = box(-7.12, 192.05, 38.94, 45.46, BASE, 0.9);
+// Verbreed spoorbed op de hartlijn. De sporen van het reguliere
+// treinverkeer en de doorgang bij de entree blijven vrij.
+const track = (u, v, endU, endV) => {
+  const d = Math.hypot(endU - u, endV - v);
+  return at(
+    profileX(
+      [
+        [-1.28, BASE],
+        [1.28, BASE],
+        [1.28, 0.19],
+        [0.94, 0.58],
+        [-0.94, 0.58],
+        [-1.28, 0.19],
+      ],
+      0,
+      d,
+    ),
+    u,
+    v,
+    (Math.atan2(endV - v, endU - u) * 180) / Math.PI,
+  );
+};
+const rollingStock = union([
+  track(-5, 36.41, 188.4, 36.41),
+  track(-56.81, 31.26, -14.5, 36.76),
+  track(101, 31.98, 166, 31.98),
+  track(91.4, 3.72, 124.4, 3.72),
+  track(93, 8, 134, 12.02),
+  track(93, -11.07, 157, 3.85),
+  island,
+  ...[11, 36, 61, 91, 116, 146, 171].map((x) => at(coach(23.62), x, 36.41)),
+  at(coach(21.3), -46.01, 32.65, 7.4),
+  at(engine, -26.48, 35.22, 7.4),
+  at(coach(22.84), 121.61, 31.98),
+  at(coach(19.73), 144.38, 31.98),
+  at(engine, 102.2, 3.72),
+  at(coach(22.48), 113.44, 10, 5.6),
+  at(coach(22.44), 113.53, -6.29, 13.12),
+  at(coach(22.44), 136.61, -0.95, 13.12),
+]);
+
+const nodes = [
+  ["building:maliebaanstation", headhouse],
+  ["building:museumhal", shed],
+  ["building:draaischijf-en-woning", union([table, house])],
+  ["building:waaiergebouw", fan],
+  ["building:dienstgebouwen", outbuildings],
+  ["building:seinhuis", signal],
+  ["building:eilandperron-en-materieel", rollingStock],
+];
+const all = union(nodes.map(([, s]) => s));
 
 const META = {
   name: "Het Spoorwegmuseum",
@@ -201,12 +673,17 @@ const META = {
   xAxis: X_AXIS,
   groundOffsetMetres: 0,
   groundSamplePoints: GROUND_SAMPLES,
-  replacesBuildings: ["0344100000128112", "0344100000028153"],
-  plate: false,
+  replacesBuildings: ["0344100000128112", "0344100000028153", "0344100000139683", "0344100000016317", "0344100000131710", "0344100000101995", "0344100000109056", "0344100000041469"],
+
   description:
-    "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (137483,05, 455450,11), het gezamenlijke zwaartepunt van de twee BAG-panden, op het maaiveld (NAP +2,9 m), +X langs de lange as van de hal naar het noordnoordoosten (67 graden vanaf de RD-X-as) en +Y loodrecht daarop naar het westnoordwesten. Eén node building:spoorwegmuseum uit dakvlakken: de grote museumhal (182 bij 50 tot 100 m) als flauw zadeldak van twee vlakken met de lichtstraat langs de nok, drie plat afgedekte opbouwen (+10,1 m) en twee dakdozen (+11,6 m), en station Maliebaan met twee vleugels met zadeldak en topgevels (nok +8,8 m), het entreegebouw als schilddak (nok +16,05 m) met twee lagere zijdelen met zadeldak (nok +14,7 m) en de uitkragende luifel boven de ingang (+4,7 tot +6,2 m), afgesneden op de BAG-contouren. Onderkant op 0,5 m onder het maaiveld; alle vlakken wijzen omhoog of staan verticaal, behalve de onderkant van de luifel. Vervangt de PDOK-reconstructie van beide panden. Nodenaam klasse:label bepaalt de materiaalklasse.",
-  realWorld: {"hallM": [182, 100], "hallRoofM": [5.0, 11.6], "stationM": [86, 26], "stationRoofM": [6.8, 16.05], "groundNapM": 2.9, "baseM": -0.5},
+    "Het Maliebaanstation met rondboogvensters, klok, gedragen luifel en perronkap, de grote museumhal met lichtstraat en spoorkap, eilandperron met museummaterieel, draaischijf met woning, seinhuis, waaiergebouw en dienstgebouwen. De watertoren blijft een apart landmark. Afmetingen en oriëntatie in meters langs de as van het emplacement.",
+  realWorld: {"hallM": [208, 94], "hallRoofM": [5.0, 11.6], "stationM": [86, 26], "platformRoofM": [130.2, 13.64], "stationRoofM": [6.8, 16.05], "groundNapM": 2.9, "baseM": -0.5},
   sources: [
+      "https://commons.wikimedia.org/wiki/File:The_Spoorwegmuseum_(Railway_Museum)_main_building.jpg",
+      "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Utrecht_-_20212474_-_RCE.jpg",
+      "https://www.spoorwegmuseum.nl/ontdek/nu-in-het-museum/werkterrein-utrecht-maliebaan/",
+      "https://www.spoorwegmuseum.nl/ontdek/nu-in-het-museum/draaischijf/",
+      "PDOK BAG WFS v2_0 en AHN DSM 0,5 m, uitsnede RD 137340,455300 – 137640,455750, 14 december 2026",
       "https://nl.wikipedia.org/wiki/Spoorwegmuseum_%28Utrecht%29",
       "PDOK BAG panden 0344100000128112 en 0344100000028153, EPSG:28992",
       "PDOK AHN DSM/DTM 0,25 en 0,5 m via WCS: de dakvlakken, nok- en goothoogtes en het maaiveld",
@@ -233,7 +710,6 @@ for (const [name, solid] of parts) {
     const len = Math.hypot(...nv);
     if (len > 1e-9 && nv[2] < -Math.SQRT1_2 * len - 1e-9 && len / 2 > 1e-4) {
       const z = Math.min(...p.map((q) => q[2]));
-      if (typeof OVERHANG_OK === "function" && OVERHANG_OK(z, p)) continue;
       if (!steep) console.warn(`${name}: ondervlak op z ${z.toFixed(2)} bij ${p[0].map((c) => c.toFixed(1))} (${(len / 2).toFixed(2)} m2)`);
       worst = Math.max(worst, len / 2);
       steep++;
@@ -241,7 +717,7 @@ for (const [name, solid] of parts) {
   }
   if (steep) {
     console.warn(`${name}: ${steep} driehoeken hangen steiler dan 45 graden (grootste ${worst.toFixed(2)} m2)`);
-    if (!argv.includes("--allow-overhang")) throw new Error(`${name}: ondervlakken onder 45 graden`);
+    throw new Error(`${name}: ondervlakken onder 45 graden`);
   }
   const bb = solid.boundingBox();
   if (Math.abs(bb.min[2] - BASE) > 1e-6) throw new Error(`${name}: onderkant op ${bb.min[2]}`);
@@ -420,31 +896,19 @@ const glbFile = path.join(outDir, `${SLUG}.glb`);
 await writeFile(glbFile, toGlb(parts, `NederPrint generate-${SLUG}.mjs (manifold-3d)`));
 report.glb = { file: glbFile, parts: parts.map(([name]) => name) };
 
-const stlFile = path.join(outDir, `${SLUG}-1-${scale}.stl`);
-const printSolid = all.translate([0, 0, -BASE]);
-const { buffer, triangles } = toStl(printSolid, `NederPrint ${META.name} 1:${scale} mm Z-up`);
-await writeFile(stlFile, buffer);
-const pbb = printSolid.boundingBox();
-report.stl = {
-  file: stlFile,
-  status: printSolid.status(),
-  genus: printSolid.genus(),
-  triangles,
-  volumeCm3: +((printSolid.volume() * mmPerMetre ** 3) / 1000).toFixed(2),
-  sizeMm: [0, 1, 2].map((i) => +((pbb.max[i] - pbb.min[i]) * mmPerMetre).toFixed(1)),
-};
-const printFiles = [`${SLUG}-1-${scale}.stl`];
-if (META.plate) {
-  const allBox = all.boundingBox();
-  const plateSolid = Manifold.union([
-    all,
-    Manifold.cube([allBox.max[0] - allBox.min[0] + 4, allBox.max[1] - allBox.min[1] + 4, 1.01]).translate([allBox.min[0] - 2, allBox.min[1] - 2, BASE - 1]),
-  ]).translate([0, 0, -(BASE - 1)]);
-  const plateFile = path.join(outDir, `${SLUG}-grondplaat-1-${scale}.stl`);
-  const plate = toStl(plateSolid, `NederPrint ${META.name} grondplaat 1:${scale} mm Z-up`);
-  await writeFile(plateFile, plate.buffer);
-  report.grondplaat = { file: plateFile, status: plateSolid.status(), genus: plateSolid.genus(), triangles: plate.triangles };
-  printFiles.push(`${SLUG}-grondplaat-1-${scale}.stl`);
+// Splits alleen de losse print in twee bestanden voor een bed van 256 mm.
+const printFiles = [];
+for (const [suffix, group] of [
+  ["", nodes.slice(0, 4)],
+  ["-emplacement", nodes.slice(4)],
+]) {
+  const file = SLUG + suffix + "-1-" + scale + ".stl";
+  const printSolid = union(group.map(([, s]) => s)).translate([0, 0, -BASE]);
+  const { buffer, triangles } = toStl(printSolid, "NederPrint Utrecht 1:" + scale + " mm Z-up");
+  const b = printSolid.boundingBox();
+  report[file] = { triangles, sizeMm: b.max.map((v, i) => +((v - b.min[i]) * mmPerMetre).toFixed(2)) };
+  await writeFile(path.join(outDir, file), buffer);
+  printFiles.push(file);
 }
 
 const abb = all.boundingBox();

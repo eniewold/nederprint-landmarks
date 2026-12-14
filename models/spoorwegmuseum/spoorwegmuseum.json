@@ -33,19 +33,26 @@
   ],
   "replacesBuildings": [
     "NL.IMBAG.Pand.0344100000128112",
-    "NL.IMBAG.Pand.0344100000028153"
+    "NL.IMBAG.Pand.0344100000028153",
+    "NL.IMBAG.Pand.0344100000139683",
+    "NL.IMBAG.Pand.0344100000016317",
+    "NL.IMBAG.Pand.0344100000131710",
+    "NL.IMBAG.Pand.0344100000101995",
+    "NL.IMBAG.Pand.0344100000109056",
+    "NL.IMBAG.Pand.0344100000041469"
   ],
-  "description": "GLB in meters, Y omhoog volgens glTF; na omzetting naar Z omhoog ligt de oorsprong op RD (137483,05, 455450,11), het gezamenlijke zwaartepunt van de twee BAG-panden, op het maaiveld (NAP +2,9 m), +X langs de lange as van de hal naar het noordnoordoosten (67 graden vanaf de RD-X-as) en +Y loodrecht daarop naar het westnoordwesten. Eén node building:spoorwegmuseum uit dakvlakken: de grote museumhal (182 bij 50 tot 100 m) als flauw zadeldak van twee vlakken met de lichtstraat langs de nok, drie plat afgedekte opbouwen (+10,1 m) en twee dakdozen (+11,6 m), en station Maliebaan met twee vleugels met zadeldak en topgevels (nok +8,8 m), het entreegebouw als schilddak (nok +16,05 m) met twee lagere zijdelen met zadeldak (nok +14,7 m) en de uitkragende luifel boven de ingang (+4,7 tot +6,2 m), afgesneden op de BAG-contouren. Onderkant op 0,5 m onder het maaiveld; alle vlakken wijzen omhoog of staan verticaal, behalve de onderkant van de luifel. Vervangt de PDOK-reconstructie van beide panden. Nodenaam klasse:label bepaalt de materiaalklasse.",
+  "description": "Het Maliebaanstation met rondboogvensters, klok, gedragen luifel en perronkap, de grote museumhal met lichtstraat en spoorkap, eilandperron met museummaterieel, draaischijf met woning, seinhuis, waaiergebouw en dienstgebouwen. De watertoren blijft een apart landmark. Afmetingen en oriëntatie in meters langs de as van het emplacement.",
   "printFiles": [
-    "spoorwegmuseum-1-1000.stl"
+    "spoorwegmuseum-1-1000.stl",
+    "spoorwegmuseum-emplacement-1-1000.stl"
   ],
   "realWorld": {
-    "lengthM": 206.2,
-    "widthM": 147.5,
+    "lengthM": 314.04,
+    "widthM": 176.22,
     "highestPointM": 16.05,
     "hallM": [
-      182,
-      100
+      208,
+      94
     ],
     "hallRoofM": [
       5,
@@ -55,6 +62,10 @@
       86,
       26
     ],
+    "platformRoofM": [
+      130.2,
+      13.64
+    ],
     "stationRoofM": [
       6.8,
       16.05
@@ -63,6 +74,11 @@
     "baseM": -0.5
   },
   "sources": [
+    "https://commons.wikimedia.org/wiki/File:The_Spoorwegmuseum_(Railway_Museum)_main_building.jpg",
+    "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Utrecht_-_20212474_-_RCE.jpg",
+    "https://www.spoorwegmuseum.nl/ontdek/nu-in-het-museum/werkterrein-utrecht-maliebaan/",
+    "https://www.spoorwegmuseum.nl/ontdek/nu-in-het-museum/draaischijf/",
+    "PDOK BAG WFS v2_0 en AHN DSM 0,5 m, uitsnede RD 137340,455300 – 137640,455750, 14 december 2026",
     "https://nl.wikipedia.org/wiki/Spoorwegmuseum_%28Utrecht%29",
     "PDOK BAG panden 0344100000128112 en 0344100000028153, EPSG:28992",
     "PDOK AHN DSM/DTM 0,25 en 0,5 m via WCS: de dakvlakken, nok- en goothoogtes en het maaiveld",
