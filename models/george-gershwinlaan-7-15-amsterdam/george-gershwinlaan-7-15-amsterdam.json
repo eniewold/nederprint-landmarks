@@ -1,0 +1,61 @@
+{
+  "name": "George Gershwinlaan 7–15",
+  "file": "george-gershwinlaan-7-15-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120227.8,
+    483214.16
+  ],
+  "xAxis": [
+    0.9999990252244151,
+    -0.0013962629479142763
+  ],
+  "groundHeight": 42.852,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      8.43,
+      17.6
+    ],
+    [
+      -7.57,
+      17.58
+    ],
+    [
+      -7.52,
+      -18.42
+    ],
+    [
+      8.47,
+      -17.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012245763",
+    "NL.IMBAG.Pand.0363100012245764",
+    "NL.IMBAG.Pand.0363100012245765",
+    "NL.IMBAG.Pand.0363100012245766",
+    "NL.IMBAG.Pand.0363100012245767"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "George Gershwinlaan 7–15 in Amsterdam. Het model omvat vijf stadswoningen, terugliggend dakhuis. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.19,
+    "highestPointM": 14.19
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "george-gershwinlaan-7-15-amsterdam-1-1000.stl"
+  ]
+}

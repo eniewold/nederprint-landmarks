@@ -153,6 +153,7 @@ export function rokinBuilding(survey) {
   }
 
   async function save(slug, name, description, references) {
+    if (survey.facadeCuts) cuts.push(...survey.facadeCuts(union(bodies)));
     const solid = union([...bodies, ...additions]).subtract(union(cuts)).simplify(0.001);
     const pieces = solid.decompose();
     if (solid.status() !== "NoError" || pieces.length !== parts.length || pieces.some((piece) => piece.volume() <= 0)) {
@@ -162,6 +163,7 @@ export function rokinBuilding(survey) {
       slug, title: name, base: BASE,
       nodes: pieces.map((piece, i) => [i ? "building:Achtervleugel" : "building:Hoofdgebouw", piece]),
       catalog: {
+        ...(survey.showcase && { showcase: survey.showcase }),
         name, origin, xAxis: [1, 0], groundHeight, groundSamplePoints,
         replacesBuildings: (survey.replacementIds ?? [id]).map((bagId) => "NL.IMBAG.Pand." + bagId), description,
         realWorld: { groundNapM, highestPointM: +solid.boundingBox().max[2].toFixed(2) },

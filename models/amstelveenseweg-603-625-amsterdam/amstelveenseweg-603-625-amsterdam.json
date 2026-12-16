@@ -1,0 +1,57 @@
+{
+  "name": "Amstelveenseweg 603–625",
+  "file": "amstelveenseweg-603-625-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118918.87,
+    482894.07
+  ],
+  "xAxis": [
+    0.9999970147507714,
+    -0.0024434585213449363
+  ],
+  "groundHeight": 42.631,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      18.32,
+      24.22
+    ],
+    [
+      -9.18,
+      24.16
+    ],
+    [
+      5.5,
+      -50.31
+    ],
+    [
+      8.5,
+      -50.8
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012078273"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Amstelveenseweg 603–625 in Amsterdam. Het model omvat lage aanbouw, westvleugel, noordelijke woonvleugel, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.42,
+    "highestPointM": 19.62
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "amstelveenseweg-603-625-amsterdam-1-1000.stl"
+  ]
+}

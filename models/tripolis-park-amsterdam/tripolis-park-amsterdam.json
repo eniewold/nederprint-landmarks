@@ -1,0 +1,59 @@
+{
+  "name": "Tripolis Park",
+  "file": "tripolis-park-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118790.49,
+    483633.25
+  ],
+  "xAxis": [
+    0.9887041231277591,
+    0.1498804754134739
+  ],
+  "groundHeight": 44.541,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      55.6,
+      38.1
+    ],
+    [
+      -51.26,
+      70.48
+    ],
+    [
+      -80.87,
+      -51.46
+    ],
+    [
+      71.89,
+      -57.93
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012093907"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Tripolis Park op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — parkdek, achtkantige paviljoens, installatieopbouw, landscraper aan de a10, dakpaviljoen. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 1.5,
+    "highestPointM": 46.5
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://zuidas.nl/construction-project/tripolis/",
+    "https://www.mvrdv.com/projects/420/tripolis-park"
+  ],
+  "printFiles": [
+    "tripolis-park-amsterdam-1-1000.stl"
+  ]
+}

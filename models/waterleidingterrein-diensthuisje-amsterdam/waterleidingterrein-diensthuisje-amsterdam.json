@@ -1,0 +1,57 @@
+{
+  "name": "Waterleidingterrein, diensthuisje",
+  "file": "waterleidingterrein-diensthuisje-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118846.77,
+    483147.75
+  ],
+  "xAxis": [
+    0.9999978067553793,
+    -0.002094393571219374
+  ],
+  "groundHeight": 43.527,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      2.97,
+      3.51
+    ],
+    [
+      -3.03,
+      3.49
+    ],
+    [
+      -3.51,
+      -3.01
+    ],
+    [
+      2.99,
+      -3.49
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012216928"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Waterleidingterrein, diensthuisje in Amsterdam. Het model omvat diensthuisje. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.48,
+    "highestPointM": 3.17
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "waterleidingterrein-diensthuisje-amsterdam-1-1000.stl"
+  ]
+}

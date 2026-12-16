@@ -1,0 +1,57 @@
+{
+  "name": "De Boelelaan 7",
+  "file": "de-boelelaan-7-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120865.7,
+    483056.5
+  ],
+  "xAxis": [
+    0.9999945016606114,
+    -0.0033161195010590356
+  ],
+  "groundHeight": 42.372,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      56.04,
+      3.44
+    ],
+    [
+      -51.48,
+      7.58
+    ],
+    [
+      -51.92,
+      -7.92
+    ],
+    [
+      52.58,
+      -8.08
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012123762"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "De Boelelaan 7 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — tweezijdig gepunte kantoorstrook, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.67,
+    "highestPointM": 39.67
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "de-boelelaan-7-amsterdam-1-1000.stl"
+  ]
+}

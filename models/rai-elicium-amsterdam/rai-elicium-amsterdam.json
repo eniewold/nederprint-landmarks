@@ -1,0 +1,57 @@
+{
+  "name": "RAI Elicium",
+  "file": "rai-elicium-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    121114.86,
+    483826.88
+  ],
+  "xAxis": [
+    0.9958368069964398,
+    -0.09115401160198885
+  ],
+  "groundHeight": 44.071,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      34.11,
+      26.59
+    ],
+    [
+      -33.3,
+      27.95
+    ],
+    [
+      -32.27,
+      -27.18
+    ],
+    [
+      33.96,
+      -26.65
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012093034"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "RAI Elicium op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — congresgebouw, langgerekte toren, langslicht. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 1.04,
+    "highestPointM": 46.96
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "rai-elicium-amsterdam-1-1000.stl"
+  ]
+}

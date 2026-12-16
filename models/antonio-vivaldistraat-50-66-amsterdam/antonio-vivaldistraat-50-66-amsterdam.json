@@ -1,0 +1,57 @@
+{
+  "name": "Antonio Vivaldistraat 50–66",
+  "file": "antonio-vivaldistraat-50-66-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120828.34,
+    483214.42
+  ],
+  "xAxis": [
+    0.9999919428800662,
+    -0.004014246498463718
+  ],
+  "groundHeight": 42.24,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      37.79,
+      29.48
+    ],
+    [
+      -40.21,
+      29.17
+    ],
+    [
+      -39.48,
+      -26.83
+    ],
+    [
+      10.54,
+      -31.63
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012064828"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Antonio Vivaldistraat 50–66 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — laag binnenterrein, winkel- en kantoorvleugels, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.8,
+    "highestPointM": 17.8
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "antonio-vivaldistraat-50-66-amsterdam-1-1000.stl"
+  ]
+}

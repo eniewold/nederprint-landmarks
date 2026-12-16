@@ -1,0 +1,57 @@
+{
+  "name": "Burgerweeshuis",
+  "file": "burgerweeshuis-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118821.55,
+    483765.63
+  ],
+  "xAxis": [
+    0.9910299093414927,
+    -0.1336402588690723
+  ],
+  "groundHeight": 43.849,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      52.86,
+      36.01
+    ],
+    [
+      -65.23,
+      36.23
+    ],
+    [
+      -18.36,
+      -64.41
+    ],
+    [
+      27.45,
+      -48.65
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012080770"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Burgerweeshuis op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — paviljoens, lange galerij, koepelzaal. Koepeldaken op een raster van 3,36 meter. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.81,
+    "highestPointM": 7.64
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "burgerweeshuis-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Gustav Mahlerlaan 7–27",
+  "file": "gustav-mahlerlaan-7-27-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120182.88,
+    483275.47
+  ],
+  "xAxis": [
+    0.9999978067553793,
+    -0.002094393571219374
+  ],
+  "groundHeight": 42.441,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      23.31,
+      28.33
+    ],
+    [
+      -22.19,
+      28.23
+    ],
+    [
+      -21.54,
+      -41.77
+    ],
+    [
+      22.93,
+      -29.17
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012250615"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Gustav Mahlerlaan 7–27 in Amsterdam. Het model omvat hof en doorgang, noordelijke vleugel, zuidelijke vleugel, trapsgewijze helling, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.6,
+    "highestPointM": 33.6
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "gustav-mahlerlaan-7-27-amsterdam-1-1000.stl"
+  ]
+}

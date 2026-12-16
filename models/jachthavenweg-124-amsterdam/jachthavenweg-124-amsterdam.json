@@ -1,0 +1,57 @@
+{
+  "name": "Jachthavenweg 124",
+  "file": "jachthavenweg-124-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118622.29,
+    483176.91
+  ],
+  "xAxis": [
+    0.9795752495993441,
+    0.20107792114596468
+  ],
+  "groundHeight": 42.818,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      16.57,
+      13.79
+    ],
+    [
+      -29.96,
+      -16.47
+    ],
+    [
+      -26.92,
+      -16.58
+    ],
+    [
+      14.5,
+      -8.75
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012145734"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Jachthavenweg 124 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — parkeerdek, havenvleugel, dakterras. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.23,
+    "highestPointM": 14.23
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "jachthavenweg-124-amsterdam-1-1000.stl"
+  ]
+}

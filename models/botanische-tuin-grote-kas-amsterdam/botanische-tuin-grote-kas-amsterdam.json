@@ -1,0 +1,57 @@
+{
+  "name": "Botanische tuin, grote kas",
+  "file": "botanische-tuin-grote-kas-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119072.28,
+    482863.45
+  ],
+  "xAxis": [
+    0.9999834136273441,
+    -0.005759554687996558
+  ],
+  "groundHeight": 42.241,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      17.42,
+      8.4
+    ],
+    [
+      -18.08,
+      8.2
+    ],
+    [
+      -17.98,
+      -8.3
+    ],
+    [
+      18.51,
+      -7.59
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012184555"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Botanische tuin, grote kas in Amsterdam. Het model omvat kasvoet, glaskap. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.81,
+    "highestPointM": 6.21
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "botanische-tuin-grote-kas-amsterdam-1-1000.stl"
+  ]
+}

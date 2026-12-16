@@ -9,38 +9,48 @@
     483151
   ],
   "xAxis": [
-    1,
-    0
+    0.9999897039488793,
+    -0.00453784048117526
   ],
-  "groundHeight": 42.708,
+  "groundHeight": 42.301,
+  "groundOffsetMetres": -0.1,
   "groundSamplePoints": [
     [
-      -24.267,
-      -9.524
+      21.88,
+      33.85
     ],
     [
-      -21.36,
-      -9.537
+      -19.07,
+      22.66
+    ],
+    [
+      -27.86,
+      -24.38
+    ],
+    [
+      23.14,
+      -24.65
     ]
   ],
   "replacesBuildings": [
     "NL.IMBAG.Pand.0363100012114072"
   ],
-  "description": "De gevel aan de waterzijde is circa 13,58 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde.",
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Antonio Vivaldistraat 2–8 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — rondgang, hoekgebouw, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
   "realWorld": {
-    "groundNapM": -0.282,
-    "highestPointM": 12.68
+    "groundNapM": -0.74,
+    "highestPointM": 14.14
   },
   "sources": [
-    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-29_07-52-07_00458/equirectangular/panorama_4000.jpg",
-    "https://docs.3dbag.nl/en/copyright/",
-    "https://creativecommons.org/licenses/by/4.0/",
     "https://service.pdok.nl/lv/bag/wfs/v2_0",
-    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
     "https://service.pdok.nl/rws/ahn/wcs/v1_0",
-    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012114072"
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
   ],
-  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
   "printFiles": [
     "antonio-vivaldistraat-28-amsterdam-1-1000.stl"
   ]

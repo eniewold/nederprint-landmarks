@@ -1,0 +1,58 @@
+{
+  "name": "Parkeergarage VUmc aan de A10",
+  "file": "parkeergarage-vumc-aan-de-a10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119010.23,
+    483331.92
+  ],
+  "xAxis": [
+    0.9999705131786779,
+    -0.007679373227782693
+  ],
+  "groundHeight": 41.654,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      49.99,
+      3.71
+    ],
+    [
+      -48.42,
+      -8.54
+    ],
+    [
+      -35.89,
+      -11.45
+    ],
+    [
+      46.1,
+      -10.82
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012201598"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Parkeergarage VUmc aan de A10 in Amsterdam. Het model omvat parkeerlagen, toegang, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -1.39,
+    "highestPointM": 25.59
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://www.amsterdamumc.nl/nl/locatie-vumc/adres"
+  ],
+  "printFiles": [
+    "parkeergarage-vumc-aan-de-a10-amsterdam-1-1000.stl"
+  ]
+}

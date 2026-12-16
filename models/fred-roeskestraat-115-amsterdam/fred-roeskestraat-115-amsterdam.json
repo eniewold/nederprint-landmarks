@@ -1,0 +1,57 @@
+{
+  "name": "Fred. Roeskestraat 115",
+  "file": "fred-roeskestraat-115-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118996.54,
+    483771.46
+  ],
+  "xAxis": [
+    0.9985648490479369,
+    0.053555973017685415
+  ],
+  "groundHeight": 43.779,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      46.37,
+      20.34
+    ],
+    [
+      -44.74,
+      20.72
+    ],
+    [
+      -45.13,
+      -23.83
+    ],
+    [
+      46.69,
+      -20.24
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012142901"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Fred. Roeskestraat 115 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — lage oostvleugel, westelijke hoofdvleugel. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.74,
+    "highestPointM": 19.76
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "fred-roeskestraat-115-amsterdam-1-1000.stl"
+  ]
+}

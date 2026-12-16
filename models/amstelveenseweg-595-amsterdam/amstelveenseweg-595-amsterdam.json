@@ -1,0 +1,57 @@
+{
+  "name": "Amstelveenseweg 595",
+  "file": "amstelveenseweg-595-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118989.96,
+    482945.32
+  ],
+  "xAxis": [
+    0.9997733122812661,
+    -0.021291407894874083
+  ],
+  "groundHeight": 42.32,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      11.42,
+      -5.83
+    ],
+    [
+      -11.38,
+      7.69
+    ],
+    [
+      -8.57,
+      -6.75
+    ],
+    [
+      5.95,
+      -7.45
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012242079"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Amstelveenseweg 595 in Amsterdam. Het model omvat paviljoen met gekartelde gevel. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.73,
+    "highestPointM": 6.73
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "amstelveenseweg-595-amsterdam-1-1000.stl"
+  ]
+}

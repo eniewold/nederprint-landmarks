@@ -1,0 +1,57 @@
+{
+  "name": "IJsbaanpad 9",
+  "file": "ijsbaanpad-9-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118682.6,
+    483798.11
+  ],
+  "xAxis": [
+    0.9930479276839342,
+    0.11771071880947638
+  ],
+  "groundHeight": 43.879,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      13.39,
+      26.75
+    ],
+    [
+      -19.79,
+      27.16
+    ],
+    [
+      -15.34,
+      -28.75
+    ],
+    [
+      16.15,
+      -26.44
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012149261"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "IJsbaanpad 9 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — voet, getrapte bovenbouw, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.84,
+    "highestPointM": 22.16
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "ijsbaanpad-9-amsterdam-1-1000.stl"
+  ]
+}

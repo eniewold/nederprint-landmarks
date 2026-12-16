@@ -1,0 +1,57 @@
+{
+  "name": "Beethovenstraat 169",
+  "file": "beethovenstraat-169-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120256.35,
+    483953.21
+  ],
+  "xAxis": [
+    0.9984310062843526,
+    0.05599576492927998
+  ],
+  "groundHeight": 43.622,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      4.87,
+      8.28
+    ],
+    [
+      -4.11,
+      8.78
+    ],
+    [
+      -4.1,
+      -8.74
+    ],
+    [
+      4.42,
+      -8.72
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012140795"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Beethovenstraat 169 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — kantoorvilla. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.59,
+    "highestPointM": 6.71
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "beethovenstraat-169-amsterdam-1-1000.stl"
+  ]
+}

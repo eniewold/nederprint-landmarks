@@ -1,0 +1,62 @@
+{
+  "name": "Amstelveenseweg 575–585",
+  "file": "amstelveenseweg-575-585-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118913.58,
+    483037.74
+  ],
+  "xAxis": [
+    1,
+    0
+  ],
+  "groundHeight": 41.739,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      8.67,
+      19.01
+    ],
+    [
+      4.67,
+      21.01
+    ],
+    [
+      4.67,
+      -20.49
+    ],
+    [
+      8.67,
+      -17.99
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012081961",
+    "NL.IMBAG.Pand.0363100012073189",
+    "NL.IMBAG.Pand.0363100012066082",
+    "NL.IMBAG.Pand.0363100012071744",
+    "NL.IMBAG.Pand.0363100012115263",
+    "NL.IMBAG.Pand.0363100012143007"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Amstelveenseweg 575–585 in Amsterdam. Het model omvat zes rijwoningen, doorlopende kap, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -1.31,
+    "highestPointM": 12.81
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "amstelveenseweg-575-585-amsterdam-1-1000.stl"
+  ]
+}

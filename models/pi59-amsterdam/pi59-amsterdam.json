@@ -1,0 +1,58 @@
+{
+  "name": "PI59",
+  "file": "pi59-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119740.09,
+    483822.95
+  ],
+  "xAxis": [
+    0.9985082178499952,
+    0.05460163812585186
+  ],
+  "groundHeight": 43.565,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      52.94,
+      21.94
+    ],
+    [
+      -55.37,
+      19.35
+    ],
+    [
+      -54.94,
+      -18.73
+    ],
+    [
+      51.2,
+      -19.02
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012084650"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "PI59 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — plint, drie vleugels, dakpaviljoen. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.53,
+    "highestPointM": 18.47
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://zuidas.nl/construction-project/pi59/"
+  ],
+  "printFiles": [
+    "pi59-amsterdam-1-1000.stl"
+  ]
+}

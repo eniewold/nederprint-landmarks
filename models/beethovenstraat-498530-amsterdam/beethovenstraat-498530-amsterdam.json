@@ -9,38 +9,48 @@
     483208.03
   ],
   "xAxis": [
-    1,
-    0
+    0.9920708913205255,
+    0.12567953928344175
   ],
-  "groundHeight": 42.791,
+  "groundHeight": 42.442,
+  "groundOffsetMetres": -0.1,
   "groundSamplePoints": [
     [
-      -12.663,
-      -7.864
+      7.86,
+      21.4
     ],
     [
-      -13.709,
-      -7.953
+      -12.78,
+      25.53
+    ],
+    [
+      -12.23,
+      -17.88
+    ],
+    [
+      19.64,
+      -20.91
     ]
   ],
   "replacesBuildings": [
     "NL.IMBAG.Pand.0363100012242866"
   ],
-  "description": "De gevel aan de waterzijde is circa 31,68 m breed met een uitstekende daklijst. Het model heeft 11 vensterassen en 8 bouwlagen aan deze zijde.",
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Beethovenstraat 498–530 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — wigvormige gevel, dakpaviljoen, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
   "realWorld": {
-    "groundNapM": -0.199,
-    "highestPointM": 35.04
+    "groundNapM": -0.6,
+    "highestPointM": 35.6
   },
   "sources": [
-    "https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_13-02-15_00601/equirectangular/panorama_4000.jpg",
-    "https://docs.3dbag.nl/en/copyright/",
-    "https://creativecommons.org/licenses/by/4.0/",
     "https://service.pdok.nl/lv/bag/wfs/v2_0",
-    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
     "https://service.pdok.nl/rws/ahn/wcs/v1_0",
-    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0363100012242866"
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
   ],
-  "attribution": "Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
   "printFiles": [
     "beethovenstraat-498530-amsterdam-1-1000.stl"
   ]

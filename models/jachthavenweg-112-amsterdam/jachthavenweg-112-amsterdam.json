@@ -1,0 +1,57 @@
+{
+  "name": "Jachthavenweg 112",
+  "file": "jachthavenweg-112-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118606.03,
+    483300.66
+  ],
+  "xAxis": [
+    0.9910065696220577,
+    -0.13381322418177413
+  ],
+  "groundHeight": 43.336,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      17.7,
+      31.24
+    ],
+    [
+      3.92,
+      32.41
+    ],
+    [
+      -6.48,
+      -32.57
+    ],
+    [
+      14.52,
+      -23.68
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012158558"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Jachthavenweg 112 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — parkeerdek, kantoorvleugel, noordelijke verdieping, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.29,
+    "highestPointM": 15.71
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "jachthavenweg-112-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Jachthavenweg 130",
+  "file": "jachthavenweg-130-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118639.05,
+    483119.62
+  ],
+  "xAxis": [
+    0.896331714747493,
+    -0.4433840966225772
+  ],
+  "groundHeight": 43.279,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      20.08,
+      12.87
+    ],
+    [
+      -9.41,
+      20.59
+    ],
+    [
+      -4.3,
+      12.52
+    ],
+    [
+      27.84,
+      -2.82
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012061527"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Jachthavenweg 130 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — parkeerdek, kadegevel, hoekverdieping. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.23,
+    "highestPointM": 13.77
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "jachthavenweg-130-amsterdam-1-1000.stl"
+  ]
+}

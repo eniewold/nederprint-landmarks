@@ -1,0 +1,58 @@
+{
+  "name": "O|2 Labgebouw VU",
+  "file": "o2-labgebouw-vu-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119133.45,
+    483211.24
+  ],
+  "xAxis": [
+    0.9999974259839071,
+    -0.0022689260808398757
+  ],
+  "groundHeight": 42.346,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      31.74,
+      26.08
+    ],
+    [
+      -31.26,
+      26.44
+    ],
+    [
+      -31.14,
+      -26.56
+    ],
+    [
+      31.36,
+      -26.42
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012240148"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "O|2 Labgebouw VU in Amsterdam. Het model omvat laag atrium, westelijke laboratoriumvleugel, oostelijke laboratoriumvleugel, verbindingsvleugels, dwarsbrug, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.7,
+    "highestPointM": 60
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://vu.nl/nl/over-de-vu/meer-over/openingstijden-vu-gebouwen"
+  ],
+  "printFiles": [
+    "o2-labgebouw-vu-amsterdam-1-1000.stl"
+  ]
+}

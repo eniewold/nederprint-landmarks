@@ -1,0 +1,57 @@
+{
+  "name": "Barbara Strozzilaan 300",
+  "file": "barbara-strozzilaan-300-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120886.83,
+    483223.12
+  ],
+  "xAxis": [
+    0.999988896715596,
+    -0.004712371539373423
+  ],
+  "groundHeight": 42.1,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      20.32,
+      20.23
+    ],
+    [
+      -20.68,
+      20.53
+    ],
+    [
+      -20.15,
+      14.54
+    ],
+    [
+      20.02,
+      -20.28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012081437"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Barbara Strozzilaan 300 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — lage voet, oost- en noordvleugel, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.94,
+    "highestPointM": 9.54
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "barbara-strozzilaan-300-amsterdam-1-1000.stl"
+  ]
+}

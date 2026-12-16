@@ -1,0 +1,57 @@
+{
+  "name": "De Boelelaan 28",
+  "file": "de-boelelaan-28-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120897.31,
+    483151.85
+  ],
+  "xAxis": [
+    0.9999791490100767,
+    -0.006457673349044032
+  ],
+  "groundHeight": 42.181,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      9.24,
+      31.46
+    ],
+    [
+      -8.26,
+      30.85
+    ],
+    [
+      -10.89,
+      -26.17
+    ],
+    [
+      9.11,
+      -26.04
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012062335"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "De Boelelaan 28 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — smalle kantoorvleugel, lange kern. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.86,
+    "highestPointM": 16.86
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "de-boelelaan-28-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,6 +1,6 @@
 // Rosy Wertheimstraat 20–64 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { gershwinBuilding } from "./gershwin-gevels.mjs";
 
 const survey = {
   replacementIds: ["0363100012240478","0363100012240476"],
@@ -1151,9 +1151,9 @@ const facades = [
   },
 ];
 
-await canalBuilding(survey, facades, {
+await gershwinBuilding(survey, facades, {
   slug: "rosy-wertheimstraat-2064-amsterdam",
   name: "Rosy Wertheimstraat 20–64",
-  description: "De gevel aan de waterzijde is circa 15,34 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde.",
+  description: "De gevel aan de waterzijde is circa 15,34 m breed met een uitstekende daklijst. Het model heeft 5 vensterassen en 2 bouwlagen aan deze zijde. Ook de overige buitengevels en terugliggende verdiepingen hebben vensternissen.",
   references: ["https://t1.data.amsterdam.nl/panorama/2025/360geo/recording_2025-07-15_13-02-15_00626/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
-});
+}, {"pitch": 3.31, "bay": 3.44, "sill": 0.63, "rhythm": 2});

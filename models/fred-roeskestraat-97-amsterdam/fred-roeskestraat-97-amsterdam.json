@@ -1,0 +1,57 @@
+{
+  "name": "Fred. Roeskestraat 97",
+  "file": "fred-roeskestraat-97-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119321.63,
+    483804.96
+  ],
+  "xAxis": [
+    0.9962401961736361,
+    0.08663412450019277
+  ],
+  "groundHeight": 43.487,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      46.23,
+      10.83
+    ],
+    [
+      -45.75,
+      9.29
+    ],
+    [
+      -52.61,
+      -6.18
+    ],
+    [
+      46.51,
+      -3.25
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012242993"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Fred. Roeskestraat 97 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — verbindingsgang, westelijke waaier, middenwaaier, oostelijke waaier. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.45,
+    "highestPointM": 11.55
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "fred-roeskestraat-97-amsterdam-1-1000.stl"
+  ]
+}

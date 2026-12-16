@@ -1,0 +1,57 @@
+{
+  "name": "Waterleidingterrein, zuidelijk bijgebouw",
+  "file": "waterleidingterrein-zuidelijk-bijgebouw-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118818.42,
+    483112.93
+  ],
+  "xAxis": [
+    0.9999945016606114,
+    -0.0033161195010590356
+  ],
+  "groundHeight": 43.528,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      10.79,
+      10.86
+    ],
+    [
+      -10.21,
+      12.29
+    ],
+    [
+      -9.62,
+      -14.21
+    ],
+    [
+      9.38,
+      -14.65
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012216974"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Waterleidingterrein, zuidelijk bijgebouw in Amsterdam. Het model omvat waterleidinggebouw met ronde kop, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.48,
+    "highestPointM": 8.52
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "waterleidingterrein-zuidelijk-bijgebouw-amsterdam-1-1000.stl"
+  ]
+}

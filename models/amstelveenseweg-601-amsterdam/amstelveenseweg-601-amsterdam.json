@@ -1,0 +1,57 @@
+{
+  "name": "Amstelveenseweg 601",
+  "file": "amstelveenseweg-601-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118986,
+    482862.1
+  ],
+  "xAxis": [
+    0.999993283193413,
+    -0.0036651832230571056
+  ],
+  "groundHeight": 42.591,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      40.66,
+      25.3
+    ],
+    [
+      -38.85,
+      26.01
+    ],
+    [
+      -39.16,
+      -25.49
+    ],
+    [
+      39.84,
+      -25.7
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012121247"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Amstelveenseweg 601 in Amsterdam. Het model omvat paviljoen rond patio, evenwijdige zadeldaken, verhoogde hal. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.46,
+    "highestPointM": 7.46
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "amstelveenseweg-601-amsterdam-1-1000.stl"
+  ]
+}

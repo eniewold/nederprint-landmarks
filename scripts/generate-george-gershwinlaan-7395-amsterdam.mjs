@@ -1,6 +1,6 @@
 // George Gershwinlaan 73–95 in Amsterdam. RD-assen, lokale meters.
 // Bewerkte geometrie © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).
-import { canalBuilding } from "./grachtenpand.mjs";
+import { gershwinBuilding } from "./gershwin-gevels.mjs";
 
 const survey = {
   id: "0363100012250607",
@@ -2231,9 +2231,9 @@ const facades = [
   },
 ];
 
-await canalBuilding(survey, facades, {
+await gershwinBuilding(survey, facades, {
   slug: "george-gershwinlaan-7395-amsterdam",
   name: "George Gershwinlaan 73–95",
-  description: "De gevel aan de waterzijde is circa 44,04 m breed met een uitstekende daklijst. Het model heeft 15 vensterassen en 1 bouwlaag aan deze zijde.",
+  description: "De gevel aan de waterzijde is circa 44,04 m breed met een uitstekende daklijst. Het model heeft 15 vensterassen en 1 bouwlaag aan deze zijde. Ook de overige buitengevels en terugliggende verdiepingen hebben vensternissen.",
   references: ["https://t1.data.amsterdam.nl/panorama/2020/09/01/TMX7316010203-001902/pano_0000_000237/equirectangular/panorama_4000.jpg","https://docs.3dbag.nl/en/copyright/","https://creativecommons.org/licenses/by/4.0/"],
-});
+}, {"pitch": 3.28, "bay": 3.08, "sill": 0.63, "rhythm": 3});

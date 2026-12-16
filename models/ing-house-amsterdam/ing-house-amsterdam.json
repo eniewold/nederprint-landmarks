@@ -1,0 +1,57 @@
+{
+  "name": "ING House",
+  "file": "ing-house-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118742.27,
+    483382.17
+  ],
+  "xAxis": [
+    0.996917333733128,
+    0.07845909572784494
+  ],
+  "groundHeight": 44.285,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      43.39,
+      16.23
+    ],
+    [
+      -72.2,
+      -5.77
+    ],
+    [
+      -69.48,
+      -9.5
+    ],
+    [
+      65.92,
+      -16.14
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012068127"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "ING House op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — oplopende neus, hoge achterbouw, technische kroon, installatieopbouw. Schuine portalen onder het dek. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 1.24,
+    "highestPointM": 49.76
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "ing-house-amsterdam-1-1000.stl"
+  ]
+}

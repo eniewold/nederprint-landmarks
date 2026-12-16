@@ -1,0 +1,57 @@
+{
+  "name": "Jachthavenweg 121–123",
+  "file": "jachthavenweg-121-123-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118725.68,
+    483146.68
+  ],
+  "xAxis": [
+    0.9960099747657771,
+    0.0892419753651604
+  ],
+  "groundHeight": 43.678,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      21.59,
+      60.89
+    ],
+    [
+      -21.85,
+      46.71
+    ],
+    [
+      -13.33,
+      -65.5
+    ],
+    [
+      13.19,
+      -60.85
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012121144"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Jachthavenweg 121–123 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — lage voet, westblok, zuidstaart, langsblok, dwarsverbinding, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.63,
+    "highestPointM": 33.87
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "jachthavenweg-121-123-amsterdam-1-1000.stl"
+  ]
+}

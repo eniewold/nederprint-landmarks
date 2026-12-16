@@ -1,0 +1,58 @@
+{
+  "name": "Paviljoen Van der Boechorststraat 6",
+  "file": "paviljoen-van-der-boechorststraat-6-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119151.73,
+    483078.18
+  ],
+  "xAxis": [
+    0.9770083787377244,
+    0.21320090965163183
+  ],
+  "groundHeight": 42.367,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      27.6,
+      23.22
+    ],
+    [
+      14.81,
+      20.89
+    ],
+    [
+      13.29,
+      -21.25
+    ],
+    [
+      25.21,
+      -18.22
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012157108"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Paviljoen Van der Boechorststraat 6 in Amsterdam. Het model omvat geknikte laagbouw, lichtkap, ronde dakopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.68,
+    "highestPointM": 10.08
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://www.amsterdamumc.nl/nl/locatie-vumc/adres"
+  ],
+  "printFiles": [
+    "paviljoen-van-der-boechorststraat-6-amsterdam-1-1000.stl"
+  ]
+}

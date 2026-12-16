@@ -1,0 +1,57 @@
+{
+  "name": "De Boelelaan 30",
+  "file": "de-boelelaan-30-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120860.88,
+    483165.27
+  ],
+  "xAxis": [
+    0.9999880590209089,
+    -0.0048869024540245404
+  ],
+  "groundHeight": 42.381,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      26.78,
+      18.11
+    ],
+    [
+      -23.22,
+      18.37
+    ],
+    [
+      -22.53,
+      -21.13
+    ],
+    [
+      21.47,
+      -19.42
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012102878"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "De Boelelaan 30 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — oostelijk dek, hofgebouw, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.66,
+    "highestPointM": 19.16
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "de-boelelaan-30-amsterdam-1-1000.stl"
+  ]
+}

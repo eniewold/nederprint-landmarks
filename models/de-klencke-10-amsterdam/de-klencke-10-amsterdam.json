@@ -1,0 +1,57 @@
+{
+  "name": "De Klencke 10",
+  "file": "de-klencke-10-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120804.85,
+    483021.64
+  ],
+  "xAxis": [
+    0.9999955982815133,
+    -0.002967055375001864
+  ],
+  "groundHeight": 42.303,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      5.26,
+      45.63
+    ],
+    [
+      -36.74,
+      45.5
+    ],
+    [
+      -10.97,
+      -43.42
+    ],
+    [
+      34.53,
+      -43.79
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012143167"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "De Klencke 10 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — twee paviljoens, verbindingskern, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.74,
+    "highestPointM": 14.74
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "de-klencke-10-amsterdam-1-1000.stl"
+  ]
+}

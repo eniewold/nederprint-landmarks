@@ -1,0 +1,57 @@
+{
+  "name": "Amstelveenseweg 594",
+  "file": "amstelveenseweg-594-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118826.76,
+    483200.09
+  ],
+  "xAxis": [
+    0.999988896715596,
+    -0.004712371539373423
+  ],
+  "groundHeight": 43.747,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      9.84,
+      32.71
+    ],
+    [
+      -11.66,
+      32.61
+    ],
+    [
+      -11.36,
+      -31.39
+    ],
+    [
+      9.64,
+      -31.79
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012077033"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Amstelveenseweg 594 in Amsterdam. Het model omvat dwarsgebouw, langsgebouw, centrale lichtkap. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.7,
+    "highestPointM": 8.3
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "amstelveenseweg-594-amsterdam-1-1000.stl"
+  ]
+}

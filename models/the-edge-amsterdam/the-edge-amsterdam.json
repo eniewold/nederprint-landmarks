@@ -1,0 +1,57 @@
+{
+  "name": "The Edge",
+  "file": "the-edge-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119209.85,
+    483372.25
+  ],
+  "xAxis": [
+    0.9985366703262117,
+    0.05407881298477529
+  ],
+  "groundHeight": 42.633,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      48.66,
+      40.43
+    ],
+    [
+      -60.11,
+      -7.76
+    ],
+    [
+      -53.36,
+      -31.16
+    ],
+    [
+      47.1,
+      -34.6
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012239633"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "The Edge op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — voorplein, oplopende kantoorvleugels, glazen atrium, schuin noorddak, atriumrib. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.41,
+    "highestPointM": 59.96
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "the-edge-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Tommaso Albinonistraat 5",
+  "file": "tommaso-albinonistraat-5-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120886.1,
+    483193.45
+  ],
+  "xAxis": [
+    0.9999823931648033,
+    -0.005934084629718737
+  ],
+  "groundHeight": 42.08,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      20.09,
+      9.92
+    ],
+    [
+      2.72,
+      -11.18
+    ],
+    [
+      5.71,
+      -10.67
+    ],
+    [
+      20.21,
+      -10.58
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012065399"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Tommaso Albinonistraat 5 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — entree, hoofdvolume, bovenverdieping, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.96,
+    "highestPointM": 21.96
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "tommaso-albinonistraat-5-amsterdam-1-1000.stl"
+  ]
+}

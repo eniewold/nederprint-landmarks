@@ -1,0 +1,57 @@
+{
+  "name": "Eurocenter West",
+  "file": "eurocenter-west-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120939.24,
+    483141.77
+  ],
+  "xAxis": [
+    0.9999912270311376,
+    -0.0041887779554038804
+  ],
+  "groundHeight": 42.341,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      4.9,
+      27
+    ],
+    [
+      -15.1,
+      26.92
+    ],
+    [
+      -14.42,
+      -17.58
+    ],
+    [
+      25.58,
+      -16.41
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012144348"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Eurocenter West op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — dwarsvleugel, hoge vleugel, kopgebouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.7,
+    "highestPointM": 54.7
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "eurocenter-west-amsterdam-1-1000.stl"
+  ]
+}

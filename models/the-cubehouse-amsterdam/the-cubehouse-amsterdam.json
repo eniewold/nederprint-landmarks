@@ -1,0 +1,59 @@
+{
+  "name": "The CubeHouse",
+  "file": "the-cubehouse-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119712.59,
+    483417.38
+  ],
+  "xAxis": [
+    0.989195708464282,
+    0.14660099029627094
+  ],
+  "groundHeight": 42.991,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      17.27,
+      30.16
+    ],
+    [
+      -22.68,
+      30.02
+    ],
+    [
+      -22.63,
+      -27.61
+    ],
+    [
+      24.32,
+      -28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012571974"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "The CubeHouse op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — plint aan het spoor, zuidblok, oostblok, gedraaide bovenbouw, terugliggend dak. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.05,
+    "highestPointM": 59
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://zuidas.nl/construction-project/cubehouse/",
+    "https://zuidas.nl/blog/2023/04/12/omgevingsvergunning-cubehouse-ligt-ter-inzage/"
+  ],
+  "printFiles": [
+    "the-cubehouse-amsterdam-1-1000.stl"
+  ]
+}

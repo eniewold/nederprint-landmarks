@@ -1,0 +1,59 @@
+{
+  "name": "Amstelveenseweg 588–592",
+  "file": "amstelveenseweg-588-592-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118829.74,
+    483330.67
+  ],
+  "xAxis": [
+    0.9999834136273441,
+    -0.005759554687996558
+  ],
+  "groundHeight": 43.705,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      3.93,
+      14.6
+    ],
+    [
+      -3.08,
+      15.56
+    ],
+    [
+      -3.9,
+      -14.94
+    ],
+    [
+      3.6,
+      -15.4
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012114037",
+    "NL.IMBAG.Pand.0363100012150228",
+    "NL.IMBAG.Pand.0363100012113778"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Amstelveenseweg 588–592 in Amsterdam. Het model omvat drie dienstwoningen, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.66,
+    "highestPointM": 7.34
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "amstelveenseweg-588-592-amsterdam-1-1000.stl"
+  ]
+}

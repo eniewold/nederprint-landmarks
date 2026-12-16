@@ -1,0 +1,57 @@
+{
+  "name": "Botanische tuin, zuidkas",
+  "file": "botanische-tuin-zuidkas-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119070.02,
+    482852.41
+  ],
+  "xAxis": [
+    0.9999823931648033,
+    -0.005934084629718737
+  ],
+  "groundHeight": 41.741,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      17.23,
+      -0.56
+    ],
+    [
+      -18.76,
+      -1.27
+    ],
+    [
+      -15.75,
+      -3.25
+    ],
+    [
+      14.76,
+      -4.57
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012184474"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Botanische tuin, zuidkas in Amsterdam. Het model omvat kasvoet, glaskap. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -1.31,
+    "highestPointM": 5.01
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "botanische-tuin-zuidkas-amsterdam-1-1000.stl"
+  ]
+}

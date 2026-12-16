@@ -1,0 +1,57 @@
+{
+  "name": "Jachthavenweg 109–111",
+  "file": "jachthavenweg-109-111-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118713.77,
+    483277.68
+  ],
+  "xAxis": [
+    0.9911924420599151,
+    0.13242938798960735
+  ],
+  "groundHeight": 43.676,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      36.35,
+      60.79
+    ],
+    [
+      -30.49,
+      47.53
+    ],
+    [
+      -31.15,
+      -51.76
+    ],
+    [
+      23.47,
+      -54.52
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012071645"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Jachthavenweg 109–111 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — westelijk dek, entreevleugel, geknikte watergevel, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.63,
+    "highestPointM": 34.37
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "jachthavenweg-109-111-amsterdam-1-1000.stl"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Barbara Strozzilaan 310",
+  "file": "barbara-strozzilaan-310-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120950.88,
+    483207.07
+  ],
+  "xAxis": [
+    0.9999356502602301,
+    -0.011344396795372308
+  ],
+  "groundHeight": 42.33,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      25.66,
+      18.97
+    ],
+    [
+      -26.34,
+      18.38
+    ],
+    [
+      -25.87,
+      -23.11
+    ],
+    [
+      25.63,
+      -23.03
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012136439"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Barbara Strozzilaan 310 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — westelijke vleugel, haakse toren, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.71,
+    "highestPointM": 38.71
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "barbara-strozzilaan-310-amsterdam-1-1000.stl"
+  ]
+}

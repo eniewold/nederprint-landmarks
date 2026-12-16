@@ -1,0 +1,58 @@
+{
+  "name": "Amsterdam UMC – westvleugel",
+  "file": "umc-westvleugel-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118967.14,
+    483052.48
+  ],
+  "xAxis": [
+    0.9999853631686856,
+    -0.005410494283530485
+  ],
+  "groundHeight": 42.698,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      19.21,
+      74.88
+    ],
+    [
+      -24.33,
+      80.64
+    ],
+    [
+      -23.99,
+      -74.36
+    ],
+    [
+      27.51,
+      -73.58
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012237884"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Amsterdam UMC – westvleugel in Amsterdam. Het model omvat entree aan de amstelveenseweg, oostelijke ruggengraat, dwarsvleugel met daktuin, installatieopbouw, verbinding met ziekenhuis, kopgebouw aan de weg. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.35,
+    "highestPointM": 26.65
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://www.amsterdamumc.nl/nl/locatie-vumc/adres"
+  ],
+  "printFiles": [
+    "umc-westvleugel-amsterdam-1-1000.stl"
+  ]
+}

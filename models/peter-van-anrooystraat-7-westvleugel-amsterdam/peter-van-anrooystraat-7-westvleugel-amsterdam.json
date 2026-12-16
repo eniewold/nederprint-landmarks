@@ -1,0 +1,57 @@
+{
+  "name": "Peter van Anrooystraat 7 (westvleugel)",
+  "file": "peter-van-anrooystraat-7-westvleugel-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119522.01,
+    483945.28
+  ],
+  "xAxis": [
+    0.9985272165842549,
+    0.054253089686214
+  ],
+  "groundHeight": 43.605,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      59.4,
+      1.25
+    ],
+    [
+      -31.67,
+      11.71
+    ],
+    [
+      -31.76,
+      -8.32
+    ],
+    [
+      59.91,
+      -7.79
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012189438"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Peter van Anrooystraat 7 (westvleugel) op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — onderbouw, westelijke kop. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.57,
+    "highestPointM": 12.43
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "peter-van-anrooystraat-7-westvleugel-amsterdam-1-1000.stl"
+  ]
+}

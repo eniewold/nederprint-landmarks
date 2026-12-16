@@ -1,0 +1,57 @@
+{
+  "name": "Stibbe",
+  "file": "stibbe-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    120288.34,
+    483764.75
+  ],
+  "xAxis": [
+    0.9795401399619674,
+    -0.20124888621627032
+  ],
+  "groundHeight": 44.324,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      -10.8,
+      22.28
+    ],
+    [
+      -30.7,
+      22.28
+    ],
+    [
+      -22.22,
+      -43.87
+    ],
+    [
+      -3.66,
+      -29.85
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012243737"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Stibbe op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — afgeronde voet, uitwaaierende oostgevel, westelijke toren, ovale dakopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 1.29,
+    "highestPointM": 41.71
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "stibbe-amsterdam-1-1000.stl"
+  ]
+}

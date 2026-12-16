@@ -1,0 +1,57 @@
+{
+  "name": "Botanische tuin, smalle kas",
+  "file": "botanische-tuin-smalle-kas-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119096.47,
+    482887.45
+  ],
+  "xAxis": [
+    0.9999853631686856,
+    -0.005410494283530485
+  ],
+  "groundHeight": 42.14,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      2.72,
+      11.81
+    ],
+    [
+      -1.78,
+      11.29
+    ],
+    [
+      -2.16,
+      -11.21
+    ],
+    [
+      2.34,
+      -10.69
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012184551"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Botanische tuin, smalle kas in Amsterdam. Het model omvat kasvoet, glaskap. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.91,
+    "highestPointM": 4.41
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "botanische-tuin-smalle-kas-amsterdam-1-1000.stl"
+  ]
+}

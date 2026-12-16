@@ -1,0 +1,57 @@
+{
+  "name": "IJsbaanpad 11",
+  "file": "ijsbaanpad-11-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    118705.36,
+    483786.35
+  ],
+  "xAxis": [
+    0.9798201814932873,
+    0.19988099444034588
+  ],
+  "groundHeight": 43.979,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      8.41,
+      1.75
+    ],
+    [
+      5.65,
+      -1.77
+    ],
+    [
+      -6.93,
+      -8.38
+    ],
+    [
+      5.43,
+      -7.84
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012081634"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "IJsbaanpad 11 op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — kantoorvilla. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": 0.94,
+    "highestPointM": 17.06
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/"
+  ],
+  "printFiles": [
+    "ijsbaanpad-11-amsterdam-1-1000.stl"
+  ]
+}

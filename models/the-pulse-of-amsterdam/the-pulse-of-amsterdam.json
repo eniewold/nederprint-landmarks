@@ -1,0 +1,59 @@
+{
+  "name": "The Pulse of Amsterdam",
+  "file": "the-pulse-of-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119465.37,
+    483415.83
+  ],
+  "xAxis": [
+    0.9999649082784806,
+    -0.008377482414770612
+  ],
+  "groundHeight": 42.012,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      77.2,
+      21.57
+    ],
+    [
+      -67.25,
+      15.36
+    ],
+    [
+      -67.43,
+      -23.15
+    ],
+    [
+      60.52,
+      -16.07
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012255102"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "The Pulse of Amsterdam op de Amsterdamse Zuidas. Het model omvat de volgende bouwdelen en dakvormen — bioscoop en gedeelde plint, daktuin, woontoren, glazen erker, penthouse, kantoortoren, terrassen aan de oostgevel, schuine kroon, daklicht. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -1.03,
+    "highestPointM": 95
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://zuidas.nl/construction-project/the-pulse/",
+    "https://www.stichtinghoogbouw.nl/projectbezoek-the-pulse/"
+  ],
+  "printFiles": [
+    "the-pulse-of-amsterdam-1-1000.stl"
+  ]
+}

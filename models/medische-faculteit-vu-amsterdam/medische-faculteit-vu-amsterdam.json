@@ -1,0 +1,58 @@
+{
+  "name": "Medische Faculteit VU",
+  "file": "medische-faculteit-vu-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119253.94,
+    482942.75
+  ],
+  "xAxis": [
+    0.999988896715596,
+    -0.004712371539373423
+  ],
+  "groundHeight": 42.369,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      72.61,
+      43.34
+    ],
+    [
+      -41.4,
+      43.81
+    ],
+    [
+      -42.94,
+      -53.2
+    ],
+    [
+      29.55,
+      -50.86
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012067741"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "Medische Faculteit VU in Amsterdam. Het model omvat laagbouw en collegezaal, noordelijke onderwijsstrook, westvleugel, zuidelijke onderwijsstrook, hal tussen de vleugels, collegezaal, installatieopbouw. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.68,
+    "highestPointM": 31.68
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://vu.nl/nl/over-de-vu/meer-over/gebouw-mf"
+  ],
+  "printFiles": [
+    "medische-faculteit-vu-amsterdam-1-1000.stl"
+  ]
+}

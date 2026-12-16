@@ -1,0 +1,58 @@
+{
+  "name": "ACTA – Academisch Centrum Tandheelkunde Amsterdam",
+  "file": "acta-academisch-centrum-tandheelkunde-amsterdam.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    119124.61,
+    483256.18
+  ],
+  "xAxis": [
+    0.9999926282674982,
+    -0.003839714919242614
+  ],
+  "groundHeight": 42.325,
+  "groundOffsetMetres": -0.1,
+  "groundSamplePoints": [
+    [
+      39.93,
+      53.72
+    ],
+    [
+      -60.1,
+      61.84
+    ],
+    [
+      -33.09,
+      -70.56
+    ],
+    [
+      39.91,
+      -71.28
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0363100012240514"
+  ],
+  "showcase": {
+    "place": "Amsterdam",
+    "category": "skyline",
+    "added": "2026-12-15"
+  },
+  "description": "ACTA – Academisch Centrum Tandheelkunde Amsterdam in Amsterdam. Het model omvat onderwijsgebouw, hoge noordvleugel, glazen tussenhal, installatieopbouw, daklicht. De raamverdeling is vereenvoudigd voor schaal 1:1000.",
+  "realWorld": {
+    "groundNapM": -0.72,
+    "highestPointM": 58.72
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0",
+    "https://www.nsgi.nl/",
+    "https://vu.nl/nl/over-de-vu/meer-over/openingstijden-vu-gebouwen"
+  ],
+  "printFiles": [
+    "acta-academisch-centrum-tandheelkunde-amsterdam-1-1000.stl"
+  ]
+}
