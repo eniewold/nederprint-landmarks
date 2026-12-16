@@ -1,0 +1,74 @@
+{
+  "name": "Voorgebouw gevangenis Wolvenplein (Utrecht)",
+  "file": "pand-0344100000073654.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    137063.25575,
+    456561.69375
+  ],
+  "xAxis": [
+    0.6755931323651582,
+    -0.7372746567603107
+  ],
+  "groundOffsetMetres": -0.24,
+  "groundSamplePoints": [
+    [
+      -11,
+      -7.75
+    ],
+    [
+      -6,
+      -8.5
+    ],
+    [
+      0,
+      -9
+    ],
+    [
+      6,
+      -8.5
+    ],
+    [
+      11,
+      -7.75
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0344100000073654"
+  ],
+  "showcase": {
+    "place": "Utrecht",
+    "category": "monument",
+    "added": "2026-12-16"
+  },
+  "description": "Voorgebouw van de voormalige gevangenis aan het Wolvenplein. De oorsprong ligt tussen de vier buitenhoeken op straatniveau, met 0,24 m inbedding. +X volgt de achtergevel naar het zuidoosten, +Y wijst naar het gevangenisterrein. Twee vooruitstekende zijvleugels met schilddaken omlijsten het terugliggende portaal. Een langskap en een lager plat dak verbinden de vleugels. De kozijnen en gesloten poort zijn in reliëf benaderd. De overige gevangenisgebouwen, het interieur en fijne roeden ontbreken.",
+  "realWorld": {
+    "bouwjaar": 1853,
+    "groundNapM": 3.99,
+    "footprintM2": 263.86,
+    "rearWidthM": 24.11,
+    "depthM": 11.48,
+    "entranceSetbackM": 0.97,
+    "eavesNapM": 11.38,
+    "centreRidgeNapM": 13.06,
+    "wingRidgesNapM": [
+      13.08,
+      13.11
+    ],
+    "flatRoofNapM": 10.77,
+    "modelTopNapM": 13.94,
+    "heightAboveStreetM": 9.95
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:pand&outputFormat=application/json&srsName=EPSG:28992&bbox=136977.66,456474.22,137177.66,456674.22,EPSG:28992",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dsm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136977.66,456474.22,137177.66,456674.22&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dtm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136977.66,456474.22,137177.66,456674.22&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=Actueel_orthoHR&CRS=EPSG:28992&BBOX=136977.66,456474.22,137177.66,456674.22&WIDTH=1250&HEIGHT=1250&FORMAT=image/png",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0344100000073654"
+  ],
+  "printFiles": [
+    "pand-0344100000073654-1-1000.stl"
+  ]
+}
