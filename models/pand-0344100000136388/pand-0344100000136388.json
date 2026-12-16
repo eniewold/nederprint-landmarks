@@ -1,0 +1,101 @@
+{
+  "name": "Woon- en winkelblok Vredenburg",
+  "file": "pand-0344100000136388.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    136285,
+    456078
+  ],
+  "xAxis": [
+    0.9944818295475389,
+    0.1049089638676307
+  ],
+  "groundOffsetMetres": -0.2,
+  "groundSamplePoints": [
+    [
+      29.843,
+      27.168
+    ],
+    [
+      5.843,
+      27.168
+    ],
+    [
+      -26.157,
+      27.168
+    ],
+    [
+      -33.524,
+      13.376
+    ],
+    [
+      -20.669,
+      -15.929
+    ],
+    [
+      8.414,
+      -27.465
+    ],
+    [
+      23.069,
+      -21.043
+    ],
+    [
+      33.03,
+      -11.666
+    ],
+    [
+      34.251,
+      4.288
+    ],
+    [
+      35.472,
+      20.241
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0344100000136388"
+  ],
+  "showcase": {
+    "place": "Utrecht",
+    "category": "stadspand",
+    "added": "2026-12-16"
+  },
+  "description": "De oorsprong ligt op maaiveld onder de daktuin. De X-as loopt langs de noordgevel onder 6,02° ten noorden van oost. Vier woonvleugels met dakterrassen omsluiten de tuin boven de winkelvoet. De noordvleugel is een verdieping hoger. De BAG-erkers, de twee dakopbouwen en de paneelgroepen bepalen het silhouet. Winkelpuien, entrees en woonkozijnen zijn als geschatte blinde nissen uitgewerkt. Hekwerk en fijne roeden zijn weggelaten.",
+  "realWorld": {
+    "bouwjaar": 2012,
+    "maaiveldNAP": 3.65,
+    "daktuinNAP": 13.56,
+    "dakterrasNAP": 22.48,
+    "lageDakenNAP": [
+      25.35,
+      26.1
+    ],
+    "noorddakNAP": [
+      28.38,
+      28.71
+    ],
+    "dakopbouwenNAP": [
+      30.09,
+      27.46
+    ],
+    "gevellengtenM": {
+      "noord": 70.36,
+      "west": 64.24,
+      "zuid": 45.24,
+      "oost": 40.79
+    }
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:pand&outputFormat=application/json&srsName=EPSG:28992&bbox=136189.78,456003.74,136389.78,456203.74,EPSG:28992",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dtm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136189.78,456003.74,136389.78,456203.74&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dsm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136189.78,456003.74,136389.78,456203.74&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=Actueel_orthoHR&CRS=EPSG:28992&BBOX=136189.78,456003.74,136389.78,456203.74&WIDTH=1250&HEIGHT=1250&FORMAT=image/png",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0344100000136388"
+  ],
+  "printFiles": [
+    "pand-0344100000136388-1-1000.stl"
+  ]
+}
