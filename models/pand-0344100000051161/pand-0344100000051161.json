@@ -1,0 +1,83 @@
+{
+  "name": "Gebouw voor Kunsten en Wetenschappen (Utrecht)",
+  "file": "pand-0344100000051161.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    136496.3435,
+    455748.8175
+  ],
+  "xAxis": [
+    0.9369843750713518,
+    0.34937126509223454
+  ],
+  "groundOffsetMetres": 0,
+  "groundSamplePoints": [
+    [
+      -21,
+      -12
+    ],
+    [
+      -21,
+      10
+    ],
+    [
+      -12,
+      -20
+    ],
+    [
+      12,
+      -20
+    ],
+    [
+      21,
+      -12
+    ],
+    [
+      21,
+      12
+    ],
+    [
+      -8,
+      22
+    ],
+    [
+      8,
+      22
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0344100000051161"
+  ],
+  "showcase": {
+    "place": "Utrecht",
+    "category": "podium",
+    "added": "2026-12-14"
+  },
+  "description": "Vrijstaand zaalgebouw aan de Mariaplaats. De oorsprong ligt halverwege de zuidwestelijke en noordoostelijke BAG-hoek op maaiveld. X volgt de lange nokken naar het oostnoordoosten, richting plein. Drie schildkappen, een dwarskap, lage aansluitingen, daklichten en luchtkasten liggen boven vier risalieten. De boogkozijnen en het portaal met halfzuilen zijn geschat. Fijn lijstwerk, glasroeden en interieur zijn weggelaten.",
+  "realWorld": {
+    "groundNapM": 3.61,
+    "footprintSizeM": [
+      38.68,
+      36.53
+    ],
+    "eavesNapM": 20.42,
+    "ridgeNapM": 23.78,
+    "centralRidgeNapM": 23.75,
+    "ridgeHeightM": 20.17,
+    "highestPointNapM": 24.1,
+    "foundationDepthM": 0.24
+  },
+  "attribution": "BAG via PDOK, AHN DSM en DTM, PDOK Luchtfoto Actueel als beeldreferentie. Dakmaten mede afgeleid van © 3DBAG by tudelft3d and 3DGI (CC BY 4.0).",
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:pand&outputFormat=application/json&srsName=EPSG:28992&bbox=136393.17,455642.27,136593.17,455842.27,EPSG:28992",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dsm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136393.17,455642.27,136593.17,455842.27&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=Actueel_orthoHR&CRS=EPSG:28992&BBOX=136393.17,455642.27,136593.17,455842.27&WIDTH=1250&HEIGHT=1250&FORMAT=image/png",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dtm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136393.17,455642.27,136593.17,455842.27&WIDTH=400&HEIGHT=400",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0344100000051161"
+  ],
+  "printFiles": [
+    "pand-0344100000051161-1-1000.stl"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Parkeergarage met hellingbanen (Utrecht)",
+  "file": "pand-0344100000016685.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    136668.97554912383,
+    455641.3066547242
+  ],
+  "xAxis": [
+    0.9464500911278503,
+    0.32285015874873535
+  ],
+  "groundOffsetMetres": -0.22,
+  "groundSamplePoints": [
+    [
+      -27,
+      -9
+    ],
+    [
+      -27,
+      4
+    ],
+    [
+      -19,
+      -18
+    ],
+    [
+      0,
+      -18
+    ],
+    [
+      24,
+      -18
+    ],
+    [
+      32,
+      10
+    ],
+    [
+      24,
+      19
+    ],
+    [
+      0,
+      19
+    ],
+    [
+      -14,
+      19
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0344100000016685"
+  ],
+  "showcase": {
+    "place": "Utrecht",
+    "category": "architectuur",
+    "added": "2026-12-14"
+  },
+  "description": "Utrechtse parkeergarage met de oorsprong op de middenlijn, 20 m langs de zuidgevel en 17 m naar binnen vanaf de westelijke hoek van die gevel. +X volgt de lange gevel naar het oostnoordoosten. Twee tegengesteld hellende parkeerdekken met een niveausprong, keerplaatsen, hoekopbouwen en verzonken belijning. De schermgevel, kozijnen en drie poorten zijn benaderd in reliëf. Interieur en dun hekwerk zijn weggelaten.",
+  "realWorld": {
+    "bagAreaM2": 1823.61,
+    "southFacadeM": 45.51956875893542,
+    "streetNapM": [
+      4.3,
+      4.99
+    ],
+    "landingNapM": [
+      15.58,
+      16.99
+    ],
+    "rampSlopePercent": 4.82,
+    "splitLocalXM": 6.4,
+    "deckStepM": 2.82,
+    "stairRoofsNapM": [
+      17.94,
+      19.41,
+      21.01
+    ]
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:pand&outputFormat=application/json&srsName=EPSG:28992&bbox=136573.4,455532.85,136773.4,455732.85,EPSG:28992",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dtm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136573.4,455532.85,136773.4,455732.85&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dsm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136573.4,455532.85,136773.4,455732.85&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=Actueel_orthoHR&CRS=EPSG:28992&BBOX=136573.4,455532.85,136773.4,455732.85&WIDTH=1250&HEIGHT=1250&FORMAT=image/png",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0344100000016685"
+  ],
+  "printFiles": [
+    "pand-0344100000016685-1-1000.stl"
+  ]
+}

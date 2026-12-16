@@ -1,0 +1,75 @@
+{
+  "name": "Onderwijsgebouw met hoektoren (Utrecht)",
+  "file": "pand-0344100000012229.glb",
+  "unitsPerMetre": 1,
+  "className": "building",
+  "crs": "EPSG:28992",
+  "origin": [
+    136500,
+    455675.973
+  ],
+  "xAxis": [
+    0.872850572438316,
+    0.4879875799588593
+  ],
+  "groundOffsetMetres": -0.2,
+  "groundSamplePoints": [
+    [
+      -42,
+      2.4
+    ],
+    [
+      -38,
+      2.4
+    ],
+    [
+      -8,
+      -1.7
+    ],
+    [
+      10,
+      -1.3
+    ],
+    [
+      20,
+      13.37
+    ],
+    [
+      21.87,
+      28.25
+    ]
+  ],
+  "replacesBuildings": [
+    "NL.IMBAG.Pand.0344100000012229"
+  ],
+  "description": "De oorsprong ligt bij het midden van de zuidoostelijke topgevel. +X volgt de voorgevel naar de achtkantige hoektoren en +Y wijst naar de hof. Twee dwarskappen doorbreken het steile straatdak. Achter de hoge vleugels liggen een korte schildkap, een laag hofgebouw en een verspringende reeks pannendaken. De kozijnen, boogpoort en torenbekroning zijn benaderingen. Fijn maaswerk en losse ornamenten ontbreken.",
+  "realWorld": {
+    "bouwjaarBAG": 1650,
+    "grondvlakBAGM2": 1300.68,
+    "modelbasisNAP": 2.34,
+    "straatpeilNAP": 3.03,
+    "gootStraatNAP": 18.05,
+    "nokVoorvleugelNAP": 24.7,
+    "platDakNAP": 24.29,
+    "nokAchtervleugelNAP": 24.73,
+    "nokHofvleugelNAP": 22.78,
+    "nokWestvleugelNAP": 16.62,
+    "torenkroonNAP": 25.98,
+    "geschatteSpitsNAP": 29.67
+  },
+  "showcase": {
+    "place": "Utrecht",
+    "category": "stadspand",
+    "added": "2026-12-16"
+  },
+  "sources": [
+    "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:pand&outputFormat=application/json&srsName=EPSG:28992&bbox=136408.68,455592.37,136608.68,455792.37,EPSG:28992",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dtm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136408.68,455592.37,136608.68,455792.37&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=dsm_05m&FORMAT=GEOTIFF&CRS=EPSG:28992&BBOX=136408.68,455592.37,136608.68,455792.37&WIDTH=400&HEIGHT=400",
+    "https://service.pdok.nl/hwh/luchtfotorgb/wms/v1_0?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=Actueel_orthoHR&CRS=EPSG:28992&BBOX=136408.68,455592.37,136608.68,455792.37&WIDTH=1250&HEIGHT=1250&FORMAT=image/png",
+    "https://api.3dbag.nl/collections/pand/items/NL.IMBAG.Pand.0344100000012229"
+  ],
+  "printFiles": [
+    "pand-0344100000012229-1-1000.stl"
+  ]
+}
